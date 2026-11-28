@@ -7,9 +7,9 @@ areas: [metrics, observability, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: laptop-worker-1 (LobeHub BHR)
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One definition of the \"real HTTP probe\" behind the Perses three-state status. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-263 · status probe not the verifier
 priority: ""
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/active #view/active #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** laptop-worker-1 (LobeHub BHR)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md)  
 **Required by:** [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md), [t-20261124-r28-perses-two-status-faces-disagree](t-20261124-r28-perses-two-status-faces-disagree.md)  
-**Owner:** unassigned  
+**Owner:** laptop-worker-1 (LobeHub BHR)  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
