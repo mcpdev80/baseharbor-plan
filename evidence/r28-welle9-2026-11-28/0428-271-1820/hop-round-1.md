@@ -1,4 +1,4 @@
-# PR #1820 / 0428-271 — base-only hop round 1
+# PR #1820 / 0428-271 — base-only hop round 1 (Zwischenstand; canonical path per coordinator: evidence/r28-welle9-2026-11-28/0428-271-1820/heal-round-1.md — this file is that akte)
 
 Lane: w402-0428-310-1881heal (renamed leg by coordinator: #1881 heal withdrawn; this leg = hop PR #1820 onto develop + finish the self-run observation ONLY)
 Repo: mcpdev80/baseharbor · PR: #1820 · Branch: fix/broker-build-identity · Card per mission naming: 0428-271 (no card edits by this lane)
@@ -37,8 +37,22 @@ Repo: mcpdev80/baseharbor · PR: #1820 · Branch: fix/broker-build-identity · C
 
 ## Hosted observation (Eigenes-Run-Pflicht)
 
-- Single run on exact head abfbfcb5b9: 46183163003 (workflow CI · Source & Quality, event pull_request, triggered by my push). No second distinct run ID on this head; per the pair rule I will NOT close/reopen or rerun — not in this mission.
-- Terminal result + verbatim check table: appended below when the run reaches terminal state.
+- Single run on exact head abfbfcb5b9: 46183163003 (workflow CI · Source & Quality, event pull_request, triggered by my push). No second distinct run ID on this head; per the pair rule I did NOT close/reopen or rerun — not in this mission.
+- TERMINAL result (observed by my watcher to completion, log /tmp/opencode/w402-1820-watch.log): run completed FAILURE at 20:06Z.
+- Aggregate check table (gh pr checks, exact head abfbfcb5b9): **29 SUCCESS / 9 FAILURE / 16 SKIPPED / 0 pending**:
+  - fail · PR Selected Checks (aggregate; job 141101593785, failing step "Require normal selected job results"; verbatim: `BLOCKED: required job did not succeed: pr_runtime_selected` / `BLOCKED: workflow job did not succeed: pr_runtime_selected` / `##[error]Process completed with exit code 1.`)
+  - fail · PR · Selected Runtime atomic/{docker,podman} × {connectivity, full-destroy, policy, reconciliation} (8 jobs, run 46183163003)
+  - pass · Trusted Plan, Workflow policy, Source format, Native gate plan, ALL Go unit shards (cli-0..3, packages, owner), Focused Python, Exact Candidate, Validation ×7, Draft source and routing, PR · Main release checks, native docker/podman onboarding duo
+  - skip · 16 (HA/Keycloak/Consumer/Demo/Main-release/Pre-Release etc.)
+- First verbatim failure lines (klassifikation):
+  - `Error: record deployment before mutation: candidate submission requires an explicit operator/automation consent (--confirm-candidate); refusing to record deployment state` (docker-connectivity job 141097529822 at 19:53:13Z; same line recurs in all 8 runtime jobs)
+  - `demo-connectivity FAIL — /home/runner/work/_temp/baseharbor-demo-atomic/tests/connectivity/run.sh:36: assertion command failed (exit 1): … run_consented "$BAHA" up --yes …`
+  - `policy gate unexpected ERR: …/tests/policy/run.sh:30: assertion command failed (exit 1): return\ 1` (podman-policy job 141097529700)
+- Klassifikation: **basis-seitig / chain-Umwelt, NOT caused by my hop**:
+  - The consent error string comes from code ALREADY on develop (introduced by PR #1812, part of base 6944e8761a), NOT from the #1820 delta (`git diff origin/develop...HEAD --name-only` shows no consent files; the demo run.sh wrapper is the base chain's).
+  - The hop itself was healthy: go build/vet green, all 6 Go unit shards + go-vet/go-build checks SUCCESS on the exact new head, Trusted Plan SUCCESS (the orgconfig class-A block does NOT apply to this candidate's paths).
+  - Context witness: my hop is content-equivalent to the candidate's own earlier hop 34142a2a0a (which failed the same Selected Runtime set, run 45698338888 FAILURE); the SUCCESS at old head 8f6b2444bd (run 45710380590) predates the consent enforcement reaching develop, so it is not reproducible on any current base. The mergeStateStatus flip BLOCKED->BEHIND->(now clean-based) was the only thing #1820 lacked for the BASE class; the residual red is the demo-consent chain dependency (#1812->#1819->#1820 per mandate) and is Codex/your disposition, not a base hop.
+- No product-code change was made by me (mission: base-only; nothing appended, no new files in scripts/pr-gate-coverage.json or elsewhere).
 
 ## cleanliness
 
@@ -48,3 +62,14 @@ Repo: mcpdev80/baseharbor · PR: #1820 · Branch: fix/broker-build-identity · C
 ## END
 
 END marker appended as final section (this file merged to origin/main before the END post, ls-tree witness appended).
+
+## Zwischenstand marker (coordinator instruction, current turn)
+
+- Observation ENDED: run 46183163003 terminal (completed FAILURE); watcher process stopped; check counts re-verified at this turn: 29 pass / 9 fail / 16 skip / 0 pending on exact head abfbfcb5b9.
+- Worktree cleanliness at this checkpoint: w402-0428-271-1820hop-wt 0 uncommitted, w402-0428-310-1881heal-wt 0 uncommitted, plan worktree committed+pushed via plan PR only.
+- Rules acknowledged: #1885 stays untouched (draft, no ready/merge/close — re-witnessed: OPEN, isDraft true, branch head af6cd4e3d2bd8a5e4a52e2a33bcfc613204b3da0); no new branch, no new PR, nothing written in the shared baseharbor-plan checkout (all plan writes in /tmp/opencode/w402-plan-1820).
+- Report line: head=abfbfcb5b9 checks=29/9/16/0 ausstehend=nein planpr=<this PR number appended below>.
+
+## Publication receipt (this akte)
+
+- Plan base: fetched origin/main at branch creation (ancestry proven in commit log below); isolated worktree `git worktree add /tmp/opencode/w402-plan-1820 origin/main -b w402-0428-310-1881heal/1820-hop-report`; push delivery + plan PR link appended after creation.
