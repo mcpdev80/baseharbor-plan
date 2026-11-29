@@ -1,0 +1,88 @@
+---
+id: t-20261129-trusted-plan-additive-coverage
+card_number: "0428-355"
+card_short_title: "validate additive source"
+type: task
+areas: [ci]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
+kanban_title: 0428-355 · validate additive source
+priority: "high"
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: ["mcpdev80/baseharbor#1894"]
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence:
+  - "https://github.com/mcpdev80/baseharbor/pull/1894"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
+---
+
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted base gates and mappings. Prove the planner chooses the declared focused gates plus a conservative Go validation floor, and rejects unsafe or incomplete candidate data.
+
+## Scope
+
+- This card tracks the Owner-authored isolated CI fix in PR #1894; the implementation candidate is already open, so do not duplicate or rewrite its changes.
+- Current PR files: `.github/workflows/ci.yml`, `scripts/pr-gate-plan.py`, `scripts/test_pr_ci_fallback.py`.
+- Current implementation reads candidate additions from the authenticated integration candidate, admits only exact changed unowned `cmd/` or `internal/` source paths, merges those additions onto trusted catalog content, validates against trusted requirements, and retains conservative Go checks.
+- Tests already added in `scripts/test_pr_ci_fallback.py`:
+  - `ConservativeFallbackTests.test_same_pr_source_uses_additive_candidate_coverage_with_broad_floor`
+  - `ConservativeFallbackTests.test_candidate_cannot_replace_trusted_gates_or_existing_source_ownership`
+  - `ConservativeFallbackTests.test_mixed_pr_keeps_trusted_existing_gate_when_candidate_removes_it`
+  - `ConservativeFallbackTests.test_candidate_workflow_is_backward_compatible_and_uses_verified_candidate`
+  - `ConservativeFallbackTests.test_candidate_source_rejects_unknown_or_missing_trusted_gate`
+- Out of scope: product candidate catalog rows (owned by their existing PR cards), changes to unrelated policy gates, any bypass/required-check relaxation, release or merge action. No worker may edit these three files in parallel with PR #1894.
+
+## Acceptance
+
+- The current candidate remains exact PR #1894 head `1662f4a3e70d236dba1994f054bae90d2c571844`; the earlier failed run 46282409206 at old head `af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631` is stale and is not acceptance evidence.
+- All five listed regression tests execute in the existing Hosted CI Python/planner test gates; exact current run 46282620242 is terminal success on the current SHA and includes `PR · Trusted Plan`, `PR Selected Checks`, `PR · Focused Python`, and `PR · Validation · pr-planner-tests` passing.
+- Existing trusted catalog rows, gates, and requirements cannot be replaced, removed, or weakened by candidate input; candidate additions must be exact, unique, schema-valid, and for changed unowned source paths only.
+- Candidate additions select their declared trusted gate surfaces and preserve conservative `go-unit-tests`, `go-vet`, and `go-build` checks.
+- A PR without `--candidate-coverage` remains backward compatible; invalid schema/release, missing or duplicate rows, unrelated paths, unknown surfaces, and any missing gate fail closed.
+- Independent Codex review of exact head `1662f4a3e70d236dba1994f054bae90d2c571844` passes before any acceptance/merge decision. Product cards 0428-326/327/331/348/349 may integrate the landed planner fix using normal `git merge origin/develop`, then run their own exact-head gates.
+
+## Required checks
+
+- Existing Hosted CI run 46282620242: `PR · Trusted Plan`, `PR Selected Checks`, `PR · Focused Python`, `PR · Validation · pr-planner-tests`, `PR · Validation · ci-policy`, `PR · Validation · ci-actionlint`, and `PR · Validation · ci-executor-tests` all pass at the exact current head.
+- Monitor any future run through terminal status and record exact SHA/Run ID. Do not rerun unchanged inputs; no local tests.
+- Independent review must inspect the complete current diff and the trusted/candidate data boundary; changed SHA invalidates the prior review and requires fresh exact-head evidence.
+
+## Dependencies and file ownership
+
+- Owned files in this candidate: `.github/workflows/ci.yml`, `scripts/pr-gate-plan.py`, `scripts/test_pr_ci_fallback.py` (Owner-authored PR #1894).
+- Product catalog rows remain in their own existing PRs and are explicitly disjoint from this write-set.
+- Integration owner for PR #1894: Owner; Plan tracking/disposition: Luna. Flash may not dispatch a conflicting worker to these files.
+
+## Handoff
+
+- PR #1894 OPEN, base `develop`, branch `codex/pr-ci-together-20261129`.
+- Current head `1662f4a3e70d236dba1994f054bae90d2c571844`; Hosted CI run 46282620242 terminal success. Earlier run 46282409206 failed on superseded SHA `af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631`.
+- State: review candidate; no acceptance, merge, bypass, or release implied. Next: independent Codex review of exact head, then standard merge gates if all pass.
