@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w419-0428-324-scrubstderr
+owner: w424-0428-324-scrubfresh
 kanban_status: active
 kanban_lane: active
 kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
@@ -25,14 +25,14 @@ evidence: []
 
 - [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** w419-0428-324-scrubstderr  
+    **Owner:** w424-0428-324-scrubfresh  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w419-0428-324-scrubstderr  
+**Owner:** w424-0428-324-scrubfresh  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -81,3 +81,7 @@ Hunt note: no container or compose project runs on the coordinator host; the lea
 ## Handoff
 
 - Cast from bug hunt H-V45 (Funde->Karte-Pflicht), intake akte evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md, anchor develop 2a141387dbbaf24f52501a0f66f1abf61cf8fcda (verified live at intake). Unassigned; no branch or PR yet.
+
+## Claim transfer — 2026-11-30
+
+Flash verified CLAIM_READY for w424-0428-324-scrubfresh (session bfc4e998), live and working; mission matches 0428-324 and base is current origin/develop `5d7386ffed`. GO follows this published claim. The previous w419 worktree, PR and incorrect-identity commits remain preserved as historical evidence; this fresh lane rebuilds from the current base with its own Git identity.

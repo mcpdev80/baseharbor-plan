@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w422-0428-308-xpermdup
+owner: w425-0428-308-zshscope
 kanban_status: active
 kanban_lane: active
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
@@ -25,14 +25,14 @@ evidence: []
 
 - [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w422-0428-308-xpermdup  
+    **Owner:** w425-0428-308-zshscope  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w422-0428-308-xpermdup  
+**Owner:** w425-0428-308-zshscope  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -74,3 +74,7 @@ Reject a workload manifest that assigns the same service to more than one runtim
 ## Task
 
 Cast from hunt H-V37: H-V37-A (LOW) - duplicate service entries across permissions are not rejected; add validation + test.
+
+## Claim transfer — 2026-11-30
+
+Flash verified CLAIM_READY for w425-0428-308-zshscope (session 61a2363c), live and working; mission matches 0428-308 and base is current origin/develop `5d7386ffed`. GO follows this published claim. Scope is the focused zsh-wrapper diagnosis for the existing hosted-check blocker; no `.github/**` changes.
