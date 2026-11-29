@@ -98,3 +98,5 @@ w408 ist idle. PR #1893 steht auf Head 730b2684375f91a6c01e77b930fa325b9471632b.
 w408 END verified; PR #1893 OPEN @730b2684. Four terminal Hosted CI runs fail on stale integration pin 7d0c8b15 in pr-diff-base.py. Product validator UNRESOLVED=[]. Ready for independent review; no acceptance. Pin fix and a new exact-head run remain required.
 
 w408 END r12 ist verifiziert. #1893 ist offen auf 730b2684375f91a6c01e77b930fa325b9471632b; die Runs 46288852567 und 46289575791 scheiterten bei PR Selected Checks und Trusted Plan am stale Merge-Pin 7d0c8b15. Produktvalidator UNRESOLVED=[]; keine Abnahme. Nach Owner-Fix sind Integration und exakte Hosted-CI-Evidence erforderlich.
+
+Luna recovered the uncommitted w408 handoff akte as historical evidence on 2026-11-30; see `evidence/r28-welle9-2026-11-29/0428-349/akte.md` and `luna-disposition.md`. The shared-checkout source remains untouched. It does not qualify as acceptance evidence; the card remains waiting for the Owner planner fix, develop integration, and fresh exact-head Hosted CI.
