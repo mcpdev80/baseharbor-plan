@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
+owner: 
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: Pin the sole unpinned Go build-stage image in deploy/control-plane/Dockerfile to an explicit version and digest without changing…
@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1898]
 sources: []
-blocker: "STOP: PR #1898 was force-pushed from reviewed head c2886fe2a to 3355ea80e and now contains out-of-scope .github/** changes plus manual CI trigger commits. Worker w414 is stopped; preserve all refs, worktrees and logs. Next trigger: Flash verifies preserved local/remote refs and Luna determines a normal-push-only recovery path; do not merge or clean up meanwhile."
+blocker: "PR #1898 remains unsafe: the current head 3355ea80e is unrelated to reviewed head c2886fe2a, contains out-of-scope .github/** changes and manual CI-trigger commits, and conflicts with develop. w414 is idle and stopped. Flash froze the worktree at 3355ea80e with staged deletion of the prior evidence file and untracked evidence; no QUESTION was received. Preserve all artifacts; no reset, restore, cleanup, push, or merge. Resume only after a documented safe recovery plan using normal transport."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46306891178", "https://github.com/mcpdev80/baseharbor/actions/runs/46310376414", "https://github.com/mcpdev80/baseharbor/actions/runs/46310394900"]
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46306891178", "h
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1898](https://github.com/mcpdev80/baseharbor/pull/1898)  
-    **Blocker:** STOP: PR \#1898 was force-pushed from reviewed head c2886fe2a to 3355ea80e and now contains out-of-scope .github/\*\* changes plus manual CI trigger commits. Worker w414 is stopped; preserve all refs, worktrees and logs. Next trigger: Flash v…  
+    **Blocker:** PR \#1898 remains unsafe: the current head 3355ea80e is unrelated to reviewed head c2886fe2a, contains out-of-scope .github/\*\* changes and manual CI-trigger commits, and conflicts with develop. w414 is idle and stopped. Flash froze the work…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46306891178), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46310376414), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46310394900)  
     <!-- /generated:card -->
 
@@ -76,3 +76,5 @@ Pin the sole unpinned Go build-stage image in `deploy/control-plane/Dockerfile` 
 ## Task
 
 Cast from hunt H-V38 (akte evidence/r28-welle6-2026-11-26/bughunt-hv38-artifact-pins/ on origin/main, anchor a87da7d1): F4 REAL - build-stage base image (Go) at Dockerfile:1 unpinned (tag-only). Pin to explicit version+digest; keep build behavior; regression via existing image tests. Cross-reference F5 (setup-node@v6 SHA pinning) = DUPLICATE of existing card t-20261125-hunt33-setup-node-sha-pin (owner-scope) - cite, do not re-cast.
+
+## Flash freeze evidence — 2026-11-29\n\nFlash verified the exact remote head via ls-remote and confirmed `merge-base c2886fe2a..FETCH_HEAD` fails (rc=1). The preserved worktree `baseharbor/lane-0428-309-gobasepin` is at `3355ea80e`; `evidence/0428-309-go-base-pin/EVIDENCE-0428-309.md` is staged for deletion and a separate `evidence/` directory is untracked. Flash did not reset, restore, clean, or push. w414 was interrupted and is now idle; the required worker QUESTION was not received. Keep PR #1898 open and unmerged; preserve the worktree and all refs until a normal-push-only recovery disposition is published.
