@@ -72,6 +72,14 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 - Codex review finding 1 is blocking: `scripts/pr-gate-plan.py:1897-1918` consumes candidate-declared surfaces; catalog validation verifies syntax, not completeness (`scripts/validate-pr-gate-coverage.py:213-239`, `:53-59`). Review evidence is recorded at `evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md`.
 - Independent Codex review of exact head `1662f4a3e70d236dba1994f054bae90d2c571844` passes before any acceptance/merge decision. Product cards 0428-326/327/331/348/349 may integrate the landed planner fix using normal `git merge origin/develop`, then run their own exact-head gates.
 
+## Owner correction required by independent review
+
+- Implement a trusted `NEW_SOURCE_MINIMUMS` allowlist in the validator loaded from the trusted base. Start narrowly: `internal/coreupdate/**` requires both `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; any Native-area profile must name its exact engine and Native check. Do not add broad `cmd/**` or `internal/**` wildcards or a full matrix.
+- Unknown new `cmd/` or `internal/` source areas without a trusted profile fail closed. Candidate-declared surfaces may add coverage, but cannot remove trusted minimum surfaces or required Native-check IDs.
+- Validate exact changed unowned paths and minimums before returning from `candidate_source_additions`; missing profile, surface, or Native check must produce a path-specific `ValueError` and a nonzero plan result. No broad Go fallback may turn invalid candidate coverage green.
+- Required regression: `test_candidate_source_rejects_omitted_trusted_minimum_surfaces` in `scripts/test_pr_ci_fallback.py`: an `internal/coreupdate/ha_spilo_compose.go` candidate omitting Podman fails with the missing surface named; full Docker+Podman coverage resolves and selects both focused gates; unknown-area source fails closed.
+- Suggested trusted implementation seam from review: `scripts/validate-pr-gate-coverage.py` around `validate`/component and native-check validation; invoke it from `scripts/pr-gate-plan.py` in `candidate_source_additions`. These files remain Owner scope; no worker may edit them.
+
 ## Required checks
 
 - Existing Hosted CI run 46282620242: `PR · Trusted Plan`, `PR Selected Checks`, `PR · Focused Python`, `PR · Validation · pr-planner-tests`, `PR · Validation · ci-policy`, `PR · Validation · ci-actionlint`, and `PR · Validation · ci-executor-tests` all pass at the exact current head.
