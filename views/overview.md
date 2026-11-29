@@ -11,8 +11,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 1 |
-| review | 11 |
-| wait | 48 |
+| review | 10 |
+| wait | 49 |
 | blocked | 1 |
 | ready | 28 |
 | queued | 25 |
@@ -40,7 +40,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt47-core-plan-version-message](../tasks/t-20261125-hunt47-core-plan-version-message.md) | 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification | review | low | w407-0428-348-versionmsg | — | [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
 | [t-20261126-hunt46-collectable-orphans-reserved-namespace](../tasks/t-20261126-hunt46-collectable-orphans-reserved-namespace.md) | 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) | review | not set | w409-0428-327-reservedskip | — | [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890) |
 | [t-20261126-hunt46-never-delivered-proof-leak](../tasks/t-20261126-hunt46-never-delivered-proof-leak.md) | 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) | review | not set | w406-0428-326-1868heal | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189) |
-| [t-20261129-pr-union-gate-execution](../tasks/t-20261129-pr-union-gate-execution.md) | 0428-356 CI: execute focused union gates on PRs | review | high | w411-0428-356-unionexec | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 
 ## Waiting for resources
 
@@ -93,6 +92,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | wait | not set | Luna (handoff; no active worker) | — | [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | wait | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | wait | high | Luna | — | — |
+| [t-20261129-pr-union-gate-execution](../tasks/t-20261129-pr-union-gate-execution.md) | 0428-356 CI: execute focused union gates on PRs | wait | high | w411-0428-356-unionexec | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | wait | high | mcpdev80 Owner | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 
 ## Blocked
