@@ -8,73 +8,66 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)
-kanban_status: active
-kanban_lane: active
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_status: review
+kanban_lane: review
+kanban_summary: Document the provider-image and host-runtime prerequisites for the object-storage acceptance cell in the English and German…
 kanban_title: 0428-296 · hunt33-cell-prereq-docs
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1899]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46307089938"]
 ---
 
-- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)  
+    **PR:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46307089938)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
 **Source:** 
 <!-- /generated:links -->
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Document the provider-image and host-runtime prerequisites for the object-storage acceptance cell in the English and German how-to pages.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: `docs/how-to/object-storage.md` and `docs/de/how-to/object-storage.md`; identify the SeaweedFS provider image and `weed` utility, the docker-only CI runtime selection, and the rootless Docker host setup with source references.
+- Out of scope: `.github/**`, product code, CI behavior, and documentation changes unrelated to these prerequisites.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Both language pages accurately name `docker.io/chrislusf/seaweedfs:4.47`, the `ProviderImage` source, the `weed` utility, and the object-storage acceptance workflow reference.
+- Both pages explain the `BASEHARBOR_TEST_RUNTIME=docker` host prerequisite and rootless setup script without implying that all CI cells use Docker.
+- The PR changes only the two in-scope documentation files and preserves their language-specific links.
 
 ## Required checks
 
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
+- Hosted documentation audit, English strict docs, German strict docs, and candidate page build pass on the exact PR head.
+- Hosted `PR Selected Checks` succeeds on the same SHA; skipped unrelated runtime gates are not acceptance evidence for this docs-only scope.
 
+## Evidence and review
 
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Handoff must identify exact source SHA, test -> CI gate -> trigger -> actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
-
-## Dependencies and file ownership
-
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- PR #1899 head `1d62b35e3dfc9aa7babb03563dda21b1ec094656`; Hosted run [46307089938](https://github.com/mcpdev80/baseharbor/actions/runs/46307089938) completed successfully. It includes the documentation audit, both strict documentation jobs, candidate page build, and `PR Selected Checks`.
+- Review finding before acceptance: the German page contains the misspellings `Qalifizierung` and `Kanomische`; correct these and rerun the affected Hosted checks on the resulting head.
 
 ## Handoff
 
-- Current state, branch, PR and evidence links. Newest first.
+- Worker END verified by Flash. PR remains open and unmerged; status is review pending the focused text correction and independent final review.
 
 ## Task
 
