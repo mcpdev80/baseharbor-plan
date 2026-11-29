@@ -1,0 +1,83 @@
+---
+id: t-20261129-handoff-seat-release
+card_number: "0428-354"
+card_short_title: "safe handoff-based lane"
+type: task
+areas: [coordination, tooling]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
+kanban_title: 0428-354 · safe handoff-based lane
+priority: "high"
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+---
+
+- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **Ready to assign** · prerequisites accepted  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for final product acceptance or completed remote CI. Keep product acceptance, CI, review, and merge gates unchanged, and preserve all evidence and Git state needed for follow-up.
+
+## Scope
+
+- In scope: `scripts/worker-cleanup.sh`, `scripts/release-lane.py`, focused coordinator tooling regression tests, and the existing durable coordinator test gate needed to run them.
+- Add an explicit handoff-based release path separate from the existing acceptance-based cleanup path. The existing acceptance path keeps its current behavior.
+- Before releasing the session/reservation, require an explicit END handoff with lane, branch, exact commit SHA, PR or stated no-PR reason, evidence path, and any active CI Run IDs plus the named monitor taking over. Verify the exact branch SHA exists remotely and the evidence is published on `baseharbor-plan` origin/main.
+- Require a clean preserved worktree and no live local process that needs the lane resources. Remote CI may remain in progress only after run ownership is explicitly transferred to Flash with identifiers/status recorded.
+- Preserve the worktree, branch, mission, evidence, and a durable release receipt for later review/correction. The handoff path may release only the exact verified Codeman/OpenCode session and its pool reservation; it must never imply task acceptance.
+- Out of scope: product code, card acceptance, PR merge, CI/review bypass, force push, deleting or resetting a worktree/branch/evidence, new CI framework, product `.github/**` files.
+- Card 0428-352 remains the completed PARTIAL-retry/session-identity work; coordinate overlapping release-lane code carefully and avoid regressing its retry guarantees.
+
+## Acceptance
+
+- The default cleanup path remains acceptance-gated and retains its current fail-closed behavior.
+- The new handoff path rejects missing/invalid END fields, unpublished evidence, a branch/SHA mismatch, dirty worktree, ambiguous session identity, missing explicit monitor transfer for active remote runs, and any required live process; all rejected cases leave session, reservation, worktree, mission, branch, and evidence intact.
+- On a valid handoff, the exact Codeman and OpenCode session identities are verified and released, the lane reservation is freed, and a durable receipt records the source SHA, branch, evidence, monitor transfer, and release result.
+- Successful handoff release preserves worktree, branch, mission, and evidence; it does not write acceptance or alter card/PR state.
+- Repeated handoff-release attempts are idempotent and cannot release a sibling lane or remove a new session that reused a directory/name.
+- Focused regression tests cover both acceptance-gated and handoff-gated paths, including failure injection at each destructive step and safe retry after PARTIAL.
+- The tests run in an existing hosted coordinator gate. Evidence names the exact test IDs, SHA, gate, trigger, run URL/ID, and terminal result. No local test execution.
+
+## Required checks
+
+- Non-test prechecks: format/lint and build as applicable; inspect diff and exact session-identity/release code path.
+- Run the focused new/existing tests only in Hosted CI through the existing coordinator gate; monitor the launched run through terminal status and record exact Run ID and outcome.
+- Verify the hosted gate triggers for changed coordinator scripts and tests; if the existing gate does not include them, report the precise owner-scope workflow/trigger change and stop before changing `.github/**`.
+- Regression tests must prove that unrelated/ambiguous sessions and all preflight failures retain every protected artifact and reservation.
+
+## Dependencies and file ownership
+
+- Owned files or areas: `scripts/worker-cleanup.sh`, `scripts/release-lane.py`, focused tests for these scripts, and existing coordinator test inventory/selector files where owned by the card.
+- Shared files: `scripts/.release-receipts.json` schema and pool/claim state may be shared; preserve backward compatibility and coordinate any schema change with the owning task.
+- Related completed card: 0428-352 (`t-20261127-coord-session-retention`), whose exact session identity and PARTIAL retry guarantees must remain intact.
+- Dependencies: none; 0428-352 is accepted. Do not touch protected worker worktrees or claims while implementing this task.
+
+## Handoff
+
+- Current state: planned and ready for dispatch. Owner request arrived in Flash handoff 67; supporting code paths are `scripts/worker-cleanup.sh` acceptance preflight and its `release-lane.py` exact-session release.
+- Report branch, exact pushed SHA, hosted test run IDs/status, changed files, evidence path, and whether any owner-scope gate trigger is missing. Final acceptance and CI status for the worker's original product task remain separate.
