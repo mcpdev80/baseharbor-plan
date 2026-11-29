@@ -7,34 +7,37 @@ areas: [demo]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w413-0428-358-consent (session 66c283f3-ad1c-4546-922b-c71ef766478c)
-kanban_status: active
-kanban_lane: active
+owner: 
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: The Demo lifecycle suites execute full-destroy and observability scenarios with explicit candidate consent accepted by the…
 kanban_title: 0428-358 · preserve explicit candidate
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor-demo]
-prs: []
+prs: [mcpdev80/baseharbor-demo#185]
 sources: []
-blocker: ""
+blocker: "Owner decision required: disposition the new .github/workflows/pr-config-matrix.yml in Demo PR #185. It is absent from main, its pull_request branch filter is develop while #185 targets main, and it supplies neither required Core canary result. Recommendation: remove it from this candidate; no acceptance until the required evidence is available."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/46299976455"]
 ---
 
-- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/active #view/active #area/demo #kind/task
+- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/blocked #view/blocked #area/demo #kind/task
     <!-- generated:card -->
-    **Owner:** w413-0428-358-consent (session 66c283f3-ad1c-4546-922b-c71ef766478c) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185)  
+    **Blocker:** Owner decision required: disposition the new .github/workflows/pr-config-matrix.yml in Demo PR \#185. It is absent from main, its pull\_request branch filter is develop while \#185 targets main, and it supplies neither required Core canary re…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/46299976455)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w413-0428-358-consent (session 66c283f3-ad1c-4546-922b-c71ef766478c)  
+**Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -80,3 +83,5 @@ The Demo lifecycle suites execute full-destroy and observability scenarios with 
 
 - Initial evidence: BaseHarbor PR #1897 run 46291361290, head a03bb328e108ca5c578854b908355c532315cc22. Owner reports Docker `atomic/docker/full-destroy` job 141435928877 and Podman `atomic/podman/observability` job 141435928805 fail because Demo invokes deployment without `--confirm-candidate`.
 - Handoff must add the Demo PR/SHA, owner-confirmed Core source pin, and terminal Hosted CI run IDs for both affected gates. Newest first.
+
+Flash END verified: #185 OPEN, target main, mergeability CONFLICTING, head f8e66354461b51eaf96b001ff587e719224a0584 equals the remote lane head. Hosted run 46299976455 completed SUCCESS on that exact head (guided-consent regression only); Core pin 0875564571. The PR adds .github/workflows/pr-config-matrix.yml, which is absent from main and therefore produced no run for this PR. Its pull_request base filter is develop, while #185 targets main; even after integration this filter misses this PR target. It does not provide the required Core Docker full-destroy or Podman observability canary evidence. Owner decision needed on this Owner-scope workflow file. Recommendation: remove it from this candidate; keep Core pin and canary wiring with the Owner. No acceptance.
