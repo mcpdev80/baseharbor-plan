@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w427-0428-300-jqghguards
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Make scripts/ci-workflow-policy.sh fail early with a clear prerequisite message when jq is unavailable, rather than exposing an…"
 kanban_title: 0428-300 · hunt33-jq-gh-guards
 priority: ""
@@ -18,18 +18,19 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "No isolated BaseHarbor product worktree or branch exists. Prepare it from current origin/develop and send a fresh CLAIM_READY before Luna republishes the active claim and Flash issues GO."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** w427-0428-300-jqghguards  
+    **Waiting:** No isolated BaseHarbor product worktree or branch exists. Prepare it from current origin/develop and send a fresh CLAIM\_READY before Luna republishes the active claim and Flash issues GO.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w427-0428-300-jqghguards  
@@ -84,3 +85,7 @@ Make `scripts/ci-workflow-policy.sh` fail early with a clear prerequisite messag
 ## Task
 
 Hunt H-V33-07 identifies inline CI uses of `gh api` and `jq` that rely on runner-image contents. The only bounded product-owned shell-helper slice selected here is the `jq` dependency in `scripts/ci-workflow-policy.sh`; workflow-inline uses remain outside this card. Source census: `evidence/r28-welle6-2026-11-26/bughunt-hv33-runner-census/akte.md`, verified against develop `5d7386ffed4531afe264a4195271cd19f9c5cb73`.
+
+## Lane pause receipt — 2026-11-30
+
+Flash reported CLAIM_READY 514 had been prepared in the Luna Plan checkout instead of the BaseHarbor product repository; there is no BaseHarbor worktree or branch for w427 and no product changes. The session is currently idle. The Luna Plan checkout currently verifies clean on `luna/20261130-claims-324-308` at `24b277c8024a6f40b7e63497ac426ef167bb2bd7`, equal to origin/main. The previously reported untracked `evidence/r28-welle9-2026-11-29/0428-349/` path is absent now; Luna did not clean or delete it. Flash must explain that discrepancy and preserve any external copy. Create a fresh isolated BaseHarbor product worktree from current origin/develop, then send a new session/mission/base-specific CLAIM_READY. No product changes until Luna republishes the active claim and Flash sends GO.
