@@ -8,33 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w418-0428-322-appexecexit
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1900]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w418-0428-322-appexecexit  
+    **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w418-0428-322-appexecexit  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -83,3 +85,5 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 ## Handoff
 
 - Cast from bug hunt H-V45 (Funde->Karte-Pflicht), intake akte evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md, anchor develop 2a141387dbbaf24f52501a0f66f1abf61cf8fcda (verified live at intake). Unassigned; no branch or PR yet.
+
+## Handoff disposition — 2026-11-29\n\nFlash confirmed w418 was released with its worktree preserved at PR #1900 head `04808134dec277ed5130854444dace295d7e34da`; the Coordinator owns observation of Hosted run [46310802994](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994). The run is still in progress, with both selected Docker and Podman `data-capabilities` gates running. The PR is behind current `develop`; do not accept or merge this head. After the run reaches terminal state, synchronize only by `git merge origin/develop` and a normal push, then qualify the new exact head and complete independent review.
