@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w416-0428-297-shapinfinding (session 655a7402-dc08-479b-95ce-9a9cc0a2cbcb)
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-297 · hunt33-setup-node-sha-pin
 priority: ""
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt33-setup-node-sha-pin · 0428 hunt H-V33: hunt33-setup-node-sha-pin #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt33-setup-node-sha-pin · 0428 hunt H-V33: hunt33-setup-node-sha-pin #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w416-0428-297-shapinfinding (session 655a7402-dc08-479b-95ce-9a9cc0a2cbcb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w416-0428-297-shapinfinding (session 655a7402-dc08-479b-95ce-9a9cc0a2cbcb)  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
