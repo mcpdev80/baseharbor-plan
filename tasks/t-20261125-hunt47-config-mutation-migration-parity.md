@@ -53,7 +53,20 @@ Read and mutation flows observe the same post-migration config, so a legacy file
 - Out of scope:
   - Config version-gate wording/forward-compat (0428-345).
 
+## Same-PR CI correction — Owner directive 2026-11-29
+
+- Keep this correction in the existing product PR. The product change, its tests/fixtures, and the required test/gate mapping stay together; do not create a separate pre-PR catalog change.
+- This card owns only the following source rows in `scripts/pr-gate-coverage.json`:
+- `source.internal_deployment_config_mutation_readpath_parity_test_go` (`internal/deployment/config_mutation_readpath_parity_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- `source.internal_deployment_config_mutation_test_go` (`internal/deployment/config_mutation_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- `source.internal_deployment_target_id_go` (`internal/deployment/target_id.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
+
 ## Acceptance
+
+- The same-PR correction includes exactly the listed catalog row IDs, with both Docker and Podman capability surfaces and `runtime_specific: true`; no separate catalog PR or Owner-owned planner/workflow edits.
 
 - Given a legacy config with two names for one Core installation (empty TargetUIDs), every entry point (target list AND any LoadConfigForMutation caller, e.g. target create/delete/policy) refuses with the SAME collision error — no entry point proceeds as if the UIDs were distinct.
 - Legacy empty-UID configs observe identical `cfg.Targets[x].TargetUID` values in read and mutation paths (assert directly; the migration itself is idempotent and CAS-pure per target_id.go:35-114).

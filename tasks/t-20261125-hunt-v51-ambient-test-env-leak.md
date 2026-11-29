@@ -65,7 +65,20 @@ Every raw `os.Setenv` call in a `_test.go` file carries a paired restore (`t.Set
   - Any `.github/**` change. The audit test runs in the existing `cmd/baha` CI group that already covers `_test.go` files; register it there (no new engine). If the exact trigger must be confirmed, state it in the card and do not edit the workflow.
   - F1 (generic config validation error), F2 (doc drift), F4 (precedence fact): separate dispositions, see below.
 
+## Same-PR CI correction — Owner directive 2026-11-29
+
+- Keep this correction in the existing product PR. The product change, its tests/fixtures, and the required test/gate mapping stay together; do not create a separate pre-PR catalog change.
+- This card owns only the following source rows in `scripts/pr-gate-coverage.json`:
+- `source.cmd_baha_shared_core_dedup_runtime_test_go` (`cmd/baha/shared_core_dedup_runtime_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- `source.cmd_baha_test_environment_audit_test_go` (`cmd/baha/test_environment_audit_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- `source.internal_telemetry_otlp_test_go` (`internal/telemetry/otlp_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
+
 ## Acceptance
+
+- The same-PR correction includes exactly the listed catalog row IDs, with both Docker and Podman capability surfaces and `runtime_specific: true`; no separate catalog PR or Owner-owned planner/workflow edits.
 
 - The `cmd/baha` CI test group runs the audit test that asserts every `os.Setenv` in the package's `_test.go` files has a paired restore; the build currently fails on the six known sites and passes after remediation.
 - All six raw `os.Setenv` sites carry `t.Setenv`, `defer os.Setenv`, or `os.Unsetenv`, verified by the audit test and by `grep`.

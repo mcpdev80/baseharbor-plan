@@ -53,7 +53,19 @@ The never-delivered proof at `never-delivered/<applicationID>/<environment>.json
   - The `destroy --all` full-destroy gate: it reuses the app-destroy lifecycle path this card fixes; no separate change (see Dependencies, derivative card 0428-329).
   - The reserved-namespace structural guards (0428-327, 0428-328) — different seams.
 
+## Same-PR CI correction — Owner directive 2026-11-29
+
+- Keep this correction in the existing product PR. The product change, its tests/fixtures, and the required test/gate mapping stay together; do not create a separate pre-PR catalog change.
+- This card owns only the following source rows in `scripts/pr-gate-coverage.json`:
+- `source.cmd_baha_app_runtime_retirement_go` (`cmd/baha/app_runtime_retirement.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- `source.cmd_baha_w341_never_delivered_retire_proof_test_go` (`cmd/baha/w341_never_delivered_retire_proof_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
+
 ## Acceptance
+
+- The same-PR correction includes exactly the listed catalog row IDs, with both Docker and Podman capability surfaces and `runtime_specific: true`; no separate catalog PR or Owner-owned planner/workflow edits.
 
 - The never-delivered retire branch consumes the one-shot proof (`ConsumeNeverDeliveredProof` called on the retire path) and removes a now-empty `never-delivered/<applicationID>` directory.
 - The existing verify gate (`VerifyNeverDeliveredProof`) still fails closed on an existing runtime / mismatched / corrupt proof; consumption only removes a proof that this lane actually verified as consumed by the same identity.

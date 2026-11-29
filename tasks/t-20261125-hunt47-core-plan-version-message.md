@@ -54,7 +54,20 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 - Out of scope:
   - Any change to what is admitted (still fail-closed); the `written_by`/message-direction surface (0428-345/347).
 
+## Same-PR CI correction — Owner directive 2026-11-29
+
+- Keep this correction in the existing product PR. The product change, its tests/fixtures, and the required test/gate mapping stay together; do not create a separate pre-PR catalog change.
+- This card owns only the following source rows in `scripts/pr-gate-coverage.json`:
+- `source.internal_coreupdate_ha_spilo_compose_go` (`internal/coreupdate/ha_spilo_compose.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- `source.internal_coreupdate_plan_go` (`internal/coreupdate/plan.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- `source.internal_coreupdate_plan_test_go` (`internal/coreupdate/plan_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
+
 ## Acceptance
+
+- The same-PR correction includes exactly the listed catalog row IDs, with both Docker and Podman capability surfaces and `runtime_specific: true`; no separate catalog PR or Owner-owned planner/workflow edits.
 
 - `TestProviderVersionComparisonFailsClosed` (internal/coreupdate/plan_test.go:105) is extended in place (intake note: it already pins `{"26.8.0-rc1","26.8.0", true}` — keep that outcome, fix only the message and the parser contract).
 - Classification tests name the three directions distinctly: verified downgrade, verified upgrade, unverifiable version — table-driven, no real runtime.

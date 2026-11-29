@@ -52,7 +52,18 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 - Out of scope:
   - The `DamagedDeploymentNamespace` reserved-namespace guard: same root cause, different seam — separate card 0428-328.
 
+## Same-PR CI correction — Owner directive 2026-11-29
+
+- Keep this correction in the existing product PR. The product change, its tests/fixtures, and the required test/gate mapping stay together; do not create a separate pre-PR catalog change.
+- This card owns only the following source rows in `scripts/pr-gate-coverage.json`:
+- `source.internal_deployment_collectable_orphans_test_go` (`internal/deployment/collectable_orphans_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
+- Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
+
 ## Acceptance
+
+- The same-PR correction includes exactly the listed catalog row IDs, with both Docker and Podman capability surfaces and `runtime_specific: true`; no separate catalog PR or Owner-owned planner/workflow edits.
 
 - `CollectableOrphans` explicitly skips the reserved `never-delivered` subdirectory regardless of its contents.
 - The crafted reserved-dir record (DeploymentID/Target match) is no longer advertised as a collectable orphan.
