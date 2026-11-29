@@ -7,9 +7,9 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w193-0428-224-hunt-v47-intake
-kanban_status: planned
-kanban_lane: ready
+owner: w408-0428-349-uidparity
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
@@ -24,18 +24,17 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go
 ---
 
-- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w193-0428-224-hunt-v47-intake · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w408-0428-349-uidparity · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w193-0428-224-hunt-v47-intake  
+**Owner:** w408-0428-349-uidparity  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -76,3 +75,5 @@ Read and mutation flows observe the same post-migration config, so a legacy file
 
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-7 PARTIALLY LIVE — intake verification: (a) the akte's "read-only commands mutate config.yaml" is by DESIGN and documented (target.go:86 "such a definition migrates idempotently on read"; `MigrateLegacyTargetUIDs` fills ONLY empty UIDs, target_id.go:80 — no surprise edits to user content); (b) the akte's version-2-config "status surfaces it read-only" expectation is wrong — every command, read included, fails at the same gate (probe-confirmed). The LIVE residue is the read/mutation migration asymmetry above → this card. The version-gate half → 0428-345.
 - Current state, branch, PR and evidence links. Newest first.
+
+V2 claim verified against live worker session 93f227cc-1074-47a0-80ec-d42ee452932a and fresh isolated lane; Flash holds for published-claim verification and GO.
