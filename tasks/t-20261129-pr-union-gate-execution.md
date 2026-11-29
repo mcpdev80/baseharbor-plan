@@ -47,6 +47,7 @@ For the changed files in Draft PR #1894, select only the focused tests and requi
 ## Scope
 
 - In scope, in existing Draft PR #1894: inventory the exact changed paths and behavior at the current PR head; map each changed product/tooling surface to its directly affected focused tests and genuine required PR checks, including only dependencies that the changed behavior exercises. Identify the trusted source of each requirement and record the path-to-test-to-check mapping before selecting or implementing executors.
+- Add `scripts/pr-union-impact-map.py` as the machine-readable, reviewable map for the exact #1894 diff; include Owner-owned workflow/final-check paths for analysis without taking ownership of or editing them.
 - The current PR changes `.github/workflows/ci.yml`, PR selection/final-check scripts, focused executor and registry scripts, and their regression tests. The worker documents the affected tests and checks for each changed group; the Owner confirms workflow-owned and repository-required contexts. Do not infer a global fallback from catalog membership, unknown-source status, or the prior 58 Area + 15 Native experiment.
 - Implement or retain concrete blocking PR executors only for the focused checks selected by that impact map. A newly affected surface must receive its selected test/check mapping in this same PR. If a changed surface lacks an authoritative mapping or execution route, fail closed and report that specific gap; do not broaden to unrelated areas to mask it.
 - Gate IDs remain claims, not executor authority: any selected gate must resolve through trusted source mapping, exact gate ID, exact executor descriptor, concrete PR job/input, and required final check. Prefix or pattern matches never authorize an unmapped ID. Candidate data cannot supply shell commands or override trusted mappings.
@@ -57,7 +58,7 @@ For the changed files in Draft PR #1894, select only the focused tests and requi
 
 ## Acceptance
 
-- An impact map lists every changed path grouped by behavior, the directly affected test IDs, actual required check/context, trusted requirement source, trigger, and rationale. Each selection is tied to the current candidate diff; unrelated area, native, release, and journey checks are excluded.
+- `scripts/pr-union-impact-map.py` lists every changed path at the inspected PR head grouped by behavior, the directly affected test IDs, actual required check/context, trusted requirement source, trigger, and rationale. The inventory matches the complete PR file list; unrelated area, native, release, and journey checks are excluded.
 - The candidate emits exactly the checks justified by that map; missing, unsupported, skipped, duplicate, red, or nonblocking evidence for a selected required check fails closed. An unresolved mapping blocks acceptance and is reported with the exact path and missing authority.
 - Regression tests cover the changed selector, executor, and final-check behavior, including positive selection for affected paths and no unnecessary selection for unrelated paths. Exact tests and paths are named in the impact map after inspecting the current diff.
 - Every selected executor is exact-ID, trusted, bounded, and PR-safe. Candidate input cannot inject commands or remove requirements established by the trusted impact map; no catalog-wide fallback is used.
@@ -73,7 +74,7 @@ For the changed files in Draft PR #1894, select only the focused tests and requi
 
 ## Dependencies and file ownership
 
-- Owned files: `scripts/pr-selected-runtime-matrix.py`, `scripts/pr-stage-boundary.py`, `scripts/pr-focused-union-gate.sh`, new `scripts/pr-union-executors.py` trusted executor registry, new `scripts/pr-union-adoption-legacy-guard.sh` trusted gate helper, and one new dedicated test file for union executor behavior.
+- Owned files: `scripts/pr-selected-runtime-matrix.py`, `scripts/pr-stage-boundary.py`, `scripts/pr-focused-union-gate.sh`, `scripts/pr-union-impact-map.py`, new `scripts/pr-union-executors.py` trusted executor registry, new `scripts/pr-union-adoption-legacy-guard.sh` trusted gate helper, and dedicated regression tests for affected selector/executor behavior.
 - Shared-file integration: preserve all existing `scripts/pr-gate-coverage.json` rows; this card owns no coverage-row additions for the three currently inactive release requirements.
 - Owner-owned shared files: `.github/**`, trusted planners/validators/native and final verifiers. Owner integrates and controls PR #1894; this task must not modify those paths.
 
