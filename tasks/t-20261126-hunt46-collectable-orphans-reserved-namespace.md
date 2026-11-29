@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w409-0428-327-reservedskip
+kanban_status: active
+kanban_lane: active
 kanban_summary: "CollectableOrphans (internal/deployment/deploymentlist.go:185) enumerates each direct child directory of deployments/ as a…"
 kanban_title: 0428-327 · collectable orphan skip dir
 priority: ""
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md"]
 ---
 
-- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** w409-0428-327-reservedskip  
     **PR:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w409-0428-327-reservedskip  
 **Priority:** not set  
 **PRs:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147)  
 **Source:** 
@@ -77,3 +76,5 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 ## Claim-gap receipt (2026-11-27)
 
 - Plan PR #147 remains OPEN at head 3a560adde4cef48bc8ce3c5a577e65e7dd58905e. Its corrected Akte identifies the reproduced never-delivered record as a collectable orphan and rejects the old “NO PRODUCT LEAK” conclusion. This receipt carries that card-relevant finding; it does not absorb #147’s broad file tree or close the PR. No product PR is linked; the card remains unassigned and planned.
+
+V2 claim verified against live worker session 43bb6838-2821-4e5e-a342-ff823cc5df78 and fresh isolated lane; Flash holds for published-claim verification and GO.
