@@ -7,35 +7,37 @@ areas: [metrics, observability, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: laptop-worker-1 (LobeHub BHR)
-kanban_status: active
-kanban_lane: active
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "One definition of the \"real HTTP probe\" behind the Perses three-state status. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-263 · status probe not the verifier
 priority: ""
 depends_on: [t-20261120-r28-perses-status-never-verified]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1887]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "LobeHub BHR-6 and BHR-11 paused; regression and independent review remain."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/active #view/active #area/cli #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** laptop-worker-1 (LobeHub BHR)  
+    **Owner:** Luna (handoff; no active worker)  
+    **PR:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
+    **Waiting:** LobeHub BHR-6 and BHR-11 paused; regression and independent review remain.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md)  
 **Required by:** [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md), [t-20261124-r28-perses-two-status-faces-disagree](t-20261124-r28-perses-two-status-faces-disagree.md)  
-**Owner:** laptop-worker-1 (LobeHub BHR)  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -65,3 +67,7 @@ The three-state `perses.status` must be derived from exactly the one documented 
 - F1 verified real on develop 3ebfb90d (see goal).
 - F8 (stale symbol name `metrics.PersesBackendAnswers` in docs, dossier's 0428-186 ref): verified real on develop 3ebfb90d; the complete fix list (three comment sites) and the card that owns it are in card 0428-267 acceptance item 2 — one comment-only sweep, not a second card.
 - F2 (same probe family, two faces disagreeing) is card [0428-264](t-20261124-r28-perses-two-status-faces-disagree.md), a sequel that depends on this card.
+
+## Handoff to Codeman (2026-11-29)
+
+PR https://github.com/mcpdev80/baseharbor/pull/1887 is open at a2810924bf389a180a4714c620ec3aad263bb78f. BHR-6 states the candidate changes comments only; the required executable fail-closed/verified regression and CI binding are still missing. Resume the existing branch lane-0428-263-perses-probe after inspecting its workspace and current remote; then obtain an independent review. A green status alone is not acceptance.

@@ -7,9 +7,9 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: flash-worker-1 (LobeHub BHR)
-kanban_status: active
-kanban_lane: active
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
@@ -18,21 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "LobeHub BHR-7 paused; preserve workspace and resume via a new authorized lane."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
+- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** flash-worker-1 (LobeHub BHR) · **Priority:** normal  
+    **Owner:** Luna (handoff; no active worker) · **Priority:** normal  
+    **Waiting:** LobeHub BHR-7 paused; preserve workspace and resume via a new authorized lane.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** flash-worker-1 (LobeHub BHR)  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -67,3 +68,7 @@ A PR that changes the local-runtime / trusted-authority seam is qualified by at 
 - OWNER SCOPE: `scripts/pr-gate-plan.py` is the trusted gate planner (Owner-adjacent per the H-V26 dossier note, and a `scripts/**` routing change binds later PRs under CI policy). The Owner implements; this card documents the need with file:line.
 - Pairs with [0428-270](t-20261124-r28-trusted-local-failopen-seam-dead.md), which fixes the seam itself: neither card substitutes for the other, and 0428-270's regression is only as strong as the gate that actually executes it.
 - Source: bughunt-hv26 F5 dossier `evidence/r28-welle6-2026-11-24/bughunt-hv26-candidate-consent-gate/round-1.md` (develop 3ebfb90d).
+
+## Handoff to Codeman (2026-11-29)
+
+LobeHub BHR-7 is paused. Existing workspace: /home/marcel/lobehub-work/agents/flash-worker-1/core on baha-runner-docker; branch lane-0428-272-authority-gate. Before dispatch inspect branch, dirty changes, current develop, and task instructions. This overlaps planner files with 0428-278; avoid concurrent writes. Data-capabilities routing policy must be checked against the task and repository rules before implementation. No product PR is recorded.

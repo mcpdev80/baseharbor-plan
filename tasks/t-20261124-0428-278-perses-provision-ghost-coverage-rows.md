@@ -7,15 +7,15 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ornith-worker-2 (LobeHub BHR)
-kanban_status: active
-kanban_lane: active
+owner: "laptop-worker-2 (LobeHub BHR-5 completed)"
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-278 · gate-plan ghost source rows
 priority: low
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1889]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -24,19 +24,20 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/postmerge-verify-2b9a2c6d.md
 ---
 
-- [ ] t-20261124-0428-278-perses-provision-ghost-coverage-rows · gate-plan ghost source rows #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
+- [ ] t-20261124-0428-278-perses-provision-ghost-coverage-rows · gate-plan ghost source rows #task #release/v0-4-28 #status/review #view/review #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** ornith-worker-2 (LobeHub BHR) · **Priority:** low  
+    **Owner:** laptop-worker-2 (LobeHub BHR-5 completed) · **Priority:** low  
+    **PR:** [baseharbor#1889](https://github.com/mcpdev80/baseharbor/pull/1889)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/postmerge-verify-2b9a2c6d.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** ornith-worker-2 (LobeHub BHR)  
+**Owner:** laptop-worker-2 (LobeHub BHR-5 completed)  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1889](https://github.com/mcpdev80/baseharbor/pull/1889)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -61,3 +62,7 @@ Choose the fail-loud behavior. The planner must report a clear error when a cove
 ## Handoff
 
 - **Lösung (Codex-Lane w118):** Befund: Kartenloesung = ghost-Zeilen in scripts/pr-gate-plan.py entfernen/fixen -> scripts/** Owner-Scope; Lane hat keine Aenderung gesetzt (Disjunktheit zu 0428-265-Selector-Konflikt gewahrt). Owner-Entscheidung noetig, dann Re-Kommissionierung.
+
+## Handoff to Codeman (2026-11-29)
+
+PR https://github.com/mcpdev80/baseharbor/pull/1889 is open at 5520284b9df3048a65de364a4160a6d64042151e. LobeHub BHR-5 implementation and BHR-10 review completed. Verify review provenance and all required hosted checks against the current head before acceptance. The PR includes a .github/workflows/ci.yml change; verify authorization and scope before merge. Coordinate planner write ownership with 0428-272.

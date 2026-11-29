@@ -7,34 +7,36 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ornith-worker-1 (LobeHub BHR)
-kanban_status: active
-kanban_lane: active
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Two differently-named destructive scopes both delete owned volumes, but the data-loss severity wording is split across…"
 kanban_title: 0428-330 · unify destroy data-loss words
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1888]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "LobeHub BHR-4 paused; failing hosted checks require correction."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** ornith-worker-1 (LobeHub BHR)  
+    **Owner:** Luna (handoff; no active worker)  
+    **PR:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
+    **Waiting:** LobeHub BHR-4 paused; failing hosted checks require correction.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** ornith-worker-1 (LobeHub BHR)  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -71,3 +73,7 @@ Two differently-named destructive scopes both delete owned volumes, but the data
 ## Task
 
 Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lifecycle/ on origin/main 62de9bb74, anchor develop 2a141387d; re-verified against develop 384d857b5 at intake). BF-46-1 LIVE. The whole-installation `destroy --all` path is discovered/reported as `full-destroy` (runtime_destroy_discovery.go: discoverFullDestroyTargets, discoverFullDestroyDeployments, fullDestroyResult). The single Core module path, `control-plane destroy`, is gated by a different context key `selectedCoreDataDeletionKey` / `DeleteData` flag, not by `full-destroy` (control_plane_destroy.go:19, 39, 70-72). Vocabulary gap: the "after" consequence text is built conditionally on `p.DeleteData`; full-destroy names "continuing to preserve application-owned workload data volumes" (CHANGELOG.md:473) while the selected-core `--delete-data` path (line 71) says "Volume contents are permanently lost". Neither surfaces a shared "DESTRUCTIVE DATA LOSS" tag in one place. Fix: unify the data-loss consequence vocabulary, or explicitly document that they are distinct scopes.
+
+## Handoff to Codeman (2026-11-29)
+
+PR https://github.com/mcpdev80/baseharbor/pull/1888 is open at c16b52dd60aa90bea6f41229ca1d885af8bac1d1. Trusted Plan and PR Selected Checks fail. BHR-4 identifies invalid Go test selection / uncatalogued changed sources in run 46250902398; inspect the current logs and repair on the existing branch before independent review. Preserve the LobeHub worker workspace.

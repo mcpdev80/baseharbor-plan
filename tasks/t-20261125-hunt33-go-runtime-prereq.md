@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-299 · hunt33-go-runtime-prereq
 priority: ""
@@ -17,24 +17,24 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1863"]
 sources: []
-blocker: "blocked-BASELINE as STATE: family catalog PR #1863 open, develop row pending freeze-lift per w267 7199390854; candidate heads recorded"
-wait_reason: ""
+blocker: ""
+wait_reason: "Catalog baseline and PR #1863 need qualification."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
-    **Blocker:** blocked-BASELINE as STATE: family catalog PR \#1863 open, develop row pending freeze-lift per w267 7199390854; candidate heads recorded  
+    **Waiting:** Catalog baseline and PR \#1863 need qualification.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
 **Source:** 
@@ -81,3 +81,7 @@ One or two sentences: the observable outcome.
 ## Task
 
 Hunt H-V33 fund: `go` invoked on targets without documenting it as a target prerequisite (product runtime path). Clarify docs + fail-closed error message if go absent (product code, in scope).
+
+## Handoff to Codeman (2026-11-29)
+
+PR #1863 is open at 0eafa9f5a42d and behind develop; Trusted Plan/Selected Checks failed. Recheck current head and catalog dependencies.

@@ -7,9 +7,9 @@ areas: [security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "w390-0428-216-prhopcensus"
-kanban_status: blocked
-kanban_lane: blocked
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -17,24 +17,24 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1865", "mcpdev80/baseharbor#1864"]
 sources: []
-blocker: "single-writer STOP (worker w372b, 2026-11-27): PR #1864 head branch w333-0428-291-capperms-fix@b9675cc0b carries foreign w358 merge commits over card fix c945b2fcb, and c945b2fcb ancestry is disjoint from develop ea5218d72 - a clean cut requires either an owner-authorized force-push or a replacement PR branch cut from live develop; force is prohibited for lanes. Plus baseline catalog row (runtime_specific) via #136 family."
-wait_reason: ""
+blocker: ""
+wait_reason: "PR #1864 needs a safe clean candidate and qualification."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/blocked #view/blocked #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/wait #view/wait #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** w390-0428-216-prhopcensus · **Priority:** high  
+    **Owner:** Luna (handoff; no active worker) · **Priority:** high  
     **PR:** [baseharbor#1865](https://github.com/mcpdev80/baseharbor/pull/1865), [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
-    **Blocker:** single-writer STOP (worker w372b, 2026-11-27): PR \#1864 head branch w333-0428-291-capperms-fix@b9675cc0b carries foreign w358 merge commits over card fix c945b2fcb, and c945b2fcb ancestry is disjoint from develop ea5218d72 - a clean cut re…  
+    **Waiting:** PR \#1864 needs a safe clean candidate and qualification.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w390-0428-216-prhopcensus  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** high  
 **PRs:** [baseharbor#1865](https://github.com/mcpdev80/baseharbor/pull/1865), [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
@@ -76,3 +76,7 @@ Init J-Commerce and inspect queue default, Runtime API operation discovery and l
 
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 status_note: "owner-verified order 06:5xZ: #1865 ACCEPT c651db3/run 45868149534 (merge HELD under freeze, comment 7199319282); consumer chain #1864 <- #1865: requalify #1864 only after actual baseline landing + fresh consumer exact-head CI"
+
+## Handoff to Codeman (2026-11-29)
+
+PR #1864 is open at b9675cc0b6dc and behind develop. The prior handoff flags foreign commits and disjoint ancestry. Inspect the protected workspace and consider a fresh replacement branch/PR under repository rules; no force push. Preserve original evidence.

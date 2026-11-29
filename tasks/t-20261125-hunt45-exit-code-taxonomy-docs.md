@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Document the baha process exit-code taxonomy at the user-facing surface: 0 success, 1 runtime failure, 2 usage error, 130…"
 kanban_title: 0428-321 · document baha exit-code
 priority: ""
@@ -17,26 +17,26 @@ depends_on: [t-20261125-0428-284-1812-postretry-gate-failure]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1866"]
 sources: []
-blocker: "STATE: PR #1866 remains OPEN at 3702c09502203e82633d664690eac9484a370df9; exact-head pull_request run 45916731635 completed FAILURE. Requalification is blocked pending correction and a new exact-head Hosted run."
-wait_reason: ""
+blocker: ""
+wait_reason: "PR #1866 has failing runtime checks; correction and requalification remain."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635"]
 ---
 
-- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/blocked #view/blocked #kind/bug
+- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
-    **Blocker:** STATE: PR \#1866 remains OPEN at 3702c09502203e82633d664690eac9484a370df9; exact-head pull\_request run 45916731635 completed FAILURE. Requalification is blocked pending correction and a new exact-head Hosted run.  
+    **Waiting:** PR \#1866 has failing runtime checks; correction and requalification remain.  
     **Needs:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
-**Owner:** unassigned  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
 **Source:** 
@@ -82,3 +82,7 @@ Document the baha process exit-code taxonomy at the user-facing surface: 0 succe
 ## Handoff
 
 - Cast from bug hunt H-V45 (Funde->Karte-Pflicht), intake akte evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md, anchor develop 2a141387dbbaf24f52501a0f66f1abf61cf8fcda (verified live at intake). Unassigned; no branch or PR yet.
+
+## Handoff to Codeman (2026-11-29)
+
+PR #1866 is open at 5974c2d80df8396c6434ec511dcb719d18ba73e1, replacing the stale 3702c095 head previously listed. Docker and Podman data-capabilities selected runtime checks fail. Investigate current logs and qualify the corrected head.

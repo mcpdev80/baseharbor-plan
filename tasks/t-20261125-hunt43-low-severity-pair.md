@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-318 · hunt43-low-severity-pair
 priority: ""
@@ -17,24 +17,24 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1862"]
 sources: []
-blocker: "blocked-BASELINE as STATE: family catalog PR #1862 open, develop row pending freeze-lift per w267 7199390854; candidate heads recorded"
-wait_reason: ""
+blocker: ""
+wait_reason: "Catalog baseline and PR #1862 need qualification."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt43-low-severity-pair · 0428 hunt H-V43: hunt43-low-severity-pair #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt43-low-severity-pair · 0428 hunt H-V43: hunt43-low-severity-pair #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
-    **Blocker:** blocked-BASELINE as STATE: family catalog PR \#1862 open, develop row pending freeze-lift per w267 7199390854; candidate heads recorded  
+    **Waiting:** Catalog baseline and PR \#1862 need qualification.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
 **Source:** 
@@ -77,3 +77,7 @@ One or two sentences: the observable outcome.
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
+
+## Handoff to Codeman (2026-11-29)
+
+PR #1862 is open at 5c20c2e322c5 and behind develop; Trusted Plan/Selected Checks failed. Recheck current head and catalog dependencies.

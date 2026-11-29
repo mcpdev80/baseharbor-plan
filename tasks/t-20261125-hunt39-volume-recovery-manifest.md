@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "w372-0428-312-1860hop"
-kanban_status: blocked
-kanban_lane: blocked
+owner: "Luna (handoff; no active worker)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-312 · assert recovery-manifest
 priority: ""
@@ -17,24 +17,24 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1860"]
 sources: []
-blocker: "blocked-BASELINE as STATE: family catalog PR #1860 open, develop row pending freeze-lift per w267 7199390854; candidate heads recorded"
-wait_reason: ""
+blocker: ""
+wait_reason: "Catalog baseline and PR #1860 need qualification."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** w372-0428-312-1860hop  
+    **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
-    **Blocker:** blocked-BASELINE as STATE: family catalog PR \#1860 open, develop row pending freeze-lift per w267 7199390854; candidate heads recorded  
+    **Waiting:** Catalog baseline and PR \#1860 need qualification.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w372-0428-312-1860hop  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
 **Source:** 
@@ -81,3 +81,7 @@ One or two sentences: the observable outcome.
 ## Task
 
 Cast from hunt H-V39 (akte origin/main ac6b10bfa, evidence/r28-welle6-2026-11-2[67]/bughunt-hv39* - exact path in commit): F4 - workload-volume recovery-manifest assertion missing; add test asserting every workload volume appears in the recovery manifest (fail-closed on omission).
+
+## Handoff to Codeman (2026-11-29)
+
+PR #1860 is open at 057ce8c55416 and behind develop; Trusted Plan/Selected Checks failed. Recheck the protected w372 worktree before any takeover.
