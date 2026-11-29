@@ -12,9 +12,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | ---: |
 | active | 3 |
 | review | 8 |
-| wait | 47 |
+| wait | 48 |
 | blocked | 1 |
-| ready | 27 |
+| ready | 26 |
 | queued | 25 |
 | waiting | 180 |
 | backlog | 7 |
@@ -91,6 +91,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-destroy-data-loss-vocabulary](../tasks/t-20261126-hunt46-destroy-data-loss-vocabulary.md) | 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) | wait | not set | Luna (handoff; no active worker) | — | [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888) |
 | [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | wait | not set | Luna (handoff; no active worker) | — | [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | wait | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
+| [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | wait | high | Luna | — | — |
 | [t-20261129-trusted-catalog-lift-open-prs](../tasks/t-20261129-trusted-catalog-lift-open-prs.md) | 0428-353 CI: lift trusted catalog for four open PRs | wait | high | Luna | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892) |
 
 ## Blocked
@@ -129,7 +130,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261128-hunt48-unify-runtime-error-envelope](../tasks/t-20261128-hunt48-unify-runtime-error-envelope.md) | 0428 hunt H-V48: unify runtime HTTP error envelope (runtimeresourceapi writeProblem vs apierror.Error) | ready | not set | — | — | — |
 | [t-20261128-hunt48-workstation-bootstrap-contract](../tasks/t-20261128-hunt48-workstation-bootstrap-contract.md) | 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract | ready | not set | — | — | — |
 | [t-20261128-hunt49-archived-gates-validator-blindspot](../tasks/t-20261128-hunt49-archived-gates-validator-blindspot.md) | 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) | ready | not set | — | — | — |
-| [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | ready | high | — | — | — |
 
 ## By release
 

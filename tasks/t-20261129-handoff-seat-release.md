@@ -7,9 +7,9 @@ areas: [coordination, tooling]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: Luna
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
 kanban_title: 0428-354 · safe handoff-based lane
 priority: "high"
@@ -18,22 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Coordinator-Implementierung laut lokaler COST_CONTROL bis zur Klaerung der Kostenaufteilung gestoppt; kein Dispatch."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
+- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/wait #view/wait #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** Luna · **Priority:** high  
+    **Waiting:** Coordinator-Implementierung laut lokaler COST\_CONTROL bis zur Klaerung der Kostenaufteilung gestoppt; kein Dispatch.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** Luna  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -81,3 +81,5 @@ Allow a completed worker lane to release its Codeman seat after a durable, indep
 
 - Current state: planned and ready for dispatch. Owner requests arrived in Flash handoffs 67/69; supporting code paths are `scripts/worker-cleanup.sh` acceptance preflight and its `release-lane.py` exact-session release. This card covers safe session rotation after handoff, not task/product acceptance.
 - Report branch, exact pushed SHA, hosted test run IDs/status, changed files, evidence path, and whether any owner-scope gate trigger is missing. Final acceptance and CI status for the worker's original product task remain separate.
+
+Owner-Auftrag zur sicheren Sitzrotation ist als Task 0428-354 beschrieben. Lokale COST_CONTROL stoppt Coordinator-Implementierung bis zur Klaerung der Kostenaufteilung; daher vorerst kein Worker-Dispatch. Evidence, bestehende PRs und Arbeitsstaende erhalten.
