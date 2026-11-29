@@ -18,7 +18,7 @@ Backlog, Planned und Closed werden hier als Zähler gezeigt. Die interaktive Kan
 
 ## v0.4.28
 
-**Backlog:** 0 · **Planned:** 49 · **Ready:** 26 · **Active:** 2 · **Wait:** 44 · **Review:** 7 · **Blocked:** 1 · **Closed:** 256
+**Backlog:** 0 · **Planned:** 49 · **Ready:** 26 · **Active:** 2 · **Wait:** 43 · **Review:** 7 · **Blocked:** 1 · **Closed:** 257
 
 ![[BaseHarbor.base#v0.4.28]]
 
