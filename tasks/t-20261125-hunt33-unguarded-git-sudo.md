@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: "Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before…"
 kanban_title: 0428-294 · hunt33-unguarded-git-sudo
 priority: ""
 depends_on: []
@@ -41,16 +41,22 @@ evidence: []
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before launch, while preserving existing security checks and successful behavior.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: `internal/development/pinned_git_archive.go` direct `git archive` execution and its focused tests in `internal/development/pinned_git_archive_test.go`; `cmd/baha/dev_hosts.go` unprivileged `sudo` execution and its focused tests in `cmd/baha/dev_hosts_test.go`.
+- Out of scope: `.github/**`, `internal/openbao/bootstrap_auth.go` (the cited lines are HCL policy text, not host `sudo` executions), and `psql`/`pg_isready` calls made inside provider containers in `runtime_credential_rotation.go` or `shared_backends_runtime.go`.
+- Keep the write set to these four files unless a same-PR existing package test inventory requires a narrowly documented update; do not change host authorization, consent, or archive extraction policy.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Missing `git` produces a stable, actionable prerequisite error before starting the archive command; the existing pinned-commit archive and extraction protections remain unchanged.
+- When the process is unprivileged and `sudo` is unavailable, workstation-host changes fail with a stable, actionable prerequisite error before any system-host write; root execution does not acquire an unnecessary `sudo` dependency.
+- Add focused regressions for both missing-tool paths and preserve the existing successful/error-path behavior.
+- Bind tests to normal Go package discovery: `internal/development` and `cmd/baha`; Hosted CI must run the affected Go-package gate and `PR Selected Checks` on the exact candidate. No `.github/**` change is in scope.
+
+**Test binding:** normal (auto-discovered). The worker records exact changed test names and maps each to its package and Hosted check in the handoff.
 
 ## Required checks
 
@@ -79,4 +85,4 @@ One or two sentences: the observable outcome.
 
 ## Task
 
-Cast from hunt H-V33 (akte evidence/r28-welle6-2026-11-26/bughunt-hv33-runner-census/akte.md): git/sudo exec sites WITHOUT LookPath guards (incl. cmd/baha/dev_hosts.go:206 sudo pattern; 22 other git sites DO guard - inconsistency; app_access.go:34 guards interactive path only). Add availability guards consistent with hosttrust.go:556 pattern + regression.
+Cast from H-V33-01 in `evidence/r28-welle6-2026-11-26/bughunt-hv33-runner-census/akte.md`. Fresh verification on develop `5d7386ffed4531afe264a4195271cd19f9c5cb73` confirms only the direct host-side `git archive` and workstation-host `sudo` sites listed in Scope. The census entries pointing at OpenBao policy lines and provider-container PostgreSQL tools are not host executable gaps and are excluded.

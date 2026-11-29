@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: "Make scripts/ci-workflow-policy.sh fail early with a clear prerequisite message when jq is unavailable, rather than exposing an…"
 kanban_title: 0428-300 · hunt33-jq-gh-guards
 priority: ""
 depends_on: []
@@ -41,16 +41,21 @@ evidence: []
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Make `scripts/ci-workflow-policy.sh` fail early with a clear prerequisite message when `jq` is unavailable, rather than exposing an opaque command-not-found failure.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: `scripts/ci-workflow-policy.sh` and its regression coverage in `scripts/test_pr_gate_plan.py`.
+- Out of scope: all `.github/**` inline `gh api`/`jq` call sites and unrelated scripts; those remain Owner-scope findings unless separately authorized.
+- Do not add a generic prerequisite framework or alter policy decisions, catalog validation, or gate selection.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- The policy helper checks for `jq` before the first use and exits nonzero with a concise message naming the missing prerequisite and a corrective action.
+- Add a regression that executes the helper with `jq` absent and verifies the failure is explicit; existing positive and negative policy-validation cases continue to pass.
+- Use the existing `pr-planner-tests` Hosted validation and `PR Selected Checks` for the exact candidate; no new CI workflow or `.github/**` change.
+
+**Test binding:** normal existing Python validation. Record the exact test name, `pr-planner-tests` trigger and exact-head Hosted run in the handoff.
 
 ## Required checks
 
@@ -79,4 +84,4 @@ One or two sentences: the observable outcome.
 
 ## Task
 
-Hunt H-V33 fund: `gh api` + `jq` inline usages without command -v guards (minor). Add guards in scripts/ paths if product-owned; CI-side = owner finding.
+Hunt H-V33-07 identifies inline CI uses of `gh api` and `jq` that rely on runner-image contents. The only bounded product-owned shell-helper slice selected here is the `jq` dependency in `scripts/ci-workflow-policy.sh`; workflow-inline uses remain outside this card. Source census: `evidence/r28-welle6-2026-11-26/bughunt-hv33-runner-census/akte.md`, verified against develop `5d7386ffed4531afe264a4195271cd19f9c5cb73`.
