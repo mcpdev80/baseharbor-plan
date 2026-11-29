@@ -7,9 +7,9 @@ areas: [demo]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w413-0428-358-consent (session 66c283f3-ad1c-4546-922b-c71ef766478c)
+kanban_status: active
+kanban_lane: active
 kanban_summary: The Demo lifecycle suites execute full-destroy and observability scenarios with explicit candidate consent accepted by the…
 kanban_title: 0428-358 · preserve explicit candidate
 priority: high
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/ready #area/demo #kind/task
+- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/active #view/active #area/demo #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w413-0428-358-consent (session 66c283f3-ad1c-4546-922b-c71ef766478c) · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w413-0428-358-consent (session 66c283f3-ad1c-4546-922b-c71ef766478c)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
