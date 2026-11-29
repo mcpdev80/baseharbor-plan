@@ -29,7 +29,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | not set | w418-0428-322-appexecexit | — | — |
 | [t-20261125-hunt45-secret-hygiene-error-path](../tasks/t-20261125-hunt45-secret-hygiene-error-path.md) | CLI: scrub external runtime stderr and zero dev credential buffers | active | not set | w419-0428-324-scrubstderr | — | — |
 | [t-20261125-hunt47-deleted-deployment-dangling-binding](../tasks/t-20261125-hunt47-deleted-deployment-dangling-binding.md) | 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) | active | low | w420-0428-350-danglinggc | — | — |
-| [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | active | low | w417-0428-351-vgateerr | — | — |
+| [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | active | low | w417-0428-351-vgateerr | — | [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901) |
 
 ## Ready for review
 

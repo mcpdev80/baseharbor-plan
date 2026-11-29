@@ -15,19 +15,21 @@ kanban_title: 0428-351 · version gate recovery text
 priority: low
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1901]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
 - [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w417-0428-351-vgateerr · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go)  
+    **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -37,7 +39,7 @@ evidence:
 **Required by:** [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md)  
 **Owner:** w417-0428-351-vgateerr  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -51,6 +53,8 @@ Every exact-equality state version gate says which way the mismatch goes (state 
   - The gate list (all emit bare `unsupported … version %d`): `internal/deployment/target.go:19` + `:331`/`:397` (config), `internal/capability/registry.go:16`/`:395`, `internal/hosttrust/hosttrust.go:20`/`:404`, `internal/externalprovider/store.go:16`/`:46`, `internal/runtime/control_plane_credentials.go:132-155`, `internal/application/backup_metadata.go:16`/`:48`, `internal/application/update_metadata.go:14`, `internal/application/recovery_metadata.go:16`, `internal/devgateway/gateway.go:23`/`:618`, `internal/exposure/caddy.go:25`/`:330`, `internal/serviceaccess/pki.go:525`. Model: the typed `SharedBackendStateVersionMismatch{Found, Expected}` (internal/application/shared_backends.go:19-37, shared_backends_state.go:31-33).
   - A numeric comparison carrying found vs supported through to the CLI error surface, with two messages: "written by an older BaseHarbor → see the upgrade notes" vs "written by a newer BaseHarbor → run the newer release (rollback is unsupported)".
   - Intake-confirmed hard case: with `version: 2` config.yaml, `baha status` in a repo prints `Error: inspect repository: repository inspection size limit exceeded: more than 67108864 bytes of relevant files` — the config wall degrades into a false repository verdict; status-family commands must surface the version error itself.
+  - Add the twelve source-to-runtime-gate rows required by trusted-base candidate coverage in `scripts/pr-gate-coverage.json`: `internal/application/backup_metadata.go`, `internal/application/recovery_metadata.go`, `internal/application/update_metadata.go`, `internal/capability/registry.go`, `internal/devgateway/gateway.go`, `internal/exposure/caddy.go`, `internal/externalprovider/store.go`, `internal/hosttrust/hosttrust.go`, `internal/runtime/control_plane_credentials.go`, `internal/serviceaccess/lifecycle.go`, `internal/serviceaccess/pki.go`, and `internal/shared/version_mismatch.go`. Use the trusted diagnostic surfaces and verify the matching tests/gates. Add rows only; do not remove or weaken existing coverage.
+  - Fix source formatting reported for `cmd/baha/target.go`; preserve the current integration merge commit unless develop advances.
 - Out of scope:
   - Actually implementing any v1→v2 migration (0428-341/342); self-update version-string coupling (0428-346).
 
@@ -59,13 +63,15 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 - A shared typed mismatch (or reused `SharedBackendStateVersionMismatch` pattern) powers all gates listed above; no gate prints a directionless message.
 - Read-only commands with a newer-than-binary config print the version problem and next-action, never the repository-inspection error (status/plan/list/doctor exercised).
 - Table-driven unit test names each gate and asserts found/supported + direction appear (packages `internal/deployment`, `internal/capability` + CLI translation case).
+- Every affected Go source has the exact additive coverage row and surfaces required by trusted-base candidate coverage; relevant positive selection and unrelated-path non-selection are demonstrated without changing workflow files or reducing existing checks.
+- On the final exact PR head, `PR · Trusted Plan`, `PR · Source format`, all applicable selected runtime/test gates, and `PR Selected Checks` succeed.
 
 ## Required checks
 
 - **Modified features:** existing gate tests (e.g. provider_registry_test.go:73 asserts the version-99 refusal) update to the new message contract.
 - **New tests:** `TestStateVersionGatesNameDirectionAndNextAction` (table across gates); auto-discovered unit lane.
-- **CI integration and mapping:** no `.github/**` change; touched packages select the Go unit lane.
-- **Mapping selection proof:** plan artifact.
+- **CI integration and mapping:** no `.github/**` change. Touched Go packages select the Go unit lane; the additive source rows in `scripts/pr-gate-coverage.json` map runtime surfaces identified by trusted-base validation.
+- **Mapping selection proof:** validate positive selection of the affected surfaces and non-selection for an unrelated path; preserve all existing applicable checks.
 - **Hard acceptance gate:** SHA -> test ID -> gate -> run URL.
 
 ## Dependencies and file ownership
@@ -76,6 +82,7 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 ## Handoff
 
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-7 tail + BF-47-8 first half + BF-47-9 clustered into this one error-surface card at intake: all line numbers RE-MEASURED at 99d9ddebc and hold (the akte's own line cites matched); the rollback-direction refusal with zero guidance (BF-47-9) is the same code shape as the forward-compat wall (BF-47-7), so they get one card. Intake witnesses: version-2 config → `unsupported BaseHarbor config version 2` bare (target.go:331) AND, in a real repo, the misleading repository-inspection error above; the grep for `written_by|baseharbor_version|created_by` writers returns no production stamp site (BF-47-8 core) — the writer-stamp half is tracked in 0428-346.
+- PR #1901 head `215a9807adc5ae7f8cfa0b6dbf5a71a5ca0cc5c0`; Hosted Run `46308153337` reports missing candidate coverage for the twelve paths listed in Scope and `gofmt` failure on `cmd/baha/target.go`. The integration merge commit already contains the PR head; correct formatting rather than adding a redundant merge. Keep unmerged until all required gates pass on the final head.
 - Current state, branch, PR and evidence links. Newest first.
 
 
