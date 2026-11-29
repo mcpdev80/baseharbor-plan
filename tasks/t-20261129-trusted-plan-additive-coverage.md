@@ -18,9 +18,9 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894]
 sources: []
 blocker: ""
-wait_reason: "Owner chose the trusted focused union. Await 0428-356 PR-executor coverage, Owner workflow/final-verifier integration, exact-head Hosted CI, and independent re-review."
+wait_reason: "PR #1894 merged at develop commit 5d7386ff. Follow-up exact-head run 46311565846 on PR #1901 fails PR · Validation · ci-executor-tests at ConservativeFallbackTests.test_deleted_source_with_base_cataloged_sibling_resolves_planner_green (scripts/test_pr_ci_fallback.py:230, ValueError not raised). Treat as a separate regression follow-up on the Owner-owned trusted-planner path. This red required gate blocks acceptance; retain the existing wait for 0428-356 integration, exact-head Hosted CI and independent re-review."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
@@ -29,8 +29,8 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
     <!-- generated:card -->
     **Owner:** mcpdev80 Owner · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
-    **Waiting:** Owner chose the trusted focused union. Await 0428-356 PR-executor coverage, Owner workflow/final-verifier integration, exact-head Hosted CI, and independent re-review.  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
+    **Waiting:** PR \#1894 merged at develop commit 5d7386ff. Follow-up exact-head run 46311565846 on PR \#1901 fails PR · Validation · ci-executor-tests at ConservativeFallbackTests.test\_deleted\_source\_with\_base\_cataloged\_sibling\_resolves\_planner\_green (scr…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -102,3 +102,5 @@ Owner implementation candidate at exact head 1662f4a3e70d236dba1994f054bae90d2c5
 Independent Codex review BLOCKED merge at exact head 1662f4a3e70d236dba1994f054bae90d2c571844. Finding: PR-controlled surfaces can omit required native gates; green aggregate checks do not prove complete source coverage. Owner-scope planner fix and negative regression test are required. Preserve current PR and CI evidence; no parallel CI-file edits, no acceptance, no merge.
 
 Owner later selected the trusted focused Area+Native union. Independent review found 19 focused Area gates without PR executor coverage and three active integration requirements without coverage; see `coordinator/evidence/reviews/review-1894-gate-selection.md` §HA-Adoption-Integration. Card 0428-356 tracks the disjoint executor work in this same draft. At latest verification for the new card, #1894 is Draft at `260c72283565c1725f5356170071922119f0dafa`; run 46285500435 is in progress on that SHA, and PR Selected Checks are currently skipped. No acceptance or merge.
+
+## Follow-up evidence — 2026-11-29\n\nPR #1894 is now merged at `5d7386ffed4531afe264a4195271cd19f9c5cb73`. PR #1901 run [46311565846](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846) reproduces a red failure in `PR · Validation · ci-executor-tests`: `ConservativeFallbackTests.test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` fails because `ValueError` was not raised at `scripts/test_pr_ci_fallback.py:230`. This is outside PR #1901’s version-gate change; keep #1901 unaccepted until the Owner-owned planner test/regression has its own disposition and the required gate is green. Existing wait for 0428-356, final exact-head Hosted validation, and independent review remains.
