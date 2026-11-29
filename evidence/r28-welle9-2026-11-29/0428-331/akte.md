@@ -16,7 +16,10 @@ Lane: w410-0428-331-envleak. Repo: mcpdev80/baseharbor. PR: https://github.com/m
    - application_lifecycle_lock_test.go:171,172,528,529 (re-exec child setup) switched to t.Setenv.
 7. Prechecks (non-test, per AGENTS 4.5): gofmt clean, go vet, go build on ./cmd/baha and ./internal/telemetry.
 8. Pushed branch, opened PR #1892, Hosted CI is the only test execution (AGENTS 4.6). Exact head 8d3e39dd87ee81d4f20ab18336d3a287dfdf9e2f.
-9. Classified failing gate as gate-seitig (see below); no catalog edit attempted.
+9. Gate-seitiger Befund (per Coordinator-Hinweis 2026-11-29 nicht nachgestellt): PR · Trusted Plan fail auf beiden heads.
+   - Wortliche Fehlerzeile (head 8d3e39dd8, job 141386024854): `ValueError: invalid trusted PR gate coverage catalog: uncataloged source change, no declared runtime gate owner: cmd/baha/shared_core_dedup_runtime_test.go (id source.cmd_baha_shared_core_dedup_runtime_test_go) ... cmd/baha/test_environment_audit_test.go ... internal/telemetry/otlp_test.go`
+   - file:line: trusted develop `scripts/pr-gate-plan.py:2056` (main) -> `plan()` raise bei `scripts/pr-gate-plan.py:1952` (`_coverage_module().unresolved_source_error`); Katalog `scripts/pr-gate-coverage.json` (schema baseharbor.pr-gate-coverage/v1) katalogisiert die drei Dateien nicht; application_lifecycle_lock_test.go ist bereits katalogisiert (`cmd.baha.application_lifecycle_lock_test`). Eine Katalog-Ergaenzung in diesem PR aendert nichts am Fail (Trusted Plan liest den develop-Katalog, ci.yml:1048) und faellt zusaetzlich unter die Catalog-Validation-Regel (plan-repo AGENTS: same-PR catalog updates). Owner/CI-owner-Aktion auf develop erforderlich.
+   - Head 3112c80dd run 46275307314 job 141385104715: identischer Fehler, erste Zeile bereits dort.
 10. Finalize: observe own runs to terminal, record run IDs, ls-remote and grep proofs.
 
 ## Candidate and delivery proof
@@ -38,3 +41,5 @@ Lane: w410-0428-331-envleak. Repo: mcpdev80/baseharbor. PR: https://github.com/m
 ## Hosted CI (exact head 8d3e39dd8)
 
 - Run: https://github.com/mcpdev80/baseharbor/actions/runs/46275544103
+- Head 3112c80dd run: https://github.com/mcpdev80/baseharbor/actions/runs/46275307314
+- Terminal outcome and per-check results with literal failure lines: appended below when all checks on the final head reach terminal state (Eigenes-Run-Pflicht).
