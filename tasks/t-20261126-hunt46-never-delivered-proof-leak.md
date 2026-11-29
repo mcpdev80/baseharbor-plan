@@ -7,35 +7,34 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
+owner: w406-0428-326-1868heal
+kanban_status: active
 blocker: ""
-kanban_lane: ready
+kanban_lane: active
 kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption…"
 kanban_title: 0428-326 · consume never-delivered proof
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1868", "mcpdev80/baseharbor-plan#189"]
+prs: [mcpdev80/baseharbor#1868, mcpdev80/baseharbor-plan#189]
 sources: []
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45884782982"]
 ---
 
-- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** w406-0428-326-1868heal  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45884782982)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w406-0428-326-1868heal  
 **Priority:** not set  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
 **Source:** 
@@ -79,3 +78,5 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 ## Claim-gap receipt (2026-11-27)
 
 - Plan PR #189 remains OPEN at head a20abbcf29fc486cb12a93afa413d5aec4d3808a. Its Akte records a local prework hop only, with no hosted product run, push, or merge; it reports two uncatalogued cmd/baha sources. This receipt carries that finding and leaves #189 open; it does not claim #1868 is qualified.
+
+V2 claim published after live API, open PR #1868 head 57320af6949eaf8fc450205da87a4f6ba7166324, and develop 6944e8761af6f07b801f55e39bb9a5409226c10b verification; waiting for Flash GO before product changes.
