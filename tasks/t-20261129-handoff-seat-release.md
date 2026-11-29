@@ -46,7 +46,7 @@ Allow a completed worker lane to release its Codeman seat after a durable, indep
 ## Scope
 
 - In scope: `scripts/worker-cleanup.sh`, `scripts/release-lane.py`, focused coordinator tooling regression tests, and the existing durable coordinator test gate needed to run them.
-- Add an explicit handoff-based release path separate from the existing acceptance-based cleanup path. The existing acceptance path keeps its current behavior.
+- Add an explicit handoff-based release path separate from the existing acceptance-based cleanup path. The existing acceptance path keeps its current behavior. Support rotating a completed held seat to a new task-specific lane name by releasing the exact old Codeman/OpenCode identity and then starting the new lane with its required card-derived name; never disguise a stale session name as a new lane identity.
 - Before releasing the session/reservation, require an explicit END handoff with lane, branch, exact commit SHA, PR or stated no-PR reason, evidence path, and any active CI Run IDs plus the named monitor taking over. Verify the exact branch SHA exists remotely and the evidence is published on `baseharbor-plan` origin/main.
 - Require a clean preserved worktree and no live local process that needs the lane resources. Remote CI may remain in progress only after run ownership is explicitly transferred to Flash with identifiers/status recorded.
 - Preserve the worktree, branch, mission, evidence, and a durable release receipt for later review/correction. The handoff path may release only the exact verified Codeman/OpenCode session and its pool reservation; it must never imply task acceptance.
@@ -59,7 +59,7 @@ Allow a completed worker lane to release its Codeman seat after a durable, indep
 - The new handoff path rejects missing/invalid END fields, unpublished evidence, a branch/SHA mismatch, dirty worktree, ambiguous session identity, missing explicit monitor transfer for active remote runs, and any required live process; all rejected cases leave session, reservation, worktree, mission, branch, and evidence intact.
 - On a valid handoff, the exact Codeman and OpenCode session identities are verified and released, the lane reservation is freed, and a durable receipt records the source SHA, branch, evidence, monitor transfer, and release result.
 - Successful handoff release preserves worktree, branch, mission, and evidence; it does not write acceptance or alter card/PR state.
-- Repeated handoff-release attempts are idempotent and cannot release a sibling lane or remove a new session that reused a directory/name.
+- Repeated handoff-release attempts are idempotent and cannot release a sibling lane or remove a new session that reused a directory/name. Rotation tests prove the old session ID is released exactly once and the fresh session receives the next card-derived lane name without losing the old task evidence, worktree, branch, mission, or release receipt.
 - Focused regression tests cover both acceptance-gated and handoff-gated paths, including failure injection at each destructive step and safe retry after PARTIAL.
 - The tests run in an existing hosted coordinator gate. Evidence names the exact test IDs, SHA, gate, trigger, run URL/ID, and terminal result. No local test execution.
 
@@ -79,5 +79,5 @@ Allow a completed worker lane to release its Codeman seat after a durable, indep
 
 ## Handoff
 
-- Current state: planned and ready for dispatch. Owner request arrived in Flash handoff 67; supporting code paths are `scripts/worker-cleanup.sh` acceptance preflight and its `release-lane.py` exact-session release.
+- Current state: planned and ready for dispatch. Owner requests arrived in Flash handoffs 67/69; supporting code paths are `scripts/worker-cleanup.sh` acceptance preflight and its `release-lane.py` exact-session release. This card covers safe session rotation after handoff, not task/product acceptance.
 - Report branch, exact pushed SHA, hosted test run IDs/status, changed files, evidence path, and whether any owner-scope gate trigger is missing. Final acceptance and CI status for the worker's original product task remain separate.
