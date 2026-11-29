@@ -8,35 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w423-0428-322-developsync
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1900]
+prs: [mcpdev80/baseharbor#1900, mcpdev80/baseharbor#1906]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w423-0428-322-developsync  
-    **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994)  
+    **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w423-0428-322-developsync  
 **Priority:** not set  
-**PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900)  
+**PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -91,3 +91,7 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 ## Terminal run and develop-sync disposition — 2026-11-29\n\nVerified directly: Hosted run [46310802994](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994) completed SUCCESS on exact PR head `04808134dec277ed5130854444dace295d7e34da`. PR #1900 remains OPEN, base `develop`, and GitHub reports `mergeStateStatus=BEHIND`. Current develop is `5d7386ffed4531afe264a4195271cd19f9c5cb73`; compare `develop...04808134dec277ed5130854444dace295d7e34da` reports `diverged`, 11 commits ahead and 1 behind, with merge base `6944e8761af6f07b801f55e39bb9a5409226c10b`. The earlier Flash note reversed ahead/behind counts. Do not accept or merge this head. Next action: after a worker seat is available, assign the same card to a fresh lane for normal `git merge origin/develop`, resolve only in-scope conflicts, push normally, and qualify the resulting exact head with applicable Hosted checks and independent review. No new card is needed; this is synchronization of the existing 0428-322 candidate.
 
 Same-card develop-sync round: PR #1900 is OPEN/BEHIND at 04808134de (11 ahead, 1 behind); w423 is reserved on the exact candidate for git merge origin/develop + normal push and new exact-head Hosted checks. Product changes remain blocked until Flash verifies this published owner claim and sends GO.
+
+## Fresh develop candidate — 2026-11-30
+
+Flash verified PR #1906 OPEN against develop at exact head c34ecc1ddc38569b513d3a95952b225930c3bb87 and Hosted run 46321310200 in progress on the same SHA. The worker handoff and session-only release are secured; Flash owns run observation. This is a review candidate only. Do not accept until the run is terminal, required evidence is reviewed, and independent review is complete. Historical PR #1900 and its worktrees remain preserved.
