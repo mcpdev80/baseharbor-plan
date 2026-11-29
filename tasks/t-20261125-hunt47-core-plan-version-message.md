@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w407-0428-348-versionmsg
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -18,21 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1891]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "END-Evidence enthält eine falsche develop-katalogisiert-Behauptung; w407 ist idle. Korrigierte Evidence und frischer CLAIM_READY vor Wiederaufnahme erforderlich."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/wait #view/wait #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** w407-0428-348-versionmsg · **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
+    **Waiting:** END-Evidence enthält eine falsche develop-katalogisiert-Behauptung; w407 ist idle. Korrigierte Evidence und frischer CLAIM\_READY vor Wiederaufnahme erforderlich.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w407-0428-348-versionmsg  
@@ -104,3 +105,5 @@ Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance o
 - Planstatus ist `review`, nicht accepted. Für eine Korrekturrunde: frisches CLAIM_READY einholen, dann Status `active` publizieren; den Coverage-Katalog auf den aktuellen trusted Base-Stand zurückführen und ausschließlich die drei erlaubten IDs ergänzen. Keine anderen Änderungen oder Scratch-Verzeichnisse anfassen; normal pushen, kein Force-Push/Cherry-Pick. Danach exakte Diff- und Head-CI-Evidence neu prüfen.
 
 CLAIM_READY r4 und Live-API-busy verifiziert; Korrekturrunde r3 kann nach bestätigter Claim-Übergabe starten. Vollständigen develop-Katalog erhalten, nur drei eigene IDs ergänzen; bestehende Scratch-Verzeichnisse unberührt lassen.
+
+Flash-verifiziert: PR #1891 Head 9d33324491313d617b419819b02529477a93fe1a; der Katalog hat +3 eigene Components gegenüber merge-base 6944e8761 ohne ID-Verlust. Run 46289553446 ist completed/failure (Trusted Plan und PR Selected Checks gate-seitig OQ-6). Der END-Bericht behauptete fälschlich, develop enthalte die neuen Zeilen; Berichtigung steht aus. Kein Accept.
