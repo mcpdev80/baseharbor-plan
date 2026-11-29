@@ -10,7 +10,7 @@ parent: ""
 owner: w411-0428-356-unionexec
 kanban_status: active
 kanban_lane: active
-kanban_summary: "Make the selected trusted union real PR evidence: every focused Area gate and Native check selected for an unknown new source…"
+kanban_summary: "Make the selected trusted union real PR evidence: every PR-focused Area gate and Native check selected for an unknown new source…"
 kanban_title: 0428-356 · execute focused PR gates
 priority: high
 depends_on: []
@@ -42,12 +42,14 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 
 ## Goal
 
-Make the selected trusted union real PR evidence: every focused Area gate and Native check selected for an unknown new source has a supported executor, produces an inspectable result, and blocks final acceptance when absent. Keep release-only gates outside the union.
+Make the selected trusted union real PR evidence: every PR-focused Area gate and Native check selected for an unknown new source has a supported executor, produces an inspectable result, and blocks final acceptance when absent. Keep release-only gates outside the union.
 
 ## Scope
 
 - In scope, in the existing Draft PR #1894 only: extend `scripts/pr-selected-runtime-matrix.py` and `scripts/pr-stage-boundary.py` so all 19 currently unsupported focused Area gates identified in the independent review map to explicit trusted executor descriptors; implement `scripts/pr-focused-union-gate.sh` to actually run the PR-safe focused check named by each descriptor and return its real result; add focused regression tests in a new dedicated test file; add only exact source rows needed for active `integration/{docker,podman}/remote-target` and `integration/static/live-console` requirements in `scripts/pr-gate-coverage.json`, after recording source-path evidence.
-- The 19 Area gates are Adoption (4), HA (8), Integration (4), and `atomic/static/{config-matrix,init,agent}` (3). Ensure all 60 trusted `selection_scope: focused` Area IDs are supported or explicitly rejected as incomplete; none may silently become `unsupported`, `deferred`, advisory, or skipped.
+- The trusted PR union has 58 Area IDs plus 15 Native IDs. The coverage file has 60 Area rows labeled `selection_scope: focused`, but `atomic/static/mcp` and `atomic/static/shell-ux` are expressly release-only in `pr-stage-boundary.py` and must be excluded; `atomic/static/ci-fast-check` is already `selection_scope: release-only` and is also excluded. Never claim any of these three release-only gates passed in a PR.
+- The 19 currently unsupported PR-focused Area gates are Adoption (4), HA (8), Integration (4), and `atomic/static/{config-matrix,init,agent}` (3). Ensure every one of the 58 PR-union IDs has a blocking PR executor; none may silently become `unsupported`, deferred, advisory, or skipped.
+- `integration/static/public-contracts` remains inside the 58 PR-union IDs: remove its current stage-boundary deferral and route it through the existing `pr_public_contracts` executor. Owner must derive `public_contracts_required` from the trusted plan and include the job as blocking; hardcoded false/skipped is not acceptable.
 - Candidate-referenced gate IDs are also claims, never executor authority: accept them only through the trusted `component.path -> surface -> gate.covers -> gate.id -> executor registry -> concrete PR job/input -> required final check` chain. Missing/unknown IDs, missing executors, invalid inputs, or advisory executors fail before a green plan is emitted.
 - The runner accepts only a validated trusted executor descriptor and a bounded gate ID/runtime/parameter tuple; it must not evaluate candidate-provided shell text or execute release, tag, deployment, or other productive actions. Each emitted result identifies the exact gate ID and exits with the real focused check status; no placeholder or skipped result counts as execution.
 - `scripts/pr-gate-coverage.json` is shared with cards 0428-326 and 0428-348: add only distinct, exact source IDs for this card, preserve all other rows, and document the row-level integration plan. Do not edit their assigned source rows.
@@ -56,16 +58,17 @@ Make the selected trusted union real PR evidence: every focused Area gate and Na
 
 ## Acceptance
 
-- `pr-stage-boundary.py` accepts an Area ID for PR execution only when a concrete executor ID is present; all 19 identified IDs have explicit supported paths and unknown IDs fail closed.
+- `pr-stage-boundary.py` accepts an Area ID for PR execution only when a concrete executor ID is present; all 19 newly unsupported IDs have explicit supported paths and unknown IDs fail closed.
 - `scripts/pr-focused-union-gate.sh` executes each supported trusted descriptor using a concrete existing PR-safe focused check. For every emitted ID, demonstrate the expected command path and real terminal outcome; an unmapped gate or unsafe/unavailable prerequisite returns failure before any green result. No no-op, `true`, fake success, or suite deferral is accepted.
-- The runtime mapper and stage-boundary outputs account for all 60 trusted focused Area IDs; all three release-only Area gates remain excluded from the unknown-source union.
+- The runtime mapper and stage-boundary outputs account for exactly the 58 trusted PR-union Area IDs; `integration/static/public-contracts` uses its existing blocking PR executor. `atomic/static/mcp`, `atomic/static/shell-ux`, and `atomic/static/ci-fast-check` stay outside the PR union and are never claimed as PR-passed.
 - Regression tests cover the 19 previously unsupported IDs, exact Area-ID preservation, rejection of an unknown ID, proof that a focused gate without an executor cannot be treated as passed or deferred, and runner dispatch/result behavior for every trusted descriptor.
 - Exact changed source paths for `remote-target` x2 and `live-console` are established from repository call sites; their distinct coverage rows select their real gate IDs and preserve existing catalog contents. If a source-to-gate binding cannot be established, leave the card unaccepted and report the precise gap.
 - The same Draft #1894 supplies blocking workflow jobs for every emitted executor ID. Owner changes to `.github/workflows/ci.yml` and final-verifier files are integrated; skipped, missing, or merely Boolean-required jobs do not satisfy acceptance.
-- The complete unknown-source result contains exactly all trusted focused Area IDs plus all 15 trusted focused Native IDs; Native planner/final-check implementation remains Owner scope, but its actual outputs and missing-member rejection are proven in the integrated candidate.
+- The complete unknown-source result contains exactly the 58 PR-focused Area IDs plus all 15 trusted focused Native IDs; Native planner/final-check implementation remains Owner scope, but its actual outputs and missing-member rejection are proven in the integrated candidate.
 - Stage output carries exact selected gate IDs and trusted expected-executor descriptors; the final verifier (Owner scope) compares expected IDs, matrix items, actual workflow jobs, and required successful results exactly. Missing, skipped, duplicate, or nonblocking jobs fail.
 - Six named regressions from the independent review are present in #1894 and Hosted CI executes them: `test_stage_boundary_accepts_focused_area_union_only_with_executors`, `test_unknown_source_native_union_is_all_15_trusted_checks`, `test_candidate_coverage_cannot_reduce_unknown_native_or_area_union`, `test_pr_selected_checks_reject_missing_union_matrix_member`, `test_active_integration_requirements_have_coverage_and_pr_executor`, and `test_candidate_gate_requires_trusted_executor_and_blocks_final_check`. The last test proves an unknown/unmapped candidate gate fails, a known ID maps to a concrete blocking job, a missing/skipped job blocks final acceptance, and a valid extra gate remains required.
-- Runner regressions prove each executor descriptor calls its concrete PR-safe check and reports the gate-specific result; unknown descriptors, unsafe parameters, unavailable required inputs, nonzero commands, and skipped jobs never yield success.
+- Add `test_public_contracts_keeps_existing_blocking_pr_executor`: `integration/static/public-contracts` is selected from trusted input, mapped to the existing `pr_public_contracts` job, and missing/skipped job output blocks final acceptance.
+- Runner regressions prove each executor descriptor calls its concrete PR-safe check and reports the gate-specific result; unknown descriptors, unsafe parameters, unavailable required inputs, nonzero commands, and skipped jobs never yield success. The stage-boundary regression confirms `public-contracts` is selected, while all three release-only gates are excluded.
 - Record exact candidate SHA, test ID, selected gate/executor ID, trigger, and terminal Hosted CI run URL/outcome. No acceptance while any required test or focused gate is missing, skipped, red, or not mapped to a real PR executor.
 
 ## Required checks
