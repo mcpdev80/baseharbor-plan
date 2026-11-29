@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: Luna
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Add trusted-base catalog rows on develop for the nine source paths currently blocking the Trusted Plan gate on open PRs #1868,…"
 kanban_title: 0428-353 · lift trusted catalog for four
 priority: "high"
@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1868", "mcpdev80/baseharbor#1890", "mcpdev80/baseharbor#1891", "mcpdev80/baseharbor#1892"]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Owner prueft CI-Konzept und fehlgeschlagenen Run; kein Dispatch bis zur Entscheidung."
 resolution: ""
 evidence:
   - "https://github.com/mcpdev80/baseharbor/pull/1868"
@@ -27,19 +27,19 @@ evidence:
   - "https://github.com/mcpdev80/baseharbor/pull/1892"
 ---
 
-- [ ] t-20261129-trusted-catalog-lift-open-prs · 0428-353 CI: lift trusted catalog for four open PRs #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261129-trusted-catalog-lift-open-prs · 0428-353 CI: lift trusted catalog for four open PRs #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** Luna · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** Owner prueft CI-Konzept und fehlgeschlagenen Run; kein Dispatch bis zur Entscheidung.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1868), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1890), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1891), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1892)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** Luna  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
 **Source:** 
@@ -85,3 +85,5 @@ Add trusted-base catalog rows on `develop` for the nine source paths currently b
 
 - Current state: planned and ready for dispatch. Related open PRs: #1868, #1890, #1891, #1892; catalog pattern PR #1885.
 - Record branch, candidate SHA, PR, hosted run IDs, exact validation evidence, and any additional missing IDs here.
+
+Owner-Hold: Der urspruengliche CI-Ansatz und der fehlgeschlagene Run werden geprueft. 0428-353 nicht dispatchen und nicht als festgelegte Loesung behandeln. Nach Owner-Entscheidung Scope aktualisieren; laufende PRs, Claims und Evidence erhalten. Produkt-PRs bleiben ohne Katalog-Edits.
