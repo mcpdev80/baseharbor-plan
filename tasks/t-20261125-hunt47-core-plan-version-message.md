@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w193-0428-224-hunt-v47-intake
-kanban_status: planned
-kanban_lane: ready
+owner: w407-0428-348-versionmsg
+kanban_status: active
+kanban_lane: active
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -24,18 +24,17 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w193-0428-224-hunt-v47-intake · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w407-0428-348-versionmsg · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w193-0428-224-hunt-v47-intake  
+**Owner:** w407-0428-348-versionmsg  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -77,3 +76,5 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-6 LIVE with two intake corrections: (1) the message conflation is confirmed by direct `Build` probe (installed `17.9-aarch64`, target `18.1` → Unsupported "Core provider downgrade or unverifiable version" — an actually-newer target reported as a downgrade); (2) the akte's cross-parser example is wrong — `26.8.0-rc1` vs `26.8.0` never reaches comparison (parse error), while `providerupgrade.ParseVersion` accepts it as 26.8.0; the real defect is two contradictory parsers in one repository.
 - Current state, branch, PR and evidence links. Newest first.
+
+V2 claim verified against live worker session a08bdff0-189c-4671-87c7-917ad489bbb6 and fresh isolated lane; Flash holds for published-claim verification and GO.
