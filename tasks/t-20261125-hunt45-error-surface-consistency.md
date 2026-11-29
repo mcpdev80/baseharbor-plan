@@ -85,3 +85,9 @@ Consistent, actionable machine error surface: every machine ErrorCode has one ca
 ## Candidate handoff — 2026-11-30
 
 PR #1905 is OPEN against develop at exact head 76ec44f87b2d309957c9ca59eacdc43344b93650. Hosted run 46323060446 is in_progress on the exact head; Flash owns observation through terminal status and will return the exact gate results and run evidence. The worker session is released with its worktree and PR preserved. This is a review candidate only; acceptance awaits terminal required checks and independent review.
+
+## Luna disposition — 2026-11-30
+
+Hosted run [46323060446](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446) terminated `failure` on exact PR head `76ec44f87b2d309957c9ca59eacdc43344b93650`; PR #1905 remains OPEN and merge-blocked. `PR Selected Checks`, `PR · Candidate-added checks`, and `PR · Validation · ci-executor-tests` failed. The Plan output reports unresolved coverage for `cmd/baha/mcp.go`, `cmd/baha/mcp_tools.go`, `internal/repositoryinspect/compose_detection.go`, and legacy runtime impact without declared gate coverage for docs/errors plus the coverage catalog.
+
+The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership is reserved to w417 until #1901 lands, and contains `scripts/w421-add-coverage-rows.py`, a lane helper that does not belong in the product branch. No acceptance or merge. Correct the same PR on a verified isolated lane: remove the helper artifact from the product candidate; revert only unauthorized catalog edits; coordinate any required mapping with w417 without changing reserved rows; then run and observe the required Hosted CI on the changed exact head. Keep this card in review until a corrective live CLAIM_READY is verified; then Luna will publish active before GO.
