@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w412-0428-357-candidategates
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Candidate-only gates introduced by a PR run as real blocking checks on that same PR, in addition to every obligation from the…"
 kanban_title: 0428-357 · require candidate-only PR
 priority: "high"
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w412-0428-357-candidategates · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w412-0428-357-candidategates  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
 **Source:** 
