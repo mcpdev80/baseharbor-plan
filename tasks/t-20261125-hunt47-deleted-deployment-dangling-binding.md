@@ -74,3 +74,10 @@ Removing a deployment removes its provider bindings and unreferenced managed ins
 
 - Cast from hunt H-V47 intake (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc) as a NEW row BF-47-11 discovered during the BF-47-1 fixture probe at intake: `Register()` on a registry whose bindings already reference the instance does not dedupe, and `releaseDeployment` prunes instances only for the released application — the dangling-binding case above was reproduced live while probing the v1 revive path (the post-reconcile registry retained a binding whose instance was pruned in the interrupted-release variant). Severity low: garbage grows only after interrupted destroys, no data loss.
 - Current state, branch, PR and evidence links. Newest first.
+
+
+## PO Integration Dependency — 2026-11-29
+
+PR #1903 overlaps PR #1901 in `internal/capability/registry.go`, `internal/application/provider_registry_test.go`, and `scripts/pr-gate-coverage.json`. w417 owns all classifier and coverage changes through #1901. Until #1901 lands, w420 may edit only the disjoint `internal/application/provider_registry.go`; the shared files stay untouched. After #1901 lands, integrate with `git merge origin/develop` and a normal push, then add any still-required exact #1903 coverage rows in the same PR and run all selected Hosted checks on its final head. Record `t-20261125-hunt47-version-gate-error-surface` as a formal card dependency before moving #1903 to review/acceptance; this sequencing does not block the disjoint application implementation.
+
+Run 46314426508 on #1903 also found two separate blocking failures: `PR · Affected Go packages` failed `TestEndToEndInstalledZshAndFishWrappers` because zsh is absent from that CI cell (job 141508021427), and `PR · Validation · ci-executor-tests` failed `test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` (job 141508021487; `scripts/test_pr_ci_fallback.py:230`). The runner-cell failure is an Owner-scope `.github/**` finding; no worker may repair it. Neither failure can be skipped or treated as acceptance evidence.
