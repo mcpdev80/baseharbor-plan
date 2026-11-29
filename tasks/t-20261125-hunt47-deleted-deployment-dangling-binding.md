@@ -7,9 +7,9 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w193-0428-224-hunt-v47-intake
-kanban_status: planned
-kanban_lane: ready
+owner: w420-0428-350-danglinggc
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Removing a deployment removes its provider bindings and unreferenced managed instances, so provider-registry.json cannot…"
 kanban_title: 0428-350 · clean bindings of deleted apps
 priority: low
@@ -24,18 +24,17 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go
 ---
 
-- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w193-0428-224-hunt-v47-intake · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w420-0428-350-danglinggc · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w193-0428-224-hunt-v47-intake  
+**Owner:** w420-0428-350-danglinggc  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
