@@ -8,33 +8,36 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w425-0428-308-zshscope
-kanban_status: active
-kanban_lane: active
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
 kanban_title: 0428-308 · reject cross-permission
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1904]
 sources: []
-blocker: ""
+blocker: "Required Hosted CI is red because the affected Go-package cell lacks zsh/fish; its .github/** provisioning fix is Owner-scope."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423"]
 ---
 
-- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
     **Owner:** w425-0428-308-zshscope  
+    **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
+    **Blocker:** Required Hosted CI is red because the affected Go-package cell lacks zsh/fish; its .github/\*\* provisioning fix is Owner-scope.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w425-0428-308-zshscope  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -78,3 +81,7 @@ Cast from hunt H-V37: H-V37-A (LOW) - duplicate service entries across permissio
 ## Claim transfer — 2026-11-30
 
 Flash verified CLAIM_READY for w425-0428-308-zshscope (session 61a2363c), live and working; mission matches 0428-308 and base is current origin/develop `5d7386ffed`. GO follows this published claim. Scope is the focused zsh-wrapper diagnosis for the existing hosted-check blocker; no `.github/**` changes.
+
+## Handoff — 2026-11-30
+
+PR #1904 is OPEN at exact head f953f2b733104e40714ce868db0c01ea8517f299. Hosted run 46317245423 completed FAILURE on that head; the affected Go package regression ran, but the affected-package and PR Selected Checks gates failed. Flash diagnosis (w425, no product changes): the test requires zsh/fish; ci.yml provisions them only in the cli-3 unit cell, while the affected-package shard uses a separate Ubuntu cell without those shells (ci.yml:1370-1371; scripts/pr-go-unit-shard.py:18,49-55,87; cmd/baha/context_terminal_test.go:460,467). This is an Owner-scope CI provisioning defect. Recommendation to Owner: provision the required shells in the specific affected-package cell, without broadening the matrix. No acceptance until the exact-head required Hosted checks pass.

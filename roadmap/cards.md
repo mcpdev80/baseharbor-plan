@@ -16,10 +16,10 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 214/363 · **Blocked:** 3 · **Waiting:** 23  
+    **Accepted tasks:** 214/363 · **Blocked:** 4 · **Waiting:** 23  
     **Blocker:** [t-20261124-r28-perses-witness-producer-cli](../tasks/t-20261124-r28-perses-witness-producer-cli.md) — Owner-CI-mapping dependency: scripts/pr-gate-coverage.json:147 requires an Owner-owned source coverage row for internal/metrics/perses\_dashboards\_hosts.go befo…  
-    **Blocker:** [t-20261125-hunt38-go-base-pin-build-stage](../tasks/t-20261125-hunt38-go-base-pin-build-stage.md) — PR \#1898 remains unsafe: the current head 3355ea80e is unrelated to reviewed head c2886fe2a, contains out-of-scope .github/\*\* changes and manual CI-trigger com…  
-    Plus 1 further blockers in the task list.  
+    **Blocker:** [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md) — Required Hosted CI is red because the affected Go-package cell lacks zsh/fish; its .github/\*\* provisioning fix is Owner-scope.  
+    Plus 2 further blockers in the task list.  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next
