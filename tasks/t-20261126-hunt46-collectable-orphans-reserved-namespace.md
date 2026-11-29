@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w409-0428-327-reservedskip
-kanban_status: wait
-kanban_lane: wait
+kanban_status: active
+kanban_lane: active
 kanban_summary: "CollectableOrphans (internal/deployment/deploymentlist.go:185) enumerates each direct child directory of deployments/ as a…"
 kanban_title: 0428-327 · collectable orphan skip dir
 priority: ""
@@ -18,21 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor-plan#147"]
 sources: []
 blocker: ""
-wait_reason: "w409 paused for claim/GO protocol reconciliation; preserve its worktree and edits pending fresh GO."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md"]
 ---
 
-- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** w409-0428-327-reservedskip  
     **PR:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147)  
-    **Waiting:** w409 paused for claim/GO protocol reconciliation; preserve its worktree and edits pending fresh GO.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w409-0428-327-reservedskip  
@@ -81,3 +80,5 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 V2 claim verified against live worker session 43bb6838-2821-4e5e-a342-ff823cc5df78 and fresh isolated lane; Flash holds for published-claim verification and GO.
 
 V2 process deviation: Flash sent GO without a recorded CLAIM_READY for w409. Read-only review found only in-scope changes to deployment_list.go and collectable_orphans_test.go, no commit or push, and both file mtimes after GO; preserve them. Resume this same lane only after Flash rechecks the claim and sends a fresh explicit GO. Hosted CI and independent review gates remain required.
+
+Recovery disposition: the original GO lacked a durable CLAIM_READY; that process deviation remains recorded above. The lane has now supplied a one-line recovery CLAIM_READY and Flash verified its live identity and preserved worktree. Luna re-authorizes this same lane to continue only in the two existing in-scope edits. Flash must verify this active owner on origin/main and deliver a fresh GO before further edits. Hosted CI and independent review gates remain required.
