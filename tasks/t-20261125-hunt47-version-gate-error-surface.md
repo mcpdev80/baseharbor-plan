@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence:
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
@@ -29,7 +29,7 @@ evidence:
     <!-- generated:card -->
     **Owner:** w417-0428-351-vgateerr · **Priority:** low  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -89,3 +89,9 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 ## Recovery provenance
 
 Restored from original carrier `a47da84b82f2fd10294c934944566d4d935c61a1`; original blob `1eb4938b2204b83ebdd760e9123d1aec618dbffa`. Its source card number `0428-345` collided with the live main allocation for `t-20261128-hunt48-refresh-public-api-ownership-map`. Reallocated to verified-free `0428-351` due to the double allocation in the force-regression window. Stable task ID remains `t-20261125-hunt47-version-gate-error-surface`; dependent task IDs and links are unchanged.
+
+## PO impact-routing disposition — 2026-11-29\n\nDecision: approve a narrowly scoped, same-PR extension for the precise source-impact classification required by the current Owner CI rule. PR #1894 has merged at develop commit `5d7386ff`; its planner files no longer have a parallel open-PR conflict. Keep PR #1901 open and unaccepted until all required gates pass.\n\n- Extend `scripts/pr-gate-plan.py` only for the exact unresolved paths reported by run [46311565846](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846): `internal/application/backup_metadata.go`, `internal/application/provider_registry_test.go`, `internal/application/recovery_metadata.go`, `internal/application/update_metadata.go`, `internal/capability/registry.go`, and `scripts/pr-gate-coverage.json`.
+- Add focused regressions in `scripts/test_pr_gate_plan.py` for each path’s selected checks and at least one unrelated path’s non-selection. Reuse and preserve all existing trusted checks and the additive surface rows already in this PR.
+- Do not add directory-wide `internal/application/*` or `internal/capability/*` fallbacks, generic catch-all routes, `.github/**` changes, or new runtime gates without a path-specific evidence basis. The catalog-file change should select its relevant trusted CI/planner validation, not native runtime checks merely because the catalog changed.
+- Run 46311565846 also fails `PR · Validation · ci-executor-tests` at `test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` (`scripts/test_pr_ci_fallback.py:230`, `ValueError not raised`). That test is present on develop after PR #1894; it is a separate Owner-scope follow-up recorded on 0428-355. Do not absorb that unrelated fix into PR #1901. This red required check continues to block acceptance until resolved.
+- For each exact path, document the impact rationale and exact existing gate/test IDs in the handoff. Hosted CI must rerun the affected checks on the final SHA, and the independent review must review that SHA.
