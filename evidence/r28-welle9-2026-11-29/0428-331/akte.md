@@ -26,6 +26,8 @@ Lane: w410-0428-331-envleak. Repo: mcpdev80/baseharbor. PR: https://github.com/m
 
 ## Candidate and delivery proof
 
+- Branch head: `git ls-remote github refs/heads/lane-0428-331-envleak` = 3943abdc602279b2dbbd38ae517b0b943ac034e2 (equals `gh pr view 1892 headRefOid`).
+
 - Branch head: `git ls-remote github refs/heads/lane-0428-331-envleak` = 5fef06ae7d1fc73f574c6aac1873f5b53516dcda (equals `gh pr view 1892 headRefOid`).
 - PR: https://github.com/mcpdev80/baseharbor/pull/1892, base develop, state OPEN, mergeable MERGEABLE.
 - merge-base proof: `git merge-base lane-0428-331-envleak github/develop` = 6944e8761af6f07b801f55e39bb9a5409226c10b (develop tip at dispatch).
@@ -42,6 +44,13 @@ Lane: w410-0428-331-envleak. Repo: mcpdev80/baseharbor. PR: https://github.com/m
 - Route: normal Go package discovery (`go list ./...` / `go test -list`), no per-test registration list (plan-repo doctrine).
 - Gate/trigger: existing cmd/baha CI group — scripts/pr-check-runner.py execute_validation 'cli-package-tests' runs `go test ./cmd/baha` package-wide (scripts/pr-check-runner.py:192-208) and go-unit-tests runs `go test ./...` (.github/workflows/ci.yml:394); selected for cmd/baha paths via .github/workflows/ci.yml:1421. No .github/** change was needed.
 - Execution: see runs below.
+
+## Head 3943abdc6 tightening (Eigenes-Run-Pflicht fortgesetzt)
+
+Nach Luna-Disposition (zwei staendige rote Gates auf 5fef06ae7: Trusted Plan + PR Selected Checks, beides Katalogklasse, kein Katalog-Edit im PR) wurde nur die Audit-Diskriminierung gehaertet und der TestMain-Restore auf explizite Deferred-Paare umgestellt; kein Produktcode, keine .github-Aenderung. Prechecks gofmt/vet/build clean; Audit-Fixturen und affected tests lokal gruen (Nicht-Test-Vorcheck bzw. gezielter Auditlauf).
+
+- head 3943abdc6: run 46278980349 — in_progress zum Zeitpunkt dieses Absatzes; terminale Checks werden nachgetragen (watch bis terminal, kein Cancel).
+- PR Selected Checks auf 5fef06ae7 (job 141393718266) ist dieselbe Trusted-Plan-Katalogklasse: `REJECT: Go test selection missing or invalid` mit UNIT_RESULT: skipped, abgeleitet aus dem failenden Trusted-Plan-Gate; kein Produkt-/Testcode-Fix aendert das, solange die Katalogluecke auf trusted develop besteht (OQ-6, Owner-Aktion erforderlich).
 
 ## Runs (own observation to terminal, Eigenes-Run-Pflicht)
 
