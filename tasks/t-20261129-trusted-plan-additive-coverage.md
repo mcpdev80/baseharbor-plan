@@ -7,37 +7,36 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: mcpdev80 Owner
+kanban_status: review
+kanban_lane: review
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1894"]
+prs: [mcpdev80/baseharbor#1894]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence:
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** mcpdev80 Owner · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
-    **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** mcpdev80 Owner  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
 **Source:** 
@@ -86,3 +85,5 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 - PR #1894 OPEN, base `develop`, branch `codex/pr-ci-together-20261129`.
 - Current head `1662f4a3e70d236dba1994f054bae90d2c571844`; Hosted CI run 46282620242 terminal success. Earlier run 46282409206 failed on superseded SHA `af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631`.
 - State: review candidate; no acceptance, merge, bypass, or release implied. Next: independent Codex review of exact head, then standard merge gates if all pass.
+
+Owner implementation candidate at exact head 1662f4a3e70d236dba1994f054bae90d2c571844; run 46282620242 is terminal success on that head. Earlier failure 46282409206 is for superseded head af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631. Independent Codex review remains required; no acceptance or merge.
