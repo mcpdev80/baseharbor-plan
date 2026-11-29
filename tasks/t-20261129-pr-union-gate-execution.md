@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894]
 sources: []
 blocker: ""
-wait_reason: "Integration der Pfadzuordnung durch Owner und qualifizierender Lauf auf dem Nicht-Entwurfsstand stehen aus."
+wait_reason: "Owner muss die Karten-Zuordnung in den aktuellen Kandidaten übernehmen und Hosted CI nach Aufhebung des Entwurfsstatus ausführen lassen."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46291058743"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
     <!-- generated:card -->
     **Owner:** w411-0428-356-unionexec · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
-    **Waiting:** Integration der Pfadzuordnung durch Owner und qualifizierender Lauf auf dem Nicht-Entwurfsstand stehen aus.  
+    **Waiting:** Owner muss die Karten-Zuordnung in den aktuellen Kandidaten übernehmen und Hosted CI nach Aufhebung des Entwurfsstatus ausführen lassen.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46291058743)  
     <!-- /generated:card -->
 
@@ -95,3 +95,5 @@ Current PR #1894 head is d1f3c3233b65d4babe38c326e029c0d5928a1097 (Draft). Owner
 Owner-Entscheid impact-only umgesetzt. w411 setzt dieselbe Karte im bestehenden sauberen Worktree fort; keine 58+15-Auswahl, keine breiten Läufe. Aktueller PR #1894 bleibt Draft/ungemerged; gezielte Impact-Map und Owner-bestätigte Pflichtchecks sind noch offen.
 
 w411 hat die Arbeit auf Stand 5f6a47e350 mit Zuordnung aller 21 geänderten Pfade beendet. #1894 ist noch ein Entwurf; Run 46292609924 hat PR Selected Checks und Trusted Plan übersprungen. Wir warten auf die Owner-Integration und den erforderlichen Run nach Aufhebung des Entwurfsstatus.
+
+Zusatzbeleg von Flash: w411s Stand 5f6a47e350 ist kein Vorfahr von #1894 auf d1f3c3233. Die Pfadzuordnung ist daher noch nicht im Kandidaten; Owner-Integration bleibt Voraussetzung. Run 46292609924 übersprang PR Selected Checks und Trusted Plan. Keine Abnahme.
