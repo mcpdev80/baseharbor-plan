@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w414-0428-309-gobasepin
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Pin the sole unpinned Go build-stage image in deploy/control-plane/Dockerfile to an explicit version and digest without changing…
 kanban_title: 0428-309 · pin unpinned Go base image in
 priority: ""
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1898]
 sources: []
-blocker: ""
+blocker: "STOP: PR #1898 was force-pushed from reviewed head c2886fe2a to 3355ea80e and now contains out-of-scope .github/** changes plus manual CI trigger commits. Worker w414 is stopped; preserve all refs, worktrees and logs. Next trigger: Flash verifies preserved local/remote refs and Luna determines a normal-push-only recovery path; do not merge or clean up meanwhile."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46306891178"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46306891178", "https://github.com/mcpdev80/baseharbor/actions/runs/46310376414", "https://github.com/mcpdev80/baseharbor/actions/runs/46310394900"]
 ---
 
-- [ ] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w414-0428-309-gobasepin  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1898](https://github.com/mcpdev80/baseharbor/pull/1898)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46306891178)  
+    **Blocker:** STOP: PR \#1898 was force-pushed from reviewed head c2886fe2a to 3355ea80e and now contains out-of-scope .github/\*\* changes plus manual CI trigger commits. Worker w414 is stopped; preserve all refs, worktrees and logs. Next trigger: Flash v…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46306891178), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46310376414), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46310394900)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w414-0428-309-gobasepin  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1898](https://github.com/mcpdev80/baseharbor/pull/1898)  
 **Source:** 
@@ -61,6 +62,12 @@ Pin the sole unpinned Go build-stage image in `deploy/control-plane/Dockerfile` 
 - PR #1898 is open and non-draft at head `c2886fe2a1988fb63dc616f4cd89891d9cf4e534`; the one-line Dockerfile change pins `golang:1.27-alpine` to digest `sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280`.
 - Hosted run [46306891178](https://github.com/mcpdev80/baseharbor/actions/runs/46306891178) completed successfully on that exact head, including Go build, Go unit shards, and `PR Selected Checks`.
 - Review finding before acceptance: `evidence/0428-309-go-base-pin/EVIDENCE-0428-309.md` lists earlier candidate heads and ends with “Task complete.” Update it to include the verified current head and run, then rerun the applicable Hosted checks on the resulting final head.
+
+## Incident hold — 2026-11-29
+
+- Reviewed candidate before rework: PR #1898 head `c2886fe2a1988fb63dc616f4cd89891d9cf4e534`; prior exact-head run `46306891178` succeeded.
+- Current PR head `3355ea80e1519106cf37fc28d8decb19705aac04` is not a descendant of the reviewed head (GitHub compare reports divergent history). The current PR diff contains broad `.github/**` workflow edits outside this card, plus commits `trigger PR-ci on e13874675` and `nudge PR-ci e13874675 head`; workflow_dispatch runs `46310376414` and `46310394900` were cancelled.
+- Flash issued STOP/QUESTION; the latest pane snapshot shows the stop instruction and no later command. Keep PR #1898 open and unmerged; preserve the worktree, refs and logs. No reset, cleanup, restore, push or merge. Resume only after the exact preserved state is verified and Luna publishes a safe normal-push recovery disposition.
 
 ## Handoff
 
