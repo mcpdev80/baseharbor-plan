@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w426-0428-294-gitguards
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before…"
 kanban_title: 0428-294 · hunt33-unguarded-git-sudo
 priority: ""
@@ -18,18 +18,19 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Paused after the CLAIM_READY/GO sequence discrepancy. Preserve the two uncommitted in-scope changes; resume only after a fresh live CLAIM_READY and renewed GO."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** w426-0428-294-gitguards  
+    **Waiting:** Paused after the CLAIM\_READY/GO sequence discrepancy. Preserve the two uncommitted in-scope changes; resume only after a fresh live CLAIM\_READY and renewed GO.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w426-0428-294-gitguards  
@@ -85,3 +86,7 @@ Guard the remaining direct host-side Git and sudo executions so missing prerequi
 ## Task
 
 Cast from H-V33-01 in `evidence/r28-welle6-2026-11-26/bughunt-hv33-runner-census/akte.md`. Fresh verification on develop `5d7386ffed4531afe264a4195271cd19f9c5cb73` confirms only the direct host-side `git archive` and workstation-host `sudo` sites listed in Scope. The census entries pointing at OpenBao policy lines and provider-container PostgreSQL tools are not host executable gaps and are excluded.
+
+## Lane pause receipt — 2026-11-30
+
+Flash reported that session 6d7767e4 had already changed only `internal/development/pinned_git_archive.go` and `cmd/baha/dev_hosts.go` before the protocol hold, with no tests, commit, or push. Luna verified the isolated worktree `/home/marcel/dev/baseharbor-ecosystem/w426-0428-294-gitguards`: branch `lane-0428-294-gitguards`, HEAD and merge base both `5d7386ffed4531afe264a4195271cd19f9c5cb73`, lane-local Git identity `w426-0428-294-gitguards`, exactly those two modified paths. The session is currently idle. Changes are preserved; no cleanup or reset was performed. Resume only after the lane is live, sends a fresh CLAIM_READY and receives renewed GO.
