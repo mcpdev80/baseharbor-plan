@@ -8,33 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w421-0428-323-errsurface
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
 kanban_title: 0428-323 · centralize error
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1905]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446"]
 ---
 
-- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w421-0428-323-errsurface  
+    **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w421-0428-323-errsurface  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -79,3 +81,7 @@ Consistent, actionable machine error surface: every machine ErrorCode has one ca
 ## Handoff
 
 - Cast from bug hunt H-V45 (Funde->Karte-Pflicht), intake akte evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md, anchor develop 2a141387dbbaf24f52501a0f66f1abf61cf8fcda (verified live at intake). Unassigned; no branch or PR yet.
+
+## Candidate handoff — 2026-11-30
+
+PR #1905 is OPEN against develop at exact head 76ec44f87b2d309957c9ca59eacdc43344b93650. Hosted run 46323060446 is in_progress on the exact head; Flash owns observation through terminal status and will return the exact gate results and run evidence. The worker session is released with its worktree and PR preserved. This is a review candidate only; acceptance awaits terminal required checks and independent review.
