@@ -10,7 +10,7 @@ parent: ""
 owner: 
 kanban_status: closed
 kanban_lane: closed
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: Identify every tag-based actions/setup-node workflow reference on the current origin/develop head and provide an independently…
 kanban_title: 0428-297 · hunt33-setup-node-sha-pin
 priority: ""
 depends_on: []
@@ -23,7 +23,7 @@ resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-29/0428-297/setup-node-owner-finding.md"]
 ---
 
-- [x] t-20261125-hunt33-setup-node-sha-pin · 0428 hunt H-V33: hunt33-setup-node-sha-pin #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
+- [x] t-20261125-hunt33-setup-node-sha-pin · 0428 hunt H-V33: identify unpinned setup-node references and verify a full-SHA recommendation #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-29/0428-297/setup-node-owner-finding.md)  
@@ -41,7 +41,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Identify every tag-based `actions/setup-node` workflow reference on the current `origin/develop` head and provide an independently verified full-SHA recommendation for the Owner. The lane makes no workflow or product change.
 
 ## Scope
 
@@ -60,12 +60,12 @@ This is an evidence-only Owner-scope finding. No product test or product Hosted-
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Owned files or areas: this Plan evidence record only.
+- Shared files: `.github/workflows/pre-release.yml` is Owner-owned and must not be edited by this card.
 
 ## Handoff
 
-- Current state, branch, PR and evidence links. Newest first.
+Accepted as an evidence-only finding. Verified source: `origin/develop` `6944e8761af6f07b801f55e39bb9a5409226c10b`; exact pin recommendation and census: [closeout evidence](../evidence/2026-11-29/0428-297/setup-node-owner-finding.md). The Owner owns any workflow edit.
 
 ## Task
 
