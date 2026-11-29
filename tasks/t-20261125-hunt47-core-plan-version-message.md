@@ -8,35 +8,36 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w407-0428-348-versionmsg
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1891]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence:
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** w407-0428-348-versionmsg · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
+    **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w407-0428-348-versionmsg  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -78,3 +79,5 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 - Current state, branch, PR and evidence links. Newest first.
 
 V2 claim verified against live worker session a08bdff0-189c-4671-87c7-917ad489bbb6 and fresh isolated lane; Flash holds for published-claim verification and GO.
+
+Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance oder Merge-Freigabe. PR #1891 auf Head e426cef3a937c5f42110c09366693104f97a9e16; Run 46274039224 auf exaktem Head, Trusted Plan und PR Selected Checks rot. Pflicht-CI bleibt offen; Owner-Queue OQ-6.
