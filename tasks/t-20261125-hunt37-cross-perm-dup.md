@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
 kanban_title: 0428-308 · reject cross-permission
 priority: ""
 depends_on: []
@@ -41,41 +41,36 @@ evidence: []
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous authorized capability. Preserve valid manifests with unique services and the existing per-permission validation behavior.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: `internal/application/manifest_validation.go` cross-permission uniqueness validation and focused regressions in `internal/application/runtime_identity_workload_test.go`.
+- Out of scope: runtime-token issuance, broker behavior, consent or authorization semantics, CLI/API surfaces, `.github/**`, and unrelated permission validation refactors.
+- Write set is limited to those two files unless an existing package test inventory or trusted gate mapping requires a narrowly documented same-PR update outside `.github/**`.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- `validateRuntimePermissions` rejects a service name that appears in two different runtime permissions, even when each permission uses a different capability; the error identifies the duplicate service without exposing secrets.
+- Duplicate names within one permission remain rejected, and distinct services in distinct permissions remain valid.
+- Extend `TestRuntimeIdentityWorkloadOverrideUsesServiceScopedTokenForExplicitPermission` with a manifest containing the same service under two permissions and assert parse-time rejection; retain or add a positive case proving distinct service grants remain valid.
+- No runtime identity, token, consent, or operator authorization behavior changes beyond rejecting the ambiguous duplicate manifest.
 
 ## Required checks
 
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
-
-
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Handoff must identify exact source SHA, test -> CI gate -> trigger -> actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
+- Bind coverage to the existing `internal/application` Go unit-test package and identify the exact test IDs exercised by Hosted CI; no local test execution.
+- Confirm the exact changed paths select the existing trusted package gate and `PR Selected Checks`, and record source SHA, run ID, gate result, and evidence link.
+- If the trusted mapping does not classify either source file, add the minimal needed non-workflow mapping in the same product PR; do not alter `.github/**` or remove any applicable check.
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Dependencies: none. This Write set is disjoint from 0428-322/323 CLI work and 0428-307 runtime identity fallback.
+- Owned files: `internal/application/manifest_validation.go`, `internal/application/runtime_identity_workload_test.go`.
 
 ## Handoff
 
-- Current state, branch, PR and evidence links. Newest first.
+- Source finding: `evidence/r28-welle6-2026-11-26/bughunt-hv37-compose-identity/w168-0428-224-hunt-v37.md`, H-V37-A. It identifies `validateRuntimePermissions` at `internal/application/manifest_validation.go:189-240`, the missing cross-permission uniqueness guard, and the regression anchor `TestRuntimeIdentityWorkloadOverrideUsesServiceScopedTokenForExplicitPermission`.
+- Dispatch only after this card is published and the worker claim is verified; use a fresh isolated worktree and normal push transport.
 
 ## Task
 
