@@ -7,10 +7,10 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w416-0428-297-shapinfinding (session 655a7402-dc08-479b-95ce-9a9cc0a2cbcb)
-kanban_status: active
-kanban_lane: active
-kanban_summary: "Record the exact owner-scope setup-node pin finding and verify a full-SHA recommendation without editing workflow files."
+owner: 
+kanban_status: closed
+kanban_lane: closed
+kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-297 · hunt33-setup-node-sha-pin
 priority: ""
 depends_on: []
@@ -19,20 +19,21 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-29/0428-297/setup-node-owner-finding.md"]
 ---
 
-- [ ] t-20261125-hunt33-setup-node-sha-pin · 0428 hunt H-V33: hunt33-setup-node-sha-pin #task #release/v0-4-28 #status/active #view/active #kind/task
+- [x] t-20261125-hunt33-setup-node-sha-pin · 0428 hunt H-V33: hunt33-setup-node-sha-pin #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w416-0428-297-shapinfinding (session 655a7402-dc08-479b-95ce-9a9cc0a2cbcb)  
+    **Owner:** unassigned  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-29/0428-297/setup-node-owner-finding.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w416-0428-297-shapinfinding (session 655a7402-dc08-479b-95ce-9a9cc0a2cbcb)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
