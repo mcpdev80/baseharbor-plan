@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)
-kanban_status: review
-kanban_lane: review
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the provider-image and host-runtime prerequisites for the object-storage acceptance cell in the English and German…
 kanban_title: 0428-296 · hunt33-cell-prereq-docs
 priority: ""
@@ -23,7 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46307089938"]
 ---
 
-- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)  
     **PR:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46307089938"]
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)  
@@ -63,7 +63,7 @@ Document the provider-image and host-runtime prerequisites for the object-storag
 ## Evidence and review
 
 - PR #1899 head `1d62b35e3dfc9aa7babb03563dda21b1ec094656`; Hosted run [46307089938](https://github.com/mcpdev80/baseharbor/actions/runs/46307089938) completed successfully. It includes the documentation audit, both strict documentation jobs, candidate page build, and `PR Selected Checks`.
-- Review finding before acceptance: the German page contains the misspellings `Qalifizierung` and `Kanomische`; correct these and rerun the affected Hosted checks on the resulting head.
+- Review finding before acceptance: the German page contains the misspellings `Qalifizierung` and `Kanomische`. w415 has received a narrow correction mission and posted CLAIM_READY; it is waiting for GO with no product edits yet. The prior Hosted run applies only to SHA `1d62b35e3dfc9aa7babb03563dda21b1ec094656`; correction requires a new exact-head Hosted run.
 
 ## Handoff
 
