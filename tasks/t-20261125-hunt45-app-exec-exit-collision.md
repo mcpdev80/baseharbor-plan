@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w418-0428-322-appexecexit
-kanban_status: review
-kanban_lane: review
+owner: w423-0428-322-developsync
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** w418-0428-322-appexecexit  
+    **Owner:** w423-0428-322-developsync  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w418-0428-322-appexecexit  
+**Owner:** w423-0428-322-developsync  
 **Priority:** not set  
 **PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900)  
 **Source:** 
@@ -89,3 +89,5 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 ## Handoff disposition — 2026-11-29\n\nFlash confirmed w418 was released with its worktree preserved at PR #1900 head `04808134dec277ed5130854444dace295d7e34da`; the Coordinator owns observation of Hosted run [46310802994](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994). The run is still in progress, with both selected Docker and Podman `data-capabilities` gates running. The PR is behind current `develop`; do not accept or merge this head. After the run reaches terminal state, synchronize only by `git merge origin/develop` and a normal push, then qualify the new exact head and complete independent review.
 
 ## Terminal run and develop-sync disposition — 2026-11-29\n\nVerified directly: Hosted run [46310802994](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994) completed SUCCESS on exact PR head `04808134dec277ed5130854444dace295d7e34da`. PR #1900 remains OPEN, base `develop`, and GitHub reports `mergeStateStatus=BEHIND`. Current develop is `5d7386ffed4531afe264a4195271cd19f9c5cb73`; compare `develop...04808134dec277ed5130854444dace295d7e34da` reports `diverged`, 11 commits ahead and 1 behind, with merge base `6944e8761af6f07b801f55e39bb9a5409226c10b`. The earlier Flash note reversed ahead/behind counts. Do not accept or merge this head. Next action: after a worker seat is available, assign the same card to a fresh lane for normal `git merge origin/develop`, resolve only in-scope conflicts, push normally, and qualify the resulting exact head with applicable Hosted checks and independent review. No new card is needed; this is synchronization of the existing 0428-322 candidate.
+
+Same-card develop-sync round: PR #1900 is OPEN/BEHIND at 04808134de (11 ahead, 1 behind); w423 is reserved on the exact candidate for git merge origin/develop + normal push and new exact-head Hosted checks. Product changes remain blocked until Flash verifies this published owner claim and sends GO.
