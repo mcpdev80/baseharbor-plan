@@ -7,36 +7,40 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w420-0428-350-danglinggc
-kanban_status: active
-kanban_lane: active
+owner: Luna (handoff; no active worker)
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Removing a deployment removes its provider bindings and unreferenced managed instances, so provider-registry.json cannot…"
 kanban_title: 0428-350 · clean bindings of deleted apps
 priority: low
-depends_on: []
+depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1903]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1901 must land its classifier/coverage work before #1903 can add the remaining exact source mapping and rerun required Hosted checks. Earlier run 46314426508 also had a missing-zsh cell and a red ci-executor test; both remain unresolved until an exact-head Hosted run proves otherwise."
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46318082327
 ---
 
-- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w420-0428-350-danglinggc · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go)  
+    **Owner:** Luna (handoff; no active worker) · **Priority:** low  
+    **PR:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
+    **Waiting:** PR \#1901 must land its classifier/coverage work before \#1903 can add the remaining exact source mapping and rerun required Hosted checks. Earlier run 46314426508 also had a missing-zsh cell and a red ci-executor test; both remain unresolve…  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
-**Owner:** w420-0428-350-danglinggc  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -72,6 +76,8 @@ Removing a deployment removes its provider bindings and unreferenced managed ins
 
 ## Handoff
 
+- 2026-11-29: PR #1903 head `0eda463581ecc7683794bc647290ba8dc2805c5f`, 7 commits ahead / 0 behind `develop`. Hosted run [46318082327](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327) fails `PR · Trusted Plan` because `internal/application/provider_registry.go` is uncataloged; `PR Selected Checks` fails and affected checks are skipped. The run skips affected jobs after this resolver failure; prior run 46314426508 also has unresolved zsh-cell and ci-executor failures. Do not count local test reports as acceptance evidence. Hold until #1901 lands; then w420 (or a fresh lane after release) merges `origin/develop`, adds the exact remaining #1903 row in this same PR, and runs required Hosted CI.
+- The change in `provider_registry_test.go` is an additive 58-line test at EOF; no shared hunk was observed in this diff. Preserve it and resolve any rebase conflict normally after #1901.
 - Cast from hunt H-V47 intake (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc) as a NEW row BF-47-11 discovered during the BF-47-1 fixture probe at intake: `Register()` on a registry whose bindings already reference the instance does not dedupe, and `releaseDeployment` prunes instances only for the released application — the dangling-binding case above was reproduced live while probing the v1 revive path (the post-reconcile registry retained a binding whose instance was pruned in the interrupted-release variant). Severity low: garbage grows only after interrupted destroys, no data loss.
 - Current state, branch, PR and evidence links. Newest first.
 
@@ -81,3 +87,8 @@ Removing a deployment removes its provider bindings and unreferenced managed ins
 PR #1903 overlaps PR #1901 in `internal/capability/registry.go`, `internal/application/provider_registry_test.go`, and `scripts/pr-gate-coverage.json`. w417 owns all classifier and coverage changes through #1901. Until #1901 lands, w420 may edit only the disjoint `internal/application/provider_registry.go`; the shared files stay untouched. After #1901 lands, integrate with `git merge origin/develop` and a normal push, then add any still-required exact #1903 coverage rows in the same PR and run all selected Hosted checks on its final head. Record `t-20261125-hunt47-version-gate-error-surface` as a formal card dependency before moving #1903 to review/acceptance; this sequencing does not block the disjoint application implementation.
 
 Run 46314426508 on #1903 also found two separate blocking failures: `PR · Affected Go packages` failed `TestEndToEndInstalledZshAndFishWrappers` because zsh is absent from that CI cell (job 141508021427), and `PR · Validation · ci-executor-tests` failed `test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` (job 141508021487; `scripts/test_pr_ci_fallback.py:230`). The runner-cell failure is an Owner-scope `.github/**` finding; no worker may repair it. Neither failure can be skipped or treated as acceptance evidence.
+
+
+## PO disposition — exact-head run 46318082327
+
+#1903 is waiting on #1901 integration. The open PR and code/evidence are preserved; no acceptance is recorded. The remaining exact path `internal/application/provider_registry.go` must receive its additive mapping in #1903 after the shared catalog owner finishes #1901. Do not remove checks, skip tests, or treat local reports as hosted evidence.
