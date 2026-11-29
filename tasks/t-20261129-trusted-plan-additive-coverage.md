@@ -66,6 +66,9 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 - Existing trusted catalog rows, gates, and requirements cannot be replaced, removed, or weakened by candidate input; candidate additions must be exact, unique, schema-valid, and for changed unowned source paths only.
 - Candidate additions select their declared trusted gate surfaces and preserve conservative `go-unit-tests`, `go-vet`, and `go-build` checks.
 - A PR without `--candidate-coverage` remains backward compatible; invalid schema/release, missing or duplicate rows, unrelated paths, unknown surfaces, and any missing gate fail closed.
+- A candidate cannot determine the complete native gate set solely by self-declaring `surfaces`. Required native coverage must be derived from trusted policy or enforced fail-closed; omitting a required Docker/Podman surface may not turn the source change into a passing plan.
+- Regression test must model a source whose required native gates are known, omit one or all required candidate surfaces, and prove the planner rejects the candidate or selects the full trusted minimum. A successful Go floor alone is insufficient.
+- Codex review finding 1 is blocking: `scripts/pr-gate-plan.py:1897-1918` consumes candidate-declared surfaces; catalog validation verifies syntax, not completeness (`scripts/validate-pr-gate-coverage.py:213-239`, `:53-59`). Review evidence is recorded at `evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md`.
 - Independent Codex review of exact head `1662f4a3e70d236dba1994f054bae90d2c571844` passes before any acceptance/merge decision. Product cards 0428-326/327/331/348/349 may integrate the landed planner fix using normal `git merge origin/develop`, then run their own exact-head gates.
 
 ## Required checks
