@@ -75,7 +75,7 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 ## Owner correction selected after independent review
 
 - Owner selected the broad trusted union for unknown new `cmd/` and `internal/` sources: derive unknown status from trusted base before applying candidate coverage; require all 60 trusted focused Area IDs and all 15 trusted focused Native IDs. Candidate additions may add trusted IDs, never subtract union members. Keep all release-only/Journey gates outside this focused union.
-- The Owner owns trusted planner/validator/native/final-verifier and `.github/**` changes. Worker card 0428-356 owns disjoint PR executor mapping, stage-boundary handling, focused tests, and exact source rows for the separately identified active requirements.
+- The Owner owns trusted planner/validator/native/final-verifier and `.github/**` changes. Worker card 0428-356 owns disjoint PR executor mapping, stage-boundary handling, the real focused PR runner, focused tests, and exact source rows for the separately identified active requirements.
 - Candidate-referenced gate IDs must resolve only through the trusted surface -> gate -> executor -> blocking-job chain. Missing/untrusted IDs, unsupported inputs, or advisory/missing executors fail closed; final verification compares exact expected IDs with actual blocking workflow results.
 - Required regressions include `test_candidate_source_rejects_omitted_trusted_minimum_surfaces`, `test_unknown_source_uses_union_of_trusted_area_and_native_gates`, `test_candidate_coverage_cannot_reduce_unknown_source_union`, and `test_candidate_gate_requires_trusted_executor_and_blocks_final_check`; actual outputs and final required-member enforcement must be verified in Hosted CI.
 
