@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w411-0428-356-unionexec
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "For the changed files in Draft PR #1894, select only the focused tests and required checks that cover the changed behavior and…"
 kanban_title: 0428-356 · execute focused PR gates
 priority: high
@@ -18,20 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Integration der Pfadzuordnung durch Owner und qualifizierender Lauf auf dem Nicht-Entwurfsstand stehen aus."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46291058743"]
 ---
 
-- [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** w411-0428-356-unionexec · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+    **Waiting:** Integration der Pfadzuordnung durch Owner und qualifizierender Lauf auf dem Nicht-Entwurfsstand stehen aus.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46291058743)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w411-0428-356-unionexec  
@@ -92,3 +93,5 @@ w411 END r5 verified; contribution abf649b44 is an ancestor of current PR #1894 
 Current PR #1894 head is d1f3c3233b65d4babe38c326e029c0d5928a1097 (Draft). Owner correction supersedes rollout of a broad 58 Area + 15 Native fallback as an assumed policy. Keep the candidate and prior evidence; targeted gate duties must be re-established from changed paths and actual required checks before more qualification. Canary run 46291361290 cancellation requested; it is still queued at last observation.
 
 Owner-Entscheid impact-only umgesetzt. w411 setzt dieselbe Karte im bestehenden sauberen Worktree fort; keine 58+15-Auswahl, keine breiten Läufe. Aktueller PR #1894 bleibt Draft/ungemerged; gezielte Impact-Map und Owner-bestätigte Pflichtchecks sind noch offen.
+
+w411 hat die Arbeit auf Stand 5f6a47e350 mit Zuordnung aller 21 geänderten Pfade beendet. #1894 ist noch ein Entwurf; Run 46292609924 hat PR Selected Checks und Trusted Plan übersprungen. Wir warten auf die Owner-Integration und den erforderlichen Run nach Aufhebung des Entwurfsstatus.
