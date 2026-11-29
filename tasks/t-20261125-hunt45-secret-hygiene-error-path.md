@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w419-0428-324-scrubstderr
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w419-0428-324-scrubstderr  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w419-0428-324-scrubstderr  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
