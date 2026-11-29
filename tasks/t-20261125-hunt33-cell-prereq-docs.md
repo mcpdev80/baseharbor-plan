@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-296 · hunt33-cell-prereq-docs
 priority: ""
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w415-0428-296-cellprereqdocs (session db1b3937-5e62-4d2e-a80b-2d56c769f1ac)  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
