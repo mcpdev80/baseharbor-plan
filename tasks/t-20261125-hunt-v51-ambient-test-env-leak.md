@@ -7,7 +7,7 @@ areas: [test-isolation, lifecycle]
 release: v0.4.27
 version: ""
 parent: ""
-owner: "lane-0428-192-hunt-v51-testenv"
+owner: 
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Every raw os.Setenv call in a test.go file carries a paired restore (t.Setenv, defer os.Setenv, or os.Unsetenv), so no ambient…"
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/planned #view/ready #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
-    **Owner:** lane-0428-192-hunt-v51-testenv · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -38,7 +38,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** lane-0428-192-hunt-v51-testenv  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -95,3 +95,5 @@ Every raw `os.Setenv` call in a `_test.go` file carries a paired restore (`t.Set
 ## Handoff
 
 - State: planned (intake pour). No candidate commit, no PR, no `.github` change. Reproduced vs develop tip `99d9ddebcfb6cbd107ec45a6ad5ca6656c04ac82`. Full source: akte [w197-0428-224-intake](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv51-config-env/w197-0428-224-intake.md).
+
+V2 pool refill: prior owner lane-0428-192-hunt-v51-testenv has no live session, worktree, remote branch or PR. Clear stale owner before fresh isolated dispatch; existing test-only scope remains unchanged.
