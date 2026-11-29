@@ -1,0 +1,84 @@
+---
+id: t-20261129-pr-union-gate-execution
+card_number: "0428-356"
+card_short_title: "execute focused PR gates"
+type: task
+areas: [ci]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: "Make the selected trusted union real PR evidence: every focused Area gate and Native check selected for an unknown new source…"
+kanban_title: 0428-356 · execute focused PR gates
+priority: high
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: [mcpdev80/baseharbor#1894]
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md"]
+---
+
+- [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Make the selected trusted union real PR evidence: every focused Area gate and Native check selected for an unknown new source has a supported executor, produces an inspectable result, and blocks final acceptance when absent. Keep release-only gates outside the union.
+
+## Scope
+
+- In scope, in the existing Draft PR #1894 only: extend `scripts/pr-selected-runtime-matrix.py` and `scripts/pr-stage-boundary.py` so all 19 currently unsupported focused Area gates identified in the independent review map to explicit PR executor IDs; add focused regression tests in a new dedicated Python test file; add only exact source rows needed for the active `integration/{docker,podman}/remote-target` and `integration/static/live-console` requirements in `scripts/pr-gate-coverage.json`, after recording source-path evidence.
+- The 19 Area gates are Adoption (4), HA (8), Integration (4), and `atomic/static/{config-matrix,init,agent}` (3). Ensure all 60 trusted `selection_scope: focused` Area IDs are supported or explicitly rejected as incomplete; none may silently become `unsupported`, `deferred`, advisory, or skipped.
+- `scripts/pr-gate-coverage.json` is shared with cards 0428-326 and 0428-348: add only distinct, exact source IDs for this card, preserve all other rows, and document the row-level integration plan. Do not edit their assigned source rows.
+- Out of scope for this worker: `.github/**`, `scripts/pr-gate-plan.py`, `scripts/validate-pr-gate-coverage.py`, `scripts/pr-native-gate-plan.py`, `scripts/pr-required-final.py`, candidate/final-verifier logic, `scripts/release-requirements.json`, or edits to cards 0428-326/348. These remain Owner or existing-card scope. Owner supplies the same-PR workflow wiring and trusted planner/final-verifier changes required to run and enforce these outputs.
+- No new PR, separate catalog PR, release execution, gate deferral, advisory conversion, or CI bypass. This contribution is integrated into existing Draft #1894 by its Owner.
+
+## Acceptance
+
+- `pr-stage-boundary.py` accepts an Area ID for PR execution only when a concrete executor ID is present; all 19 identified IDs have explicit supported paths and unknown IDs fail closed.
+- The runtime mapper and stage-boundary outputs account for all 60 trusted focused Area IDs; all three release-only Area gates remain excluded from the unknown-source union.
+- Regression tests cover the 19 previously unsupported IDs, exact Area-ID preservation, rejection of an unknown ID, and proof that a focused gate without an executor cannot be treated as passed or deferred.
+- Exact changed source paths for `remote-target` x2 and `live-console` are established from repository call sites; their distinct coverage rows select their real gate IDs and preserve existing catalog contents. If a source-to-gate binding cannot be established, leave the card unaccepted and report the precise gap.
+- The same Draft #1894 supplies blocking workflow jobs for every emitted executor ID. Owner changes to `.github/workflows/ci.yml` and final-verifier files are integrated; skipped, missing, or merely Boolean-required jobs do not satisfy acceptance.
+- The complete unknown-source result contains exactly all trusted focused Area IDs plus all 15 trusted focused Native IDs; Native planner/final-check implementation remains Owner scope, but its actual outputs and missing-member rejection are proven in the integrated candidate.
+- Five named regressions from the independent review are present and Hosted CI executes them: `test_stage_boundary_accepts_focused_area_union_only_with_executors`, `test_unknown_source_native_union_is_all_15_trusted_checks`, `test_candidate_coverage_cannot_reduce_unknown_native_or_area_union`, `test_pr_selected_checks_reject_missing_union_matrix_member`, and `test_active_integration_requirements_have_coverage_and_pr_executor`. Test files and all triggers must be part of #1894.
+- Record exact candidate SHA, test ID, selected gate/executor ID, trigger, and terminal Hosted CI run URL/outcome. No acceptance while any required test or focused gate is missing, skipped, red, or not mapped to a real PR executor.
+
+## Required checks
+
+- Implementer performs only non-test format/vet/build prechecks locally; tests run in Hosted CI.
+- Hosted `PR · Focused Python` and `PR · Validation · pr-planner-tests` execute the named regression tests on the integrated exact head.
+- Hosted PR matrix exposes every expected focused Area and Native ID as a blocking job/result; verify both a valid unknown-source case and rejection of a missing union member.
+- Preserve proof-run evidence; do not cancel a run required for qualification.
+
+## Dependencies and file ownership
+
+- Owned files: `scripts/pr-selected-runtime-matrix.py`, `scripts/pr-stage-boundary.py`, one new dedicated test file for union executor behavior, and distinct exact source rows in `scripts/pr-gate-coverage.json` for the three active requirements listed above.
+- Shared file integration: the coverage JSON has disjoint row ownership with 0428-326/348. Preserve each row and coordinate integration through the existing PR owner; no broad rewrite.
+- Owner-owned shared files: `.github/**`, trusted planners/validators/native and final verifiers. Owner integrates and controls PR #1894; this task must not modify those paths.
+
+## Handoff
+
+- Independent review: `coordinator/evidence/reviews/review-1894-gate-selection.md`, section `HA-Adoption-Integration`; five required regressions and exact code points are listed there.
+- Current observation at publication: PR #1894 is Draft at `26d05b5297330107a2d8d24da00dc6da362af856`; run 46285846772 completed success on that exact SHA, but `PR Selected Checks`, `PR · Focused Python`, `PR · Trusted Plan`, and most required jobs skip. Earlier run 46285288655 is terminal failure on a different SHA (`18c7a114112d0e2a9c6b9daf0b2ed908729287b6`) and is not current-head evidence.
+- No acceptance, merge, or release is implied by this card.
