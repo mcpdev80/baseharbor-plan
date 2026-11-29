@@ -45,7 +45,7 @@ Candidate-only gates introduced by a PR run as real blocking checks on that same
 
 ## Scope
 
-- In scope, in existing Draft PR #1894: update `scripts/pr-candidate-advisory.py` and add `scripts/pr-candidate-gate-checks.json`, a candidate-side manifest of additive, typed check declarations. The trusted dispatcher compares candidate declarations with the target-base manifest and candidate plan. A gate first introduced in the PR has no base-registry entry by definition; do not reject it for that reason. Require nonempty, bounded check declarations (Go test targets, Python unittest targets, or concrete workflow-job IDs) for each selected candidate-only gate. Never accept or execute candidate-supplied shell commands. Keep every trusted base-plan duty intact; candidate additions are additive.
+- In scope, in existing Draft PR #1894: update `scripts/pr-candidate-advisory.py` and add `scripts/pr-candidate-gate-checks.json`, a candidate-side manifest of additive, typed check declarations. The trusted dispatcher compares candidate declarations with the target-base manifest and candidate plan. A gate first introduced in the PR has no base-registry entry by definition; do not reject it for that reason. Require nonempty, bounded check declarations (Go test targets, Python unittest targets, or concrete workflow-job IDs) for each selected candidate-only gate. Never accept or execute candidate-supplied shell commands. Keep every trusted base-plan duty intact; candidate additions are additive. The card-owned helper `scripts/pr-candidate-gate-dispatch.py` implements the typed declaration validation and bounded argument construction required by this acceptance contract. `scripts/pr-required-final.py` and `.github/**` remain Owner-owned and outside this card.
 - Add one dedicated regression file `scripts/test_pr_candidate_advisory.py` covering selection, executor mapping, output contract, and fail-closed behavior.
 - Contract with 0428-356: keep its trusted base/union result set intact and de-duplicate candidate IDs already executed there. A genuinely new candidate-only gate absent from the trusted registry is bootstrapped by its candidate manifest entry with `{id, runtime, checks}`; each check is a bounded typed Go/Python test target or a concrete workflow-job ID, never a command string. The Owner integrates and independently verifies the same-PR jobs.
 - Owner-owned integration: `.github/workflows/ci.yml` and required-final verification wire and enforce every candidate-only job on the exact PR head. The Owner integrates these workflow/final-check changes in this same PR.
@@ -73,7 +73,7 @@ Candidate-only gates introduced by a PR run as real blocking checks on that same
 
 ## Dependencies and file ownership
 
-- Owned files: `scripts/pr-candidate-advisory.py`, `scripts/pr-candidate-gate-checks.json`, `scripts/test_pr_candidate_advisory.py`.
+- Owned files: `scripts/pr-candidate-advisory.py`, `scripts/pr-candidate-gate-checks.json`, `scripts/pr-candidate-gate-dispatch.py` (typed candidate-only gate dispatcher), and `scripts/test_pr_candidate_advisory.py`.
 - Shared interface: `BASEHARBOR_TRUSTED_REGISTRY` and `{id, runtime, gate}` from 0428-356; confirm compatibility without editing its owned files.
 - Owner-owned files: `.github/workflows/ci.yml` and trusted final-required-check verifier. Coordinate through the existing PR owner; do not modify them.
 - No dependency blocks parallel implementation: code and tests have disjoint write sets from 0428-356; integration/acceptance occurs on the common #1894 head after Owner wiring.
