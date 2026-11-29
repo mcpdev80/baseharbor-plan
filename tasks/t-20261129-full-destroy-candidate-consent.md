@@ -45,12 +45,13 @@ The Demo lifecycle suites execute full-destroy and observability scenarios with 
 
 ## Scope
 
-- In scope: `baseharbor-demo` lifecycle invocation and regression coverage for Docker full-destroy and Podman observability where the shared demo command currently omits `--confirm-candidate`; document the exact source pin needed by the Core gate.
+- In scope: inventory every `baseharbor-demo` lifecycle invocation exercised by the current Core candidate gates, identify all affected suites sharing the missing `--confirm-candidate` path (including Docker full-destroy and Podman observability), add focused regression coverage, and document the exact source pin needed by the Core gate.
 - Out of scope: changing Core consent semantics, bypassing or weakening the consent guard, CI workflow files owned by the Core owner, deployments outside the test fixtures, and unrelated Demo suites.
 
 ## Acceptance
 
 - The affected Demo command captures the candidate digest from the current invocation and supplies it explicitly through `--confirm-candidate`; no environment-variable or implicit auto-confirm path is added.
+- The handoff lists every inspected Demo invocation and maps it to its selected Core gate; every suite using the defective shared invocation is covered, including any additional same-root-cause suites found by inventory.
 - Docker full-destroy and Podman observability regression cases prove the intended consented path reaches its expected result; missing, malformed, or stale consent remains rejected by Core.
 - A Demo PR provides the immutable source SHA. The Core owner updates the existing gate pin in its owned workflow/configuration and verifies the exact Demo SHA is selected; this card does not authorize edits to Core `.github/**`.
 - The Core canary's affected Docker and Podman gates complete successfully on a candidate that includes the Demo fix, and the consent guard remains unchanged.
