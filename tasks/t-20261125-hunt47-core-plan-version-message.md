@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w407-0428-348-versionmsg
-kanban_status: review
-kanban_lane: review
+kanban_status: active
+kanban_lane: active
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupd
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** w407-0428-348-versionmsg · **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupd
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w407-0428-348-versionmsg  
@@ -102,3 +102,5 @@ Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance o
 - Unabhängiger Dateivergleich gegen trusted `develop` zeigt `scripts/pr-gate-coverage.json`: 321 source rows im Base, 166 im PR-Head; 158 Base-IDs fehlen, genau 3 neue karteneigene IDs wurden ergänzt und gemeinsame IDs sind unverändert. Der PR enthält insgesamt 297 additions und 1,799 deletions in vier Dateien.
 - Damit verletzt der Kandidat die Akzeptanz „nur die drei karteneigenen Zeilen ergänzen und alle bestehenden Zeilen erhalten“. Die Produktcode-Änderungen bleiben als Kandidateninhalt erhalten, aber #1891 ist nicht review-/mergefähig.
 - Planstatus ist `review`, nicht accepted. Für eine Korrekturrunde: frisches CLAIM_READY einholen, dann Status `active` publizieren; den Coverage-Katalog auf den aktuellen trusted Base-Stand zurückführen und ausschließlich die drei erlaubten IDs ergänzen. Keine anderen Änderungen oder Scratch-Verzeichnisse anfassen; normal pushen, kein Force-Push/Cherry-Pick. Danach exakte Diff- und Head-CI-Evidence neu prüfen.
+
+CLAIM_READY r4 und Live-API-busy verifiziert; Korrekturrunde r3 kann nach bestätigter Claim-Übergabe starten. Vollständigen develop-Katalog erhalten, nur drei eigene IDs ergänzen; bestehende Scratch-Verzeichnisse unberührt lassen.
