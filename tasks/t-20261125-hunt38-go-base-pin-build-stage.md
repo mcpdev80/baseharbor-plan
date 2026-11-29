@@ -76,6 +76,7 @@ One or two sentences: the observable outcome.
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
+- 2026-11-29 (lane w414-0428-309-gobasepin): GO received (Flash, verified claim b4f097df6). Implemented pin in `deploy/control-plane/Dockerfile:1`: `golang:1.27-alpine` → `golang:1.27-alpine@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280` (registry-resolved manifest digest, confirmed by `docker pull`). Behavior unchanged; local `docker build` success. PR #1898 (base develop), commit 050ce68c33 (worker-authored). Hosted CI ci.yml all SUCCESS: runs 46305337413 (candidate) and 46306114523 (rerun); go-build/go-vet/go-unit all green. Test binding = normal auto-discovered (Dockerfile-only, no product code). Full evidence in baseharbor lane `evidence/0428-309-go-base-pin/EVIDENCE-0428-309.md`. Handing to Maintainer for acceptance/merge.
 
 ## Task
 
