@@ -62,7 +62,7 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 
 ## Acceptance
 
-- Earlier heads `1662f4a3e70d236dba1994f054bae90d2c571844` and `260c72283565c1725f5356170071922119f0dafa` and their successful runs are historical only. Latest observed Draft #1894 head is `26d05b5297330107a2d8d24da00dc6da362af856`; run 46285846772 completed success on that SHA, but `PR Selected Checks`, `PR · Focused Python`, `PR · Trusted Plan`, and most required jobs skip. This is not acceptance evidence.
+- Earlier heads `1662f4a3e70d236dba1994f054bae90d2c571844`, `260c72283565c1725f5356170071922119f0dafa`, and `26d05b5297330107a2d8d24da00dc6da362af856` and their successful workflow runs are historical only. Latest observed Draft #1894 head is `85e261468615bc760750b25e12e2fca5b250cdd2`; run 46287786419 completed success on that SHA, but `PR Selected Checks`, `PR · Focused Python`, `PR · Trusted Plan`, `PR · Native gate plan`, and `PR · Public Contracts` skip. This is not acceptance evidence.
 - All required regression tests must execute in Hosted CI on the final integrated exact head; no earlier run establishes that requirement.
 - Existing trusted catalog rows, gates, and requirements cannot be replaced, removed, or weakened by candidate input; candidate additions must be exact, unique, schema-valid, and for changed unowned source paths only.
 - Candidate additions select their declared trusted gate surfaces and preserve conservative `go-unit-tests`, `go-vet`, and `go-build` checks.
@@ -74,7 +74,7 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 
 ## Owner correction selected after independent review
 
-- Owner selected the trusted PR union for unknown new `cmd/` and `internal/` sources: derive unknown status from trusted base before applying candidate coverage; require 58 PR-focused Area IDs and all 15 trusted focused Native IDs. Exclude `atomic/static/mcp`, `atomic/static/shell-ux`, and `atomic/static/ci-fast-check` from PR execution; do not claim them as passed. `integration/static/public-contracts` remains in the 58 and must use its blocking PR executor. Candidate additions may add trusted IDs, never subtract union members.
+- Owner selected the trusted PR union for unknown new `cmd/` and `internal/` sources: derive unknown status from trusted base before applying candidate coverage; require 58 PR-focused Area IDs and all 15 trusted focused Native IDs. Five release-only Area IDs stay outside PR execution: `atomic/static/mcp` and `atomic/static/shell-ux` (historically mislabeled focused), plus `atomic/static/ci-fast-check`, `journey/docker`, and `journey/podman` (already selection_scope release-only). `integration/static/public-contracts` remains in the 58 and must use its blocking PR executor. Candidate additions may add trusted IDs, never subtract union members.
 - The Owner owns trusted planner/validator/native/final-verifier and `.github/**` changes. Worker card 0428-356 owns disjoint PR executor mapping, stage-boundary handling, the real focused PR runner, focused tests, and exact source rows for the separately identified active requirements.
 - Candidate-referenced gate IDs must resolve only through the trusted surface -> gate -> executor -> blocking-job chain. Missing/untrusted IDs, unsupported inputs, or advisory/missing executors fail closed; final verification compares exact expected IDs with actual blocking workflow results.
 - Required regressions include `test_candidate_source_rejects_omitted_trusted_minimum_surfaces`, `test_unknown_source_uses_union_of_trusted_area_and_native_gates`, `test_candidate_coverage_cannot_reduce_unknown_source_union`, and `test_candidate_gate_requires_trusted_executor_and_blocks_final_check`; actual outputs and final required-member enforcement must be verified in Hosted CI.
@@ -93,8 +93,8 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 
 ## Handoff
 
-- PR #1894 OPEN and Draft, base `develop`, branch `codex/pr-ci-together-20261129`; latest verified head `26d05b5297330107a2d8d24da00dc6da362af856`.
-- Run 46285846772 completed success on that head, but `PR Selected Checks`, `PR · Focused Python`, `PR · Trusted Plan`, and most gates are skipped, so no current acceptance evidence exists. Run 46285288655 failed on different head `18c7a114112d0e2a9c6b9daf0b2ed908729287b6`; it is not current-head evidence.
+- PR #1894 OPEN and Draft, base `develop`, branch `codex/pr-ci-together-20261129`; latest verified head `85e261468615bc760750b25e12e2fca5b250cdd2`.
+- Run 46287786419 completed success on that head, but `PR Selected Checks`, `PR · Focused Python`, `PR · Trusted Plan`, `PR · Native gate plan`, and `PR · Public Contracts` are skipped, so no current acceptance evidence exists. Earlier failures and successes belong to prior heads.
 - State: wait for 0428-356 executor coverage, Owner workflow/final-verifier integration, exact-head Hosted CI, and independent re-review. No acceptance, merge, bypass, or release implied.
 
 Owner implementation candidate at exact head 1662f4a3e70d236dba1994f054bae90d2c571844; run 46282620242 is terminal success on that head. Earlier failure 46282409206 is for superseded head af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631. Independent Codex review remains required; no acceptance or merge.

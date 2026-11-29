@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w407-0428-348-versionmsg
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -20,19 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** w407-0428-348-versionmsg · **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w407-0428-348-versionmsg  
@@ -94,3 +94,11 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 V2 claim verified against live worker session a08bdff0-189c-4671-87c7-917ad489bbb6 and fresh isolated lane; Flash holds for published-claim verification and GO.
 
 Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance oder Merge-Freigabe. PR #1891 auf Head e426cef3a937c5f42110c09366693104f97a9e16; Run 46274039224 auf exaktem Head, Trusted Plan und PR Selected Checks rot. Pflicht-CI bleibt offen; Owner-Queue OQ-6.
+
+## Handoff-Verifikation 2026-11-29 — Scope-Korrektur offen
+
+- Worker-END für w407 wurde von Flash gemeldet; Live-API zeigt die Session idle. PR #1891 ist OPEN, base `develop`, exakter Head `aa0be5da5f1ae69d23302922b48a072044c449a5`; `git ls-remote` bestätigt denselben Head für `lane-0428-348-versionmsg`.
+- Hosted Run 46287158224 ist terminal failure auf exakt diesem Head. `PR · Trusted Plan` und `PR Selected Checks` sind rot (OQ-6); keine Acceptance oder Merge.
+- Unabhängiger Dateivergleich gegen trusted `develop` zeigt `scripts/pr-gate-coverage.json`: 321 source rows im Base, 166 im PR-Head; 158 Base-IDs fehlen, genau 3 neue karteneigene IDs wurden ergänzt und gemeinsame IDs sind unverändert. Der PR enthält insgesamt 297 additions und 1,799 deletions in vier Dateien.
+- Damit verletzt der Kandidat die Akzeptanz „nur die drei karteneigenen Zeilen ergänzen und alle bestehenden Zeilen erhalten“. Die Produktcode-Änderungen bleiben als Kandidateninhalt erhalten, aber #1891 ist nicht review-/mergefähig.
+- Planstatus ist `review`, nicht accepted. Für eine Korrekturrunde: frisches CLAIM_READY einholen, dann Status `active` publizieren; den Coverage-Katalog auf den aktuellen trusted Base-Stand zurückführen und ausschließlich die drei erlaubten IDs ergänzen. Keine anderen Änderungen oder Scratch-Verzeichnisse anfassen; normal pushen, kein Force-Push/Cherry-Pick. Danach exakte Diff- und Head-CI-Evidence neu prüfen.
