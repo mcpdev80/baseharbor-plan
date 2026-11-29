@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w412-0428-357-candidategates
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Candidate-only gates introduced by a PR run as real blocking checks on that same PR, in addition to every obligation from the…"
 kanban_title: 0428-357 · require candidate-only PR
 priority: "high"
@@ -18,19 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Wartet auf Owner-Integration von Kandidat d6dc3d882 in Draft PR #1894 und anschließende Hosted-CI-Läufe auf gemeinsamem Head. Lane w412 ist idle; Worktree und Branch bleiben für Korrekturen erhalten. Keine Abnahme bis die geforderten Hosted-Gates grün sind."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** w412-0428-357-candidategates · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+    **Waiting:** Wartet auf Owner-Integration von Kandidat d6dc3d882 in Draft PR \#1894 und anschließende Hosted-CI-Läufe auf gemeinsamem Head. Lane w412 ist idle; Worktree und Branch bleiben für Korrekturen erhalten. Keine Abnahme bis die geforderten Hoste…  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w412-0428-357-candidategates  
