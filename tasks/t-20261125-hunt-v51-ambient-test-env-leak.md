@@ -7,9 +7,9 @@ areas: [test-isolation, lifecycle]
 release: v0.4.27
 version: ""
 parent: ""
-owner: 
-kanban_status: planned
-kanban_lane: ready
+owner: w410-0428-331-envleak
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Every raw os.Setenv call in a test.go file carries a paired restore (t.Setenv, defer os.Setenv, or os.Unsetenv), so no ambient…"
 kanban_title: 0428-331 · Ambient os.Setenv leaks
 priority: normal
@@ -23,10 +23,9 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/planned #view/ready #area/lifecycle #area/test-isolation #kind/task
+- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/active #view/active #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w410-0428-331-envleak · **Priority:** normal  
     <!-- /generated:card -->
 
 <!-- generated:card -->
@@ -35,10 +34,10 @@ evidence: []
 <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** unassigned  
+**Owner:** w410-0428-331-envleak  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -97,3 +96,5 @@ Every raw `os.Setenv` call in a `_test.go` file carries a paired restore (`t.Set
 - State: planned (intake pour). No candidate commit, no PR, no `.github` change. Reproduced vs develop tip `99d9ddebcfb6cbd107ec45a6ad5ca6656c04ac82`. Full source: akte [w197-0428-224-intake](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv51-config-env/w197-0428-224-intake.md).
 
 V2 pool refill: prior owner lane-0428-192-hunt-v51-testenv has no live session, worktree, remote branch or PR. Clear stale owner before fresh isolated dispatch; existing test-only scope remains unchanged.
+
+V2-Claim: Dauerhaftes CLAIM_READY von w410 (Handoff 37) bestätigt; Live-Session verifiziert. Produktänderungen erst nach Flash-GO und unabhängiger Prüfung von Owner und Status. .github/** bleibt außerhalb des Scopes.
