@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: mcpdev80 Owner
-kanban_status: review
-kanban_lane: review
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -18,22 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Owner fix required: prevent candidate surfaces from omitting required native gates; re-review exact head."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 Owner · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
+    **Waiting:** Owner fix required: prevent candidate surfaces from omitting required native gates; re-review exact head.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** mcpdev80 Owner  
@@ -90,3 +91,5 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 - State: review candidate; no acceptance, merge, bypass, or release implied. Next: independent Codex review of exact head, then standard merge gates if all pass.
 
 Owner implementation candidate at exact head 1662f4a3e70d236dba1994f054bae90d2c571844; run 46282620242 is terminal success on that head. Earlier failure 46282409206 is for superseded head af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631. Independent Codex review remains required; no acceptance or merge.
+
+Independent Codex review BLOCKED merge at exact head 1662f4a3e70d236dba1994f054bae90d2c571844. Finding: PR-controlled surfaces can omit required native gates; green aggregate checks do not prove complete source coverage. Owner-scope planner fix and negative regression test are required. Preserve current PR and CI evidence; no parallel CI-file edits, no acceptance, no merge.
