@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w408-0428-349-uidparity
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
@@ -18,21 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1893]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "w408 ist idle. Auf frischen CLAIM_READY, normalen develop-Merge und Push mit neuem Hosted CI Lauf auf aktuellem Head oder vollständigen OQ-6-END-Bericht warten."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go
 ---
 
-- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w408-0428-349-uidparity · **Priority:** low  
     **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
+    **Waiting:** w408 ist idle. Auf frischen CLAIM\_READY, normalen develop-Merge und Push mit neuem Hosted CI Lauf auf aktuellem Head oder vollständigen OQ-6-END-Bericht warten.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w408-0428-349-uidparity  
@@ -91,3 +92,5 @@ Read and mutation flows observe the same post-migration config, so a legacy file
 - Current state, branch, PR and evidence links. Newest first.
 
 V2 claim verified against live worker session 93f227cc-1074-47a0-80ec-d42ee452932a and fresh isolated lane; Flash holds for published-claim verification and GO.
+
+w408 ist idle. PR #1893 steht auf Head 730b2684375f91a6c01e77b930fa325b9471632b. Run 46288852567 meldet completed/failure. Für git merge origin/develop, Push und einen neuen Hosted CI Run auf dem aktuellen Head liegt kein Beleg vor. Karte bleibt wartend.
