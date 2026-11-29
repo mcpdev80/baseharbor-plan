@@ -16,7 +16,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 213/363 · **Blocked:** 2 · **Waiting:** 23  
+    **Accepted tasks:** 214/363 · **Blocked:** 2 · **Waiting:** 23  
     **Blocker:** [t-20261124-r28-perses-witness-producer-cli](../tasks/t-20261124-r28-perses-witness-producer-cli.md) — Owner-CI-mapping dependency: scripts/pr-gate-coverage.json:147 requires an Owner-owned source coverage row for internal/metrics/perses\_dashboards\_hosts.go befo…  
     **Blocker:** [t-20261129-full-destroy-candidate-consent](../tasks/t-20261129-full-destroy-candidate-consent.md) — Owner decision required: disposition the new .github/workflows/pr-config-matrix.yml in Demo PR \#185. It is absent from main, its pull\_request branch filter is…  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
