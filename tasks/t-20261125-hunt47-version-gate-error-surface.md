@@ -7,9 +7,9 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w193-0428-224-hunt-v47-intake
-kanban_status: planned
-kanban_lane: ready
+owner: w417-0428-351-vgateerr
+kanban_status: active
+kanban_lane: active
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: low
@@ -24,19 +24,18 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w193-0428-224-hunt-v47-intake · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w417-0428-351-vgateerr · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md)  
-**Owner:** w193-0428-224-hunt-v47-intake  
+**Owner:** w417-0428-351-vgateerr  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
