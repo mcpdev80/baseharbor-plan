@@ -91,3 +91,7 @@ PR #1863 is open at 0eafa9f5a42d and behind develop; Trusted Plan/Selected Check
 The 0428-299 hop report from [Plan PR #178](https://github.com/mcpdev80/baseharbor-plan/pull/178) is preserved at [the historical evidence file](../evidence/w362-0428-299-1863hop/akte.md), with its outdated Plan-validator claim explicitly dated. Independent review confirmed the reported product head and failed run; this evidence does not accept or merge product PR #1863. The card remains in its existing wait state. The separate w219 file in #178 is being evaluated independently before that PR is dispositioned.
 
 The distinct local pre-hop recheck from Plan #184 is also preserved at [w378 historical evidence](../evidence/2026-11-27/0428-299/w378-0428-299-1863pre.md); it was a local no-op recheck, not a new hosted run or separate product qualification.
+
+## Superseded evidence PR disposition — 2026-11-30
+
+Plan evidence PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) and [#184](https://github.com/mcpdev80/baseharbor-plan/pull/184) were closed as superseded after their distinct #299 reports were preserved on main. The original PRs, heads `f08d1c0f45c2076b689103ec03dfdbf02e4185bb` and `1250f02bbf3b98cc8c5ecab992e42924573e5816`, and branch history remain available. Product #1863 remains open; no product acceptance implied.

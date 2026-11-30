@@ -77,3 +77,7 @@ Status correction: this is a sequenced prerequisite wait, not an independent tec
 ## Historical evidence reconciliation — 2026-11-30
 
 The original w219 report from Plan #178/#182 is preserved at [this path](../evidence/2026-11-25/preserved-original/w219-0428-271-0428-286-1820hop.md). The pre-existing same-named file elsewhere contained a Git error, not the report. An independent review verified run [45698338888](https://github.com/mcpdev80/baseharbor/actions/runs/45698338888) failed Trusted Plan and PR Selected Checks (3 success / 2 failure / 24 skipped), rather than the later runtime gates; the two later reports now carry explicit historical corrections. This preserves evidence and does not accept or merge product PR #1820.
+
+## Superseded evidence PR disposition — 2026-11-30
+
+Plan PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) and [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) were closed as superseded after preserving their shared w219 report and reconciling historical run attribution on main. PR heads and branch history remain available. This is not a merge or acceptance of product #1820.
