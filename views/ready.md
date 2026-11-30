@@ -16,3 +16,4 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | [t-20261125-hunt40-realversion-migration-quali](../tasks/t-20261125-hunt40-realversion-migration-quali.md) | 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path | ready | not set | — | — | — |
 | [t-20261125-hunt43-docker-path-config](../tasks/t-20261125-hunt43-docker-path-config.md) | 0428 hunt H-V43: hunt43-docker-path-config | ready | not set | — | — | — |
 | [t-20261128-hunt49-archived-gates-validator-blindspot](../tasks/t-20261128-hunt49-archived-gates-validator-blindspot.md) | 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) | ready | not set | — | — | — |
+| [t-20261130-legacy-upgrade-runtime-findings](../tasks/t-20261130-legacy-upgrade-runtime-findings.md) | Triage preserved legacy upgrade and runtime findings | ready | normal | — | — | — |
