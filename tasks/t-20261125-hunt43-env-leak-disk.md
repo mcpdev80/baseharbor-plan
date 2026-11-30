@@ -110,3 +110,5 @@ Historical evidence [Plan PR #272](https://github.com/mcpdev80/baseharbor-plan/p
 ## Preserved two-runtime scope and historical evidence — 2026-11-30
 
 The substantive Podman FUND-A and Docker FUND-B goal, scope and acceptance were restored from Plan #135 without altering this card’s current owner, wait state or later handoffs. The original investigation from Plan #134 is preserved at [w331 historical evidence](../evidence/2026-11-27/w331-0428-316-hunt43envleak/hunt43-env-leak-disk.md). FUND-C is not included absent a demonstrated untrusted source or privilege boundary. Product PR #1883 currently addresses the Podman path and is not accepted; Docker FUND-B remains separately required.
+
+Plan PRs [#135](https://github.com/mcpdev80/baseharbor-plan/pull/135) and [#134](https://github.com/mcpdev80/baseharbor-plan/pull/134) were closed after their substantive two-runtime acceptance and original investigation were preserved on main. Their original heads and branches remain available. These historical Plan closures do not accept #1883 or the outstanding Docker work.
