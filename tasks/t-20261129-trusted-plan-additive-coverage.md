@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: codex-ci-backlog
-kanban_status: wait
-kanban_lane: wait
+owner: codex-ci-foundation
+kanban_status: active
+kanban_lane: active
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -18,26 +18,25 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910]
 sources: []
 blocker: ""
-wait_reason: "Reconcile remaining CI acceptance with the Owner’s focused-gates policy; #1910 is merged."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** codex-ci-backlog · **Priority:** high  
+    **Owner:** codex-ci-foundation · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
-    **Waiting:** Reconcile remaining CI acceptance with the Owner’s focused-gates policy; \#1910 is merged.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codex-ci-backlog  
+**Owner:** codex-ci-foundation  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
 **Source:** 
@@ -157,3 +156,7 @@ Separate Codex session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned **APPROVE
 ## Same-PR coverage assessment — 2026-11-30
 
 Independent read-only assessment of #1881/#1884 after #1894: candidate coverage can be admitted in the same PR for changed previously unowned paths, preserving trusted mappings. For a new source, existing validation demands at least one trusted focused gate but cannot by itself establish that all necessary surfaces were declared. The remaining 0428-355 acceptance must address this completeness risk under the Owner’s focused-only policy, without requiring a full gate matrix. See the 0428-310 and 0428-292 cards for candidate-specific observations.
+
+## Focused trusted CI follow-up — 2026-11-30
+
+The user-authorized visible desktop chat `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` takes this previously waiting card as `codex-ci-foundation` to prepare a narrowly scoped trusted CI improvement in an isolated worktree. Current #1901 owner w441 has a separate, explicit `cmd/baha` fixture-isolation write-set; preserve that worker and PR. Current trusted base merges candidate coverage additively but cannot replace existing broad mappings with a newly declared focused candidate gate; the #1884 local CI plan is unresolved and #0428-271 unnecessarily selects broad data-capabilities. Design fixed, reviewable focused executor/selection for the actual changed contracts and prove no unrelated required coverage is silently removed. Any reclassification must be technically justified on all affected paths, not merely suppress gates. Maintain same-PR test/CI additions, fail-closed behavior, and parallel work. No product push, CI run, duplicate dispatch, acceptance or merge is implied by this claim.
