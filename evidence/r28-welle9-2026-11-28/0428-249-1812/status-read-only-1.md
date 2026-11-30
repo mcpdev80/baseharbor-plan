@@ -22,20 +22,20 @@ Date (host): 2026-11-28. Scope: OWNER STOP — read-only status report for PR #1
 - No diff: current head == dispatch head. The live branch ref did not move this turn.
 - NOTE (evidence, not an edit): the PR body / prior history describes a one-file `.github/workflows/pre-release-runtime-suite.yml` approved scope; the current PR diff at that head actually contains 19 files, including 14 workflows and `cmd/baha/ci_integration_operator_enabled.go`, a scope expansion beyond that one-file description. The run history carries 38 distinct head SHAs across many past PR events. This akte reports ONLY the current live head c2dd3ff0, which is unchanged.
 
-## 3. Full check list (run 45944501306, PR #1812, run #7957)
+## 3. Full job list (run 45944501306, PR #1812, run #7957)
 
 Source: `gh pr checks 1812 --repo mcpdev80/baseharbor` + `gh api .../actions/runs/45944501306/jobs`. Run event `pull_request`, head_sha `c2dd3ff0...`, status completed.
 
 Totals:
 - SUCCESS: 61
-- SKIPPED: 66
+- SKIPPED: 68
 - FAILURE: 9 (eight runtime Executed jobs plus aggregate `PR Selected Checks` job 140335189160)
 - CANCELLED: 0
-- TOTAL checks listed: 136
+- TOTAL jobs listed: 138
 
 PASS (61, representative): Trusted Plan, Workflow policy, Native gate plan, Source format, Go unit (cli-0..3, owner, packages), Validation (go-vet, ci-actionlint, ci-executor-tests, ci-integration-operator-seam-tests, ci-policy, go-build, pr-planner-tests, receipt-execution-tests), Native · native/docker|podman/data-capabilities, Candidate-added (advisory), Demo Pin, Exact Candidate, Runner Interface, Focused Python, all Selected Core-less docker/podman (foundation..identity-backend + aggregator), all Selected Runtime `resolve_candidate` subjobs (docker + podman, every gate), Podman guided/data-capabilities/failure, Docker data-capabilities/failure/lifecycle/guided.
 
-SKIP (66): all `Selected Core-less ... ${{ matrix.runtime }}` matrix instances, Draft source/routing, Draft Go, Main release source/Go, Exact full Pre-Release, Consumer Pins, Public Contracts, Main release checks, Native Keycloak/Core, Targeted HA docker/podman, Workstation onboarding, validate, Release Source Preflight.
+SKIP (68): all `Selected Core-less ... ${{ matrix.runtime }}` matrix instances, Draft source/routing, Draft Go, Main release source/Go, Exact full Pre-Release, Consumer Pins, Public Contracts, Main release checks, Native Keycloak/Core, Targeted HA docker/podman, Workstation onboarding, validate, Release Source Preflight.
 
 FAIL (9) — eight `Selected Runtime / Executed` jobs and one aggregate, run_id 45944501306:
 1. Executed docker · connectivity — job 140326489447
@@ -88,4 +88,4 @@ The candidate PR #1812 body/prior history references a one-file `.github/workflo
 
 ## END line
 
-END_DONE w400-0428-249-1812heal: read-only status report delivered. head=c2dd3ff04e develop=6944e8761a ancestor=nein checks=61 success / 66 skipped / 9 failure / 0 cancelled blocker=8 Selected-Runtime Executed docker+podman gates plus failed aggregate fail at operator consent boundary (--confirm-candidate / "refusing to record deployment state") + fixture demo-connectivity assertion; external fixture+consent+Owner .github scope, no lane edit. No write/push/rerun performed.
+END_DONE w400-0428-249-1812heal: read-only status report delivered. head=c2dd3ff04e develop=6944e8761a ancestor=nein jobs=61 success / 68 skipped / 9 failure / 0 cancelled blocker=8 Selected-Runtime Executed docker+podman gates fail at operator consent boundary (--confirm-candidate / "refusing to record deployment state") + fixture demo-connectivity assertion; aggregate also failed; external fixture+consent+Owner .github scope, no lane edit. No write/push/rerun performed.
