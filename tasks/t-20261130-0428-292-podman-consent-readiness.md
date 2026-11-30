@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md"]
 ---
 
 - [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
     **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -90,3 +90,8 @@ The focused rootless Podman remote-consent test reaches application readiness an
 - This task contributes to the existing PR #1918; do not create a second integration PR. Coordinate the push against the parent Desktop owner's other disjoint PR work.
 - Flash dispatches only after the Plan card is published and a worker publishes a complete claim for the exclusive file. Luna publishes active owner before Flash GO. No edits before GO.
 - Handoff must include exact new head, branch, changed-file list, test ID, terminal Podman/Docker candidate jobs, and run URLs. Parent PR acceptance remains tracked on 0428-292.
+
+
+## Luna disposition after Flash Handoff 1022 — 2026-11-30
+
+The v2 report corrects the baseline run and establishes a safe, test-owned cleanup defect. Once a fresh isolated lane publishes CLAIM_READY and Luna publishes the active owner, GO is authorized only for a bounded cleanup correction in `cmd/baha/app_remote_candidate_consent_linux_test.go`: remove entries only when the lane can prove they belong to this nonce-bound test invocation; preserve ambiguous/foreign entries and never recursively reset the shared root. The lane may continue read-only diagnosis of `restoreRemoteApplication -> requireCapability -> LiveCapabilities`; the three candidate explanations remain unproven, so no readiness edit is authorized. Do not commit/push or trigger Hosted CI for a cleanup-only candidate; wait for a separately reviewed readiness cause and one coherent final candidate. The former w454 session is absent from live API/pool; preserve its worktree and do not infer END or authorize cleanup.

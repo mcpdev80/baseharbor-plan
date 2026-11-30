@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w456-0428-362-1890delta
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Assess the current develop delta for PR #1890 at head 57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29 against develop…"
 kanban_title: 0428-362 · inspect PR 1890 develop delta
 priority: normal
@@ -19,21 +19,22 @@ prs: [mcpdev80/baseharbor#1890]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-362-develop-delta.md"]
 ---
 
-- [ ] t-20261130-diagnose-1890-develop-delta · 0428-362: inspect develop delta #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261130-diagnose-1890-develop-delta · 0428-362: inspect develop delta #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w456-0428-362-1890delta · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-362-develop-delta.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w456-0428-362-1890delta  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
 **Source:** 
@@ -71,3 +72,8 @@ Assess the current develop delta for PR #1890 at head `57c4a476e285bdcfa9f6aa302
 
 - Baseline: PR #1890 is OPEN/BEHIND at `57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29`; current develop observed as `59205b274d004dc7c71bd6e114660e9c73440267`. Existing task says next implementation step is normal develop synchronization after a seat is available.
 - Dispatch only as a read-only diagnostic after the card is Ready and its claim is published; do not duplicate or perform the synchronization.
+
+
+## Luna acceptance and product disposition — 2026-11-30
+
+The read-only diagnostic is accepted with the GitHub Compare correction (36, not 34, develop commits behind because the worker's local checkout was shallow). GitHub currently reports `MERGEABLE`, 6 ahead/36 behind, and no changed-path overlap. The parent product card t-20261126-hunt46-collectable-orphans-reserved-namespace remains open/review; no merge or CI is authorized until its documented trusted-planner Owner prerequisite is met.

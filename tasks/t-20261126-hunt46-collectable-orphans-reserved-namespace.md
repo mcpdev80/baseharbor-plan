@@ -99,3 +99,8 @@ END v2 und eigener Hosted-Run gegen exakten Remote-Head 57c4a476e285bdcfa9f6aa30
 ## Historical reissue report retained — 2026-11-30
 
 The original corrected report from Plan #147 head `3a560adde4cef48bc8ce3c5a577e65e7dd58905e` is preserved at [w339 reissue report](../evidence/2026-11-27/w339-0428-327-reissue132/akte.md). It supersedes the earlier contrary historical conclusion about the crafted reserved namespace; its code and CI observations remain bound to the historical refs in the report, not current qualification of product #1890. Plan #147 carries a much larger historical stack that still requires disposition, so this preservation does not close it. The product card and PR remain open and unaccepted.
+
+
+## Luna disposition — PR #1890 ancestry diagnosis, 2026-11-30
+
+The bounded read-only 0428-362 report is accepted and archived at [0428-362 exact-head evidence](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-362-develop-delta.md). GitHub Compare reports PR #1890 head `57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29` 6 ahead/36 behind current develop `59205b274d004dc7c71bd6e114660e9c73440267`, with the three PR files not overlapping develop's changed paths and current GitHub mergeability `MERGEABLE`. The local 6/34 count and merge-tree result are not relied upon because the shared checkout is shallow. The normal develop sync remains held until the trusted-planner Owner prerequisite recorded above is available; remeasure immediately before any later sync. No push, CI, acceptance or merge was performed.
