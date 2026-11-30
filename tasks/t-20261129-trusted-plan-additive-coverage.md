@@ -111,3 +111,7 @@ PR #1894 merged at develop `5d7386ff`. PR #1901 run [46311565846](https://github
 ## Executor regression candidate — 2026-11-30
 
 Focused follow-up [PR #1910](https://github.com/mcpdev80/baseharbor/pull/1910) is draft at `6f27511291ecf16a50b5540f4b45ebfe84032826`. It updates only the ordinary Go-test deletion expectation and retains the separate fail-loud negative coverage for unknown product/native sources. The original targeted test was reproduced failing on develop. The ready-PR plan has no selected runtime gates but selects planner and executor validation suites; assess their cost before enabling it. The PR remains unqualified; no merge or card closure is implied.
+
+## Temporary CI PR disposition — 2026-11-30
+
+Closed [#1896](https://github.com/mcpdev80/baseharbor/pull/1896) and [#1897](https://github.com/mcpdev80/baseharbor/pull/1897) as temporary verification PRs after #1894 merged. Both PR descriptions explicitly prohibit merging; #1896 exercised the draft CI repair, and #1897 was a conservative-floor canary. All observed runs were terminal. Their heads `a4e5bf32162eabe435bf84d1efd8deaeec55da52` and `a03bb328e108ca5c578854b908355c532315cc22`, branches and history remain available. This disposition does not accept 0428-355 or 0428-356, and does not assert that either experiment qualifies the merged candidate.
