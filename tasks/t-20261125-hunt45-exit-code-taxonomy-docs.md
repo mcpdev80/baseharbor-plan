@@ -86,3 +86,7 @@ Document the baha process exit-code taxonomy at the user-facing surface: 0 succe
 ## Handoff to Codeman (2026-11-29)
 
 PR #1866 is open at 5974c2d80df8396c6434ec511dcb719d18ba73e1, replacing the stale 3702c095 head previously listed. Docker and Podman data-capabilities selected runtime checks fail. Investigate current logs and qualify the corrected head.
+
+## Historical Plan evidence reconciliation — 2026-11-30
+
+Independent Codex is reconciling existing Plan PR [#277](https://github.com/mcpdev80/baseharbor-plan/pull/277), which contains historical evidence for product PR #1866 at `5974c2d80df8396c6434ec511dcb719d18ba73e1` and failed run [46185490062](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062). Its provenance text incorrectly says Plan #273, which is a different PR; the existing #277 branch is being corrected without removing the historical record. This evidence-only work does not claim the product implementation or alter this card’s waiting dependency. #1884 remains open, so any fix claim must remain candidate-only until verified.
