@@ -50,6 +50,7 @@ Init J-Commerce and inspect queue default, Runtime API operation discovery and l
 
 ## Acceptance
 
+- When replaceable RabbitMQ is positively identified, preselect Messaging Queue with a reason; absent or ambiguous evidence leaves it optional and unselected. Queue selection must not broaden runtime.create grants.
 - Ensure provider suggestions and default selections are consistent with confidence and show why. Runtime operation grants are least privilege, tied to observed consumers or affirmative explicit selection. No automatic broad permission to unrelated services; negative security tests.
 - Preserve existing BaseHarbor safety, immutable candidate consent, source ownership and shared-provider isolation. Never bypass preflight or delete foreign resources.
 - Include positive/negative regressions and classify baseline-red vs candidate-green.
@@ -80,3 +81,7 @@ status_note: "owner-verified order 06:5xZ: #1865 ACCEPT c651db3/run 45868149534 
 ## Handoff to Codeman (2026-11-29)
 
 PR #1864 is open at b9675cc0b6dc and behind develop. The prior handoff flags foreign commits and disjoint ancestry. Inspect the protected workspace and consider a fresh replacement branch/PR under repository rules; no force push. Preserve original evidence.
+
+## Historical Plan acceptance disposition — 2026-11-30
+
+Plan PR #144 proposed the explicit RabbitMQ criterion above; it is recorded here without changing this card’s existing owner or wait state. Product PR #1864 remains open and requires its own current candidate and qualification.

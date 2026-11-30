@@ -81,3 +81,7 @@ One or two sentences: the observable outcome.
 ## Handoff to Codeman (2026-11-29)
 
 PR #1862 is open at 5c20c2e322c5 and behind develop; Trusted Plan/Selected Checks failed. Recheck current head and catalog dependencies.
+
+## Historical finding evidence — 2026-11-30
+
+The original w335 report from Plan #138 is preserved at [the historical evidence](../evidence/2026-11-26/w335-0428-318-lowpair/hunt43-low-severity-pair.md). Its newline-guard claim needs verification against the cited source before reuse. This does not accept product #1862 or alter the existing wait state.
