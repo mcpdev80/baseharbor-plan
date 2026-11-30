@@ -45,6 +45,8 @@ evidence: []
 After 0428-355 reaches a stable terminal Plan state, determine whether edits to the native gate catalog/planner select the checks needed to validate those same mechanisms. Avoid duplicating 0428-355 evidence; report only remaining self-selection gaps against the resulting current develop.
 
 ## Scope
+
+- Execution: read-only
 - Inspect scripts/pr-native-gate-plan.py, scripts/pr-gate-plan.py, scripts/pr-gate-coverage.json, the relevant selector tests and the CI job that consumes their output, at one measured develop SHA after the 0428-355 dependency is accepted/closed.
 - Trace the source paths changed by catalog/planner maintenance to selected validation/native checks and their triggers. Use existing PR evidence only; do not execute the planner or tests.
 - No edits to scripts/**, .github/**, tests, CI, or PRs. This is a read-only diagnosis because those change surfaces are Owner-controlled.

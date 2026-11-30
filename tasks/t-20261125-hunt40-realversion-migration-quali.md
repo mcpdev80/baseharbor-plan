@@ -43,6 +43,8 @@ evidence: []
 Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qualification and show which real-version stages already have executable hosted evidence routes.
 
 ## Scope
+
+- Execution: read-only
 - Inspect docs/spec/core-provider-update-v1.md, the cited H-V40 evidence/acceptance record, directly relevant migration tests, and existing Docker/Podman qualification declarations at a measured develop SHA.
 - Map Keycloak recreate and HA rolling migration plus PostgreSQL minor upgrade through preflight, apply, verify and recovery expectations to exact test/gate/trigger declarations.
 - Do not run migration tests, start runtimes, dispatch CI or change product/workflow files. This is a preflight diagnosis, not qualification.

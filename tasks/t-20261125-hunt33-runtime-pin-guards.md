@@ -43,6 +43,8 @@ evidence: []
 Check whether the current CI/runtime workflows make their Docker, Compose and Podman prerequisites explicit and fail clearly when a binary is absent.
 
 ## Scope
+
+- Execution: read-only
 - Inspect the current develop workflow declarations and directly referenced setup/helper files for Docker, Compose and Podman.
 - Record runner image/label, installation or image-provided assumption, version pin/guard behavior and exact file:line evidence.
 - Separate Owner-controlled .github/** follow-up from any already-existing product-side evidence. No edits or workflow changes.

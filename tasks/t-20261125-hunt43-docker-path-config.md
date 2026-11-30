@@ -43,6 +43,8 @@ evidence: []
 Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the card finding cannot be substantiated.
 
 ## Scope
+
+- Execution: read-only
 - Locate the original H-V43 intake/evidence for the Docker path/config finding; distinguish it from the separate environment-injection and H-V43 low-pair findings.
 - At one measured develop SHA, inspect only the exact source sites named by that original finding and any directly relevant regression evidence.
 - If no distinct source witness exists or the finding duplicates a resolved card, report that; do not invent a defect or expand into a general Docker hunt.

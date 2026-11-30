@@ -48,6 +48,8 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer BaseHarbor) and what to do next.
 
 ## Scope
+
+- Execution: read-only
 ## Scope — current bounded read-only round (2026-11-30)
 
 - Inspect only PR #1901 at measured head 08510d6bc1efaf4a5d15748ef440088e16aeeb64, current develop 59205b274d004dc7c71bd6e114660e9c73440267, and exact-hosted failure evidence from Run 46508881423.

@@ -43,6 +43,8 @@ evidence: []
 Trace the current zsh/fish validation-matrix path and determine the exact result when a required shell binary is unavailable.
 
 ## Scope
+
+- Execution: read-only
 - Inspect the current develop workflow cell declarations and directly invoked validation/test fixture scripts.
 - Cite the binary lookup, skip/fail branch, and caller/trigger with exact file:line references.
 - Keep any .github/** correction as an Owner recommendation. No edits, tests, CI, or PR actions.
