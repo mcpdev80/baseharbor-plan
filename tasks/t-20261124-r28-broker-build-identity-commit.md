@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: codex-broker-desktop
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
@@ -18,21 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Upstream catalog baseline t-20261124-gate-catalog-baseline-1820 remains in wait. The user-authorized desktop session was recorded at initial claim, but no current session or progress witness is available; preserve this routing owner and do not dispatch duplicate implementation."
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** codex-broker-desktop · **Priority:** normal  
+    **Waiting:** Upstream catalog baseline t-20261124-gate-catalog-baseline-1820 remains in wait. The user-authorized desktop session was recorded at initial claim, but no current session or progress witness is available; preserve this routing owner and do…  
     **Needs:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
 **Owner:** codex-broker-desktop  
@@ -89,3 +90,5 @@ GitHub shows open [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) head
 Independent review located the historical broker implementation and tests at product commit `28803d11027197e7734fb3ec94bef9b34e224b0d`; current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` still discards both commit values. Current #1820 carries unrelated Perses content and must be preserved for 0428-181. The user-authorized visible Codex desktop review chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` takes 0428-271 as `codex-broker-desktop` for an isolated, forward-only recovery and its own appropriately scoped PR. Live Codeman session inventory showed no 0428-271 worker at claim time. No duplicate implementation should be dispatched while that chat is active. Review against current source, preserve the exact agreed empty-commit semantics, and independently qualify the correct code/tests and focused CI before merge; no large CI. This claim does not accept the task or authorize changes to the #1820 branch.
 
 The current #1820 is retained only as a historical reference above; its present diff is a Perses consumer and therefore is no longer listed as this broker card’s PR. The recovered broker change needs its own accurately scoped PR before review and acceptance.
+
+PO Handoff 755: the prior owner-authorized desktop claim is preserved as assignment history, but current Codex TUI/live inventory cannot verify an active working session, and the required catalog baseline remains in wait. Set card to wait pending both dependency resolution and a fresh desktop CLAIM_READY/progress witness; no duplicate Codeman implementation is authorized.
