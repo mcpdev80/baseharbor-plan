@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w417-0428-351-vgateerr
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: low
@@ -18,22 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1901]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Root-cause evidence requires correction: exact Hosted Run 46391594581 reports target company-dev is not configured, while the CI reset log says full dedicated-runner cleanup; root cause remains unresolved pending a live read-only recheck."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w417-0428-351-vgateerr · **Priority:** low  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
+    **Waiting:** Root-cause evidence requires correction: exact Hosted Run 46391594581 reports target company-dev is not configured, while the CI reset log says full dedicated-runner cleanup; root cause remains unresolved pending a live read-only recheck.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
@@ -134,3 +135,9 @@ PR #1901 remains open at exact head `89b9c755a6d2b04553d75d04074d09ef4ee62880`. 
 Run [46391594581](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581) on #1901 head `89b9c755a6d2b04553d75d04074d09ef4ee62880` fails `TestBahaStatusDatabaseDashboardsExposesUnavailableDatabases` and `TestBahaStatusDatabaseDashboardsUnverifiedTargetFailsClosed` at initial resolution because target `company-dev` is not configured. The `app_perses_cli_test.go` and `target_test_helpers_test.go` blobs are byte-identical between this candidate and develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`; both failing tests use target resolution without the explicit `configureTestTarget`/target-environment isolation visible in the neighboring `TestBahaStatusPersesNotConfiguredWhenUnselected`. `effectiveTarget` reads `BASEHARBOR_TARGET`, and another integration helper sets that process variable. #1901 does change `target.go`, but its diff adds classification only for a config version-mismatch error; it does not directly alter the missing-target branch. These facts support a fixture-isolation hypothesis; they do not prove which earlier test leaked state or substitute for a focused reproduction. No tests, fixes, reruns or worker interventions were performed by this read-only analysis.
 
 Independent read-only follow-up agrees the two failing dashboard tests do not establish a test-local target fixture. Existing `configureIsolatedTestTarget(t)` clears `BASEHARBOR_TARGET`, `BASEHARBOR_STATE_DIR` and `BASEHARBOR_ENV` and creates an isolated target; using it in each affected test is a concrete test-only candidate, subject to focused reproduction and review. The logs do not identify whether `company-dev` came from the host or a prior test, so the exact leak source remains unproven. No product/test edits or CI runs were made by this assessment.
+
+PO recheck 2026-11-30: do not accept the runner-persistent-version-2 diagnosis. Exact Run 46391594581 at head 89b9c755a6d2b04553d75d04074d09ef4ee62880 reports target "company-dev" is not configured, not unsupported config version 2. The same job logged Reset persistent runner state as full dedicated-runner cleanup; current develop scripts/ci-runtime-reset.sh:238-250 removes the XDG baseharbor config path on full cleanup. The evidence cites ci.yml:390, but the unit test is at .github/workflows/ci.yml:414-416. Local reproduction is not Hosted qualification and does not match the observed error. Root cause remains unresolved; require exact environment/test-fixture trace before product or Owner-scope changes. No acceptance or merge.
+
+## PO root-cause evidence review — 2026-11-30
+
+Run [46391594581](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581) fails `validate` at exact PR head `89b9c755a6d2b04553d75d04074d09ef4ee62880`; the two dashboard tests report `target company-dev is not configured`, not `unsupported BaseHarbor config version 2`. The same run logged the reset as `full dedicated-runner cleanup`; current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` calls `go test ./...` at `.github/workflows/ci.yml:414-416`, and `scripts/ci-runtime-reset.sh:238-250` removes the BaseHarbor XDG config tree for an unscoped full cleanup. The worker's report cites `ci.yml:390`, which is the documentation-validation step, and its local version-2 reproduction does not match the Hosted error or establish qualification. Root cause remains UNKNOWN. Recheck the exact test fixture and inherited `BASEHARBOR_TARGET`/XDG state with a file:line chain and compare against the exact Hosted logs before proposing any product or Owner-scope change. No acceptance or merge.
