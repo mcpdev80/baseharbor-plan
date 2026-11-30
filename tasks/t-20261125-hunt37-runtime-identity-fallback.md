@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1875, mcpdev80/baseharbor#1876, mcpdev80/baseharbor#1877]
 sources: []
 blocker: ""
-wait_reason: "Owner catalog freeze-lift and trusted develop registration remain pending. Exact-head receipts: #1875 head 254621f5655051d087d79fb7668b683dcfda5b93 run 45993507477 completed/failure; #1876 head 98cb8a725ac78e56959ead4dd6b7757ebabde856 runs 45993371732 and 45996668742 completed/success, catalog-only and not merged to develop; #1877 head 013fdfb82cf9dcab862aa430459bd880c0a806fd run 45998693008 completed/failure (PR · Trusted Plan and PR Selected Checks failed). Runs 45993109149 and 45994654068 are #1874 receipts on head b143395545bd2c5c4bd637ad476a5c4cc78630a4 and do not witness 0428-307."
+wait_reason: "Owner catalog freeze-lift and trusted develop registration remain pending. Receipts: closed duplicate #1875 head 254621f5655051d087d79fb7668b683dcfda5b93 run 45993507477 completed/failure; #1876 head 98cb8a725ac78e56959ead4dd6b7757ebabde856 runs 45993371732 and 45996668742 completed/success, catalog-only and not merged to develop; #1877 head 013fdfb82cf9dcab862aa430459bd880c0a806fd run 45998693008 completed/failure (PR · Trusted Plan and PR Selected Checks failed). Runs 45993109149 and 45994654068 are #1874 receipts on head b143395545bd2c5c4bd637ad476a5c4cc78630a4 and do not witness 0428-307."
 resolution: ""
 evidence: []
 ---
@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** w397-0428-307-idfallback  
     **PR:** [baseharbor#1875](https://github.com/mcpdev80/baseharbor/pull/1875), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876), [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
-    **Waiting:** Owner catalog freeze-lift and trusted develop registration remain pending. Exact-head receipts: \#1875 head 254621f5655051d087d79fb7668b683dcfda5b93 run 45993507477 completed/failure; \#1876 head 98cb8a725ac78e56959ead4dd6b7757ebabde856 runs…  
+    **Waiting:** Owner catalog freeze-lift and trusted develop registration remain pending. Receipts: closed duplicate \#1875 head 254621f5655051d087d79fb7668b683dcfda5b93 run 45993507477 completed/failure; \#1876 head 98cb8a725ac78e56959ead4dd6b7757ebabde85…  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -126,6 +126,10 @@ Cast from hunt H-V37 (akte plan main 687af1678, evidence/r28-welle6-2026-11-26/b
 
 ## Current PR receipt (2026-11-27)
 
-- #1875 is the open implementation + focused-regressions PR at head 254621f5655051d087d79fb7668b683dcfda5b93; run 45993507477 failed the trusted develop-catalog gate.
+- #1875 was the implementation + focused-regressions PR (closed as an identical duplicate of #1877 on 2026-11-30) at head 254621f5655051d087d79fb7668b683dcfda5b93; run 45993507477 failed the trusted develop-catalog gate.
 - #1876 is held after Codex review at head 98cb8a725ac78e56959ead4dd6b7757ebabde856; review evidence: https://github.com/mcpdev80/baseharbor-plan/blob/ff473fde6a6bdf8f17b28caacf186c8fe1d65b14/evidence/2026-11-27/0428-307/pr1876-exacthead-review.md.
 - #1877 is the canonical-identity reissue carrier at head 013fdfb82cf9dcab862aa430459bd880c0a806fd; run 45998693008 failed because the trusted develop catalog does not yet declare runtime-gate ownership for the changed source files.
+
+## Duplicate PR disposition — 2026-11-30
+
+After independent review and exact file-blob comparison, [#1875](https://github.com/mcpdev80/baseharbor/pull/1875) was closed as superseded by the canonical-identity reissue [#1877](https://github.com/mcpdev80/baseharbor/pull/1877). Both heads have identical blobs for `cmd/baha/app_workload.go`, `cmd/baha/app_workload_runtime_identity_fallback_test.go` and `scripts/pr-gate-coverage.json`; #1875 head `254621f5655051d087d79fb7668b683dcfda5b93` and its branch/history remain available. #1877 stays open and is not qualified or merged; separate catalog PR #1876 also stays open. Closing #1875 does not accept this card or assert that the product fix has landed.
