@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: codex-ci-backlog
-kanban_status: wait
-kanban_lane: wait
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
@@ -19,20 +19,19 @@ prs:
   - mcpdev80/baseharbor#1884
 sources: []
 blocker: ""
-wait_reason: "No matching live lane for the existing codex-ci-backlog claim (Handoff 725); reconcile the stale claim. Requeue for Flash dispatch when a verified suitable seat is available."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/wait #view/wait #area/cli #kind/bug
+- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** normal  
     **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
-    **Waiting:** No matching live lane for the existing codex-ci-backlog claim (Handoff 725); reconcile the stale claim. Requeue for Flash dispatch when a verified suitable seat is available.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -104,3 +103,7 @@ No live lane matches the prior `codex-ci-backlog` owner, so the card is set to `
 ## Name-resolution regression follow-up — 2026-11-30
 
 Independent review approved the narrow wording change at `f841cc9c3f67119593cf9760766533546dc8f4e9` but found its first test only checked the message and did not isolate `BASEHARBOR_STATE_DIR`. Local follow-up `7877c7bbe422c5c913738cb23755ce2211b75456` isolates that state and adds a resolver-level comparison in an initialized repository: the named unregistered apply fails closed with guidance, while repository apply without NAME resolves the expected identity. `gofmt`, diff-check and compile-only `go test -c ./cmd/baha` passed; the test was not executed. A fresh independent review is pending, as are full remote-route evidence, correct focused coverage and final Hosted qualification. No product push or CI run.
+
+## Desktop-session clarification — 2026-11-30
+
+The prior Handoff 725 treated `codex-ci-backlog` as a missing Codeman lane. It is the user-authorized Codex desktop session actively working on this card in `/home/marcel/dev/codex-consent-1884`; it is not expected to appear in Codeman’s worker pool. The exact local candidate is `7877c7bbe422c5c913738cb23755ce2211b75456`. Do not dispatch a duplicate #1884 implementation while this active session is working. The code is unpushed and unqualified; independent review, remote-route evidence and focused CI mapping remain outstanding.
