@@ -46,7 +46,11 @@ Implement opt-in alert notification routing. No route configured means no extern
 
 ## Scope and file ownership
 
-Own routing integration/tests; do not assume Alertmanager exists or default external notification. Inspect the current Core source before implementing; use existing provider/capability, ownership, TLS and lifecycle contracts. Coordinate shared registry, CLI, CI and generated docs with their owners. Preserve unrelated work.
+Phase 1 is a read-only compatibility inspection of current Core/Prometheus alert routing. It establishes whether a compatible Alertmanager exists and proposes an exact implementation write set. No source changes during this phase.
+
+Phase 2 may begin only after Luna publishes the exact `Owned files or areas` below from a verified CLAIM_READY and Flash issues GO. Only those individually named files may change; add required tests in the same PR and preserve unrelated work. Use existing provider/capability, ownership, TLS and lifecycle contracts. Coordinate shared registry, CLI, CI and generated docs with their owners.
+
+- Owned files or areas: none authorized yet; Phase 2 file list is pending Luna’s review of CLAIM_READY. Do not select or edit files independently.
 
 ## Verified starting points and bounded implementation
 
@@ -81,4 +85,4 @@ Supersedes [t-20261113-r28-grafana-contact-routing](t-20261113-r28-grafana-conta
 
 ## Coordinator disposition — 2026-11-30
 
-Both encoded prerequisites, 0428-073 (`t-20261114-r28-perses-alerts`) and 0428-089 (`t-20261114-r28-perses-secure-access`), are accepted. Owner decision queue-124 is resolved and already defines opt-in routing with no external notifications when no route is configured. The former wait is cleared; this card is planned/ready for its existing bounded compatibility check and implementation. Preserve the opt-in and secret-handling requirements above.
+Both original prerequisites, 0428-073 (`t-20261114-r28-perses-alerts`) and 0428-089 (`t-20261114-r28-perses-secure-access`), are accepted. Owner decision queue-124 defines opt-in destinations and no external notification without a configured route. The implementation card is Ready. Flash has prepared w473 for the card’s existing compatibility-inspection phase; Luna will fix the exact implementation write set from its CLAIM_READY before any product edits. Preserve the opt-in and secret-handling requirements above.
