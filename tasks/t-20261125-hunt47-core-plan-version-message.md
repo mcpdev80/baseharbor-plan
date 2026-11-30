@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupd
     <!-- generated:card -->
     **Owner:** w474-0428-348-sync · **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -113,3 +113,6 @@ Flash-END v5 gegen Remote verglichen: trusted develop-Katalog 321 Basiszeilen (H
 ## Luna correction-round dispatch — 2026-12-01
 
 Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1891 head `9d333244` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w474 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1891 branch, then normal push and exact-head Hosted checks. The task’s three disjoint catalog row IDs remain the only product write scope; conflicts mean abort/STOP. No acceptance or merge.
+
+
+Flash-Nachtrag nach Handoff 1271: PR #1891 Run 46534740754 ist terminal fehlgeschlagen. Job 142257720813 scheitert an fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers` (`cmd/baha/context_terminal_test.go:467`); Job 142257720839 meldet zusätzlich `selected candidate gates missing executable declarations: atomic/docker/data-capabilities`. Das sind zwei unabhängige Blocker: Owner-Queue Runner-Umgebung und Dispatcher-Korrektur 0428-367. Kein unveränderter Rerun. w474 bleibt bis zu gesichertem END im bisherigen Claim; danach Karte auf `blocked`, bis beide Trigger erfüllt sind.

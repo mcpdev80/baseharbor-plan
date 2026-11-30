@@ -115,3 +115,6 @@ Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and cur
 ## Luna-Disposition nach Handoff 1265 — 2026-12-01
 
 Flash verifizierte END für w475 und gab die Lane frei. PR #1890 Head `6a0f494ce9d805244122c3915aa8daad91fb916e`, Run 46533406090: `PR · Affected Go packages` ist rot, weil `TestEndToEndInstalledZshAndFishWrappers` zsh und fish voraussetzt, die in dieser Runner-Zelle fehlen; alle übrigen berichteten Gates am exakten Head waren grün. Das ist der bereits in QUEUE.md dokumentierte Owner-scope Runner-/Test-Routing-Blocker, nicht der Dispatcher-Fix 0428-367. Karte 0428-327 daher `blocked`; Trigger ist Owner-Korrektur oder genehmigte, coverage-erhaltende Test-Routing-Lösung. Keine unveränderte Wiederholung.
+
+
+Flash-Nachtrag nach Handoff 1271: Attempt 2 für Run 46533406090 ist terminal `failure`; Job 142265413767 meldet `TestEndToEndInstalledZshAndFishWrappers` und `context_terminal_test.go:467: zsh is required` / `exec: zsh: executable file not found in PATH`. Der bereits dokumentierte Owner-Queue-Runner-Blocker bleibt; keine neue Runde bis zur Korrektur.
