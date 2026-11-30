@@ -84,3 +84,7 @@ PR [#1899](https://github.com/mcpdev80/baseharbor/pull/1899) advanced by normal 
 ## Documentation qualification — 2026-11-30
 
 Hosted run [46378346465](https://github.com/mcpdev80/baseharbor/actions/runs/46378346465) completed SUCCESS on PR #1899 head `bdd958e86db49dc9fc32462acd7e9dfa40f94f6f` against develop `5d7386ffed4531afe264a4195271cd19f9c5cb73`: documentation audit, EN/DE strict builds, Pages candidate build and `PR Selected Checks` all passed. GitHub reports the required check from Actions integration 15368 and PR merge state CLEAN. No runtime gate executed. The implementing Codex session cannot supply its own independent final review; review of the full current two-file candidate remains outstanding before merge and closure.
+
+## Independent review correction — 2026-11-30
+
+Independent Codex review of head `bdd958e86db49dc9fc32462acd7e9dfa40f94f6f` returned REVISE: the acceptance criteria require both language pages to reference the object-storage acceptance workflow, which was absent. The review checked the complete two-file diff, source references and successful Hosted run; this is not acceptance for a later head. Follow-up commit `4d8444d27df9bbaded0fdf41f38cdb4eec01a854` names `.github/workflows/runtime-s3-acceptance.yml` on both pages, retaining the corrected tutorial links. Normal push triggered the targeted documentation run [46378973057](https://github.com/mcpdev80/baseharbor/actions/runs/46378973057), currently in progress. Independent re-review of the final head and terminal required checks remain pending.
