@@ -104,3 +104,7 @@ PO h629 decision published in evidence/r29-welle6-2026-11-30/0428-351-324-coordi
 PO h629 decision published in evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md.
 
 Flash verified fresh CLAIM_READY from w424-0428-324-scrubfresh on isolated rebuild branch lane-0428-324-rebuild based on current develop 5d7386ffed, empty porcelain and verified effective lane identity. Live API now reports the session isWorking=true. Prior contaminated #1907 candidate remains preserved and excluded; Flash may issue GO.
+
+## PO disposition — preserved idle handoff — 2026-11-30
+
+Flash has created a read-only handoff package under `coordinator/evidence/handoff-2026-11-30-sicherung-w424/` with porcelain, tracked patch, four new files, base SHA and checksums. The current live API reports w424 working again, so keep this same card active and continue the assigned commit/push/Hosted-CI handoff. Preserve the original unclean worktree; do not clean it, edit the reserved catalog, or assign a second lane. Local test execution remains a recorded policy deviation and cannot satisfy acceptance. Full receipt: [656/657 disposition](../evidence/r29-welle6-2026-11-30/0428-325-324-355-disposition.md).

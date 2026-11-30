@@ -119,3 +119,7 @@ Closed [#1896](https://github.com/mcpdev80/baseharbor/pull/1896) and [#1897](htt
 ## Assignment clarification — 2026-11-30
 
 `codex-ci-backlog` is the Owner-authorized independent Codex desktop session, not a Codeman worker or Flash child. This session owns only the focused executor test follow-up in PR #1910; w417 retains its existing #1901 assignment. An absent Codeman worker session for this owner is expected. Draft run [46377421198](https://github.com/mcpdev80/baseharbor/actions/runs/46377421198) passed its single draft job; ready-PR required checks and review remain outstanding. Two targeted local tests passed; hosted acceptance remains outstanding.
+
+## PO disposition — focused regression follow-up — 2026-11-30
+
+Keep this Owner/Codex-owned card active against draft PR #1910 at exact head `6f27511291ecf16a50b5540f4b45ebfe84032826`; do not dispatch a duplicate worker. Hosted run `46377421198` passes only `PR · Draft source and routing`; `PR Selected Checks` and substantive checks are skipped, so the PR is unqualified and the card is not accepted or closed. Reconcile the PR and card only after the Owner/Codex candidate is finalized and exact-head required checks plus independent review are available. Full disposition: [656/657 receipt](../evidence/r29-welle6-2026-11-30/0428-325-324-355-disposition.md).
