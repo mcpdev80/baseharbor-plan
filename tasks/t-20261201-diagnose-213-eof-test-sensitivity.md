@@ -1,0 +1,80 @@
+---
+id: t-20261201-diagnose-213-eof-test-sensitivity
+card_number: "0428-366"
+card_short_title: "prove trust EOF test"
+type: task
+areas: [cli]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: "Satisfy the explicit failing-before evidence criterion for 0428-213 by proving, in Hosted CI, that its existing EOF regression…"
+kanban_title: 0428-366 · prove trust EOF test
+priority: "high"
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: [mcpdev80/baseharbor#1920]
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+---
+
+- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/task
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
+    **Ready to assign** · prerequisites accepted  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Satisfy the explicit failing-before evidence criterion for 0428-213 by proving, in Hosted CI, that its existing EOF regression tests fail when the production EOF guard is deliberately broken. This is a separate, evidence-only mutation candidate; PR #1920 and its source remain unchanged.
+
+
+## Scope
+
+- In scope: one temporary mutation to `cmd/baha/trust.go` on a unique evidence-only branch based on candidate `0cf0e3aaf3a88b249532c71b680340b523711085`; break only the interactive EOF guard so the existing 0428-213 test(s) fail. Identify exactly one existing Hosted CLI shard that runs the target tests. Use an existing supported PR/CI route to execute that shard and observe it to terminal.
+- Out of scope: any change to PR #1920, other source/test/workflow/catalog files, local test execution, broad/full CI matrix, new CI infrastructure, merge, or product acceptance. Do not reuse/overwrite a branch. Close the temporary PR after the run is recorded, without merge.
+- Execution: temporary mutation in a separately isolated branch only; no candidate/product branch edits.
+
+## Acceptance
+
+- Before dispatch, prove from the existing shard planner that exactly one CLI shard owns at least one of the 0428-213 EOF tests.
+- The Hosted run is tied to the exact temporary mutation SHA; its terminal job log names the targeted test and shows the expected failure caused by the broken EOF guard, with no unrelated failure used as proof.
+- Record run ID, exact SHA, selected shard, named test(s), failure lines, trigger and PR link.
+- Confirm PR #1920 remains unchanged at `0cf0e3aaf3a88b249532c71b680340b523711085`; close the temporary PR without merging after evidence is captured.
+- If a one-shard existing Hosted route is unavailable, stop and report; do not broaden to full CI or edit workflows.
+- Save the evidence at `evidence/2026-12-01/0428-366-mutation-run.md` in baseharbor-plan.
+
+## Required checks
+
+- One narrowly selected Hosted CLI shard only, after proving test-to-shard routing from current trusted code.
+- No local tests, no broad matrix, no changes to CI selectors or workflows, no rerun of already-green PR #1920 checks. The intentionally failed mutation run is supplemental evidence only and cannot qualify or fail PR #1920.
+
+
+## Dependencies and file ownership
+
+- Owned file: `cmd/baha/trust.go`, only on a temporary evidence-only branch/PR; never modify PR #1920.
+- Evidence output: one report at `evidence/2026-12-01/0428-366-mutation-run.md` in baseharbor-plan.
+- Shared files: none; this card provides a proof artifact for [0428-213](t-20261121-trust-uninstall-false-green.md) and must not alter that candidate.
+
+
+## Handoff
+
+- **Luna-authorized bounded exception:** one non-mergeable temporary mutation branch/PR and one existing Hosted CLI shard to create the requested fail-before witness. This is necessary evidence for 0428-213 acceptance, not permission to change candidate #1920 or CI policy.
+- Dispatch only after publication and a unique verified claim; hold until a worker seat is genuinely free. No merge or acceptance.
+

@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 10 |
 | wait | 8 |
 | blocked | 6 |
-| ready | 54 |
+| ready | 55 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -131,12 +131,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | ready | high | Luna | — | — |
 | [t-20261201-diagnose-1900-322-delta](../tasks/t-20261201-diagnose-1900-322-delta.md) | CLI: inspect PR 1900 delta | ready | high | — | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
 | [t-20261201-diagnose-1912-current-delta](../tasks/t-20261201-diagnose-1912-current-delta.md) | CLI: refresh PR 1912 delta | ready | high | — | — | [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912) |
+| [t-20261201-diagnose-213-eof-test-sensitivity](../tasks/t-20261201-diagnose-213-eof-test-sensitivity.md) | CLI: prove trust EOF test sensitivity | ready | high | — | — | [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920) |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 106 open, 264 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 107 open, 264 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
