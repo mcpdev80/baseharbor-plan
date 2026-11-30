@@ -15,10 +15,10 @@ kanban_title: 0428-181 · identity catalog consumer
 priority: ""
 depends_on: [t-20261114-r28-perses-datasources]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1819]
+prs: [mcpdev80/baseharbor#1819, mcpdev80/baseharbor#1820]
 sources: []
 blocker: ""
-wait_reason: "#1819 closed without merge at b3c5055a; compare its remaining acceptance with active Perses work before choosing a successor."
+wait_reason: "#1820 carries the unmerged #1819 consumer; review target isolation, current integration and exact required checks."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md"]
 ---
@@ -26,8 +26,8 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 - [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
     **Owner:** w54-0428-181-export  
-    **PR:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819)  
-    **Waiting:** \#1819 closed without merge at b3c5055a; compare its remaining acceptance with active Perses work before choosing a successor.  
+    **PR:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
+    **Waiting:** \#1820 carries the unmerged \#1819 consumer; review target isolation, current integration and exact required checks.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md)  
     <!-- /generated:card -->
 
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md)  
 **Owner:** w54-0428-181-export  
 **Priority:** not set  
-**PRs:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819)  
+**PRs:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -94,3 +94,7 @@ CODEX re-review: RC1+RC2 fixes correct (run 45375290795) but head 92ce49501 behi
 ## Current PR state — 2026-11-30
 
 GitHub confirms [#1819](https://github.com/mcpdev80/baseharbor/pull/1819) CLOSED without merge at head `b3c5055ad2566b639c2b0d4f4c2848b045221ebf` on 2026-11-27. The historical wait text referring to an open, behind head is no longer actionable. Compare its implementation and card acceptance against current develop and related open Perses work, including #1855 and #1818, before choosing a successor or declaring completion; overlap has not yet been established. No acceptance, duplicate dispatch or change to those PRs is implied.
+
+## Content-successor review — 2026-11-30
+
+Independent read-only comparison identifies open [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) head `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97` as the explicit content successor of closed #1819 head `b3c5055ad2566b639c2b0d4f4c2848b045221ebf`: the closure comment records four identical changed file blobs. Despite its broker title, its actual diff contains the Perses consumer, lifecycle hook, tests and workflow. Current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` does not contain that provisioner. #1818 and #1855 do not themselves provide the consumer. Before acceptance, reconcile #1820 with current develop and verify target-scoped authorization against the #1855 witness, relevant tests, independent review and exact required CI. Run [46183163003](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003) failed on the historical head. The related broker task 0428-271 remains separately open; the current #1820 content does not establish its implementation. No owner/status change or product mutation is implied.

@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1820]
 sources: []
 blocker: ""
-wait_reason: "Sequenced prerequisite: 0428-274 catalog baseline remains in wait; 0428-271/#1820 qualification follows the #1812 sequence."
+wait_reason: "Current #1820 diff contains the Perses consumer, not the described broker fix; locate and reconcile the broker candidate."
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
@@ -28,7 +28,7 @@ evidence:
     <!-- generated:card -->
     **Owner:** Coordinator (sequence wait) · **Priority:** normal  
     **PR:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
-    **Waiting:** Sequenced prerequisite: 0428-274 catalog baseline remains in wait; 0428-271/\#1820 qualification follows the \#1812 sequence.  
+    **Waiting:** Current \#1820 diff contains the Perses consumer, not the described broker fix; locate and reconcile the broker candidate.  
     **Needs:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
@@ -81,3 +81,7 @@ The original w219 report from Plan #178/#182 is preserved at [this path](../evid
 ## Superseded evidence PR disposition — 2026-11-30
 
 Plan PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) and [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) were closed as superseded after preserving their shared w219 report and reconciling historical run attribution on main. PR heads and branch history remain available. This is not a merge or acceptance of product #1820.
+
+## Current PR content mismatch — 2026-11-30
+
+GitHub shows open [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) head `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97` changes `.github/workflows/pre-release-runtime-suite.yml`, `internal/application/runtime_postgres.go`, `internal/metrics/perses_dashboard_provision.go` and its test. These are the content successor of closed #1819 / card 0428-181, per its closure comment, and do not constitute this card’s described broker readiness fix. Keep this broker card open; locate and compare the intended broker candidate and preserve existing branches before selecting a successor. Do not treat #1820 title or older run evidence as proof of this broker fix. No product branch, owner or task status was changed by this observation.
