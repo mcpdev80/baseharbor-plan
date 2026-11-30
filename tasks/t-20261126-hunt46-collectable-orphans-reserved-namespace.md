@@ -95,3 +95,7 @@ V2 process deviation: Flash sent GO without a recorded CLAIM_READY for w409. Rea
 Recovery disposition: the original GO lacked a durable CLAIM_READY; that process deviation remains recorded above. The lane has now supplied a one-line recovery CLAIM_READY and Flash verified its live identity and preserved worktree. Luna re-authorizes this same lane to continue only in the two existing in-scope edits. Flash must verify this active owner on origin/main and deliver a fresh GO before further edits. Hosted CI and independent review gates remain required.
 
 END v2 und eigener Hosted-Run gegen exakten Remote-Head 57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29 verifiziert; Run 46285754600 ist completed/failure (nicht success). Trusted Plan rot wegen OQ-6; cmd/baha-Fail ist vorbestehend und kartenfremd. Status review zur unabhängigen Kandidatenprüfung, keine Acceptance.
+
+## Historical reissue report retained — 2026-11-30
+
+The original corrected report from Plan #147 head `3a560adde4cef48bc8ce3c5a577e65e7dd58905e` is preserved at [w339 reissue report](../evidence/2026-11-27/w339-0428-327-reissue132/akte.md). It supersedes the earlier contrary historical conclusion about the crafted reserved namespace; its code and CI observations remain bound to the historical refs in the report, not current qualification of product #1890. Plan #147 carries a much larger historical stack that still requires disposition, so this preservation does not close it. The product card and PR remain open and unaccepted.
