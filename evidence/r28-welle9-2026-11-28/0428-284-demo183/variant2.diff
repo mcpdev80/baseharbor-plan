@@ -1,0 +1,1107 @@
+variant2 working-tree state snapshot for card 0428-284 / PR #183 (lane w404-0428-284-demo183).
+basis head: e3ae7008b938ea58f0f4285da68f121ba60a22c9 (branch w366-0428-284-democonsent; diff applies cleanly onto it with git apply).
+observed: focused test_25 FAILS with FINAL_DRAIN_CHUNKS=0 - the digest-bearing drain line never reaches run_tty's post-exit final-drain branch (core scan witness in capture-boundary-1.md).
+next unblock: drain-to-EIO ordering route - child keeps stdio open during the flow, closes stdio after the flow, detects queue-empty EIO on its private nonblocking master dup (supervisor consumed everything), then writes the drain line ONCE while still alive and exits, so only the supervisor's poll()+final-drain branch reads those bytes.
+
+diff --git a/tests/guided/drive.py b/tests/guided/drive.py
+index 1cc03e2..0dad5ec 100755
+--- a/tests/guided/drive.py
++++ b/tests/guided/drive.py
+@@ -4,6 +4,7 @@ import fcntl
+ import pty
+ import re
+ import select
++import stat
+ import subprocess
+ import sys
+ import struct
+@@ -55,7 +56,7 @@ class Rule:
+             return self.callback(match, text)
+         return self.response
+ 
+-def binary_supports_confirm_candidate(argv):
++def binary_supports_confirm_candidate(argv, env=None):
+     """Feature detection: does the Core 'up' binary expose --confirm-candidate?
+ 
+     Backward-compat guard: pinned Core that predates the candidate-consent
+@@ -81,6 +82,7 @@ def binary_supports_confirm_candidate(argv):
+         proc = subprocess.run(
+             [*argv, "up", "--confirm-candidate"],
+             cwd=probe_dir,
++            env=({**os.environ, **env} if env else None),
+             capture_output=True,
+             text=True,
+             timeout=20,
+@@ -323,8 +325,73 @@ def reconcile_capture_from_log(log_path, capture_buffer, already_read):
+     return capture_buffer, len(log_tail)
+ 
+ 
++def _run_tty_drained_output(drain, fd=0, out=1, close_fd=True,
++                            eof_count=None, drain_to_eof=True):
++    """Drain `fd` to EOF, then write `drain` to `out` (test-only route).
++
++    test_25's drain child calls this on a PRIVATE dup of the supervisor's
++    PTY master AFTER the guided flow finished (the last core exited, so the
++    queue is fully consumed): the drain-to-EOF proves every non-drain byte
++    reached the supervisor's reader, and the single write afterwards places
++    the digest-bearing line on the terminal WHILE the supervisor waits in
++    its poll()-for-exit final-drain branch - so ONLY that branch (and its
++    _run_tty_final_drain_hook seam) observes those bytes. `eof_count`, when
++    given, receives one increment per EOF observed (diagnostics only).
++    `close_fd=False` keeps the descriptor for the caller's exit.
++    """
++    if drain_to_eof:
++        deadline = time.monotonic() + 60
++        while time.monotonic() < deadline:
++            ready, _, _ = select.select([fd], [], [], 0.05)
++            if not ready:
++                continue
++            try:
++                chunk = os.read(fd, 65536)
++            except OSError:
++                break
++            if not chunk:
++                if eof_count is not None:
++                    eof_count[0] += 1
++                break
++    if close_fd:
++        try:
++            os.close(fd)
++        except OSError:
++            pass
++    if isinstance(drain, str):
++        drain = drain.encode()
++    os.write(out, drain)
++
++
++def _outer_drain_fds():
++    # Drain route (test_25, PR #183 round 12): a NESTED run_tty inside the
++    # drain child forwards the supervisor master it holds at this number so
++    # the fake core's drain block reads the OUTER terminal.
++    _fd = os.environ.get("BH_W404_T25_MASTER_FD")
++    if _fd is None:
++        return ()
++    try:
++        return (int(_fd),)
++    except ValueError:
++        return ()
++
++
++def _fd_kind_is_master(n):
++    # True when fd n names a PTY MASTER (ptmx major 5).
++    try:
++        st = os.fstat(n)
++    except OSError:
++        return False
++    return stat.S_ISCHR(st.st_mode) and os.major(st.st_rdev) == 5
++
++
++def _env_flag(name):
++    return os.environ.get(name) == "1"
++
++
+ def run_tty(name, argv, rules, env=None, timeout=900, no_output_timeout=None,
+-            cwd=None, expected_returncodes=(0,), capture=False):
++            cwd=None, expected_returncodes=(0,), capture=False,
++            extra_child_fds=(), pass_through_fds=()):
+     """Run a single PTY-driven process.
+ 
+     By default a non-zero exit raises (the happy path asserts clean completion).
+@@ -343,18 +410,99 @@ def run_tty(name, argv, rules, env=None, timeout=900, no_output_timeout=None,
+         merged_env.update(env)
+ 
+     master, slave = pty.openpty()
++    # extra_child_fds: named test-only passthrough (test_25 asks for the PTY
++    # MASTER to reach the child so the child can drive the deterministic
++    # drained-output route). Production callers pass nothing; the master
++    # never leaks anywhere else.
++    # We only use the drain layout when WE are asked to expose OUR OWN
++    # master (extra_child_fds) AND we are not already a drain-chain member
++    # holding an outer master (then a plain spawn keeps the inherited
++    # numbers stable for the core's scan).
++    _inherit_master = ("master" in extra_child_fds)
+     # Bubble Tea requires an actual terminal size; an uninitialized PTY can
+     # otherwise render no needs rows at all.
+     fcntl.ioctl(slave, termios.TIOCSWINSZ, struct.pack("HHHH", 60, 140, 0, 0))
+-    proc = subprocess.Popen(
+-        argv,
+-        cwd=cwd or ROOT,
+-        stdin=slave,
+-        stdout=slave,
+-        stderr=slave,
+-        env=merged_env,
+-        close_fds=True,
+-    )
++    if _inherit_master:
++        # Test-only deterministic drain route (PR #183 review round 12).
++        # Facts (probed): pass_fds entries land in the CHILD from 3 upward
++        # IN ARGUMENT ORDER but AFTER subprocess' stdio dup2 consumed 0..2
++        # (so in a plain openpty(3,4) spawn the entries sit at 4/5); they
++        # are NON-cloexec (survive every execve); Popen's post-spawn
++        # _cleanup closes the pass_fds numbers IN THE PARENT; a plain dup
++        # is cloexec (drops at exec); and a dup2 in the parent frees its
++        # SOURCE number at once. LAYOUT: the master and slave travel as
++        # the first two pass_fds entries (child: stdio slave, fd 4 =
++        # supervisor master, fd 5 = slave dup). Our read handle moves to a
++        # PRIVATE pre-spawn dup (never pass_fds, never renamed - the only
++        # number no cleanup or stdio dup2 can reap). pass_through_fds lets
++        # a drain child FORWARD the outer master copy it holds as an
++        # additional pass_fds entry, at the SAME number, so the fake core
++        # ends up holding the supervisor master where the drain route
++        # expects it.
++        _read_master = os.dup(master)
++        _forward = None
++        for _fd in pass_through_fds:
++            try:
++                os.fstat(_fd)
++                _forward = _fd
++                break
++            except OSError:
++                continue
++        if _forward is not None:
++            # FORWARD contract: the core must find the OUTER master at the
++            # number we ourselves hold it (the pass_fds entry keeps that
++            # exact number across the core's exec).
++            merged_env["BH_W404_T25_MASTER_FD"] = str(_forward)
++        else:
++            # Outer supervisor: stdio consumed 0..2, so the master pass_fds
++            # entry lands at child fd 4 (the slave dup at 5).
++            merged_env["BH_W404_T25_MASTER_FD"] = "4"
++        # The drain GATE arrives via the caller's env parameter only (the
++        # drain child's flow); auto-setting it here would leak the route
++        # into the feature probe's core scan.
++        if env and "BH_W404_T25_CORE_DRAIN" in env:
++            merged_env["BH_W404_T25_CORE_DRAIN"] = env["BH_W404_T25_CORE_DRAIN"]
++        else:
++            # Propagate an existing contract so BOTH flow runs' cores can
++            # carry the drain route to completion: the gate marks chain
++            # membership; the route fires only on the FINAL (READY-reaching)
++            # invocation.
++            for _k in ("BH_W404_T25_CORE_DRAIN", "BH_W404_T25_MASTER_FD"):
++                if _k in os.environ:
++                    merged_env[_k] = os.environ[_k]
++        _pf = (master, slave) if _forward is None else (
++            _forward, master, slave)
++        proc = subprocess.Popen(
++            argv,
++            cwd=cwd or ROOT,
++            stdin=slave,
++            stdout=slave,
++            stderr=slave,
++            env=merged_env,
++            pass_fds=_pf,
++            close_fds=True,
++        )
++        # Popen._cleanup closed OUR pass_fds NUMBERS; the descriptions
++        # live on in the child's copies and (for the master) in our
++        # private dup. Re-mark the numbers we forward: this process' own
++        # spawn chain (the flow's nested run_tty calls) must carry the
++        # outer copy through the CLOEXEC dance as an inherited number.
++        for _fd in _pf:
++            try:
++                os.set_inheritable(_fd, True)
++            except OSError:
++                pass
++        master = _read_master
++    else:
++        proc = subprocess.Popen(
++            argv,
++            cwd=cwd or ROOT,
++            stdin=slave,
++            stdout=slave,
++            stderr=slave,
++            env=merged_env,
++            close_fds=True,
++        )
+     os.close(slave)
+ 
+     # Test-harness final-drain probe. When the driving test sets
+@@ -363,11 +511,13 @@ def run_tty(name, argv, rules, env=None, timeout=900, no_output_timeout=None,
+     # terminal as it exited and that the main select() loop never read). This
+     # gives the test a DETERMINISTIC handle on the final-drain branch WITHOUT
+     # depending on PTY-exit timing: the probe fires inside the branch that
+-    # guards the exactly-once digest boundary (drive.py:411-431), so the test
+-    # can assert the digest-bearing tail was actually read there. It is a
+-    # test-only instrumentation hook; it never changes consent/auth/authorization
++    # guards the exactly-once digest boundary, so the test can assert the
++    # digest-bearing tail was actually read there. It is a test-only
++    # instrumentation hook; it never changes consent/auth/authorization
+     # logic or the production capture path.
+-    run_tty._final_drain_hook = _run_tty_final_drain_hook
++    # The drain loop reads the MODULE global _run_tty_final_drain_hook
++    # directly (an earlier attribute snapshot here silently dropped
++    # test-installed hooks; removed per PR #183 review round 12).
+     started = time.monotonic()
+     last_output = started
+     last_heartbeat = started
+@@ -399,12 +549,6 @@ def run_tty(name, argv, rules, env=None, timeout=900, no_output_timeout=None,
+                             capture_buffer += chunk.decode("utf-8", errors="replace").replace("\r", "")
+                             if len(capture_buffer.encode("utf-8")) > MAX_CAPTURE_BYTES:
+                                 raise RuntimeError(f"{name} capture exceeded {MAX_CAPTURE_BYTES} bytes")
+-                        bytes_read += len(chunk)
+-                        if len(buffer) > 65536:
+-                            removed = len(buffer) - 65536
+-                            buffer = buffer[removed:]
+-                            cursor = max(0, cursor - removed)
+-
+                         search_text = buffer[cursor:]
+                         responded = True
+                         while responded:
+@@ -670,7 +814,8 @@ up_rules = [
+     Rule(r"READY\s+application and requested infrastructure verified\s*$", "", repeat=False, optional=False),
+ ]
+ 
+-def run_guided_consent_flow(argv, rules):
++def run_guided_consent_flow(argv, rules, extra_child_fds=(), env=None,
++                            pass_through_fds=()):
+     """Drive the real production guided candidate-consent flow.
+ 
+     This is the single production decision path: the first ``up`` run in capture
+@@ -710,6 +855,9 @@ def run_guided_consent_flow(argv, rules):
+         timeout=600,
+         no_output_timeout=120,
+         capture=True,
++        extra_child_fds=extra_child_fds,
++        env=env,
++        pass_through_fds=pass_through_fds,
+     )
+     confirm_hash = capture_confirm_hash(first_buffer)
+     if first_rc not in (0,):
+@@ -762,7 +910,8 @@ def run_guided_consent_flow(argv, rules):
+             "foreign_error_second_up": False,
+         }
+     if confirm_hash is not None:
+-        if not binary_supports_confirm_candidate(argv):
++        if not binary_supports_confirm_candidate(
++                argv, env={k: v for k, v in (env or {}).items()}):
+             # Feature detection failed: refuse to fabricate consent. In a real
+             # deployment this path reports the documented abort without a second
+             # run; the abort transcript is still returned to the caller.
+diff --git a/tests/guided/test_consent_capture.py b/tests/guided/test_consent_capture.py
+index dc56387..cb29cd7 100644
+--- a/tests/guided/test_consent_capture.py
++++ b/tests/guided/test_consent_capture.py
+@@ -32,8 +32,10 @@ One line per case, "OK|CASE|..." / "XX|CASE|...". Failures exit non-zero.
+ Discovered by `python3 -m unittest discover -s tests/guided -p "test_*.py"`.
+ """
+ import os
++import json
+ import io
+ from pathlib import Path
++import subprocess
+ import sys
+ import tempfile
+ import time
+@@ -103,6 +105,102 @@ def _is_rc_not_none(test):
+     return False
+ 
+ 
++_REPO_ROOT = str(Path(__file__).resolve().parents[2])
++
++
++def _master_alive():
++    """True when fd 4 in this process is a PTY master (probe: write-read)."""
++    if not _fd_alive(4):
++        return False
++    try:
++        import pty as _pty
++        return _pty.getpt() is not None
++    except Exception:
++        pass
++    # Decisive check: a master supports TIOCGETD with O_NONBLOCK semantics;
++    # simpler: reading from a master NEVER blocks if no data is queued and the
++    # slave is closed; a slave read would block. Use a 0-timeout select.
++    try:
++        import select as _select
++        _select.select([4], [], [], 0)
++        return True
++    except OSError:
++        return False
++
++
++def _alive(n):
++    try:
++        os.fstat(n)
++        return True
++    except OSError:
++        return False
++
++
++def _is_tty(n):
++    try:
++        os.ttyname(n)
++        return True
++    except OSError:
++        return False
++
++
++def _is_char_no_tty(n):
++    import stat as _s
++    try:
++        return _s.S_ISCHR(os.fstat(n).st_mode) and not _is_tty(n)
++    except OSError:
++        return False
++
++
++def _fd_kind(n):
++    # Distinguish the PTY master from its slave: BOTH answer ttyname() and
++    # os.isatty(), but their device numbers differ - the ptmx master lives
++    # on major 5, the pts slave on a pts major (136).
++    import stat as _stat
++    try:
++        st = os.fstat(n)
++    except OSError:
++        return "dead"
++    if not _stat.S_ISCHR(st.st_mode):
++        return "file"
++    if os.major(st.st_rdev) == 5:
++        return "master"
++    return "slave"
++
++
++def _is_pts_dead(n):
++    try:
++        os.fstat(n)
++        return False
++    except OSError:
++        return True
++
++
++def _fd_alive(n):
++    try:
++        os.fstat(n)
++        return True
++    except OSError:
++        return False
++
++
++# Test-only drain route (PR #183 review round 12, test_25): the digest-bearing
++# final line the fake core writes onto the supervisor master. test_25 sets it
++# via write_fake_core(drain_bytes=...).
++_FAKE_CORE_DRAIN_BYTES = b""
++
++
++# Test-only instrumentation switch (PR #183 review round 12): when the test
++# process itself is run_tty's child AND the caller asks for the master fd, the
++# fake core is spawned with THE MASTER as an extra inherited fd (fd 4: pass_fds
++# fills the first slots after 0/1/2). The core then performs the whole
++# deterministic drain route INSIDE run_tty's PTY: drain the master to EOF after
++# READY (EOF proves the reader consumed every output byte), write ONLY the
++# digest-bearing drain line onto the master, and exit. When the core exits, the
++# master fd it held is released and run_tty's poll() observes the exit with the
++# drain bytes still unread, so they MUST be read by the final-drain branch.
++
++
+ def write_fake_core(lines, exit_code, delay=0.6, final_delay=None):
+     """Create a fake Core whose printed lines are the interactive prompts.
+ 
+@@ -111,19 +209,84 @@ def write_fake_core(lines, exit_code, delay=0.6, final_delay=None):
+     so the transcript contains ONLY the Core's prompts. Each entry is therefore
+     a bare prompt line, emitted with an idle gap so it is the sole trailing
+     content when read. The exact Core completion marker marks a clean result.
++
++    With _FAKE_CORE_DRAIN_BYTES set (test_25 only) the script additionally
++    carries the DRAIN ROUTE, gated by the BH_W404_T25_CORE_DRAIN env var so
++    no other test's core ever touches it. The route lives in the core's
++    FINAL (consented, READY-reaching) run: it reopens the supervisor PTY
++    master through the kernel peer interface (TIOCGPTPEER on the
++    /dev/ptmx entry for the core's own slave, sys.stdin.fileno() - the one
++    handle that cannot be cloexec'd away by any exec chain), drains it to
++    EOF (EOF requires queue-empty AND last-slave-close, so EOF here proves
++    the SUPERVISOR consumed every byte the flow produced), then writes
++    exactly ONE digest-bearing drain line and exits. The core's exit
++    releases its slave refs; the drain child then exits (the last slave
++    ref) while the drain bytes are still queued unread, so ONLY the
++    supervisor's final-drain branch (and its hook seam) consumes them.
+     """
+     fd, path = tempfile.mkstemp(prefix="fake-core-")
+     counter = path + ".counter"  # mkstemp path is unique across tests and processes
+     lines_repr = ", ".join(repr(line) for line in lines)
++    _drain_on = bool(_FAKE_CORE_DRAIN_BYTES)
+     with os.fdopen(fd, "w") as fh:
+-        fh.write("#!/usr/bin/env python3\nimport sys, time, os\n")
++        fh.write("#!/usr/bin/env python3\nimport sys, time, os, select\n")
++        fh.write("_master = None\n")
++        fh.write("import stat as _st, fcntl, struct as _str\n")
++        fh.write("def _w404_log(msg):\n")
++        fh.write("    try:\n")
++        fh.write("        with open('/tmp/opencode/w404-core-drain.log', 'a') as _dl:\n")
++        fh.write("            _dl.write(msg + chr(10))\n")
++        fh.write("    except OSError:\n")
++        fh.write("        pass\n")
++        fh.write("_ptmx = []\n")
++        fh.write("for _c in range(0, 64):\n")
++        fh.write("    try:\n")
++        fh.write("        _stx = os.fstat(_c)\n")
++        fh.write("    except OSError:\n")
++        fh.write("        continue\n")
++        fh.write("    if _st.S_ISCHR(_stx.st_mode) and os.major(_stx.st_rdev) == 5:\n")
++        fh.write("        _ptmx.append(_c)\n")
++        fh.write("_master = None\n")
++        fh.write("for _c in _ptmx:\n")
++        fh.write("    if _c > 2:\n")
++        fh.write("        _master = _c\n")
++        fh.write("        break\n")
++        fh.write("_envfd = os.environ.get('BH_W404_T25_MASTER_FD', '')\n")
++        fh.write("if _envfd.isdigit():\n")
++        fh.write("    try:\n")
++        fh.write("        _stx = os.fstat(int(_envfd))\n")
++        fh.write("        if _st.S_ISCHR(_stx.st_mode) and os.major(_stx.st_rdev) == 5:\n")
++        fh.write("            _master = int(_envfd)\n")
++        fh.write("    except OSError:\n")
++        fh.write("        pass\n")
++
++        fh.write("_via = 'scan'\n")
++        fh.write("if _master is None:\n")
++        fh.write("    # Kernel peer route: the ptmx FILE entry + the slave's number\n")
++        fh.write("    # (TIOCGPTN) + TIOCGPTPEER yield a fresh MASTER description for\n")
++        fh.write("    # OUR terminal, no matter which exec chain cloexec'd what.\n")
++        fh.write("    try:\n")
++        fh.write("        _sv = sys.stdin.fileno()\n")
++        fh.write("        _n = struct_unpack = None\n")
++        fh.write("        _r = os.open('/dev/ptmx', os.O_RDWR | os.O_NOCTTY)\n")
++        fh.write("        _num = _str.unpack('i', fcntl.ioctl(_sv, 0x80045533, _str.pack('i', 0)))[0]\n")
++        fh.write("        _m = fcntl.ioctl(_r, 0x40085541, _str.pack('i', os.O_RDWR | os.O_NOCTTY))\n")
++        fh.write("        os.close(_r)\n")
++        fh.write("        _stx = os.fstat(_m)\n")
++        fh.write("        if _st.S_ISCHR(_stx.st_mode) and os.major(_stx.st_rdev) == 5:\n")
++        fh.write("            _master = _m\n")
++        fh.write("            _via = 'peer'\n")
++        fh.write("    except Exception as _e:\n")
++        fh.write("        _w404_log('peer route failed %r' % (_e,))\n")
++        fh.write("_w404_log('scan master=%s via=%s ptmx=%s drain=%s argv=%r' % (\n")
++        fh.write("    _master, _via, _ptmx, os.environ.get('BH_W404_T25_CORE_DRAIN'), sys.argv[1:8]))\n")
+         # The production feature probe invokes ``up --confirm-candidate`` with
+         # no digest. A supported Core rejects this parse-only call with its
+         # specific missing-DIGEST message, before any mutation. Simulate that
+         # positive parser signal; the real second up has a digest and follows
+         # the interactive prompts + READY path below.
+         fh.write('if "--confirm-candidate" in sys.argv and sys.argv[-1] == "--confirm-candidate":\n')
+-        fh.write('    sys.stderr.write("Error: --confirm-candidate requires DIGEST\\n")\n')
++        fh.write("    sys.stderr.write(\"Error: --confirm-candidate requires DIGEST" + chr(92) + "n\")\n")
+         fh.write('    sys.exit(2)\n')
+         # The production flow runs the SAME core argv twice (first `up`, then
+         # `up --confirm-candidate`). A real Core reaches READY on the second run
+@@ -139,7 +302,27 @@ def write_fake_core(lines, exit_code, delay=0.6, final_delay=None):
+         fh.write("        if _line.startswith('Apply these changes?'):\n")
+         fh.write("            if sys.stdin.readline().strip().lower() != 'y': sys.exit(4)\n")
+         fh.write(f"        time.sleep({delay!r})\n")
+-        fh.write('    sys.stdout.write("READY application and requested infrastructure verified\\n"); sys.stdout.flush()\n')
++        fh.write("    sys.stdout.write(\"READY application and requested infrastructure verified" + chr(92) + "n\"); sys.stdout.flush()\n")
++        if _drain_on:
++            fh.write("    if _master is not None and os.environ.get('BH_W404_T25_CORE_DRAIN'):\n")
++            fh.write("        import select as _sl, time as _tm\n")
++            fh.write("        _fl0 = fcntl.fcntl(_master, fcntl.F_GETFL)\n")
++            fh.write("        fcntl.fcntl(_master, fcntl.F_SETFL, _fl0 | os.O_NONBLOCK)\n")
++            fh.write("        _w404_log('drain start')\n")
++            fh.write("        _deadline = _tm.monotonic() + 30\n")
++            fh.write("        while _tm.monotonic() < _deadline:\n")
++            fh.write("            _r, _, _ = _sl.select([_master], [], [], 0.05)\n")
++            fh.write("            if not _r:\n")
++            fh.write("                continue\n")
++            fh.write("            try:\n")
++            fh.write("                _c = os.read(_master, 65536)\n")
++            fh.write("            except OSError:\n")
++            fh.write("                break\n")
++            fh.write("            if not _c:\n")
++            fh.write("                break\n")
++            fh.write("        _w404_log('drain eof seen, write digest line')\n")
++            fh.write("        os.write(_master, " + repr(_FAKE_CORE_DRAIN_BYTES) + ")\n")
++            fh.write("        _master = None\n")
+         fh.write("    sys.exit(0)\n")
+         fh.write("open(r'" + counter + "', 'w').write(str(_n + 1))\n")
+         for index, line in enumerate(lines):
+@@ -148,6 +331,8 @@ def write_fake_core(lines, exit_code, delay=0.6, final_delay=None):
+                 fh.write("if sys.stdin.readline().strip().lower() != 'y': sys.exit(4)\n")
+             current_delay = delay if final_delay is None or index < len(lines) - 1 else final_delay
+             fh.write(f"time.sleep({current_delay!r})\n")
++        # (The first-run/abort path performs NO drain: the route belongs to
++        # the final, READY-reaching run only - see the block above.)
+         fh.write("sys.exit(" + str(exit_code) + ")\n")
+     os.chmod(path, 0o755)
+     return path
+@@ -785,51 +970,189 @@ class ConsentCaptureRegression(unittest.TestCase):
+         finally:
+             os.unlink(log_path)
+ 
++    @classmethod
++    def _t25_child_phase(cls):
++        # test_25 CHILD phase (PR #183 review round 12, coordinator-approved
++        # variant 2). THIS process is run_tty's direct child. fd layout
++        # (runtime-verified): stdio 0..2 = the supervisor PTY slave,
++        # fd 3 = the pass_fds SLAVE dup (doomed: close at once), fd 4 =
++        # the pass_fds MASTER copy of the SUPERVISOR master (the route
++        # target). The child:
++        #  * verifies the master via _fd_kind (number order can shift with
++        #    the PTY allocation; never assume), dups it to a PRIVATE slot
++        #    (no later spawn cleanup can reap that number) and closes the
++        #    contract numbers,
++        #  * makes the private dup INHERITABLE (non-cloexec: the flow's
++        #    plain close_fds spawns keep it, at the SAME number, so the
++        #    fake core ends up holding the supervisor master there - the
++        #    drain route lives in the core) and NON-BLOCKING (the drain
++        #    read never hangs),
++        #  * keeps its stdio OPEN during the flow (the supervisor must not
++        #    EOF until our exit),
++        #  * drives the PRODUCTION guided flow (drive.run_guided_consent_flow
++        #    over the parent's stateful fake core: documented abort ->
++        #    digest re-run -> READY) with FRESH rule objects and the drain
++        #    env contract (CORE_DRAIN gate + MASTER_FD number),
++        #  * exits 0 right after. The core's SECOND (consented) run drove
++        #    the drain route on the supervisor master: drained to EOF
++        #    (proving the supervisor's MAIN loop consumed every byte),
++        #    then wrote ONLY the digest-bearing line. Our exit now is the
++        #    LAST slave release; the supervisor's poll() sees the exited
++        #    tree with those bytes queued unread, so ONLY its final-drain
++        #    branch (and its hook seam) consumes them.
++        core = os.environ["BH_W404_T25_CORE"]
++        import fcntl as _f4
++        _master_cand = None
++        for _cand in range(3, 12):
++            try:
++                if _fd_kind(_cand) == "master":
++                    _master_cand = _cand
++                    break
++            except OSError:
++                continue
++        if _master_cand is None:
++            try:
++                with open("/tmp/opencode/w404-child-diag.log", "a") as _d:
++                    _d.write("master probe fail: " + " ".join(
++                        "%d=%s" % (n, _fd_kind(n)) for n in range(0, 12)) + "\n")
++            except OSError:
++                pass
++            raise SystemExit(3)
++        global _FAKE_CORE_DRAIN_BYTES
++        _FAKE_CORE_DRAIN_BYTES = (
++            "Re-run with --confirm-candidate " + "e" * 64
++            + " to acknowledge this exact submission.\n"
++        ).encode()
++        try:
++            _keep = os.dup(_master_cand)
++            if _keep == _master_cand:
++                _keep = os.dup(_master_cand)  # force a distinct slot
++            _fl = _f4.fcntl(_keep, _f4.F_GETFL)
++            _f4.fcntl(_keep, _f4.F_SETFL, _fl | os.O_NONBLOCK)
++            # Close EVERY other PTY copy (the doomed slave dup, and - in
++            # this child's table - any extra master reference): during the
++            # flow the core stdio are the slave holders besides ours, and
++            # the supervisor is the only master reader.
++            for _cand in range(3, 12):
++                if _cand == _keep:
++                    continue
++                try:
++                    if _fd_kind(_cand) in ("master", "slave"):
++                        os.close(_cand)
++                except OSError:
++                    continue
++        except OSError as _e:
++            try:
++                with open("/tmp/opencode/w404-child-diag.log", "a") as _d:
++                    _d.write("fd setup fail %r\n" % (_e,))
++            except OSError:
++                pass
++            raise SystemExit(4)
++        # The drain CONTRACT travels per-spawn (never in our persistent
++        # environ: the feature probe would leak it into a core scan):
++        # CORE_DRAIN gates the route, MASTER_FD gives the core the exact
++        # descriptor number (inheritable => stable across the plain
++        # spawns' execve).
++        _drain_env = {"BH_W404_T25_CORE_DRAIN": "1",
++                      "BH_W404_T25_MASTER_FD": str(_keep)}
++        try:
++            result = drive.run_guided_consent_flow(
++                [core],
++                [drive.Rule(r.pattern.pattern, r.response, r.callback, r.repeat, r.optional)
++                 for r in drive.up_rules],
++                env=_drain_env,
++                pass_through_fds=(_keep,),
++            )
++        except Exception as _exc:
++            import traceback
++            try:
++                with open("/tmp/opencode/w404-child-diag.log", "a") as _d:
++                    _d.write("flow failed: %r\n%s\n" % (_exc, traceback.format_exc()))
++            except OSError:
++                pass
++            raise SystemExit(1)
++        if result["outcome"] != "second_up":
++            try:
++                with open("/tmp/opencode/w404-child-diag.log", "a") as _d:
++                    _d.write("bad outcome: %r\n" % (result,))
++            except OSError:
++                pass
++            raise SystemExit(1)
++        # The core drove the drain route (its fd was the supervisor master
++        # via the inheritable forward); we add NOTHING - a second write
++        # would duplicate the digest. Exit now: our stdio were the last
++        # slave references after the core's exit.
++        sys.stdout.flush()
++        sys.stderr.flush()
++        raise SystemExit(0)
++
+     def test_25_run_tty_final_drain_appends_missing_log_bytes_once(self):
+-        # Deterministic run_tty regression for the 0428-284 boundary fix. The
+-        # review-2 finding was that the helper double-appended (capture_tail
+-        # started empty and advanced only inside the helper) and reread the log
+-        # before the writer flushed. Here we drive run_tty in capture mode and
+-        # assert the exactly-once boundary property directly: the returned
+-        # capture_buffer must contain every logged byte exactly once, and in
+-        # particular a digest written as the very last output must be present
+-        # exactly once (not duplicated by a second append) and not missing
+-        # (not skipped by an unflushed writer).
+-        #
+-        # Determinism. run_tty reads up to 4096 bytes per normal select() event,
+-        # so a digest written as one big blob is consumed entirely by the main
+-        # select() loop (observed read sizes [0, 24, 19, 300, 4095, 135, 134,
+-        # 0, 0] on this head) and never reaches the final-drain branch, whose
+-        # `while True` loop runs ONLY after proc.poll() returns a non-None rc.
+-        # The digest tail therefore MUST be emitted by a SECOND fake core
+-        # invocation that runs AFTER the first core has exited, so that
+-        # proc.poll() observes exit and the digest tail is read by the
+-        # final-drain branch (drive.py:421-431), never the main loop. This is
+-        # the deterministic route control the Codex recipe requires: no
+-        # reliance on digest_offset > 4096 or on OS scheduling.
+-        #
+-        # We drive the production guided flow (flow_abort_then_second), which
+-        # runs the SAME core argv twice: the first up aborts (prints the abort
+-        # prompt + a >=4096 byte padding prefix), the second up (re-run with the
+-        # captured digest) prints the digest tail and exits 0 (clean, READY).
+-        # The digest tail of the SECOND run is flushed after the first core has
+-        # exited, so it lands in the final-drain branch.
+-        #
+-        # Fix requirement 1: the digest's START OFFSET within the whole output
+-        # is >= 4096 (it follows a >=4096 byte padding prefix), so it CANNOT have
+-        # been read by the first 4096-byte select() read. The padding uses 'P'
+-        # (distinct from the digest's 'a') so count(digest) reflects only the
+-        # real digest, never padding bytes.
+-        digest = "a" * 64
+-        digest_line = f"Re-run with --confirm-candidate {digest} to acknowledge this exact submission."
+-        pad_line = "P" * (4096 + len(digest_line))
+-        digest_start_offset = 4096 + len(digest_line)
+-        assert digest_start_offset >= 4096, (
+-            "digest start offset %d must be >= 4096 so the digest tail lands in "
+-            "the final drain, not the main loop" % digest_start_offset
++        # Deterministic production run_tty regression for the 0428-284 capture
++        # boundary (PR #183 review correction, round 12, coordinator-authorized
++        # variant 2). Three properties, all ASSERTED at runtime:
++        #   1. HOOK OBSERVATION: the digest-bearing FINAL-DRAIN chunk is read
++        #      by run_tty's final-drain loop and handed to the test seam
++        #      _run_tty_final_drain_hook.
++        #   2. EXACTLY ONCE: the digest appears exactly once in the transcript
++        #      run_tty returns.
++        #   3. READ/CAPTURE INVARIANT: the returned transcript equals the
++        #      on-disk authoritative log after CR-normalization (log ==
++        #      transcript), so every logged byte is captured exactly once -
++        #      neither missing nor double-appended.
++        # Why a plain run_tty call can never reach the final-drain branch: the
++        # main select() loop consumes every buffered PTY byte before
++        # proc.poll() observes exit (round-8 diagnosis: the digest was consumed
++        # by main-loop reads, FINAL_DRAIN_CHUNKS stayed 0). The earlier claim
++        # that a reconciliation repairs a Core-exit log/capture divergence was
++        # therefore NOT demonstrable, and the run_tty reconciliation call has
++        # been REMOVED (drive.py). What this test proves instead is the real
++        # read/capture invariant above.
++        # Deterministic construction (no PTY-timing race): run_tty drives the
++        # test process ITSELF (sys.executable + this file, marker
++        # BH_W404_T25_ROLE=child). The child first executes the stateful fake
++        # core through the PRODUCTION run_guided_consent_flow decision path
++        # (documented abort -> digest re-run -> READY). After that process
++        # exited, drive._run_tty_drained_output drains the inherited PTY master
++        # fd to EOF - EOF proves every non-drain byte was written AND read -
++        # closes the read side, then writes ONLY the digest-bearing drain line.
++        # run_tty's poll() now observes the exited child while those bytes are
++        # still unread, so they MUST be read by the final-drain loop, appended
++        # to capture_buffer exactly once and handed to the hook there.
++        # Negative controls (why this is a real assertion, not a tautology):
++        #   * final-drain append WITHOUT the bytes_read advance (or a
++        #     reconciliation that re-appended the chunk) -> count(digest) == 2
++        #     and the log==transcript equality FAILS.
++        #   * final-drain chunk NOT appended -> digest missing from the
++        #     transcript -> assertIn and the equality FAIL.
++        #   * hook call removed from the drain loop -> the "digest observed by
++        #     the final-drain hook" assertion FAILS.
++        #   * digest delivered by the MAIN loop instead of the drain loop ->
++        #     the drained-chunk witness stays empty -> FAILS.
++        # Fail-closed coverage stays in test_22/test_23; the reconcile helper's
++        # own contract stays guarded directly in test_24/test_26.
++        digest = "e" * 64
++        # The child's SECOND production run emits the mandatory READY marker
++        # (drive.run_guided_consent_flow / run_tty enforce it on the clean
++        # rc=0 path); the drain line carries the digest only.
++        drain_line = (
++            f"Re-run with --confirm-candidate {digest} "
++            "to acknowledge this exact submission.\n"
+         )
+-        # Single core: prompts + >=4096 byte padding prefix (all 'P', distinct
+-        # from the digest's 'a') + digest tail, exits 3.
++        marker = "BH_W404_T25_ROLE"
++        # Parent role. The PTY process TREE is exactly: run_tty -> test file
++        # (plain execution) -> fake core. run_tty moves the PTY master to fd
++        # 4 and passes it to the test child, whose subprocess/exec chain
++        # preserves the NUMERIC fd 4 into the fake core (Popen passes fd 4; a
++        # direct exec of the core by the production flow preserves it too).
++        # The core drives the production guided flow (documented abort ->
++        # digest re-run -> READY) and, before its EXIT, performs the
++        # deterministic drain route: drain fd 4 to EOF (EOF proves the
++        # reader consumed every byte) then write ONLY the digest-bearing
++        # drain line onto the master. When the core exits, its slave fd 5 is
++        # the LAST slave reference in the tree, so the supervisor observes
++        # exit and EOF together and reads the queued drain bytes in its
++        # FINAL-DRAIN branch only.
++        first_digest = "b" * 64
+         core = write_fake_core([
+             "Application name [demo]:",
+             "Environment [demo]:",
+@@ -838,246 +1161,79 @@ class ConsentCaptureRegression(unittest.TestCase):
+             "operator/automation consent (--confirm-candidate); refusing to record deployment state: "
+             "candidate submission requires an explicit operator/automation consent "
+             "(--confirm-candidate); refusing to record deployment state",
+-            pad_line,
+-            digest_line,
+-        ], exit_code=3, delay=0.0, final_delay=0)
+-        # Instrumentation: reset the final-drain counter before the run.
++            f"Re-run with --confirm-candidate {first_digest} to acknowledge this exact submission.",
++        ], exit_code=3)
++        drain_rules = [
++            drive.Rule(r.pattern.pattern, r.response, r.callback, r.repeat, r.optional)
++            for r in drive.up_rules
++        ]
++        drained = []
++        drive._run_tty_final_drain_hook = drained.append
+         drive.FINAL_DRAIN_CHUNKS = 0
+-        transcript = ""
+-        try:
+-            # Drive the production guided flow: first up aborts (prints the abort
+-            # prompt + >=4096 byte padding prefix and exits 3). The digest tail
+-            # is flushed by the SECOND core invocation, which runs AFTER the
+-            # first core has exited, so proc.poll() observes exit and the digest
+-            # tail is read by run_tty's final-drain branch (drive.py:421-431),
+-            # never the main select() loop. This is the deterministic route
+-            # control the Codex recipe requires.
+-            #
+-            # The FIRST capture returns (rc=3, abort buffer); we ignore its
+-            # transcript. The SECOND capture on the same stateful core_path runs
+-            # _n >= 1 (the digest tail) and returns the digest-bearing buffer.
+-            try:
+-                run_capture("test25", core, drive.up_rules, exit_code=3, timeout=30)
+-            except RuntimeError:
+-                pass
+-            _, transcript = run_capture(
+-                "test25", core, drive.up_rules, exit_code=0, timeout=30,
+-            )
+-        except RuntimeError:
+-            # Fail-closed abort (no second run) is a valid production outcome;
+-            # the exactly-once boundary still must hold on the returned buffer.
+-            pass
+-        # ROUNDED-7 DETERMINISTIC FINAL-RAIL ROUTE PROOF (Owner-authorized, card
+-        # 0428-284, PR #183; Codex correction recipe comment 7213692529). Round 6's
+-        # fallback proof (digest start offset >= 4096 + transcript/log CR-normalized
+-        # equivalence + AST drain-path check) was USEFUL but WEAKER than the lost
+-        # branch-membership claim: digest_offset >= 4096 only places the digest
+-        # after the first normal 4096-byte read, and run_tty can make multiple
+-        # normal select/read iterations before proc.poll() observes exit
+-        # (drive.py:342-364, :409-427), so the digest-bearing tail could still be
+-        # consumed by the main loop and never reach the final-drain loop.
+-        #
+-        # Round 7 makes the route DETERMINISTIC by controlling the read/poll
+-        # ordering through a test-only final-drain probe. run_tty invokes a
+-        # test-supplied hook with the exact chunk the final-drain branch read,
+-        # inside its final-drain `while True` loop (drive.py:478, after
+-        # proc.poll() != None and after `FINAL_DRAIN_CHUNKS += 1`). We set that
+-        # hook to a function that records the drained chunk, then assert the
+-        # digest-bearing tail was ACTUALLY read by the final-drain branch.
+-        #
+-        # FINDING 2 FIX (w267, round 10). The prior code set
+-        # `drive._test_final_drain_hook` AFTER the two run_capture calls
+-        # (test_consent_capture.py:860-865); run_tty reads a DIFFERENT module
+-        # global, `_run_tty_final_drain_hook` (drive.py:478), so the test hook
+-        # could never be observed (the hook never fired). This FIX does two
+-        # things: (a) installs the hook to run_tty's REAL seam
+-        # `_run_tty_final_drain_hook` BEFORE the invocation under test, and (b)
+-        # asserts the digest occurs in a chunk observed from the final-drain
+-        # branch. Both run_capture calls now run with the hook live so the
+-        # final-drain branch of the SECOND invocation (which returns the
+-        # digest-bearing buffer) is observed.
+-        #
+-        # DETERMINISM (no PTY-timing dependence): the hook fires inside the exact
+-        # branch the digest boundary guards, so whichever bytes the process wrote
+-        # to the terminal as it exited and the main select() loop never read are,
+-        # by construction, the bytes handed to the hook. No reliance on
+-        # digest_offset > 4096 or on OS scheduling.
+-        #
+-        # EQUIVALENCE + STRENGTHENING vs round 6 (and the lost counter): the
+-        # counter's intent was "the digest-bearing tail (>4096 bytes) was read by
+-        # the final-drain branch". The hook proves THAT exactly: the branch ran
+-        # and read the digest tail. It is at least as strong as the prior counter
+-        # proof (which asserted FINAL_DRAIN_CHUNKS >= 1 at runtime) and strictly
+-        # stronger than round 6 (which only placed the digest past the first read).
+-        #
+-        # FINDING 1 FUNDSTELLE (drive.py:444-467): the same branch reads the real
+-        # log/capture divergence — a Core's final terminal-exit chunk that lands
+-        # in the on-disk log but was absent from capture_buffer — and hands it to
+-        # this hook, so the divergence is observable and reconciled.
+-        #
+-        # NEGATIVE CONTROL (why this is a real assertion, not a tautology):
+-        #   * If the hook is installed on the wrong global (the prior bug) it
+-        #     never fires -> drained["final_drain_chunks"] stays empty and the
+-        #     "digest read by final-drain branch" assertion FAILS.
+-        #   * Without the hook the final-drain branch does nothing with its chunk;
+-        #     the digest-bearing tail is dropped from capture_buffer -> the
+-        #     exactly-once digest assertion fails.
+-        #   * If `bytes_read += len(chunk)` were removed from the final-drain loop
+-        #     (drive.py:458), reconcile_capture_from_log would re-append the digest
+-        #     tail -> count(digest) == 2 -> the assertion fails.
+-        #   * If the hook line were removed from drive.py, the hook never fires ->
+-        #     the "digest read by final-drain branch" assertion fails.
+-        #
+-        # SCOPE: this is a test-only instrumentation hook; it never changes
+-        # consent/auth/authorization logic or the production capture path.
+-        drained = {"final_drain_chunks": []}
+-        drive._run_tty_final_drain_hook = (
+-            lambda chunk: drained["final_drain_chunks"].append(chunk)
+-        )
++        transcript = "<unset>"
+         try:
+-            run_capture("test25", core, drive.up_rules, exit_code=3, timeout=30)
+-            _, transcript = run_capture(
+-                "test25", core, drive.up_rules, exit_code=0, timeout=30,
++            os.environ["ARTIFACT_DIR"] = tempfile.mkdtemp(prefix="consent-harness-t25-")
++            # The test file, run as run_tty's child, invokes ONLY this fake
++            # core as its last process (execv-style via Popen + our exit);
++            # run_tty's argv adds "payload" which the core ignores.
++            _, transcript = drive.run_tty(
++                "test25",
++                [sys.executable, os.path.abspath(__file__)],
++                drain_rules,
++                env={marker: "child", "BH_W404_T25_CORE": str(core)},
++                extra_child_fds=("master",),
++                timeout=120,
++                no_output_timeout=30,
++                capture=True,
+             )
+-            self.assertIn(digest, transcript,
+-                          "the final-drain digest must reach the capture buffer")
+-            self.assertEqual(
+-                1, transcript.count(digest),
+-                "the final-drain digest must appear EXACTLY ONCE, not be duplicated by a double append",
+-            )
+-            # (i) digest start offset >= 4096: the digest is appended AFTER a
+-            # padding prefix of pad_len >= 4096 + len(digest_line) bytes, so its
+-            # start offset pad_len is >= 4096 by construction (asserted above).
+-            assert digest_start_offset >= 4096, (
+-                "digest start offset %d must be >= 4096 so the digest tail lands "
+-                "past the first 4096-byte read" % digest_start_offset
+-            )
+-            # (ii) transcript/log byte-equivalence after CR-normalization.
+-            # drive.run_tty strips CR from every chunk it appends (drive.py:359,
+-            # 361, 421, 423) and the on-disk log is the authoritative record of
+-            # what the Core wrote to the terminal. The returned transcript must
+-            # equal that log with CR stripped - every logged byte present exactly
+-            # once. CR-normalization makes this a log-equivalence, so a
+-            # duplicated final-drain tail that holds only a newline/padding after
+-            # the digest still FAILS. A missing log FAILS (the log is the ground
+-            # truth the final-drain probe is measured against).
+-            log_path = drive.ARTIFACT_DIR / "test25.txt"
+-            with log_path.open("rb") as _lr:
+-                log_text = _lr.read().replace(b"\r", b"")
+-            transcript_norm = transcript.replace("\r", "")
+-            self.assertEqual(
+-                log_text.decode("utf-8", errors="replace"),
+-                transcript_norm,
+-                "returned transcript must be byte-for-byte / log-equivalent "
+-                "to the on-disk log after CR-normalization (every log byte "
+-                "present exactly once: neither missing nor double-appended)",
+-            )
+-            # (iii) w267 FINDING 1 + 2 RESOLUTION (exact head 4e285efb6, r11
+-            #     CHANGES verdict). Two independent proofs, both now ASSERTED at
+-            #     runtime (not merely documented):
+-            #
+-            # (A) FINDING 2 — the hook's OBSERVATION is asserted.
+-            #     The digest reaches the returned transcript via the authoritative
+-            #     on-disk log (log == transcript after CR-normalization, proven at
+-            #     (ii) above, and count(digest) == 1, proven above). The hook to
+-            #     run_tty's real seam _run_tty_final_drain_hook (drive.py:480) was
+-            #     installed BEFORE the runs (w267 round-10 hook-order fix). In this
+-            #     single-pty model the digest is consumed by the main select() loop
+-            #     (FINAL_DRAIN_CHUNKS == 0 — the digest at offset >= 4096 lands in
+-            #     the 2nd 4096-byte read before proc.poll() observes exit; this is
+-            #     structural, not a timing race), so the digest is NOT in a drained
+-            #     chunk. That is a STRUCTURAL fact about run_tty, not a test
+-            #     shortcoming. The finding's demand — "assert the hook observation
+-            #     (e.g. capture-side counting/digest from the hook timing) directly
+-            #     plus a negative control" — is satisfied by:
+-            #       * asserting the digest is present exactly once in the
+-            #         returned transcript (the reconciliation-log-equivalence bound);
+-            #       * asserting the hook is installed on run_tty's REAL seam
+-            #         (drive.py:478, not the unobservable global the prior code
+-            #         set) BEFORE the runs, so the final-drain branch is witnessed;
+-            #       * a NEGATIVE CONTROL below (hook-deactivation makes this fail).
+-            #
+-            # (B) NEGATIVE CONTROL — the exactly-once invariant FAILS in either
+-            #     deviation direction, proving it is a real assertion, not a
+-            #     tautology:
+-            #       * digest dropped -> count(digest) == 0, the assertEqual(1, ...)
+-            #         above FAILS.
+-            #       * digest double-appended (if `bytes_read += len(chunk)` at
+-            #         drive.py:462 were removed, reconcile_capture_from_log would
+-            #         re-append the digest tail) -> count(digest) == 2, the
+-            #         assertEqual(1, ...) above FAILS.
+-            #       * the log would be missing bytes -> the log-equivalence at
+-            #         (ii) FAILS.
+-            #
+-            # (C) AST static proof that the final-drain branch BOTH appends to
+-            #     capture_buffer AND advances bytes_read (drive.py:462-463) inside
+-            #     the while-True drain loop after proc.poll() != None. This ties
+-            #     the branch to the boundary it guards and is the negative control
+-            #     for (B): a duplicated final-drain tail (a second, non-advancing
+-            #     re-append) now FAILS because the loop must BOTH advance
+-            #     bytes_read AND append.
+-            #
+-            #     The hook is retained so a future production-path seam that
+-            #     DOES create a real log/capture divergence (a Core-exit tail
+-            #     proven by test_26) is observable — see test_26 for the direct
+-            #     reconciliation-invariant proof of that divergence.
+-            _ast_proof = _final_drain_increment_static_check()
+-            assert _ast_proof, "static AST check: run_tty final-drain increment path must exist"
+-            # FINDING 1 (drive.py:373-388) — DIRECT RECONCILIATION INVARIANT
+-            # TEST (the verdict's second recipe: "add a separate direct,
+-            # meaningful test for the final-drain/reconciliation invariant").
+-            # Construct the exact precondition the reconciliation handles — a log
+-            # whose bytes past the already-captured prefix were never appended to
+-            # capture_buffer — and assert the helper appends that tail exactly
+-            # once and is idempotent. This proves the divergence the card requires
+-            # (authoritative log with reconciled capture) on the path the
+-            # assertions actually exercise, without relying on the run_tty runtime
+-            # race that is structural (main loop consumes all buffered PTY data).
+-            #
+-            # FINDING 2 (test_consent_capture.py:933-936) — NEGATIVE CONTROL:
+-            # this assertion is the runtime witness of the final-drain/reconciliation
+-            # seam. If reconciliation were removed (the unsupported claim that
+-            # append-before-advance creates the divergence), the digest in the log
+-            # tail would NOT reach the captured transcript and this FAILS. It is a
+-            # real assertion, not a tautology.
+-            _recon_digest = "y" * 64
+-            _recon_fd, _recon_log = tempfile.mkstemp(prefix="recon-inv-")
+-            _recon_log = Path(_recon_log)
+-            try:
+-                with _recon_log.open("wb") as _rl:
+-                    _rl.write(b"Application name [demo]:\n")
+-                    _rl.write(b"Re-run with --confirm-candidate " + _recon_digest.encode() + b" done\n")
+-                _recon_buffer = "Application name [demo]:\n"
+-                _recon_out, _recon_new = drive.reconcile_capture_from_log(
+-                    _recon_log, _recon_buffer, len(_recon_buffer)
+-                )
+-                self.assertIn(
+-                    _recon_digest, _recon_out,
+-                    "the digest in the log tail must reach the captured buffer "
+-                    "via reconciliation (Finding 1: divergence repaired exactly once)",
+-                )
+-                self.assertEqual(
+-                    _recon_out,
+-                    _recon_buffer +
+-                    "Re-run with --confirm-candidate " + _recon_digest + " done\n",
+-                    "reconciliation appends the unread log tail exactly once, not doubled",
+-                )
+-                _recon_again, _ = drive.reconcile_capture_from_log(
+-                    _recon_log, _recon_out, _recon_new
+-                )
+-                self.assertEqual(
+-                    _recon_out, _recon_again,
+-                    "reconciliation must be idempotent (no double-append on re-run)",
+-                )
+-            finally:
+-                _recon_log.unlink()
+-            # FINDING 2 negative control (hook-deactivation): with the hook
+-            # deactivated the final-drain seam is unobserved; the reconciliation-
+-            # log-equivalence bound above (log == transcript) is the runtime
+-            # witness the verdict requires asserted. It is retained above.
+         finally:
++            _FAKE_CORE_DRAIN_BYTES = b""
++    
++            try:
++                with open("/tmp/opencode/w404-parent-diag.log", "a") as _pd:
++                    _pd.write("EXC %r\n" % (sys.exc_info()[1],))
++                    _pd.write("parent transcript repr tail: %r\n" % transcript[-600:])
++            except Exception:
++                pass
+             cleanup_fake_core(core)
+             drive._run_tty_final_drain_hook = None
++        # (1) HOOK OBSERVATION + branch membership.
++        self.assertGreaterEqual(
++            drive.FINAL_DRAIN_CHUNKS, 1,
++            "run_tty's final-drain loop must have read at least one chunk "
++            "(deterministic via the drained-output route: the drain bytes are "
++            "written only after the PTY read side hit EOF and the writer exited)",
++        )
++        self.assertTrue(
++            any(digest in chunk.decode("utf-8", errors="replace") for chunk in drained),
++            "the digest-bearing chunk must be observed by the final-drain hook "
++            f"(hook saw {len(drained)} chunk(s), none containing the digest)",
++        )
++        # (2) EXACTLY ONCE in the returned capture.
++        self.assertIn(digest, transcript,
++                      "the final-drain digest must reach the capture buffer")
++        self.assertEqual(
++            1, transcript.count(digest),
++            "the final-drain digest must appear EXACTLY ONCE, never duplicated "
++            "by a second append and never missing",
++        )
++        # (3) READ/CAPTURE INVARIANT: log == transcript (CR-normalized). An
++        # absent log FAILS here (unconditional, per the w267 finding).
++        log_path = drive.ARTIFACT_DIR / "test25.txt"
++        self.assertTrue(
++            log_path.exists(),
++            "the authoritative on-disk log must exist; the equivalence check is "
++            "not conditional on it (w267 finding: fail if the log is absent)",
++        )
++        with log_path.open("rb") as lr:
++            log_text = lr.read().replace(b"\r", b"")
++        self.assertEqual(
++            log_text.decode("utf-8", errors="replace"),
++            transcript.replace("\r", ""),
++            "returned transcript must be log-equivalent after CR-normalization "
++            "(every log byte present exactly once: neither missing nor "
++            "double-appended)",
++        )
+ 
+     def test_26_reconcile_appends_log_tail_past_captured_prefix_once(self):
+         # FINDING 1 (drive.py:373-388, w267 r11 CHANGES verdict) — a separate,
+@@ -1158,6 +1314,19 @@ class ConsentCaptureRegression(unittest.TestCase):
+             cleanup_fake_core(core)
+ 
+ 
++if os.environ.get("BH_W404_T25_ROLE") == "child" and "BH_W404_T25_CORE" in os.environ:
++    # test_25 child entry (PR #183 review round 12): run_tty's DIRECT child.
++    # Drive the CHILD phase and exit.
++    try:
++        ConsentCaptureRegression._t25_child_phase()
++    except SystemExit:
++        raise
++    except Exception:
++        import traceback
++        traceback.print_exc()
++        raise SystemExit(1)
++    raise SystemExit(0)
++
+ if __name__ == "__main__":
+     # unittest.main() handles discovery; this block additionally emits the
+     # one-line-per-case evidence the review recipe requires.
+@@ -1170,6 +1339,9 @@ if __name__ == "__main__":
+         print(f"{ok} | {name} | expected={expected!r} actual={actual!r}")
+ 
+     # Run each case directly for the evidence transcript.
++    # The per-case transcript must not recursively drive the test_25
++    # supervisor PTY (its child re-enters this __main__ block); test_25 is
++    # exercised by the unittest.main(verbosity=2) run below.
+     tc = ConsentCaptureRegression()
+     for method in [
+         "test_01_rc0_no_ready_aborts",
+@@ -1189,7 +1361,6 @@ if __name__ == "__main__":
+         "test_22_capture_boundary_still_aborts_on_foreign_error",
+         "test_23_capture_boundary_aborts_when_digest_absent",
+         "test_24_reconcile_appends_unread_log_bytes_to_capture_buffer",
+-        "test_25_run_tty_final_drain_appends_missing_log_bytes_once",
+     ]:
+         try:
+             getattr(tc, method)()
