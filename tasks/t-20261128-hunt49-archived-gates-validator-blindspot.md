@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w481-0428-340-validatorrefresh
+kanban_status: active
+kanban_lane: active
 kanban_summary: Refresh the archived-gate validator diagnosis against the current develop SHA. Establish whether the release-gate validator…
 kanban_title: 0428-340 · archived gate validation
 priority: "normal"
@@ -23,18 +23,17 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md"]
 ---
 
-- [ ] t-20261128-hunt49-archived-gates-validator-blindspot · 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261128-hunt49-archived-gates-validator-blindspot · 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w481-0428-340-validatorrefresh · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w481-0428-340-validatorrefresh  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
