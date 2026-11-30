@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codex-ci-backlog
-kanban_status: active
-kanban_lane: active
+owner: "Codex handoff (no active session)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -18,22 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Local candidate is independently approved but unpublished; its required current catalog mapping selects a large Data-Capabilities runtime gate. Establish a genuinely focused CI route without bypass before qualification."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** codex-ci-backlog  
+    **Owner:** Codex handoff (no active session)  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
+    **Waiting:** Local candidate is independently approved but unpublished; its required current catalog mapping selects a large Data-Capabilities runtime gate. Establish a genuinely focused CI route without bypass before qualification.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codex-ci-backlog  
+**Owner:** Codex handoff (no active session)  
 **Priority:** not set  
 **PRs:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
 **Source:** 
@@ -109,3 +110,9 @@ After independent REQUEST-CHANGES, isolated worktree `/home/marcel/dev/codex-org
 ## Marker-file sync follow-up — 2026-11-30
 
 Independent review of local `01cbcfd550cdcc329006357c0e730d91dd7b7b24` requested a further correction: a failed marker-file fsync can leave correct-looking bytes, so retry must confirm the file itself before syncing the directory. Local follow-up commit `6d308fe115528bf85728cc410a91367da4b243f6` adds that ordered file-then-directory confirmation to both complete-marker paths and a focused regression for failed file sync followed by retry. Formatting, diff-check and a targeted non-test package build passed. Test suites have not been executed; fresh independent review and focused Hosted qualification remain pending. Nothing was pushed to the product PR.
+
+Compile-only precheck on local head `6d308fe115528bf85728cc410a91367da4b243f6`: `go test -c` for `internal/orgconfig` succeeded with a task-specific temporary directory. This compiled the test binary but did not execute tests and is not Hosted qualification.
+
+## Independent review and handoff — 2026-11-30
+
+Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned APPROVE for the complete local candidate `6d308fe115528bf85728cc410a91367da4b243f6` against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`. It confirmed file-then-directory sync and its new regression, and removal of the unrelated docs changes. `go test -c` compiled the package tests but ran none; Hosted qualification remains outstanding. Existing trusted catalog surfaces still select Data-Capabilities runtime, with no proven package-only substitute; do not bypass it or start that large gate under the current Owner constraint. The local worktree `/home/marcel/dev/codex-orgconfig-1881` and commits are preserved, no product push occurred, and this handoff releases the active Codex claim. Reconcile this candidate before dispatching duplicate implementation.
