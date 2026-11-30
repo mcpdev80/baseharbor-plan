@@ -47,7 +47,7 @@ Before v1.0, BaseHarbor may make breaking API-contract changes; no migration or 
 
 ## Claim-gap receipt (2026-11-27)
 
-- Plan PR #156 remains OPEN at head 607e98e8aebd72b6f1d3cce8b19b2cdc51d3769d; it contributes the baseline Akte file only. The task’s prior blocked reason referred to an earlier failed #1872 run; #1871 and #1872 are now merged, but this card is not being marked accepted from those merges alone. This receipt does not close #156.
+- At the 2026-11-27 receipt, Plan PR #156 was open at head 607e98e8aebd72b6f1d3cce8b19b2cdc51d3769d; it contributes the baseline Akte file only. The task’s prior blocked reason referred to an earlier failed #1872 run; #1871 and #1872 are now merged, but this card is not being marked accepted from those merges alone. That historical receipt did not close #156.
 
 
 ## Dependency and readiness correction — 2026-11-30
@@ -57,3 +57,7 @@ This card shares `spec/runtime-api/v1/openapi.yaml` and `docs/reference/runtime-
 ## Historical evidence preserved — 2026-11-30
 
 Historical Plan #156 catalog investigation is preserved at [w347 evidence](../evidence/2026-11-26/w347-0428-344-baseline/akte.md). Product #1871/#1872 are historical catalog context, not completion of this pagination card; the existing dependency and status remain unchanged.
+
+## Superseded Plan PR disposition — 2026-11-30
+
+Plan PR [#156](https://github.com/mcpdev80/baseharbor-plan/pull/156) was closed after independent review: its original report is preserved on main, and its later catalog work and runs are documented in the w343/w355 reports. The PR head `607e98e8aebd72b6f1d3cce8b19b2cdc51d3769d` and branch history remain available. This was historical catalog work and does not complete this pagination card; its dependency and planned status are unchanged.
