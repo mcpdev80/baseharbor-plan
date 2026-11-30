@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w460-0428-322-shardprobe
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: ""
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** w460-0428-322-shardprobe  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w460-0428-322-shardprobe  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
@@ -46,7 +47,7 @@ Decide and enforce the `baha app exec` exit-status passthrough contract so a chi
 
 ## Scope
 
-- In scope: cmd/baha/app_exec.go (preserveWorkloadExitStatus, cli.WithExitCode site), internal/cli/cli.go ExitCode interaction, docs/reference/cli.md app exec section (owned jointly with 0428-321 - coordinate the same docs file, 0428-321 adds the taxonomy section this card extends), a regression case for a child exiting 2.
+- In scope: cmd/baha/app_exec.go (preserveWorkloadExitStatus, cli.WithExitCode site), internal/cli/cli.go ExitCode interaction, docs/reference/cli.md app exec section (owned jointly with 0428-321 - coordinate the same docs file, 0428-321 adds the taxonomy section this card extends), and the same-PR English/German application pages `docs/cli/applications.md` and `docs/de/cli/applications.md` for consistent user-facing wording, a regression case for a child exiting 2.
 - Out of scope: weakening the Presented double-render guard (F10 positive control holds); changing machine contract membership for app exec (docs/reference/cli-machine-coverage.md:27 keeps it excluded unless the decision says otherwise).
 
 ## Acceptance
@@ -79,7 +80,7 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 
 ## Dependencies and file ownership
 
-- Owned files or areas: as listed in Scope.
+- Owned files or areas: `cmd/baha/app_exec.go`, `cmd/baha/app_interact_test.go`, `internal/cli/cli.go`, `docs/reference/cli.md`, `docs/cli/applications.md`, `docs/de/cli/applications.md`, `scripts/pr-go-unit-shard.py`, `scripts/test_pr_go_unit_shard.py`.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
@@ -129,3 +130,10 @@ Fresh CLAIM_READY für w460 ist geprüft: exakt PR #1906 Head `c34ecc1ddc38569b5
 Flash's report is verified against GitHub: PR #1906 is OPEN at exact head `a622c6673b360a4d0bb90c201429e229d8d91775`; run 46512207915 completed SUCCESS with PR Selected Checks, affected Go packages, cli shards, Docker/Podman data-capabilities and applicable validation jobs green. The worker lane is released. Evidence: [Hosted run receipt](../evidence/2026-11-30/0428-322-run-46512207915.md).
 
 The worker also reports a local unittest invocation despite the task's Hosted-only test rule; recorded as a process deviation, not acceptance evidence. PR #1906 is currently BEHIND develop, and independent Codex review remains outstanding. Move to `review`; do not accept or merge. Any develop integration or changed-head qualification requires the existing normal-merge and exact-head Hosted-CI rules.
+
+
+## Luna disposition — Codex review r1, 2026-11-30
+
+Independent Codex review of PR #1906 at `a622c6673b360a4d0bb90c201429e229d8d91775` returned REQUEST-CHANGES. The sole finding is a contradiction in the English and German application documentation: after stating that child exit statuses 1/2 overlap BaseHarbor failure codes, each page says the child status “never collides.” Evidence: [Codex review r1](../evidence/2026-11-30/0428-322-codex-review-r1.md), lines 119-120 EN and 105-107 DE at the reviewed head.
+
+Authorize one same-PR wording correction in `docs/cli/applications.md` and `docs/de/cli/applications.md`: state that numeric statuses can overlap, while BaseHarbor invocation failures are distinguished by command context and diagnostics. Do not change numeric exit behavior or unrelated wording. Then integrate current `origin/develop` with a normal merge; if a real conflict occurs, abort and stop for Luna. Push normally. The new exact head needs the applicable Hosted checks, with the run observed through terminal status, followed by independent Codex review r2 (reuse `codex-1906-r1` where possible). No local tests, acceptance or merge. PR #1906 is currently BEHIND develop.
