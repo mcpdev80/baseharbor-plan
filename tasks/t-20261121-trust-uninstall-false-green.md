@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md"]
 ---
 
 - [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** Luna (independent Codex review pending) · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -121,3 +121,8 @@ PR #1737 is closed without merge. Its accepted predecessor `t-20261120-cli-opera
 ## Luna handoff disposition — PR #1920, 2026-12-01
 
 The worker handoff is now a reviewable candidate: PR #1920 is open at exact head `0cf0e3aaf3a88b249532c71b680340b523711085`; its exact two-file diff matches the card write-set. Hosted run 46532304942 completed successfully on that head, including PR Selected Checks and all four selected CLI Go shards. The worker reported a focused local `go test` run contrary to the Hosted-only rule; it is recorded as a process deviation, not evidence. The card is in `review`; an independent Codex review of this exact head remains required. No acceptance or merge. Evidence: [handoff receipt](../evidence/2026-12-01/0428-213-pr1920-handoff.md).
+
+
+## Luna disposition — independent review approved, evidence gate open — 2026-12-01
+
+Independent Codex review r1 returned **APPROVE** on the exact PR #1920 head. Read-only Codeman metadata confirms reviewer session `31a428e3-05e9-4f4c-957f-75cf0c889bf8`, Codex mode, CLI 0.172.0 and displayed model GPT-6-Luna; backend and exact model revision are not exposed. I record the technical review as passed, but withhold card acceptance: the card requires failing-before and passing-after evidence. The exact-head Hosted pass is documented; available older failed runs are on stale heads and do not demonstrate the current assertion failure, while the worker-reported local mutation run is not Hosted evidence. Keep `review`; no acceptance or merge. Evidence: [Codex review and PO disposition](../evidence/2026-12-01/0428-213-codex-review-r1.md).
