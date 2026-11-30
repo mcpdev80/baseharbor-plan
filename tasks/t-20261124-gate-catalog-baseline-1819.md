@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Qualification and merge follow completion of #1812."
+wait_reason: "#1819 closed without merge; compare remaining 0428-181 acceptance with current Perses work before disposition."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45320885286"]
 ---
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45320885286"]
 - [ ] t-20261124-gate-catalog-baseline-1819 · CI/catalog: add #1819 source rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** Luna (handoff; no active worker)  
-    **Waiting:** Qualification and merge follow completion of \#1812.  
+    **Waiting:** \#1819 closed without merge; compare remaining 0428-181 acceptance with current Perses work before disposition.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45320885286)  
     <!-- /generated:card -->
 
@@ -77,3 +77,7 @@ Realized by owner-authorized batch baseline PR (w65): 6 catalog rows + pre-relea
 ## Handoff to Codeman (2026-11-29)
 
 Prep evidence remains in evidence/w376-0428-273-1819pre/akte.md. Disjoint preparatory work may run in parallel; qualification and merge follow #1812. Recheck PRs and current heads before execution.
+
+## Current PR state — 2026-11-30
+
+Product [#1819](https://github.com/mcpdev80/baseharbor/pull/1819) is CLOSED without merge at `b3c5055ad2566b639c2b0d4f4c2848b045221ebf`. The catalog rows previously recorded as merged through #1822 remain historical evidence; compare the underlying 0428-181 acceptance against current Perses work before determining any remaining scope. Do not infer that #1819 merged or that #1812 requires serializing unrelated work.

@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1819]
 sources: []
 blocker: ""
-wait_reason: "chain gate: #1819 head 17381017b BEHIND, runs cancelled/void; executes after #1812 merge (#1812 itself waits on #1842); lane w54 released"
+wait_reason: "#1819 closed without merge at b3c5055a; compare its remaining acceptance with active Perses work before choosing a successor."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
     <!-- generated:card -->
     **Owner:** w54-0428-181-export  
     **PR:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819)  
-    **Waiting:** chain gate: \#1819 head 17381017b BEHIND, runs cancelled/void; executes after \#1812 merge (\#1812 itself waits on \#1842); lane w54 released  
+    **Waiting:** \#1819 closed without merge at b3c5055a; compare its remaining acceptance with active Perses work before choosing a successor.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md)  
     <!-- /generated:card -->
 
@@ -90,3 +90,7 @@ CODEX-REVIEW verdict CHANGES REQUESTED (not merged, develop 90086a1f9). RC1: pro
 RC1+RC2 correction landed: head 92ce49501 terminal-green (18 PASS/0 FAIL) on base develop 05ef48536. Re-handed to CODEX-REVIEW+MERGE (verify producer-path fail-closed regression + byte/hash stability proof).
 
 CODEX re-review: RC1+RC2 fixes correct (run 45375290795) but head 92ce49501 behind develop 05ef48536 (#1821 merged). w54 rebase-onto-05ef48536 + rerun + link RC2 run/hash on card.
+
+## Current PR state — 2026-11-30
+
+GitHub confirms [#1819](https://github.com/mcpdev80/baseharbor/pull/1819) CLOSED without merge at head `b3c5055ad2566b639c2b0d4f4c2848b045221ebf` on 2026-11-27. The historical wait text referring to an open, behind head is no longer actionable. Compare its implementation and card acceptance against current develop and related open Perses work, including #1855 and #1818, before choosing a successor or declaring completion; overlap has not yet been established. No acceptance, duplicate dispatch or change to those PRs is implied.
