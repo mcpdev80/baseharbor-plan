@@ -1,3 +1,5 @@
+> Historical correction, 2026-11-30: run [45698338888](https://github.com/mcpdev80/baseharbor/actions/runs/45698338888) had 3 successful, 2 failed and 24 skipped jobs. The failed jobs were Trusted Plan and PR Selected Checks, not the later Selected Runtime failures. See the [preserved w219 report](../../2026-11-25/preserved-original/w219-0428-271-0428-286-1820hop.md) and the [run ledger](../../hunt-v58/2026-11-25/h-v58-run-ledger.md). The historical text below is retained as written.
+
 # PR #1820 / 0428-271 — base-only hop round 1 (Zwischenstand; canonical path per coordinator: evidence/r28-welle9-2026-11-28/0428-271-1820/heal-round-1.md — this file is that akte)
 
 Lane: w402-0428-310-1881heal (renamed leg by coordinator: #1881 heal withdrawn; this leg = hop PR #1820 onto develop + finish the self-run observation ONLY)

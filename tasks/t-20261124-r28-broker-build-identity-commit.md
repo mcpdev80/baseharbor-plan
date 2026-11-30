@@ -73,3 +73,7 @@ head 514084f3c up-to-date on develop 05ef48536, 19 PASS/0 FAIL, MERGEABLE; route
 CODEX-REVIEW CHANGES: acceptance-criterion-2 regression (dev/edge + EMPTY commit together) missing; corrected write-set gate passes. w60->w69 handoff (same branch fix/broker-build-identity): add the combined case + rebase onto develop 05ef48536 + rerun. Fills freed ornith seat with real work.
 
 Status correction: this is a sequenced prerequisite wait, not an independent technical impossibility. Card 0428-274 remains wait; #1820 qualification is deferred until the #1812 sequence completes. Existing prior-head run 45710380590 remains historical evidence only.
+
+## Historical evidence reconciliation — 2026-11-30
+
+The original w219 report from Plan #178/#182 is preserved at [this path](../evidence/2026-11-25/preserved-original/w219-0428-271-0428-286-1820hop.md). The pre-existing same-named file elsewhere contained a Git error, not the report. An independent review verified run [45698338888](https://github.com/mcpdev80/baseharbor/actions/runs/45698338888) failed Trusted Plan and PR Selected Checks (3 success / 2 failure / 24 skipped), rather than the later runtime gates; the two later reports now carry explicit historical corrections. This preserves evidence and does not accept or merge product PR #1820.
