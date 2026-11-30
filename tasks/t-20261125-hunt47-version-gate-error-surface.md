@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md)  
+**Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
 **Owner:** w417-0428-351-vgateerr  
 **Priority:** low  
 **PRs:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
@@ -116,6 +116,10 @@ Hosted evidence on head `77547777eac0ed571d2841fccbe76c9f258a456f`: Run 46380844
 ## PO disposition — terminal Run 46380835051 and forward correction (Handoff 692, 2026-11-30)
 
 Run [46380835051](https://github.com/mcpdev80/baseharbor/actions/runs/46380835051) is terminal FAILURE on exact head `77547777eac0ed571d2841fccbe76c9f258a456f`. Flash reports a different failure signature from 46380844865: `pr-planner-tests` unresolved-versus-resolved (2 failures) and candidate-added legacy-runtime-impact coverage; `validate` was green in this run, so the company-dev unit-test failure did not reproduce here. The `ci-executor-tests` failure is on the pre-#1910 baseline and is superseded by successful exact-develop evidence after #1910; preserve it as historical run evidence, not as current product failure. w417 has a forward-commit correction mission on this same card: two authorized catalog-row removals, the approved narrow special-case correction, and disposition of the legacy-runtime-impact row; no package rows. Require the three reported red groups to be resolved or correctly classified, and obtain exact-head Hosted gates and independent review before acceptance. Keep card active under w417; no acceptance or merge.
+
+## PO disposition — exact coverage unblock for 0428-343 (Handoff 699, 2026-11-30)
+
+Run [46386762945](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945) on PR #1914 head `381f937f3305f314a414cc3df97ac8080c3cfd06` fails Trusted Plan and PR Selected Checks on the two changed sources `internal/apierror/error.go` and `internal/runtimeresourceapi/handler.go`; the trusted diagnostic gives exact IDs and surfaces for both. Authorize exactly these two additional source rows in the existing shared-catalog PR #1901, using only the diagnostic-provided Docker and Podman `data.capabilities` surfaces and path-specific selection proof. This is a bounded, same-PR correction to unblock the current changed source files; no wildcard or `packages[]` rows. The separate develop files `cmd/baha/dev_hosts.go` and `internal/development/pinned_git_archive.go` are present but were not named by this failure and are not authorized by this decision. 0428-343/#1914 waits on #1901 landing and must then rerun applicable Hosted CI on its exact updated head; no acceptance or merge until required gates and review pass.
 
 ## PO disposition — repeated unit-test failure signature (Handoff 676, 2026-11-30)
 

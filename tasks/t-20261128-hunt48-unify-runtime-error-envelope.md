@@ -8,36 +8,44 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w435-0428-343-envelope
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Replace the runtime-resource API's private RFC-7807-style error object with BaseHarbor's canonical apierror.Error JSON envelope…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
-depends_on: []
+depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1914]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Wartet auf #1901: PR #1914 Run 46386762945 scheitert im Trusted Plan an fehlenden exakten Katalogzeilen für internal/apierror/error.go und internal/runtimeresourceapi/handler.go. Danach develop integrieren und die betroffenen Hosted-Gates am exakten Head erneut ausführen."
 resolution: ""
-evidence: []
+evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46386762945]
 ---
 
-- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** w435-0428-343-envelope  
+    **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
+    **Waiting:** Wartet auf \#1901: PR \#1914 Run 46386762945 scheitert im Trusted Plan an fehlenden exakten Katalogzeilen für internal/apierror/error.go und internal/runtimeresourceapi/handler.go. Danach develop integrieren und die betroffenen Hosted-Gates…  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
 **Owner:** w435-0428-343-envelope  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
 **Source:** 
 <!-- /generated:links -->
+
+## PO disposition — wait for shared source coverage (Handoff 699, 2026-11-30)
+
+PR [#1914](https://github.com/mcpdev80/baseharbor/pull/1914) is open at `381f937f3305f314a414cc3df97ac8080c3cfd06`. Exact Hosted run [46386762945](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945) fails Trusted Plan and PR Selected Checks because its changed `internal/apierror/error.go` and `internal/runtimeresourceapi/handler.go` sources lack catalog rows. It does not fail because of the separate unregistered `develop` files `cmd/baha/dev_hosts.go` or `internal/development/pinned_git_archive.go`; those were not named in the run diagnostic. Wait for the exact two path-specific rows to land through the shared catalog owner PR #1901; then rebase/merge current develop normally, rerun affected Hosted gates on the exact candidate, and obtain independent review before acceptance. No package wildcard, merge, or acceptance.
 
 ## Owner decision — 2026-11-25
 
