@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w451-0428-341-stationlabel
-kanban_status: review
-kanban_lane: review
+owner: w452-0428-341-entable
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829", "https://github.com/mcpdev80/baseharbor/actions/runs/46461611258"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w451-0428-341-stationlabel  
+    **Owner:** w452-0428-341-entable  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46461611258)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w451-0428-341-stationlabel  
+**Owner:** w452-0428-341-entable  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -161,3 +161,5 @@ CLAIM_READY 942 bestätigt: Worktree der Lane w451, Branch lane-0428-341-station
 END 949 geprüft: PR #1913 offen auf exakt 4ed5e05b494bbb7e611945708eb2fd94e090aecb; Änderungsdiff von ec84534246 umfasst nur docs/how-to/operator-api.md und docs/de/how-to/operator-api.md (+10/-8). EN/DE und JSON-Beispiel verwenden jetzt ein neutrales angefragtes station-Label und begrenzen die Aussage auf Syntaxvalidierung; keine Eigentumsprüfung wird behauptet. Run 46461611258: completed/success auf exakt diesem Head; mkdocs-en-strict, mkdocs-de-strict und PR Selected Checks sind erfolgreich, letzterer von app 15368. GitHub-Thread r4740845510 ist weiterhin offen. r10-Review für diesen SHA läuft; Karte review, keine Acceptance oder Merge.
 
 r10 REQUEST-CHANGES für exakt 4ed5e05b494bbb7e611945708eb2fd94e090aecb ist bestätigt. Einzige verbleibende Lücke: docs/how-to/operator-api.md:257 schließt ein passendes station-Label aus, aber nicht ausdrücklich eine passende Installation; die parallele DE-Zeile docs/de/how-to/operator-api.md:261 schließt beides aus. Autorisiert ist nur die Ergänzung der EN-Feldtabellenzeile um dieselbe Aussage zur Installation. Keine weiteren Dateien oder Inhalte ändern. Danach Hosted Docs checks und PR Selected Checks am neuen exakten Head, eigener Run bis terminal und frisches unabhängiges r11 Review. Thread r4740845510 erst nach Bestätigung durch r11 auflösen; Worker löst ihn nicht. Karte bleibt review bis neuer vollständiger Claim und Arbeitsbeginn.
+
+CLAIM v2 957 bestätigt: eigener isolierter Worktree workers/worktrees/w452-0428-341-entable, Branch lane-0428-341-entable-w452, Ausgangs-Head 4ed5e05b49, porcelain leer, effektive Identität w452; Live-API busy. Write-Set exakt eine Tabellenzeile in docs/how-to/operator-api.md:257. Keine weiteren Dateien oder Inhaltsänderungen; Review-Thread r4740845510 bleibt unangetastet. Nach dem Ein-Zeilen-Folgecommit Hosted Docs checks und PR Selected Checks am exakten neuen Head, eigener Run bis terminal, unabhängiges r11 Review; Thread erst nach Reviewer-Bestätigung auflösen.
