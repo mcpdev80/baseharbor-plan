@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: "Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify…"
 kanban_title: 0428-298 · hunt33-action-pins-audit
 priority: ""
 depends_on: []
@@ -41,16 +41,20 @@ evidence: []
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify references that are mutable tags or branches instead of immutable full-SHA pins.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: read-only inspection of tracked `.github/workflows/**` on the current `develop` SHA; every third-party `uses: owner/action@ref` reference, its workflow file and line, and whether `ref` is an immutable 40-character commit SHA or a mutable tag/branch. Distinguish local workflow/action references (`./...`) from third-party Actions.
+- Out of scope: edits to workflow or action files, pin changes, CI runs, runtime tests, PR creation, or changes to release/gate policy.
+- Execution: read-only
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Record the exact `develop` SHA and inventory each third-party action reference as `file:line`, action name, ref, and SHA-pinned or mutable classification.
+- Summarize counts and list mutable references as findings; do not infer a tag's immutability from its name.
+- Record any unavailable or ambiguous reference text as UNKNOWN with its location; do not silently omit it.
+- No edits, tests, CI runs or PR operations.
 
 ## Required checks
 
@@ -70,12 +74,12 @@ One or two sentences: the observable outcome.
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Owned files or areas: none; read-only workflow inventory.
+- Shared files: none; no workflow changes are authorized by this audit.
 
 ## Handoff
 
-- Current state, branch, PR and evidence links. Newest first.
+- Handoff includes the exact develop SHA, complete reference table, counts, and evidence path. No code change or CI is expected.
 
 ## Task
 
