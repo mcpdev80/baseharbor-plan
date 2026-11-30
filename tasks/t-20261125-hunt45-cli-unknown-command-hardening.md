@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w446-0428-325-catrow
-kanban_status: review
-kanban_lane: review
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
     **Owner:** w446-0428-325-catrow  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w446-0428-325-catrow  
@@ -93,3 +93,5 @@ PO-Entscheidung nach Übergabe 824 (2026-11-30): Der Catalog-Eintrag scripts/pr-
 PO-Entscheidung nach Handoff 840 (2026-11-30): Die widersprüchlichen Nachweise 831/832 wurden ersetzt durch konsistente CLAIM_READY v3 / Event 836: Session 774270a7, eigener sauberer Worktree workers/worktrees/w446-0428-325-catrow auf exaktem PR-Head f64b90ea7957b15cbf8667f778e350ece4a45e42, porcelain leer, Git-Identität aus eigenem config.worktree w446. Der fremde w430-Worktree ist laut Flash unverändert. Zuweisung im Plan auf w446 aktualisiert. Lane ist laut aktuellem API-Abgleich idle nach STOP; Karte bleibt review bis ein sicherer Arbeitsbeginn verifiziert ist. Nur die benannte Katalogzeile löschen; keine weiteren Änderungen. Danach Hosted CI auf exaktem Head ausführen, eigener run ist bis terminal zu beobachten, danach unabhängiges Review. Keine Annahme oder Merge.
 
 PO-Ergänzung nach Handoff 840 (2026-11-30): CLAIM_READY v3 weist den w446-Worktree als detached HEAD aus, ohne Branch. Das erfüllt noch nicht die Pflicht eines isolierten Branch/Worktree je Karte. Kein GO und kein Active-Status, bis Flash bestätigt, dass w446 im eigenen Worktree auf dem für PR #1912 vorgesehenen Branch arbeitet, HEAD dem PR entspricht und Worktree/Identität weiter konsistent und sauber sind.
+
+PO-Statuswechsel nach Handoff 850 (2026-11-30): Branch-Bindung v4 geprüft. Live-API zeigt w446 busy; Worktree workers/worktrees/w446-0428-325-catrow auf lane-0428-325-cliunknown, HEAD f64b90ea7957b15cbf8667f778e350ece4a45e42 stimmt mit PR #1912 und origin-Branch überein; porcelain leer, Git-Identität aus eigenem config.worktree. Flash bestätigt die frühere lokale Commit-Differenz als inhaltlich bereits remote vorhanden; fremder w430-Worktree unverändert. Nur source.cmd.baha.ux.go aus scripts/pr-gate-coverage.json entfernen, normaler Folgecommit; bei Trusted-Plan-Rot wegen unkatalogisiertem ux.go STOP+QUESTION, kein Katalog-Nachbau. Danach eigener Hosted-CI-Run am exakten Head bis terminal und unabhängiges Review. Keine Annahme oder Merge.
