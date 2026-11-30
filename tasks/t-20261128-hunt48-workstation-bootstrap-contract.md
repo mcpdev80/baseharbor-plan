@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w440-0428-341-r3fix
-kanban_status: review
-kanban_lane: review
+owner: w442-0428-341-deproof
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w440-0428-341-r3fix  
+    **Owner:** w442-0428-341-deproof  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w440-0428-341-r3fix  
+**Owner:** w442-0428-341-deproof  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -115,3 +115,5 @@ PO Handoff 781: Flash verified w440 END_DONE and accepted the lane receipt/relea
 PO disposition after independent Codex review r4 — 2026-11-30: REQUEST-CHANGES on exact head `ba5fa6fbd93a65e78719fa7eb5f225c528d3491b` (verdict `coordinator/evidence/handoff-2026-11-30/0428-341-codex-verdict-r4.md`). All r3 accuracy, evidence-binding, chronology and commit-scope points are resolved. One blocking DE proofreading finding remains, containing these corrections: resolve the double negative in the authentication sentence, replace three non-idiomatic “schließt fehl” usages as context requires, replace “Vorstellung” in grant presentation context, correct “nicht-authenfizierte”, and reread the entire DE section. Authorize one final narrow forward-only commit to `docs/de/how-to/operator-api.md` on PR #1913. Keep in review until a correction lane claim and work start are verified; then exact-head Hosted docs checks and independent r5 are required. No acceptance or merge.
 
 PO correction after Handoff 787: Flash clarifies the single blocking r4 proofreading finding has four “schließt fehl” occurrences, at the cited lines 243, 263-264 and 294-295. The authorized final pass covers all four along with the double negation, grant-presentation wording and spelling typo; scope and status are unchanged.
+
+PO Handoff 795: the earlier CLAIM_READY idle gap is resolved by a same-card read-only restart. Flash reports the w442 worktree unchanged at exact PR head ba5fa6fbd93a, porcelain clean, with verified worktree Git identity; current live API independently measures w442 busy on the r4 correction mission. Publish active and let Flash deliver GO. Write-set remains only docs/de/how-to/operator-api.md; one forward commit, own exact-head docs run to terminal, then independent r5.
