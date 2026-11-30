@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w463-0428-325-mergehard
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789", "https://github.com/mcpdev80/baseharbor/actions/runs/46432854870"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** w463-0428-325-mergehard  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w463-0428-325-mergehard  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -117,3 +118,8 @@ Gegenmessung aktueller GitHub Compare: Head `c1433ca2d8639480bbbd8792d0e112df6c2
 Der Merge wurde sauber abgebrochen, PR-Remote bleibt auf `c1433ca2d8639480bbbd8792d0e112df6c2016f2`, Worktree-Porcelain ist leer. Verifiziert: w459-Worktree ist shallow und meldet lokalen Merge-Base `6944e8761af6f07b801f55e39bb9a5409226c10b`; GitHub Compare API am aktuellen `develop` `59205b274d004dc7c71bd6e114660e9c73440267` meldet den vollständigen Merge-Base `939dc6a9c3e49a0530309facbd9360aff9e22ea1`, 6/34 und null Pfadüberlappung. Damit sind die sechs lokalen Konflikte kein ausreichender Beleg für reale Konflikte; sie stammen aus der shallow History.
 
 Nächster Versuch nach frischem Claim: in isolierter Lane vollständige History holen (`git fetch --unshallow origin` oder äquivalent), Merge-Base gegen GitHub Compare prüfen, Pfadüberlappung erneut verifizieren und erst dann einmal normal `git merge origin/develop`. Bei echten Konflikten nach vollständiger History: abort + STOP, keine eigenmächtige Lösung. Bei cleanem Merge: normaler Push und vorgeschriebene Hosted Checks am exakten neuen Head bis terminal. Kein Force/Cherry-Pick/CI-Bypass/Acceptance/Merge.
+
+
+## Luna-Korrektur nach 1077 — Claim v2 ausstehend
+
+Der w463-Claim auf Plan-Commit `50678dd96` ist wegen der veralteten Konfliktauflösungs-Mission zurückgezogen. Flash hat GO widerrufen und HALT mit korrigierter Mission zugestellt; es gab keine Merge-Auflösung oder Remote-Änderung. Karte bleibt planned/ready ohne Owner bis zu einem frischen CLAIM_READY v2, der die vollständige History, den Merge-Base-Vergleich `939dc6a9` und den konfliktfreien-only Ablauf bestätigt. Danach neue aktive Publikation und GO.
