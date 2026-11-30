@@ -7,9 +7,9 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w441-0428-351-testfix
-kanban_status: review
-kanban_lane: review
+owner: w447-0428-351-plannermatch
+kanban_status: active
+kanban_lane: active
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: low
@@ -25,19 +25,19 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w441-0428-351-testfix · **Priority:** low  
+    **Owner:** w447-0428-351-plannermatch · **Priority:** low  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
-**Owner:** w441-0428-351-testfix  
+**Owner:** w447-0428-351-plannermatch  
 **Priority:** low  
 **PRs:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
 **Source:** 
@@ -158,3 +158,5 @@ PO-Ergänzung nach Handoff 866 (2026-11-30): Die Catalog-Sperre gilt wieder, bis
 PO-Nachprüfung zu Handoff 870 (2026-11-30): CLAIM_READY 869 ist noch nicht publishbar: Worktree ist detached statt am PR-Branch lane-0428-351-vgateerr, und der Auftrag nennt Phase-C-Catalog-Zeilen, obwohl diese bis zum Abschluss der #325-Korrektur gesperrt sind. Kein Active/GO und keine Edits. Neue CLAIM_READY muss den richtigen PR-Branch am exakten Head 40806ae6599da267a37bd4481f2026798996741e belegen und den aktuellen Write-Set auf scripts/test_pr_gate_plan.py + scripts/pr-gate-plan.py begrenzen; Catalog danach separat nach Phase-C-Freigabe.
 
 Luna-Disposition 2026-11-30: w448 ist laut Live-API busy, aber der freigegebene PR-Branch ist im geteilten Haupt-Checkout gebunden. Kein Eingriff in diesen Checkout. Fortsetzung nur im isolierten w448-Worktree auf einem eigenen Branch, gebunden an exakt c5a54b5d0f; anschließend normaler Push zum bestehenden PR-Ref und Hosted CI. Bisheriger Review REQUEST-CHANGES bleibt offen.
+
+Claim 881 bestätigt erneut durch Flash: Branch lane-0428-351-vgateerr, HEAD 40806ae659, sauberer Baum; Live-API busy. Autorisiertes Write-Set bleibt scripts/test_pr_gate_plan.py und scripts/pr-gate-plan.py; kein Katalog-Edit, da scripts/pr-gate-coverage.json für #1912 reserviert ist.
