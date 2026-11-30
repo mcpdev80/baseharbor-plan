@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: codex-broker-desktop
-kanban_status: wait
-kanban_lane: wait
+kanban_status: active
+kanban_lane: active
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
@@ -18,22 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Upstream catalog baseline t-20261124-gate-catalog-baseline-1820 remains in wait. The user-authorized desktop session was recorded at initial claim, but no current session or progress witness is available; preserve this routing owner and do not dispatch duplicate implementation."
+wait_reason: ""
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** codex-broker-desktop · **Priority:** normal  
-    **Waiting:** Upstream catalog baseline t-20261124-gate-catalog-baseline-1820 remains in wait. The user-authorized desktop session was recorded at initial claim, but no current session or progress witness is available; preserve this routing owner and do…  
     **Needs:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
 **Owner:** codex-broker-desktop  
@@ -98,3 +97,7 @@ PO Handoff 755: the prior owner-authorized desktop claim is preserved as assignm
 The authorized desktop chat prepared clean local commit `64ee2b59c58e9661fed710e21f206004ad17046a` on develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, in `/home/marcel/dev/codex-worktrees/baseharbor-0428-271`. It changes the broker identity function and regression test; gofmt and diff-check passed, but no tests, build, push or CI ran. Independent initial review found that existing code explicitly permits same-version patch/docs-only builds with differing provenance. The candidate currently rejects all differing concrete release commits, so its effect on that documented compatibility and on the user's non-blocking-development requirement requires further review against acceptance 1 before publication. Its current catalog also selects Docker and Podman data-capabilities gates, which need cost and relevance review under the no-large-CI boundary. No product PR or acceptance is implied.
 
 Independent follow-up found that current `/readyz` reports version and commit but has no compatibility marker to distinguish a legitimate same-version CLI rebuild from incompatible source. Candidate `64ee2b59c58e9661fed710e21f206004ad17046a` would reject both and silently accepts a missing reported commit. Additionally, the current Podman path returns on container health without the Docker mTLS identity probe. The desktop owner is revising the local candidate to expose named divergence/unverified states without blocking documented compatible rebuilds, and to handle the Podman observation honestly. This is not acceptance; the revised candidate requires review and exact required checks.
+
+## Desktop session witness — 2026-11-30
+
+The user-authorized desktop chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` is currently active, with live turn `01a22c10-ead5-7292-9ff8-d8bb347085e3` modifying the isolated broker worktree. It is outside the Codeman worker API and therefore cannot be inferred absent from that pool. The revision is in progress; the local previous candidate and review are recorded above. Supersede the recent no-witness wait disposition, retain this existing owner, and avoid duplicate dispatch. The old separate baseline dependency does not impose a blanket serial wait under the user's same-PR CI policy; exact required coverage remains mandatory before acceptance. No PR or merge is implied.
