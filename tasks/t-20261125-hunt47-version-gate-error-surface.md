@@ -95,3 +95,8 @@ Restored from original carrier `a47da84b82f2fd10294c934944566d4d935c61a1`; origi
 - Do not add directory-wide `internal/application/*` or `internal/capability/*` fallbacks, generic catch-all routes, `.github/**` changes, or new runtime gates without a path-specific evidence basis. The catalog-file change should select its relevant trusted CI/planner validation, not native runtime checks merely because the catalog changed.
 - Run 46311565846 also fails `PR · Validation · ci-executor-tests` at `test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` (`scripts/test_pr_ci_fallback.py:230`, `ValueError not raised`). That test is present on develop after PR #1894; it is a separate Owner-scope follow-up recorded on 0428-355. Do not absorb that unrelated fix into PR #1901. This red required check continues to block acceptance until resolved.
 - For each exact path, document the impact rationale and exact existing gate/test IDs in the handoff. Hosted CI must rerun the affected checks on the final SHA, and the independent review must review that SHA.
+
+
+## PO disposition — reserved catalog write set — 2026-11-30
+
+Keep PR #1901 within the card's existing scope: its twelve exact source rows and version-gate implementation/tests. Do not absorb 40 unrelated rows for #1905/0428-323, 2 for #1908/0428-294, or 56 for #1907/0428-324. Those are independent card requirements and will be added by their respective existing PRs after this shared catalog write set is released by landing #1901. Keep 0428-323 and 0428-294 waiting; their exact heads need their own rebase, row additions, Hosted qualification and independent review. See `evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md`.

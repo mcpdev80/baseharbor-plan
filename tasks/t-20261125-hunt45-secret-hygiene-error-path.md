@@ -15,17 +15,19 @@ kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1907]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md"]
 ---
 
 - [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
     **Owner:** w424-0428-324-scrubfresh  
+    **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -34,7 +36,7 @@ evidence: []
 **Depends on:** none  
 **Owner:** w424-0428-324-scrubfresh  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -85,3 +87,14 @@ Hunt note: no container or compose project runs on the coordinator host; the lea
 ## Claim transfer — 2026-11-30
 
 Flash verified CLAIM_READY for w424-0428-324-scrubfresh (session bfc4e998), live and working; mission matches 0428-324 and base is current origin/develop `5d7386ffed`. GO follows this published claim. The previous w419 worktree, PR and incorrect-identity commits remain preserved as historical evidence; this fresh lane rebuilds from the current base with its own Git identity.
+
+
+## PO disposition — clean rebuild and coverage dependency — 2026-11-30
+
+PR #1907 at `8224ac20f1cf5aa1c96048591f9e8c8bb4e9536a` is preserved as historical evidence and is not a qualification candidate because its commit history has a foreign-author implementation commit and an unauthorized catalog-only commit. No history rewrite, cherry-pick, or reuse of that branch as the merge candidate.
+
+Rebuild the same card from current `develop` in a fresh isolated worktree and new branch with verified lane-local identity. Reimplement only the card's product files and focused tests. Do not edit `scripts/pr-gate-coverage.json` until 0428-351 lands; then add this card's own exact rows to the new candidate and qualify the resulting exact head. No local tests.
+
+The current w424 tree was prepared from the contaminated branch, so it is not a valid CLAIM_READY for this rebuild. Flash must submit a fresh CLAIM_READY for an isolated worktree rooted at current `origin/develop`, including session, branch, exact base/head, lane-local identity and clean porcelain. Luna then republishes the active claim before Flash GO.
+
+No acceptance or merge for PR #1907. Exact-head Hosted qualification and independent review are required for a clean replacement candidate.

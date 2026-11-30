@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
 ---
 
 - [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w423-0428-322-developsync  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -105,3 +105,9 @@ Run 46321310200 completed SUCCESS on exact PR head c34ecc1ddc38569b513d3a95952b2
 Codex final review of PR #1906 at exact head `c34ecc1ddc38569b513d3a95952b225930c3bb87` returned **REQUEST-CHANGES**. Points 1, 3, 4 and 5 passed; acceptance point 2 (`TestGuidedExecExit2Passthrough`) is **UNVERIFIED / OPEN**. Both cli-2 log fetch attempts returned exit 0 with 0 bytes, and no test-list/Go-output artifact was available to the reviewer. The successful job status alone does not prove the exact test executed. See `evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md` and `luna-disposition.md`.
 
 PR #1906 remains OPEN at this exact head. No acceptance or merge. Do not run local tests or rerun the unchanged Hosted job. Check only existing run artifacts/evidence for a test-specific record; if none exists, report an evidence-path QUESTION because CI workflow changes are Owner scope. A changed head requires new exact-head Hosted qualification and independent review.
+
+## PO evidence-output correction — 2026-11-30
+
+Luna authorizes a narrow, purpose-bound same-PR extension for #1906: `scripts/pr-go-unit-shard.py` plus focused tests in `scripts/test_pr_go_unit_shard.py` may emit deterministic per-test executed/pass/skip results from the existing Go JSON events. This is needed to prove acceptance point 2 for `TestGuidedExecExit2Passthrough`; it does not alter gate selection or shard routing. `.github/**`, workflow triggers, and unrelated CI behavior remain out of scope. The helper is not explicitly in the current Owner-reserved file set; see `evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md` for the evidence basis and exact limits. The Owner reactivated regular coordination on 2026-11-30; this evidence-output correction may proceed after a fresh CLAIM_READY and published active claim. No local tests, unchanged reruns, acceptance, or merge.
+
+Flash must obtain a fresh live CLAIM_READY before publishing active/GO. After implementation, required Hosted checks must run on the changed exact head and be observed to terminal by the worker; a fresh independent Codex review is required. No local tests, unchanged reruns, acceptance, or merge.
