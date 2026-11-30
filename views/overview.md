@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 5 |
+| active | 6 |
 | review | 9 |
 | wait | 55 |
 | blocked | 5 |
-| ready | 11 |
+| ready | 10 |
 | queued | 25 |
 | waiting | 181 |
 | backlog | 7 |
@@ -28,6 +28,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261116-r28-bug-apply-consent-ux](../tasks/t-20261116-r28-bug-apply-consent-ux.md) | Clarify apply candidate consent | active | normal | codex-ci-backlog | — | [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884) |
 | [t-20261124-r28-broker-build-identity-commit](../tasks/t-20261124-r28-broker-build-identity-commit.md) | verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. | active | normal | codex-broker-desktop | [t-20261124-gate-catalog-baseline-1820](../tasks/t-20261124-gate-catalog-baseline-1820.md) (open) | — |
 | [t-20261125-hunt45-cli-unknown-command-hardening](../tasks/t-20261125-hunt45-cli-unknown-command-hardening.md) | CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents | active | not set | w430-0428-325-cliunknown | — | — |
+| [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | active | low | w441-0428-351-testfix | — | [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901) |
 | [t-20261128-hunt48-workstation-bootstrap-contract](../tasks/t-20261128-hunt48-workstation-bootstrap-contract.md) | 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract | active | not set | w440-0428-341-r3fix | — | [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913) |
 
 ## Ready for review
@@ -127,7 +128,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt33-shell-failfast](../tasks/t-20261125-hunt33-shell-failfast.md) | 0428 hunt H-V33: hunt33-shell-failfast | ready | not set | — | — | — |
 | [t-20261125-hunt40-realversion-migration-quali](../tasks/t-20261125-hunt40-realversion-migration-quali.md) | 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path | ready | not set | — | — | — |
 | [t-20261125-hunt43-docker-path-config](../tasks/t-20261125-hunt43-docker-path-config.md) | 0428 hunt H-V43: hunt43-docker-path-config | ready | not set | — | — | — |
-| [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | ready | low | — | — | [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901) |
 | [t-20261128-hunt49-archived-gates-validator-blindspot](../tasks/t-20261128-hunt49-archived-gates-validator-blindspot.md) | 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) | ready | not set | — | — | — |
 
 ## By release
