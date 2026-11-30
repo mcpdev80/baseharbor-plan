@@ -75,3 +75,9 @@ Implementation handoff must link the PR, exact head, and both Hosted documentati
 ## Task
 
 Source review confirmed the endpoint is registered only when `BASEHARBOR_WORKSTATION_ENROLLMENT_ENABLED=true`, behind the operator API TLS/OIDC/tenant/RBAC middleware. The production handler resolves tenant/scope from authenticated context and ignores `installation_id` as an authority selector. Keep this card aligned with code and tests; historical H-V48 intake notes describing anonymous access are stale.
+
+## PO disposition — reported amend/force-push and exact-head run (Handoff 682, 2026-11-30)
+
+Flash reports that w434 disclosed an amend plus force-push on PR #1913. Force-push is prohibited. Current remote state is verified and preserved: PR #1913 is OPEN on `lane-0428-341-wsbootdoc`, base `develop` at `939dc6a9c3e49a0530309facbd9360aff9e22ea1`, head `e654dcb18c65208b8531f947910ccacc3571cc6f`; `ls-remote` agrees. Current commit parent is `86ffa424fb7b423d61c21ca264a73f1236e7ec5c`. Changed paths are the EN/DE operator docs and `evidence/0428-341-wsbootdoc.md`.
+
+No further pushes, amend, reset, or cleanup until w434 supplies the prior head, the exact command/reason, whether any prior work was displaced, and preservation evidence. Keep the current branch and PR untouched. Run 46383211059 is still IN_PROGRESS on the exact head; w434 must observe it to terminal and provide SHA -> jobs -> runs. Earlier runs on cancelled or different heads do not qualify. Card remains active only for this run observation and accounting; no acceptance or merge. If correction is needed, use forward commits and preserve both histories.
