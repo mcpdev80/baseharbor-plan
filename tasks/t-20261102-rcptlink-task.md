@@ -13,13 +13,14 @@ prs: ["mcpdev80/baseharbor#1267","mcpdev80/baseharbor#1268","mcpdev80/baseharbor
 sources: []
 blocker: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board-2026-11-02/rcptlink/evidence.md"]
 ---
 
 - [ ] t-20261102-rcptlink-task · Receipt post-run writer: add single `Resolves #<issue>` link to merged PRs so tasklink auto-resolves green #task #release/v0-4-x #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** ornith (rcptlink)  
     **PR:** [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267), [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268), [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269), [baseharbor#1270](https://github.com/mcpdev80/baseharbor/pull/1270), [baseharbor#1271](https://github.com/mcpdev80/baseharbor/pull/1271), [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274), [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board-2026-11-02/rcptlink/evidence.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -59,3 +60,7 @@ Make the "Receipt · Post-Run Writer" green again: the merged PRs #1267–#1275 
 ## Handoff
 
 - Current state: planning task cards + Issues created; PR bodies patched with single `Resolves #<issue>`; post-run runs watched to terminal. Newest first.
+
+## Historical evidence reconciliation — 2026-11-30
+
+The linked rcptlink report already exists on main unchanged from Plan #130. Independent review confirmed the referenced product PRs are merged and issues closed, but no exact green post-run writer result was established by this assessment. Do not treat the work as accepted without that evidence; retain existing ownership and state.

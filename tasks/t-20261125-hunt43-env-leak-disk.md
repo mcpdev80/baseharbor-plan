@@ -42,16 +42,34 @@ evidence: []
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service `.env` files or passed wholesale to Docker Compose. Preserve documented and explicitly configured runtime inputs while making unapproved inherited values unavailable to both runtime paths.
+
+## Disposition and source
+
+FUND-A (HIGH) and FUND-B (MEDIUM) from H-V43 are tracked together here because both arise from the same unfiltered ambient-environment inheritance, with separate Podman and Docker sinks and acceptance checks. The evidence extends the earlier H-V43 FUND-2/FUND-3 observations with the exact Podman plaintext file write and the Docker subprocess path.
+
+FUND-C (LOW, `BASEHARBOR_RUNTIME_IMAGE` YAML injection) is not tracked by this card: the hunt documents an operator-supplied override but does not establish an untrusted source or privilege boundary. Its disposition is recorded in PR #134 and the hunt evidence.
 
 ## Scope
 
 - In scope:
+  - Podman Quadlet: bound values collected from `os.Environ()` and substituted by `quadletComposeEnvironment` / `expandQuadletComposeString` before `quadletRenderServiceEnvironment` writes service `.env` files.
+  - Docker Compose: bound the ambient environment assembled by `mergeProcessEnvironment`, `commandEnvironment` and `runtimeCommandEnv` before invoking the Compose subprocess.
+  - Define and document the explicitly supported environment inputs for both paths; preserve those values and project-level configuration that is intentionally supported.
+  - Prevent arbitrary ambient secrets and unrelated inherited values from reaching generated service files or the Compose child/container environment.
 - Out of scope:
+  - `BASEHARBOR_RUNTIME_IMAGE` YAML-input validation (FUND-C; no tracking disposition).
+  - Product consent, authentication or authorization behavior.
+  - An unrelated environment-variable registry or broad configuration redesign.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Podman regression: set an ambient secret sentinel and render a Compose environment that references it; the resulting service `.env` and generated Quadlet files must not contain the secret. An explicitly supported non-secret input must still render as documented.
+- Docker regression: set an ambient secret sentinel and invoke the existing Compose command-environment path; the unsupported value must not be inherited by the child or reach the container, while explicitly supported inputs remain available.
+- Positive and negative tests cover both runtime paths independently; do not infer Docker behavior from Podman or vice versa. Keep current 0700 directory / 0600 file protections intact.
+- The supported-input policy is explicit in code/tests and fails closed for unapproved ambient values; no diagnostic emits secret material.
+- Documented/project-configured Compose behavior that is intentionally supported remains compatible. Any behavior change is covered by a focused regression.
+- No consent/auth/authorization changes and no unrelated runtime redesign.
 
 ## Required checks
 
@@ -88,3 +106,9 @@ run-zeugen: 46027591218 + 46029743268 (same-head pair) scheitern identisch am na
 ## Historical evidence disposition — 2026-11-30
 
 Historical evidence [Plan PR #272](https://github.com/mcpdev80/baseharbor-plan/pull/272) was independently reviewed and merged as `afe4e074041c75ae404da0c1c35fb69a9db99704`; its Plan validation passed. It records the earlier failure on product PR #1883 and the #1884 dependency; it does not qualify or merge the product change. Keep the product card open until its own acceptance is met.
+
+## Preserved two-runtime scope and historical evidence — 2026-11-30
+
+The substantive Podman FUND-A and Docker FUND-B goal, scope and acceptance were restored from Plan #135 without altering this card’s current owner, wait state or later handoffs. The original investigation from Plan #134 is preserved at [w331 historical evidence](../evidence/2026-11-27/w331-0428-316-hunt43envleak/hunt43-env-leak-disk.md). FUND-C is not included absent a demonstrated untrusted source or privilege boundary. Product PR #1883 currently addresses the Podman path and is not accepted; Docker FUND-B remains separately required.
+
+Plan PRs [#135](https://github.com/mcpdev80/baseharbor-plan/pull/135) and [#134](https://github.com/mcpdev80/baseharbor-plan/pull/134) were closed after their substantive two-runtime acceptance and original investigation were preserved on main. Their original heads and branches remain available. These historical Plan closures do not accept #1883 or the outstanding Docker work.

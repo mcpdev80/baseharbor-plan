@@ -269,3 +269,7 @@ BRANCH CONTAMINATION confirmed by file evidence: #1818 PR head on lane-0428-078-
 
 PR #1650 remains listed as the contaminated-lineage audit. Clean successor PR #1855 is the current candidate for this card. PR #1818 remains an old, stale head and is not qualifying evidence for this card.
 status_note: "#1818 OPEN + OWNER HOLD (#1819 producer dep, #1812 chain); #1867 ACCEPT 8b0eb51/run 45872485574 merge-ready HELD; consumer chain #1855 <- #1867 (requalify after landing + fresh exact-head CI); plan-side: #150 CLOSED superseded by #154 (ACCEPT 7203129123, hop owed at freeze-lift)"
+
+## Historical reports preserved — 2026-11-30
+
+The earlier [w323](../evidence/2026-11-26/w323-0428-078-pr1855gate/akte.md) and [w327](../evidence/2026-11-26/w327-0428-078-dashwitness/akte.md) reports from Plan #130 are preserved as historical evidence only; their earlier successful heads do not qualify the later red #1855 candidate. Current card ownership, status and later evidence remain authoritative.
