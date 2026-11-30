@@ -75,7 +75,7 @@ Guarantee unknown-command handling and share hint construction in the CLI layer:
 
 ## Dependencies and file ownership
 
-- Owned files or areas: as listed in Scope.
+- Owned files or areas: `cmd/baha/main.go`, `cmd/baha/main_test.go`, `cmd/baha/ux.go`, `internal/cli/cli.go`, `internal/cli/cli_test.go`, `scripts/pr-gate-coverage.json`. Integration-only refresh: merge `origin/develop`; do not manually edit incoming files or resolve conflicts.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
