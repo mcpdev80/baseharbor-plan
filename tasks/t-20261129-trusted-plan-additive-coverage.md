@@ -115,3 +115,7 @@ Focused follow-up [PR #1910](https://github.com/mcpdev80/baseharbor/pull/1910) i
 ## Temporary CI PR disposition — 2026-11-30
 
 Closed [#1896](https://github.com/mcpdev80/baseharbor/pull/1896) and [#1897](https://github.com/mcpdev80/baseharbor/pull/1897) as temporary verification PRs after #1894 merged. Both PR descriptions explicitly prohibit merging; #1896 exercised the draft CI repair, and #1897 was a conservative-floor canary. All observed runs were terminal. Their heads `a4e5bf32162eabe435bf84d1efd8deaeec55da52` and `a03bb328e108ca5c578854b908355c532315cc22`, branches and history remain available. This disposition does not accept 0428-355 or 0428-356, and does not assert that either experiment qualifies the merged candidate.
+
+## Assignment clarification — 2026-11-30
+
+`codex-ci-backlog` is the Owner-authorized independent Codex desktop session, not a Codeman worker or Flash child. This session owns only the focused executor test follow-up in PR #1910; w417 retains its existing #1901 assignment. An absent Codeman worker session for this owner is expected. Draft run [46377421198](https://github.com/mcpdev80/baseharbor/actions/runs/46377421198) passed its single draft job; ready-PR required checks and review remain outstanding. Two targeted local tests passed; hosted acceptance remains outstanding.
