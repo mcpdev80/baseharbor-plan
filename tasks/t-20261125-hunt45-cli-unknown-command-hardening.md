@@ -78,3 +78,7 @@ Guarantee unknown-command handling and share hint construction in the CLI layer:
 ## Handoff
 
 - Cast from bug hunt H-V45 (Funde->Karte-Pflicht), intake akte evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md, anchor develop 2a141387dbbaf24f52501a0f66f1abf61cf8fcda (verified live at intake). Unassigned; no branch or PR yet.
+
+## PO disposition — bounded push recovery and local-test deviation — 2026-11-30
+
+For reported candidate `3c3e98d9`, allow one `--no-thin` push after fetching current `origin/develop` and verifying the branch/head are unchanged. No history rewrite, force push, or repeated identical retry. If that push fails, stop and provide the non-secret diagnostics for Owner Queue disposition. The candidate is not currently remotely visible, so no hosted evidence is yet attributed to it. Require exact isolated worktree path/porcelain/identity evidence before review. Record the worker's local `go test` execution as a §4.5 deviation; it does not count toward acceptance. Required Hosted evidence must run on the published exact SHA and include the run IDs and test-to-gate mapping. No acceptance or merge. Full disposition: [h651 push recovery decision](../evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h651-325-push-disposition.md).

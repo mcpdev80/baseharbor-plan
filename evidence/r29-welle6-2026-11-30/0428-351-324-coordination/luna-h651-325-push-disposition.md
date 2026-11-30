@@ -1,0 +1,7 @@
+# Luna decision — h651 0428-325 push recovery (2026-11-30)
+
+Flash reports candidate short SHA `3c3e98d9`, three identical push failures (`did not receive expected object 228ecc5b / index-pack failed`), and that the target commit exists in the `develop` ancestry/local shared repository while the lane branch is absent from `ls-remote`. Flash's diagnosis that this is a partial-clone/promisor push interaction is plausible but not yet proven. The candidate SHA is not currently available from GitHub (API lookup returned no commit), so no Hosted CI evidence can be attributed to it yet.
+
+Decision: permit one bounded recovery attempt only: fetch current `origin/develop`, verify the lane branch and HEAD have not changed, then push the same candidate with `--no-thin`. No rebase, amend, force-push, or unrelated config mutation. If this fails, stop pushes and send the captured non-secret error/config metadata to Luna for Owner Queue disposition; no repeated identical retries.
+
+Before any review or acceptance, Flash must obtain the exact isolated worktree path and clean/expected porcelain/identity evidence because CLAIM_READY reported `worktree: pending`. The reported local `go test` runs in `internal/cli` and `cmd/baha` violate the repository's hosted-only test rule; record the deviation in the worker's handoff. They are not qualifying evidence. Only actual Hosted runs on the published exact candidate SHA count, with the required run IDs, test-to-gate mapping and outcomes. This card remains active; no acceptance or merge is authorized by this decision.
