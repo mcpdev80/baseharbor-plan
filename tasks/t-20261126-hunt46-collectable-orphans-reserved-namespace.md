@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w475-0428-327-sync
-kanban_status: active
-kanban_lane: active
+owner: Luna (CI runner blocker)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "CollectableOrphans (internal/deployment/deploymentlist.go:185) enumerates each direct child directory of deployments/ as a…"
 kanban_title: 0428-327 · collectable orphan skip dir
 priority: ""
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor-plan#147, mcpdev80/baseharbor#1890]
 sources: []
-blocker: ""
+blocker: "Owner-scope CI runner correction: affected Go package job lacks zsh and fish for TestEndToEndInstalledZshAndFishWrappers. Trigger: Owner provisions these shells in the runner cell or approves a test route that executes the unchanged required test."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1890", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46285754600"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1890", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46285754600", "https://github.com/mcpdev80/baseharbor/actions/runs/46533406090"]
 ---
 
-- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w475-0428-327-sync  
+    **Owner:** Luna (CI runner blocker)  
     **PR:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1890), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46285754600)  
+    **Blocker:** Owner-scope CI runner correction: affected Go package job lacks zsh and fish for TestEndToEndInstalledZshAndFishWrappers. Trigger: Owner provisions these shells in the runner cell or approves a test route that executes the unchanged requir…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1890), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46285754600), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w475-0428-327-sync  
+**Owner:** Luna (CI runner blocker)  
 **Priority:** not set  
 **PRs:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
 **Source:** 
@@ -109,3 +110,8 @@ The bounded read-only 0428-362 report is accepted and archived at [0428-362 exac
 ## Luna correction-round dispatch — 2026-12-01
 
 Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1890 head `57c4a476` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w475 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1890 branch, then normal push and exact-head Hosted checks. Preserve the task’s exact row-only catalog scope; conflicts mean abort/STOP. No acceptance or merge.
+
+
+## Luna-Disposition nach Handoff 1265 — 2026-12-01
+
+Flash verifizierte END für w475 und gab die Lane frei. PR #1890 Head `6a0f494ce9d805244122c3915aa8daad91fb916e`, Run 46533406090: `PR · Affected Go packages` ist rot, weil `TestEndToEndInstalledZshAndFishWrappers` zsh und fish voraussetzt, die in dieser Runner-Zelle fehlen; alle übrigen berichteten Gates am exakten Head waren grün. Das ist der bereits in QUEUE.md dokumentierte Owner-scope Runner-/Test-Routing-Blocker, nicht der Dispatcher-Fix 0428-367. Karte 0428-327 daher `blocked`; Trigger ist Owner-Korrektur oder genehmigte, coverage-erhaltende Test-Routing-Lösung. Keine unveränderte Wiederholung.
