@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: "PR #1866 has failing runtime checks; correction and requalification remain."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f"]
 ---
 
 - [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/wait #view/wait #kind/bug
@@ -29,7 +29,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635"]
     **PR:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
     **Waiting:** PR \#1866 has failing runtime checks; correction and requalification remain.  
     **Needs:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/277), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -90,3 +90,7 @@ PR #1866 is open at 5974c2d80df8396c6434ec511dcb719d18ba73e1, replacing the stal
 ## Historical Plan evidence reconciliation — 2026-11-30
 
 Independent Codex is reconciling existing Plan PR [#277](https://github.com/mcpdev80/baseharbor-plan/pull/277), which contains historical evidence for product PR #1866 at `5974c2d80df8396c6434ec511dcb719d18ba73e1` and failed run [46185490062](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062). Its provenance text incorrectly says Plan #273, which is a different PR; the existing #277 branch is being corrected without removing the historical record. This evidence-only work does not claim the product implementation or alter this card’s waiting dependency. #1884 remains open, so any fix claim must remain candidate-only until verified.
+
+## Historical evidence merged — 2026-11-30
+
+Plan [PR #277](https://github.com/mcpdev80/baseharbor-plan/pull/277) was independently reviewed, passed [Plan validation 46381630857](https://github.com/mcpdev80/baseharbor-plan/actions/runs/46381630857), and merged as [`c505dc62ae89d4329f8f578331e13342d37db76f`](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f). The evidence file preserves the historical #1866 failure and marks the incorrect Plan PR number, incomplete CI census and unverified cancellation count explicitly. This closes only the planning evidence PR. Product PR #1866 and the card remain waiting for the dependency and correction/requalification; historical failed evidence is not a passing result.
