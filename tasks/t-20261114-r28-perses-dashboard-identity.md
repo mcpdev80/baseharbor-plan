@@ -273,3 +273,7 @@ status_note: "#1818 OPEN + OWNER HOLD (#1819 producer dep, #1812 chain); #1867 A
 ## Historical reports preserved — 2026-11-30
 
 The earlier [w323](../evidence/2026-11-26/w323-0428-078-pr1855gate/akte.md) and [w327](../evidence/2026-11-26/w327-0428-078-dashwitness/akte.md) reports from Plan #130 are preserved as historical evidence only; their earlier successful heads do not qualify the later red #1855 candidate. Current card ownership, status and later evidence remain authoritative.
+
+## Shared dashboard-test fixture observation — 2026-11-30
+
+Independent read-only review of #1901 run [46391594581](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581) found two dashboard tests failing because `company-dev` is not configured. A plausible test-only fix is to use the existing `configureIsolatedTestTarget(t)` in each affected test; the exact source of the leaked/ambient target is not yet proven and the tests have not been rerun. `cmd/baha/app_perses_cli_test.go` is also changed by this card’s #1855, so any correction must be coordinated with its owner and the #1901 investigation, preserving both changes. This note does not accept #1855 or change its current owner/state.
