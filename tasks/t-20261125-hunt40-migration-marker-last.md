@@ -109,3 +109,5 @@ After independent REQUEST-CHANGES, isolated worktree `/home/marcel/dev/codex-org
 ## Marker-file sync follow-up — 2026-11-30
 
 Independent review of local `01cbcfd550cdcc329006357c0e730d91dd7b7b24` requested a further correction: a failed marker-file fsync can leave correct-looking bytes, so retry must confirm the file itself before syncing the directory. Local follow-up commit `6d308fe115528bf85728cc410a91367da4b243f6` adds that ordered file-then-directory confirmation to both complete-marker paths and a focused regression for failed file sync followed by retry. Formatting, diff-check and a targeted non-test package build passed. Test suites have not been executed; fresh independent review and focused Hosted qualification remain pending. Nothing was pushed to the product PR.
+
+Compile-only precheck on local head `6d308fe115528bf85728cc410a91367da4b243f6`: `go test -c` for `internal/orgconfig` succeeded with a task-specific temporary directory. This compiled the test binary but did not execute tests and is not Hosted qualification.
