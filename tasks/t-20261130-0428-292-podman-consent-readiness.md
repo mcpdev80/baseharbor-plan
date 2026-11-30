@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w454-0428-360-podman
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: high
@@ -23,19 +23,20 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w454-0428-360-podman · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-apply-consent-ux](t-20261116-r28-bug-apply-consent-ux.md)  
-**Owner:** w454-0428-360-podman  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -76,6 +77,14 @@ The focused rootless Podman remote-consent test reaches application readiness an
 - Shared files: no shared paths with the current PR #1884 remote diff or the parent desktop owner's retained Write-Set. PR #1918 is the shared integration candidate; serialize pushes, reconcile its latest remote head and current `origin/develop` with normal merges, and never force-push or cherry-pick.
 
 ## Handoff
+
+### PO correction after Flash Handoff 1019 — 2026-11-30
+
+- Exact PR #1918 baseline is still OPEN at `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`. Verified Hosted run 46492820308, Podman job 142110751702, completed/failure: `Run candidate gate` and `Cleanup Podman runtime` both failed. The test log at 19:18:06Z reports `remote Application readiness failed: context deadline exceeded`, and observations are `[]`; cleanup at 19:18:17Z reports remaining entries under `/run/user/1001/containers/systemd`. The Docker candidate gate in this run succeeded.
+- The earlier Phase-1 statement that the baseline gates did not execute is withdrawn. The `if:null/skipped` observation belongs to older run 46486468193 on head `664ca58`, not this baseline.
+- Current `/api/sessions` and pool reservation inventory no longer contain w454 `09c289be-5342-4abd-bffe-3ab34073de56`. Its old diagnostic and preserved worktree are historical evidence only. Keep the worktree untouched; do not assume END or release from its disappearance.
+- Card is returned to planned/Ready with no owner so Flash can obtain a fresh CLAIM_READY in an isolated lane and repeat only the bounded read-only Phase 1 diagnosis on the same exact candidate. No edits or Phase-2 GO until Luna reviews the revised evidence.
+- Verification receipt: coordinator/evidence/handoff-2026-11-30/luna-1019-correction.md.
 
 - Baseline: PR #1918, head `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`, Run 46492820308 failed in `candidate_remote_consent_podman`; readiness timed out and cleanup found test-created Quadlet entries. Docker candidate gate passed.
 - This task contributes to the existing PR #1918; do not create a second integration PR. Coordinate the push against the parent Desktop owner's other disjoint PR work.
