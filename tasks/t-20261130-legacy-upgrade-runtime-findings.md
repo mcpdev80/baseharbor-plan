@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w437-0428-359-legacytriage
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Make an explicit current disposition for the independent findings preserved from historical Plan PRs #133 and #139, so relevant…"
 kanban_title: "0428-359 · Triage legacy findings"
 priority: "normal"
@@ -19,18 +19,18 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/README.md"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/README.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/current-triage.md"]
 ---
 
-- [ ] t-20261130-legacy-upgrade-runtime-findings · Triage preserved legacy upgrade and runtime findings #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/task
+- [x] t-20261130-legacy-upgrade-runtime-findings · Triage preserved legacy upgrade and runtime findings #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** w437-0428-359-legacytriage · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/README.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/README.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/current-triage.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w437-0428-359-legacytriage  
@@ -63,3 +63,5 @@ Make an explicit current disposition for the independent findings preserved from
 ## Handoff
 
 - Original task text and the initial independent assessment are preserved at [legacy task disposition](../evidence/2026-11-30/legacy-task-disposition/README.md). Product comparison used develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`; recheck the current head before action.
+
+PO 2026-11-30: triage accepted and closed. Findings 1–2 are resolved by accepted 0428-200 / merged PR #1728; explicit v1 deployment records and registries are refused by current v2 loaders. Finding 3 confirms no OpenSSL prerequisite defect in the reviewed runtime cells; it is a historical documentation observation, so no follow-up card is warranted. Finding 4 remains classified absent contrary evidence. Full current-head evidence is linked.
