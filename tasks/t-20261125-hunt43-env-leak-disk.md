@@ -84,3 +84,7 @@ One or two sentences: the observable outcome.
 - Current state, branch, PR and evidence links. Newest first.
 
 run-zeugen: 46027591218 + 46029743268 (same-head pair) scheitern identisch am native atomic/podman/lifecycle gate (consent-recording, #1884); alle unit/validation gates gruen auf exact head 66ed368034; Preedenz: rotes Pflicht-Gate = wait mit run-zeugen
+
+## Historical evidence disposition — 2026-11-30
+
+Historical evidence [Plan PR #272](https://github.com/mcpdev80/baseharbor-plan/pull/272) was independently reviewed and merged as `afe4e074041c75ae404da0c1c35fb69a9db99704`; its Plan validation passed. It records the earlier failure on product PR #1883 and the #1884 dependency; it does not qualify or merge the product change. Keep the product card open until its own acceptance is met.
