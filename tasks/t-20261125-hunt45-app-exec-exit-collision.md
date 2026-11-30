@@ -80,7 +80,7 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/app_exec.go`, `cmd/baha/app_interact_test.go`, `internal/cli/cli.go`, `docs/reference/cli.md`, `docs/cli/applications.md`, `docs/de/cli/applications.md`, `scripts/pr-go-unit-shard.py`, `scripts/test_pr_go_unit_shard.py`.
+- Owned files or areas: `docs/cli/applications.md`, `docs/de/cli/applications.md` for the current review-correction round; original delivered paths remain documented in the historical PR diff.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
