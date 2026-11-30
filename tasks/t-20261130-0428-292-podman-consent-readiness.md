@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w454-0428-360-podman
+kanban_status: active
+kanban_lane: active
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: high
@@ -23,20 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w454-0428-360-podman · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-apply-consent-ux](t-20261116-r28-bug-apply-consent-ux.md)  
-**Owner:** unassigned  
+**Owner:** w454-0428-360-podman  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
