@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w453-0428-351-folge
-kanban_status: wait
-kanban_lane: wait
+kanban_status: active
+kanban_lane: active
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: low
@@ -18,23 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1901]
 sources: []
 blocker: ""
-wait_reason: "Read-only Writer-Beweis läuft; vollständige CLAIM_READY-Prüfung und Flash-GO stehen aus. Keine Produktänderungen bis Claim-Publikation und GO."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w453-0428-351-folge · **Priority:** low  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Waiting:** Read-only Writer-Beweis läuft; vollständige CLAIM\_READY-Prüfung und Flash-GO stehen aus. Keine Produktänderungen bis Claim-Publikation und GO.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
@@ -167,3 +166,5 @@ PO-Korrektur zu Handoff 918: Die dortige Aussage „keine Klassifizierer-Erweite
 PO-Disposition zu Handoff 969, bestätigt durch Runs 46473826327 und 46473826844 auf Head 943ffa383def26e7337a364f557eeafc51097ddf. (1) PR Selected Checks (App 15368) ist ein Required-Check und blockiert wegen exakt fünf bereits durch die #351-Dispositionen vom 2026-11-29 sowie Handoffs 840/858 autorisierten Pfaden: internal/application/backup_metadata.go, internal/application/provider_registry_test.go, internal/application/recovery_metadata.go, internal/application/update_metadata.go und internal/capability/registry.go. Erlaubt sind nur diese exakten Planner-/Catalog-Zuordnungen und Regressionen in scripts/test_pr_gate_plan.py, scripts/pr-gate-plan.py und scripts/pr-gate-coverage.json, mit den bestehenden Docker/Podman data.capabilities-Gates; keine Wildcards, package rows, fremden Pfade, .github/** oder neuen Runtime-Gates. (2) Run 46473826844 war workflow_dispatch, nicht PR-Required-Check, reproduziert aber den bekannten company-dev-Testisolationsfehler in cmd/baha. Die test-only-Isolation im selben PR ist bereits durch Handoff 770 autorisiert: nur betroffene cmd/baha-Test-/Fixture-Dateien zum Isolieren von XDG_CONFIG_HOME und BASEHARBOR_TARGET, Produktionsverhalten unverändert. Vor Änderungen an einem noch unbestätigten Writer muss die Lane dessen exakte Datei:Zeile aus dem Hosted-Testverlauf bestimmen und in der CLAIM_READY nennen. Aktueller w447-Claim bleibt bis END auf dem bisherigen Drei-Dateien-Write-Set; keine Scope-Erweiterung unter diesem Claim. Nach END/Release neue vollständige Claim-Publikation für Folgearbeit; PR #1901 ist BEHIND, daher zuerst normal git merge origin/develop. Bei gemeinsamem scripts/pr-gate-coverage.json die qualifizierte source.cmd_baha_ux_go-Zeile von offenem #1912 erhalten und Änderungen nur seriell integrieren; keine Force-/Cherry-Picks. Danach exact-head Hosted Pflichtchecks und unabhängiges Review, kein Accept/Merge vor deren Erfolg.
 
 PO zu Handoff 975: w447 END für Head 943ffa383def26e7337a364f557eeafc51097ddf ist durch Flash-Evidence belegt; beide Runs terminal, keine Abnahme wegen rotem Required PR Selected Checks und company-dev-Fehler im workflow_dispatch run. PR #1901 bleibt BEHIND. Live API bestätigt w453 busy im read-only Auftrag, aber CLAIM_READY und GO liegen noch nicht vor. Karte daher wait statt active; nach Writer-Beweis vollständigen Claim mit Branch, Head, Identität und exaktem erweitertem Write-Set prüfen. Keine Edits bis Flash-GO; danach zuerst normal origin/develop integrieren und die #325 Catalog-Zeile erhalten.
+
+PO zu CLAIM_READY 980 / Handoff 981: Live API busy; isolierter Worktree auf Branch lane-0428-351-folge-w453, exakter Head 943ffa383def26e7337a364f557eeafc51097ddf, worktree identity w453-0428-351-folge. Porcelain enthält nur gemeldetes untracked .gocache/ aus lokaler Diagnose; kein getrackter Delta. Writer-Beweis grenzt company-dev-Fehler auf cmd/baha/app_perses_cli_test.go:544 und :567 ein; genehmigte Folgearbeit bleibt die test-only Isolation genau dieser beiden Dashboard-Tests. Claim ist publiziert; Flash kann GO erteilen. Keine weiteren lokalen Tests; Qualifikation nur über Hosted CI. Vor Push normal origin/develop integrieren und bestehende PR-/Catalog-Regeln einhalten.
