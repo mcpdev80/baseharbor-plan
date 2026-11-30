@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w425-0428-308-zshscope
-kanban_status: blocked
-kanban_lane: blocked
+owner: codex-0428-308-zsh-runner
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
 kanban_title: 0428-308 · reject cross-permission
 priority: ""
@@ -17,25 +17,24 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1904]
 sources: []
-blocker: "Required Hosted CI is red because the affected Go-package cell lacks zsh/fish; its .github/** provisioning fix is Owner-scope."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423"]
 ---
 
-- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w425-0428-308-zshscope  
+    **Owner:** codex-0428-308-zsh-runner  
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
-    **Blocker:** Required Hosted CI is red because the affected Go-package cell lacks zsh/fish; its .github/\*\* provisioning fix is Owner-scope.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w425-0428-308-zshscope  
+**Owner:** codex-0428-308-zsh-runner  
 **Priority:** not set  
 **PRs:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
 **Source:** 
