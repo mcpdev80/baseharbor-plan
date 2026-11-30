@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w436-0428-341-docfix
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -20,18 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS, exact head e654dcb18c65208b8531f947910ccacc3571cc6f)"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w436-0428-341-docfix  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS, exact head e654dcb18c65208b8531f947910ccacc3571cc6f))  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w436-0428-341-docfix  
@@ -91,3 +91,5 @@ Run [46383211059](https://github.com/mcpdev80/baseharbor/actions/runs/4638321105
 PO 2026-11-30: exact-head Hosted run 46383211059 completed SUCCESS; PR #1913 remains OPEN and remote head matches e654dcb18c65208b8531f947910ccacc3571cc6f. Six required jobs and PR Selected Checks reported green. Move to review for independent Codex review only; no acceptance or merge. Disclosed amend/force-push 385624ed6 -> 86ffa424f remains a process violation, recorded for reviewer disposition. Preserve unpushed local evidence commit 1bd8cb843 (parent e654dcb18c65208b8531f947910ccacc3571cc6f); do not push, reset, or clean it.
 
 PO after independent Codex review of exact head e654dcb18c65208b8531f947910ccacc3571cc6f: REQUEST-CHANGES. Correct malformed German prose throughout and remove unsupported claims in both EN/DE that station ownership is looked up or foreign station labels are rejected; describe only authenticated-tenant context plus syntactic station validation, matching production_handler.go:384-393 and scope.go:75-80. Continue on existing PR #1913 using forward commits only; no amend/force-push. Update its evidence note with accurate chronology: PR created 08:27:11Z, force-push event 08:32:09Z, so the prior claim that it was not yet PR-bound was inaccurate; no displaced contributor work was found. Preserve unpushed 1bd8cb843 untouched. Run 46383211059 is green on old head only; corrected head requires exact Hosted docs checks and fresh independent review before acceptance. Full verdict: coordinator/evidence/handoff-2026-11-30/0428-341-codex-verdict.md.
+
+Korrektur abgeschlossen: PR #1913 exact head 6feae166c2bef223dd25f840e511bb79140587c3 remote-verifiziert, Vorwaertskette ohne History-Rewrite. Run 46390216307 SUCCESS auf exakt diesem Head. Diff umfasst die drei genehmigten Write-Set-Pfade. Uebergabe in unabhaengige Codex-Nachreview; keine Annahme oder Merge. Kraftpush-Verstoss und korrigierte Chronologie bleiben in der Evidence.
