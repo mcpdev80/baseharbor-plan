@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w415-0428-296-cellprereqdocs
-kanban_status: review
-kanban_lane: review
+owner: codex-pr-1899
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the provider-image and host-runtime prerequisites for the object-storage acceptance cell in the English and German…
 kanban_title: 0428-296 · hunt33-cell-prereq-docs
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46308208025"]
 ---
 
-- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w415-0428-296-cellprereqdocs  
+    **Owner:** codex-pr-1899  
     **PR:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46308208025)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w415-0428-296-cellprereqdocs  
+**Owner:** codex-pr-1899  
 **Priority:** not set  
 **PRs:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
 **Source:** 
@@ -72,3 +72,7 @@ Document the provider-image and host-runtime prerequisites for the object-storag
 ## Task
 
 Hunt H-V33 fund: provider-image dependency (weed, workflow l.196) not documented as cell prerequisite; host side docker-only assumption undocumented. Docs task (docs/ reference) - no workflow edit.
+
+## Documentation review correction — 2026-11-30
+
+Owner-authorized independent Codex desktop session `codex-pr-1899` is continuing the preserved PR #1899 after the previous owner w415 handed off and no longer has an active lane. The prior candidate and Hosted run remain evidence; this claim does not accept or close the task. Review found that English setup link markup is quoted as code and points to a nonexistent `docs/how-to/getting-started.md`; the German text repeats the same English pseudo-link. Correct the links and remove implementation-status prose in the two task-owned pages, integrate current develop normally, then use only applicable documentation checks and independent review before merge.

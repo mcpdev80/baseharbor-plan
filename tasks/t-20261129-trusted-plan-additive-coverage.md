@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: codex-ci-backlog
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -18,22 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Draft PR #1910 has passed the small draft check. Ready CI would run broad planner and executor suites; reconcile the selected validation scope with the no-large-CI instruction before promotion. Candidate and focused test evidence are preserved."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
+    **Waiting:** Draft PR \#1910 has passed the small draft check. Ready CI would run broad planner and executor suites; reconcile the selected validation scope with the no-large-CI instruction before promotion. Candidate and focused test evidence are prese…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -120,6 +121,11 @@ Closed [#1896](https://github.com/mcpdev80/baseharbor/pull/1896) and [#1897](htt
 
 `codex-ci-backlog` is the Owner-authorized independent Codex desktop session, not a Codeman worker or Flash child. This session owns only the focused executor test follow-up in PR #1910; w417 retains its existing #1901 assignment. An absent Codeman worker session for this owner is expected. Draft run [46377421198](https://github.com/mcpdev80/baseharbor/actions/runs/46377421198) passed its single draft job; ready-PR required checks and review remain outstanding. Two targeted local tests passed; hosted acceptance remains outstanding.
 
-## PO disposition — focused regression follow-up — 2026-11-30
+## Handoff while qualification is pending — 2026-11-30
 
-Keep this Owner/Codex-owned card active against draft PR #1910 at exact head `6f27511291ecf16a50b5540f4b45ebfe84032826`; do not dispatch a duplicate worker. Hosted run `46377421198` passes only `PR · Draft source and routing`; `PR Selected Checks` and substantive checks are skipped, so the PR is unqualified and the card is not accepted or closed. Reconcile the PR and card only after the Owner/Codex candidate is finalized and exact-head required checks plus independent review are available. Full disposition: [656/657 receipt](../evidence/r29-welle6-2026-11-30/0428-325-324-355-disposition.md).
+The independent Codex session is switching to another non-overlapping open PR while #1910 remains draft. No product acceptance or CI bypass: resume this card when a focused qualification path is available, then complete required checks, independent review and merge before closure.
+
+
+## PO disposition — Owner/Codex work paused — 2026-11-30
+
+The independent Codex session is switching to another non-overlapping PR while draft #1910 remains open. Keep this card in `wait` until that session resumes it or a focused qualification path is ready. Run 46377421198 has only the draft source/routing job passing; `PR Selected Checks` and substantive checks are skipped. Do not dispatch a duplicate local worker. The PR remains unqualified; existing 0428-356 integration, exact-head Hosted checks, independent review and merge are still required before closure.
