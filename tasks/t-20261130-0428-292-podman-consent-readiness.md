@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md"]
 ---
 
 - [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** w457-0428-360-phase1 · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -94,3 +94,7 @@ The focused rootless Podman remote-consent test reaches application readiness an
 ## Luna disposition after Flash Handoff 1022 — 2026-11-30
 
 The v2 report corrects the baseline run and establishes a safe, test-owned cleanup defect. Once a fresh isolated lane publishes CLAIM_READY and Luna publishes the active owner, GO is authorized only for a bounded cleanup correction in `cmd/baha/app_remote_candidate_consent_linux_test.go`: remove entries only when the lane can prove they belong to this nonce-bound test invocation; preserve ambiguous/foreign entries and never recursively reset the shared root. The lane may continue read-only diagnosis of `restoreRemoteApplication -> requireCapability -> LiveCapabilities`; the three candidate explanations remain unproven, so no readiness edit is authorized. Do not commit/push or trigger Hosted CI for a cleanup-only candidate; wait for a separately reviewed readiness cause and one coherent final candidate. The former w454 session is absent from live API/pool; preserve its worktree and do not infer END or authorize cleanup.
+
+## Luna-Disposition nach w457 Phase 1 — 2026-11-30
+
+Phase 1 als Diagnose angenommen; H1 ist nur plausibel, kein Root Cause bewiesen. Begrenztes Phase-2-GO read-only für vorhandene Run-Artefakte/Logs und die H1/H2/H3-Unterscheidung. Keine Produktänderung, Cleanup-Korrektur oder CI. Die Karte bleibt active bis Acceptance-Frage geklärt ist. Siehe [0428-360 Phase-1-Evidence](../evidence/2026-11-30/0428-360-diagnosis-v3.md).
