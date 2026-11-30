@@ -7,9 +7,9 @@ areas: [runtime, lifecycle, cli]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Coordinator (sequence wait)
-kanban_status: wait
-kanban_lane: wait
+owner: codex-broker-desktop
+kanban_status: active
+kanban_lane: active
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
@@ -18,26 +18,25 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1820]
 sources: []
 blocker: ""
-wait_reason: "Current #1820 diff contains the Perses consumer, not the described broker fix; locate and reconcile the broker candidate."
+wait_reason: ""
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** Coordinator (sequence wait) · **Priority:** normal  
+    **Owner:** codex-broker-desktop · **Priority:** normal  
     **PR:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
-    **Waiting:** Current \#1820 diff contains the Perses consumer, not the described broker fix; locate and reconcile the broker candidate.  
     **Needs:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
-**Owner:** Coordinator (sequence wait)  
+**Owner:** codex-broker-desktop  
 **Priority:** normal  
 **PRs:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
 **Source:** 
@@ -85,3 +84,7 @@ Plan PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) and [#182]
 ## Current PR content mismatch — 2026-11-30
 
 GitHub shows open [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) head `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97` changes `.github/workflows/pre-release-runtime-suite.yml`, `internal/application/runtime_postgres.go`, `internal/metrics/perses_dashboard_provision.go` and its test. These are the content successor of closed #1819 / card 0428-181, per its closure comment, and do not constitute this card’s described broker readiness fix. Keep this broker card open; locate and compare the intended broker candidate and preserve existing branches before selecting a successor. Do not treat #1820 title or older run evidence as proof of this broker fix. No product branch, owner or task status was changed by this observation.
+
+## Owner-authorized desktop recovery — 2026-11-30
+
+Independent review located the historical broker implementation and tests at product commit `28803d11027197e7734fb3ec94bef9b34e224b0d`; current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` still discards both commit values. Current #1820 carries unrelated Perses content and must be preserved for 0428-181. The user-authorized visible Codex desktop review chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` takes 0428-271 as `codex-broker-desktop` for an isolated, forward-only recovery and its own appropriately scoped PR. Live Codeman session inventory showed no 0428-271 worker at claim time. No duplicate implementation should be dispatched while that chat is active. Review against current source, preserve the exact agreed empty-commit semantics, and independently qualify the correct code/tests and focused CI before merge; no large CI. This claim does not accept the task or authorize changes to the #1820 branch.
