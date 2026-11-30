@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w441-0428-351-testfix
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: low
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w441-0428-351-testfix · **Priority:** low  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
@@ -148,3 +148,5 @@ PO Handoff 781: Flash verified w441-0428-351-testfix identity from its fresh wor
 PO-Entscheidung nach Handoff 840 (2026-11-30): Flash meldet Commit 40806ae6599da267a37bd4481f2026798996741e auf PR #1901 Head; Remote-Metadaten und branch ls-remote stimmen überein. Run 46422139472 läuft auf exakt diesem Head. Worker-Übergabe/END fehlt noch; w441 muss den eigenen Run bis terminal beobachten und vollständige Evidence sowie Scope-Angabe mit file:line einreichen. Bis dahin bleibt die Karte active; kein Accept oder Merge. Keine zusätzliche CI-Anforderung aus dieser Meldung.
 
 PO-Nachprüfung nach Handoff 840 (2026-11-30): Direkte GitHub-Abfrage zeigt Run 46422139472 auf exaktem Head 40806ae6599da267a37bd4481f2026798996741e weiterhin in_progress; zwei Selected Runtime-Jobs sind noch aktiv. pr-planner-tests und Candidate-added checks stehen derzeit failure, während cli-2 und weitere gemeldete Gates success sind. Die Worker-Übergabe 848 behauptet terminal, stimmt also noch nicht mit dem aktuellen GitHub-Zustand überein. Karte bleibt active; w441 muss den eigenen Run bis zum tatsächlichen terminalen Status beobachten und die Resultate/Evidence danach abgleichen. Kein Accept oder Merge.
+
+PO-Entscheidung nach Handoff 858 (2026-11-30): w441s Test-Isolation-Slice ist sauber auf PR #1901 Head 40806ae6599da267a37bd4481f2026798996741e; cli-2 besteht und die company-dev-Regression ist behoben. Run 46422139472 ist completed/failure mit zwei roten Pflichtjobs: pr-planner-tests und Candidate-added checks. REQUEST-CHANGES, keine Abnahme. Die verbleibenden Pfade liegen in der bereits autorisierten präzisen Klassifikations-Erweiterung dieser Karte: internal/capability/registry.go, internal/application/provider_registry_test.go sowie die schmale Gate-Klassifikation für scripts/pr-gate-coverage.json und scripts/pr-gate-plan.py. Aktualisiere die stale Fail-Closed-Testannahmen für jetzt explizit abgedeckte Pfade und klassifiziere die geänderten Planner-Artefakte gezielt; kein catch-all, keine package-Wildcards, keine .github/**-Änderung und keine fremden Kartenzeilen. Der Catalog-Write auf scripts/pr-gate-coverage.json ist bis zur Freigabe durch w446/PR #1912 zu serialisieren; disjunkte Test-/Planner-Dateien können mit dokumentiertem Integrationsplan parallel vorbereitet werden. Keine Owner-Eskalation für diesen bereits genehmigten engen Scope; eskalieren nur bei Befund außerhalb dieser Pfade oder nötiger Owner-Datei. Nach Korrektur Pflichtgates am exakten Head grün und unabhängiges Review erforderlich.
