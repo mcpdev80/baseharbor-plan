@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w449-0428-325-catalogfix
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -20,18 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789", "https://github.com/mcpdev80/baseharbor/actions/runs/46432854870"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w449-0428-325-catalogfix  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w449-0428-325-catalogfix  
@@ -104,3 +104,5 @@ Luna-Disposition 2026-11-30: CLAIM_READY w447 war technisch branch-bound und sau
 Luna-Entscheidung 2026-11-30 zu #1912/w449: Live-API zeigt w449 idle, daher kein active/GO trotz des berichteten Claim-Inhalts. Zudem Branch lane-0428-325-cliunknown ist noch im erhaltenen w446-Worktree gebunden; diesen nicht verändern. Flash soll Fortschritt sichern und w449 freigeben; für Fortsetzung frischen isolierten Lane-Branch auf exaktem Remote-Head binden, Claim erneut live verifizieren und nur die eine autorisierte Zeile source.cmd_baha_ux_go (cmd/baha/ux.go, Docker/Podman data.capabilities) bearbeiten. Hosted Pflichtchecks am neuen Head.
 
 Claim 876 bestätigt erneut durch Flash: Live-API busy; Branch/Stand 4af194926b und sauberes Write-Set bestätigt. Autorisiert ist ausschließlich die einzelne Zeile source.cmd_baha_ux_go für cmd/baha/ux.go mit Docker/Podman data.capabilities; PR-Branch wird aus dem erhaltenen w446-Worktree nicht verändert. Exakter neuer Kandidaten-Head benötigt Hosted Pflichtchecks.
+
+Kandidat c1433ca2d8 auf lane-0428-325-cliunknown: ausschließlich der autorisierte Eintrag source.cmd_baha_ux_go für cmd/baha/ux.go mit docker+podman data.capabilities. Flash verifiziert Run 46432854870 als completed/success mit 43 terminalen Jobs und 0 Fehlern; Trusted Plan, PR Selected Checks sowie Selected Runtime docker/podman grün am exakten Head. Evidence: evidence/handoff-2026-11-30/w449-325-catalogfix.md. Lane released; unabhängige Prüfung und PO-Acceptance bleiben offen.
