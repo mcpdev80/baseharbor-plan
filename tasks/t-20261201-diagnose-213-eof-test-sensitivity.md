@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "Satisfy the explicit failing-before evidence criterion for 0428-213 by proving, in Hosted CI, that its existing EOF regression…"
+kanban_summary: Satisfy the explicit failing-before criterion for the three prompt-path tests named by 0428-213 by proving in Hosted CI that…
 kanban_title: 0428-366 · prove trust EOF test
 priority: "high"
 depends_on: []
@@ -42,22 +42,22 @@ evidence: []
 
 ## Goal
 
-Satisfy the explicit failing-before evidence criterion for 0428-213 by proving, in Hosted CI, that its existing EOF regression tests fail when the production EOF guard is deliberately broken. This is a separate, evidence-only mutation candidate; PR #1920 and its source remain unchanged.
+Satisfy the explicit failing-before criterion for the three prompt-path tests named by 0428-213 by proving in Hosted CI that they fail when the interactive EOF guard is broken. This is a separate, evidence-only mutation candidate; PR #1920 and its source remain unchanged. The additional JSON-mode EOF test in #1920 is outside 0428-213 acceptance and is explicitly not covered by this one-shard proof.
 
 
 ## Scope
 
-- In scope: one temporary mutation to `cmd/baha/trust.go` on a unique evidence-only branch based on candidate `0cf0e3aaf3a88b249532c71b680340b523711085`; break only the interactive EOF guard so the existing 0428-213 test(s) fail. Identify exactly one existing Hosted CLI shard that runs the target tests. Use an existing supported PR/CI route to execute that shard and observe it to terminal.
+- In scope: one temporary mutation to `cmd/baha/trust.go` on a unique evidence-only branch based on candidate `0cf0e3aaf3a88b249532c71b680340b523711085`; break only the interactive EOF guard so `TestTrustUninstallPromptEOFRejects`, `TestTrustUninstallPromptUnterminatedAffirmativeEOFRejects`, and `TestTrustUninstallPromptEOFAbortsCleanly` fail. Route these three named tests through exactly one existing Hosted CLI shard. Exclude `TestTrustStatusUninstallJSONModeEOFRequiresApproval`, which routes to cli-2 and is not one of the 0428-213 prompt-path acceptance tests. Use an existing supported PR/CI route to execute that shard and observe it to terminal.
 - Out of scope: any change to PR #1920, other source/test/workflow/catalog files, local test execution, broad/full CI matrix, new CI infrastructure, merge, or product acceptance. Do not reuse/overwrite a branch. Close the temporary PR after the run is recorded, without merge.
 - Execution: temporary mutation in a separately isolated branch only; no candidate/product branch edits.
 
 ## Acceptance
 
-- Before dispatch, prove from the existing shard planner that exactly one CLI shard owns at least one of the 0428-213 EOF tests.
+- Before dispatch, prove from the existing shard planner that cli-0 owns all three named 0428-213 prompt-path tests; record the separate cli-2 route for the excluded JSON-mode test.
 - The Hosted run is tied to the exact temporary mutation SHA; its terminal job log names the targeted test and shows the expected failure caused by the broken EOF guard, with no unrelated failure used as proof.
 - Record run ID, exact SHA, selected shard, named test(s), failure lines, trigger and PR link.
 - Confirm PR #1920 remains unchanged at `0cf0e3aaf3a88b249532c71b680340b523711085`; close the temporary PR without merging after evidence is captured.
-- If a one-shard existing Hosted route is unavailable, stop and report; do not broaden to full CI or edit workflows.
+- If all three prompt-path tests do not route to cli-0 in the refreshed planner, stop and report; do not broaden to a second shard, full CI, or workflow edits.
 - Save the evidence at `evidence/2026-12-01/0428-366-mutation-run.md` in baseharbor-plan.
 
 ## Required checks
@@ -78,3 +78,8 @@ Satisfy the explicit failing-before evidence criterion for 0428-213 by proving, 
 - **Luna-authorized bounded exception:** one non-mergeable temporary mutation branch/PR and one existing Hosted CLI shard to create the requested fail-before witness. This is necessary evidence for 0428-213 acceptance, not permission to change candidate #1920 or CI policy.
 - Dispatch only after publication and a unique verified claim; hold until a worker seat is genuinely free. No merge or acceptance.
 
+
+
+## Luna-Disposition nach Handoff 1256 — 2026-12-01
+
+Die gemessene Shard-Zuordnung zeigt die drei von 0428-213 ausdrücklich genannten Prompt-Tests gemeinsam auf `cli-0`; `TestTrustStatusUninstallJSONModeEOFRequiresApproval` liegt separat auf `cli-2` und gehört nicht zur Prompt-Pfad-Abnahme der Karte 0428-213. Entscheidung: Option A. Der eine Hosted-Proof beschränkt sich transparent auf die drei Prompt-Tests und beansprucht keine JSON-Mode-Abdeckung. Keine Zwei-Shard-Ausnahme und keine CI-Ausweitung.
