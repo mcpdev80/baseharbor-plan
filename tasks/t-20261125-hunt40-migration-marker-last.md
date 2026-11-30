@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: codex-ci-backlog
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -18,19 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Keine Live-Lane fuer diese aktive Codex-Backlog-Karte; die Owner-Regel untersagt Codeman-Missionen zu #1881/#1883. Der Taskvertrag enthaelt noch Platzhalter in Summary, Scope und Acceptance und braucht PO-Konkretisierung plus einen autorisierten Implementierungspfad vor Wiederaufnahme."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-backlog  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
+    **Waiting:** Keine Live-Lane fuer diese aktive Codex-Backlog-Karte; die Owner-Regel untersagt Codeman-Missionen zu \#1881/\#1883. Der Taskvertrag enthaelt noch Platzhalter in Summary, Scope und Acceptance und braucht PO-Konkretisierung plus einen autoris…  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -92,3 +93,5 @@ With #1881 at `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` and develop `00093abced
 ## Independent correction claim — 2026-11-30
 
 Owner-authorized Codex session takes this waiting card for an isolated correction. No w399 session appeared in the live Codeman session snapshot; the existing worker worktree and PR history remain untouched. Independent review of #1881 head `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` found that after final marker-directory fsync fails, a retry can accept the readable marker without retrying directory sync. Add a focused retry regression and correction. Also reconcile the unrelated EN/DE operator API documentation removals, and assess exact CI mapping without launching a broad runtime gate. The existing candidate remains unqualified and is not accepted.
+
+PO-Dispo Handoff 711 (2026-11-30): auf wait gesetzt, da claim-reconcile zurecht keine passende Live-Lane findet, die Owner-Beschraenkung #1881-Missions verbietet und der Vertrag noch unausfuellbare Platzhalter enthaelt. Keine Codex-Implementierung beauftragt; nur nach Vertragskonkretisierung und geltender Owner-Freigabe neu disponieren.
