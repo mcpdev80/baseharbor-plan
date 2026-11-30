@@ -74,10 +74,11 @@ The focused rootless Podman remote-consent test reaches application readiness an
 ## Dependencies and file ownership
 
 - Owned files or areas: `cmd/baha/app_remote_candidate_consent_linux_test.go` exclusively while this card is active.
-- Shared files: none. This task does not own any path shared with PR #1884 or the main 0428-292 desktop owner.
+- Shared files: no shared paths with the current PR #1884 remote diff or the parent desktop owner's retained Write-Set. PR #1918 is the shared integration candidate; serialize pushes, reconcile its latest remote head and current `origin/develop` with normal merges, and never force-push or cherry-pick.
 
 ## Handoff
 
 - Baseline: PR #1918, head `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`, Run 46492820308 failed in `candidate_remote_consent_podman`; readiness timed out and cleanup found test-created Quadlet entries. Docker candidate gate passed.
+- This task contributes to the existing PR #1918; do not create a second integration PR. Coordinate the push against the parent Desktop owner's other disjoint PR work.
 - Flash dispatches only after the Plan card is published and a worker publishes a complete claim for the exclusive file. Luna publishes active owner before Flash GO. No edits before GO.
 - Handoff must include exact new head, branch, changed-file list, test ID, terminal Podman/Docker candidate jobs, and run URLs. Parent PR acceptance remains tracked on 0428-292.
