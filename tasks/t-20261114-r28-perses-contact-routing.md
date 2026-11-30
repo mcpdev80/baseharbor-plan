@@ -7,9 +7,9 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w473-0428-074-alertoptin
-kanban_status: active
-kanban_lane: active
+owner: Luna (Owner decision)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Implement opt-in alert notification routing. No route configured means no external notification leaves the system. First…
 kanban_title: 0428-074 · Define alert notification
 priority: normal
@@ -17,23 +17,25 @@ depends_on: [t-20261114-r28-perses-alerts, t-20261114-r28-perses-secure-access]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: ""
+blocker: No compatible Alertmanager exists at develop `59205b274d`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification routing has no authorized implementation path.
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-074-alertmanager-preflight.md"]
 ---
 
-- [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/active #view/active #area/observability #kind/task
+- [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/blocked #view/blocked #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** w473-0428-074-alertoptin · **Priority:** normal  
+    **Owner:** Luna (Owner decision) · **Priority:** normal  
+    **Blocker:** No compatible Alertmanager exists at develop \`59205b274d\`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification routing has no authorized implementation path.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-074-alertmanager-preflight.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** w473-0428-074-alertoptin  
+**Owner:** Luna (Owner decision)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -90,3 +92,8 @@ Both original prerequisites, 0428-073 (`t-20261114-r28-perses-alerts`) and 0428-
 ## Luna status update — Phase 1 started, 2026-11-30
 
 Flash verified w473 CLAIM_READY against Plan main `b396d12e9d68b03e109501ad7c9c94b0c1a87ca3`: branch `lane-0428-074-alertoptin-w473`, HEAD `59205b274d` matches `origin/develop`, worktree clean and lane Git identity verified. The published claim is assigned to w473. Flash confirms Phase 1 read-only has started; implementation files remain unauthorized until Luna reviews the proposed file list.
+
+
+## Luna disposition — no compatible notification route, 2026-11-30
+
+The Phase 1 read-only inspection found no Alertmanager or other compatible notification integration at develop `59205b274d`; the current system only renders and evaluates Prometheus rules and explicitly has no notification route. The proposed new `perses_alert_routing.go` would create a custom router, which the approved card/queue-124 contract forbids. Do not authorize Phase 2, add infrastructure, or claim the routing feature complete. Keep notifications disabled when no route exists and hold this card for Owner scope direction. Evidence: [0428-074 preflight](../evidence/2026-11-30/0428-074-alertmanager-preflight.md).

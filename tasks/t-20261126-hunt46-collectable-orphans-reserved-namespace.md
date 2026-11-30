@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w409-0428-327-reservedskip
-kanban_status: review
-kanban_lane: review
+owner: w475-0428-327-sync
+kanban_status: active
+kanban_lane: active
 kanban_summary: "CollectableOrphans (internal/deployment/deploymentlist.go:185) enumerates each direct child directory of deployments/ as a…"
 kanban_title: 0428-327 · collectable orphan skip dir
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1890", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46285754600"]
 ---
 
-- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w409-0428-327-reservedskip  
+    **Owner:** w475-0428-327-sync  
     **PR:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1890), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46285754600)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w409-0428-327-reservedskip  
+**Owner:** w475-0428-327-sync  
 **Priority:** not set  
 **PRs:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
 **Source:** 
@@ -104,3 +104,8 @@ The original corrected report from Plan #147 head `3a560adde4cef48bc8ce3c5a577e6
 ## Luna disposition — PR #1890 ancestry diagnosis, 2026-11-30
 
 The bounded read-only 0428-362 report is accepted and archived at [0428-362 exact-head evidence](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-362-develop-delta.md). GitHub Compare reports PR #1890 head `57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29` 6 ahead/36 behind current develop `59205b274d004dc7c71bd6e114660e9c73440267`, with the three PR files not overlapping develop's changed paths and current GitHub mergeability `MERGEABLE`. The local 6/34 count and merge-tree result are not relied upon because the shared checkout is shallow. The normal develop sync remains held until the trusted-planner Owner prerequisite recorded above is available; remeasure immediately before any later sync. No push, CI, acceptance or merge was performed.
+
+
+## Luna correction-round dispatch — 2026-12-01
+
+Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1890 head `57c4a476` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w475 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1890 branch, then normal push and exact-head Hosted checks. Preserve the task’s exact row-only catalog scope; conflicts mean abort/STOP. No acceptance or merge.

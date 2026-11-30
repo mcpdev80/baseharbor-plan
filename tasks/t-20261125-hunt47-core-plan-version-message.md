@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w407-0428-348-versionmsg
-kanban_status: review
-kanban_lane: review
+owner: w474-0428-348-sync
+kanban_status: active
+kanban_lane: active
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -24,18 +24,18 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupd
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w407-0428-348-versionmsg · **Priority:** low  
+    **Owner:** w474-0428-348-sync · **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w407-0428-348-versionmsg  
+**Owner:** w474-0428-348-sync  
 **Priority:** low  
 **PRs:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
 **Source:** 
@@ -108,3 +108,8 @@ CLAIM_READY r4 und Live-API-busy verifiziert; Korrekturrunde r3 kann nach bestä
 Flash-verifiziert: PR #1891 Head 9d33324491313d617b419819b02529477a93fe1a; der Katalog hat +3 eigene Components gegenüber merge-base 6944e8761 ohne ID-Verlust. Run 46289553446 ist completed/failure (Trusted Plan und PR Selected Checks gate-seitig OQ-6). Der END-Bericht behauptete fälschlich, develop enthalte die neuen Zeilen; Berichtigung steht aus. Kein Accept.
 
 Flash-END v5 gegen Remote verglichen: trusted develop-Katalog 321 Basiszeilen (Hash 4f69f085), Candidate 324 mit +3 eigenen Components und 0 entfernten IDs; frühere Fehlbehauptung stammte aus lokal verunreinigtem develop-Ref und ist berichtigt. Run 46289553446 auf exaktem Head 9d33324491313d617b419819b02529477a93fe1a bleibt completed/failure (OQ-6). Review-fähig, nicht akzeptiert.
+
+
+## Luna correction-round dispatch — 2026-12-01
+
+Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1891 head `9d333244` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w474 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1891 branch, then normal push and exact-head Hosted checks. The task’s three disjoint catalog row IDs remain the only product write scope; conflicts mean abort/STOP. No acceptance or merge.

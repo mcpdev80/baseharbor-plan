@@ -7,10 +7,10 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w406-0428-326-1868heal
-kanban_status: review
+owner: w476-0428-326-sync
+kanban_status: active
 blocker: ""
-kanban_lane: review
+kanban_lane: active
 kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption…"
 kanban_title: 0428-326 · consume never-delivered proof
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45884782982", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46271217587", "https://github.com/mcpdev80/baseharbor/actions/runs/46286862417", "https://github.com/mcpdev80/baseharbor/actions/runs/46286910972"]
 ---
 
-- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w406-0428-326-1868heal  
+    **Owner:** w476-0428-326-sync  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45884782982), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46271217587), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46286862417), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46286910972)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w406-0428-326-1868heal  
+**Owner:** w476-0428-326-sync  
 **Priority:** not set  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
 **Source:** 
@@ -110,3 +110,8 @@ Plan PR [#133](https://github.com/mcpdev80/baseharbor-plan/pull/133) was closed 
 Plan #189 head `a20abbcf29fc486cb12a93afa413d5aec4d3808a` contains the historical w382 pre-work report, now preserved verbatim at [w382 original report](../evidence/2026-11-30/plan-189/w382-original-akte.md). Its planner output concerns product #1868 head `57320af6949eaf8fc450205da87a4f6ba7166324` and historical develop `ea5218d72e263f21e79853b679af50074dab8c25`; it is not a current CI result. The historical claim that an Owner release-label authorization and separate baseline catalog change are mandatory is superseded by the same-PR policy and current #1894 implementation. The other changed report carries formatting-only changes; old task and generated-view snapshots must not overwrite current main. Preserve product PR #1868, its current owner/status, and all existing acceptance requirements. Retaining this report does not qualify or accept the product PR.
 
 Plan [#189](https://github.com/mcpdev80/baseharbor-plan/pull/189) was closed as superseded after the original report was retained on main in `e4fc0640a`. Its unchanged head `a20abbcf29fc486cb12a93afa413d5aec4d3808a` and branch remain available. This closes only the historical Plan pre-work PR; product #1868 remains open and unaccepted.
+
+
+## Luna correction-round dispatch — 2026-12-01
+
+Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1868 head `856eeb93` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w476 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1868 branch, then normal push and exact-head Hosted checks. Preserve the task’s exact row-only catalog scope; conflicts mean abort/STOP. No acceptance or merge.
