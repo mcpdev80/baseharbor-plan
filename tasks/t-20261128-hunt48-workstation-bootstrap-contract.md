@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w443-0428-341-finalfix
-kanban_status: review
-kanban_lane: review
+owner: w445-0428-341-bundle
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w443-0428-341-finalfix  
+    **Owner:** w445-0428-341-bundle  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w443-0428-341-finalfix  
+**Owner:** w445-0428-341-bundle  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -131,3 +131,5 @@ PO Handoff 819: Flash confirms GO was delivered after reading active Plan claim 
 PO Handoff 821: w443 END accepted; PR #1913 is OPEN at exact head `4904ad2d599055463998f718ba4c084c69c28b47`, remote branch matches, and final exact-head Run `46417823427` succeeded including required Docs checks and PR Selected Checks (App 15368). Move to review for r6 already underway on this exact candidate; no acceptance or merge. Independent Luna check found r5 D1 remains unresolved: the doc and its evidence record use `nicht authenfzierte` rather than the correct `nicht authentifizierte`. Include this in the final correction disposition after the current r6 verdict; the first evidence-only commit `6893835e6` run `46416442749` remains historical, and final evidence pair is `4904ad2d5` / `46417823427`.
 
 PO-Entscheidung nach Übergabe 824 (2026-11-30): REQUEST-CHANGES nach unabhängigem r6-Review auf PR #1913, head 4904ad2d599055463998f718ba4c084c69c28b47. Eine Korrekturlane bündelt: (1) Evidence 0428-341-wsbootdoc.md muss den endgültigen head 4904ad2d599055463998f718ba4c084c69c28b47 dem run 46417823427 zuordnen; (2) falschen Evidence-Zieltext „nicht authenfzierte“ zu „nicht authentifizierte“ berichtigen; (3) DE 222-224 klar ausdrücken, dass der Managed-Core-Start die Aktivierungsvariable setzt, entsprechend EN; (4) DE 316-320 zur Scope- oder Grant-Autorisierung klar und entsprechend EN formulieren. Write-set bleibt docs/de/how-to/operator-api.md und evidence/0428-341-wsbootdoc.md. Nur forward commit; Hosted-Dokumentationsprüfungen auf dem neuen exakten head ausführen und eigenen run bis zum Endstatus beobachten; danach unabhängiges r7-Review. Keine Annahme oder Merge.
+
+PO-Statuswechsel nach Handoff 834 (2026-11-30): Claim und Vermessung vollständig; aktuelle API-Gegenprüfung zeigt Lane w445-0428-341-bundle, Session d4cb3d33 busy. Worktree workers/worktrees/w445-0428-341-bundle ist sauber und detached auf PR-Head 4904ad2d599055463998f718ba4c084c69c28b47; porcelain leer, Git-Identität aus eigenem config.worktree. Write-set docs/de/how-to/operator-api.md und evidence/0428-341-wsbootdoc.md. Flash kann nach Claim-Prüfung GO erteilen. Forward-only, Hosted Docs CI auf neuem exakten Head mit eigener Beobachtung bis terminal, danach unabhängiges r7-Review. Keine Annahme oder Merge.
