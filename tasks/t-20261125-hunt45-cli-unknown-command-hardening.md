@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w446-0428-325-catrow
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -20,17 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w446-0428-325-catrow  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w446-0428-325-catrow  
@@ -95,3 +96,5 @@ PO-Entscheidung nach Handoff 840 (2026-11-30): Die widersprüchlichen Nachweise 
 PO-Ergänzung nach Handoff 840 (2026-11-30): CLAIM_READY v3 weist den w446-Worktree als detached HEAD aus, ohne Branch. Das erfüllt noch nicht die Pflicht eines isolierten Branch/Worktree je Karte. Kein GO und kein Active-Status, bis Flash bestätigt, dass w446 im eigenen Worktree auf dem für PR #1912 vorgesehenen Branch arbeitet, HEAD dem PR entspricht und Worktree/Identität weiter konsistent und sauber sind.
 
 PO-Statuswechsel nach Handoff 850 (2026-11-30): Branch-Bindung v4 geprüft. Live-API zeigt w446 busy; Worktree workers/worktrees/w446-0428-325-catrow auf lane-0428-325-cliunknown, HEAD f64b90ea7957b15cbf8667f778e350ece4a45e42 stimmt mit PR #1912 und origin-Branch überein; porcelain leer, Git-Identität aus eigenem config.worktree. Flash bestätigt die frühere lokale Commit-Differenz als inhaltlich bereits remote vorhanden; fremder w430-Worktree unverändert. Nur source.cmd.baha.ux.go aus scripts/pr-gate-coverage.json entfernen, normaler Folgecommit; bei Trusted-Plan-Rot wegen unkatalogisiertem ux.go STOP+QUESTION, kein Katalog-Nachbau. Danach eigener Hosted-CI-Run am exakten Head bis terminal und unabhängiges Review. Keine Annahme oder Merge.
+
+PO-Neubewertung nach Handoff 862 (2026-11-30): REQUEST-CHANGES auf PR #1912 Head 4af194926ba53c41ac25e7bd03af296c6a7684f1. Die frühere Anweisung, den Catalog-Eintrag für cmd/baha/ux.go zu entfernen, ist hiermit aufgehoben: cmd/baha/ux.go gehört zum Scope dieser Karte und die Acceptance verlangt korrektes CI-Routing. Run 46426481789 belegt, dass der Trusted-Plan-Gate nach der Entfernung rot ist und explizit source.cmd_baha_ux_go, path cmd/baha/ux.go sowie Docker/Podman data.capabilities verlangt. Der entfernte Legacy-Eintrag source.cmd.baha.ux.go wurde unter dieser ID nicht erkannt. Autorisiert ist genau ein korrekt formulierter, diagnostik-konsistenter Eintrag für diesen Scope-Pfad; keine weitere Catalog-Änderung, kein Workflow-/Produkt-Delta. Der Pflichtlauf und PR Selected Checks müssen nach einem normalen Folgecommit am exakten neuen Head erfolgreich sein; eigene Run-Beobachtung bis terminal und unabhängiges Review. Keine Annahme oder Merge.
