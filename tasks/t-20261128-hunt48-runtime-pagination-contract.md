@@ -53,3 +53,7 @@ Before v1.0, BaseHarbor may make breaking API-contract changes; no migration or 
 ## Dependency and readiness correction — 2026-11-30
 
 This card shares `spec/runtime-api/v1/openapi.yaml` and `docs/reference/runtime-resource-api.md` with 0428-343. It is therefore not dispatchable until 0428-343 has landed and its shared contract files are available on `develop`. The linked PRs #1871/#1872 and Plan #156 are historical source context, not this card's implementation PRs.
+
+## Historical evidence preserved — 2026-11-30
+
+Historical Plan #156 catalog investigation is preserved at [w347 evidence](../evidence/2026-11-26/w347-0428-344-baseline/akte.md). Product #1871/#1872 are historical catalog context, not completion of this pagination card; the existing dependency and status remain unchanged.

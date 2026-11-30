@@ -96,3 +96,7 @@ V2 claim published after live API, open PR #1868 head 57320af6949eaf8fc450205da8
 Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance oder Merge-Freigabe. PR #1868 auf Head 42f2e204f25f6de195fdc5b8b854ffcbbffc3f0a; Run 46271217587 auf exaktem Head, Trusted Plan und PR Selected Checks rot. Pflicht-CI bleibt offen; Owner-Queue OQ-6.
 
 Worker-END von Flash gegen Remote-Head 856eeb93e1 und beide Hosted-Runs verifiziert; die 321 Basiszeilen bleiben bytegleich, zwei eigene Zeilen ergänzt. Trusted Plan ist weiterhin rot (OQ-6). Status review zur unabhängigen Kandidatenprüfung, keine Acceptance.
+
+## Historical evidence preserved — 2026-11-30
+
+The original H-V46 report from Plan #133 is preserved at [the historical report](../evidence/hv46-never-delivered-proof-leak.md) with exact Plan-run provenance. Product PR #1868 remains open and is not accepted by this evidence.

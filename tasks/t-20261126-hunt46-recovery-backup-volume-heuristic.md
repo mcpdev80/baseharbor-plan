@@ -63,3 +63,7 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 ## Handoff to Codeman (2026-11-29)
 
 PR #1861 is open at ade7dab3cf06 and behind develop; Trusted Plan/Selected Checks failed. Recheck head, catalog dependency and CI before correction.
+
+## Historical evidence preserved — 2026-11-30
+
+Historical Plan #139 snapshot is preserved at [w334 evidence](../evidence/2026-11-27/w334-0428-329-recoveryheuristic/akte.md). Newer #1861 evidence and its actual current state remain authoritative; this is not product acceptance.
