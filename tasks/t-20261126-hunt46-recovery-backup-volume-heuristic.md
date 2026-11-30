@@ -67,3 +67,7 @@ PR #1861 is open at ade7dab3cf06 and behind develop; Trusted Plan/Selected Check
 ## Historical evidence preserved — 2026-11-30
 
 Historical Plan #139 snapshot is preserved at [w334 evidence](../evidence/2026-11-27/w334-0428-329-recoveryheuristic/akte.md). Newer #1861 evidence and its actual current state remain authoritative; this is not product acceptance.
+
+## Superseded Plan PR disposition — 2026-11-30
+
+Plan PR [#139](https://github.com/mcpdev80/baseharbor-plan/pull/139) was closed after its target evidence and seven additional historical task descriptions were preserved on main. Those descriptions and their read-only triage are in [legacy task disposition](../evidence/2026-11-30/legacy-task-disposition/README.md); several still need current-board disposition, and no old card numbers were reactivated. PR head `9e238c7a2daea535da8e7f79f7f64bdd8801e9d5` and its branch/history remain available, including other historical stack material. This closure does not accept or merge the associated product work.
