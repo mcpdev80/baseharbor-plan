@@ -8,33 +8,36 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w426-0428-294-gitguards
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before…"
 kanban_title: 0428-294 · hunt33-unguarded-git-sudo
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1908]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1908 is OPEN at exact head a0c3608fb94f52c7d472bb962f62c5e1098ca27f; exact Hosted run 46328195859 failed PR · Trusted Plan and PR Selected Checks because cmd/baha/dev_hosts.go and internal/development/pinned_git_archive.go have no catalog rows on develop. The gap predates these 26 guard lines. Keep branch/PR and worktree; resume after #1901 lands (currently OPEN) or the Owner explicitly releases the reserved coverage write-set, then add only authorized rows and rerun exact-head Hosted CI. No acceptance."
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46328195859"]
 ---
 
-- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** w426-0428-294-gitguards  
+    **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
+    **Waiting:** PR \#1908 is OPEN at exact head a0c3608fb94f52c7d472bb962f62c5e1098ca27f; exact Hosted run 46328195859 failed PR · Trusted Plan and PR Selected Checks because cmd/baha/dev\_hosts.go and internal/development/pinned\_git\_archive.go have no cata…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w426-0428-294-gitguards  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -91,3 +94,5 @@ Cast from H-V33-01 in `evidence/r28-welle6-2026-11-26/bughunt-hv33-runner-census
 Flash reported that session 6d7767e4 had already changed only `internal/development/pinned_git_archive.go` and `cmd/baha/dev_hosts.go` before the protocol hold, with no tests, commit, or push. Luna verified the isolated worktree `/home/marcel/dev/baseharbor-ecosystem/w426-0428-294-gitguards`: branch `lane-0428-294-gitguards`, HEAD and merge base both `5d7386ffed4531afe264a4195271cd19f9c5cb73`, lane-local Git identity `w426-0428-294-gitguards`, exactly those two modified paths. The session is currently idle. Changes are preserved; no cleanup or reset was performed. Resume only after the lane is live, sends a fresh CLAIM_READY and receives renewed GO.
 
 2026-11-30: fresh CLAIM_READY v3 independently checked. Worktree-only user.name/email both identify w426; HEAD equals origin/develop 5d7386ff; exactly the two scoped guard files remain modified; no remote ref. Flash may issue GO.
+
+Luna disposition h569, 2026-11-30: choose path (c) shared with 0428-323. Do not let w426 edit reserved coverage/classifier rows before #1901 lands or explicit Owner reassignment. Flash reported local gofmt/vet and focused suites; local test results are not acceptance evidence under Hosted-only test policy. Clarify whether tests were run locally, preserve the factual record, and do not rerun local tests.
