@@ -105,3 +105,7 @@ After independent REQUEST-CHANGES, isolated worktree `/home/marcel/dev/codex-org
 ## Codex-session clarification — 2026-11-30
 
 `codex-ci-backlog` is this user-authorized Codex desktop session, not a Codeman worker or Flash child; an absent Codeman lane is expected. The user explicitly assigned the open-PR backlog to this session and authorized taking the corresponding cards. The preceding PO wait was based on the missing Codeman lane and incomplete task text; the scope and acceptance above are now made explicit from the original task, PR and review. Codeman must not dispatch a duplicate #1881 mission. The local candidate remains unpublished and unqualified, and shared-catalog coordination and independent review are still required.
+
+## Marker-file sync follow-up — 2026-11-30
+
+Independent review of local `01cbcfd550cdcc329006357c0e730d91dd7b7b24` requested a further correction: a failed marker-file fsync can leave correct-looking bytes, so retry must confirm the file itself before syncing the directory. Local follow-up commit `6d308fe115528bf85728cc410a91367da4b243f6` adds that ordered file-then-directory confirmation to both complete-marker paths and a focused regression for failed file sync followed by retry. Formatting, diff-check and a targeted non-test package build passed. Test suites have not been executed; fresh independent review and focused Hosted qualification remain pending. Nothing was pushed to the product PR.
