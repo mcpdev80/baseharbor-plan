@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: codex-ci-backlog
-kanban_status: review
-kanban_lane: review
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -18,22 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Reconcile remaining CI acceptance with the Owner’s focused-gates policy; #1910 is merged."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
+    **Waiting:** Reconcile remaining CI acceptance with the Owner’s focused-gates policy; \#1910 is merged.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -148,3 +149,7 @@ An independent read-only Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4b
 ## Independent code review — 2026-11-30
 
 Separate Codex session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned **APPROVE** for the complete #1910 diff at head `ec87a40e3d81628cdf4374f148362faac6aab278`, base `939dc6a9c3e49a0530309facbd9360aff9e22ea1`. It confirmed ordinary Go-test deletion remains covered by package validation and the existing sibling gates, while uncatalogued product/native sources remain fail-closed. It found no code-review blocker and separately identified redundant executor/planner suite selection. Its review explicitly does not treat the successful draft job as the pending ready-PR CI result. Run [46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070) remains the current required Hosted qualification.
+
+## Merged executor regression and remaining scope — 2026-11-30
+
+[PR #1910](https://github.com/mcpdev80/baseharbor/pull/1910) merged as `00093abcedbbf7bb5992256bccfe9732d9ecf83f` after independent APPROVE and successful exact-head [run 46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070). The four selected CI validation groups and final required check passed; no runtime gate ran. This closes the executor-test regression follow-up, but does not establish that this entire older card is complete. Earlier instructions above demanding the union of all focused gates were superseded by the Owner’s later focused-only policy. Reconcile the remaining acceptance and related card 0428-356 to that policy before deciding overall closure; do not run a full gate matrix.
