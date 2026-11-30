@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1738, mcpdev80/baseharbor#1781, mcpdev80/baseharbor#1783]
 sources: []
 blocker: ""
-wait_reason: "#1738 own change KOMPLETT+CORRECT: diff vs develop = ONLY core_installation_runtime_test.go, cli-2 gruen, base b27b2ebe. 5-fail run 45047625743 = 100% downstream: native docker+podman = pre-existing ExistingCore :edge broker (#1770 image-pin), selected docker+podman = demo footprint parity (#1783). KEIN #1738-defect. WAIT bis #1770+#1783 in develop -> dann rerun zeigt gruen -> merge. f0f Sitz frei (surface-d catalog)."
+wait_reason: "PR #1738 was merged (merge commit ef73b50b6aee3dea8d4badf347c264daefa3d064); prerequisite PRs #1770 and #1783 are also merged. Do not treat the former wait condition as current or accept the card from merge alone: the recorded run 45040395191 failed before Go tests, and current PR check/review evidence is unavailable in the live API. Await Maintainer/Codex disposition with inspectable exact-candidate test and review evidence."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1738", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/round-5-rebase.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1738", "https://github.c
     <!-- generated:card -->
     **Owner:** f0f6c8b4 (\#1738 own diff complete/correct) / Coordinator (wait prereq) / 1450c201 (reviewed own diff) · **Priority:** high  
     **PR:** [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
-    **Waiting:** \#1738 own change KOMPLETT+CORRECT: diff vs develop = ONLY core\_installation\_runtime\_test.go, cli-2 gruen, base b27b2ebe. 5-fail run 45047625743 = 100% downstream: native docker+podman = pre-existing ExistingCore :edge broker (\#1770 image-p…  
+    **Waiting:** PR \#1738 was merged (merge commit ef73b50b6aee3dea8d4badf347c264daefa3d064); prerequisite PRs \#1770 and \#1783 are also merged. Do not treat the former wait condition as current or accept the card from merge alone: the recorded run 45040395…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1738), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/round-5-rebase.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md)  
     <!-- /generated:card -->
 
