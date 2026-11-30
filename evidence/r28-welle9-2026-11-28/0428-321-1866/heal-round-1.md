@@ -1,6 +1,6 @@
 # Hop round-1 akte — 0428-321 / w334-0428-321-exitcodedocs (PR #1866)
 
-> Provenance correction, 2026-11-30: this evidence is carried by Plan PR #277. The historical references to Plan PR #273 below are incorrect; #273 concerns a different task. PR #1884 was still open when this correction was recorded, so the claimed consent fix is a proposed candidate, not a merged resolution. The observations below describe the recorded historical run and do not qualify the current product PR.
+> Provenance correction, 2026-11-30: this evidence is carried by Plan PR #277. The historical references to Plan PR #273 below are incorrect; #273 concerns a different task. PR #1884 was still open when this correction was recorded, so the claimed consent fix is a proposed candidate, not a merged resolution. The observations below describe the recorded historical run and do not qualify the current product PR. The current GitHub API reports 45 jobs/checks for run 46185490062: 27 success, 3 failure and 15 skipped; the 21/3/6 historical census below is not the full job count.
 
 Lane: w401-0428-321-1866hop. Card: 0428-321 (exit-code taxonomy). Repo: mcpdev80/baseharbor. Coordination: disjunkt from the concurrent 0428-316 heal (w401-0428-316-1883heal); both owned by this session's coordinator.
 
