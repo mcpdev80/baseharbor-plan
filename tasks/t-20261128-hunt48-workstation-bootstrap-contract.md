@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w452-0428-341-entable
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -19,19 +19,19 @@ prs: [mcpdev80/baseharbor#1913]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829", "https://github.com/mcpdev80/baseharbor/actions/runs/46461611258", "https://github.com/mcpdev80/baseharbor/actions/runs/46468385841"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829", "https://github.com/mcpdev80/baseharbor/actions/runs/46461611258", "https://github.com/mcpdev80/baseharbor/actions/runs/46468385841", "https://github.com/mcpdev80/baseharbor/commit/ae06609ea61f176ac999e61dfb1023c2c4977482"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** w452-0428-341-entable  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46461611258), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46468385841)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46461611258), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46468385841), [proof 11](https://github.com/mcpdev80/baseharbor/commit/ae06609ea61f176ac999e61dfb1023c2c4977482)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w452-0428-341-entable  
@@ -167,3 +167,5 @@ CLAIM v2 957 bestätigt: eigener isolierter Worktree workers/worktrees/w452-0428
 END 962 geprüft: PR #1913 offen auf exakt 83611606066c9a11d1a80a211f3ad383c737fdb3; Folge-Diff ist genau eine Zeile in docs/how-to/operator-api.md. Die EN-Tabelle sagt jetzt wie DE, dass weder ein passendes station-Label noch eine Installation bereits bestehen muss oder behauptet wird. Run 46468385841 ist pull_request/completed/success auf diesem SHA; PR Selected Checks erfolgreich von app 15368. Thread r4740845510 ist weiterhin offen. r11-Review am exakten SHA läuft; Karte review, keine Acceptance oder Merge.
 
 r11 APPROVE von Codex-Session 346211e8 bestätigt für exakt 83611606066c9a11d1a80a211f3ad383c737fdb3; r11-Akte evidence/handoff-2026-11-30/0428-341-codex-verdict-r11.md. Review-Thread r4740845510 wurde nach Reviewer-Bestätigung aufgelöst; GitHub meldet keine offenen Threads. PR #1913 ist OPEN/CLEAN am selben Head. Run 46468385841 completed/success, PR Selected Checks von app 15368; EN/DE MkDocs-Prüfungen erfolgreich. Kartenstatus bleibt review bis tatsächlicher Merge verifiziert ist. Nächster Schritt: autorisierter Codex-Merge-Lane prüft vor Ausführung erneut aktuellen Head/Base, Regeln, required checks, Acceptance-Evidence und Threads; merge nur mit expected-head guard und erlaubter squash-Methode. Danach erst Plan-Acceptance.
+
+0428-341 accepted und geschlossen nach verifiziertem Merge von PR #1913. PR state MERGED; reviewed Head 83611606066c9a11d1a80a211f3ad383c737fdb3, Merge-SHA ae06609ea61f176ac999e61dfb1023c2c4977482 entspricht origin/develop. Exakte Checks: Run 46468385841 completed/success, PR Selected Checks von app 15368 sowie beide MkDocs-Prüfungen erfolgreich. Unabhängige r11-APPROVE am reviewed Head; Review-Thread r4740845510 resolved. Merge-Lane-Dossier: coordinator/evidence/handoff-2026-11-30/1913-merge.md.
