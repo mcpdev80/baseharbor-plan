@@ -121,3 +121,7 @@ Read-only review found the existing `TestRemoteApplyRouteInlineBindContractIsTru
 ## PO disposition — remote consent qualification record (2026-11-30)
 
 The remote-route qualification gap recorded at Plan commit `51a5fb477ea6e3d8d725ac40e71fb330f27e6879` is already within this card's existing acceptance and required-check contract: prove the complete remote apply route, displayed/persisted candidate digest, publication/apply and refusal path, then select focused trusted CI coverage. Do not create a duplicate card or dispatch a second implementation owner. Keep the existing user-authorized Codex desktop session as owner; no candidate qualification or acceptance is implied.
+
+## Focused remote test follow-up — 2026-11-30
+
+Independent review identified a possible focused test using the real CLI, PTY consent, a test-CA-backed Connector and a Docker or rootless Podman runtime; existing transport fixtures are not directly importable into the CLI package. The same user-authorized Codex desktop session has delegated a test-only candidate on its local `ed4b09aeebab55b44963edc9876ad11748f6e436` to its visible review chat in a separate isolated worktree. This is supporting work under the existing claim, not another Codeman dispatch. No product push, runtime test, Hosted CI or qualification is implied. The exact focused blocking CI mapping still needs review and must not collide with w417's shared CI work.
