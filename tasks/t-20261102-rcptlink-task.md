@@ -64,3 +64,7 @@ Make the "Receipt · Post-Run Writer" green again: the merged PRs #1267–#1275 
 ## Historical evidence reconciliation — 2026-11-30
 
 The linked rcptlink report already exists on main unchanged from Plan #130. Independent review confirmed the referenced product PRs are merged and issues closed, but no exact green post-run writer result was established by this assessment. Do not treat the work as accepted without that evidence; retain existing ownership and state.
+
+## Historical harvest PR disposition — 2026-11-30
+
+Plan PR [#130](https://github.com/mcpdev80/baseharbor-plan/pull/130) was closed after its still-relevant historical evidence was reconciled on main. The rcptlink evidence file already exists unchanged; the exact green post-run proof remains unverified and this task is not accepted. The old PR head and branch history remain available.
