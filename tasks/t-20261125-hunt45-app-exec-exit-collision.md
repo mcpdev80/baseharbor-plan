@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w460-0428-322-shardprobe
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: ""
@@ -20,18 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w460-0428-322-shardprobe  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w460-0428-322-shardprobe  
@@ -122,3 +122,10 @@ For #1906, Hosted [run 46321310200, cli-2 job 141529884347](https://github.com/m
 ## Luna-Disposition zur Evidence-Ausgabe — 2026-11-30
 
 Fresh CLAIM_READY für w460 ist geprüft: exakt PR #1906 Head `c34ecc1ddc38569b513d3a95952b225930c3bb87`, sauberer isolierter Branch/Worktree, Write-Set nur `scripts/pr-go-unit-shard.py` und `scripts/test_pr_go_unit_shard.py`. GO ist nach dieser aktiven Claim-Publikation zulässig. Die bereits genehmigte Ergänzung erzeugt deterministische per-Test executed/pass/skip-Werte aus vorhandenen Go-JSON-Events; keine Änderung an Gate-Selektion/Routing, kein `.github/**`, keine lokalen Tests oder unveränderten Reruns. Geänderte exakte Kandidaten-SHA benötigt vorgeschriebene Hosted Evidence und unabhängiges Review.
+
+
+## Handoff receipt — 2026-11-30, Run 46512207915
+
+Flash's report is verified against GitHub: PR #1906 is OPEN at exact head `a622c6673b360a4d0bb90c201429e229d8d91775`; run 46512207915 completed SUCCESS with PR Selected Checks, affected Go packages, cli shards, Docker/Podman data-capabilities and applicable validation jobs green. The worker lane is released. Evidence: [Hosted run receipt](../evidence/2026-11-30/0428-322-run-46512207915.md).
+
+The worker also reports a local unittest invocation despite the task's Hosted-only test rule; recorded as a process deviation, not acceptance evidence. PR #1906 is currently BEHIND develop, and independent Codex review remains outstanding. Move to `review`; do not accept or merge. Any develop integration or changed-head qualification requires the existing normal-merge and exact-head Hosted-CI rules.

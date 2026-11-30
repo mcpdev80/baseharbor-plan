@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: ""
+kanban_summary: Establish with current-source evidence whether the release-gate validator detects stale or dead gate IDs retained in…
 kanban_title: 0428-340 · archived gate validation
 priority: "normal"
 depends_on: []
@@ -38,3 +38,40 @@ evidence: []
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
+
+
+## Goal
+
+Establish with current-source evidence whether the release-gate validator detects stale or dead gate IDs retained in archived/retired catalog data, and identify the narrowest safe follow-up if it does not.
+
+## Scope
+
+- In scope: read-only inspection of `scripts/release-requirements.json`, `scripts/pre-release-check-plan.py`, `scripts/pr-gate-plan.py`, `scripts/validate-pr-gate-coverage.py`, and directly relevant tests on the current `develop` SHA. Trace how active and archived/retired gate IDs are represented, loaded, validated, and selected; distinguish unknown IDs from valid historical IDs and identify any silent acceptance path.
+- Out of scope: edits to product or workflow files, tests, CI runs, PR operations, changing gate policy, or deciding which historical gates should be removed.
+- Execution: read-only
+
+## Required output
+
+- Exact `develop` SHA and relevant `file:line` references.
+- A compact table of catalog state, validator behavior, and whether stale/unknown IDs fail visibly or are ignored.
+- One narrowly scoped implementation/test recommendation, clearly marked as a proposal for Luna; no code changes.
+
+## Acceptance
+
+- Record the exact current `develop` SHA and cite the catalog and validator behavior with `file:line` evidence.
+- Trace archived/retired gate IDs through parsing and validation, including a concrete example or state why none exists.
+- State whether dead names are rejected, reported, or silently ignored, and why.
+- Deliver only the bounded read-only report and one follow-up recommendation; do not edit files or run tests/CI.
+
+## Required checks
+
+- Read-only review only; no tests, CI, or PR are expected for this diagnostic card.
+
+## Dependencies and file ownership
+
+- Owned files or areas: `scripts/release-requirements.json`, `scripts/pre-release-check-plan.py`, `scripts/pr-gate-plan.py`, `scripts/validate-pr-gate-coverage.py`, and directly relevant tests, read-only only.
+- Shared files: none; report any proposed follow-up to Luna before implementation.
+
+## Handoff
+
+- Current state, exact develop SHA, `file:line` evidence, and one proposed follow-up. No implementation or PR.
