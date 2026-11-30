@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w449-0428-325-catalogfix
-kanban_status: review
-kanban_lane: review
+owner: w459-0428-325-refresh
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789", "https://github.com/mcpdev80/baseharbor/actions/runs/46432854870"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** w449-0428-325-catalogfix  
+    **Owner:** w459-0428-325-refresh  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w449-0428-325-catalogfix  
+**Owner:** w459-0428-325-refresh  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -106,3 +106,7 @@ Luna-Entscheidung 2026-11-30 zu #1912/w449: Live-API zeigt w449 idle, daher kein
 Claim 876 bestätigt erneut durch Flash: Live-API busy; Branch/Stand 4af194926b und sauberes Write-Set bestätigt. Autorisiert ist ausschließlich die einzelne Zeile source.cmd_baha_ux_go für cmd/baha/ux.go mit Docker/Podman data.capabilities; PR-Branch wird aus dem erhaltenen w446-Worktree nicht verändert. Exakter neuer Kandidaten-Head benötigt Hosted Pflichtchecks.
 
 Kandidat c1433ca2d8 auf lane-0428-325-cliunknown: ausschließlich der autorisierte Eintrag source.cmd_baha_ux_go für cmd/baha/ux.go mit docker+podman data.capabilities. Flash verifiziert Run 46432854870 als completed/success mit 43 terminalen Jobs und 0 Fehlern; Trusted Plan, PR Selected Checks sowie Selected Runtime docker/podman grün am exakten Head. Evidence: evidence/handoff-2026-11-30/w449-325-catalogfix.md. Lane released; unabhängige Prüfung und PO-Acceptance bleiben offen.
+
+## Luna-Disposition nach 0428-363 — 2026-11-30
+
+Gegenmessung aktueller GitHub Compare: Head `c1433ca2d8639480bbbd8792d0e112df6c2016f2`, develop `59205b274d004dc7c71bd6e114660e9c73440267`, Merge-Base `939dc6a9c3e49a0530309facbd9360aff9e22ea1`, 6 ahead / 34 behind und 0 Pfadüberlappung. Die sechs Konflikte im alten w458-Bericht beruhten auf einem veralteten Merge-Base und sind überholt. Run 46432854870 war erfolgreich am selben Head, aber mit Base `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, also nicht auf aktuellem develop. Autorisiert ist der normale `git merge origin/develop` im isolierten frischen Worktree, kein manueller Edit; bei einem tatsächlich auftretenden Konflikt STOP. Danach normaler Push und vorgeschriebene Hosted-Checks auf dem exakten neuen Head bis terminal. Kein Merge/Acceptance.

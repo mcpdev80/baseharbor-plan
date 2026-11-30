@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w457-0428-360-phase1
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: high
@@ -23,19 +23,20 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w457-0428-360-phase1 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-apply-consent-ux](t-20261116-r28-bug-apply-consent-ux.md)  
-**Owner:** w457-0428-360-phase1  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -98,3 +99,6 @@ The v2 report corrects the baseline run and establishes a safe, test-owned clean
 ## Luna-Disposition nach w457 Phase 1 — 2026-11-30
 
 Phase 1 als Diagnose angenommen; H1 ist nur plausibel, kein Root Cause bewiesen. Begrenztes Phase-2-GO read-only für vorhandene Run-Artefakte/Logs und die H1/H2/H3-Unterscheidung. Keine Produktänderung, Cleanup-Korrektur oder CI. Die Karte bleibt active bis Acceptance-Frage geklärt ist. Siehe [0428-360 Phase-1-Evidence](../evidence/2026-11-30/0428-360-diagnosis-v3.md).
+
+
+Phase-1 ist dokumentiert; mangels aktiver Lane steht die Karte wieder auf Ready für die begrenzte Phase-2-Read-only-Diagnose. Keine Produktänderung oder CI bis zu einem frischen Claim/GO.
