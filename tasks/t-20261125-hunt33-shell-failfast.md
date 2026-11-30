@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (handoff)
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Trace the current zsh/fish validation-matrix path and determine the exact result when a required shell binary is unavailable.
 kanban_title: 0428-301 · hunt33-shell-failfast
 priority: "normal"
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "The bounded read-only diagnosis is complete: current develop already fails fast on a missing zsh or fish binary, introduced by 0428-179. Evidence is published. No separate product fix is indicated; await Maintainer disposition for this PR-less diagnostic/duplicate resolution."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md", "https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784"]
 ---
 
-- [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
+- [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** Luna (handoff) · **Priority:** normal  
-    **Waiting:** The bounded read-only diagnosis is complete: current develop already fails fast on a missing zsh or fish binary, introduced by 0428-179. Evidence is published. No separate product fix is indicated; await Maintainer disposition for this PR-…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (handoff)  

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "Coordinator (Codeman)"
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Every open PR that belongs to a Codeman card is either a descendant of current develop, or carries the base ref its card…"
 kanban_title: 0428-216 · 0428-216 stale PR hops
 priority: normal
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "w390's census and hop-plan are now published via Plan PRs #197 and #198. At the census point, 17 open PRs were counted and 11 were not develop descendants (9 BaseHarbor, 2 Demo); #1819 is superseded by #1820 and #1650 remains owner-held. The remaining hop actions still require coordinator sequencing."
+wait_reason: ""
 resolution: ""
 evidence: ['https://github.com/mcpdev80/baseharbor-plan/pull/197', 'https://github.com/mcpdev80/baseharbor-plan/pull/198']
 ---
 
-- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 hop the stale PRs of our cards and fix their base refs #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/coordination #kind/task
+- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 hop the stale PRs of our cards and fix their base refs #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/coordination #kind/task
     <!-- generated:card -->
     **Owner:** Coordinator (Codeman) · **Priority:** normal  
-    **Waiting:** w390's census and hop-plan are now published via Plan PRs \#197 and \#198. At the census point, 17 open PRs were counted and 11 were not develop descendants (9 BaseHarbor, 2 Demo); \#1819 is superseded by \#1820 and \#1650 remains owner-held. T…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Coordinator (Codeman)  

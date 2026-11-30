@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "Luna (handoff; no active worker)"
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Establish with current-source evidence whether the release-gate validator detects stale or dead gate IDs retained in…
 kanban_title: 0428-340 · archived gate validation
 priority: "normal"
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Read-only report and exact source citations are published; Maintainer disposition is pending. The review state requires a PR, which this no-PR diagnostic contract excludes."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md"]
 ---
 
-- [ ] t-20261128-hunt49-archived-gates-validator-blindspot · 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
+- [ ] t-20261128-hunt49-archived-gates-validator-blindspot · 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** Luna (handoff; no active worker) · **Priority:** normal  
-    **Waiting:** Read-only report and exact source citations are published; Maintainer disposition is pending. The review state requires a PR, which this no-PR diagnostic contract excludes.  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (handoff; no active worker)  

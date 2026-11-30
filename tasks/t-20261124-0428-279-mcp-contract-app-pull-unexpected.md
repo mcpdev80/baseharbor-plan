@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w80-0428-279-mcpcontract
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-279 · MCP contract drift: app.pull
 priority: normal
@@ -18,23 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1826]
 sources: []
 blocker: ""
-wait_reason: "parked for v0.5.x per owner disposition 2026-11-27, resolution-akte #1826 merged"
+wait_reason: ""
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/45394505629
   - https://github.com/mcpdev80/baseharbor/pull/1826
 ---
 
-- [ ] t-20261124-0428-279-mcp-contract-app-pull-unexpected · MCP contract drift: app.pull #task #release/v0-4-28 #status/wait #view/wait #area/cli #kind/bug
+- [ ] t-20261124-0428-279-mcp-contract-app-pull-unexpected · MCP contract drift: app.pull #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** w80-0428-279-mcpcontract · **Priority:** normal  
     **PR:** [baseharbor#1826](https://github.com/mcpdev80/baseharbor/pull/1826)  
-    **Waiting:** parked for v0.5.x per owner disposition 2026-11-27, resolution-akte \#1826 merged  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45394505629), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1826)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w80-0428-279-mcpcontract  

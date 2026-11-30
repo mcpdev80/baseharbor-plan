@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "Codex handoff (no active session)"
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
 blocker: ""
-wait_reason: "Local candidate is independently approved but unpublished; its required current catalog mapping selects a large Data-Capabilities runtime gate. Establish a genuinely focused CI route without bypass before qualification."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** Codex handoff (no active session)  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Waiting:** Local candidate is independently approved but unpublished; its required current catalog mapping selects a large Data-Capabilities runtime gate. Establish a genuinely focused CI route without bypass before qualification.  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Codex handoff (no active session)  

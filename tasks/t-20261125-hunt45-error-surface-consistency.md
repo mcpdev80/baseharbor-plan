@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w428-0428-323-correct
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
 kanban_title: 0428-323 · centralize error
 priority: ""
@@ -18,21 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1905]
 sources: []
 blocker: ""
-wait_reason: "Owner-reserved coverage write-set conflict: PR #1905 correction @3ac151a818 removes the unauthorized catalog edits/helper but required Trusted Plan coverage is now uncataloged; exact-head Hosted run 46326951586 failed PR · Trusted Plan and PR Selected Checks. 40 additive rows are needed; w417 owns coverage/classifier assignments until #1901 lands. Do not expand #1901 scope or let w428 edit reserved rows. Resume after #1901 lands or Owner explicitly reassigns the exact row set; then continue same PR, add only authorized rows and rerun required Hosted CI on exact head."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586"]
 ---
 
-- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/wait #view/wait #kind/bug
+- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** w428-0428-323-correct  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
-    **Waiting:** Owner-reserved coverage write-set conflict: PR \#1905 correction @3ac151a818 removes the unauthorized catalog edits/helper but required Trusted Plan coverage is now uncataloged; exact-head Hosted run 46326951586 failed PR · Trusted Plan and…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w428-0428-323-correct  

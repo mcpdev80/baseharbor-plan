@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w21-pr1702-0428-142-compat
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Define and enforce one consent contract for env destroy so that an impact consent produced by a preview is still authoritative…
 kanban_title: 0428-226 · impact consent validated after
 priority: ""
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1627]
 sources: []
 blocker: ""
-wait_reason: fix-1 (stale-impact-consent) production fix pushed additive to PR #1627 (head 0768274c), verified locally past line 128 on both runtimes; keeper #2 (runtime-retired) reported as a separate finding. Blocked on owner selecting the hosted coreless-lifecycle runtime gate on the exact candidate and on the keeper #2 state-mismatch decision (two owner items: (1) scripts/pr-gate-coverage.json / plan selected_gates does not select integration/docker+podman/coreless-lifecycle for the additive commit; (2) KEEP apply records State "runtime-retired" but the test expects "stopped" — a global change breaks 13 tests).
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** w21-pr1702-0428-142-compat  
     **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
-    **Waiting:** fix-1 (stale-impact-consent) production fix pushed additive to PR \#1627 (head 0768274c), verified locally past line 128 on both runtimes; keeper \#2 (runtime-retired) reported as a separate finding. Blocked on owner selecting the hosted cor…  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w21-pr1702-0428-142-compat  

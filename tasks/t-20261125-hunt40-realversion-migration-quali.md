@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (handoff)
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qualification and show which real-version stages…
 kanban_title: 0428-311 · real-version runtime
 priority: "high"
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: Preflight is complete: no provider-version migration delta exists from 0.4.27 to 0.4.28, but current hosted routing for future provider/migration changes is unproven. The proposed selector/gate-route follow-up includes Owner-reserved workflow scope; hold for disposition.
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md"]
 ---
 
-- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/runtime #area/testing #kind/task
+- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #area/testing #kind/task
     <!-- generated:card -->
     **Owner:** Luna (handoff) · **Priority:** high  
-    **Waiting:** Preflight is complete: no provider-version migration delta exists from 0.4.27 to 0.4.28, but current hosted routing for future provider/migration changes is unproven. The proposed selector/gate-route follow-up includes Owner-reserved workf…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (handoff)  

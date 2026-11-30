@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w426-0428-294-gitguards
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before…"
 kanban_title: 0428-294 · hunt33-unguarded-git-sudo
 priority: ""
@@ -18,21 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1908]
 sources: []
 blocker: ""
-wait_reason: "PR #1908 is OPEN at exact head a0c3608fb94f52c7d472bb962f62c5e1098ca27f; exact Hosted run 46328195859 failed PR · Trusted Plan and PR Selected Checks because cmd/baha/dev_hosts.go and internal/development/pinned_git_archive.go have no catalog rows on develop. The gap predates these 26 guard lines. Keep branch/PR and worktree; resume after #1901 lands (currently OPEN) or the Owner explicitly releases the reserved coverage write-set, then add only authorized rows and rerun exact-head Hosted CI. No acceptance."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46328195859"]
 ---
 
-- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** w426-0428-294-gitguards  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
-    **Waiting:** PR \#1908 is OPEN at exact head a0c3608fb94f52c7d472bb962f62c5e1098ca27f; exact Hosted run 46328195859 failed PR · Trusted Plan and PR Selected Checks because cmd/baha/dev\_hosts.go and internal/development/pinned\_git\_archive.go have no cata…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w426-0428-294-gitguards  

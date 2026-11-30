@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
 kanban_title: 0428-354 · safe handoff-based lane
 priority: "high"
@@ -18,19 +18,19 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Coordinator-Implementierung laut lokaler COST_CONTROL bis zur Klaerung der Kostenaufteilung gestoppt; kein Dispatch."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/wait #view/wait #area/coordination #area/tooling #kind/task
+- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Owner:** Luna · **Priority:** high  
-    **Waiting:** Coordinator-Implementierung laut lokaler COST\_CONTROL bis zur Klaerung der Kostenaufteilung gestoppt; kein Dispatch.  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna  
