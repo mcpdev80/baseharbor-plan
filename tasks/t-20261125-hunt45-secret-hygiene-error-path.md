@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w424-0428-324-scrubfresh
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
@@ -18,20 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1907]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Existing PR #1907 at 8224ac20f1 is a preserved, unqualified contaminated candidate (foreign-author commit plus unauthorized catalog-only commit); current w424 tree is based on that candidate, not current develop. Await fresh CLAIM_READY for a new isolated worktree/new branch from current develop with verified lane identity. Rebuild product files/tests only; no catalog edits until 0428-351 lands. No history rewrite/cherry-pick; no acceptance."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md"]
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
     **Owner:** w424-0428-324-scrubfresh  
     **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907)  
+    **Waiting:** Existing PR \#1907 at 8224ac20f1 is a preserved, unqualified contaminated candidate (foreign-author commit plus unauthorized catalog-only commit); current w424 tree is based on that candidate, not current develop. Await fresh CLAIM\_READY fo…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w424-0428-324-scrubfresh  
@@ -98,3 +99,5 @@ Rebuild the same card from current `develop` in a fresh isolated worktree and ne
 The current w424 tree was prepared from the contaminated branch, so it is not a valid CLAIM_READY for this rebuild. Flash must submit a fresh CLAIM_READY for an isolated worktree rooted at current `origin/develop`, including session, branch, exact base/head, lane-local identity and clean porcelain. Luna then republishes the active claim before Flash GO.
 
 No acceptance or merge for PR #1907. Exact-head Hosted qualification and independent review are required for a clean replacement candidate.
+
+PO h629 decision published in evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md.
