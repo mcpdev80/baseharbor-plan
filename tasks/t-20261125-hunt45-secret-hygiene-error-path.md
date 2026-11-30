@@ -8,35 +8,36 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w424-0428-324-scrubfresh
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1907]
+prs: [mcpdev80/baseharbor#1907, mcpdev80/baseharbor#1911]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Wartet auf das Landen von 0428-351 / #1901 und die Freigabe des gemeinsamen scripts/pr-gate-coverage.json; danach #1911 mit git merge origin/develop aktualisieren, genau vier eigene additive Quellzeilen ergänzen und am exakten Head Hosted qualifizieren."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md"]
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
     **Owner:** w424-0428-324-scrubfresh  
-    **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907)  
+    **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
+    **Waiting:** Wartet auf das Landen von 0428-351 / \#1901 und die Freigabe des gemeinsamen scripts/pr-gate-coverage.json; danach \#1911 mit git merge origin/develop aktualisieren, genau vier eigene additive Quellzeilen ergänzen und am exakten Head Hosted…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w424-0428-324-scrubfresh  
 **Priority:** not set  
-**PRs:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907)  
+**PRs:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -108,3 +109,5 @@ Flash verified fresh CLAIM_READY from w424-0428-324-scrubfresh on isolated rebui
 ## PO disposition — preserved idle handoff — 2026-11-30
 
 Flash has created a read-only handoff package under `coordinator/evidence/handoff-2026-11-30-sicherung-w424/` with porcelain, tracked patch, four new files, base SHA and checksums. The current live API reports w424 working again, so keep this same card active and continue the assigned commit/push/Hosted-CI handoff. Preserve the original unclean worktree; do not clean it, edit the reserved catalog, or assign a second lane. Local test execution remains a recorded policy deviation and cannot satisfy acceptance. Full receipt: [656/657 disposition](../evidence/r29-welle6-2026-11-30/0428-325-324-355-disposition.md).
+
+2026-11-30 PO-Entscheidung zu Handoff 666: Abdeckungszeilen nur für internal/runtime/compose_command.go, internal/runtime/compose_files.go, internal/apierror/scrub.go und cmd/baha/dev_access.go. Je Zeile ausschließlich source.gate.atomic.docker.data.capabilities und source.gate.atomic.podman.data.capabilities; keine breiteren oder Full-Matrix-Surfaces. Testdateien werden nicht als zusätzliche Quellzeilen aufgenommen. PR #1911 Head f2be7d04655465e4138250ee9988f95e62344e4e bleibt offen und unqualifiziert; #1907 bleibt historischer, kontaminierter Kandidat und wird nicht wiederverwendet. Nach #1901: normalen Forward-Merge von origin/develop, nur die vier eigenen Zeilen ergänzen, Planner-Auswahl validieren, erforderliche Hosted-Gates am exakten neuen Head laufen lassen. Da die Karte bis dahin auf die Katalogabhängigkeit wartet, darf Flash w424 nach gesichertem Handoff freigeben und nur auf eine andere konfliktfreie, tatsächlich ausführungsreife Karte setzen.
