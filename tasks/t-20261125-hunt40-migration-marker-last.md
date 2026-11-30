@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w399-0428-289-providers
-kanban_status: wait
-kanban_lane: wait
+owner: codex-ci-backlog
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -18,23 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
 blocker: ""
-wait_reason: "Reassess #1881 same-PR coverage completeness, integrate current develop and obtain current-head focused CI and independent review; earlier #1885-first assumption is no longer a blanket prerequisite."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w399-0428-289-providers  
+    **Owner:** codex-ci-backlog  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Waiting:** Reassess \#1881 same-PR coverage completeness, integrate current develop and obtain current-head focused CI and independent review; earlier \#1885-first assumption is no longer a blanket prerequisite.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w399-0428-289-providers  
+**Owner:** codex-ci-backlog  
 **Priority:** not set  
 **PRs:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
 **Source:** 
@@ -89,3 +88,7 @@ Independent read-only assessment against develop `00093abcedbbf7bb5992256bccfe97
 ## Read-only integration and selection estimate — 2026-11-30
 
 With #1881 at `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` and develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, a local read-only merge-tree calculation reported no conflicts and produced tree `21bd0956e171914ff88fc21cb4e1c751874e80fe`. The trusted planner run locally as a static estimate, with candidate coverage and a simulated repository/base context, reported resolved coverage, no broad fallback, package validation and one selected runtime gate `atomic/docker/data-capabilities`; it also selected CI and documentation validation groups. This is an estimate only, not an authenticated Hosted run, not native-matrix verification, and not proof that the declared surfaces are complete. The PR was not changed, no branch was published and no Hosted CI was triggered. Independent content and complete selected-gate review remain necessary.
+
+## Independent correction claim — 2026-11-30
+
+Owner-authorized Codex session takes this waiting card for an isolated correction. No w399 session appeared in the live Codeman session snapshot; the existing worker worktree and PR history remain untouched. Independent review of #1881 head `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` found that after final marker-directory fsync fails, a retry can accept the readable marker without retrying directory sync. Add a focused retry regression and correction. Also reconcile the unrelated EN/DE operator API documentation removals, and assess exact CI mapping without launching a broad runtime gate. The existing candidate remains unqualified and is not accepted.
