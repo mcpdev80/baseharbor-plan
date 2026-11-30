@@ -18,17 +18,17 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1905]
 sources: []
 blocker: ""
-wait_reason: "Owner-reserved coverage write-set conflict: corrective PR #1905 head 3ac151a818 removes the unauthorized catalog edits/helper but required Trusted Plan coverage is now uncataloged and Hosted gates fail. 40 additive rows are needed; w417 owns all coverage/classifier assignments until #1901 lands. Do not expand #1901 scope or let w428 edit reserved rows. Resume after #1901 lands or the Owner explicitly reassigns the exact disjoint row set; then continue same PR, add only authorized rows, and rerun required Hosted CI on exact head."
+wait_reason: "Owner-reserved coverage write-set conflict: PR #1905 correction @3ac151a818 removes the unauthorized catalog edits/helper but required Trusted Plan coverage is now uncataloged; exact-head Hosted run 46326951586 failed PR · Trusted Plan and PR Selected Checks. 40 additive rows are needed; w417 owns coverage/classifier assignments until #1901 lands. Do not expand #1901 scope or let w428 edit reserved rows. Resume after #1901 lands or Owner explicitly reassigns the exact row set; then continue same PR, add only authorized rows and rerun required Hosted CI on exact head."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586"]
 ---
 
 - [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
     **Owner:** w428-0428-323-correct  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
-    **Waiting:** Owner-reserved coverage write-set conflict: corrective PR \#1905 head 3ac151a818 removes the unauthorized catalog edits/helper but required Trusted Plan coverage is now uncataloged and Hosted gates fail. 40 additive rows are needed; w417 ow…  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446)  
+    **Waiting:** Owner-reserved coverage write-set conflict: PR \#1905 correction @3ac151a818 removes the unauthorized catalog edits/helper but required Trusted Plan coverage is now uncataloged; exact-head Hosted run 46326951586 failed PR · Trusted Plan and…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
