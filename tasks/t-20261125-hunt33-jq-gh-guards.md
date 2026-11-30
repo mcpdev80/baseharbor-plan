@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w427-0428-300-jqghguards
-kanban_status: review
-kanban_lane: review
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Make scripts/ci-workflow-policy.sh fail early with a clear prerequisite message when jq is unavailable, rather than exposing an…"
 kanban_title: 0428-300 · hunt33-jq-gh-guards
 priority: ""
@@ -17,21 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1909]
 sources: []
-blocker: ""
+blocker: "Owner-scope CI defect: targeted-demo-acceptance compares the resolved checkout SHA to branch-name DEMO_REF work/v0.4.24-ecosystem-release; required workflow/runner fix is outside this card. Reopen on Owner fix and fresh exact-head Hosted qualification."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46329517361", "https://github.com/mcpdev80/baseharbor/actions/runs/46330936924", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md"]
 ---
 
-- [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
     **Owner:** w427-0428-300-jqghguards  
     **PR:** [baseharbor#1909](https://github.com/mcpdev80/baseharbor/pull/1909)  
+    **Blocker:** Owner-scope CI defect: targeted-demo-acceptance compares the resolved checkout SHA to branch-name DEMO\_REF work/v0.4.24-ecosystem-release; required workflow/runner fix is outside this card. Reopen on Owner fix and fresh exact-head Hosted q…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46329517361), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46330936924), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w427-0428-300-jqghguards  
@@ -94,3 +95,5 @@ Flash reported CLAIM_READY 514 had been prepared in the Luna Plan checkout inste
 2026-11-30: fresh live CLAIM_READY verified in isolated product worktree lane-0428-300-jqghguards, clean porcelain, HEAD equals origin/develop 5d7386ff, worktree config.worktree identity is w427, no remote branch. Prior Plan-checkout claim invalidated; Flash may send GO now.
 
 PO disposition 2026-11-30: review records the existing exact-head candidate and terminal evidence only. Required selected_gate docker/lifecycle run 46329517361 failed; follow-up workflow_dispatch 46330936924 also failed validate and is not a replacement. No acceptance or merge. Obtain a fresh correction claim and changed exact-head Hosted qualification after triaging the test failures.
+
+2026-11-30 PO disposition (Handoffs 660/661): keep PR #1909 open, unaccepted and unmerged. Runs 46329517361 (job 141555896182) and 46330936924 fail in CI infrastructure, not the card diff. The configured demo ref is a branch name, so comparing git rev-parse HEAD to DEMO_REF cannot succeed. Workflow and runner provisioning are Owner scope; no worker product correction is authorized. Trigger: Owner resolves DEMO_REF to an immutable SHA and confirms runner setup; then resume exact-head required Hosted checks and independent review.
