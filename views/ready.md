@@ -7,3 +7,4 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261201-diagnose-1900-322-delta](../tasks/t-20261201-diagnose-1900-322-delta.md) | CLI: inspect PR 1900 delta | ready | high | — | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
+| [t-20261201-diagnose-1912-current-delta](../tasks/t-20261201-diagnose-1912-current-delta.md) | CLI: refresh PR 1912 delta | ready | high | — | — | [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912) |
