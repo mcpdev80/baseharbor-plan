@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w424-0428-324-scrubfresh
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
@@ -18,21 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1907, mcpdev80/baseharbor#1911]
 sources: []
 blocker: ""
-wait_reason: "Wartet auf das Landen von 0428-351 / #1901 und die Freigabe des gemeinsamen scripts/pr-gate-coverage.json; danach #1911 mit git merge origin/develop aktualisieren, genau vier eigene additive Quellzeilen ergänzen und am exakten Head Hosted qualifizieren."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md"]
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/wait #view/wait #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** w424-0428-324-scrubfresh  
     **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
-    **Waiting:** Wartet auf das Landen von 0428-351 / \#1901 und die Freigabe des gemeinsamen scripts/pr-gate-coverage.json; danach \#1911 mit git merge origin/develop aktualisieren, genau vier eigene additive Quellzeilen ergänzen und am exakten Head Hosted…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w424-0428-324-scrubfresh  

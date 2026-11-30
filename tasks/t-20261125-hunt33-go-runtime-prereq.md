@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "Luna (handoff; no active worker)"
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-299 · hunt33-go-runtime-prereq
 priority: ""
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1863"]
 sources: []
 blocker: ""
-wait_reason: "Catalog baseline and PR #1863 need qualification."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
-    **Waiting:** Catalog baseline and PR \#1863 need qualification.  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (handoff; no active worker)  

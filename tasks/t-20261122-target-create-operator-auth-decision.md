@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: "Owner / Core"
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-247 · target create opauth decision
 priority: high
@@ -18,19 +18,19 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Owner decision recorded 2026-11-25: target.create requires the existing authenticated operator authority path; implementation and #1746 verification remain pending."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · target create reaches the managed-operator auth boundary with no local-workload hook; owner decides the consent/auth path #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · target create reaches the managed-operator auth boundary with no local-workload hook; owner decides the consent/auth path #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/security #kind/task
     <!-- generated:card -->
     **Owner:** Owner / Core · **Priority:** high  
-    **Waiting:** Owner decision recorded 2026-11-25: target.create requires the existing authenticated operator authority path; implementation and \#1746 verification remain pending.  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Owner / Core  

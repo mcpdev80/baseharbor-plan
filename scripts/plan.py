@@ -486,6 +486,8 @@ class Vault:
             if t["superseded_by"] and t["superseded_by"] not in ids:
                 self.err(t["path"], f"unknown superseded_by {t['superseded_by']!r}")
             open_deps = [d for d in t["depends_on"] if d in ids and not self.accepted(d)]
+            if t["status"] == "wait" and not open_deps:
+                self.err(t["path"], "status wait requires at least one unaccepted task dependency; use planned otherwise")
             if t["status"] in ("active", "review") and open_deps:
                 self.warn(t["path"], f"{t['status']} although dependencies are not accepted: {open_deps}")
             if t["done"] and t["resolution"] == "accepted" and open_deps:
@@ -1143,6 +1145,19 @@ def update_roadmap_frontmatter(vault, release, content):
 
 def render(vault):
     changed = []
+    # Wait is reserved for work parked behind another task. Reconcile it on
+    # every render so accepted dependencies return their dependents to the
+    # ordinary planned -> ready flow. A wait card with no task dependency is
+    # likewise unparked; narrative holds belong in a separate blocker task.
+    for task in vault.tasks.values():
+        if task["status"] != "wait":
+            continue
+        if any(not vault.accepted(dep) for dep in task["depends_on"]):
+            continue
+        task["status"] = "planned"
+        task["wait_reason"] = ""
+        task["meta"]["kanban_status"] = "planned"
+        task["meta"]["wait_reason"] = ""
     # Render is the only allocator for generated lifecycle cards and legacy
     # producers. Existing numbers stay stable when a task changes release.
     used = {as_str(t["meta"].get("card_number")) for t in vault.tasks.values()
@@ -1188,6 +1203,8 @@ def render(vault):
             head = head.replace("\n---\n", "\nkanban_title: " + dump_value(card_display_title(t)) + "\n---\n", 1)
         if "kanban_status" in t["meta"]:
             head = re.sub(r"(?m)^kanban_status:.*$", "kanban_status: " + t["status"], head, count=1)
+        if "wait_reason" in t["meta"]:
+            head = re.sub(r"(?m)^wait_reason:.*$", "wait_reason: " + dump_value(t["wait_reason"]), head, count=1)
         if "kanban_lane" in t["meta"]:
             head = re.sub(r"(?m)^kanban_lane:.*$", "kanban_lane: " + view_state(vault, t), head, count=1)
         if "kanban_summary" in t["meta"]:
