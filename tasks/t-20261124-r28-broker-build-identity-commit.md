@@ -101,3 +101,7 @@ Independent follow-up found that current `/readyz` reports version and commit bu
 ## Desktop session witness — 2026-11-30
 
 The user-authorized desktop chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` is currently active, with live turn `01a22c10-ead5-7292-9ff8-d8bb347085e3` modifying the isolated broker worktree. It is outside the Codeman worker API and therefore cannot be inferred absent from that pool. The revision is in progress; the local previous candidate and review are recorded above. Supersede the recent no-witness wait disposition, retain this existing owner, and avoid duplicate dispatch. The old separate baseline dependency does not impose a blanket serial wait under the user's same-PR CI policy; exact required coverage remains mandatory before acceptance. No PR or merge is implied.
+
+## Revised local broker candidate — 2026-11-30
+
+The desktop owner prepared `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` in `/home/marcel/dev/codex-worktrees/baseharbor-0428-271`, on top of `64ee2b59c58e9661fed710e21f206004ad17046a`. It replaces strict commit mismatch rejection with named non-blocking identity states, preserves version incompatibility errors and explicitly marks the Podman health-only path unverified. The author reports gofmt, diff-check and compilation without test execution passed. Independent read-only cross-review of the complete candidate and actual CI impact is underway in desktop chat `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42`; this has not been pushed, run in CI, accepted or merged.
