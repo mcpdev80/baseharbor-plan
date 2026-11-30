@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w438-0428-341-docfix2
-kanban_status: review
-kanban_lane: review
+owner: w440-0428-341-r3fix
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w438-0428-341-docfix2  
+    **Owner:** w440-0428-341-r3fix  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w438-0428-341-docfix2  
+**Owner:** w440-0428-341-r3fix  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -101,3 +101,5 @@ PO Handoff 736: live API now verifies w438 working on the assigned read-only pol
 PO Handoff 754: PR #1913 remote branch and PR head match at 049e5605dfa32cf21da356f986c4ad710bfd72f8; full write-set is only the EN/DE operator docs and evidence/0428-341-wsbootdoc.md. Hosted run 46396789746 succeeded on docs-correction head a41a9abf7a2c11d78c44966ddafba344d5245546; run 46398462951 succeeded on exact final head 049e5605dfa32cf21da356f986c4ad710bfd72f8, including all required documentation and PR Selected Checks. Six r2 corrections and exact-head evidence binding are reported complete; independent r3 Codex review remains pending. Keep at review; no acceptance or merge.
 
 PO disposition after independent Codex review r3 — 2026-11-30: REQUEST-CHANGES at exact live head `049e5605dfa32cf21da356f986c4ad710bfd72f8` (verdict `coordinator/evidence/handoff-2026-11-30/0428-341-codex-verdict-r3.md`). Station-validation claims and r2's PR chronology corrections are resolved. Two focused items remain: complete DE proofreading (including “desseligen”, terminology and grammar), and update `evidence/0428-341-wsbootdoc.md` to explicitly bind final commits `a41a9abf7a2c11d78c44966ddafba344d5245546` / `049e5605dfa32cf21da356f986c4ad710bfd72f8` and Hosted runs `46396789746` / `46398462951`. Continue on PR #1913 with forward commits only; preserve force-push history. Keep in review until correction lane claim and work start are verified, then active; exact-head Hosted checks and independent r4 required. No acceptance or merge.
+
+PO Handoff 766: GO delivered at 10:47:43Z; Flash verifies current API busy for w440-0428-341-r3fix. Lane is working the two r3 corrections (complete DE proofreading and final evidence binding) on PR #1913; its current owner and isolated write-set are verified. Exact-head Hosted checks and independent r4 remain required.
