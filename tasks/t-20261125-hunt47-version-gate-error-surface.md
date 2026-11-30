@@ -7,9 +7,9 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w417-0428-351-vgateerr
-kanban_status: wait
-kanban_lane: wait
+owner: 
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: low
@@ -18,27 +18,27 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1901]
 sources: []
 blocker: ""
-wait_reason: "Root-cause evidence requires correction: exact Hosted Run 46391594581 reports target company-dev is not configured, while the CI reset log says full dedicated-runner cleanup; root cause remains unresolved pending a live read-only recheck."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w417-0428-351-vgateerr · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Waiting:** Root-cause evidence requires correction: exact Hosted Run 46391594581 reports target company-dev is not configured, while the CI reset log says full dedicated-runner cleanup; root cause remains unresolved pending a live read-only recheck.  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
-**Owner:** w417-0428-351-vgateerr  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
 **Source:** 
@@ -141,3 +141,5 @@ PO recheck 2026-11-30: do not accept the runner-persistent-version-2 diagnosis. 
 ## PO root-cause evidence review — 2026-11-30
 
 Run [46391594581](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581) fails `validate` at exact PR head `89b9c755a6d2b04553d75d04074d09ef4ee62880`; the two dashboard tests report `target company-dev is not configured`, not `unsupported BaseHarbor config version 2`. The same run logged the reset as `full dedicated-runner cleanup`; current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` calls `go test ./...` at `.github/workflows/ci.yml:414-416`, and `scripts/ci-runtime-reset.sh:238-250` removes the BaseHarbor XDG config tree for an unscoped full cleanup. The worker's report cites `ci.yml:390`, which is the documentation-validation step, and its local version-2 reproduction does not match the Hosted error or establish qualification. Root cause remains UNKNOWN. Recheck the exact test fixture and inherited `BASEHARBOR_TARGET`/XDG state with a file:line chain and compare against the exact Hosted logs before proposing any product or Owner-scope change. No acceptance or merge.
+
+PO Handoff 770 disposition: accept the FINAL read-only root-cause chain as sufficient to start a same-card test-isolation fix. Run 46391594581 and unrelated PR #1909 run 46330936924 reproduce identical `company-dev` failures on different runners; source trace shows dashboard tests resolve process-default config while sibling cmd/baha tests persist defaults without XDG isolation. This is a cmd/baha test-harness defect, not v2 config or runner reset. Continue existing PR #1901 only: identify the exact preceding writer under the natural Docker test order, isolate the minimal fixture/config paths, and add a regression in Hosted CI. Write-set may include only the affected cmd/baha test/fixture files required to isolate XDG_CONFIG_HOME and BASEHARBOR_TARGET; preserve the version-gate contract and fail-closed ResolveTarget behavior. No .github/**, catalog expansion, runner change, or unrelated production behavior. Require forward-only integration, same PR, own exact-head Hosted run to terminal, independent review; no acceptance/merge. Full root-cause dossier: coordinator/evidence/handoff-2026-11-30/w439-351-rootcause2.md.
