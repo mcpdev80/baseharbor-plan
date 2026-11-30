@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w464-0428-325-mergeflash
-kanban_status: active
-kanban_lane: active
+owner: Luna (review handoff)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789", "https://github.com/mcpdev80/baseharbor/actions/runs/46432854870"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
-    **Owner:** w464-0428-325-mergeflash  
+    **Owner:** Luna (review handoff)  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w464-0428-325-mergeflash  
+**Owner:** Luna (review handoff)  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -122,3 +122,8 @@ Nächster Versuch nach frischem Claim: in isolierter Lane vollständige History 
 ## Luna-Korrektur nach 1077 — Claim v2 ausstehend
 
 Der w463-Claim auf Plan-Commit `50678dd96` ist wegen der veralteten Konfliktauflösungs-Mission zurückgezogen. Flash hat GO widerrufen und HALT mit korrigierter Mission zugestellt; es gab keine Merge-Auflösung oder Remote-Änderung. Karte bleibt planned/ready ohne Owner bis zu einem frischen CLAIM_READY v2, der die vollständige History, den Merge-Base-Vergleich `939dc6a9` und den konfliktfreien-only Ablauf bestätigt. Danach neue aktive Publikation und GO.
+
+
+## Luna handoff disposition — PR #1912, 2026-11-30
+
+Flash verified the exact current head `b5155cb7f4a98f434801b3a9e744e1765592e8fb` and terminal Hosted run 46514227784 success, including `PR Selected Checks`, both affected Docker/Podman data-capabilities jobs, and all four CLI shards. The prior Podman ORAS download failure cleared on the successful same-head rerun. PR #1912 remains open and has no GitHub reviews. Move to `review`; do not accept or merge until independent review is complete. Evidence: [run receipt](../evidence/2026-11-30/0428-325-run-46514227784.md).

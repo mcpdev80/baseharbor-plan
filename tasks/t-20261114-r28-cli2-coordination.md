@@ -7,9 +7,9 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Luna (PO/coordinator)"
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO/coordinator)
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme with at most five implementation/audit workers…
 kanban_title: 0428-072 · coordinate five workers
 priority: high
@@ -18,18 +18,19 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: Coordination umbrella remains incomplete; next trigger is the outstanding CLI review/merge and final-acceptance dossier. PO handoff continues independently; no worker lane is claimed by this meta-card.
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/wait #view/wait #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO/coordinator) · **Priority:** high  
+    **Waiting:** Coordination umbrella remains incomplete; next trigger is the outstanding CLI review/merge and final-acceptance dossier. PO handoff continues independently; no worker lane is claimed by this meta-card.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO/coordinator)  
@@ -71,3 +72,8 @@ The same single coordinator schedules the Perses cards and CLI cards under one g
 This bounded audit/coordination may proceed while v0.4.27 remains unreleased. Preserve active work and file ownership. Implementation tasks may proceed when their actual technical prerequisites are accepted; coordinate shared files and preserve active work. Release stages retain their own prerequisites.
 
 karte haelt den vertrag der CLI2-familie; der zustand der kette steht auf 0428-057 (#1615).
+
+
+## Luna status reconciliation — 2026-11-30
+
+This PO-owned umbrella is parked as a coordination handoff while its specific candidate cards carry the active/review states. Next trigger is the CLI final-acceptance dossier after its open review and merge gates. This status does not pause independent Ready work.

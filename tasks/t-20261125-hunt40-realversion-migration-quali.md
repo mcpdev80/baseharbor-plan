@@ -7,9 +7,9 @@ areas: [ci,testing,runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w470-0428-311-migpreflight
-kanban_status: active
-kanban_lane: active
+owner: Luna (handoff)
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qualification and show which real-version stages…
 kanban_title: 0428-311 · real-version runtime
 priority: "high"
@@ -18,21 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: Preflight is complete: no provider-version migration delta exists from 0.4.27 to 0.4.28, but current hosted routing for future provider/migration changes is unproven. The proposed selector/gate-route follow-up includes Owner-reserved workflow scope; hold for disposition.
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md"]
 ---
 
-- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #area/testing #kind/task
+- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/runtime #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** w470-0428-311-migpreflight · **Priority:** high  
+    **Owner:** Luna (handoff) · **Priority:** high  
+    **Waiting:** Preflight is complete: no provider-version migration delta exists from 0.4.27 to 0.4.28, but current hosted routing for future provider/migration changes is unproven. The proposed selector/gate-route follow-up includes Owner-reserved workf…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w470-0428-311-migpreflight  
+**Owner:** Luna (handoff)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -70,3 +72,8 @@ Read-only preflight of the real-version migration qualification contract and exi
 ## Task
 
 Cast from hunt H-V40 proposed card line: docs/spec/core-provider-update-v1.md:3 qualification pending - native-runtime migration of owned Core Keycloak (recreate + HA rolling) and PostgreSQL minor upgrade through preflight->apply->verify at real versions; qualification work per akte acceptance lines.
+
+
+## Luna disposition — preflight handoff, 2026-11-30
+
+The read-only preflight confirms the 0.4.27-to-0.4.28 product provider inventory is unchanged, so there is no provider-version migration step to qualify for this release transition. It also finds no current hosted route for future provider-update qualification and gaps in the impact selector. Keep this card in Luna handoff while the proposed durable route is dispositioned; no runtime qualification or code change is claimed. See [the full preflight evidence](../evidence/2026-11-30/0428-311-migpreflight.md).
