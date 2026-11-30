@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w440-0428-341-r3fix
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,7 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w440-0428-341-r3fix  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUC
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w440-0428-341-r3fix  
@@ -107,3 +107,5 @@ PO Handoff 766: GO delivered at 10:47:43Z; Flash verifies current API busy for w
 PO Handoff 768: PR #1913 exact head `ba5fa6fbd93a65e78719fa7eb5f225c528d3491b` is confirmed by both GitHub PR metadata and remote branch `lane-0428-341-wsbootdoc`; the changed paths remain the two operator docs and `evidence/0428-341-wsbootdoc.md`. Hosted run [46404357337](https://github.com/mcpdev80/baseharbor/actions/runs/46404357337) is in progress on that exact SHA. Flash reports w440 owns observation through terminal status and will provide its run IDs. Two selected Native onboarding jobs are currently still running; do not cancel an evidence run. No acceptance or r4 until required exact-head checks pass.
 
 PO follow-up Handoff 773: Run [46404357337](https://github.com/mcpdev80/baseharbor/actions/runs/46404357337) is now terminal SUCCESS on exact head `ba5fa6fbd93a65e78719fa7eb5f225c528d3491b`; docs checks, CI executor tests, documentation audit, both selected native onboarding checks, and `PR Selected Checks` pass. GitHub API confirms `PR Selected Checks` is from GitHub Actions app 15368 on this exact SHA. Commission independent r4 on this unchanged head. w440 still must submit its own run observation and complete handoff; no acceptance or merge.
+
+PO Handoff 777: w440 is no longer present as a live Codeman lane; candidate PR #1913 remains OPEN at exact head ba5fa6fbd93a65e78719fa7eb5f225c528d3491b and Hosted run 46404357337 is independently verified terminal SUCCESS, including PR Selected Checks from app 15368. Move to review for independent r4 on that unchanged SHA. The implementing lane still owes its own run observation and complete handoff; no acceptance or merge until that is secured and r4 passes.
