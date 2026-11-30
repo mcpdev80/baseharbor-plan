@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w421-0428-323-errsurface
-kanban_status: review
-kanban_lane: review
+owner: w428-0428-323-correct
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
 kanban_title: 0428-323 · centralize error
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446"]
 ---
 
-- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** w421-0428-323-errsurface  
+    **Owner:** w428-0428-323-correct  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w421-0428-323-errsurface  
+**Owner:** w428-0428-323-correct  
 **Priority:** not set  
 **PRs:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
 **Source:** 
@@ -91,3 +91,5 @@ PR #1905 is OPEN against develop at exact head 76ec44f87b2d309957c9ca59eacdc4334
 Hosted run [46323060446](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446) terminated `failure` on exact PR head `76ec44f87b2d309957c9ca59eacdc43344b93650`; PR #1905 remains OPEN and merge-blocked. `PR Selected Checks`, `PR · Candidate-added checks`, and `PR · Validation · ci-executor-tests` failed. The Plan output reports unresolved coverage for `cmd/baha/mcp.go`, `cmd/baha/mcp_tools.go`, `internal/repositoryinspect/compose_detection.go`, and legacy runtime impact without declared gate coverage for docs/errors plus the coverage catalog.
 
 The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership is reserved to w417 until #1901 lands, and contains `scripts/w421-add-coverage-rows.py`, a lane helper that does not belong in the product branch. No acceptance or merge. Correct the same PR on a verified isolated lane: remove the helper artifact from the product candidate; revert only unauthorized catalog edits; coordinate any required mapping with w417 without changing reserved rows; then run and observe the required Hosted CI on the changed exact head. Keep this card in review until a corrective live CLAIM_READY is verified; then Luna will publish active before GO.
+
+2026-11-30: w428 CLAIM_READY v3 independently verified at worktree workers/w421-0428-323-errsurface-wt, branch lane-0428-323-errsurface, HEAD and ls-remote 76ec44f87b2d309957c9ca59eacdc43344b93650, worktree-only name/email identify w428. No tracked pre-GO changes; untracked runtime artifacts are preserved and outside correction paths. PR HEAD still contains the helper and unauthorized coverage edits by design; remove/reset them only after Flash GO, keeping the 49 product files unchanged.
