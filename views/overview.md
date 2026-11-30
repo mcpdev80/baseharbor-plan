@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
+| active | 9 |
 | review | 8 |
 | wait | 54 |
 | blocked | 4 |
-| ready | 12 |
+| ready | 11 |
 | queued | 25 |
 | waiting | 181 |
 | backlog | 7 |
@@ -32,6 +32,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | active | low | w453-0428-351-folge | — | [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
 | [t-20261130-0428-292-podman-consent-readiness](../tasks/t-20261130-0428-292-podman-consent-readiness.md) | 0428-292: diagnose Podman consent readiness | active | high | w454-0428-360-podman | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
+| [t-20261130-diagnose-1890-develop-delta](../tasks/t-20261130-diagnose-1890-develop-delta.md) | 0428-362: inspect develop delta | active | normal | w456-0428-362-1890delta | — | [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890) |
 
 ## Ready for review
 
@@ -128,7 +129,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt40-realversion-migration-quali](../tasks/t-20261125-hunt40-realversion-migration-quali.md) | 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path | ready | not set | — | — | — |
 | [t-20261125-hunt43-docker-path-config](../tasks/t-20261125-hunt43-docker-path-config.md) | 0428 hunt H-V43: hunt43-docker-path-config | ready | not set | — | — | — |
 | [t-20261128-hunt49-archived-gates-validator-blindspot](../tasks/t-20261128-hunt49-archived-gates-validator-blindspot.md) | 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) | ready | not set | — | — | — |
-| [t-20261130-diagnose-1890-develop-delta](../tasks/t-20261130-diagnose-1890-develop-delta.md) | 0428-362: inspect develop delta | ready | normal | — | — | [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890) |
 | [t-20261130-diagnose-1906-test-evidence](../tasks/t-20261130-diagnose-1906-test-evidence.md) | 0428-361: locate exact test execution proof | ready | high | — | — | [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
 
 ## By release

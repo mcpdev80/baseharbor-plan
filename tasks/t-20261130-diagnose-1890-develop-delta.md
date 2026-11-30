@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w456-0428-362-1890delta
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Assess the current develop delta for PR #1890 at head 57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29 against develop…"
 kanban_title: 0428-362 · inspect PR 1890 develop delta
 priority: normal
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261130-diagnose-1890-develop-delta · 0428-362: inspect develop delta #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261130-diagnose-1890-develop-delta · 0428-362: inspect develop delta #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Owner:** w456-0428-362-1890delta · **Priority:** normal  
     **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w456-0428-362-1890delta  
 **Priority:** normal  
 **PRs:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
 **Source:** 
