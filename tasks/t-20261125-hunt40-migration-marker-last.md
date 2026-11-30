@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: codex-ci-backlog
-kanban_status: wait
-kanban_lane: wait
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_status: active
+kanban_lane: active
+kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
 depends_on: []
@@ -18,20 +18,19 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
 blocker: ""
-wait_reason: "Keine Live-Lane fuer diese aktive Codex-Backlog-Karte; die Owner-Regel untersagt Codeman-Missionen zu #1881/#1883. Der Taskvertrag enthaelt noch Platzhalter in Summary, Scope und Acceptance und braucht PO-Konkretisierung plus einen autorisierten Implementierungspfad vor Wiederaufnahme."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-backlog  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Waiting:** Keine Live-Lane fuer diese aktive Codex-Backlog-Karte; die Owner-Regel untersagt Codeman-Missionen zu \#1881/\#1883. Der Taskvertrag enthaelt noch Platzhalter in Summary, Scope und Acceptance und braucht PO-Konkretisierung plus einen autoris…  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -42,16 +41,19 @@ evidence: []
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or claiming completion before the data and marker are durable.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- Keep the established data-before-marker ordering; verify marker contents and propagate marker-write or directory-sync errors while preserving a valid migrated selection.
+- Cover interruption, retry and idempotence in focused `internal/orgconfig` tests, including failure of the final marker-directory sync.
+- Keep unrelated operator API documentation and unrelated product behavior outside this change. Include only the CI mapping needed for the changed paths and tests, coordinated with the shared catalog owner.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Canonical data is durable before the completion marker can be accepted; a failed final directory sync is reported and retried before the marker is honoured on load or save.
+- A valid migrated selection remains recoverable on an error; a damaged marker and legacy-selection re-adoption do not fabricate completion.
+- Focused tests execute through the applicable existing CI route on the final candidate; document the exact head, executed checks and results. Independent review and green required checks precede merge.
 
 ## Required checks
 
@@ -99,3 +101,7 @@ PO-Dispo Handoff 711 (2026-11-30): auf wait gesetzt, da claim-reconcile zurecht 
 ## Isolated marker-durability correction — 2026-11-30
 
 After independent REQUEST-CHANGES, isolated worktree `/home/marcel/dev/codex-orgconfig-1881` normally merged develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` into #1881 head `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` and has local commit `01cbcfd550cdcc329006357c0e730d91dd7b7b24`. A completed-looking marker now has its directory sync confirmed on retry; direct loads, missing-canonical marker checks and saves propagate a failed confirmation instead of bypassing it. A focused regression covers the failure/retry paths; unrelated EN/DE metrics documentation deletions were removed from the candidate. `gofmt`, diff-check and `go build ./internal/orgconfig` passed; the first build attempt failed due to `/tmp` quota, and the successful retry used an isolated TMPDIR. Tests have not been executed: repository rules route suites to Hosted CI. The candidate is local, not pushed; existing mapping would select a large Data-Capabilities runtime gate and must be resolved without bypass before a qualifying push. Fresh independent review is pending; no acceptance or merge.
+
+## Codex-session clarification — 2026-11-30
+
+`codex-ci-backlog` is this user-authorized Codex desktop session, not a Codeman worker or Flash child; an absent Codeman lane is expected. The user explicitly assigned the open-PR backlog to this session and authorized taking the corresponding cards. The preceding PO wait was based on the missing Codeman lane and incomplete task text; the scope and acceptance above are now made explicit from the original task, PR and review. Codeman must not dispatch a duplicate #1881 mission. The local candidate remains unpublished and unqualified, and shared-catalog coordination and independent review are still required.
