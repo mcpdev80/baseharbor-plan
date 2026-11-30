@@ -18,16 +18,17 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1619]
 sources: []
 blocker: ""
-wait_reason: "handoff abgeschlossen, pruefbarer kandidat mit eigenem beobachteten run: PR #1645 head 4d73aa97808d == branch, base develop 96f2ae11a, draft=false, 35 dateien, checks 12 success / 6 failure. Meine rueckfrage 'PR Selected Checks' ist mit job-beleg beantwortet (job 136562618719): die cli-zellen sprechen mit der woertlichen operator-meldung = feld-gate 0428-198; die packages-zelle ist das feld-gate 0428-202 UND nach ihrer darstellung auch am nackten develop-tip rot (loki MultiSource + valkey-zellen) - das deckt sich mit meinem eigenen befund, dass der fixture-helper internal/logs/loki_test.go:434 die client-cert.pem nie schreibt. IHR inhalt ist gruen (eigene tests + build), ein abnahmefahiger zustand haengt nur an den zwei feld-gates. akte evidence/r28-welle4-2026-11-20/perses-tempo-source/round-2.md traegt kandidat, run-ids, die clarified checks und die cleanliness-zeile; ein weiterer matrix-run ist bis zur gate-loesung untersagt (§5.4)."
+wait_reason: "Merged PR 1645 at 8629450ef3c5198bb675331c12f56b2c9377aa1c; old 12-success/6-failure run is historical. Two reported field gates (0428-198 CLI cells and 0428-202 packages/Loki fixture) still lack current-develop disposition; no broad rerun until exact proof is scoped."
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
 ---
 
 - [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/wait #view/wait #area/observability #kind/task
     <!-- generated:card -->
     **Owner:** coord · **Priority:** normal  
     **PR:** [baseharbor#1619](https://github.com/mcpdev80/baseharbor/pull/1619)  
-    **Waiting:** handoff abgeschlossen, pruefbarer kandidat mit eigenem beobachteten run: PR \#1645 head 4d73aa97808d == branch, base develop 96f2ae11a, draft=false, 35 dateien, checks 12 success / 6 failure. Meine rueckfrage 'PR Selected Checks' ist mit jo…  
+    **Waiting:** Merged PR 1645 at 8629450ef3c5198bb675331c12f56b2c9377aa1c; old 12-success/6-failure run is historical. Two reported field gates (0428-198 CLI cells and 0428-202 packages/Loki fixture) still lack current-develop disposition; no broad rerun…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

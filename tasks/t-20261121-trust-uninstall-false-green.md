@@ -7,36 +7,36 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w472-0428-213-trusteof
-kanban_status: active
-kanban_lane: active
+owner: Luna (independent Codex review pending)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "TestTrustUninstallPromptEOFRejects, TestTrustUninstallPromptUnterminatedAffirmativeEOFRejects and…"
 kanban_title: 0428-213 · 0428-213 trust-uninstall EOF
 priority: high
 depends_on: [t-20261120-cli-operator-entrypoints]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1737]
+prs: [mcpdev80/baseharbor#1920]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md"]
 ---
 
-- [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w472-0428-213-trusteof · **Priority:** high  
-    **PR:** [baseharbor#1737](https://github.com/mcpdev80/baseharbor/pull/1737)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md)  
+    **Owner:** Luna (independent Codex review pending) · **Priority:** high  
+    **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
-**Owner:** w472-0428-213-trusteof  
+**Owner:** Luna (independent Codex review pending)  
 **Priority:** high  
-**PRs:** [baseharbor#1737](https://github.com/mcpdev80/baseharbor/pull/1737)  
+**PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -116,3 +116,8 @@ ROUTE NEU FESTGELEGT NACH CENSUS (akte operator-auth-helper/carrier-census-1737-
 ## Coordinator disposition — 2026-11-30
 
 PR #1737 is closed without merge. Its accepted predecessor `t-20261120-cli-operator-entrypoints` remains accepted, so the carrier wait is resolved. The prior recut target `8629450ef3c` is stale; current `origin/develop` observed at `59205b274d004dc7c71bd6e114660e9c73440267`. Re-cut this card's two-file test-only delta on current develop in a fresh isolated branch/PR, then run the exact required Hosted CI and independent review. Do not reuse the closed PR base. Ready for the next available worker seat.
+
+
+## Luna handoff disposition — PR #1920, 2026-12-01
+
+The worker handoff is now a reviewable candidate: PR #1920 is open at exact head `0cf0e3aaf3a88b249532c71b680340b523711085`; its exact two-file diff matches the card write-set. Hosted run 46532304942 completed successfully on that head, including PR Selected Checks and all four selected CLI Go shards. The worker reported a focused local `go test` run contrary to the Hosted-only rule; it is recorded as a process deviation, not evidence. The card is in `review`; an independent Codex review of this exact head remains required. No acceptance or merge. Evidence: [handoff receipt](../evidence/2026-12-01/0428-213-pr1920-handoff.md).
