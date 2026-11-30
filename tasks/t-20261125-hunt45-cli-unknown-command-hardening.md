@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w446-0428-325-catrow
-kanban_status: review
-kanban_lane: review
+owner: w449-0428-325-catalogfix
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** w446-0428-325-catrow  
+    **Owner:** w449-0428-325-catalogfix  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w446-0428-325-catrow  
+**Owner:** w449-0428-325-catalogfix  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -102,3 +102,5 @@ PO-Neubewertung nach Handoff 862 (2026-11-30): REQUEST-CHANGES auf PR #1912 Head
 Luna-Disposition 2026-11-30: CLAIM_READY w447 war technisch branch-bound und sauber, die Live-API zeigt die Session inzwischen idle. Kein active/GO; Flash soll den Handoff und Fortschritt sichern, Lane freigeben und nach regulärem Claim-Ablauf neu besetzen. Write-Set bleibt ausschließlich scripts/test_pr_gate_plan.py und scripts/pr-gate-plan.py; scripts/pr-gate-coverage.json bleibt für 0428-325 reserviert.
 
 Luna-Entscheidung 2026-11-30 zu #1912/w449: Live-API zeigt w449 idle, daher kein active/GO trotz des berichteten Claim-Inhalts. Zudem Branch lane-0428-325-cliunknown ist noch im erhaltenen w446-Worktree gebunden; diesen nicht verändern. Flash soll Fortschritt sichern und w449 freigeben; für Fortsetzung frischen isolierten Lane-Branch auf exaktem Remote-Head binden, Claim erneut live verifizieren und nur die eine autorisierte Zeile source.cmd_baha_ux_go (cmd/baha/ux.go, Docker/Podman data.capabilities) bearbeiten. Hosted Pflichtchecks am neuen Head.
+
+Claim 876 bestätigt erneut durch Flash: Live-API busy; Branch/Stand 4af194926b und sauberes Write-Set bestätigt. Autorisiert ist ausschließlich die einzelne Zeile source.cmd_baha_ux_go für cmd/baha/ux.go mit Docker/Podman data.capabilities; PR-Branch wird aus dem erhaltenen w446-Worktree nicht verändert. Exakter neuer Kandidaten-Head benötigt Hosted Pflichtchecks.
