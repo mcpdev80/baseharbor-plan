@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w450-0428-341-sync
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -20,18 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w450-0428-341-sync  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w450-0428-341-sync  
@@ -151,3 +151,5 @@ Unabhängiges r8 APPROVE von Codex-Session 346211e8 liegt für exakt 05ae5c65ce9
 CLAIM 915 laut Flash bestätigt: Worktree workers/worktrees/w450-0428-341-sync, Branch lane-0428-341-sync-w450, HEAD 05ae5c65ce, porcelain leer, effektive Git-Identität aus worktree config = w450; Live-API busy. Sync-Mission ist auf PR #1913 begrenzt: normaler Merge origin/develop, danach erforderliche Hosted Docs checks am neuen exakten Head; bei Skript-/CI-Konflikt STOP+QUESTION. Zusatzbefund: baseharbor/.git/config enthält w448-Identität, während worktree config für die Lane wirksam ist. Keine Änderung an der gemeinsamen Git-Konfiguration; Haupt-Checkout nicht verwenden.
 
 Disposition zu Handoff 929: GitHub bestätigt, dass PR #1913 nur docs/de/how-to/operator-api.md, docs/how-to/operator-api.md und evidence/0428-341-wsbootdoc.md ändert. Die vier gemeldeten Konfliktpfade sind keine PR-Deltas. Autorisiert ist der normale Merge origin/develop mit Übernahme der develop-Versionen genau dieser fremden Konfliktpfade; keine eigene Änderung an diesen Dateien. Danach muss git diff --name-only origin/develop...HEAD exakt die drei freigegebenen Pfade zeigen. Bei Abweichung STOP+QUESTION. Anschließend Hosted Docs checks am neuen exakten SHA, eigener Run bis terminal und frische unabhängige Review, da sich der Kandidat ändert. Kein Accept/Merge.
+
+Sync-Abschluss w450: PR #1913 steht offen auf exakt ec8453424689400b7fbb090bfcc8e1a062fdc566, mergeState CLEAN. GitHub-Diff gegen develop enthält genau docs/de/how-to/operator-api.md, docs/how-to/operator-api.md und evidence/0428-341-wsbootdoc.md; die vier Konfliktpfade sind damit merge-neutral und nicht Teil des PR-Diffs. Run 46454297829: pull_request, completed/success auf exakt diesem Head. Lane released. r9-Review von Codex-Session 346211e8 für denselben SHA ist beauftragt und steht aus. Karte review; kein Accept/Merge.
