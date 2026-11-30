@@ -9,7 +9,7 @@ Lane: w401-0428-321-1866hop. Card: 0428-321 (exit-code taxonomy). Repo: mcpdev80
 1. Own worktree /tmp/opencode/w401-0428-321-1866hop-wt from branch w334-0428-321-exitcodedocs; FIRST git action = git remote -v (github.com/mcpdev80). DONE.
 2. git fetch origin; base attestation + ancestry proof. DONE.
 3. VISIBLE ANSATZ block recorded (identity w401-0428-321-1866hop, per-commit invocation, pre-push %an gate). DONE.
-4. Diagnose why 18 runs CANCELLED — concurrency group + superseding head. DONE (finding below).
+4. Diagnose why 18 runs CANCELLED (historical count unverified; see correction above) — concurrency group + superseding head. DONE (finding below).
 5. git merge --no-ff origin/develop into own branch (normal merge, identity w401-0428-321-1866hop). DONE.
 6. Non-test prechecks (gofmt/vet/build) — all clean. DONE.
 7. EIN normal push + delivery witness. DONE.
@@ -47,7 +47,7 @@ Lane: w401-0428-321-1866hop. Card: 0428-321 (exit-code taxonomy). Repo: mcpdev80
   - scripts/documentation-audit.sh
   - scripts/exit_code_taxonomy_audit.py
 
-## Cancelled-run diagnosis (18 cancelled across the PR history)
+## Cancelled-run diagnosis (historical claim of 18 cancelled; count unverified)
 
 - Finding: ALL PR #1866 CI runs share `concurrency.group: ci-${{ github.ref }}` = `ci-refs/pull/1866/head` with `cancel-in-progress: true` (ci.yml lines 24-26, workflow "CI · Source & Quality"). Any new `pull_request` event (synchronize / ready_for_review / converted_to_draft / rerun) in that group cancels the in-flight run.
 - The 4 most recent CANCELLED runs:
