@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: codex-ci-backlog
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -140,3 +140,7 @@ Observed exact CI executor failure in [PR #1913 job 141722615366](https://github
 ## Current candidate and bounded selection — 2026-11-30
 
 PR [#1910](https://github.com/mcpdev80/baseharbor/pull/1910) now has head `ec87a40e3d81628cdf4374f148362faac6aab278`, a normal merge of develop `939dc6a9c3e49a0530309facbd9360aff9e22ea1` into the prior test fix; the complete PR diff remains only `scripts/test_pr_ci_fallback.py`. A static target-base plan selects the four CI validation checks and zero runtime gates, with no unresolved or broad gate fallback. Existing hosted runs show those validations complete in roughly two minutes; their generic grouping still needs later optimization. Independent review is in progress. The PR remains draft and unaccepted until a bounded ready run, required checks and independent review are complete.
+
+## Bounded ready qualification — 2026-11-30
+
+An independent read-only Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` assessed PR #1910 head `ec87a40e3d81628cdf4374f148362faac6aab278` against develop `939dc6a9c3e49a0530309facbd9360aff9e22ea1`. It found the changed assertion consistent with the planner contract and found that unknown product and native tests remain fail-loud; it also identified redundant broad CI-suite grouping, which should be optimized separately without bypassing the trusted required checks. The reviewer was asked for an explicit final review verdict. PR #1910 is now ready: [run 46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070) is in progress on the exact head. Static planning selected four CI validation checks, no runtime gates and no full matrix. No acceptance or merge until required checks and independent review succeed.
