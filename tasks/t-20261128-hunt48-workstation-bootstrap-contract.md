@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w443-0428-341-finalfix
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,7 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w443-0428-341-finalfix  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUC
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w443-0428-341-finalfix  
@@ -127,3 +127,5 @@ PO disposition after independent Codex review r5 — 2026-11-30: REQUEST-CHANGES
 PO Handoff 814: the fresh CLAIM_READY and identity witness are verified; Flash independently confirms worktree detached at PR head `2ed97ac7a459b1abba35937e6be415f79c3fa8d1`, porcelain clean, and worktree Git identity belongs to w443. Current API measures w443 busy on the assigned read-only poll. Publish active for w443; Flash may deliver GO after publication. Scope remains exactly the DE document plus evidence file approved in the r5 disposition; one forward commit, own exact-head docs CI to terminal, then r6.
 
 PO Handoff 819: Flash confirms GO was delivered after reading active Plan claim `fe03d904b` and measuring w443 busy. The 8-minute read-only preflight is complete; w443 is now working the two approved files (German doc + evidence) with D1-D5, exact evidence-pair update, forward-only commit, and `coordinator/.tmp` for temporary artifacts. Await worker END and both exact-head run IDs/statuses before commissioning r6; no acceptance or merge.
+
+PO Handoff 821: w443 END accepted; PR #1913 is OPEN at exact head `4904ad2d599055463998f718ba4c084c69c28b47`, remote branch matches, and final exact-head Run `46417823427` succeeded including required Docs checks and PR Selected Checks (App 15368). Move to review for r6 already underway on this exact candidate; no acceptance or merge. Independent Luna check found r5 D1 remains unresolved: the doc and its evidence record use `nicht authenfzierte` rather than the correct `nicht authentifizierte`. Include this in the final correction disposition after the current r6 verdict; the first evidence-only commit `6893835e6` run `46416442749` remains historical, and final evidence pair is `4904ad2d5` / `46417823427`.
