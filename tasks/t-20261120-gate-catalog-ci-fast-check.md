@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex (root-cause diagnose, NICHT worker) / Coordinator
-kanban_status: planned
-kanban_lane: ready
+owner: "Owner (workflow scope; no worker dispatch)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Register scripts/ci-fast-check.sh as a real v0.4.28 Pre-Release static gate, with the full catalog/dispatcher wiring and…"
 kanban_title: "0428-205 · Gate catalog: ci-fast-check"
 priority: normal
@@ -18,24 +18,24 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1746, mcpdev80/baseharbor#1761, mcpdev80/baseharbor#1771, mcpdev80/baseharbor#1774]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1746 is closed without merge; the recorded full-suite proof is incomplete. Remaining .github/pre-release scope is Owner-controlled and has no current authorized worker candidate."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "https://github.com/mcpdev80/baseharbor/actions/runs/44944570763", "https://github.com/mcpdev80/baseharbor/pull/1746"]
 ---
 
-- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
+- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex (root-cause diagnose, NICHT worker) / Coordinator · **Priority:** normal  
+    **Owner:** Owner (workflow scope; no worker dispatch) · **Priority:** normal  
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** PR \#1746 is closed without merge; the recorded full-suite proof is incomplete. Remaining .github/pre-release scope is Owner-controlled and has no current authorized worker candidate.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex (root-cause diagnose, NICHT worker) / Coordinator  
+**Owner:** Owner (workflow scope; no worker dispatch)  
 **Priority:** normal  
 **PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
 **Source:** 
@@ -81,3 +81,7 @@ EIGENTUER-ENTSCHEID UMGESETZT: der additive hop/recheck ist aktiv auf einer work
 cli-3-failure 45027607903 = workflow-ref-Fehler (main statt kandidat), nicht #1746. Berichtigter Durchgang 45028181619 (ref lane-0428-208, workflow-head 887058a6) aktiv. target.create auth weiterhin separater, ungeklaerter blocker.
 
 0428-249 owner-freigabe dokumentiert (plan-main 624d2e76): genau EIN eng begrenzter ursachenfix-PR fuer die pre-release dateien; .github ci.yml + normaler CI-pfad AUSGESCHLOSSEN; exakter PR-head braucht gruen docker+podman LIGHT runtime gates. Schwere diagnose -> GEHT AN CODEX (runner session), NICHT an einen worker. Karte auf planned (ready in v0.4.28), erst active wenn echte Codex-session die technische ursachenpruefung uebernimmt. Dateigrenze exakt einhalten.
+
+## PO-Disposition — 2026-11-30
+
+Do not dispatch a worker. PR #1746 is closed without merge, and the task's recorded full Pre-Release run failed. The remaining .github/workflows/pre-release* scope is Owner-controlled; keep this card waiting for an Owner-designated continuation and current candidate. This is not a reason to bypass release or CI gates.

@@ -3,16 +3,16 @@ id: t-20261125-hunt40-realversion-migration-quali
 card_number: "0428-311"
 card_short_title: "real-version runtime"
 type: task
-areas: []
+areas: [ci,testing,runtime]
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qualification and show which real-version stages…
 kanban_title: 0428-311 · real-version runtime
-priority: ""
+priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -23,9 +23,9 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** unassigned · **Priority:** high  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -34,48 +34,37 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
-**Priority:** not set  
+**Priority:** high  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
 ## Goal
-
-One or two sentences: the observable outcome.
+Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qualification and show which real-version stages already have executable hosted evidence routes.
 
 ## Scope
-
-- In scope:
-- Out of scope:
+- Inspect docs/spec/core-provider-update-v1.md, the cited H-V40 evidence/acceptance record, directly relevant migration tests, and existing Docker/Podman qualification declarations at a measured develop SHA.
+- Map Keycloak recreate and HA rolling migration plus PostgreSQL minor upgrade through preflight, apply, verify and recovery expectations to exact test/gate/trigger declarations.
+- Do not run migration tests, start runtimes, dispatch CI or change product/workflow files. This is a preflight diagnosis, not qualification.
 
 ## Acceptance
-
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Exact source SHA and file:line evidence for the contract and every mapped test/gate/trigger.
+- Identify which migration stages have a usable hosted route and which remain unsupported or unproven; mark skipped evidence explicitly.
+- Recommend a minimal next card or existing-card action; no tests, CI or runtime execution.
 
 ## Required checks
+## Required checks
 
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
-
-
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Handoff must identify exact source SHA, test -> CI gate -> trigger -> actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
+- Read-only diagnosis only. No local tests, Hosted CI, workflow dispatch, PR comments, or code edits.
 
 ## Dependencies and file ownership
+## Dependencies and file ownership
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Owned files or areas: none; inspect immutable source and existing evidence only.
+- Shared files: none; no checkout or changes.
 
 ## Handoff
-
-- Current state, branch, PR and evidence links. Newest first.
+Read-only preflight of the real-version migration qualification contract and existing hosted routes. No runtime, test, workflow or PR actions.
 
 ## Task
 

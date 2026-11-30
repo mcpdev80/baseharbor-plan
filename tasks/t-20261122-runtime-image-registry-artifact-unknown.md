@@ -7,9 +7,9 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "Owner (workflow scope; no worker dispatch)"
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: ""
 kanban_title: 0428-249 · light-runtime blob unknown
 priority: high
@@ -18,24 +18,24 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1812", "mcpdev80/baseharbor#1837", "mcpdev80/baseharbor-plan#182"]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1812 remains open at head c2dd3ff04e30c73046b4eeecb56f3cab20e56c92, base ea5218d72e263f21e79853b679af50074dab8c25; exact-head Run 45944501306 failed and the candidate is behind develop 59205b274d004dc7c71bd6e114660e9c73440267. Remaining pre-release workflow work is Owner-controlled; hold for Owner-designated continuation."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor-demo/pull/175", "https://github.com/mcpdev80/baseharbor/actions/runs/45944501306"]
 ---
 
-- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
+- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** Owner (workflow scope; no worker dispatch) · **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** PR \#1812 remains open at head c2dd3ff04e30c73046b4eeecb56f3cab20e56c92, base ea5218d72e263f21e79853b679af50074dab8c25; exact-head Run 45944501306 failed and the candidate is behind develop 59205b274d004dc7c71bd6e114660e9c73440267. Remainin…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-release-candidate-testonly-binary](t-20261124-r28-release-candidate-testonly-binary.md)  
-**Owner:** unassigned  
+**Owner:** Owner (workflow scope; no worker dispatch)  
 **Priority:** high  
 **PRs:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
 **Source:** 

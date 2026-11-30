@@ -7,9 +7,9 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
-kanban_status: planned
-kanban_lane: ready
+owner: "Luna (PO/coordinator)"
+kanban_status: active
+kanban_lane: active
 kanban_summary: Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme with at most five implementation/audit workers…
 kanban_title: 0428-072 · coordinate five workers
 priority: high
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** coord · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** Luna (PO/coordinator) · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coord  
+**Owner:** Luna (PO/coordinator)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -59,8 +58,9 @@ Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme
 - The existing v0.4.28 umbrella stays blocked until the final acceptance card is actually complete.
 
 ## Handoff
+## Handoff
 
-Planned and unassigned: this coordination card only starts when a CLI2 dispatch is actually made. No workers are dispatched now, so it was incorrectly parked in Wait. No implementation, product merge or release has occurred.
+Active PO coordination resumed 2026-11-30. Current independent work includes 0428-322 / PR #1906 and the read-only 0428-351 / PR #1901 diagnosis. Preserve their separate claims and file scopes; dispatch further Ready work only after each card has an exact scope and published claim. Five-worker ceiling and all prerequisite gates remain in force.
 
 ## Perses coordination expansion (2026-11-14)
 
