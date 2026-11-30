@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w459-0428-325-refresh
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46426481789", "https://github.com/mcpdev80/baseharbor/actions/runs/46432854870"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** w459-0428-325-refresh  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46426481789), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w459-0428-325-refresh  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -110,3 +111,10 @@ Kandidat c1433ca2d8 auf lane-0428-325-cliunknown: ausschließlich der autorisier
 ## Luna-Disposition nach 0428-363 — 2026-11-30
 
 Gegenmessung aktueller GitHub Compare: Head `c1433ca2d8639480bbbd8792d0e112df6c2016f2`, develop `59205b274d004dc7c71bd6e114660e9c73440267`, Merge-Base `939dc6a9c3e49a0530309facbd9360aff9e22ea1`, 6 ahead / 34 behind und 0 Pfadüberlappung. Die sechs Konflikte im alten w458-Bericht beruhten auf einem veralteten Merge-Base und sind überholt. Run 46432854870 war erfolgreich am selben Head, aber mit Base `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, also nicht auf aktuellem develop. Autorisiert ist der normale `git merge origin/develop` im isolierten frischen Worktree, kein manueller Edit; bei einem tatsächlich auftretenden Konflikt STOP. Danach normaler Push und vorgeschriebene Hosted-Checks auf dem exakten neuen Head bis terminal. Kein Merge/Acceptance.
+
+
+## Luna-Neubewertung nach w459 Merge-Stop — 2026-11-30
+
+Der Merge wurde sauber abgebrochen, PR-Remote bleibt auf `c1433ca2d8639480bbbd8792d0e112df6c2016f2`, Worktree-Porcelain ist leer. Verifiziert: w459-Worktree ist shallow und meldet lokalen Merge-Base `6944e8761af6f07b801f55e39bb9a5409226c10b`; GitHub Compare API am aktuellen `develop` `59205b274d004dc7c71bd6e114660e9c73440267` meldet den vollständigen Merge-Base `939dc6a9c3e49a0530309facbd9360aff9e22ea1`, 6/34 und null Pfadüberlappung. Damit sind die sechs lokalen Konflikte kein ausreichender Beleg für reale Konflikte; sie stammen aus der shallow History.
+
+Nächster Versuch nach frischem Claim: in isolierter Lane vollständige History holen (`git fetch --unshallow origin` oder äquivalent), Merge-Base gegen GitHub Compare prüfen, Pfadüberlappung erneut verifizieren und erst dann einmal normal `git merge origin/develop`. Bei echten Konflikten nach vollständiger History: abort + STOP, keine eigenmächtige Lösung. Bei cleanem Merge: normaler Push und vorgeschriebene Hosted Checks am exakten neuen Head bis terminal. Kein Force/Cherry-Pick/CI-Bypass/Acceptance/Merge.
