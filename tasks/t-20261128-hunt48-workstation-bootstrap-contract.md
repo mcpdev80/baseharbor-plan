@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w450-0428-341-sync
-kanban_status: review
-kanban_lane: review
+owner: w451-0428-341-stationlabel
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w450-0428-341-sync  
+    **Owner:** w451-0428-341-stationlabel  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w450-0428-341-sync  
+**Owner:** w451-0428-341-stationlabel  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -155,3 +155,5 @@ Disposition zu Handoff 929: GitHub bestätigt, dass PR #1913 nur docs/de/how-to/
 Sync-Abschluss w450: PR #1913 steht offen auf exakt ec8453424689400b7fbb090bfcc8e1a062fdc566, mergeState CLEAN. GitHub-Diff gegen develop enthält genau docs/de/how-to/operator-api.md, docs/how-to/operator-api.md und evidence/0428-341-wsbootdoc.md; die vier Konfliktpfade sind damit merge-neutral und nicht Teil des PR-Diffs. Run 46454297829: pull_request, completed/success auf exakt diesem Head. Lane released. r9-Review von Codex-Session 346211e8 für denselben SHA ist beauftragt und steht aus. Karte review; kein Accept/Merge.
 
 REQUEST-CHANGES nach neu gefundenem ungelöstem GitHub-Thread r4740845510 auf ec8453424689400b7fbb090bfcc8e1a062fdc566: EN und DE nennen das station-Label „workstation-owned“/„Workstation-eigen“ und das JSON-Beispiel behauptet dasselbe, obwohl der Code nur Syntax gegen Tenant-Scope validiert. Korrektur im bestehenden PR, ausschließlich docs/how-to/operator-api.md und docs/de/how-to/operator-api.md: neutral als angefragtes station-Label formulieren, syntaktische Prüfung ausdrücklich begrenzen und Beispiele/Tabelle entsprechend anpassen. Keine Aussage über bestehende Station oder Eigentumsprüfung. Frühere r9-APPROVE bleibt an ec845 gebunden, ist für diesen neu gefundenen Befund keine Schlussabnahme. Nach Änderung neue Hosted Docs-Prüfungen plus PR Selected Checks am exakten Head, eigener Run bis terminal, frisches unabhängiges Review und Thread-Auflösung erst nach verifizierter Korrektur. Karte bleibt review; kein Accept/Merge.
+
+CLAIM_READY 942 bestätigt: Worktree der Lane w451, Branch lane-0428-341-stationlabel-w451, Ausgangs-Head ec84534246, porcelain leer, Identität aus config.worktree = w451. Live-API busy am Poll-Fenster, Worktree unverändert; kein zweiter Start. Active publiziert. Auftrag bleibt ausschließlich docs/how-to/operator-api.md und docs/de/how-to/operator-api.md: neutrales angefragtes station-Label, Syntaxprüfung gegen Tenant-Scope, keine Eigentumsbehauptung; EN/DE und JSON-Beispiel angleichen. Review-Thread bleibt bis unabhängiger Bestätigung ungelöst. Danach Hosted Docs + PR Selected Checks am exakten neuen Head, eigener Run bis terminal und frisches unabhängiges Review.
