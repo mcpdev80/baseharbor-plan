@@ -7,9 +7,9 @@ areas: [ci,testing,runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w470-0428-311-migpreflight
+kanban_status: active
+kanban_lane: active
 kanban_summary: Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qualification and show which real-version stages…
 kanban_title: 0428-311 · real-version runtime
 priority: "high"
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #area/testing #kind/task
+- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w470-0428-311-migpreflight · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w470-0428-311-migpreflight  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
