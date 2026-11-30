@@ -15,19 +15,19 @@ kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs:
-  - mcpdev80/baseharbor#1884
+prs: [mcpdev80/baseharbor#1884, mcpdev80/baseharbor#1918]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
 - [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** normal  
-    **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
+    **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +36,7 @@ evidence: []
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
 **Priority:** normal  
-**PRs:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
+**PRs:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -171,3 +171,5 @@ BaseHarbor #1915 is now merged into `develop` as `6f1fa7c89cf179aad2a1e6173ee268
 Replayed the trusted planner against exact target base `6f1fa7c89cf179aad2a1e6173ee268130669cd34`. It still returns `coverage_status=unresolved` and `broad_required=true`, selects three broad Docker runtime gates (`data-capabilities`, `guided`, `lifecycle`), and lists ten validation checks. The remaining unresolved surface is the candidate's edits to `scripts/pr-candidate-gate-checks.json` and `scripts/pr-gate-coverage.json`; the trusted planner does not recognize its candidate-only consent jobs as runtime ownership. Therefore #1915's merge does not yet make #1884 eligible for a focused exact-head run. Do not publish this candidate or trigger broad CI until a technically sound focused route is available.
 
 The source/test correction is not yet independently reviewed or executed on the new exact head. The missing Connector protocol for safely reconciling a lost/invalid Stage receipt remains a documented cleanup limit; no path guessing or broad cleanup is allowed. No product push, CI run, merge, worker reassignment, or acceptance occurred during this follow-up. Keep this card active and unaccepted.
+
+PO zu Handoff 993: Die Plan-Evidence bestätigt codex-ci-backlog als autorisierte Codex-Desktop-Session in /home/marcel/dev/codex-consent-1884; keine Codeman-Lane und keine Doppel-Implementierung dispatchen. PR #1918 wird als aktueller M2-Kandidat dieser Karte verknüpft; #1884 bleibt bestehen und ist nicht angenommen. Run 46492820308 auf exaktem PR-Head bb65fbb4c9ecf19d5561731fa82107b7ac3a7199 ist failure: candidate_remote_consent_podman scheitert in TestRemoteApplyCandidateConsentConnectorRuntime (app_remote_candidate_consent_linux_test.go:342), remote Application readiness context deadline exceeded, observations []. Der Test-Cleanup meldet noch test-created Quadlet entries und rmdir failure. Candidate Docker gate ist grün; zusätzlich sind die drei ausgewählten Docker runtime jobs guided/data-capabilities/lifecycle rot und PR Selected Checks rot. Diagnoseauftrag an denselben Desktop-Owner: Podman readiness/Connector logs und eng begrenzte Cleanup-Ursache getrennt prüfen; die drei Docker runtime failures separat anhand der exakten Joblogs klassifizieren. Kein breitflächiger CI-Rerun, keine Änderung an Auth/Consent-Semantik oder Workflow-Scope. Required checks und unabhängiges Review bleiben Pflicht.
