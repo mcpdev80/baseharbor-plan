@@ -7,9 +7,9 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w267-0428-284-pridentity
-kanban_status: review
-kanban_lane: review
+owner: codex-demo-desktop
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-284 · 1812 post-retry gate fail
 priority: high
@@ -33,19 +33,19 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md
 ---
 
-- [ ] t-20261125-0428-284-1812-postretry-gate-failure · #1812 post-retry gate failure #task #release/v0-4-28 #status/review #view/review #area/ci #area/cli #kind/bug
+- [ ] t-20261125-0428-284-1812-postretry-gate-failure · #1812 post-retry gate failure #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w267-0428-284-pridentity · **Priority:** high  
+    **Owner:** codex-demo-desktop · **Priority:** high  
     **PR:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/173), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448531969), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448729972), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/174), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45455975242), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45456155783), [proof 8](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441), [proof 9](https://github.com/mcpdev80/baseharbor-demo/pull/183), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-compose-service-ids](t-20261116-r28-bug-compose-service-ids.md), [t-20261125-hunt45-exit-code-taxonomy-docs](t-20261125-hunt45-exit-code-taxonomy-docs.md)  
-**Owner:** w267-0428-284-pridentity  
+**Owner:** codex-demo-desktop  
 **Priority:** high  
 **PRs:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183)  
 **Source:** 
@@ -115,3 +115,7 @@ Historical interim evidence [Plan PR #275](https://github.com/mcpdev80/baseharbo
 ## Current exact-head review — 2026-11-30
 
 GitHub currently reports Demo #183 OPEN at `e3ae7008b938ea58f0f4285da68f121ba60a22c9` against develop `58ac70679efe5f7e95bd47d602841704fb9ffa67`. Although the PR check rollup is empty, the focused [workflow_dispatch run 46045731548](https://github.com/mcpdev80/baseharbor-demo/actions/runs/46045731548) succeeded on that exact head; push run 46045710620 failed with zero jobs and is not an executed test result. Two existing independent exact-head reviews, [w267](../evidence/2026-11-27/0428-284/pr183-r11-verdict-w267.md) and [w255](../evidence/2026-11-27/0428-284/pr183-zweitgutachten-w255.md), both request changes: the claimed real `run_tty` reconciliation suffix and final-drain hook observation are not demonstrated by the current tests. The successful run does not resolve those findings. Keep #183 open for the focused correction and renewed exact-head review/qualification; preserve existing work and do not serialize unrelated cards. No new tests, CI, owner change or acceptance resulted from this verification.
+
+## Owner-authorized desktop correction — 2026-11-30
+
+After two exact-head reviews requested changes, the user-authorized visible desktop chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` takes 0428-284 as `codex-demo-desktop` to correct #183. The previous reviewer was w267; live Codeman inventory shows no 0428-284 worker. The desktop chat is external to that pool. Use an isolated Demo worktree, preserve the existing branch and other workers, keep consent fail-closed, and obtain fresh independent review plus focused exact-head qualification before merge. The old successful run is historical after any change. No duplicate dispatch, broad CI, acceptance or merge is implied.
