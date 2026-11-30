@@ -153,3 +153,7 @@ Separate Codex session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned **APPROVE
 ## Merged executor regression and remaining scope — 2026-11-30
 
 [PR #1910](https://github.com/mcpdev80/baseharbor/pull/1910) merged as `00093abcedbbf7bb5992256bccfe9732d9ecf83f` after independent APPROVE and successful exact-head [run 46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070). The four selected CI validation groups and final required check passed; no runtime gate ran. This closes the executor-test regression follow-up, but does not establish that this entire older card is complete. Earlier instructions above demanding the union of all focused gates were superseded by the Owner’s later focused-only policy. Reconcile the remaining acceptance and related card 0428-356 to that policy before deciding overall closure; do not run a full gate matrix.
+
+## Same-PR coverage assessment — 2026-11-30
+
+Independent read-only assessment of #1881/#1884 after #1894: candidate coverage can be admitted in the same PR for changed previously unowned paths, preserving trusted mappings. For a new source, existing validation demands at least one trusted focused gate but cannot by itself establish that all necessary surfaces were declared. The remaining 0428-355 acceptance must address this completeness risk under the Owner’s focused-only policy, without requiring a full gate matrix. See the 0428-310 and 0428-292 cards for candidate-specific observations.

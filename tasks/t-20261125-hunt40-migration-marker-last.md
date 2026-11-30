@@ -81,3 +81,7 @@ One or two sentences: the observable outcome.
 ## Task
 
 Cast from hunt H-V40 (akte evidence/w173/hunt-v40-upgrade-migration.md, plan 77f681922): internal/orgconfig/store.go migrateToCanonical:305-320 writes the once-only migration marker AFTER canonical file moves - crash in between re-runs or loses canonicalization. Make marker-first or transactional + regression for interrupted migration.
+
+## Same-PR coverage assessment — 2026-11-30
+
+Independent read-only assessment against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`: merged #1894 permits additive candidate coverage for changed, previously unowned paths. The #1881 candidate already contains rows for its three changed orgconfig paths, so #1885 is not a blanket technical prerequisite for this candidate. The rows and selected gates still need substantive review for coverage completeness, current-base integration, exact-head checks and independent review. The old post-lift evidence above is historical; this note does not assert that #1881 is qualified or change its owner/status.

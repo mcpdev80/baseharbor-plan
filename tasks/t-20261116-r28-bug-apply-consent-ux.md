@@ -75,3 +75,7 @@ Run `baha app apply` from repo on first candidate and accept initial prompt; ins
 ## Handoff
 
 - Historical 2026-11-27 subagent handoff (“Lead Worker W03 … actively implementing”) is superseded and must not be treated as a current Codeman lane. Lead Coordinator annotation (2026-11-28): this coordinator chat owns cross-PR sequencing and independent review. “BaseHarbor Worker 01”, “BaseHarbor Worker 02” and “BaseHarbor Worker 03” are three separate Lead-owned, read-only audit/review chats; they do not claim this implementation branch or duplicate Codeman ownership. Keep product implementation ownership with the current card owner and follow the live status/holds. Current observed state: owner w405-0428-292-consentreader, status review, PR #1884 open. No merge or acceptance is claimed. Original source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
+
+## Same-PR coverage assessment — 2026-11-30
+
+Independent read-only assessment against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`: #1894 supports additive coverage in the same PR, so a separate #1885 base-catalog merge is not a blanket prerequisite. However, #1884 lacks a candidate coverage row for its changed `cmd/baha/core_installation.go`, which currently has no trusted exact row or matching fallback. This specific gap must be addressed and all proposed surfaces independently checked for completeness before current-head qualification. This does not accept the PR or change its review owner/status.
