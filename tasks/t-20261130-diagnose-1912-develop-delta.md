@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w458-0428-363-1912delta
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Assess the exact current develop delta for open PR #1912 at head c1433ca2d8639480bbbd8792d0e112df6c2016f2 and report whether the…"
 kanban_title: 0428-363 · inspect PR 1912 develop delta
 priority: normal
@@ -19,21 +19,22 @@ prs: [mcpdev80/baseharbor#1912]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-363-develop-delta.md"]
 ---
 
-- [ ] t-20261130-diagnose-1912-develop-delta · 0428-363: inspect develop delta for PR 1912 #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261130-diagnose-1912-develop-delta · 0428-363: inspect develop delta for PR 1912 #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w458-0428-363-1912delta · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-363-develop-delta.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w458-0428-363-1912delta  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -72,3 +73,7 @@ Assess the exact current develop delta for open PR #1912 at head `c1433ca2d86394
 
 - Baseline: PR #1912 is OPEN/BEHIND at `c1433ca2d8639480bbbd8792d0e112df6c2016f2`; develop last observed `59205b274d004dc7c71bd6e114660e9c73440267`; previous exact-head Hosted run 46432854870 was green. Re-measure at assignment.
 - Dispatch only as a read-only diagnosis after Plan publication and verified claim; no product changes or Hosted runs.
+
+## Luna-Abnahme
+
+Read-only Diagnose angenommen. Maßgebliche GitHub-Compare-Messung, Pfade und Run-Bindung stehen in [0428-363 Evidence](../evidence/2026-11-30/0428-363-develop-delta.md). Der alte Merge-Base-Konfliktbericht ist überholt.
