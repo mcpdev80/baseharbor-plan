@@ -100,3 +100,7 @@ The user-authorized Codex desktop session created isolated worktree `/home/marce
 ## PO disposition — stale runtime claim (Handoff 725, 2026-11-30)
 
 No live lane matches the prior `codex-ci-backlog` owner, so the card is set to `wait`; that owner remains a routing label and does not assert an active runtime claim. This resolves the false active state without changing product scope. Flash should return it to dispatch once a suitable session is live and the card can be claimed normally; keep the existing #1884 contract, acceptance criteria and CI gates.
+
+## Name-resolution regression follow-up — 2026-11-30
+
+Independent review approved the narrow wording change at `f841cc9c3f67119593cf9760766533546dc8f4e9` but found its first test only checked the message and did not isolate `BASEHARBOR_STATE_DIR`. Local follow-up `7877c7bbe422c5c913738cb23755ce2211b75456` isolates that state and adds a resolver-level comparison in an initialized repository: the named unregistered apply fails closed with guidance, while repository apply without NAME resolves the expected identity. `gofmt`, diff-check and compile-only `go test -c ./cmd/baha` passed; the test was not executed. A fresh independent review is pending, as are full remote-route evidence, correct focused coverage and final Hosted qualification. No product push or CI run.
