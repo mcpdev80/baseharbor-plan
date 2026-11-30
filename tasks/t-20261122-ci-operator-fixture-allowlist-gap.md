@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: codex-ci-backlog
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: ""
 kanban_title: 0428-250 · ci operator fixture allow-list
 priority: high
@@ -18,20 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor-demo#170, mcpdev80/baseharbor#1815, mcpdev80/baseharbor-demo#181]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Focused fix prepared locally; publishing would trigger full config-matrix CI, prohibited by current no-large-runs constraint."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Add the missing command forms to the test-only CI-operator fixture allow-list so static/core gates stamp the synthetic operator instead of failing closed #task #release/v0-4-28 #status/active #view/active #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Add the missing command forms to the test-only CI-operator fixture allow-list so static/core gates stamp the synthetic operator instead of failing closed #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** high  
     **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170), [baseharbor#1815](https://github.com/mcpdev80/baseharbor/pull/1815), [baseharbor-demo#181](https://github.com/mcpdev80/baseharbor-demo/pull/181)  
+    **Waiting:** Focused fix prepared locally; publishing would trigger full config-matrix CI, prohibited by current no-large-runs constraint.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -95,3 +96,7 @@ Disposition update: Core #1815 acceptance is complete, but Demo #170 remains ope
 ## Independent disposition and focused correction — 2026-11-30
 
 Independent review of Demo #170 at `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d` returned REVISE: the script sets the allowlisted root but does not execute the bootstrap from that directory. Previous manual smoke from that directory does not prove the script path; no successful exact-head PR checks were found. Codex is preparing a focused correction in isolation; no acceptance or merge claimed. The config-matrix workflow can run a full 60-minute acceptance, so assess the Owner’s no-large-CI constraint before any push that triggers it.
+
+## Local correction and CI constraint — 2026-11-30
+
+Isolated Demo checkout `/home/marcel/dev/codex-demo-170` has local correction commit `492e9c043ae4f1a9ed5fe258f76da9a42ad9ef61` after merging Demo develop `58ac70679efe5f7e95bd47d602841704fb9ffa67` locally. It restores the bootstrap and doctor subshell with `cd "$bootstrap_root"`; the allowed root and actual working directory now match. Shell syntax and a focused mock of the exact bootstrap block passed locally; runtime acceptance was not run. Do not mistake these focused checks for hosted runtime qualification. The branch has not been pushed: current `pr-config-matrix.yml` selects full config-matrix acceptance with a 60-minute timeout for changes in this path, conflicting with the Owner’s prohibition on large CI runs. Independent review and a suitably focused qualifying path remain necessary before acceptance and merge.
