@@ -129,3 +129,7 @@ The independent Codex session is switching to another non-overlapping open PR wh
 ## PO disposition — Owner/Codex work paused — 2026-11-30
 
 The independent Codex session is switching to another non-overlapping PR while draft #1910 remains open. Keep this card in `wait` until that session resumes it or a focused qualification path is ready. Run 46377421198 has only the draft source/routing job passing; `PR Selected Checks` and substantive checks are skipped. Do not dispatch a duplicate local worker. The PR remains unqualified; existing 0428-356 integration, exact-head Hosted checks, independent review and merge are still required before closure.
+
+## Reason for qualification scope — 2026-11-30
+
+On trusted develop `5d7386ffed4531afe264a4195271cd19f9c5cb73`, `scripts/pr-gate-plan.py` routes paths matching `scripts/test_pr_*` through the generic CI-executor branch and calls `require(CI_CHECKS)`. That fixed group includes `pr-planner-tests`, `ci-policy`, `ci-executor-tests` and `receipt-execution-tests` even for the one-file #1910 test change; `pr-planner-tests` includes the complete planner suite as well as the changed fallback test. The statically computed plan is resolved, `broad_required=false`, with no runtime gates. This is evidence of an overly broad validation selection, not permission to omit currently required checks. The shared planner is in the active #1901 lane: preserve its ownership and coordinate any focused routing correction before changing or qualifying it.
