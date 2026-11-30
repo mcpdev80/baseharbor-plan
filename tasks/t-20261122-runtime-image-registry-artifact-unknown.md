@@ -198,3 +198,7 @@ At the time of the W16 correction, this card was reopened in `wait` because PR #
 ## Claim-gap receipt (2026-11-27)
 
 - Plan PR #182 remains OPEN at head 51bcb2fe8b69cbc64b498eec55b09b5055b09eef. Its 0428-249 Akte blob (632834de8bb76bd64b7da20b468b04146d6c1b70) differs from the same-path current-main blob (28dc747a0e34a89b0bdf5eb2f7628bcd1e8affb7); the PR also contains other unlanded evidence. This receipt records only the current 0428-249 claim and does not assert that #182 is absorbed or close it.
+
+## Historical evidence disposition — 2026-11-30
+
+[Plan PR #269](https://github.com/mcpdev80/baseharbor-plan/pull/269) was corrected, independently APPROVED at `cfdd358753cc733906f6a14b927c96716676ddd7`, passed [Plan run 46384946903](https://github.com/mcpdev80/baseharbor-plan/actions/runs/46384946903), and merged as `deae552060474ed8b4a3c2298981764c264a3b25`. It records the historical #1812 failure and actual scope; it does not resolve or accept #1812. The product card remains open.
