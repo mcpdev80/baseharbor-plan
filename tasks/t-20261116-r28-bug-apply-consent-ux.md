@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: codex-ci-backlog
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
@@ -19,19 +19,20 @@ prs:
   - mcpdev80/baseharbor#1884
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "No matching live lane for the existing codex-ci-backlog claim (Handoff 725); reconcile the stale claim. Requeue for Flash dispatch when a verified suitable seat is available."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/wait #view/wait #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** normal  
     **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
+    **Waiting:** No matching live lane for the existing codex-ci-backlog claim (Handoff 725); reconcile the stale claim. Requeue for Flash dispatch when a verified suitable seat is available.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -95,3 +96,7 @@ The user-authorized Codex desktop session takes this waiting PR/card for isolate
 ## Isolated name-lookup follow-up — 2026-11-30
 
 The user-authorized Codex desktop session created isolated worktree `/home/marcel/dev/codex-consent-1884` from #1884 head `f6ebba6ecf610cccca884c2896ee69ed70b77ca6`, normally merged develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, and committed local follow-up `f841cc9c3f67119593cf9760766533546dc8f4e9`. The named not-found response now says to omit NAME for repository-based lookup, with a focused regression for named lookup with and without an environment. Existing authorization and named-selection behavior are unchanged. `gofmt`, diff-check and a compile-only `go test -c ./cmd/baha` passed; no tests were executed and no Hosted CI was started. Independent review must establish whether the test sufficiently proves the user-facing distinction. Full remote-route evidence and precise focused coverage remain outstanding; the local change additionally touches `cmd/baha/app_context.go`, which has no exact candidate mapping on this head. Do not publish before assessing both this path and the existing missing `core_installation.go` mapping without triggering unnecessary large runtime gates. The product PR has not been changed or accepted.
+
+## PO disposition — stale runtime claim (Handoff 725, 2026-11-30)
+
+No live lane matches the prior `codex-ci-backlog` owner, so the card is set to `wait`; that owner remains a routing label and does not assert an active runtime claim. This resolves the false active state without changing product scope. Flash should return it to dispatch once a suitable session is live and the card can be claimed normally; keep the existing #1884 contract, acceptance criteria and CI gates.
