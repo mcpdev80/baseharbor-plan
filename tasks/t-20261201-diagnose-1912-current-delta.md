@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w478-0428-365-1912delta2
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO handoff disposition)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide…"
 kanban_title: 0428-365 · refresh PR 1912 delta
 priority: "high"
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md"]
 ---
 
-- [ ] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/active #view/active #area/cli #kind/task
+- [ ] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/review #view/review #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** w478-0428-365-1912delta2 · **Priority:** high  
+    **Owner:** Luna (PO handoff disposition) · **Priority:** high  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w478-0428-365-1912delta2  
+**Owner:** Luna (PO handoff disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -79,3 +80,8 @@ Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanc
 
 - Product task: [0428-325](t-20261125-hunt45-cli-unknown-command-hardening.md). Earlier diagnosis: [0428-363](t-20261130-diagnose-1912-develop-delta.md), which examined head `c1433ca2d8639480bbbd8792d0e112df6c2016f2`; this follow-up addresses the advanced head.
 
+
+
+## Luna-Disposition nach Handoff 1248 — 2026-12-01
+
+Flash verifizierte END für w478; die Session ist idle. Die Diagnose ist im Plan-Evidence-Pfad gesichert. Sie belegt PR #1912 Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb`, develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`, Merge-Base `59205b274d004dc7c71bd6e114660e9c73440267`, 7/4 Ahead/Behind und keinen Git-Konflikt. Ein normaler Develop-Merge würde jedoch den gewünschten runnable-parent-Guard semantisch entfernen. 0428-325 wird deshalb bis zu einer gezielten Integrationslösung auf `wait` gesetzt; kein Merge, CI-Rerun oder PR-Edit aus dieser Diagnose. Flash soll den Evidence-Handoff sichern und w478 freigeben.

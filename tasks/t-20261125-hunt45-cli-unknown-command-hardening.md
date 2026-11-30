@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (review handoff)
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -23,15 +23,16 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md"]
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** Luna (review handoff)  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (review handoff)  
@@ -127,3 +128,8 @@ Der w463-Claim auf Plan-Commit `50678dd96` ist wegen der veralteten Konfliktaufl
 ## Luna handoff disposition — PR #1912, 2026-11-30
 
 Flash verified the exact current head `b5155cb7f4a98f434801b3a9e744e1765592e8fb` and terminal Hosted run 46514227784 success, including `PR Selected Checks`, both affected Docker/Podman data-capabilities jobs, and all four CLI shards. The prior Podman ORAS download failure cleared on the successful same-head rerun. PR #1912 remains open and has no GitHub reviews. Move to `review`; do not accept or merge until independent review is complete. Evidence: [run receipt](../evidence/2026-11-30/0428-325-run-46514227784.md).
+
+
+## Luna-Disposition nach 0428-365 — 2026-12-01
+
+0428-365 bestätigt, dass PR #1912 Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb` keinen Git-Merge-Konflikt mit develop `96f18baafd6cf25705a6c6c13324ca5de06324a9` hat, aber ein normaler `git merge origin/develop` den gewünschten runnable-parent-Guard und zugehörige Tests semantisch entfernen würde. Karte 0428-325 auf `wait`, bis ein gezielter Integrationspfad den Guard erhält und die Gegenrichtung gegen aktuellen develop prüft. Kein automatischer Merge, keine CI-Auslösung und keine Abnahme aus dieser Diagnose. Evidence: [0428-365 Diagnose](../evidence/2026-12-01/0428-365-pr1912-refresh.md).
