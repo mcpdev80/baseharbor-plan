@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: codex-pr-1899
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the provider-image and host-runtime prerequisites for the object-storage acceptance cell in the English and German…
 kanban_title: 0428-296 · hunt33-cell-prereq-docs
 priority: ""
@@ -23,7 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46308208025"]
 ---
 
-- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** codex-pr-1899  
     **PR:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46308208025"]
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-pr-1899  
@@ -76,3 +76,7 @@ Hunt H-V33 fund: provider-image dependency (weed, workflow l.196) not documented
 ## Documentation review correction — 2026-11-30
 
 Owner-authorized independent Codex desktop session `codex-pr-1899` is continuing the preserved PR #1899 after the previous owner w415 handed off and no longer has an active lane. The prior candidate and Hosted run remain evidence; this claim does not accept or close the task. Review found that English setup link markup is quoted as code and points to a nonexistent `docs/how-to/getting-started.md`; the German text repeats the same English pseudo-link. Correct the links and remove implementation-status prose in the two task-owned pages, integrate current develop normally, then use only applicable documentation checks and independent review before merge.
+
+## Link correction and current develop integration — 2026-11-30
+
+PR [#1899](https://github.com/mcpdev80/baseharbor/pull/1899) advanced by normal push from `be47bdeae5cb02055afc57a468061a5327e2a061` to `bdd958e86db49dc9fc32462acd7e9dfa40f94f6f`. Merge commit `28e6040` integrates `develop` at `5d7386ffed4531afe264a4195271cd19f9c5cb73`; the final diff still contains only the two scoped documentation pages. The correction uses the existing English and German tutorial targets and removes implementation-status prose from the public pages. `git diff --check` and local documentation audit passed; the audit ran its six embedded checks locally. Static CI plan selects the four documentation validations and no runtime gates. Hosted run [46378346465](https://github.com/mcpdev80/baseharbor/actions/runs/46378346465) is in progress on this exact head; independent final review, terminal required CI and actual merge remain outstanding.
