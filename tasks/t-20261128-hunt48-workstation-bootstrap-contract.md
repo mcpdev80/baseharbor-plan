@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w452-0428-341-entable
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -20,18 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829", "https://github.com/mcpdev80/baseharbor/actions/runs/46461611258"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829", "https://github.com/mcpdev80/baseharbor/actions/runs/46461611258", "https://github.com/mcpdev80/baseharbor/actions/runs/46468385841"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w452-0428-341-entable  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46461611258)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46461611258), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46468385841)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w452-0428-341-entable  
@@ -163,3 +163,5 @@ END 949 geprüft: PR #1913 offen auf exakt 4ed5e05b494bbb7e611945708eb2fd94e090a
 r10 REQUEST-CHANGES für exakt 4ed5e05b494bbb7e611945708eb2fd94e090aecb ist bestätigt. Einzige verbleibende Lücke: docs/how-to/operator-api.md:257 schließt ein passendes station-Label aus, aber nicht ausdrücklich eine passende Installation; die parallele DE-Zeile docs/de/how-to/operator-api.md:261 schließt beides aus. Autorisiert ist nur die Ergänzung der EN-Feldtabellenzeile um dieselbe Aussage zur Installation. Keine weiteren Dateien oder Inhalte ändern. Danach Hosted Docs checks und PR Selected Checks am neuen exakten Head, eigener Run bis terminal und frisches unabhängiges r11 Review. Thread r4740845510 erst nach Bestätigung durch r11 auflösen; Worker löst ihn nicht. Karte bleibt review bis neuer vollständiger Claim und Arbeitsbeginn.
 
 CLAIM v2 957 bestätigt: eigener isolierter Worktree workers/worktrees/w452-0428-341-entable, Branch lane-0428-341-entable-w452, Ausgangs-Head 4ed5e05b49, porcelain leer, effektive Identität w452; Live-API busy. Write-Set exakt eine Tabellenzeile in docs/how-to/operator-api.md:257. Keine weiteren Dateien oder Inhaltsänderungen; Review-Thread r4740845510 bleibt unangetastet. Nach dem Ein-Zeilen-Folgecommit Hosted Docs checks und PR Selected Checks am exakten neuen Head, eigener Run bis terminal, unabhängiges r11 Review; Thread erst nach Reviewer-Bestätigung auflösen.
+
+END 962 geprüft: PR #1913 offen auf exakt 83611606066c9a11d1a80a211f3ad383c737fdb3; Folge-Diff ist genau eine Zeile in docs/how-to/operator-api.md. Die EN-Tabelle sagt jetzt wie DE, dass weder ein passendes station-Label noch eine Installation bereits bestehen muss oder behauptet wird. Run 46468385841 ist pull_request/completed/success auf diesem SHA; PR Selected Checks erfolgreich von app 15368. Thread r4740845510 ist weiterhin offen. r11-Review am exakten SHA läuft; Karte review, keine Acceptance oder Merge.
