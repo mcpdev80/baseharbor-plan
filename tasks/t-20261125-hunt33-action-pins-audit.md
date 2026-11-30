@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w462-0428-298-actionpins
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify…"
 kanban_title: 0428-298 · hunt33-action-pins-audit
 priority: ""
@@ -18,18 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Evidence-only handoff is complete; awaiting Maintainer disposition. No PR is in scope for this read-only audit."
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md"]
 ---
 
-- [ ] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** w462-0428-298-actionpins  
+    **Waiting:** Evidence-only handoff is complete; awaiting Maintainer disposition. No PR is in scope for this read-only audit.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w462-0428-298-actionpins  
@@ -77,6 +79,10 @@ Deliver a current, evidence-backed inventory of third-party GitHub Actions refer
 - Shared files: none; no workflow changes are authorized by this audit.
 
 ## Handoff
+
+- Read-only audit complete on develop `59205b274d004dc7c71bd6e114660e9c73440267`; evidence: [0428-298 action pins inventory](../evidence/2026-11-30/0428-298-actionpins.md).
+- Inventory: 265 `uses:` references; 248 external immutable full-SHA refs, 7 external mutable version tags, 0 external branches, 0 unknown refs, and 10 internal workflow references. Seven mutable refs are listed with file/line in the evidence; the two `targeted-integration.yml` refs were checked against GitHub API and resolve to namespaced tags.
+- Scope remained read-only; no workflow edits, tests, CI runs, or PR operations. This is a completed handoff in `review`; only the Maintainer may mark it accepted/closed.
 
 - Handoff includes the exact develop SHA, complete reference table, counts, and evidence path. No code change or CI is expected.
 
