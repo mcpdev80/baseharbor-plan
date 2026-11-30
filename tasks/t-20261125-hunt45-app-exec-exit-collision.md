@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w423-0428-322-developsync
-kanban_status: review
-kanban_lane: review
+owner: w460-0428-322-shardprobe
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** w423-0428-322-developsync  
+    **Owner:** w460-0428-322-shardprobe  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w423-0428-322-developsync  
+**Owner:** w460-0428-322-shardprobe  
 **Priority:** not set  
 **PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
@@ -117,3 +117,8 @@ Flash must obtain a fresh live CLAIM_READY before publishing active/GO. After im
 A separate read-only Codex session `01a22b7c-6e61-7b11-aeee-37cfdf4da812` compared the complete diffs of #1900 (`04808134dec277ed5130854444dace295d7e34da`) and #1906 (`c34ecc1ddc38569b513d3a95952b225930c3bb87`). #1906 covers the card’s app-exec exit-2 contract, but #1900 additionally contains shell-specific help, shared-path tests and an explicit comparison with a plain usage error. Its hook documentation is additional scope. Preserve #1900 until those differences are deliberately dispositioned; the branches are not identical.
 
 For #1906, Hosted [run 46321310200, cli-2 job 141529884347](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200/job/141529884347) succeeded on synthetic merge `7421c999aca883bfce610587fada228c9547cb54` from head `c34ecc1ddc38569b513d3a95952b225930c3bb87` and base `5d7386ffed4531afe264a4195271cd19f9c5cb73`. The job log does not name `TestGuidedExecExit2Passthrough`. Independent review found that the trusted shard runner assigns that name to cli-2, fails on missing/incomplete selected tests, and that test and its real-shell helper contain no skip path; together these support an inference that it ran and passed. This is inferred from code and the successful job, not a direct named-test log or artifact. Both candidates now lag develop `939dc6a9c3e49a0530309facbd9360aff9e22ea1`; no merge or acceptance is implied. Respect the Owner’s small, affected-only CI constraint when arranging a current integration.
+
+
+## Luna-Disposition zur Evidence-Ausgabe — 2026-11-30
+
+Fresh CLAIM_READY für w460 ist geprüft: exakt PR #1906 Head `c34ecc1ddc38569b513d3a95952b225930c3bb87`, sauberer isolierter Branch/Worktree, Write-Set nur `scripts/pr-go-unit-shard.py` und `scripts/test_pr_go_unit_shard.py`. GO ist nach dieser aktiven Claim-Publikation zulässig. Die bereits genehmigte Ergänzung erzeugt deterministische per-Test executed/pass/skip-Werte aus vorhandenen Go-JSON-Events; keine Änderung an Gate-Selektion/Routing, kein `.github/**`, keine lokalen Tests oder unveränderten Reruns. Geänderte exakte Kandidaten-SHA benötigt vorgeschriebene Hosted Evidence und unabhängiges Review.
