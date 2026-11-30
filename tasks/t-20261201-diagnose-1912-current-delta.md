@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w478-0428-365-1912delta2
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide…"
 kanban_title: 0428-365 · refresh PR 1912 delta
 priority: "high"
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/task
+- [ ] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/active #view/active #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w478-0428-365-1912delta2 · **Priority:** high  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w478-0428-365-1912delta2  
 **Priority:** high  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
