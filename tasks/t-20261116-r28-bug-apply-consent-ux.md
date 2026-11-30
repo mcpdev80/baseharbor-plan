@@ -79,3 +79,7 @@ Run `baha app apply` from repo on first candidate and accept initial prompt; ins
 ## Same-PR coverage assessment — 2026-11-30
 
 Independent read-only assessment against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`: #1894 supports additive coverage in the same PR, so a separate #1885 base-catalog merge is not a blanket prerequisite. However, #1884 lacks a candidate coverage row for its changed `cmd/baha/core_installation.go`, which currently has no trusted exact row or matching fallback. This specific gap must be addressed and all proposed surfaces independently checked for completeness before current-head qualification. This does not accept the PR or change its review owner/status.
+
+## Read-only candidate check — 2026-11-30
+
+A local merge-tree estimate of current #1884 against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` reported no merge conflicts (tree `90f84e99a9a95702ac0f85a27b449bc85e90ad61`). The current planner, invoked locally with simulated repository/base context and the PR candidate coverage, rejected the candidate because `cmd/baha/core_installation.go` has no candidate mapping. This confirms the specific coverage gap above; it does not establish an appropriate replacement gate, review the consent behavior or qualify the PR. No product branch was changed and no Hosted CI was started.
