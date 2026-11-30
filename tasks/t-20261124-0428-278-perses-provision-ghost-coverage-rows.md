@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "laptop-worker-2 (LobeHub BHR-5 completed)"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-278 · gate-plan ghost source rows
 priority: low
@@ -19,20 +19,23 @@ prs: [mcpdev80/baseharbor#1889]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/postmerge-verify-2b9a2c6d.md
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46426940914
+  - https://github.com/mcpdev80/baseharbor/pull/1889
+  - https://github.com/mcpdev80/baseharbor/commit/a8e96547f1f586d83f08d77a382755cd8dbb7552
 ---
 
-- [ ] t-20261124-0428-278-perses-provision-ghost-coverage-rows · gate-plan ghost source rows #task #release/v0-4-28 #status/review #view/review #area/ci #kind/bug
+- [x] t-20261124-0428-278-perses-provision-ghost-coverage-rows · gate-plan ghost source rows #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** laptop-worker-2 (LobeHub BHR-5 completed) · **Priority:** low  
     **PR:** [baseharbor#1889](https://github.com/mcpdev80/baseharbor/pull/1889)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/postmerge-verify-2b9a2c6d.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/postmerge-verify-2b9a2c6d.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46426940914), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1889), [proof 4](https://github.com/mcpdev80/baseharbor/commit/a8e96547f1f586d83f08d77a382755cd8dbb7552)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** laptop-worker-2 (LobeHub BHR-5 completed)  
@@ -65,4 +68,10 @@ Choose the fail-loud behavior. The planner must report a clear error when a cove
 
 ## Handoff to Codeman (2026-11-29)
 
-PR https://github.com/mcpdev80/baseharbor/pull/1889 is open at 5520284b9df3048a65de364a4160a6d64042151e. LobeHub BHR-5 implementation and BHR-10 review completed. Verify review provenance and all required hosted checks against the current head before acceptance. The PR includes a .github/workflows/ci.yml change; verify authorization and scope before merge. Coordinate planner write ownership with 0428-272.
+Historical handoff: #1889 was open at `5520284b9df3048a65de364a4160a6d64042151e`. The final candidate no longer changes `.github/workflows/ci.yml`; planner writes were reviewed against the paused 0428-272 lane.
+
+## Accepted and closed — 2026-11-30
+
+- Exact candidate `8250cf4df90c9529c20c3ad33edb47ebf068917f`; merged to `develop` as `a8e96547f1f586d83f08d77a382755cd8dbb7552`.
+- Focused run [46426940914](https://github.com/mcpdev80/baseharbor/actions/runs/46426940914): `PR Selected Checks` passed. Selected validations `ci-executor-tests`, `ci-policy`, `pr-planner-tests`, and `receipt-execution-tests` passed; Docker, Podman, Go-runtime and unrelated release checks were skipped by the Trusted Plan.
+- Acceptance binding: missing candidate source fails with its path/source ID; a same-candidate source selects `atomic/docker/data-capabilities`; unrelated documentation selects no runtime gate. Covered by `pr-planner-tests` on the exact candidate SHA.
