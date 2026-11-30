@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w451-0428-341-stationlabel
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -20,18 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665", "https://github.com/mcpdev80/baseharbor/actions/runs/46454297829", "https://github.com/mcpdev80/baseharbor/actions/runs/46461611258"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w451-0428-341-stationlabel  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46454297829), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46461611258)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w451-0428-341-stationlabel  
@@ -157,3 +157,5 @@ Sync-Abschluss w450: PR #1913 steht offen auf exakt ec8453424689400b7fbb090bfcc8
 REQUEST-CHANGES nach neu gefundenem ungelöstem GitHub-Thread r4740845510 auf ec8453424689400b7fbb090bfcc8e1a062fdc566: EN und DE nennen das station-Label „workstation-owned“/„Workstation-eigen“ und das JSON-Beispiel behauptet dasselbe, obwohl der Code nur Syntax gegen Tenant-Scope validiert. Korrektur im bestehenden PR, ausschließlich docs/how-to/operator-api.md und docs/de/how-to/operator-api.md: neutral als angefragtes station-Label formulieren, syntaktische Prüfung ausdrücklich begrenzen und Beispiele/Tabelle entsprechend anpassen. Keine Aussage über bestehende Station oder Eigentumsprüfung. Frühere r9-APPROVE bleibt an ec845 gebunden, ist für diesen neu gefundenen Befund keine Schlussabnahme. Nach Änderung neue Hosted Docs-Prüfungen plus PR Selected Checks am exakten Head, eigener Run bis terminal, frisches unabhängiges Review und Thread-Auflösung erst nach verifizierter Korrektur. Karte bleibt review; kein Accept/Merge.
 
 CLAIM_READY 942 bestätigt: Worktree der Lane w451, Branch lane-0428-341-stationlabel-w451, Ausgangs-Head ec84534246, porcelain leer, Identität aus config.worktree = w451. Live-API busy am Poll-Fenster, Worktree unverändert; kein zweiter Start. Active publiziert. Auftrag bleibt ausschließlich docs/how-to/operator-api.md und docs/de/how-to/operator-api.md: neutrales angefragtes station-Label, Syntaxprüfung gegen Tenant-Scope, keine Eigentumsbehauptung; EN/DE und JSON-Beispiel angleichen. Review-Thread bleibt bis unabhängiger Bestätigung ungelöst. Danach Hosted Docs + PR Selected Checks am exakten neuen Head, eigener Run bis terminal und frisches unabhängiges Review.
+
+END 949 geprüft: PR #1913 offen auf exakt 4ed5e05b494bbb7e611945708eb2fd94e090aecb; Änderungsdiff von ec84534246 umfasst nur docs/how-to/operator-api.md und docs/de/how-to/operator-api.md (+10/-8). EN/DE und JSON-Beispiel verwenden jetzt ein neutrales angefragtes station-Label und begrenzen die Aussage auf Syntaxvalidierung; keine Eigentumsprüfung wird behauptet. Run 46461611258: completed/success auf exakt diesem Head; mkdocs-en-strict, mkdocs-de-strict und PR Selected Checks sind erfolgreich, letzterer von app 15368. GitHub-Thread r4740845510 ist weiterhin offen. r10-Review für diesen SHA läuft; Karte review, keine Acceptance oder Merge.
