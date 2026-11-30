@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w448-0428-341-finalr7
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -20,18 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** w448-0428-341-finalr7  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w448-0428-341-finalr7  
@@ -143,3 +143,5 @@ PO-Ergänzung nach Handoff 868 (2026-11-30): w448s CLAIM_READY v2 belegt einen s
 Luna-Entscheidung 2026-11-30 zu CLAIM_READY w448: Live-API busy, aber lane-0428-341-wsbootdoc ist im geteilten Haupt-Checkout ausgecheckt; dieser Checkout und seine unbekannten Änderungen bleiben unangetastet. Kein aktiver Claim auf detached HEAD. Flash soll w448 im isolierten Worktree einen eindeutigen eigenen Lane-Branch ab exakt c5a54b5d0f8aa228ec73d0ce1aad064a82d31d70 anlegen, dort Claim/sauberen Status erneut belegen und nach publiziertem Claim GO geben; Änderungen nur im bestehenden Karten-Write-Set. Danach normal zum bestehenden PR-Ref pushen.
 
 CLAIM v4 laut Übergabe 897 bestätigt: eigener Branch lane-0428-341-finalr7-w448, Ausgangsstand c5a54b5d0f8a, sauberer Arbeitsbaum und Live-Sitzung busy. Status active. Umfang bleibt docs/de/how-to/operator-api.md und evidence/0428-341-wsbootdoc.md. Nur vorwärtsgerichtete Änderung. Eigener Hosted Docs Run muss bis zum Endstatus beobachtet werden; danach unabhängiges Review r6. Keine Acceptance oder kein Merge.
+
+PR #1913 ist offen auf Remote-Head 05ae5c65ce953c99f080316d5de706fcae691ac0. F1 ist laut Flash-Gegenmessung korrigiert. Pflicht-Run 46445148665: pull_request, completed/success auf exakt diesem SHA. dispatch-Run 46445167094 rot wegen bekannter company-dev-Klasse; pages-deploy rot wegen Environment-Schutzregel. Beides ist in der Akte evidence/handoff-2026-11-30/w448-341-finalr7.md mit Log-Zitat dokumentiert. Lane freigegeben; unabhängige r8-Review steht aus.
