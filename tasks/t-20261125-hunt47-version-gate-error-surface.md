@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w453-0428-351-folge
-kanban_status: active
-kanban_lane: active
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: low
@@ -18,22 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1901]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Flash must reconcile the previous w453 session and preserve its worktree before any restart; Run 46508881423 has unresolved trusted coverage and a missing candidate executable declaration, requiring a precise read-only root-cause disposition first."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844", "https://github.com/mcpdev80/baseharbor/actions/runs/46493412225"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844", "https://github.com/mcpdev80/baseharbor/actions/runs/46493412225", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w453-0428-351-folge · **Priority:** low  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46493412225), [proof 11](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
+    **Waiting:** Flash must reconcile the previous w453 session and preserve its worktree before any restart; Run 46508881423 has unresolved trusted coverage and a missing candidate executable declaration, requiring a precise read-only root-cause dispositi…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46493412225), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md), [proof 12](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
@@ -172,3 +173,10 @@ PO zu CLAIM_READY 980 / Handoff 981: Live API busy; isolierter Worktree auf Bran
 PO zu Handoff 986: Flashs Klarstellung bestätigt — ffcc2885b war der Plan-Commit, nicht der Produkt-Head. Live Worktree zeigt den autorisierten Merge von origin/develop 0ffd4312204f1ad9044a91b6aa786f37b8434859: Merge-Commit 0d64be0743a3d54fcd9fcae9bb86feeafa9352b6 mit PR-Head 943ffa383def26e7337a364f557eeafc51097ddf als erstem Parent. PR-Ref bleibt bis Implementierung/Push auf 943ffa383d; Worktree-porcelain enthält nur gemeldetes untracked .gocache/. Karte bleibt active bei w453, Scope unverändert.
 
 PO zu Handoff 995, Run 46493412225 auf exaktem PR-Head 7b8d8981152b16de67e515db63bd65c022e95db4: kein Accept. PR Selected Checks und Candidate-added checks sind failure; Candidate-added nennt exakt selected candidate gate atomic/podman/lifecycle ohne executable declaration. PR Validation pr-planner-tests scheitert, weil test_new_cmd_entrypoint_and_sensitive_runtime_api_stay_fail_closed weiter ValueError für internal/runtimeresourceapi/handler.go erwartet, obwohl dieser exakte Pfad in der #343-Disposition in derselben Karte klassifiziert wurde. w453 bleibt active. Korrektur im selben PR: aktualisiere nur diese stale expectation in scripts/test_pr_gate_plan.py und erhalte einen unabhängigen unresolved sentinel; ergänze nur eine präzise executable declaration für das bereits ausgewählte atomic/podman/lifecycle, sofern die bestehende Candidate-Job-Mechanik das ohne .github/** und ohne neues Runtime-Gate ausführen kann. Keine Aufweichung/Entfernung des lifecycle routing; falls keine vorhandene Ausführungsmöglichkeit existiert, konkrete file:line + minimalen Vorschlag an Luna zurückmelden und Required-Check rot lassen. Danach Hosted Pflichtchecks am neuen exakten Head selbst bis terminal. Unabhängiges Review bleibt Pflicht.
+
+
+## PO disposition — reconcile w453 and exact gate failure (2026-11-30)
+
+Run 46508881423 was checked directly. Its trusted-plan artifact reports `coverage_status=unresolved` against `develop` `59205b274d004dc7c71bd6e114660e9c73440267`; the Native gate plan fails `trusted planner artifact is stale or unresolved`, while Candidate-added checks specifically reports a missing executable declaration for `atomic/podman/lifecycle`. The logs do not enumerate 13 uncatalogued version-gate sources. Exact evidence: [Run 46508881423 receipt](../evidence/2026-11-30/0428-351-run-46508881423.md). No additional catalog rows, broad fallback, `.github/**` change, or rebase-as-assumed-fix is authorized from the current evidence.
+
+The published claim names w453, but the live Codeman API and pool snapshot no longer list that session. Status is `wait` with no owner until Flash verifies the prior session, mission, branch/worktree, HEAD and porcelain and preserves all work. Then Luna will disposition a bounded read-only diagnosis of the exact unresolved paths and missing `atomic/podman/lifecycle` declaration before any implementation or rerun. No acceptance or merge.
