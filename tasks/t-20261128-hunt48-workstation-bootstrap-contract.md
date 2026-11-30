@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w436-0428-341-docfix
-kanban_status: review
-kanban_lane: review
+owner: w438-0428-341-docfix2
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w436-0428-341-docfix  
+    **Owner:** w438-0428-341-docfix2  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w436-0428-341-docfix  
+**Owner:** w438-0428-341-docfix2  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -95,3 +95,5 @@ PO after independent Codex review of exact head e654dcb18c65208b8531f947910ccacc
 Korrektur abgeschlossen: PR #1913 exact head 6feae166c2bef223dd25f840e511bb79140587c3 remote-verifiziert, Vorwaertskette ohne History-Rewrite. Run 46390216307 SUCCESS auf exakt diesem Head. Diff umfasst die drei genehmigten Write-Set-Pfade. Uebergabe in unabhaengige Codex-Nachreview; keine Annahme oder Merge. Kraftpush-Verstoss und korrigierte Chronologie bleiben in der Evidence.
 
 PO disposition after independent review r2 — 2026-11-30: REQUEST-CHANGES at exact head `6feae166c2bef223dd25f840e511bb79140587c3` (full verdict: `coordinator/evidence/handoff-2026-11-30/0428-341-codex-verdict-r2.md`). Correct the six specified German editorial/accuracy points and bind the evidence note to this exact head and Hosted run `46390216307`. Continue only with a forward commit on PR #1913; preserve the unpushed evidence commit and force-push chronology record. Keep the card in review until a correction lane has published its claim and begun work; then transition review→active. No acceptance or merge.
+
+PO Handoff 736: live API now verifies w438 working on the assigned read-only poll and plan checklist; isolated worktree remains clean at PR #1913 head 6feae166c2bef223dd25f840e511bb79140587c3 and --show-origin identity is w438. Active claim published before edit GO. Scope remains six review corrections plus exact-head evidence only.
