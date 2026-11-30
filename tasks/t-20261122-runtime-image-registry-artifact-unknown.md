@@ -206,3 +206,7 @@ At the time of the W16 correction, this card was reopened in `wait` because PR #
 ## Superseded evidence PR disposition — 2026-11-30
 
 Plan PR [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) was closed as superseded after comparing its shorter #1812 evidence with the fuller record already on main and preserving its other distinct w219 content. Head `51bcb2fe8b69cbc64b498eec55b09b5055b09eef` and branch history remain available. Product #1812 remains open; this is not product acceptance.
+
+## Historical harvest PR disposition — 2026-11-30
+
+Plan PR [#130](https://github.com/mcpdev80/baseharbor-plan/pull/130) contained an older #1812 head; it was closed after review and preservation of relevant history. Product #1812 remains open at the independently verified failed historical run already linked here; this is not an acceptance or CI qualification.
