@@ -10,7 +10,7 @@ parent: ""
 owner: w396-0428-306-goldenhelp
 kanban_status: wait
 kanban_lane: wait
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service .env files or passed…
 kanban_title: 0428-316 · hunt43-env-leak-disk
 priority: ""
 depends_on: []
