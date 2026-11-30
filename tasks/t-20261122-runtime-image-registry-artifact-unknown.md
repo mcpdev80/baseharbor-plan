@@ -210,3 +210,7 @@ Plan PR [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) was closed 
 ## Historical harvest PR disposition — 2026-11-30
 
 Plan PR [#130](https://github.com/mcpdev80/baseharbor-plan/pull/130) contained an older #1812 head; it was closed after review and preservation of relevant history. Product #1812 remains open at the independently verified failed historical run already linked here; this is not an acceptance or CI qualification.
+
+## Historical #1812 run report retained — 2026-11-30
+
+Plan #122 head `c0e25e9788d6383f108066469029fc0f99cbc6df` contains the original [w322 exact-head report](../evidence/2026-11-26/w322-0428-249-pr1812gate/akte.md), preserved verbatim here. Its failed run 45814943294 concerns historical product head `7e42c1e686574b1317f8262696c0abd10d8f7e47`, not current qualification; the old sequential PR-chain language is historical and does not prohibit independent parallel work. Pagination of the full PR file list found 552 changed paths including 530 added paths absent from main. Only the report above is dispositioned here; Plan #122 remains open while the remaining historical stack is reviewed. The product PR/card remain unaccepted and their owner/status unchanged.
