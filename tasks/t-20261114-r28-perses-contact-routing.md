@@ -7,9 +7,9 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
-kanban_status: wait
-kanban_lane: wait
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Implement opt-in alert notification routing. No route configured means no external notification leaves the system. First…
 kanban_title: 0428-074 · Define alert notification
 priority: normal
@@ -18,23 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Owner-Entscheidung 2026-11-20 (queue-124 geschlossen): Routing ausschließlich opt-in; ohne konfigurierte Route verlässt keine Benachrichtigung das System. Implementierung wartet auf 0428-073; Alertmanager-Kompatibilitätsprüfung darf parallel erfolgen."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/wait #view/wait #area/observability #kind/task
+- [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/planned #view/ready #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** coord · **Priority:** normal  
-    **Waiting:** Owner-Entscheidung 2026-11-20 (queue-124 geschlossen): Routing ausschließlich opt-in; ohne konfigurierte Route verlässt keine Benachrichtigung das System. Implementierung wartet auf 0428-073; Alertmanager-Kompatibilitätsprüfung darf parall…  
+    **Owner:** unassigned · **Priority:** normal  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -78,3 +78,7 @@ Resolved and closed: queue-124 selected explicitly configured opt-in destination
 Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
 
 Supersedes [t-20261113-r28-grafana-contact-routing](t-20261113-r28-grafana-contact-routing.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
+
+## Coordinator disposition — 2026-11-30
+
+Both encoded prerequisites, 0428-073 (`t-20261114-r28-perses-alerts`) and 0428-089 (`t-20261114-r28-perses-secure-access`), are accepted. Owner decision queue-124 is resolved and already defines opt-in routing with no external notifications when no route is configured. The former wait is cleared; this card is planned/ready for its existing bounded compatibility check and implementation. Preserve the opt-in and secret-handling requirements above.

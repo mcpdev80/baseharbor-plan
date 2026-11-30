@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w466-0428-322-docfix
-kanban_status: active
-kanban_lane: active
+owner: Luna (handoff; independent review r2 pending)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
-    **Owner:** w466-0428-322-docfix  
+    **Owner:** Luna (handoff; independent review r2 pending)  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/verdict.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w466-0428-322-docfix  
+**Owner:** Luna (handoff; independent review r2 pending)  
 **Priority:** not set  
 **PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
@@ -136,3 +136,8 @@ The worker also reports a local unittest invocation despite the task's Hosted-on
 Independent Codex review of PR #1906 at `a622c6673b360a4d0bb90c201429e229d8d91775` returned REQUEST-CHANGES. The sole finding is a contradiction in the English and German application documentation: after stating that child exit statuses 1/2 overlap BaseHarbor failure codes, each page says the child status “never collides.” Evidence: [Codex review r1](../evidence/2026-11-30/0428-322-codex-review-r1.md), lines 119-120 EN and 105-107 DE at the reviewed head.
 
 Authorize one same-PR wording correction in `docs/cli/applications.md` and `docs/de/cli/applications.md`: state that numeric statuses can overlap, while BaseHarbor invocation failures are distinguished by command context and diagnostics. Do not change numeric exit behavior or unrelated wording. Then integrate current `origin/develop` with a normal merge; if a real conflict occurs, abort and stop for Luna. Push normally. The new exact head needs the applicable Hosted checks, with the run observed through terminal status, followed by independent Codex review r2 (reuse `codex-1906-r1` where possible). No local tests, acceptance or merge. PR #1906 is currently BEHIND develop.
+
+
+## Luna disposition — refreshed worker handoff, 2026-11-30
+
+Worker w466 reports PR #1906 at `7765125bd` with the requested Docs-only correction and successful exact-head Hosted checks; its lane has been released. The available independent review r1 is REQUEST-CHANGES on the earlier head `a622c667`, while independent review r2 remains in progress. Keep this task in review under Luna handoff. No acceptance or merge until the exact current candidate receives independent review and all required evidence is complete.

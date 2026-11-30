@@ -7,9 +7,9 @@ areas: [ci,runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w471-0428-317-dockpath
-kanban_status: active
-kanban_lane: active
+owner: Luna (handoff)
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the…"
 kanban_title: 0428-317 · hunt43-docker-path-config
 priority: "normal"
@@ -18,21 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: Diagnosis complete at develop 59205b274d004dc7c71bd6e114660e9c73440267: original H-V43 akte is missing, and no concrete defect is reproducible. Only a latent volume-classification gap remains; await Maintainer disposition before creating implementation scope.
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md"]
 ---
 
-- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #kind/task
+- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** w471-0428-317-dockpath · **Priority:** normal  
+    **Owner:** Luna (handoff) · **Priority:** normal  
+    **Waiting:** Diagnosis complete at develop 59205b274d004dc7c71bd6e114660e9c73440267: original H-V43 akte is missing, and no concrete defect is reproducible. Only a latent volume-classification gap remains; await Maintainer disposition before creating i…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w471-0428-317-dockpath  
+**Owner:** Luna (handoff)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -67,3 +69,8 @@ Verify the exact Docker path/config issue named by H-V43 from its original evide
 
 ## Handoff
 Read-only provenance and current-source check of the H-V43 Docker path/config finding; stop if its distinct source cannot be established.
+
+
+## Luna disposition — diagnostic handoff, 2026-11-30
+
+The original H-V43 evidence referenced by the card is absent from the workspace. The measured develop source shows only a latent raw-volume classification limitation; the worker could not reproduce a concrete defect. Keep this read-only card in wait for Maintainer disposition. Do not treat the diagnosis as product acceptance or silently expand its scope into implementation. See [diagnostic evidence](../evidence/2026-11-30/0428-317-dockpath.md).

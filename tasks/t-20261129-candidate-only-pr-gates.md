@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w412-0428-357-candidategates
-kanban_status: wait
-kanban_lane: wait
+owner: "Luna (handoff; final-head review pending)"
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Candidate-only gates introduced by a PR run as real blocking checks on that same PR, in addition to every obligation from the…"
 kanban_title: 0428-357 · require candidate-only PR
 priority: "high"
@@ -18,23 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894]
 sources: []
 blocker: ""
-wait_reason: "Wartet auf Owner-Integration von Kandidat d6dc3d882 in Draft PR #1894 und anschließende Hosted-CI-Läufe auf gemeinsamem Head. Lane w412 ist idle; Worktree und Branch bleiben für Korrekturen erhalten. Keine Abnahme bis die geforderten Hosted-Gates grün sind."
+wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46307028736"]
 ---
 
-- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
+- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w412-0428-357-candidategates · **Priority:** high  
+    **Owner:** Luna (handoff; final-head review pending) · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
-    **Waiting:** Wartet auf Owner-Integration von Kandidat d6dc3d882 in Draft PR \#1894 und anschließende Hosted-CI-Läufe auf gemeinsamem Head. Lane w412 ist idle; Worktree und Branch bleiben für Korrekturen erhalten. Keine Abnahme bis die geforderten Hoste…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w412-0428-357-candidategates  
+**Owner:** Luna (handoff; final-head review pending)  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
 **Source:** 
@@ -82,3 +82,7 @@ Candidate-only gates introduced by a PR run as real blocking checks on that same
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
+
+## PO disposition — 2026-11-30
+
+Owner integration and exact-head Hosted checks are complete: PR #1894 merged from head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` as `5d7386ffed4531afe264a4195271cd19f9c5cb73`; `PR Selected Checks`, candidate-only checks, focused Python, planner tests, and candidate workflow results were successful on that head. The older written independent review is blocked/request-changes on head `1662f4a3e70d236dba1994f054bae90d2c571844`; I found no inspectable final-head review record, and the live PR API reports no reviews. Do not accept from merge/green CI alone. Await Maintainer disposition after an independent exact-final-candidate review record is available.

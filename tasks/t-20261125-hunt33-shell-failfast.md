@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w469-0428-301-shellff
-kanban_status: active
-kanban_lane: active
+owner: Luna (handoff)
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Trace the current zsh/fish validation-matrix path and determine the exact result when a required shell binary is unavailable.
 kanban_title: 0428-301 · hunt33-shell-failfast
 priority: "normal"
@@ -18,21 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "The bounded read-only diagnosis is complete: current develop already fails fast on a missing zsh or fish binary, introduced by 0428-179. Evidence is published. No separate product fix is indicated; await Maintainer disposition for this PR-less diagnostic/duplicate resolution."
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md", "https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784"]
 ---
 
-- [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w469-0428-301-shellff · **Priority:** normal  
+    **Owner:** Luna (handoff) · **Priority:** normal  
+    **Waiting:** The bounded read-only diagnosis is complete: current develop already fails fast on a missing zsh or fish binary, introduced by 0428-179. Evidence is published. No separate product fix is indicated; await Maintainer disposition for this PR-…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w469-0428-301-shellff  
+**Owner:** Luna (handoff)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -70,3 +72,7 @@ Read-only zsh/fish validation-cell diagnosis. No local/Hosted tests, workflow ed
 ## Task
 
 Hunt H-V33 fund: zsh/fish validation-matrix cells do not hard-fail when the shell binary is absent (silent skip risk). Test-only fixture guard in scope.
+
+## PO disposition — 2026-11-30
+
+The requested source-path comparison is complete. `context_terminal_test.go:460-467` uses the same `exec.LookPath`/`t.Fatalf` fail-fast branch for zsh and fish; `ci.yml:365-373` installs both in the owning `cli-3` CI cell. The behavior was introduced by commit `2e445a14fa56f801a6a80ad9f80bc548035a3b12` (0428-179). Hosted run 46514227784, job 142204218455, passed the `cli-3` cell with both binaries installed. This proves the live cell executes successfully; the absent-binary failure itself is established by the code path, not by that run. No implementation or extra CI run is warranted by this diagnostic. It overlaps the existing 0428-179 fix; Maintainer disposition is needed before closing this PR-less card.
