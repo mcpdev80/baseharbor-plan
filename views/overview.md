@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
-| review | 8 |
+| active | 7 |
+| review | 9 |
 | wait | 54 |
 | blocked | 5 |
 | ready | 10 |
@@ -30,7 +30,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | #1812 post-retry gate failure | active | high | codex-demo-desktop | — | [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183) |
 | [t-20261125-hunt45-cli-unknown-command-hardening](../tasks/t-20261125-hunt45-cli-unknown-command-hardening.md) | CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents | active | not set | w430-0428-325-cliunknown | — | — |
 | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | active | low | w441-0428-351-testfix | — | [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901) |
-| [t-20261128-hunt48-workstation-bootstrap-contract](../tasks/t-20261128-hunt48-workstation-bootstrap-contract.md) | 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract | active | not set | w442-0428-341-deproof | — | [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910) |
 
 ## Ready for review
@@ -45,6 +44,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt47-core-plan-version-message](../tasks/t-20261125-hunt47-core-plan-version-message.md) | 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification | review | low | w407-0428-348-versionmsg | — | [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
 | [t-20261126-hunt46-collectable-orphans-reserved-namespace](../tasks/t-20261126-hunt46-collectable-orphans-reserved-namespace.md) | 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) | review | not set | w409-0428-327-reservedskip | — | [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890) |
 | [t-20261126-hunt46-never-delivered-proof-leak](../tasks/t-20261126-hunt46-never-delivered-proof-leak.md) | 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) | review | not set | w406-0428-326-1868heal | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189) |
+| [t-20261128-hunt48-workstation-bootstrap-contract](../tasks/t-20261128-hunt48-workstation-bootstrap-contract.md) | 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract | review | not set | w442-0428-341-deproof | — | [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913) |
 
 ## Waiting for resources
 
