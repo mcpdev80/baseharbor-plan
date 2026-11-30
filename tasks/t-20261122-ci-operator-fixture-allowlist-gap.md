@@ -7,9 +7,9 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Owner (Codex disposition)
-kanban_status: wait
-kanban_lane: wait
+owner: codex-ci-backlog
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-250 · ci operator fixture allow-list
 priority: high
@@ -18,24 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor-demo#170, mcpdev80/baseharbor#1815, mcpdev80/baseharbor-demo#181]
 sources: []
 blocker: ""
-wait_reason: "#170 open, payload not superseded (blob diff), failed run 45663390190; disposition pending owner/Codex assignment"
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Add the missing command forms to the test-only CI-operator fixture allow-list so static/core gates stamp the synthetic operator instead of failing closed #task #release/v0-4-28 #status/wait #view/wait #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Add the missing command forms to the test-only CI-operator fixture allow-list so static/core gates stamp the synthetic operator instead of failing closed #task #release/v0-4-28 #status/active #view/active #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** Owner (Codex disposition) · **Priority:** high  
+    **Owner:** codex-ci-backlog · **Priority:** high  
     **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170), [baseharbor#1815](https://github.com/mcpdev80/baseharbor/pull/1815), [baseharbor-demo#181](https://github.com/mcpdev80/baseharbor-demo/pull/181)  
-    **Waiting:** \#170 open, payload not superseded (blob diff), failed run 45663390190; disposition pending owner/Codex assignment  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Owner (Codex disposition)  
+**Owner:** codex-ci-backlog  
 **Priority:** high  
 **PRs:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170), [baseharbor#1815](https://github.com/mcpdev80/baseharbor/pull/1815), [baseharbor-demo#181](https://github.com/mcpdev80/baseharbor-demo/pull/181)  
 **Source:** 
@@ -92,3 +91,7 @@ Owner merged #1815 (squash 3ebfb90d) after exact-head run 45309374778+4530939276
 Core PR #1815 remains accepted; this card now waits because related Demo PR #170 remains OPEN with a distinct payload not superseded by #1815. Demo PR #181 is also OPEN, targets `main`, and is `CONFLICTING`; that base-branch conflict remains recorded for routing.
 
 Disposition update: Core #1815 acceptance is complete, but Demo #170 remains open with an independent tests/config-matrix/run.sh payload. The exact PR blob a14357f35b77917163a00f845852b821150e8e29 differs from develop blob 620b09b57703f8c9ed7d60018cad7d26869ee45b; exact-head run 45663390190 failed on #170 head b086cf58bb2f7aafee30edf52ac4b8199daf7d0d. Follow-up is tracked by #170; resolution awaits Owner/Codex disposition.
+
+## Independent disposition and focused correction — 2026-11-30
+
+Independent review of Demo #170 at `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d` returned REVISE: the script sets the allowlisted root but does not execute the bootstrap from that directory. Previous manual smoke from that directory does not prove the script path; no successful exact-head PR checks were found. Codex is preparing a focused correction in isolation; no acceptance or merge claimed. The config-matrix workflow can run a full 60-minute acceptance, so assess the Owner’s no-large-CI constraint before any push that triggers it.
