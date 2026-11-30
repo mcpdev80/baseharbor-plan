@@ -101,3 +101,5 @@ The current w424 tree was prepared from the contaminated branch, so it is not a 
 No acceptance or merge for PR #1907. Exact-head Hosted qualification and independent review are required for a clean replacement candidate.
 
 PO h629 decision published in evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md.
+
+PO h629 decision published in evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md.
