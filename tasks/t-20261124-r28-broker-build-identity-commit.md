@@ -15,7 +15,7 @@ kanban_title: 0428-271 · broker identity version-only
 priority: normal
 depends_on: [t-20261124-gate-catalog-baseline-1820]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1820]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
@@ -27,7 +27,6 @@ evidence:
 - [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** codex-broker-desktop · **Priority:** normal  
-    **PR:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
     **Needs:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
@@ -38,7 +37,7 @@ evidence:
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
 **Owner:** codex-broker-desktop  
 **Priority:** normal  
-**PRs:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -88,3 +87,5 @@ GitHub shows open [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) head
 ## Owner-authorized desktop recovery — 2026-11-30
 
 Independent review located the historical broker implementation and tests at product commit `28803d11027197e7734fb3ec94bef9b34e224b0d`; current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` still discards both commit values. Current #1820 carries unrelated Perses content and must be preserved for 0428-181. The user-authorized visible Codex desktop review chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` takes 0428-271 as `codex-broker-desktop` for an isolated, forward-only recovery and its own appropriately scoped PR. Live Codeman session inventory showed no 0428-271 worker at claim time. No duplicate implementation should be dispatched while that chat is active. Review against current source, preserve the exact agreed empty-commit semantics, and independently qualify the correct code/tests and focused CI before merge; no large CI. This claim does not accept the task or authorize changes to the #1820 branch.
+
+The current #1820 is retained only as a historical reference above; its present diff is a Perses consumer and therefore is no longer listed as this broker card’s PR. The recovered broker change needs its own accurately scoped PR before review and acceptance.
