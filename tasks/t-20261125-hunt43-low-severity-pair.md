@@ -85,3 +85,7 @@ PR #1862 is open at 5c20c2e322c5 and behind develop; Trusted Plan/Selected Check
 ## Historical finding evidence — 2026-11-30
 
 The original w335 report from Plan #138 is preserved at [the historical evidence](../evidence/2026-11-26/w335-0428-318-lowpair/hunt43-low-severity-pair.md). Its newline-guard claim needs verification against the cited source before reuse. This does not accept product #1862 or alter the existing wait state.
+
+## Superseded Plan PR disposition — 2026-11-30
+
+Plan PR [#138](https://github.com/mcpdev80/baseharbor-plan/pull/138) was closed after its w335 report and distinct legacy task proposals were preserved on main. Its head `d2cbe0a32044ec82942db6216cd320fbd278fb6b` and branch history remain available. Product #1862 remains open and unaccepted.

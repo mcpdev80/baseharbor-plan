@@ -85,3 +85,7 @@ PR #1864 is open at b9675cc0b6dc and behind develop. The prior handoff flags for
 ## Historical Plan acceptance disposition — 2026-11-30
 
 Plan PR #144 proposed the explicit RabbitMQ criterion above; it is recorded here without changing this card’s existing owner or wait state. Product PR #1864 remains open and requires its own current candidate and qualification.
+
+## Superseded Plan PR disposition — 2026-11-30
+
+Plan PR [#144](https://github.com/mcpdev80/baseharbor-plan/pull/144) was closed after its intended RabbitMQ criterion was added to this current card and the unrelated old stack was separately dispositioned. Its head `1f577784798154c2edc8aee59bcdfe7fc577fea9` and branch history remain available. Product #1864 remains open and unaccepted.
