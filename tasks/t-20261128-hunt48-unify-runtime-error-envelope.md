@@ -60,7 +60,7 @@ Replace the runtime-resource API's private RFC-7807-style error object with Base
 - Product code: `internal/runtimeresourceapi/handler.go` and its focused package tests. Add a narrowly scoped `apierror` code only if the existing taxonomy cannot represent a response correctly; do not alter unrelated API handlers.
 - Contract: `spec/runtime-api/v1/openapi.yaml`, `docs/reference/runtime-resource-api.md`, and `docs/de/reference/runtime-resource-api.md`.
 - Update every runtime-resource handler error currently emitted through `writeProblem`; remove that helper if no longer used.
-- Out of scope: application-runtime and application-secret API handlers, pagination, auth/authorization changes, `.github/**`, CI workflow or shared coverage-catalog changes.
+- Out of scope: application-runtime and application-secret API handlers, pagination, auth/authorization changes, `.github/**`, and unrelated CI workflow or catalog changes. Exact coverage rows required for this PR may be included in the same PR, coordinated with the shared-catalog owner and reviewed against the touched paths.
 
 ## Acceptance
 
