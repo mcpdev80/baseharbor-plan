@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w430-0428-325-cliunknown
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1912]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,18 +23,19 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Owner:** w430-0428-325-cliunknown  
+    **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w430-0428-325-cliunknown  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -86,3 +87,5 @@ For reported candidate `3c3e98d9`, allow one `--no-thin` push after fetching cur
 ## PO disposition — recover from misbound Plan worktree — 2026-11-30
 
 Flash confirmed the failed push came from a Product branch stored as a linked worktree of the planning repository with partial-clone metadata; this is a local worktree setup defect, not a proven GitHub server defect. The one `--no-thin` attempt is spent. w430 may recover the same-card changes into a clean worktree owned by the Product repo from current `origin/develop`, after verifying branch availability, worktree root, effective identity and exact diff. Preserve the broken worktree and transfer changes read-only; reapply only the existing card's five product/test files and hunks, then make one normal push. Do not copy catalog, workflow or unrelated changes. If the Product-repo push fails, stop and report non-secret diagnostics; no repeat or force push. Hosted CI on the published exact SHA remains mandatory; local tests are a recorded deviation, not evidence. Full disposition: [656/657 receipt](../evidence/r29-welle6-2026-11-30/0428-325-324-355-disposition.md).
+
+PO-Entscheidung nach Übergabe 824 (2026-11-30): Der Catalog-Eintrag scripts/pr-gate-coverage.json für source.cmd.baha.ux.go liegt außerhalb des Karten-Scopes und widerspricht der früheren PO-Vorgabe, keine Catalog-Änderungen aus dieser Karte zu übernehmen. REQUEST-CHANGES: w430 entfernt ausschließlich diese eigene Zeile aus PR #1912 per normalem Folgecommit; Produkt- und Testumfang der Karte bleibt erhalten. Danach Hosted CI auf exaktem neuem head, eigenen run bis Endstatus beobachten und unabhängiges Review. Keine Annahme oder Merge.
