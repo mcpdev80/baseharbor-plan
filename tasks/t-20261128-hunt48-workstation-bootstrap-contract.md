@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w448-0428-341-finalr7
-kanban_status: review
-kanban_lane: review
+owner: w450-0428-341-sync
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951", "https://github.com/mcpdev80/baseharbor/actions/runs/46423107106", "https://github.com/mcpdev80/baseharbor/actions/runs/46423392848", "https://github.com/mcpdev80/baseharbor/actions/runs/46445148665"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w448-0428-341-finalr7  
+    **Owner:** w450-0428-341-sync  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46423107106), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46423392848), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445148665)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w448-0428-341-finalr7  
+**Owner:** w450-0428-341-sync  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -147,3 +147,5 @@ CLAIM v4 laut Übergabe 897 bestätigt: eigener Branch lane-0428-341-finalr7-w44
 PR #1913 ist offen auf Remote-Head 05ae5c65ce953c99f080316d5de706fcae691ac0. F1 ist laut Flash-Gegenmessung korrigiert. Pflicht-Run 46445148665: pull_request, completed/success auf exakt diesem SHA. dispatch-Run 46445167094 rot wegen bekannter company-dev-Klasse; pages-deploy rot wegen Environment-Schutzregel. Beides ist in der Akte evidence/handoff-2026-11-30/w448-341-finalr7.md mit Log-Zitat dokumentiert. Lane freigegeben; unabhängige r8-Review steht aus.
 
 Unabhängiges r8 APPROVE von Codex-Session 346211e8 liegt für exakt 05ae5c65ce953c99f080316d5de706fcae691ac0 vor; Base im Review 939dc6a9c3. GitHub meldet PR #1913 BEHIND: aktueller develop a8e96547f1f586d83f08d77a382755cd8dbb7552, PR-Base 939dc6a9c3e49a0530309facbd9360aff9e22ea1. Karte bleibt review bis normaler Vorwärtsabgleich und erforderliche Hosted Docs-Prüfungen am neuen exakten Head abgeschlossen sind. Kein Merge/Accept in dieser Disposition. r8-Verdict: evidence/handoff-2026-11-30/0428-341-codex-verdict-r8.md.
+
+CLAIM 915 laut Flash bestätigt: Worktree workers/worktrees/w450-0428-341-sync, Branch lane-0428-341-sync-w450, HEAD 05ae5c65ce, porcelain leer, effektive Git-Identität aus worktree config = w450; Live-API busy. Sync-Mission ist auf PR #1913 begrenzt: normaler Merge origin/develop, danach erforderliche Hosted Docs checks am neuen exakten Head; bei Skript-/CI-Konflikt STOP+QUESTION. Zusatzbefund: baseharbor/.git/config enthält w448-Identität, während worktree config für die Lane wirksam ist. Keine Änderung an der gemeinsamen Git-Konfiguration; Haupt-Checkout nicht verwenden.
