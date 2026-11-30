@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: codex-ci-backlog
-kanban_status: wait
-kanban_lane: wait
+kanban_status: active
+kanban_lane: active
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -18,23 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910]
 sources: []
 blocker: ""
-wait_reason: "Draft PR #1910 has passed the small draft check. Ready CI would run broad planner and executor suites; reconcile the selected validation scope with the no-large-CI instruction before promotion. Candidate and focused test evidence are preserved."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
-    **Waiting:** Draft PR \#1910 has passed the small draft check. Ready CI would run broad planner and executor suites; reconcile the selected validation scope with the no-large-CI instruction before promotion. Candidate and focused test evidence are prese…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
@@ -133,3 +132,7 @@ The independent Codex session is switching to another non-overlapping PR while d
 ## Reason for qualification scope — 2026-11-30
 
 On trusted develop `5d7386ffed4531afe264a4195271cd19f9c5cb73`, `scripts/pr-gate-plan.py` routes paths matching `scripts/test_pr_*` through the generic CI-executor branch and calls `require(CI_CHECKS)`. That fixed group includes `pr-planner-tests`, `ci-policy`, `ci-executor-tests` and `receipt-execution-tests` even for the one-file #1910 test change; `pr-planner-tests` includes the complete planner suite as well as the changed fallback test. The statically computed plan is resolved, `broad_required=false`, with no runtime gates. This is evidence of an overly broad validation selection, not permission to omit currently required checks. The shared planner is in the active #1901 lane: preserve its ownership and coordinate any focused routing correction before changing or qualifying it.
+
+## Focused hosted qualification resumed — 2026-11-30
+
+Observed exact CI executor failure in [PR #1913 job 141722615366](https://github.com/mcpdev80/baseharbor/actions/runs/46381822937/job/141722615366): the same deleted-ordinary-test assertion fails in 305 CI executor tests, run in 42.7 seconds. The comparable CI-only validation jobs on #1901 completed in about two minutes on Hosted CI. The verified #1910 selection has four CI validation checks and zero native/runtime gates; it is bounded to CI validation and is not a full gate matrix. The planner’s broad grouping remains an identified optimization issue; no existing required checks are removed or bypassed. Integrate current develop into #1910, request independent review, then qualify once on the updated head and merge if required checks and review pass.
