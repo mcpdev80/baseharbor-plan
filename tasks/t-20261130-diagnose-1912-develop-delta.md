@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w458-0428-363-1912delta
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Assess the exact current develop delta for open PR #1912 at head c1433ca2d8639480bbbd8792d0e112df6c2016f2 and report whether the…"
 kanban_title: 0428-363 · inspect PR 1912 develop delta
 priority: normal
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261130-diagnose-1912-develop-delta · 0428-363: inspect develop delta for PR 1912 #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261130-diagnose-1912-develop-delta · 0428-363: inspect develop delta for PR 1912 #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Owner:** w458-0428-363-1912delta · **Priority:** normal  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w458-0428-363-1912delta  
 **Priority:** normal  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
