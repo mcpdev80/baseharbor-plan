@@ -85,3 +85,8 @@ Supersedes [t-20261113-r28-grafana-contact-routing](t-20261113-r28-grafana-conta
 ## Coordinator disposition — 2026-11-30
 
 Both original prerequisites, 0428-073 (`t-20261114-r28-perses-alerts`) and 0428-089 (`t-20261114-r28-perses-secure-access`), are accepted. Owner decision queue-124 defines opt-in destinations and no external notification without a configured route. The implementation card is Ready. Flash has prepared w473 for the card’s existing compatibility-inspection phase; Luna will fix the exact implementation write set from its CLAIM_READY before any product edits. Preserve the opt-in and secret-handling requirements above.
+
+
+## Luna status update — Phase 1 started, 2026-11-30
+
+Flash verified w473 CLAIM_READY against Plan main `b396d12e9d68b03e109501ad7c9c94b0c1a87ca3`: branch `lane-0428-074-alertoptin-w473`, HEAD `59205b274d` matches `origin/develop`, worktree clean and lane Git identity verified. The published claim is assigned to w473. Flash confirms Phase 1 read-only has started; implementation files remain unauthorized until Luna reviews the proposed file list.
