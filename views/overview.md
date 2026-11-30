@@ -28,7 +28,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt45-cli-unknown-command-hardening](../tasks/t-20261125-hunt45-cli-unknown-command-hardening.md) | CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents | active | not set | w430-0428-325-cliunknown | — | — |
 | [t-20261125-hunt45-secret-hygiene-error-path](../tasks/t-20261125-hunt45-secret-hygiene-error-path.md) | CLI: scrub external runtime stderr and zero dev credential buffers | active | not set | w424-0428-324-scrubfresh | — | [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907) |
 | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | active | low | w417-0428-351-vgateerr | — | [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901) |
-| [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-backlog | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
+| [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-backlog | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910) |
 
 ## Ready for review
 

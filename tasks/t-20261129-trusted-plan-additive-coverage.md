@@ -15,7 +15,7 @@ kanban_title: 0428-355 · validate additive source
 priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1894]
+prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 - [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** high  
-    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
@@ -38,7 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 **Depends on:** none  
 **Owner:** codex-ci-backlog  
 **Priority:** high  
-**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -107,3 +107,7 @@ Owner later selected the trusted focused Area+Native union. Independent review f
 ## CI executor regression follow-up — 2026-11-30
 
 PR #1894 merged at develop `5d7386ff`. PR #1901 run [46311565846](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846) failed `ci-executor-tests` at `ConservativeFallbackTests.test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` (expected `ValueError`, none raised). Codex is investigating this focused test independently; w417 retains ownership of PR #1901 and its planner/catalog work. Prior 0428-356 integration and acceptance evidence remain subject to review; this claim does not accept the card.
+
+## Executor regression candidate — 2026-11-30
+
+Focused follow-up [PR #1910](https://github.com/mcpdev80/baseharbor/pull/1910) is draft at `6f27511291ecf16a50b5540f4b45ebfe84032826`. It updates only the ordinary Go-test deletion expectation and retains the separate fail-loud negative coverage for unknown product/native sources. The original targeted test was reproduced failing on develop. The ready-PR plan has no selected runtime gates but selects planner and executor validation suites; assess their cost before enabling it. The PR remains unqualified; no merge or card closure is implied.
