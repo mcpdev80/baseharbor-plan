@@ -107,3 +107,7 @@ The correction is now on PR #183 head `50eeafac4c31d8cf3a2d0533a54ee67637b3327c`
 The round-8 implementation is historical work by `w392-0428-284-demo183fix5`; current independent review ownership is `w267-0428-284-pridentity`. PR #183 remains OPEN. The exact-head proof is PR head `50eeafac4c31d8cf3a2d0533a54ee67637b3327c` with hosted `workflow_dispatch` run [45983229441](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441) completed SUCCESS, backed by the round-8 akte at main `88b4b63a8241db855e49ec722dcb54485c89b41a` (SHA-256 `9286d6a913882b61e766b876efaa0939602d452f3ce81618b9d22782fd5c829c`).
 
 implementer history: w392-0428-284-demo183fix5; candidate 50eeafac4; runs 45965565557/45973828049/45983229441
+
+## Historical evidence disposition — 2026-11-30
+
+Historical interim evidence [Plan PR #275](https://github.com/mcpdev80/baseharbor-plan/pull/275) was independently reviewed and merged as `66faa899ec45c1a2a167d34e3b39e4a5c956f272`; its Plan validation passed. The report explicitly describes a red test and an unpublished variant; the successful dispatch run was on the unchanged head and does not validate that variant. Demo PR #183 remains open; this evidence merge does not accept the product card.
