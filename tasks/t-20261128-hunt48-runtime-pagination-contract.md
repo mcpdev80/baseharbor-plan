@@ -9,13 +9,13 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-344 · runtime list pagination
 priority: ""
-depends_on: []
+depends_on: [t-20261128-hunt48-unify-runtime-error-envelope]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1872", "mcpdev80/baseharbor#1871", "mcpdev80/baseharbor-plan#156"]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,21 +23,21 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1871", "https://github.com/mcpdev80/baseharbor/pull/1872"]
 ---
 
-- [ ] t-20261128-hunt48-runtime-pagination-contract · 0428 hunt H-V48: runtime API list endpoints have no pagination contract #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261128-hunt48-runtime-pagination-contract · 0428 hunt H-V48: runtime API list endpoints have no pagination contract #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
-    **PR:** [baseharbor#1872](https://github.com/mcpdev80/baseharbor/pull/1872), [baseharbor#1871](https://github.com/mcpdev80/baseharbor/pull/1871), [baseharbor-plan#156](https://github.com/mcpdev80/baseharbor-plan/pull/156)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1871), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1872)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
 **Owner:** unassigned  
 **Priority:** not set  
-**PRs:** [baseharbor#1872](https://github.com/mcpdev80/baseharbor/pull/1872), [baseharbor#1871](https://github.com/mcpdev80/baseharbor/pull/1871), [baseharbor-plan#156](https://github.com/mcpdev80/baseharbor-plan/pull/156)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -48,3 +48,8 @@ Before v1.0, BaseHarbor may make breaking API-contract changes; no migration or 
 ## Claim-gap receipt (2026-11-27)
 
 - Plan PR #156 remains OPEN at head 607e98e8aebd72b6f1d3cce8b19b2cdc51d3769d; it contributes the baseline Akte file only. The task’s prior blocked reason referred to an earlier failed #1872 run; #1871 and #1872 are now merged, but this card is not being marked accepted from those merges alone. This receipt does not close #156.
+
+
+## Dependency and readiness correction — 2026-11-30
+
+This card shares `spec/runtime-api/v1/openapi.yaml` and `docs/reference/runtime-resource-api.md` with 0428-343. It is therefore not dispatchable until 0428-343 has landed and its shared contract files are available on `develop`. The linked PRs #1871/#1872 and Plan #156 are historical source context, not this card's implementation PRs.
