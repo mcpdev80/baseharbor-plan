@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
 blocker: ""
-wait_reason: "R6 content PASS at 1cd5029f71 (w403 seam-fix + develop merge; pair 46057404217/46058741643 pull_request terminal, class-A duo red; verdict akte evidence/2026-11-27/0428-310/verdict-r6-w267.md; force-with-lease transport incident logged, no content consequence) — content lift-ready, CI qualification post-lift (#136 + fan-in #1861-#1863)"
+wait_reason: "Reassess #1881 same-PR coverage completeness, integrate current develop and obtain current-head focused CI and independent review; earlier #1885-first assumption is no longer a blanket prerequisite."
 resolution: ""
 evidence: []
 ---
@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** w399-0428-289-providers  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Waiting:** R6 content PASS at 1cd5029f71 (w403 seam-fix + develop merge; pair 46057404217/46058741643 pull\_request terminal, class-A duo red; verdict akte evidence/2026-11-27/0428-310/verdict-r6-w267.md; force-with-lease transport incident logged, no…  
+    **Waiting:** Reassess \#1881 same-PR coverage completeness, integrate current develop and obtain current-head focused CI and independent review; earlier \#1885-first assumption is no longer a blanket prerequisite.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
