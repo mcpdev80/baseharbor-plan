@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1914]
 sources: []
 blocker: ""
-wait_reason: "PR #1914 lacks two exact coverage rows. Current #1901 head does not contain them; coordinate an independently reviewed same-PR coverage correction and focused exact-head checks without waiting for unrelated rows."
+wait_reason: "PR #1914 needs two coverage rows, a reviewed focused selection and exact-head checks. #1901 now carries proposed rows but they are not merged; coordinate without unnecessary serialization."
 resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46386762945]
 ---
@@ -27,7 +27,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46386762945]
     <!-- generated:card -->
     **Owner:** w435-0428-343-envelope  
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
-    **Waiting:** PR \#1914 lacks two exact coverage rows. Current \#1901 head does not contain them; coordinate an independently reviewed same-PR coverage correction and focused exact-head checks without waiting for unrelated rows.  
+    **Waiting:** PR \#1914 needs two coverage rows, a reviewed focused selection and exact-head checks. \#1901 now carries proposed rows but they are not merged; coordinate without unnecessary serialization.  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945)  
     <!-- /generated:card -->
@@ -93,3 +93,7 @@ Fresh inspection of develop `939dc6a9c3e49a0530309facbd9360aff9e22ea1` confirms 
 ## Coverage dependency reconciliation — 2026-11-30
 
 At #1901 head `028c299f9798a7a9da9dcef19c25ff84a11791ea`, its candidate catalog does not contain exact rows for `internal/apierror/error.go` or `internal/runtimeresourceapi/handler.go`; therefore the earlier assumption above that these two rows will necessarily land through that current #1901 candidate is not supported. Merged #1894 permits additive coverage for changed unowned paths in the same PR. Coordinate the two path-specific rows and their actual focused surfaces with the current shared-catalog owner, while preserving #1914 and #1901 work; review completeness and run the applicable focused checks at the final exact head. This is not a waiver, qualification, ownership transfer or merge. Recheck current heads and catalog before any edit because Codeman is active.
+
+## Coverage update — 2026-11-30
+
+Since the earlier `028c299` observation, #1901 advanced to `89b9c755a6d2b04553d75d04074d09ef4ee62880`, and its candidate catalog now contains exact rows for `internal/apierror/error.go` and `internal/runtimeresourceapi/handler.go`. Those rows are not yet on develop; they declare Docker and Podman Data-Capabilities surfaces, whose relevance and cost for #1914 need review. Same-PR additive coverage remains technically possible if coordinated with the current catalog owner; do not assume that waiting for #1901 is the only route or trigger an unnecessary large run. This observation does not qualify either PR or alter ownership.
