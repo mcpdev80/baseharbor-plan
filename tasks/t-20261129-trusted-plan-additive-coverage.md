@@ -15,12 +15,12 @@ kanban_title: 0428-355 · validate additive source
 priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910]
+prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910, mcpdev80/baseharbor#1915]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/pull/1915", "https://github.com/mcpdev80/baseharbor/actions/runs/46416613010"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
@@ -28,8 +28,8 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 - [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** codex-ci-foundation · **Priority:** high  
-    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
+    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1915), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -38,7 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 **Depends on:** none  
 **Owner:** codex-ci-foundation  
 **Priority:** high  
-**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910)  
+**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -168,3 +168,5 @@ During review of the isolated in-progress CI follow-up, a proposed removal of th
 The active isolated CI worktree no longer contains the proposed deletion of the candidate-manifest execution rule; the base dispatcher protection is restored. Review must also resolve the bootstrap consequence: adding new gate declarations to the CI foundation PR causes the current rule to select those gates on that very PR, so their exact tests/jobs must exist and run without skip on that head. Do not publish an inevitably failing bootstrap or weaken same-PR gate enforcement. Work remains local and unqualified.
 
 2026-11-30 independent local review: candidate `8a89607b590cdc5010af1d96cdb4521631739e86` remains unpublished. The trusted-base planner reports unresolved ownership for `.github/actions/pr-remote-consent-runtime/action.yml`; a correction is in progress. New manifest gates must still execute on the same PR, including bootstrap. No large CI run has been started for this work.
+
+2026-11-30: [BaseHarbor #1915](https://github.com/mcpdev80/baseharbor/pull/1915) merged as `6f1fa7c89cf179aad2a1e6173ee268130669cd34` from exact head `a6a6ef0869699f2c435f9ac365244862c5f7a8d4`. Hosted PR run [46416613010](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010) passed the selected source format, workflow policy, trusted plan, native gate plan, candidate-added checks, focused Python, five CI validation groups, candidate workflow contract, candidate workflow result, and final PR Selected Checks. Independent exact-head review approved the change. Docker/Podman remote-consent runtime jobs were skipped because no product gate declarations selected them; this merge does not qualify real remote consent runtime behavior. Keep this broader card active: its candidate-specific 0428-292 acceptance and related 0428-356 executor integration remain outstanding.
