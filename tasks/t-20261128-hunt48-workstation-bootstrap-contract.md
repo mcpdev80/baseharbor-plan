@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w442-0428-341-deproof
-kanban_status: review
-kanban_lane: review
+owner: w443-0428-341-finalfix
+kanban_status: active
+kanban_lane: active
 kanban_summary: Document the existing POST /api/v1/workstations/bootstrap operator API as a discrete contract in English and German.
 kanban_title: 0428-341 · workstation bootstrap route
 priority: ""
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS", "https://github.com/mcpdev80/baseharbor/actions/runs/46390216307", "https://github.com/mcpdev80/baseharbor/actions/runs/46396789746", "https://github.com/mcpdev80/baseharbor/actions/runs/46398462951"]
 ---
 
-- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261128-hunt48-workstation-bootstrap-contract · 0428 hunt H-V48: workstation bootstrap endpoint registered but undocumented as a discrete contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** w442-0428-341-deproof  
+    **Owner:** w443-0428-341-finalfix  
     **PR:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46383211059 (SUCCESS), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46390216307), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46396789746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46398462951)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w442-0428-341-deproof  
+**Owner:** w443-0428-341-finalfix  
 **Priority:** not set  
 **PRs:** [baseharbor#1913](https://github.com/mcpdev80/baseharbor/pull/1913)  
 **Source:** 
@@ -123,3 +123,5 @@ PO Handoff 797: GO has been delivered to w442-0428-341-deproof after verifying a
 PO Handoff 799: w442 END is verified; PR #1913 is OPEN at exact remote head `2ed97ac7a459b1abba35937e6be415f79c3fa8d1`, parent `ba5fa6fbd93a65e78719fa7eb5f225c528d3491b`, with only `docs/de/how-to/operator-api.md` changed. Worker evidence `coordinator/evidence/handoff-2026-11-30/w442-341-deproof.md` records all r4 corrections, full DE proofreading, and the worker-observed Hosted run [46408846731](https://github.com/mcpdev80/baseharbor/actions/runs/46408846731) terminal SUCCESS on the exact head. Required docs checks pass; GitHub confirms `PR Selected Checks` SUCCESS from app 15368 on that SHA. Move to review for independent r5 already in progress; no acceptance or merge pending its verdict.
 
 PO disposition after independent Codex review r5 — 2026-11-30: REQUEST-CHANGES on exact head `2ed97ac7a459b1abba35937e6be415f79c3fa8d1` (verdict `coordinator/evidence/handoff-2026-11-30/0428-341-codex-verdict-r5.md`). Two blocking items remain: complete DE proofreading (the typo at line 318, grammar at 218-220, redundancy at 222-224, grant-redemption wording at 292-295, and unclear “Scope- oder Grant-Autorisierung” at 316-320); and add the final r4 candidate/run pair `2ed97ac7a459b1abba35937e6be415f79c3fa8d1` / `46408846731` to `evidence/0428-341-wsbootdoc.md`, preserving the accurate historical r3 pair and force-push chronology. Authorize one final forward-only commit on the same PR with exactly `docs/de/how-to/operator-api.md` and `evidence/0428-341-wsbootdoc.md` in scope. Keep `review` until a fresh correction lane claim and work start are verified; then require exact-head Hosted docs checks observed by that lane and independent r6. No acceptance or merge.
+
+PO Handoff 814: the fresh CLAIM_READY and identity witness are verified; Flash independently confirms worktree detached at PR head `2ed97ac7a459b1abba35937e6be415f79c3fa8d1`, porcelain clean, and worktree Git identity belongs to w443. Current API measures w443 busy on the assigned read-only poll. Publish active for w443; Flash may deliver GO after publication. Scope remains exactly the DE document plus evidence file approved in the r5 disposition; one forward commit, own exact-head docs CI to terminal, then r6.
