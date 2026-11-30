@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w405-0428-292-consentreader
-kanban_status: wait
-kanban_lane: wait
+owner: codex-ci-backlog
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
@@ -19,23 +19,22 @@ prs:
   - mcpdev80/baseharbor#1884
 sources: []
 blocker: ""
-wait_reason: "#1884 needs coverage for core_installation.go, explicit disposition of the app-name/repository case, full remote-route evidence and focused exact-head qualification; existing runs are red."
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/wait #view/wait #area/cli #kind/bug
+- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w405-0428-292-consentreader · **Priority:** normal  
+    **Owner:** codex-ci-backlog · **Priority:** normal  
     **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
-    **Waiting:** \#1884 needs coverage for core\_installation.go, explicit disposition of the app-name/repository case, full remote-route evidence and focused exact-head qualification; existing runs are red.  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w405-0428-292-consentreader  
+**Owner:** codex-ci-backlog  
 **Priority:** normal  
 **PRs:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
 **Source:** 
@@ -88,3 +87,7 @@ A local merge-tree estimate of #1884 head `f6ebba6ecf610cccca884c2896ee69ed70b77
 ## Independent candidate review — 2026-11-30
 
 Independent Codex review of #1884 head `f6ebba6ecf610cccca884c2896ee69ed70b77ca6` returned REVISE. Hosted runs [46102641931](https://github.com/mcpdev80/baseharbor/actions/runs/46102641931) and [46102724251](https://github.com/mcpdev80/baseharbor/actions/runs/46102724251) failed Trusted Plan and did not execute the Go regression tests; their green native-plan placeholder is not runtime evidence. Current candidate coverage still lacks `cmd/baha/core_installation.go`. The changed PR does not contain the card’s separate app-name versus repository-resolution correction or its regression, and the new remote test exercises the prompt and record helper rather than the complete remote apply route. Determine whether to include or explicitly split the name-resolution acceptance, and supply the appropriate full-route evidence. The PR description also still calls the remote path display-only, although the candidate accepts interactive consent; update it when the implementation is reconciled. Review the actual impact before selecting runtime gates: current candidate mappings can select several large runtime gates, and the Owner requires focused coverage without unnecessary broad runs. Existing owner and all worker/branch work remain untouched; this review neither accepts nor merges #1884.
+
+## Independent correction claim — 2026-11-30
+
+The user-authorized Codex desktop session takes this waiting PR/card for isolated follow-up. No w405 or 0428-292 session appeared in the live Codeman session snapshot; the prior worker worktree, PR and branch remain untouched. Preserve the candidate-bound consent security contract, investigate the named-versus-repository lookup case and full remote route, and reconcile exact coverage and focused qualification without launching broad CI. The previous candidate remains unqualified; this claim does not accept or merge it.
