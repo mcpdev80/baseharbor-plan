@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (handoff)
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Check whether the current CI/runtime workflows make their Docker, Compose and Podman prerequisites explicit and fail clearly…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261125-hunt33-runtime-pin-guards · 0428 hunt H-V33: hunt33-runtime-pin-guards #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-295-runtime-prerequisites.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -76,3 +76,5 @@ Hunt H-V33 fund: docker+compose preinstalled without guard/pin anywhere in workf
 ## PO disposition — 2026-11-30
 
 The read-only report at `evidence/2026-11-30/0428-295-runtime-prerequisites.md` resolves the diagnostic: the shared rootless-runtime script installs Podman and conditionally installs Docker, but versions remain image/repository-derived; separate Compose-model and Docker build steps invoke the binaries without explicit prerequisite guards. This is a finding for Owner-controlled workflow scope. No product-side edit or CI run is authorized by this card; keep it waiting for Owner disposition.
+
+- Evidence target: `evidence/2026-12-01/0428-295-runtime-pin-guards.md`. Commit the read-only report on baseharbor-plan and hand off the measured SHA and file:line evidence.

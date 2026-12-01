@@ -7,7 +7,7 @@ areas: [security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Luna (handoff; no active worker)"
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
@@ -20,21 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/45908303397"]
 ---
 
 - [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/planned #view/ready #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1865](https://github.com/mcpdev80/baseharbor/pull/1865), [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
     **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45908303397)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1865](https://github.com/mcpdev80/baseharbor/pull/1865), [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
@@ -71,7 +72,9 @@ Init J-Commerce and inspect queue default, Runtime API operation discovery and l
 
 ## Dependencies and file ownership
 
-- Coordinate shared CLI, wizard, lifecycle and provider files with existing v0.4.28 CLI redesign owners; no competing writes or blanket permissions.
+- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`.
+- Shared files: none; preserve the PR #1864 branch and integrate `origin/develop` only with a normal merge.
+- Coordinate any newly discovered shared CLI, wizard, lifecycle or provider file with its current owner before changing it; do not broaden permissions.
 
 ## Handoff
 
@@ -89,3 +92,8 @@ Plan PR #144 proposed the explicit RabbitMQ criterion above; it is recorded here
 ## Superseded Plan PR disposition — 2026-11-30
 
 Plan PR [#144](https://github.com/mcpdev80/baseharbor-plan/pull/144) was closed after its intended RabbitMQ criterion was added to this current card and the unrelated old stack was separately dispositioned. Its head `1f577784798154c2edc8aee59bcdfe7fc577fea9` and branch history remain available. Product #1864 remains open and unaccepted.
+
+
+## Luna readiness update — PR #1864 (2026-12-01)
+
+PR #1865 merged at `c651db35f34ae7f1d11279e0edb67171d2e3d200` on 2026-11-26, satisfying the baseline prerequisite. PR #1864 is OPEN at `b9675cc0b6dc8fee0d96015c778d0645365acc5a`; its recorded base `c167fa5dd323ae0746385caa2bdb8364ec7ad03f` is behind current `origin/develop` `96f18baafd6cf25705a6c6c13324ca5de06324a9`. Run `45908303397` and `PR Selected Checks` integration 15368 passed on the old exact head. The next lane must refresh PR/develop, normally merge current `origin/develop`, preserve the three-file write-set, and run/monitor the required focused Hosted checks on the resulting exact head. No local tests, merge or acceptance.

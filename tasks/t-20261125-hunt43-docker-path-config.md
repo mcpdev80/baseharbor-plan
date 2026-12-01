@@ -7,7 +7,7 @@ areas: [ci,runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (handoff)
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -74,3 +74,5 @@ Read-only provenance and current-source check of the H-V43 Docker path/config fi
 ## Luna disposition — diagnostic handoff, 2026-11-30
 
 The original H-V43 evidence referenced by the card is absent from the workspace. The measured develop source shows only a latent raw-volume classification limitation; the worker could not reproduce a concrete defect. Keep this read-only card in wait for Maintainer disposition. Do not treat the diagnosis as product acceptance or silently expand its scope into implementation. See [diagnostic evidence](../evidence/2026-11-30/0428-317-dockpath.md).
+
+- Evidence target: `evidence/2026-12-01/0428-317-docker-path-config.md`. Commit the read-only report on baseharbor-plan and hand off the measured SHA and file:line evidence.
