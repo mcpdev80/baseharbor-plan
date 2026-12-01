@@ -7,7 +7,7 @@ areas: [runtime, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Establish whether the existing PR #1869 has an actionable candidate defect or is blocked by stale qualification, trusted-plan…"
@@ -29,7 +29,7 @@ evidence:
 
 - [ ] t-20261201-pr1869-exact-head-diagnosis · CI: diagnose PR 1869 current qualification state #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1869), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45875459257), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-diagnosis.md)  
@@ -39,7 +39,7 @@ evidence:
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
 **Source:** 
@@ -64,7 +64,7 @@ Establish whether the existing PR #1869 has an actionable candidate defect or is
 - Verify whether an active session/worktree owns the PR branch and whether the prior `Luna (handoff; no active worker)` status remains accurate.
 - Enumerate the exact PR file set and explain scope/test/catalog ownership against 0428-328 and overlapping open work.
 - Provide a source-backed next-action recommendation with explicit stop condition and no implementation or CI action.
-- Save the report at `evidence/2026-12-01/0428-375-pr1869-diagnosis.md` in baseharbor-plan and send the report path to Luna via V2.
+- Save the original report at `evidence/2026-12-01/0428-375-pr1869-diagnosis.md`; for the reactivation refresh use `evidence/2026-12-01/0428-375-pr1869-current-refresh.md` and send the report path to Luna via V2.
 
 ## Required checks
 
@@ -83,3 +83,10 @@ DEFECT bestätigt, eng eingegrenzt: PR #1869 deklariert die drei damaged-state S
 ## Handoff
 
 Refresh all remote witnesses first. If checks/logs or ownership cannot be verified, mark UNKNOWN and give the missing witness; do not rerun CI. Return one next-step recommendation and release the lane after the report is persisted and handed off.
+
+
+## PO reactivation — current-state refresh, 2026-12-01
+
+The prior report is retained as historical evidence. Re-run this card as a bounded read-only refresh from current remote state before making any implementation recommendation: verify current PR/develop refs, latest terminal check/run evidence, active branch ownership, and whether the previously identified catalog/test-surface mismatch still applies. Reconcile specifically with active 0428-329 and #1918 work; these are read-only observations, no shared-file edits. Do not trigger CI, comment/review/close PRs, or change branches/worktrees.
+
+Write the refreshed report to `evidence/2026-12-01/0428-375-pr1869-current-refresh.md`, distinguishing historical observations from current witnesses. Keep the card planned until a unique worker CLAIM_READY has been verified and Luna publishes the claim; then move it to active through the claim protocol.
