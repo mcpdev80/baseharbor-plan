@@ -70,3 +70,7 @@ No tests or CI runs. Read-only GitHub, Git and Plan evidence only.
 ## Handoff
 
 Provide the evidence path, exact PR heads, current ownership, terminal run IDs and one-line recommendation. No PR action.
+
+## PO review — 2026-12-01
+
+Worker dossier is recorded at `evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md`. Its proposed #1907 candidate is rejected because the existing 0428-324 disposition explicitly excludes that contaminated head. #1911 remains gated on 0428-351 as documented there. No underlying PR or 0428-324 card was changed.
