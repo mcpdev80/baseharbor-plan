@@ -7,36 +7,36 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w508-0428-329-volheuristic (session 2347d696-6589-45ad-8b98-e71aa5c5b4d2)
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "destroy --all removes every volume in the selected installation's destruction scope, including volumes labeled for recovery or…"
 kanban_title: 0428-329 · tighten recovery/backup match
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1861"]
+prs: ["mcpdev80/baseharbor#1861", "mcpdev80/baseharbor#1926"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md"]
 ---
 
-- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Owner:** w508-0428-329-volheuristic (session 2347d696-6589-45ad-8b98-e71aa5c5b4d2)  
-    **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604)  
+    **Owner:** Luna (PO review)  
+    **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w508-0428-329-volheuristic (session 2347d696-6589-45ad-8b98-e71aa5c5b4d2)  
+**Owner:** Luna (PO review)  
 **Priority:** not set  
-**PRs:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861)  
+**PRs:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -86,3 +86,7 @@ The current PR body/test claim that an owned backup volume is preserved conflict
 ## PO transport disposition — 2026-12-01
 
 Supersedes the previous recommendation to continue PR #1861. Flash and local Git confirm that `ade7dab3cf06658efd9a172ce3a674b887bd3c79` has no common ancestor with current `develop` `64a16557d2a1493a15acbb8dffb464866c2471ee`; normal develop integration is impossible. Preserve the old branch/evidence, supersede and close #1861, and create the sole replacement PR from current develop by manually recreating the approved behavior in the same three files. No cherry-pick, rebase, or force-push. Fresh exact-head Hosted checks and independent review are required; no acceptance or merge. See [transport evidence](../evidence/2026-12-01/0428-329-transport-disposition.md).
+
+## Luna-Entscheidung — Refresh-Handoff 1777, 2026-12-01
+
+Der Basisvergleich widerlegt die frühere Vermutung eines transienten Runner-Rennens: Run `46632962916` scheitert reproduzierbar am fehlenden Trusted-Plan-Katalogeintrag für `internal/runtime/repository_volume_inventory.go`; nachgelagerte Checks wurden übersprungen. Kandidat #1926 bleibt in `review`, nicht angenommen. Die gemeldete vierte Testdatei weicht außerdem vom engen Write-Set ab. Kein Rerun, Katalog-Edit, PR-Kommentar oder Merge, bis 0428-378 die gemeinsame Katalog-Ownership und den minimalen Integrationspfad geklärt hat.
