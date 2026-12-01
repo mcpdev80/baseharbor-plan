@@ -7,9 +7,9 @@ areas: [runtime, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w509-0428-376-artifact (session 1674f9ec-561d-4da5-bad2-e7aebca78f67)
+kanban_status: active
+kanban_lane: active
 kanban_summary: Determine from the already-created artifact whether the missing bh-remote-remote-consent-…-dev-api systemd/Quadlet journal…
 kanban_title: 0428-376 · extract the Podman journal
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
-- [ ] t-20261201-pr1918-artifact-journal-extraction · CI: extract the Podman journal from the existing #1918 artifact #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #kind/task
+- [ ] t-20261201-pr1918-artifact-journal-extraction · CI: extract the Podman journal from the existing #1918 artifact #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w509-0428-376-artifact (session 1674f9ec-561d-4da5-bad2-e7aebca78f67) · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w509-0428-376-artifact (session 1674f9ec-561d-4da5-bad2-e7aebca78f67)  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
