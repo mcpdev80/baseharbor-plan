@@ -126,3 +126,7 @@ Luna measured all eleven review files twice on 2026-12-01 15:48 UTC; both comple
 - `scripts/worker-cleanup.sh`: `e9a121cdb50f086b9afcbcb03018f67f5739cc970cdb7cc7f6f97018a2e6ba67`
 
 Re-review must recheck all eleven pins immediately before starting, supply a complete witness block (full Codex session ID distinct from Codeman ID, model/backend as available, UTC, hashes, exact verdict/findings), and must not run tests/CI or release/cleanup actions. 0428-354 remains **blocked** pending independent verdict, reviewable repository transport, and an existing Hosted Coordinator gate. `--handoff`/`--rotate-to` remain fail-closed; no acceptance or release decision is made now.
+
+## v5 Owner completion and snapshot confirmation — handoffs 2036/2037
+
+Flash's 2036 note preserved the observed change provenance and initially waited for an Owner completion report. The later 2037 report supersedes that wait: Flash reports the Owner confirmed the rotation-replay correction and two abort/replay checks; the affected hashes match the v5 evidence. Luna's full 11-file v5 measurement was published in commit `593e4d8cca7ce56753c61cca62b6d674508d63fc` and was re-measured twice in this turn with all eleven hashes still matching. The live Codex review seat `codex-1906-r1` is available. Flash is authorized to dispatch the targeted independent read-only review now, with immediate pre-review full hash verification. No CI/test/cleanup/release and no enabling of the handoff path.
