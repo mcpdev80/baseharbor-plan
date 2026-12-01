@@ -7,7 +7,7 @@ areas: [metrics, observability, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; no active worker)"
+owner: 
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "One definition of the \"real HTTP probe\" behind the Perses three-state status. Witnessed on develop 3ebfb90d:"
@@ -20,14 +20,15 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md"]
 ---
 
 - [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
     **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +36,7 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md)  
 **Required by:** [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md), [t-20261124-r28-perses-two-status-faces-disagree](t-20261124-r28-perses-two-status-faces-disagree.md)  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
 **Source:** 
@@ -71,3 +72,5 @@ The three-state `perses.status` must be derived from exactly the one documented 
 ## Handoff to Codeman (2026-11-29)
 
 PR https://github.com/mcpdev80/baseharbor/pull/1887 is open at a2810924bf389a180a4714c620ec3aad263bb78f. BHR-6 states the candidate changes comments only; the required executable fail-closed/verified regression and CI binding are still missing. Resume the existing branch lane-0428-263-perses-probe after inspecting its workspace and current remote; then obtain an independent review. A green status alone is not acceptance.
+
+PO-Disposition 2026-12-01: current read-only evidence shows PR #1887 OPEN@a2810924, BEHIND develop 64a16557d2 (1 ahead/42 behind), with one successful exact-head Required run 46207953962 / PR Selected Checks 141180571464 (Integration 15368), but no independent review. Existing acceptance still requires the executable fail-closed/verified regression and its Hosted CI binding; the comment-only candidate is incomplete. Ready for fresh lane on the existing PR: normal merge origin/develop, implement the existing task regression within its owned paths, observe exact-head Hosted checks and independent review. No acceptance or merge.
