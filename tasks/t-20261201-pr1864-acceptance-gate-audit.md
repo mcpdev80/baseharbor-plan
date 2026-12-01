@@ -7,9 +7,9 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w514-0428-379-1864audit
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether PR #1864 at the R3-approved exact head has complete, current acceptance evidence and can proceed to the…"
 kanban_title: "0428-379 · audit PR 1864 gates"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/actions/runs/46629234705"]
 ---
 
-- [ ] t-20261201-pr1864-acceptance-gate-audit · Security: audit PR 1864 acceptance gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #kind/task
+- [ ] t-20261201-pr1864-acceptance-gate-audit · Security: audit PR 1864 acceptance gates #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w514-0428-379-1864audit · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46629234705)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w514-0428-379-1864audit  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
