@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w541-0428-385-diag1862
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Explain the exact cause of PR #1862's PR · Trusted Plan failure and consequent missing selected Go shard coverage, then…"
 kanban_title: 0428-385 · diagnose PR 1862 Trusted Plan
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor/pull/1862, https://github.com/mcpdev80/baseharbor/actions/runs/45933999005]
 ---
 
-- [ ] t-20261201-diagnose-1862-trusted-plan-failure · CI: diagnose PR 1862 Trusted Plan failure #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261201-diagnose-1862-trusted-plan-failure · CI: diagnose PR 1862 Trusted Plan failure #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w541-0428-385-diag1862 · **Priority:** high  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w541-0428-385-diag1862  
 **Priority:** high  
 **PRs:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
 **Source:** 
