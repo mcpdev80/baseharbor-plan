@@ -165,3 +165,9 @@ Nach Live-Prüfung des PR-Diffs von #1906 am exakten Head `7765125bd2519106c3289
 Die verbleibende Korrektur ist ausschließlich der kanonische `app exec`-Abschnitt in `docs/reference/cli.md`. Den getrennten Exit-Code-Taxonomie-Abschnitt aus 0428-321 erhalten; Flash prüft vor Dispatch, dass keine andere Lane dieselbe Datei bearbeitet. Danach die Änderung im selben PR qualifizieren und erforderliche CI sowie unabhängige Review auf dem neuen exakten Head abwarten. Kein Accept oder Merge in dieser Runde.
 
 - Owned files or areas: `docs/reference/cli.md` — nur der `app exec`-Abschnitt.
+
+## Luna-Disposition — #1930 scope correction — 2026-12-01
+
+Flash/Codex handoff 2371 verifies PR #1930 at `a5421ba1438428a35db9c8eb4df3e8c7e0d3095c`: the four declared files for 0428-322 pass their exact-head Hosted checks (run 46751579236, including PR Selected Checks, mkdocs-en-strict, source-contracts, Docker and Podman data-capabilities). The report's claim of incomplete CI is rejected. Independent review BLOCKs solely because four additional files are outside this card's declared write set: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, and `evidence/2026-12-01/w542/PLAN-CHECKLIST.md`.
+
+0428-291 separately authorizes the app-init behavior/files for its own work, but does not authorize grafting that work into #1930/0428-322; #1930's body and checklist also describe only the exit-status scope. Keep 0428-322 in review. Correction: remove the four extra files from #1930 while preserving their work in its existing authorized owner/PR; do not broaden 0428-322 or accept/merge. Requalify the resulting exact head with required Hosted checks and independent Codex review. Evidence: `../evidence/2026-12-01/1930-codex-verdict.md`.
