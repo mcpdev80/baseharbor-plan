@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w550-0428-392-diag1880
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Establish the current root cause of PR #1880's trusted-plan and selected-check failures, then identify the smallest safe next…"
 kanban_title: "0428-392 · diagnose PR 1880 gate"
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-pr1880-trusted-plan-diagnosis · CI: diagnose PR 1880 Trusted Plan blocker #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/review
+- [ ] t-20261201-pr1880-trusted-plan-diagnosis · CI: diagnose PR 1880 Trusted Plan blocker #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w550-0428-392-diag1880 · **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w550-0428-392-diag1880  
 **Priority:** high  
 **PRs:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
 **Source:** 
