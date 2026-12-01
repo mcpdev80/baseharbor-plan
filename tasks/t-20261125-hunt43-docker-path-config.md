@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (PO disposition)
-kanban_status: planned
-kanban_lane: ready
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the…"
 kanban_title: 0428-317 · hunt43-docker-path-config
 priority: "normal"
@@ -17,21 +17,21 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: ""
+blocker: "Maintainer disposition required: original H-V43 source record and referenced evidence directory are unavailable; current develop evidence shows no concrete reproducible defect. Next trigger: Maintainer decides whether to restore provenance or reconcile historical references."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md"]
 ---
 
-- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #kind/task
+- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/runtime #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** Maintainer disposition required: original H-V43 source record and referenced evidence directory are unavailable; current develop evidence shows no concrete reproducible defect. Next trigger: Maintainer decides whether to restore provenance…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO disposition)  
@@ -81,5 +81,7 @@ The original H-V43 evidence referenced by the card is absent from the workspace.
 ## Luna-Disposition — 2026-12-01
 
 The refreshed read-only report cannot reconstruct the referenced original H-V43 source record and finds no concrete defect at develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`. Keep waiting for Maintainer disposition on the missing provenance record; no implementation or general Docker hunt. See [re-verification](../evidence/2026-12-01/0428-317-docker-path-config.md).
+
+2026-12-01 refreshed read-only evidence: cannot reconstruct original finding; do not expand into implementation or general Docker hunt.
 
 2026-12-01 refreshed read-only evidence: cannot reconstruct original finding; do not expand into implementation or general Docker hunt.
