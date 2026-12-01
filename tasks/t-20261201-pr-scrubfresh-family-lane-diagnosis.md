@@ -7,9 +7,9 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w518-0428-380-scrubfamily
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Establish which PR in the scrubfresh family is the current final candidate, whether the three branches contain disjoint work or…"
 kanban_title: "0428-380 · diagnose scrubfresh family"
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-pr-scrubfresh-family-lane-diagnosis · CI: diagnose scrubfresh family lane ownership #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #kind/task
+- [ ] t-20261201-pr-scrubfresh-family-lane-diagnosis · CI: diagnose scrubfresh family lane ownership #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w518-0428-380-scrubfamily · **Priority:** high  
     **PR:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911), [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1902](https://github.com/mcpdev80/baseharbor/pull/1902)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w518-0428-380-scrubfamily  
 **Priority:** high  
 **PRs:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911), [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1902](https://github.com/mcpdev80/baseharbor/pull/1902)  
 **Source:** 
