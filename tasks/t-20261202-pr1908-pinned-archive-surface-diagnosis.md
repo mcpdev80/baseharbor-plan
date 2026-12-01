@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w556-0428-394-surface1908
+kanban_status: active
+kanban_lane: active
 kanban_summary: Determine which existing trusted gate surfaces accurately cover the runtime impact of internal/development/pinnedgitarchive.go…
 kanban_title: 0428-394 · classify archive gate surfaces
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1908", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1908-trusted-plan-diagnosis.md"]
 ---
 
-- [ ] t-20261202-pr1908-pinned-archive-surface-diagnosis · CI: classify PR 1908 pinned archive gate surfaces #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/review
+- [ ] t-20261202-pr1908-pinned-archive-surface-diagnosis · CI: classify PR 1908 pinned archive gate surfaces #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w556-0428-394-surface1908 · **Priority:** high  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1908), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1908-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w556-0428-394-surface1908  
 **Priority:** high  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 
