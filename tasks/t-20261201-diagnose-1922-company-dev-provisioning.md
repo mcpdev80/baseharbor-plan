@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w487-0428-369-companydev
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO handoff)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Identify why the workflow-dispatch validation tests fail because target company-dev is absent, and determine whether the cause…"
 kanban_title: "0428-369 · trace company-dev fixture"
 priority: high
@@ -20,24 +20,24 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence:
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md"]
   - https://github.com/mcpdev80/baseharbor/actions/runs/46547655450
   - https://github.com/mcpdev80/baseharbor/actions/runs/46545814431
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md
 ---
 
-- [ ] t-20261201-diagnose-1922-company-dev-provisioning · CI: trace company-dev fixture setup #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-diagnose-1922-company-dev-provisioning · CI: trace company-dev fixture setup #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w487-0428-369-companydev · **Priority:** high  
+    **Owner:** Luna (PO handoff) · **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w487-0428-369-companydev  
+**Owner:** Luna (PO handoff)  
 **Priority:** high  
 **PRs:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
 **Source:** 
@@ -74,3 +74,5 @@ Identify why the workflow-dispatch validation tests fail because target `company
 ## Handoff
 
 Dispatch after this card is published and Flash verifies the unique claim. Include the evidence path and one-line scope recommendation. No implementation or CI action.
+
+Flash END w487 verified and lane released. Both failing Perses tests omit configureTestTarget(t), so they inherit the runner default; classification is test-only target isolation. Follow-up fix 0428-370 is ready. PR #1922 changes app_exec.go and the English/German CLI docs, not the Perses test file.
