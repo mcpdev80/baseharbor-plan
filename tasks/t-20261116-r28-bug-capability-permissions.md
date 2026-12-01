@@ -8,30 +8,30 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: w492-0428-291-capperms
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1864"]
+prs: [mcpdev80/baseharbor#1864]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/45908303397"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/45908303397", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md"]
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/active #view/active #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/review #view/review #area/security #kind/bug
     <!-- generated:card -->
     **Owner:** w492-0428-291-capperms · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45908303397)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45908303397), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w492-0428-291-capperms  
@@ -106,3 +106,7 @@ The same w492 lane may correct the identity on the existing assignment, integrat
 ## Interim progress — w492 handoff 1537 (2026-12-01)
 
 Flash reports forward commit `882ad82bd3` on top of `63a2d9df51`, authored with the exact w492 lane identity and without rewriting history. GitHub independently confirms PR #1864 head `882ad82bd31da37e84ae8d6b78ebf2441330684e` and run `46574545161` is `in_progress` on that same SHA. w492 is observing the run. Keep this card active and do not accept or merge until terminal run evidence and the remaining task evidence are checked.
+
+## Luna review handoff (2026-12-01)
+
+PR #1864 is at exact head 882ad82bd31da37e84ae8d6b78ebf2441330684e. Run 46574545161 completed success on this head; run 46571270388 completed success on parent 63a2d9df5103b5bd93fd8a76792bf4bc69a50e93. GitHub reports identical tree SHA 32db66bb8595fbc72cda078d5e6788c4a043b1a6 for both; PR Selected Checks succeeded on both. Current PR diff is exactly the four authorized files. The current run executed Docker data-capabilities successfully; Podman and HA lanes were skipped. Independent review must assess acceptance criteria and confirm skipped runtime lanes are not applicable to this wizard-only change. Do not accept or merge before independent review.
