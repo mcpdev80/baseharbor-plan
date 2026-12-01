@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w494-0428-301-shellff
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Trace the current zsh/fish validation-matrix path and determine the exact result when a required shell binary is unavailable.
 kanban_title: 0428-301 · hunt33-shell-failfast
 priority: "normal"
@@ -23,17 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md", "https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-301-shell-failfast.md"]
 ---
 
-- [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w494-0428-301-shellff · **Priority:** normal  
+    **Owner:** Luna (PO disposition) · **Priority:** normal  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-301-shell-failfast.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w494-0428-301-shellff  
+**Owner:** Luna (PO disposition)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -82,3 +83,5 @@ The requested source-path comparison is complete. `context_terminal_test.go:460-
 ## Luna-Disposition — 2026-12-01
 
 The latest read-only evidence corrects the prior disposition: the fail-fast commit is on an unmerged feature branch and the test/setup are absent from current develop/main. Current mainline behavior is unproven. Hold for explicit Maintainer disposition; if restored, CI shell provisioning is a separately authorized `.github/**` change. No tests or implementation are authorized by this diagnostic. See [current-mainline report](../evidence/2026-12-01/0428-301-shell-failfast.md).
+
+2026-12-01 refreshed evidence: fail-fast test exists only on unmerged branch; current mainline behavior is unproven. No implementation authorized by this diagnostic.
