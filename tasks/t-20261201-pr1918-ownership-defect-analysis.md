@@ -7,9 +7,9 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w502-0428-373-1918diag
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Resolve the current ownership UNKNOWN around PR #1918 / task 0428-292 and refresh the exact-head failure evidence and file…"
 kanban_title: "0428-373 · diagnose #1918 ownership"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md"]
 ---
 
-- [ ] t-20261201-pr1918-ownership-defect-analysis · CI: diagnose PR 1918 ownership and defect scope #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/task
+- [ ] t-20261201-pr1918-ownership-defect-analysis · CI: diagnose PR 1918 ownership and defect scope #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w502-0428-373-1918diag · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w502-0428-373-1918diag  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 

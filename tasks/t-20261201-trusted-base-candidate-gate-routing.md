@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w498-0428-367-gatefixr5
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Correction round after independent Codex review r1 returned REQUEST-CHANGES.
 kanban_title: 0428-367 · separate trusted base and
 priority: "high"
@@ -23,19 +23,20 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46563115376", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r3-findings.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r4.md"]
 ---
 
-- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w498-0428-367-gatefixr5 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46563115376), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r3-findings.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r4.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
-**Owner:** w498-0428-367-gatefixr5  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 
@@ -114,3 +115,8 @@ Independent review r3 returned REQUEST-CHANGES on `778c8b7b5c99ec51a461f7ac80802
 PR #1924 remains open at `666815a95e17bf4cd993e942d5a57480576965bf`; run `46581979385` succeeded on that head, but independent Codex review r4 returned REQUEST-CHANGES. The exact review and worker handoff are preserved in [r4 review](../evidence/2026-12-01/0428-367-codex-review-r4.md) and [r4 handoff](../evidence/2026-12-01/0428-367-r4-worker-handoff.md).
 
 The r5 fix must keep each verified-base-selected gate in the native required/executor set even when that same ID appears in the candidate manifest. Candidate declarations add routing for candidate-only gates; they cannot subtract a base-selected native gate. Add a regression that asserts the exact retained native set and executor route for the overlap case, while preserving fail-closed checks for candidate-only declarations. The r4 worker lane is released; its prior Plan owner is cleared and the card is Ready for a fresh unique claim. Refresh develop and PR state, merge `origin/develop` normally, and use only the existing three-file write-set. No force-push, cherry-pick, workflow/catalog/manifest edits, acceptance or merge.
+
+
+## Luna-Disposition r6 (2026-12-01)
+
+Flash reports independent Codex review r5 on `6c72ea4a2b` returned REQUEST-CHANGES; detailed findings are in the review dossier `1924-codex-verdict-r5.md`. Requeue this existing card for a same-scope r6 correction and fresh exact-head Hosted checks plus independent review. The verified native route must win for every trusted-base-selected gate; candidate routing is allowed only for IDs not selected by the trusted base. Add the missing assertions that prove this behavior; a successful Hosted run alone did not establish the assertion coverage. Keep the existing three-file Write-Set and all catalog, workflow, and manifest exclusions. PR remains open; no acceptance or merge.
