@@ -7,12 +7,12 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w462-0428-298-actionpins
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify…"
 kanban_title: 0428-298 · hunt33-action-pins-audit
-priority: ""
+priority: "normal"
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w462-0428-298-actionpins  
+    **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md)  
     <!-- /generated:card -->
@@ -34,8 +34,8 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w462-0428-298-actionpins  
-**Priority:** not set  
+**Owner:** unassigned  
+**Priority:** normal  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
@@ -94,3 +94,8 @@ Hunt H-V33 fund: consolidated action-pinning audit across workflows (which uses:
 ## Luna-Claim-Disposition — 2026-11-30
 
 CLAIM_READY w462 geprüft: Read-only Inventar auf `develop` `59205b274d004dc7c71bd6e114660e9c73440267`, kein Write-Set, Session live. Active Owner ist `w462-0428-298-actionpins`; Flash kann nach Veröffentlichung das Read-only-GO erteilen.
+
+
+## Luna refresh dispatch — 2026-12-01
+
+The previous inventory measured develop `59205b274d004dc7c71bd6e114660e9c73440267`; current develop has advanced to `96f18baafd6cf25705a6c6c13324ca5de06324a9`. The prior owner `w462-0428-298-actionpins` is no longer live. Ready this existing read-only audit for a refreshed inventory at the live develop SHA. Keep all workflow/action files read-only, no CI/tests/PR actions; publish complete table and counts at `evidence/2026-12-01/0428-298-actionpins-refresh.md`.
