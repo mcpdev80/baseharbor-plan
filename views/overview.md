@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 10 |
-| review | 14 |
+| review | 13 |
 | wait | 11 |
 | blocked | 13 |
 | ready | 44 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
-| closed | 498 |
+| closed | 499 |
 
 ## Active
 
@@ -52,7 +52,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-diagnose-1922-company-dev-provisioning](../tasks/t-20261201-diagnose-1922-company-dev-provisioning.md) | CI: trace company-dev fixture setup | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-1922-pr-context](../tasks/t-20261201-diagnose-1922-pr-context.md) | CI: diagnose PR 1922 event-specific failures | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-349-oras-bootstrap](../tasks/t-20261201-diagnose-349-oras-bootstrap.md) | CI: diagnose Podman ORAS bootstrap install failure | review | high | w490-0428-371-orasboot | — | [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893) |
-| [t-20261201-perses-companydev-test-isolation](../tasks/t-20261201-perses-companydev-test-isolation.md) | CI: isolate Perses dashboard target tests | review | high | Luna (PO handoff) | — | [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925) |
 
 ## Waiting for resources
 
@@ -141,7 +140,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 111 open, 265 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 110 open, 266 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
