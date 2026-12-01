@@ -7,7 +7,7 @@ areas: [deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds)
+owner: 
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: A failed baha app apply may register a DEGRADED deployment without a materialized application runtime; baha app destroy --yes…
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/planned #view/ready #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1834](https://github.com/mcpdev80/baseharbor/pull/1834)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1834](https://github.com/mcpdev80/baseharbor/pull/1834)  
 **Source:** 
@@ -81,3 +81,5 @@ Run `baha app init` in J-Commerce, select SQL/cache/queue/metrics, confirm candi
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
 - Rows-PR #1836 MERGED (9d7e22902) - trusted-base unblock for all catalog-blocked candidates.
+
+2026-12-01 Luna-PO-Entscheidung: Historischer Ghost-Claim/Reaktivierungsvorbehalt nach direkter Owner-Vorgabe zur Belegung freier Ready-Arbeit aufgehoben. Neue Lane w528-0428-286-applydest. PR #1834 bleibt geschlossen/unmerged und wird nicht wiederverwendet; Arbeit startet auf frischem isoliertem Branch.
