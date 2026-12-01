@@ -7,9 +7,9 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w520-0428-382-1920diag
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Refresh the exact-head evidence behind blocked card 0428-213 and prepare a concise, fact-based decision brief for its expressly…"
 kanban_title: 0428-382 · refresh 1920 blocker
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261121-trust-uninstall-false-green.md]
 ---
 
-- [ ] t-20261201-pr1920-blocker-diagnosis · CI: refresh PR 1920 blocker evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/task
+- [ ] t-20261201-pr1920-blocker-diagnosis · CI: refresh PR 1920 blocker evidence #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w520-0428-382-1920diag · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261121-trust-uninstall-false-green.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w520-0428-382-1920diag  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 
