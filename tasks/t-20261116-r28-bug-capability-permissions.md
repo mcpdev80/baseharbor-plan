@@ -71,7 +71,7 @@ Init J-Commerce and inspect queue default, Runtime API operation discovery and l
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`.
+- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, `cmd/baha/app_init_wizard.go` (purpose-bound addition per Luna scope correction below).
 - Shared files: none; preserve the PR #1864 branch and integrate `origin/develop` only with a normal merge.
 - Coordinate any newly discovered shared CLI, wizard, lifecycle or provider file with its current owner before changing it; do not broaden permissions.
 
@@ -95,4 +95,10 @@ Plan PR [#144](https://github.com/mcpdev80/baseharbor-plan/pull/144) was closed 
 
 ## Luna readiness update — PR #1864 (2026-12-01)
 
-PR #1865 merged at `c651db35f34ae7f1d11279e0edb67171d2e3d200` on 2026-11-26, satisfying the baseline prerequisite. PR #1864 is OPEN at `b9675cc0b6dc8fee0d96015c778d0645365acc5a`; its recorded base `c167fa5dd323ae0746385caa2bdb8364ec7ad03f` is behind current `origin/develop` `96f18baafd6cf25705a6c6c13324ca5de06324a9`. Run `45908303397` and `PR Selected Checks` integration 15368 passed on the old exact head. The next lane must refresh PR/develop, normally merge current `origin/develop`, preserve the three-file write-set, and run/monitor the required focused Hosted checks on the resulting exact head. No local tests, merge or acceptance.
+PR #1865 merged at `c651db35f34ae7f1d11279e0edb67171d2e3d200` on 2026-11-26, satisfying the baseline prerequisite. PR #1864 is OPEN at `b9675cc0b6dc8fee0d96015c778d0645365acc5a`; its recorded base `c167fa5dd323ae0746385caa2bdb8364ec7ad03f` is behind current `origin/develop` `96f18baafd6cf25705a6c6c13324ca5de06324a9`. Run `45908303397` and `PR Selected Checks` integration 15368 passed on the old exact head. The next lane must refresh PR/develop, normally merge current `origin/develop`, preserve the then-authorized write-set (as updated by later scope corrections), and run/monitor the required focused Hosted checks on the resulting exact head. No local tests, merge or acceptance.
+
+## Luna scope correction — w492 handoff 1531 (2026-12-01)
+
+Flash reports that candidate `63a2d9df5103b5bd93fd8a76792bf4bc69a50e93` includes `cmd/baha/app_init_wizard.go` in addition to the three listed files, and that its Git identity resolves to the foreign w424 configuration. I authorize `cmd/baha/app_init_wizard.go` as one purpose-bound scope addition for this card: the wizard change is part of the same guided-init capability and reasoning path required by the accepted behavior. The exact write-set for the current correction is therefore these four files: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, and `cmd/baha/app_init_wizard.go`. No other files are authorized.
+
+The same w492 lane may correct the identity on the existing assignment, integrate current `origin/develop` with a normal merge, and add a forward commit with the canonical lane identity; do not rewrite or force-push existing history. Update evidence to explain the identity contamination and the purpose-bound wizard file. Run and observe the required Hosted checks on the resulting exact head before handoff. This disposition does not accept or merge PR #1864.
