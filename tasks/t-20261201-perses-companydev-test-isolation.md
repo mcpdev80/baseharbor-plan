@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46561544081", "https://github.com/mcpdev80/baseharbor/actions/runs/46562987687", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-pr1925-handoff.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46561544081", "https://github.com/mcpdev80/baseharbor/actions/runs/46562987687", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-pr1925-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-codex-review-r1.md"]
   - https://github.com/mcpdev80/baseharbor/actions/runs/46547655450
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md
 ---
@@ -29,7 +29,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "h
     <!-- generated:card -->
     **Owner:** Luna (PO handoff) · **Priority:** high  
     **PR:** [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46561544081), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46562987687), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-pr1925-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46561544081), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46562987687), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-pr1925-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -81,3 +81,8 @@ Refresh all sources and claims, implement the fixture isolation in the two funct
 ## Luna-Disposition (2026-12-01)
 
 Flash END receipt verified and lane released. Both required Hosted runs are terminal success at exact head `a775ac601a6b98658299af1c7358a5722fc2ef10`; see [handoff evidence](../evidence/2026-12-01/0428-370-pr1925-handoff.md). PR Selected Checks succeeded on pull_request run 46561544081 via integration 15368. Move to Review; commission independent Codex review of this exact SHA. No acceptance or merge.
+
+
+## Independent Codex review r1 — 2026-12-01
+
+APPROVE on exact PR #1925 head `a775ac601a6b98658299af1c7358a5722fc2ef10`; verdict and witness recorded in [review evidence](../evidence/2026-12-01/0428-370-codex-review-r1.md). Luna confirms current PR head and one-file scope; pull_request run 46561544081 has Affected Go packages job 142350088061 and PR Selected Checks job 142354023046 successful, integration 15368. Workflow-dispatch run 46562987687 succeeded for unit/package, runtime integration and CLI smoke validation. Candidate is technically review-approved; task remains in Review until the authorized merge gate and remote merge are confirmed. No merge or acceptance recorded here.
