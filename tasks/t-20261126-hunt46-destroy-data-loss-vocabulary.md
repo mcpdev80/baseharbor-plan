@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; no active worker)"
-kanban_status: planned
-kanban_lane: ready
+owner: w515-0428-330-destroyvocab
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Two differently-named destructive scopes both delete owned volumes, but the data-loss severity wording is split across…"
 kanban_title: 0428-330 · unify destroy data-loss words
 priority: ""
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker)  
+    **Owner:** w515-0428-330-destroyvocab  
     **PR:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** w515-0428-330-destroyvocab  
 **Priority:** not set  
 **PRs:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
 **Source:** 
@@ -77,3 +76,5 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 ## Handoff to Codeman (2026-11-29)
 
 PR https://github.com/mcpdev80/baseharbor/pull/1888 is open at c16b52dd60aa90bea6f41229ca1d885af8bac1d1. Trusted Plan and PR Selected Checks fail. BHR-4 identifies invalid Go test selection / uncatalogued changed sources in run 46250902398; inspect the current logs and repair on the existing branch before independent review. Preserve the LobeHub worker workspace.
+
+Active claim published in parallel with the verified Flash dispatch on 2026-12-01 under the Owner immediate-start rule. Mission requires the fresh worktree at the exact current PR head, normal develop integration only, purpose-bound tests and no .github changes; preserve all prior worktrees and artifacts.
