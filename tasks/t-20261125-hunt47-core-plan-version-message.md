@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w474-0428-348-sync
-kanban_status: active
-kanban_lane: active
+owner: Luna (CI blockers; w474 END verified)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -17,25 +17,26 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1891]
 sources: []
-blocker: ""
+blocker: "Two independent Hosted blockers on #1891 head 6ec80beeb521cc568ee1319021e7d68145a0ccfc: (1) Owner-scope runner cell lacks zsh for TestEndToEndInstalledZshAndFishWrappers; (2) Candidate-added checks lack atomic/docker/data-capabilities executable declaration, tracked by 0428-367. Trigger: both runner correction and dispatcher fix, then fresh exact-head checks."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w474-0428-348-sync · **Priority:** low  
+    **Owner:** Luna (CI blockers; w474 END verified) · **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
+    **Blocker:** Two independent Hosted blockers on \#1891 head 6ec80beeb521cc568ee1319021e7d68145a0ccfc: (1) Owner-scope runner cell lacks zsh for TestEndToEndInstalledZshAndFishWrappers; (2) Candidate-added checks lack atomic/docker/data-capabilities exec…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w474-0428-348-sync  
+**Owner:** Luna (CI blockers; w474 END verified)  
 **Priority:** low  
 **PRs:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
 **Source:** 
@@ -116,3 +117,8 @@ Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and cur
 
 
 Flash-Nachtrag nach Handoff 1271: PR #1891 Run 46534740754 ist terminal fehlgeschlagen. Job 142257720813 scheitert an fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers` (`cmd/baha/context_terminal_test.go:467`); Job 142257720839 meldet zusätzlich `selected candidate gates missing executable declarations: atomic/docker/data-capabilities`. Das sind zwei unabhängige Blocker: Owner-Queue Runner-Umgebung und Dispatcher-Korrektur 0428-367. Kein unveränderter Rerun. w474 bleibt bis zu gesichertem END im bisherigen Claim; danach Karte auf `blocked`, bis beide Trigger erfüllt sind.
+
+
+## Luna-Disposition nach Handoff 1279 — 2026-12-01
+
+Flash verifizierte w474 END und das Remote-Branch-Ziel `lane-0428-348-versionmsg` auf Merge-Head `6ec80beeb521cc568ee1319021e7d68145a0ccfc`; die Lane ist freigegeben. Run 46534740754 ist terminal fehlgeschlagen: Job 142257720813 wegen fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers`, Job 142257720839 wegen fehlender `atomic/docker/data-capabilities`-Deklaration. `PR Selected Checks` leitet den Go-Fehler weiter. Karte bleibt `blocked`, bis Owner-Runnerkorrektur und 0428-367 gelandet sind; danach frische Exakt-Head-Checks. Kein unveränderter Rerun, keine Annahme oder Merge. Akte: [0428-348 Sync-Handoff](../evidence/2026-12-01/0428-348-sync.md).

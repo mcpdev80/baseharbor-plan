@@ -7,12 +7,12 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (handoff; independent review r2 pending)
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
-priority: ""
+priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1900, mcpdev80/baseharbor#1906]
@@ -23,19 +23,20 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (handoff; independent review r2 pending)  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; independent review r2 pending)  
-**Priority:** not set  
+**Owner:** unassigned  
+**Priority:** high  
 **PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
 <!-- /generated:links -->
@@ -79,7 +80,7 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `docs/cli/applications.md`, `docs/de/cli/applications.md` for the current review-correction round; original delivered paths remain documented in the historical PR diff.
+- Owned files or areas for this correction: `cmd/baha/app_exec.go`, `docs/reference/cli.md`. Do not modify the existing bilingual application pages, regression tests, scripts or workflow files in this round.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
@@ -146,3 +147,12 @@ Worker w466 reports PR #1906 at `7765125bd` with the requested Docs-only correct
 ## Luna disposition — independent review r2, 2026-11-30
 
 Independent Codex review r2 **APPROVE** at exact head `7765125bd2519106c3289a8500ab8e28308ff3d9`; the prior bilingual documentation finding is corrected and no new blocker was found. Hosted run 46520770770 and `PR Selected Checks` succeeded on that head, with Docker and rootless Podman data-capabilities also green. PR #1906 is a valid review candidate; keep this task in `review` because PR #1900 remains open/behind with non-identical extra scope and no merge has occurred. No acceptance/closure or merge is recorded. Full review evidence: [Codex r2 verdict](../evidence/2026-11-30/0428-322-codex-verdict-r2.md).
+
+
+## Luna-Disposition nach 0428-364 — 2026-12-01
+
+#1906 wird als Primärkandidat weitergeführt: es enthält den geforderten Exit-2-Regressionstest und die bilingualen Anwendungstexte; Run 46520770770 ist am Head `7765125bd2519106c3289a8500ab8e28308ff3d9` erfolgreich und Codex r2 hat genau diesen Head APPROVE erteilt. Die Diagnose bestätigt jedoch zwei offene Vertragslücken: der erforderliche Kommentar in `cmd/baha/app_exec.go` fehlt in #1906 und der vorgeschriebene Abschnitt in `docs/reference/cli.md` fehlt (beide Kandidaten änderten stattdessen `docs/cli/applications.md`). #1900 liefert nur den Kommentar als einzigartigen vertragsrelevanten Beitrag; seine übrigen Änderungen sind durch #1906 abgedeckt.
+
+PO-Auftrag für diese Runde: #1906 auf demselben PR um genau den Kommentar und den kanonischen `app exec`-Abschnitt in `docs/reference/cli.md` ergänzen. Shared-doc-Koordination mit 0428-321 beachten, dessen Karte ist wartend und nicht aktiv; nur den `app exec`-Abschnitt ergänzen und fremde Abschnitte erhalten. Keine Änderung an Verhalten, Tests, Workflows oder Gate-Routing. Danach normalen Develop-Merge gemäß Karten-/Ketten-Gates, Hosted-CI am endgültigen exakten Head und frische unabhängige Codex-Review. #1900 offen halten, bis diese Änderungen in einem qualifizierten #1906-Kandidaten nachweisbar sind; danach als Duplikat dispositionieren. Kein Accept oder Merge in dieser Runde.
+
+Read-only Entscheidungsbeleg: [0428-364 PR-Vergleich](../evidence/2026-12-01/0428-364-pr1900-diagnosis.md).
