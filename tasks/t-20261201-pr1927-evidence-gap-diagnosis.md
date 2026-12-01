@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: w544-0428-386-evidencegap
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine the smallest valid way to close the two evidence gaps on existing PR #1927 without treating skipped or cancelled jobs…"
 kanban_title: 0428-386 · diagnose PR 1927 red-first and
 priority: critical
@@ -19,18 +19,19 @@ prs: [mcpdev80/baseharbor#1927]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md"]
 ---
 
-- [ ] t-20261201-pr1927-evidence-gap-diagnosis · CI: diagnose PR 1927 red-first and Podman evidence gaps #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261201-pr1927-evidence-gap-diagnosis · CI: diagnose PR 1927 red-first and Podman evidence gaps #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** w544-0428-386-evidencegap · **Priority:** critical  
     **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** w544-0428-386-evidencegap  
@@ -70,3 +71,5 @@ Determine the smallest valid way to close the two evidence gaps on existing PR #
 ## Handoff
 
 - Send Luna a concise V2 handoff with the report path, exact evidence, and recommended next action. No PR or CI action.
+
+Read-only diagnosis verified and published. Rootless Podman absent at exact candidate; cancelled RED is not usable. Narrow same-PR catalog correction authorized on 0428-287; coordinate scripts/pr-gate-coverage.json with #1928 before dispatch.
