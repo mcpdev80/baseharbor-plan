@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w530-0428-293-destroydiag
-kanban_status: active
-kanban_lane: active
+owner: Luna (independent review; cross-runtime evidence pending)
+kanban_status: review
+kanban_lane: review
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w530-0428-293-destroydiag · **Priority:** normal  
+    **Owner:** Luna (independent review; cross-runtime evidence pending) · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w530-0428-293-destroydiag  
+**Owner:** Luna (independent review; cross-runtime evidence pending)  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -78,3 +79,5 @@ Use failed J-Commerce registration and compare normal/verbose destroy output.
 2026-12-01 Luna-PO-Entscheidung: Historischer Ghost-Claim/Reaktivierungsvorbehalt nach direkter Owner-Vorgabe zur Belegung freier Ready-Arbeit aufgehoben. Neue Lane w530-0428-293-destroydiag; unabhängige Write-Sets und eigene Regressionstests.
 
 Luna-PO-Entscheidung nach V2 2077: Die bislang fehlende source.cmd_baha_runtime_destroy_cause-Abdeckung gehoert als exakt zweckgebundene Katalogzeile in PR #1928 selbst, zusammen mit den Regressionen dieses Tasks. Keine separate Owner-Zeile und kein Baseline-PR. 0428-356 besitzt disjunkte Executor-/Impact-Map-Dateien; 0428-355 besitzt den Planner. w530 darf nur die benoetigte neue Zeile in scripts/pr-gate-coverage.json anfuegen, passende vorhandene Gate-Surfaces aus dem konkreten Testnachweis ableiten, bestehende Zeilen erhalten und Planner/.github/** unveraendert lassen. Erst danach zwei terminale Hosted-Runs am neuen exakten Head wie Flash beauftragt hat; keine Acceptance vor gruener Required-CI und Review.
+
+PO-Disposition nach Flash-Handoff 2161 und Live-Verifikation: Lane w530 ist nach Neustart verschwunden; PR #1928 steht weiterhin OPEN auf exakt 7bb10d043ff562e2f745d982f013f953241ac975. Run 46695403323 ist terminal SUCCESS einschließlich PR Selected Checks und ausgeführtem Docker data-capabilities Gate. Status review statt active, da kein Worker mehr aktiv ist. Keine Acceptance/Merge: Kartenvertrag verlangt bei gemeinsamem Lifecycle-Verhalten unabhängige Docker- und rootless-Podman-Evidence in vorhandener Qualifikation; Run meldet Podman übersprungen. Außerdem unabhängiger Codex-Review erforderlich. Keine große CI starten.
