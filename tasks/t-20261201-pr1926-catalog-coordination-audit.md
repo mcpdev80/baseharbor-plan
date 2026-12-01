@@ -7,9 +7,9 @@ areas: [ci, runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w512-0428-378-catalogaudit
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Establish whether the Trusted Plan failure on PR #1926 can be corrected within its current task and safely coordinated with…"
 kanban_title: "0428-378 · audit #1926 catalog"
 priority: high
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916"]
 ---
 
-- [ ] t-20261201-pr1926-catalog-coordination-audit · CI: audit PR 1926 catalog ownership #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #kind/task
+- [ ] t-20261201-pr1926-catalog-coordination-audit · CI: audit PR 1926 catalog ownership #task #release/v0-4-28 #status/review #view/review #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** w512-0428-378-catalogaudit · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w512-0428-378-catalogaudit  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
 **Source:** 
@@ -72,3 +72,5 @@ None. Read-only diagnosis; do not run tests, builds, or Hosted CI.
 ## Handoff
 
 Refresh all remote witnesses first. Return the exact evidence path, conflict map and one recommended next step. Keep UNKNOWN explicit and stop before mutation.
+
+Read-only audit complete; report: coordinator/evidence/handoff-2026-12-01/0428-378-pr1926-catalog-ownership.md. It establishes that #1926 introduced the trigger for a pre-existing missing catalog row and that #1869/#1918/#1890/#1891 have distinct catalog diffs/failures. Keep this task in review; no product acceptance. The exact mapping row is necessary for 0428-329 acceptance and may be added on the same #1926 PR only under one explicit CI-catalog lane owner, with the other shared-file edits serialized. The report’s “Owner-scope” label is not a general Owner approval gate: coordinator AGENTS reserves .github/**/trigger edits; Plan WORKFLOW assigns catalog ownership to a CI lane. Do not copy #1869’s project_names.go removal into #1926.
