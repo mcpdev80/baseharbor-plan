@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w540-0428-383-diag1929
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Identify why PR #1929 at f748037466ea0f98b0c60cafe085aacfc67f32f3 fails PR Selected Checks even though Docker runtime gates…"
 kanban_title: 0428-383 · diagnose PR 1929 native gate
 priority: "high"
@@ -23,18 +23,18 @@ resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor/pull/1929, https://github.com/mcpdev80/baseharbor/actions/runs/46697287939]
 ---
 
-- [ ] t-20261201-diagnose-1929-native-gate-selection · CI: diagnose PR 1929 native gate selection failure #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-diagnose-1929-native-gate-selection · CI: diagnose PR 1929 native gate selection failure #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w540-0428-383-diag1929 · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1929), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w540-0428-383-diag1929  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 
@@ -75,3 +75,5 @@ None. This is read-only diagnosis; no tests, builds or Hosted CI runs are author
 ## Handoff
 
 Read-only companion diagnosis for active card 0428-286; implementation stays with its current owner. Current witness: PR #1929 head f748037466ea0f98b0c60cafe085aacfc67f32f3, run 46697287939 terminal FAILURE; refresh before work.
+
+Flash verifizierte die gespeicherte Abschlussübergabe und bestätigte die Freigabe von w540 (Event 2276). Read-only Diagnose liegt in evidence/2026-12-01/0428-383-pr1929-native-gate-diagnosis.md; Ergebnis ist reviewbereit. PR #1929 Fehler ist inherited, nächste CI-Host-Diagnose bleibt nicht worker-dispatchbar.
