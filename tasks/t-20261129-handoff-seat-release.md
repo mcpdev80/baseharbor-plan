@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "Re-Review v4 behob die ersten zwei Befunde, fand aber einen neuen BLOCKER: rotate_to wird im PARTIAL-Replay nach Receipt nicht wiederhergestellt. release-lane.py und auto-release.py wurden danach erneut geaendert; der neue Stand ist noch nicht final erklaert oder reviewed. Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. --handoff/--rotate-to bleiben fail-closed gesperrt."
+blocker: "Re-Review v4 behob die ersten zwei Befunde, fand aber einen BLOCKER bei rotate_to im PARTIAL-Replay nach Receipt. Owner meldet die Korrektur; v5 ist mit elf exakten Hashes gepinnt und gezielter unabhaengiger Re-Review ausstehend. Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. --handoff/--rotate-to bleiben fail-closed gesperrt."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md"]
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/blocked #view/blocked #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO hold) · **Priority:** high  
-    **Blocker:** Re-Review v4 behob die ersten zwei Befunde, fand aber einen neuen BLOCKER: rotate\_to wird im PARTIAL-Replay nach Receipt nicht wiederhergestellt. release-lane.py und auto-release.py wurden danach erneut geaendert; der neue Stand ist noch n…  
+    **Blocker:** Re-Review v4 behob die ersten zwei Befunde, fand aber einen BLOCKER bei rotate\_to im PARTIAL-Replay nach Receipt. Owner meldet die Korrektur; v5 ist mit elf exakten Hashes gepinnt und gezielter unabhaengiger Re-Review ausstehend. Kein Host…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md)  
     <!-- /generated:card -->
 

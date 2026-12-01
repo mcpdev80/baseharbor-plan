@@ -106,3 +106,23 @@ The review supplies the full Codex session ID (`01a22e5a-eb5d-77d1-9869-3617fde7
 After the review, `release-lane.py` and `auto-release.py` changed again. Two consecutive measurements at 2026-12-01 15:46 UTC matched `release-lane.py` SHA-256 `67df47add6560465ff2e587510a1c80cc259d0ed2f69152b66f2d96c4c019a92` and `auto-release.py` SHA-256 `1b3d801a022d3eb5599b213f29deea5bc1d3c0a8923ef4f8daf3c342c3755598`; mtimes were 15:46:12Z and 15:45:55Z. These are post-review observations only, not a declared final candidate. Flash reports the Owner is handling the newly found issue; wait for a stable completion handoff and provenance, then pin all eleven files and independently re-review the new exact snapshot.
 
 **Disposition remains blocked:** do not accept, release, or enable `--handoff`. The rotation retry defect is unresolved, this post-review snapshot is not qualified, and the Hosted Coordinator gate and repository transport remain unavailable. Flash confirms the current review is complete and no replacement review should start until the Owner's correction is ready.
+
+## Owner correction v5 and targeted re-review — handoff 2035
+
+Automation reports the third finding (rotation retry after receipt) is corrected. It states the follow-lane name is persisted in both Pending and Receipt, exactly bound on replay, and returned to Flash/Luna; its host drill induced interruption both after Codeman removal and after receipt but before seat release. It reports 53 focused local tests passed. These remain reported local checks only: no Hosted Coordinator gate evidence, acceptance, or permission to enable the path.
+
+Luna measured all eleven review files twice on 2026-12-01 15:48 UTC; both complete measurements matched. This is the v5 snapshot for an immediate read-only independent re-review, focused on persistence and replay of `rotate_to` across the post-receipt PARTIAL window, with the fail-closed gate rechecked:
+
+- `scripts/release-lane.py`: `67df47add6560465ff2e587510a1c80cc259d0ed2f69152b66f2d96c4c019a92`
+- `scripts/release_guard.py`: `08bed30bcbf883e8437e06492aa6c70dd91468315c3b723a293bc2e80af65009`
+- `scripts/release_scope_guard.py`: `2ebd79472a619f9c43a8e91f75b0a3761f8137f4e4faa5bcd5cebbaa695a3b60`
+- `scripts/release_proc_scan.py`: `3d2b4f6f4f9b8f8ae414c7080a83acb05c4f576dd6b3a9b24d9916867453c3af`
+- `scripts/auto-release.py`: `1b3d801a022d3eb5599b213f29deea5bc1d3c0a8923ef4f8daf3c342c3755598`
+- `scripts/ci_head_watch.py`: `3373167cdcb56fe0e02a751b51c2cbf2e375cabfdb65f1d0cdc50542c8dfe70f`
+- `scripts/handoff_events.py`: `054e058b9f93ba5f5082ef981d2d8088f79399a3f9f0c78971721b9c38673684`
+- `scripts/maintenance.py`: `7ae96c84436a5364d1deba423094253c34fd363ddc15e04e1434b93ac4142220`
+- `scripts/runtime_config.py`: `0c4ce741690c82c49be507420225d7137cdcd5bd8a5387f7ed71f2d2c7321a9e`
+- `scripts/v2-handoff.py`: `e52c43f00124e1ef8c3bfe3ca80a05524f49cf40b1163ec3b0df650c9079b99c`
+- `scripts/worker-cleanup.sh`: `e9a121cdb50f086b9afcbcb03018f67f5739cc970cdb7cc7f6f97018a2e6ba67`
+
+Re-review must recheck all eleven pins immediately before starting, supply a complete witness block (full Codex session ID distinct from Codeman ID, model/backend as available, UTC, hashes, exact verdict/findings), and must not run tests/CI or release/cleanup actions. 0428-354 remains **blocked** pending independent verdict, reviewable repository transport, and an existing Hosted Coordinator gate. `--handoff`/`--rotate-to` remain fail-closed; no acceptance or release decision is made now.
