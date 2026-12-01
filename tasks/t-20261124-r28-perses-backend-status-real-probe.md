@@ -7,7 +7,7 @@ areas: [metrics, observability, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w521-0428-263-persesprobe
+owner: w532-0428-263-redforensic
 kanban_status: active
 kanban_lane: active
 kanban_summary: "One definition of the \"real HTTP probe\" behind the Perses three-state status. Witnessed on develop 3ebfb90d:"
@@ -20,15 +20,15 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46670885564"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46670885564", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md"]
 ---
 
 - [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/active #view/active #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w521-0428-263-persesprobe · **Priority:** high  
+    **Owner:** w532-0428-263-redforensic · **Priority:** high  
     **PR:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
     **Needs:** [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
 **Required by:** [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md), [t-20261124-r28-perses-two-status-faces-disagree](t-20261124-r28-perses-two-status-faces-disagree.md)  
-**Owner:** w521-0428-263-persesprobe  
+**Owner:** w532-0428-263-redforensic  
 **Priority:** high  
 **PRs:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
 **Source:** 
