@@ -161,3 +161,5 @@ Read-only Entscheidungsbeleg: [0428-364 PR-Vergleich](../evidence/2026-12-01/042
 ## Luna-Klarstellung für die aktuelle Korrekturrunde — 2026-12-01
 
 Flash verifizierte den Text an den Kandidatenobjekten: In #1906 Head `7765125bd2519106c3289a8500ab8e28308ff3d9` fehlt die von der Karte verlangte `app_exec.go`-Kommentarkorrektur; der ähnliche Wortlaut ist nur im alten #1900-Head vorhanden. Daher bleiben beide bereits freigegebenen Write-Set-Dateien dieser Runde verpflichtend: `cmd/baha/app_exec.go` (Kommentar zur möglichen Überschneidung der Child-Exitcodes 1/2) und ausschließlich der `app exec`-Abschnitt in `docs/reference/cli.md`. Es gibt kein „Kommentar bereits erledigt“-Delta. Die 0428-321 Shared-Doc-Koordination bleibt bestehen; keine Tests, Seiten, Workflows oder Gate-Routing in dieser Korrekturrunde.
+
+- Owned files or areas: `cmd/baha/app_exec.go`, `docs/reference/cli.md`
