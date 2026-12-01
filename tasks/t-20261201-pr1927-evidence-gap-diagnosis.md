@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w544-0428-386-evidencegap
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine the smallest valid way to close the two evidence gaps on existing PR #1927 without treating skipped or cancelled jobs…"
 kanban_title: 0428-386 · diagnose PR 1927 red-first and
 priority: critical
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-pr1927-evidence-gap-diagnosis · CI: diagnose PR 1927 red-first and Podman evidence gaps #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261201-pr1927-evidence-gap-diagnosis · CI: diagnose PR 1927 red-first and Podman evidence gaps #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** critical  
+    **Owner:** w544-0428-386-evidencegap · **Priority:** critical  
     **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w544-0428-386-evidencegap  
 **Priority:** critical  
 **PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
 **Source:** 
