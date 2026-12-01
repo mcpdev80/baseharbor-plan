@@ -45,3 +45,16 @@ Flash reports that `codex-1906-r1` (session `31a428e3`) began the independent re
 ## Review-Scope bestätigt — Flash handoff 2018
 
 Flash verified all eleven file hashes against the published snapshot; all matched with no drift. The six additional files were added to the same running review (`codex-1906-r1`, session `31a428e3`) with the agreed read-only checks. The reviewer session remains busy and no verdict has been delivered. The card remains blocked; no gate or release behavior changed.
+
+## Review verdict and current PO disposition — Flash handoff 2019
+
+The independent Codex review (`evidence/2026-12-01/0428-354-codex-review.md`, SHA-256 `8a0bced17af7daa88a0395bda32a8f37d1eff1adb3b7120c69e8adf119e2264c`) returned **REQUEST-CHANGES** on the exact eleven-file snapshot. It identified two blockers:
+
+1. Handoff `PARTIAL` is not resumable through the normal handoff dispatch, so an interruption after session removal but before the receipt write can strand the operation.
+2. The automatic receipt-dedupe shortcut checks the Codeman session but not the matching OpenCode session ID; the generic already-released branch also accepts identity without that pairing.
+
+The review confirmed that process/CI safeguards and the explicit handoff/rotation kill switch worked, and performed no tests, CI, or release action. The review's own witness section does not provide a full reviewer session ID or backend. Flash reports that the witness supplement was requested; treat that metadata as outstanding.
+
+**Disposition:** keep 0428-354 `blocked`, do not accept, do not release or enable `--handoff`. Flash reports the Owner is correcting the findings directly. No independent review applies to those post-review edits until there is a stable exact snapshot and a fresh review. Hosted Coordinator CI and repository transport remain unavailable.
+
+A post-review hash check at 2026-12-01 15:37 UTC found changes in `release-lane.py`, `release_guard.py`, and `auto-release.py` relative to the reviewed snapshot. Two consecutive reads during this turn also returned different `release-lane.py` hashes (`62846568…` then `93f51e70…`), while its mtime remained near 15:36 UTC. This indicates the working snapshot was not stable during PO reconciliation. Do not treat either read as a final candidate or attribute the edits beyond Flash's report that the Owner is correcting findings. Request a stable, complete hash set and provenance before any re-review or acceptance decision.
