@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 10 |
-| review | 25 |
+| active | 9 |
+| review | 26 |
 | wait | 13 |
 | blocked | 16 |
 | ready | 35 |
@@ -32,7 +32,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md) | 0428 hunt H-V37: reject cross-permission service duplication | active | not set | codex-0428-308-zsh-runner | — | [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904) |
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w482-0428-322-exitdoc | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
-| [t-20261201-diagnose-1928-podman-native-coverage](../tasks/t-20261201-diagnose-1928-podman-native-coverage.md) | CI: diagnose PR 1928 Podman native coverage gap | active | normal | w529-0428-384-diag1928 (session 27e5b577-fc6e-41eb-beab-806fd0539fce) | — | [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928) |
 | [t-20261201-diagnose-1929-native-gate-selection](../tasks/t-20261201-diagnose-1929-native-gate-selection.md) | CI: diagnose PR 1929 native gate selection failure | active | high | w540-0428-383-diag1929 | — | [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929) |
 
 ## Ready for review
@@ -55,6 +54,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-diagnose-1912-current-delta](../tasks/t-20261201-diagnose-1912-current-delta.md) | CLI: refresh PR 1912 delta | review | high | Luna (PO handoff disposition) | — | [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912) |
 | [t-20261201-diagnose-1922-company-dev-provisioning](../tasks/t-20261201-diagnose-1922-company-dev-provisioning.md) | CI: trace company-dev fixture setup | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-1922-pr-context](../tasks/t-20261201-diagnose-1922-pr-context.md) | CI: diagnose PR 1922 event-specific failures | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
+| [t-20261201-diagnose-1928-podman-native-coverage](../tasks/t-20261201-diagnose-1928-podman-native-coverage.md) | CI: diagnose PR 1928 Podman native coverage gap | review | normal | Luna (diagnosis verified; Owner action pending) | — | [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928) |
 | [t-20261201-diagnose-349-oras-bootstrap](../tasks/t-20261201-diagnose-349-oras-bootstrap.md) | CI: diagnose Podman ORAS bootstrap install failure | review | high | w490-0428-371-orasboot | — | [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893) |
 | [t-20261201-pr-followup-qualification-diagnosis](../tasks/t-20261201-pr-followup-qualification-diagnosis.md) | CI: diagnose PR followup qualification evidence | review | high | Luna (PO review) | — | [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892), [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887) |
 | [t-20261201-pr-scrubfresh-family-lane-diagnosis](../tasks/t-20261201-pr-scrubfresh-family-lane-diagnosis.md) | CI: diagnose scrubfresh family lane ownership | review | high | Luna (PO review) | — | [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911), [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1902](https://github.com/mcpdev80/baseharbor/pull/1902) |
