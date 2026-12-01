@@ -33,7 +33,7 @@ evidence: []
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
+**Required by:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
 **Owner:** w479-0428-367-gaterouting  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
