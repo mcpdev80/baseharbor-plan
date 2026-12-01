@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w490-0428-371-orasboot
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine why the exact-head Podman data-capabilities job fails in Install verified ORAS for Core bootstrap, whether the cause…"
 kanban_title: 0428-371 · diagnose Podman ORAS step
 priority: high
@@ -25,19 +25,18 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md
 ---
 
-- [ ] t-20261201-diagnose-349-oras-bootstrap · CI: diagnose Podman ORAS bootstrap install failure #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261201-diagnose-349-oras-bootstrap · CI: diagnose Podman ORAS bootstrap install failure #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w490-0428-371-orasboot · **Priority:** high  
     **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w490-0428-371-orasboot  
 **Priority:** high  
 **PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 
