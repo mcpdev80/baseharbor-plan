@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
+| active | 12 |
 | review | 15 |
 | wait | 12 |
 | blocked | 14 |
-| ready | 45 |
+| ready | 44 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -33,6 +33,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w482-0428-322-exitdoc | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
 | [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | active | not set | w508-0428-329-volheuristic (session 2347d696-6589-45ad-8b98-e71aa5c5b4d2) | — | [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
+| [t-20261201-pr1869-exact-head-diagnosis](../tasks/t-20261201-pr1869-exact-head-diagnosis.md) | CI: diagnose PR 1869 current qualification state | active | high | w511-0428-375-1869refr | — | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261201-pr1918-artifact-journal-extraction](../tasks/t-20261201-pr1918-artifact-journal-extraction.md) | CI: extract the Podman journal from the existing #1918 artifact | active | high | w509-0428-376-artifact (session 1674f9ec-561d-4da5-bad2-e7aebca78f67) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 | [t-20261201-pr1924-second-run-evidence](../tasks/t-20261201-pr1924-second-run-evidence.md) | CI: capture the second qualifying run for PR 1924 | active | not set | w510-0428-367-1924rerun (session 08b5e95f-3d01-4732-926d-6bc3ec3f8cd6) | — | [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
 
@@ -138,7 +139,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-destroy-data-loss-vocabulary](../tasks/t-20261126-hunt46-destroy-data-loss-vocabulary.md) | 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) | ready | not set | Luna (handoff; no active worker) | — | [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | ready | high | Luna | — | — |
-| [t-20261201-pr1869-exact-head-diagnosis](../tasks/t-20261201-pr1869-exact-head-diagnosis.md) | CI: diagnose PR 1869 current qualification state | ready | high | — | — | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261201-pr1918-ownership-defect-analysis](../tasks/t-20261201-pr1918-ownership-defect-analysis.md) | CI: diagnose PR 1918 ownership and defect scope | ready | high | Luna (PO disposition) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | Runtime: analyze existing PR 1918 Podman readiness artifacts | ready | high | Luna (PO disposition) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 
