@@ -7,9 +7,9 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w520-0428-382-1920diag
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Refresh the exact-head evidence behind blocked card 0428-213 and prepare a concise, fact-based decision brief for its expressly…"
 kanban_title: 0428-382 · refresh 1920 blocker
 priority: high
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261121-trust-uninstall-false-green.md]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261121-trust-uninstall-false-green.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-382-pr1920-blocker-diagnosis.md"]
 ---
 
-- [ ] t-20261201-pr1920-blocker-diagnosis · CI: refresh PR 1920 blocker evidence #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/task
+- [ ] t-20261201-pr1920-blocker-diagnosis · CI: refresh PR 1920 blocker evidence #task #release/v0-4-28 #status/review #view/review #area/ci #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** w520-0428-382-1920diag · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261121-trust-uninstall-false-green.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261121-trust-uninstall-false-green.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-382-pr1920-blocker-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w520-0428-382-1920diag  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 
@@ -76,3 +76,5 @@ Provide the evidence path, exact PR head, current blocker evidence and concise O
 ## PO review — 2026-12-01
 
 The diagnosis and bounded options are recorded at `evidence/2026-12-01/0428-382-pr1920-blocker-diagnosis.md`. Its recommended choice remains documentation only; no Owner-reserved catalog/trigger decision or change to card 0428-213 is made.
+
+PO: diagnosis reviewed; 0428-213 catalog/trigger decision remains Owner-reserved. No card-213 or PR action.
