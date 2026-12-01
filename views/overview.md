@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
-| review | 13 |
+| active | 10 |
+| review | 14 |
 | wait | 11 |
 | blocked | 14 |
 | ready | 45 |
@@ -34,7 +34,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
 | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | Runtime: analyze existing PR 1918 Podman readiness artifacts | active | high | w504-0428-374-1918podman | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 | [t-20261201-pr1922-develop-requalification](../tasks/t-20261201-pr1922-develop-requalification.md) | CI: requalify PR 1922 after develop sync | active | high | w500-0428-372-1922requal | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
-| [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | active | high | w503-0428-367-gatefixr6 | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
 
 ## Ready for review
 
@@ -53,6 +52,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-diagnose-1922-company-dev-provisioning](../tasks/t-20261201-diagnose-1922-company-dev-provisioning.md) | CI: trace company-dev fixture setup | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-1922-pr-context](../tasks/t-20261201-diagnose-1922-pr-context.md) | CI: diagnose PR 1922 event-specific failures | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-349-oras-bootstrap](../tasks/t-20261201-diagnose-349-oras-bootstrap.md) | CI: diagnose Podman ORAS bootstrap install failure | review | high | w490-0428-371-orasboot | — | [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893) |
+| [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | review | high | codex-luna-ch | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
 
 ## Waiting for resources
 
