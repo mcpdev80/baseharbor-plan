@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w540-0428-383-diag1929
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Identify why PR #1929 at f748037466ea0f98b0c60cafe085aacfc67f32f3 fails PR Selected Checks even though Docker runtime gates…"
 kanban_title: 0428-383 · diagnose PR 1929 native gate
 priority: "high"
@@ -23,19 +23,18 @@ resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor/pull/1929, https://github.com/mcpdev80/baseharbor/actions/runs/46697287939]
 ---
 
-- [ ] t-20261201-diagnose-1929-native-gate-selection · CI: diagnose PR 1929 native gate selection failure #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261201-diagnose-1929-native-gate-selection · CI: diagnose PR 1929 native gate selection failure #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w540-0428-383-diag1929 · **Priority:** high  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1929), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w540-0428-383-diag1929  
 **Priority:** high  
 **PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 
