@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w529-0428-384-diag1928 (session 27e5b577-fc6e-41eb-beab-806fd0539fce)
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Explain whether and where existing qualification evidence can prove the required rootless-Podman behavior for PR #1928 at…"
 kanban_title: 0428-384 · diagnose PR 1928 Podman native
 priority: "normal"
@@ -23,19 +23,18 @@ resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor/pull/1928, https://github.com/mcpdev80/baseharbor/actions/runs/46695403323]
 ---
 
-- [ ] t-20261201-diagnose-1928-podman-native-coverage · CI: diagnose PR 1928 Podman native coverage gap #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261201-diagnose-1928-podman-native-coverage · CI: diagnose PR 1928 Podman native coverage gap #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Owner:** w529-0428-384-diag1928 (session 27e5b577-fc6e-41eb-beab-806fd0539fce) · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w529-0428-384-diag1928 (session 27e5b577-fc6e-41eb-beab-806fd0539fce)  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
