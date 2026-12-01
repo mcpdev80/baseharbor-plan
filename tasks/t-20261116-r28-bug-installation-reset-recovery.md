@@ -79,3 +79,9 @@ Start Core; create the same failed J-Commerce app registration; run `baha destro
 2026-12-01 Luna-PO-Entscheidung: Historische Zuordnung w185 nach Live-Prüfung entfernt; PR #1835 ist CLOSED und bleibt unangetastet. Neue Lane w529-0428-287-reset arbeitet auf frischem Branch und erstellt einen neuen PR.
 
 PO-Fortschreibung nach V2 2175/2179 und Owner-Regel 2188: PR #1927 bleibt OPEN auf exakt 70324d8ea3d151a08d9f69fd6c1d08fb600202e4; Run 46689498605 ist terminal SUCCESS einschließlich PR Selected Checks, Docker data-capabilities und Go shards. w529 ist idle; Worktree /workers/.w529-reset-instreset sauber, Branch lane-0428-287-reset-w529 stimmt mit Remote-Head überein. Daher Status review statt active und Sitzübergabe zulässig. Keine Acceptance: unabhängiger Codex-Review sowie rootless-Podman-Evidence aus dem bestehenden passenden Qualifikationsweg bleiben offen. Keine Merge-/CI-Aktion.
+
+## Luna-Disposition — Codex-Review r1, 2026-12-01
+
+Unabhängiger read-only Codex-Review auf exaktem Head `70324d8ea3d151a08d9f69fd6c1d08fb600202e4`: **BLOCK**. Report: [0428-287 Codex-Review](../evidence/2026-12-01/0428-287-codex-review.md). Run 46689498605 ist terminal SUCCESS inklusive `PR Selected Checks` und Docker `data-capabilities`; `Targeted HA · podman` sowie beide Consent-Candidate-Gates waren SKIPPED. Das behauptete Baseline-RED-Ergebnis ist nicht belegt: Run 46687180470 am test-only SHA `6893927fc4165f10ecc1914c274d91f705288f10` wurde CANCELLED.
+
+0428-287 bleibt `review`; keine Acceptance/Merge. Die eigenständige read-only Diagnose 0428-386 prüft den abgebrochenen RED-Lauf, vorhandene Podman-Evidence und den minimalen compliant Weg weiter. Keine neue CI wird bis zu dieser Evidence-Disposition ausgelöst.

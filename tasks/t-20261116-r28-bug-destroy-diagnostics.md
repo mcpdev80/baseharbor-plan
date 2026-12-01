@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (independent review; cross-runtime evidence pending)
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (independent review; cross-runtime evidence pending) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (independent review; cross-runtime evidence pending)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -81,3 +82,11 @@ Use failed J-Commerce registration and compare normal/verbose destroy output.
 Luna-PO-Entscheidung nach V2 2077: Die bislang fehlende source.cmd_baha_runtime_destroy_cause-Abdeckung gehoert als exakt zweckgebundene Katalogzeile in PR #1928 selbst, zusammen mit den Regressionen dieses Tasks. Keine separate Owner-Zeile und kein Baseline-PR. 0428-356 besitzt disjunkte Executor-/Impact-Map-Dateien; 0428-355 besitzt den Planner. w530 darf nur die benoetigte neue Zeile in scripts/pr-gate-coverage.json anfuegen, passende vorhandene Gate-Surfaces aus dem konkreten Testnachweis ableiten, bestehende Zeilen erhalten und Planner/.github/** unveraendert lassen. Erst danach zwei terminale Hosted-Runs am neuen exakten Head wie Flash beauftragt hat; keine Acceptance vor gruener Required-CI und Review.
 
 PO-Disposition nach Flash-Handoff 2161 und Live-Verifikation: Lane w530 ist nach Neustart verschwunden; PR #1928 steht weiterhin OPEN auf exakt 7bb10d043ff562e2f745d982f013f953241ac975. Run 46695403323 ist terminal SUCCESS einschließlich PR Selected Checks und ausgeführtem Docker data-capabilities Gate. Status review statt active, da kein Worker mehr aktiv ist. Keine Acceptance/Merge: Kartenvertrag verlangt bei gemeinsamem Lifecycle-Verhalten unabhängige Docker- und rootless-Podman-Evidence in vorhandener Qualifikation; Run meldet Podman übersprungen. Außerdem unabhängiger Codex-Review erforderlich. Keine große CI starten.
+
+## Luna-Disposition — Codex-Review r1, 2026-12-01
+
+Unabhängiger read-only Codex-Review auf exaktem Head `7bb10d043ff562e2f745d982f013f953241ac975`: **BLOCK**. Report: [0428-293 Codex-Review](../evidence/2026-12-01/0428-293-codex-review.md). Run 46695403323 ist SUCCESS mit Docker `data-capabilities`, rootless Podman jedoch übersprungen. Zusätzlich überschreibt `runtime_destroy_report.go:231-245` bei mehreren Providerfehlern wiederholt denselben Summary-Eintrag, sodass nur der letzte Provider in Human/Verbose sichtbar ist; der Mehrfachfall hat keinen Regressionstest.
+
+Korrekturrunde am selben PR #1928: `cmd/baha/runtime_destroy_report.go` muss die Providerursachen vollständig und redigiert zusammenfassen; `cmd/baha/app_destroy_provider_diagnostics_0428_293_test.go` erhält eine Regression mit mindestens zwei fehlerhaften Providern und prüft, dass jede Ursache sichtbar bleibt. Keine Änderungen an Auth/Consent, Gate-Routing, Workflows oder anderen Dateien. Rootless-Podman-Evidence bleibt separat offen; weder Skip noch Docker-Pass gilt als Podman-Nachweis. Status auf `planned`, damit Flash die unabhängige Korrektur sofort zuweisen kann. Nach Änderung: vorgeschriebene Hosted Checks am exakten Head und frischer unabhängiger Codex-Review; keine Acceptance/Merge.
+
+- Owned files or areas: `cmd/baha/runtime_destroy_report.go`, `cmd/baha/app_destroy_provider_diagnostics_0428_293_test.go`
