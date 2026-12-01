@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
+| active | 12 |
 | review | 13 |
 | wait | 11 |
 | blocked | 14 |
-| ready | 46 |
+| ready | 45 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -35,6 +35,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-pr1869-exact-head-diagnosis](../tasks/t-20261201-pr1869-exact-head-diagnosis.md) | CI: diagnose PR 1869 current qualification state | active | high | w505-0428-375-1869diag | — | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | Runtime: analyze existing PR 1918 Podman readiness artifacts | active | high | w504-0428-374-1918podman | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 | [t-20261201-pr1922-develop-requalification](../tasks/t-20261201-pr1922-develop-requalification.md) | CI: requalify PR 1922 after develop sync | active | high | w500-0428-372-1922requal | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
+| [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | active | high | w506-0428-367-gatefixr7 | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
 
 ## Ready for review
 
@@ -138,7 +139,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | ready | high | Luna | — | — |
 | [t-20261201-pr1918-ownership-defect-analysis](../tasks/t-20261201-pr1918-ownership-defect-analysis.md) | CI: diagnose PR 1918 ownership and defect scope | ready | high | Luna (PO disposition) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
-| [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | ready | high | — | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
 
 ## By release
 
