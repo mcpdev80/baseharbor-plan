@@ -7,9 +7,9 @@ areas: [coordination, tooling]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w517-0428-354-handoffrel
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO hold)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
 kanban_title: 0428-354 · safe handoff-based lane
 priority: "high"
@@ -17,23 +17,24 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: ""
+blocker: "Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator; zudem weichen END-Hashes fuer release-lane.py und board/acceptance.json vom Live-Arbeitsbaum ab. Resume nach Owner-scope Gate/Transport und geklaerter Hash-Provenienz."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md"]
 ---
 
-- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/active #view/active #area/coordination #area/tooling #kind/task
+- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/blocked #view/blocked #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
-    **Owner:** w517-0428-354-handoffrel · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md)  
+    **Owner:** Luna (PO hold) · **Priority:** high  
+    **Blocker:** Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator; zudem weichen END-Hashes fuer release-lane.py und board/acceptance.json vom Live-Arbeitsbaum ab. Resume nach Owner-scope Gate/Transport und geklaerter Hash-Provenienz.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w517-0428-354-handoffrel  
+**Owner:** Luna (PO hold)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -93,3 +94,5 @@ PO disposition 2026-12-01: no local-test exception. Required hosted Coordinator 
 PO disposition 2026-12-01 (source verified): The Owner's 13:40/13:42 UTC messages in the Flash pane expressly override Luna STOP 1858 for this Coordinator-maintenance task. The source and interpretation are recorded in `evidence/2026-12-01/0428-354-owner-override.md`. w517 is authorized to continue the bounded `scripts/release-lane.py` defect work under this card. No local tests, `.github/**` changes, CI/review bypass, or lane release without exact END/preservation evidence. Keep the claim active; if the existing Hosted Coordinator gate or repository transport prevents qualification/publication, report the precise gap and stop before crossing card scope.
 
 Luna: Owner-Override belegt; w517 arbeitet im 354-Write-Set weiter. Keine lokalen Tests oder .github-Änderungen; END und Erhaltungsnachweis vor Freigabe.
+
+Luna: END und Lane-Freigabe zur Kenntnis genommen. Keine Abnahme: 2 von 4 Live-Hashes weichen ab; lokale 16/16 sind keine Hosted-Evidence. Abweichungen/Zeitzone durch Flash klaeren.
