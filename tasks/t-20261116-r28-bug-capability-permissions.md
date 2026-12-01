@@ -7,9 +7,9 @@ areas: [security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w499-0428-291-cappermsr2
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -20,21 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/45908303397", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/46574545161", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md"]
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/active #view/active #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/planned #view/ready #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** w499-0428-291-cappermsr2 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45908303397), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w499-0428-291-cappermsr2  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
@@ -71,7 +72,7 @@ Init J-Commerce and inspect queue default, Runtime API operation discovery and l
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, `cmd/baha/app_init_wizard.go` (purpose-bound addition per Luna scope correction below).
+- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_prompts.go` (purpose-bound addition for the visible preselection reason), `cmd/baha/app_init_runtime_permission_scope_test.go`, `cmd/baha/app_init_wizard.go` (purpose-bound addition per earlier Luna disposition).
 - Shared files: none; preserve the PR #1864 branch and integrate `origin/develop` only with a normal merge.
 - Coordinate any newly discovered shared CLI, wizard, lifecycle or provider file with its current owner before changing it; do not broaden permissions.
 
@@ -116,3 +117,12 @@ Flash reports forward commit `882ad82bd3` on top of `63a2d9df51`, authored with 
 ## Luna review handoff (2026-12-01)
 
 PR #1864 is at exact head 882ad82bd31da37e84ae8d6b78ebf2441330684e. Run 46574545161 completed success on this head; run 46571270388 completed success on parent 63a2d9df5103b5bd93fd8a76792bf4bc69a50e93. GitHub reports identical tree SHA 32db66bb8595fbc72cda078d5e6788c4a043b1a6 for both; PR Selected Checks succeeded on both. Current PR diff is exactly the four authorized files. The current run executed Docker data-capabilities successfully; Podman and HA lanes were skipped. Independent review must assess acceptance criteria and confirm skipped runtime lanes are not applicable to this wizard-only change. Do not accept or merge before independent review.
+
+
+## Luna-Disposition nach unabhängiger Review r2 — 2026-12-01
+
+Review r2 von PR #1864 fordert Änderungen: Der geforderte Default-Wirkpfad ist noch nicht implementiert; `app_init_selection.go` setzt keinen Messaging-Queue-Default, und die Ein-Instanz-Promptlogik zeigt keinen Defaultgrund. Die vorhandenen positiven Tests tippen die Auswahl manuell. Außerdem fehlt der geforderte Hosted Red-first-Nachweis; Compile-Abwesenheit ist kein roter Lauf. Details stehen in [Review r2](../evidence/2026-12-01/0428-291-codex-review-r2.md).
+
+Ich requeue die bestehende Karte und erweitere den Write-Set zweckgebunden um `cmd/baha/app_init_prompts.go`, damit Default und sichtbarer Grund gemeinsam umgesetzt und getestet werden. Exakter Write-Set: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_prompts.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, `cmd/baha/app_init_wizard.go`. Keine zusätzlichen Dateien, keine Änderung an runtime.create-Grenzen, optionalem Verhalten bei fehlender/ambiger Evidenz oder Auth/Consent.
+
+Red-first ist Hosted-only: zuerst die deterministische Regression als Test-only Vorwärtscommit auf demselben PR-Kandidaten, passenden Hosted-Lauf bis terminal beobachten und den exakten Baseline-FAIL belegen; danach die Produktkorrektur in demselben PR und frische Hosted-Prüfungen auf dem exakten End-Head. Keine lokalen Tests, kein Force-Push/Cherry-pick, kein PR-Accept oder Merge. PR #1864 bleibt der einzige Kandidat.
