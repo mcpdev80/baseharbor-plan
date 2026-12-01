@@ -127,3 +127,10 @@ The END's `utc: 2026-12-01T14:20:00Z` is inconsistent with the observed host clo
 ## Updated PO blocker
 
 The two hash discrepancies now have a plausible, independently checked explanation: the explicit fail-closed Owner guard in `release-lane.py` and the normal release receipt in `board/acceptance.json`. This resolves provenance only; it does not qualify the new handoff path. 0428-354 remains **blocked** because no Hosted Coordinator gate or coordinator Git transport exists, and the handoff path is deliberately disabled until SHA/evidence/rotation validation is repaired and independently reviewed. Resume trigger: provide the authorized repository transport and Hosted gate, then review and qualify the exact revised candidate. The w517 local 16/16 and full-suite results remain non-acceptance evidence.
+
+
+## Second release-lane delta — 2026-12-01
+
+Flash's follow-up (handoff 1902) reports a second Owner-directed correction. I independently measured `scripts/release-lane.py` at SHA-256 `7828acdecaed71e7eb3b6660e27c4ec9e3848f611d46babae080ce07d07aabec`, mtime `2026-12-01 14:39:18 +0100`, and verified lines 736–744 fail closed on PARTIAL resume unless the receipt matches both `session_id` and `opencode_id` and contains a non-empty lane name. This is stronger identity verification than the prior `5e1fe66a…` snapshot. The `--handoff` path remains disabled at line 575. The worker's original END hash remains historical; the later Owner edits are not part of w517's candidate or acceptance evidence.
+
+Disposition unchanged: card 0428-354 remains **blocked** pending authorized Git transport, an existing Hosted Coordinator gate, and independent review/qualification of any future exact candidate. The latest guard was reported py_compile/isolated-tested by Owner; Luna did not run tests. Do not re-enable `--handoff` or accept local test results.
