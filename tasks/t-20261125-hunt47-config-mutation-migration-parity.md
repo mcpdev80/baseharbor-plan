@@ -18,9 +18,9 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1893]
 sources: []
 blocker: ""
-wait_reason: "Await the 0428-367 trusted-base planner correction and resolution of current required exact-head check failures: the 0428-327 zsh/fish runner blocker and Podman ORAS installation step exit 22 (root cause unknown). After those triggers, refresh develop and candidate, then run exact-head Hosted qualification."
+wait_reason: "Await the 0428-367 trusted-base planner correction and resolution of the 0428-327 missing-zsh/fish runner failure. The Podman ORAS exit 22 is diagnosed as a transient GitHub release-CDN HTTP 618 on valid ORAS v1.3.6 asset (see 0428-371 evidence); do not rerun old head 6164f3e6ac. After prerequisites, refresh develop and candidate, then run required exact-head Hosted qualification."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go
 ---
 
@@ -28,9 +28,9 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
     <!-- generated:card -->
     **Owner:** Luna (PO handoff) · **Priority:** low  
     **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
-    **Waiting:** Await the 0428-367 trusted-base planner correction and resolution of current required exact-head check failures: the 0428-327 zsh/fish runner blocker and Podman ORAS installation step exit 22 (root cause unknown). After those triggers, ref…  
+    **Waiting:** Await the 0428-367 trusted-base planner correction and resolution of the 0428-327 missing-zsh/fish runner failure. The Podman ORAS exit 22 is diagnosed as a transient GitHub release-CDN HTTP 618 on valid ORAS v1.3.6 asset (see 0428-371 evi…  
     **Needs:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
