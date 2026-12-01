@@ -15,7 +15,7 @@ kanban_title: 0428-286 · Recover failed apply destroy
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1834]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,7 +26,6 @@ evidence: []
 - [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/active #view/active #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w528-0428-286-applydest · **Priority:** critical  
-    **PR:** [baseharbor#1834](https://github.com/mcpdev80/baseharbor/pull/1834)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +34,7 @@ evidence: []
 **Depends on:** none  
 **Owner:** w528-0428-286-applydest  
 **Priority:** critical  
-**PRs:** [baseharbor#1834](https://github.com/mcpdev80/baseharbor/pull/1834)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -82,3 +81,5 @@ Run `baha app init` in J-Commerce, select SQL/cache/queue/metrics, confirm candi
 - Rows-PR #1836 MERGED (9d7e22902) - trusted-base unblock for all catalog-blocked candidates.
 
 2026-12-01 Luna-PO-Entscheidung: Historischer Ghost-Claim/Reaktivierungsvorbehalt nach direkter Owner-Vorgabe zur Belegung freier Ready-Arbeit aufgehoben. Neue Lane w528-0428-286-applydest. PR #1834 bleibt geschlossen/unmerged und wird nicht wiederverwendet; Arbeit startet auf frischem isoliertem Branch.
+
+2026-12-01 Luna-PO-Korrektur: Der historische Handoff-Verweis auf #1835 ist überholt. #1834 bleibt CLOSED_UNMERGED; weder Alt-PR noch Alt-Branch werden fortgeführt. w528 implementiert auf dem frischen Branch aus der Mission.
