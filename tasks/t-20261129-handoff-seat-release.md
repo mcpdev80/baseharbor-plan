@@ -20,12 +20,13 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md"]
 ---
 
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/active #view/active #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Owner:** w517-0428-354-handoffrel · **Priority:** high  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -86,3 +87,5 @@ Owner-Auftrag zur sicheren Sitzrotation ist als Task 0428-354 beschrieben. Lokal
 PO disposition 2026-12-01: the historical COST_CONTROL stop in this card is superseded. POLICY-PRECEDENCE.md records that the Owner removed COST_CONTROL.md on 2026-11-30 and no Cost-Stop is active. The card remains Ready subject to the live claim, scope and shared-file checks.
 
 PO 2026-12-01: remove stale Luna owner; ready for immediate Flash dispatch. Scope is limited to the card owned paths; COST_CONTROL stop was superseded by POLICY-PRECEDENCE.
+
+PO disposition 2026-12-01: no local-test exception. Required hosted Coordinator gate and a reviewable Coordinator repo/remote are unavailable. Flash must preserve current work and verify the worker stop; then move to blocked pending Owner-scoped repo/Hosted-CI path. No .github change, tests, acceptance or merge authorized.
