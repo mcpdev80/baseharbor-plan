@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w484-0428-368-1922ctx
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Diagnose the distinct failures observed on PR #1922 at one source SHA: the pullrequest attempt fails the zsh wrapper test, while…"
 kanban_title: 0428-368 · diagnose 1922 event split
 priority: high
@@ -24,19 +24,18 @@ evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46547655450, http
 ---
 
 
-- [ ] t-20261201-diagnose-1922-pr-context · CI: diagnose PR 1922 event-specific failures #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261201-diagnose-1922-pr-context · CI: diagnose PR 1922 event-specific failures #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w484-0428-368-1922ctx · **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46537026927), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46537027021)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w484-0428-368-1922ctx  
 **Priority:** high  
 **PRs:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
 **Source:** 

@@ -7,10 +7,10 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO handoff)
-kanban_status: review
-kanban_lane: review
-kanban_summary: Fix the candidate-only gate dispatcher so a gate selected by the trusted base plan remains a required trusted/native check and…
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: Correction round after independent Codex review r1 returned REQUEST-CHANGES.
 kanban_title: 0428-367 · separate trusted base and
 priority: "high"
 depends_on: []
@@ -23,19 +23,20 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md"]
 ---
 
-- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO handoff) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
-**Owner:** Luna (PO handoff)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 
@@ -43,18 +44,21 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 ## Goal
 
+Correction round after independent Codex review r1 returned REQUEST-CHANGES.
+
 Fix the candidate-only gate dispatcher so a gate selected by the trusted base plan remains a required trusted/native check and is not incorrectly required to appear in the candidate-only manifest. Candidate-only additions must continue to fail closed unless they have valid executable declarations.
 
 
 ## Scope
 
-- In scope: `scripts/pr-candidate-gate-dispatch.py` and `scripts/test_pr_candidate_advisory.py`. Refresh current develop and the affected PR states before implementation. Correct `required_gates` so the candidate-only executor input is the selected candidate gate set minus trusted base gates; preserve trusted requirements for the existing final-check/native path.
+- In scope: `scripts/pr-candidate-gate-dispatch.py` and `scripts/test_pr_candidate_advisory.py`. Refresh current develop and the affected PR states before implementation. Correct `required_gates` so the candidate-only executor input is the selected candidate gate set minus trusted base gates; preserve trusted requirements for the existing final-check/native path. `trusted_base_gates()` must derive trusted IDs from the verified trusted base catalog/state, never from `scripts/pr-gate-coverage.json` in the candidate working tree. A candidate must not be able to edit that catalog to relabel gates as trusted.
 - Out of scope: `.github/**`, `scripts/pr-gate-coverage.json`, `scripts/pr-candidate-gate-checks.json`, `scripts/pr-gate-plan.py`, trusted final-check/workflow changes, any edits to PR #1868/#1890/#1891 branches, manifest row additions, broad fallback, merge/acceptance of the affected PRs.
 
 
 ## Acceptance
 
-- A trusted-base selected gate absent from the candidate-only manifest is not rejected as a missing candidate declaration, and remains in the exact trusted required set.
+- A trusted-base selected gate absent from the candidate-only manifest is not rejected as a missing candidate declaration, and remains in the exact trusted/native required set and is still executed there.
+- Regression evidence demonstrates that candidate edits to `scripts/pr-gate-coverage.json` cannot change the trusted base gate IDs or remove any native required gate.
 - A genuinely candidate-only gate is still selected and executed from its valid typed declaration; missing, malformed, duplicate or unmatched candidate declarations still fail closed.
 - Add regression cases for both behaviors to `scripts/test_pr_candidate_advisory.py`; do not weaken existing authorization, bounded-executor, or final-check tests.
 - Record exact test IDs and existing CI jobs that execute them. Hosted checks on the exact new PR head must include the focused Python/planner tests and PR Selected Checks; no broad native/runtime matrix unless the changed paths actually select it.
@@ -72,6 +76,10 @@ Fix the candidate-only gate dispatcher so a gate selected by the trusted base pl
 - Owned files or areas: `scripts/pr-candidate-gate-dispatch.py`, `scripts/test_pr_candidate_advisory.py`.
 - Shared files: none; do not edit the manifests, gate planner, workflows or the three affected product PRs.
 
+
+## Review finding r1
+
+Independent Codex review of PR #1924 at `7cc13988746e772c8d33ab4d760cfc3d83a50793` returned REQUEST-CHANGES: `trusted_base_gates()` read `scripts/pr-gate-coverage.json` from the candidate working tree, allowing candidate-controlled gate relabeling; the empty candidate-return assertion did not prove that native required gates remain selected/executed. Correct only the owned two-file write set and obtain fresh exact-head Hosted CI and independent review.
 
 ## Handoff
 
