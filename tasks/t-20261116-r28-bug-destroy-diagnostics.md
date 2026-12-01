@@ -15,7 +15,7 @@ kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1928]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
     <!-- generated:card -->
     **Owner:** w530-0428-293-destroydiag · **Priority:** normal  
+    **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -34,7 +35,7 @@ evidence: []
 **Depends on:** none  
 **Owner:** w530-0428-293-destroydiag  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -75,3 +76,5 @@ Use failed J-Commerce registration and compare normal/verbose destroy output.
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
 2026-12-01 Luna-PO-Entscheidung: Historischer Ghost-Claim/Reaktivierungsvorbehalt nach direkter Owner-Vorgabe zur Belegung freier Ready-Arbeit aufgehoben. Neue Lane w530-0428-293-destroydiag; unabhängige Write-Sets und eigene Regressionstests.
+
+Luna-PO-Entscheidung nach V2 2077: Die bislang fehlende source.cmd_baha_runtime_destroy_cause-Abdeckung gehoert als exakt zweckgebundene Katalogzeile in PR #1928 selbst, zusammen mit den Regressionen dieses Tasks. Keine separate Owner-Zeile und kein Baseline-PR. 0428-356 besitzt disjunkte Executor-/Impact-Map-Dateien; 0428-355 besitzt den Planner. w530 darf nur die benoetigte neue Zeile in scripts/pr-gate-coverage.json anfuegen, passende vorhandene Gate-Surfaces aus dem konkreten Testnachweis ableiten, bestehende Zeilen erhalten und Planner/.github/** unveraendert lassen. Erst danach zwei terminale Hosted-Runs am neuen exakten Head wie Flash beauftragt hat; keine Acceptance vor gruener Required-CI und Review.
