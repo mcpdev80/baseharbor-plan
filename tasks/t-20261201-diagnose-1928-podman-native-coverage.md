@@ -1,0 +1,78 @@
+---
+id: t-20261201-diagnose-1928-podman-native-coverage
+card_number: "0428-384"
+card_short_title: "diagnose PR 1928 Podman native"
+type: task
+areas: [ci]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: "Explain whether and where existing qualification evidence can prove the required rootless-Podman behavior for PR #1928 at…"
+kanban_title: 0428-384 · diagnose PR 1928 Podman native
+priority: "normal"
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: [mcpdev80/baseharbor#1928]
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: [https://github.com/mcpdev80/baseharbor/pull/1928, https://github.com/mcpdev80/baseharbor/actions/runs/46695403323]
+---
+
+- [ ] t-20261201-diagnose-1928-podman-native-coverage · CI: diagnose PR 1928 Podman native coverage gap #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** normal  
+    **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** normal  
+**PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Explain whether and where existing qualification evidence can prove the required rootless-Podman behavior for PR #1928 at `7bb10d043ff562e2f745d982f013f953241ac975`; identify the smallest safe next step without triggering CI.
+
+## Scope
+
+- In scope:
+- Execution: read-only.
+- Refresh PR #1928 head, `develop`, run 46695403323 and its selected runtime checks; inspect the exact gate plan, run artifacts and current task contract 0428-293.
+- Determine why Podman was skipped, whether an existing hosted run on the same candidate provides valid rootless-Podman evidence, and which existing qualification route can cover the card’s criterion.
+- Keep this bounded to evidence/routing diagnosis; independent Codex review of 0428-293 proceeds separately.
+- Out of scope:
+- Product, test, catalog, workflow, branch or Plan-card edits; local tests/builds; CI triggers/reruns; PR comments/reviews; merge or acceptance.
+- Do not alter or weaken required checks, and do not start a large CI run.
+
+## Acceptance
+
+- Record exact live PR/develop SHAs, run/job IDs, terminal outcomes, Docker execution and Podman skip reason.
+- Establish whether any existing same-SHA rootless-Podman evidence is valid for this task; cite the run/job or state NONE.
+- Recommend exactly one next action and identify its owner/file boundary; mark unknown evidence UNKNOWN.
+- Save a redacted report at `evidence/2026-12-01/0428-384-pr1928-podman-coverage-diagnosis.md` in baseharbor-plan and send Luna a short V2 handoff.
+
+## Required checks
+
+None. This is read-only diagnosis; no tests, builds or Hosted CI runs are authorized.
+
+## Dependencies and file ownership
+
+- Owned files or areas: none; GitHub metadata/logs and read-only source inspection only.
+- Shared files: none; do not modify any product or CI file.
+- Evidence: evidence/2026-12-01/0428-384-pr1928-podman-coverage-diagnosis.md.
+
+## Handoff
+
+Read-only evidence diagnosis for card 0428-293; does not replace its separate Codex review. Current witness: PR #1928 head 7bb10d043ff562e2f745d982f013f953241ac975, run 46695403323 terminal SUCCESS with Docker selected runtime and Podman skipped; refresh before work.
