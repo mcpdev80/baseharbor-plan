@@ -1,7 +1,7 @@
 ---
 id: t-20261201-diagnose-1922-pr-context
 card_number: "0428-368"
-card_short_title: "diagnose PR 1922 Perses probe"
+card_short_title: "diagnose 1922 event split"
 type: task
 areas: [ci]
 release: v0.4.28
@@ -10,8 +10,8 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "Determine why the Perses dashboard tests require probe target company-dev on PR #1922 and fail in its PR-context validation…"
-kanban_title: 0428-368 · diagnose PR 1922 Perses probe
+kanban_summary: "Diagnose the distinct failures observed on PR #1922 at one source SHA: the pullrequest attempt fails the zsh wrapper test, while…"
+kanban_title: 0428-368 · diagnose 1922 event split
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -23,7 +23,8 @@ resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46547655450, https://github.com/mcpdev80/baseharbor/actions/runs/46545814431, https://github.com/mcpdev80/baseharbor/actions/runs/46537026927, https://github.com/mcpdev80/baseharbor/actions/runs/46537027021]
 ---
 
-- [ ] t-20261201-diagnose-1922-pr-context · CI: diagnose PR 1922 Perses probe target #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+
+- [ ] t-20261201-diagnose-1922-pr-context · CI: diagnose PR 1922 event-specific failures #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
@@ -43,21 +44,22 @@ evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46547655450, http
 
 ## Goal
 
-Determine why the Perses dashboard tests require probe target `company-dev` on PR #1922 and fail in its PR-context validation while comparable develop-push runs pass. Recommend whether the cause belongs in the existing task, a test fixture, or an Owner-scope runner/CI correction.
+Diagnose the distinct failures observed on PR #1922 at one source SHA: the `pull_request` attempt fails the zsh wrapper test, while the separate `workflow_dispatch` validation fails a Perses test because `company-dev` is not configured. Determine the responsible event-specific setup or runner prerequisites and give one scoped recommendation.
 
 ## Scope
 
 - Execution: read-only.
-- In scope: PR #1922 at `9c0c78297c5b264502736997b1f1b1f4fd43bc71`, current `develop` at `96f18baafd6cf25705a6c6c13324ca5de06324a9`, Hosted runs 46547655450 and 46545814431, and develop-push runs 46537026927 and 46537027021. Inspect logs, event context, existing workflow/fixture setup, and the exact affected test source.
-- First verify Run 46545814431 pull_request attempt 2 and job 142313944834 reach a terminal result on the named SHA; if it is still running, observe it to terminal before concluding.
-- Explain whether `company-dev` is absent due to PR-event setup, a test-fixture contract, an isolation/tmp collision, or another measured cause. Keep the zsh/fish runner-cell failure separate and identify its existing Owner-queue tracking; do not fold that issue into this diagnosis.
+- In scope: PR #1922 at `9c0c78297c5b264502736997b1f1b1f4fd43bc71`, develop at `96f18baafd6cf25705a6c6c13324ca5de06324a9`, PR run 46545814431 attempt 2 / job 142313944834, workflow_dispatch run 46547655450 / job 142309321802, and develop-push runs 46537026927 and 46537027021. Inspect logs, event context, existing workflow/fixture setup, and the exact affected test source.
+- Measured PR run 46545814431 is terminal failure on the named SHA; its `PR · Affected Go packages` log fails `TestEndToEndInstalledZshAndFishWrappers` and contains an audit-directory `mkdir` warning. It has no observed `company-dev` failure line. Measured workflow_dispatch run 46547655450 is terminal failure on the same SHA; its `validate` job fails `TestBahaStatusDatabaseDashboardsExposesUnavailableDatabases` at `app_perses_cli_test.go:506/:563` because target `company-dev` is unconfigured, with a related audit-directory warning.
+- Compare event profiles and fixture/probe-target setup with the successful develop-push evidence. Determine whether `/tmp` audit warnings are causal failures or separate output; cite the logs.
+- Keep the zsh/fish prerequisite issue separate; it is already tracked as Owner-scope blocker on 0428-327/#1890. Identify but do not modify that task.
 - Out of scope: edits to product, tests, fixtures, CI/workflows, or runner configuration; local tests; CI triggers/reruns; PR comments/reviews/acceptance/merge; changing task 0428-322.
 
 ## Acceptance
 
-- Record exact live PR head, develop SHA, and terminal state/head of every cited run. Mark any still-running or stale evidence explicitly.
-- Name the failing test IDs, job IDs, and relevant log lines from each terminal PR-context run; compare their fixture/setup with the successful develop-push evidence.
-- Distinguish the `company-dev` probe-target failure from `/tmp` reveal-audit collision and zsh/fish prerequisite failures; do not attribute an issue without a witness.
+- Record exact live PR head, develop SHA, and terminal state/head of every cited run. Mark any stale evidence explicitly.
+- Name each failing test, job ID, and relevant log lines by run/event; do not describe the two event runs as one repeated failure.
+- Compare the PR `pull_request` run and the `workflow_dispatch` run with develop-push runs; distinguish missing `company-dev`, missing shell prerequisite, and the audit-directory warning.
 - Give one narrow recommendation with owner/scope classification and identify any required Owner-queue decision; otherwise mark the unresolved cause UNKNOWN.
 - Save the report at `evidence/2026-12-01/0428-368-pr1922-context.md` in baseharbor-plan.
 
@@ -68,9 +70,9 @@ Determine why the Perses dashboard tests require probe target `company-dev` on P
 ## Dependencies and file ownership
 
 - Owned files or areas: none; GitHub metadata/logs and existing source/runner configuration only.
-- Shared files: none. Do not edit task 0428-322 or its PR.
+- Shared files: none. Do not edit task 0428-322 or 0428-327.
 - Evidence output: one report at `evidence/2026-12-01/0428-368-pr1922-context.md` in baseharbor-plan.
 
 ## Handoff
 
-Dispatch after this card is published and Flash verifies the unique claim. A live run may be observed while it completes; no wait for unrelated PRs. Record the evidence path and one-line recommendation; no implementation or CI action.
+Dispatch after this card is published and Flash verifies the unique claim. Record the evidence path and one-line recommendation; no implementation or CI action.
