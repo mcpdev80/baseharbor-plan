@@ -13,7 +13,7 @@ blocker: ""
 kanban_lane: wait
 kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption…"
 kanban_title: 0428-326 · consume never-delivered proof
-priority: ""
+priority: normal
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1868, mcpdev80/baseharbor-plan#189]
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (CI follow-up)  
+    **Owner:** Luna (CI follow-up) · **Priority:** normal  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
     **Waiting:** PR \#1868 head c7e4ec74cf0cc432aedc03dfa57d2590ac43d6a5 passed the trusted-base checks but failed Candidate-added checks and PR Selected Checks because the candidate dispatcher demands declarations for trusted-base atomic/docker and atomic/…  
     **Needs:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Owner:** Luna (CI follow-up)  
-**Priority:** not set  
+**Priority:** normal  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
 **Source:** 
 <!-- /generated:links -->

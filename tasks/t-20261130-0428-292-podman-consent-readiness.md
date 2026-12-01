@@ -12,7 +12,7 @@ kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
-priority: high
+priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1918]
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "h
 
 - [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
     **Blocker:** The readiness failure is in the production Apply/Admit path, outside this task’s sole test-file write set; Owner scope decision required before any production-path work.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md)  
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "h
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-apply-consent-ux](t-20261116-r28-bug-apply-consent-ux.md)  
 **Owner:** unassigned  
-**Priority:** high  
+**Priority:** critical  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
 <!-- /generated:links -->
