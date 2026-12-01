@@ -83,3 +83,5 @@ Allow a completed worker lane to release its Codeman seat after a durable, indep
 - Report branch, exact pushed SHA, hosted test run IDs/status, changed files, evidence path, and whether any owner-scope gate trigger is missing. Final acceptance and CI status for the worker's original product task remain separate.
 
 Owner-Auftrag zur sicheren Sitzrotation ist als Task 0428-354 beschrieben. Lokale COST_CONTROL stoppt Coordinator-Implementierung bis zur Klaerung der Kostenaufteilung; daher vorerst kein Worker-Dispatch. Evidence, bestehende PRs und Arbeitsstaende erhalten.
+
+PO disposition 2026-12-01: the historical COST_CONTROL stop in this card is superseded. POLICY-PRECEDENCE.md records that the Owner removed COST_CONTROL.md on 2026-11-30 and no Cost-Stop is active. The card remains Ready subject to the live claim, scope and shared-file checks.

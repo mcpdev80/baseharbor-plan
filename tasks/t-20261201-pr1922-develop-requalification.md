@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1922", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-pr1922-requalification.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1922", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-pr1922-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-w516-terminal-check.md"]
 ---
 
 - [ ] t-20261201-pr1922-develop-requalification · CI: requalify PR 1922 after develop sync #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1922), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-pr1922-requalification.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1922), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-pr1922-requalification.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-w516-terminal-check.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -77,3 +77,8 @@ Dispatch after this card is published and a unique claim is verified. Handoff mu
 ## PO-Disposition — 2026-12-01
 
 Worker evidence satisfies this card's bounded requalification/reporting scope. Exact candidate head is `55afd4ed42adf6791d5d1284bc428bf727d5bbae`; workflow_dispatch run `46626470004` completed successfully and confirmed the two Perses tests pass. Required PR run `46609893380` is terminal failure because `TestEndToEndInstalledZshAndFishWrappers` cannot find zsh in the runner. This is the separately tracked 0428-327 runner prerequisite; do not treat the PR as qualified or accepted. The qualification handoff is in review, while PR #1922 remains blocked from acceptance/merge pending the applicable required check and independent review. Lane evidence is published at [0428-372 requalification](../evidence/2026-12-01/0428-372-pr1922-requalification.md).
+
+
+## Supplemental terminal check — 2026-12-01
+
+Flash independently verified w516 report: PR #1922 exact head `55afd4ed42adf6791d5d1284bc428bf727d5bbae`, pull_request run `46609893380` terminal FAILURE (zsh prerequisite tracked by 0428-327 and ORAS HTTP 618 transient in docker/data-capabilities); workflow_dispatch run `46626470004` terminal SUCCESS with Perses company-dev tests green. The ORAS failure is an additional exact-head qualification failure; rerun required PR checks after the 0428-327 zsh fix. Card remains in review and PR #1922 is not qualified/accepted. Full lane receipt: [w516 terminal check](../evidence/2026-12-01/0428-372-w516-terminal-check.md).
