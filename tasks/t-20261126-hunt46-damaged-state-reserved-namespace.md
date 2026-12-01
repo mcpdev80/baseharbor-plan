@@ -8,32 +8,33 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "Luna (handoff; no active worker)"
-kanban_status: planned
-kanban_lane: ready
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "DamagedDeploymentNamespace (internal/deployment/damagedstate.go:266) iterates deployments/ children and calls…"
 kanban_title: 0428-328 · skip reserved damaged scan
 priority: ""
-depends_on: []
+depends_on: [t-20261201-pr1918-podman-artifact-source-analysis]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1869"]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1869 head 467913b72f failed Trusted Plan and PR Selected Checks because damaged_namespace_test.go is declared as lifecycle while Trusted Plan requires data.capabilities (Run 45875459257). Keep the same-PR fix within 0428-328, including its regression test and exact source catalog rows. Wait for 0428-374 to resolve #1918 ownership/overlap on scripts/pr-gate-coverage.json; then refresh develop and all PR heads before resuming. No separate catalog PR and no CI rerun on the stale head."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261126-hunt46-damaged-state-reserved-namespace · 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261126-hunt46-damaged-state-reserved-namespace · 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** PR \#1869 head 467913b72f failed Trusted Plan and PR Selected Checks because damaged\_namespace\_test.go is declared as lifecycle while Trusted Plan requires data.capabilities (Run 45875459257). Keep the same-PR fix within 0428-328, including…  
+    **Needs:** [t-20261201-pr1918-podman-artifact-source-analysis](t-20261201-pr1918-podman-artifact-source-analysis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261201-pr1918-podman-artifact-source-analysis](t-20261201-pr1918-podman-artifact-source-analysis.md)  
 **Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
@@ -62,8 +63,12 @@ evidence: []
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `internal/deployment/damaged_state.go`.
-- Shared files: n/a.
+- Owned files or areas: `internal/deployment/damaged_state.go`, `internal/deployment/damaged_namespace_test.go`, `scripts/pr-gate-coverage.json` (purpose-bound to the same regression and PR).
+- Shared file: `scripts/pr-gate-coverage.json`; do not resume until the current #1918 overlap/ownership is resolved.
+
+## PO disposition — 2026-12-01
+
+0428-375 confirms a catalog/test-surface mismatch, not a product-logic defect. Continue the existing PR #1869 only after resolving the shared catalog ownership with #1918. The required regression test and exact catalog rows stay in this same PR; no separate catalog/test PR. Report: `evidence/2026-12-01/0428-375-pr1869-diagnosis.md`.
 
 ## Handoff
 

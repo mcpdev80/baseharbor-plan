@@ -36,6 +36,7 @@ evidence:
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Required by:** [t-20261126-hunt46-damaged-state-reserved-namespace](t-20261126-hunt46-damaged-state-reserved-namespace.md)  
 **Owner:** w504-0428-374-1918podman  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  

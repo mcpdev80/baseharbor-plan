@@ -7,9 +7,9 @@ areas: [runtime, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w505-0428-375-1869diag
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Establish whether the existing PR #1869 has an actionable candidate defect or is blocked by stale qualification, trusted-plan…"
 kanban_title: "0428-375 · diagnose PR 1869 qualification"
 priority: high
@@ -24,20 +24,22 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/pull/1869
   - https://github.com/mcpdev80/baseharbor/actions/runs/45875459257
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-diagnosis.md
 ---
 
-- [ ] t-20261201-pr1869-exact-head-diagnosis · CI: diagnose PR 1869 current qualification state #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #kind/task
+- [ ] t-20261201-pr1869-exact-head-diagnosis · CI: diagnose PR 1869 current qualification state #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** w505-0428-375-1869diag · **Priority:** high  
+    **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1869), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45875459257), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1869), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45875459257), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w505-0428-375-1869diag  
+**Owner:** Luna (PO disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
 **Source:** 
@@ -73,6 +75,10 @@ None. Read-only diagnosis only. Do not run tests or CI.
 - Owned files or areas: none; GitHub metadata, existing logs and read-only source/diff inspection only.
 - Preserve 0428-328's existing product behavior and write-set until Luna reviews the diagnosis. No edit to `internal/deployment/damaged_state.go`, `internal/deployment/damaged_namespace_test.go`, `scripts/pr-gate-coverage.json`, or `.github/**`.
 - Evidence target: `evidence/2026-12-01/0428-375-pr1869-diagnosis.md`.
+
+## PO disposition — 2026-12-01
+
+DEFECT bestätigt, eng eingegrenzt: PR #1869 deklariert die drei damaged-state Sources mit lifecycle, während der Trusted-Plan-Resolver für damaged_namespace_test.go data.capabilities verlangt. Run 45875459257 ist terminal rot auf Head 467913b72f; kein Produktlogikfehler. Empfehlung: 0428-328 um Regressionstest und notwendige Katalogzuordnung im selben PR ergänzen, aber bis zur Klärung der geteilten scripts/pr-gate-coverage.json-Fläche mit #1918 pausieren. Report vollständig in evidence/2026-12-01/0428-375-pr1869-diagnosis.md gesichert.
 
 ## Handoff
 
