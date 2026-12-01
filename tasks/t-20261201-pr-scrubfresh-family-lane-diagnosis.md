@@ -7,9 +7,9 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w518-0428-380-scrubfamily
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Establish which PR in the scrubfresh family is the current final candidate, whether the three branches contain disjoint work or…"
 kanban_title: "0428-380 · diagnose scrubfresh family"
 priority: high
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md"]
 ---
 
-- [ ] t-20261201-pr-scrubfresh-family-lane-diagnosis · CI: diagnose scrubfresh family lane ownership #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/task
+- [ ] t-20261201-pr-scrubfresh-family-lane-diagnosis · CI: diagnose scrubfresh family lane ownership #task #release/v0-4-28 #status/review #view/review #area/ci #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** w518-0428-380-scrubfamily · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911), [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1902](https://github.com/mcpdev80/baseharbor/pull/1902)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w518-0428-380-scrubfamily  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911), [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1902](https://github.com/mcpdev80/baseharbor/pull/1902)  
 **Source:** 
@@ -74,3 +75,5 @@ Provide the evidence path, exact PR heads, current ownership, terminal run IDs a
 ## PO review — 2026-12-01
 
 Worker dossier is recorded at `evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md`. Its proposed #1907 candidate is rejected because the existing 0428-324 disposition explicitly excludes that contaminated head. #1911 remains gated on 0428-351 as documented there. No underlying PR or 0428-324 card was changed.
+
+PO: #1907 candidate recommendation rejected against the prior contamination ruling in 0428-324; #1911 remains gated on 0428-351. No PR action.
