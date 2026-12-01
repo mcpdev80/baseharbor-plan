@@ -7,7 +7,7 @@ areas: [coordination, tooling]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna
+owner: 
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
-    **Owner:** Luna · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -85,3 +85,5 @@ Allow a completed worker lane to release its Codeman seat after a durable, indep
 Owner-Auftrag zur sicheren Sitzrotation ist als Task 0428-354 beschrieben. Lokale COST_CONTROL stoppt Coordinator-Implementierung bis zur Klaerung der Kostenaufteilung; daher vorerst kein Worker-Dispatch. Evidence, bestehende PRs und Arbeitsstaende erhalten.
 
 PO disposition 2026-12-01: the historical COST_CONTROL stop in this card is superseded. POLICY-PRECEDENCE.md records that the Owner removed COST_CONTROL.md on 2026-11-30 and no Cost-Stop is active. The card remains Ready subject to the live claim, scope and shared-file checks.
+
+PO 2026-12-01: remove stale Luna owner; ready for immediate Flash dispatch. Scope is limited to the card owned paths; COST_CONTROL stop was superseded by POLICY-PRECEDENCE.
