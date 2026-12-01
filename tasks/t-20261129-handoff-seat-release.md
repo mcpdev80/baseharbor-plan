@@ -17,17 +17,17 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "REQUEST-CHANGES auf dem 11-Datei-Hash-Pin: Handoff-PARTIAL ist nicht ueber den normalen Dispatch wiederanlaufbar; Receipt-Dedupe prueft die OpenCode-ID nicht. Post-Review-Aenderungen an release-lane.py, release_guard.py und auto-release.py sind jetzt hashstabil gepinnt; gezielter unabhaengiger Re-Review der beiden Befunde ist ausstehend. Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. --handoff bleibt fail-closed gesperrt."
+blocker: "Re-Review v4 behob die ersten zwei Befunde, fand aber einen neuen BLOCKER: rotate_to wird im PARTIAL-Replay nach Receipt nicht wiederhergestellt. release-lane.py und auto-release.py wurden danach erneut geaendert; der neue Stand ist noch nicht final erklaert oder reviewed. Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. --handoff/--rotate-to bleiben fail-closed gesperrt."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md"]
 ---
 
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/blocked #view/blocked #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO hold) · **Priority:** high  
-    **Blocker:** REQUEST-CHANGES auf dem 11-Datei-Hash-Pin: Handoff-PARTIAL ist nicht ueber den normalen Dispatch wiederanlaufbar; Receipt-Dedupe prueft die OpenCode-ID nicht. Post-Review-Aenderungen an release-lane.py, release\_guard.py und auto-release.py…  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md)  
+    **Blocker:** Re-Review v4 behob die ersten zwei Befunde, fand aber einen neuen BLOCKER: rotate\_to wird im PARTIAL-Replay nach Receipt nicht wiederhergestellt. release-lane.py und auto-release.py wurden danach erneut geaendert; der neue Stand ist noch n…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
