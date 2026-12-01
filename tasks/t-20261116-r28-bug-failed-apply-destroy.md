@@ -7,34 +7,36 @@ areas: [deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w528-0428-286-applydest
-kanban_status: active
-kanban_lane: active
+owner: Luna (CI disposition)
+kanban_status: review
+kanban_lane: review
 kanban_summary: A failed baha app apply may register a DEGRADED deployment without a materialized application runtime; baha app destroy --yes…
 kanban_title: 0428-286 · Recover failed apply destroy
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1929]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46697287939"]
 ---
 
-- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/active #view/active #area/deployment #kind/bug
+- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/review #view/review #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w528-0428-286-applydest · **Priority:** critical  
+    **Owner:** Luna (CI disposition) · **Priority:** critical  
+    **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w528-0428-286-applydest  
+**Owner:** Luna (CI disposition)  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -83,3 +85,5 @@ Run `baha app init` in J-Commerce, select SQL/cache/queue/metrics, confirm candi
 2026-12-01 Luna-PO-Entscheidung: Historischer Ghost-Claim/Reaktivierungsvorbehalt nach direkter Owner-Vorgabe zur Belegung freier Ready-Arbeit aufgehoben. Neue Lane w528-0428-286-applydest. PR #1834 bleibt geschlossen/unmerged und wird nicht wiederverwendet; Arbeit startet auf frischem isoliertem Branch.
 
 2026-12-01 Luna-PO-Korrektur: Der historische Handoff-Verweis auf #1835 ist überholt. #1834 bleibt CLOSED_UNMERGED; weder Alt-PR noch Alt-Branch werden fortgeführt. w528 implementiert auf dem frischen Branch aus der Mission.
+
+Flash verifizierte w528 END_DONE und Branch lane-0428-286-recovery-w528. PR #1929 ist OPEN am exakten Head f748037466ea0f98b0c60cafe085aacfc67f32f3; Hosted Run 46697287939 ist FAILURE. Die separate read-only Diagnose 0428-383 auf demselben Head ordnet den Native-gate-plan/Selected-Checks-Fehler als inherited ein und lässt CI-Host-Artefakte UNKNOWN. Keine Acceptance/Merge; Kandidat bleibt review, Requalifikation nach Klärung des CI-Host-Blockers.
