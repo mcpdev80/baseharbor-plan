@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644"]
 ---
 
 - [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** w485-0428-367-gatefixr2 · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -89,3 +89,5 @@ Independent Codex review of PR #1924 at `7cc13988746e772c8d33ab4d760cfc3d83a5079
 ## Luna-Handoff — #1924 candidate und offener Review (2026-12-01)
 
 PR #1924 ist am exakten Head 7cc13988746e772c8d33ab4d760cfc3d83a50793 offen; Run 46549551905 ist erfolgreich. Unabhängiger Codex-Review läuft noch. Karte bleibt review, ohne Abnahme oder Merge. Reviewer soll ausdrücklich belegen, dass ein fehlender Candidate-Manifest-Eintrag den exakten Trusted/Native-Pflichtpfad nicht entfernt; der Regressionstest mit leerem Candidate-Return allein belegt das nicht.
+
+2026-12-01 exact-head CI on r2 head a87299d57fa648110a2c06c053dd42930d76a1a3 is terminal failure (run 46555369644). Candidate gate job 142329222592 fails required_gates with missing executable declaration atomic/docker/data-capabilities and reports test_missing loader error; PR Selected Checks job 142329763032 also fails. Keep 0428-367 active for same-lane correction; do not accept or merge.
