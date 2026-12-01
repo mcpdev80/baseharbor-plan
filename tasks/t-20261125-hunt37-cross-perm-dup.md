@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297"]
 ---
 
 - [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** w543-0428-308-crossperm  
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -101,3 +101,5 @@ The shell install was added only to `pr_affected_go` in commit `2c689bdf138bb549
 Run 46434776463 completed FAILURE at head `311308ac7821e03e8f6a5038e44cce6272c257c3`. The affected Go package job and shell-install step succeeded; `PR Selected Checks` failed because `scripts/pr-gate-plan.py` reported unresolved application lifecycle/provider-resolution coverage for `internal/application/manifest_validation.go` and `internal/application/runtime_identity_workload_test.go`. Dispatch this card for a focused diagnosis and minimal correction in the candidate coverage catalog/planner and its focused regression only. Do not edit workflow selection, product code/tests, documentation or runtime scripts in this round; do not broaden checks. Requalify the resulting exact head with the existing required Hosted checks.
 
 Flash observes full matrix run 46756186297 at head 7f134b56affe terminally. Interim rollup reports 20 success, 16 skipped, and failures in PR Native gate plan plus PR Selected Checks; run outcome is not acceptance. Reconcile exact terminal job/check states and investigate the 308 planner change if failures persist. No accept/merge until exact required gates and independent review pass.
+
+Luna live refresh 2026-12-01: run 46756186297 is terminal CANCELLED at exact head 7f134b56affe39254947c481f7fea3187267ee90. PR Selected Checks and PR Native gate plan in this workflow run are SKIPPED, not failures or passes; validate completed unit/package tests but its runtime integration step was CANCELLED, so downstream required evidence is absent. Flash to establish cancellation cause and arrange only the required exact-head PR qualification; no acceptance/merge. Prior workflow_dispatch run 46752534330 does not replace PR Selected Checks.
