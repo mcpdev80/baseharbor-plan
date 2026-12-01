@@ -156,3 +156,8 @@ Independent Codex review r2 **APPROVE** at exact head `7765125bd2519106c3289a850
 PO-Auftrag für diese Runde: #1906 auf demselben PR um genau den Kommentar und den kanonischen `app exec`-Abschnitt in `docs/reference/cli.md` ergänzen. Shared-doc-Koordination mit 0428-321 beachten, dessen Karte ist wartend und nicht aktiv; nur den `app exec`-Abschnitt ergänzen und fremde Abschnitte erhalten. Keine Änderung an Verhalten, Tests, Workflows oder Gate-Routing. Danach normalen Develop-Merge gemäß Karten-/Ketten-Gates, Hosted-CI am endgültigen exakten Head und frische unabhängige Codex-Review. #1900 offen halten, bis diese Änderungen in einem qualifizierten #1906-Kandidaten nachweisbar sind; danach als Duplikat dispositionieren. Kein Accept oder Merge in dieser Runde.
 
 Read-only Entscheidungsbeleg: [0428-364 PR-Vergleich](../evidence/2026-12-01/0428-364-pr1900-diagnosis.md).
+
+
+## Luna-Klarstellung für die aktuelle Korrekturrunde — 2026-12-01
+
+Flash verifizierte den Text an den Kandidatenobjekten: In #1906 Head `7765125bd2519106c3289a8500ab8e28308ff3d9` fehlt die von der Karte verlangte `app_exec.go`-Kommentarkorrektur; der ähnliche Wortlaut ist nur im alten #1900-Head vorhanden. Daher bleiben beide bereits freigegebenen Write-Set-Dateien dieser Runde verpflichtend: `cmd/baha/app_exec.go` (Kommentar zur möglichen Überschneidung der Child-Exitcodes 1/2) und ausschließlich der `app exec`-Abschnitt in `docs/reference/cli.md`. Es gibt kein „Kommentar bereits erledigt“-Delta. Die 0428-321 Shared-Doc-Koordination bleibt bestehen; keine Tests, Seiten, Workflows oder Gate-Routing in dieser Korrekturrunde.
