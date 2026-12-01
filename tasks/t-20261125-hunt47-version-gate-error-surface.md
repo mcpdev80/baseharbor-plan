@@ -51,13 +51,13 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 ## Scope
 
 - Execution: read-only
-## Scope — current bounded read-only round (2026-11-30)
+## Scope — current bounded read-only round (2026-12-01)
 
-- Inspect only PR #1901 at measured head 08510d6bc1efaf4a5d15748ef440088e16aeeb64, current develop 59205b274d004dc7c71bd6e114660e9c73440267, and exact-hosted failure evidence from Run 46508881423.
+- Inspect only open PR #1901 at head 08510d6bc1efaf4a5d15748ef440088e16aeeb64, current develop 96f18baafd6cf25705a6c6c13324ca5de06324a9, and existing Hosted failure evidence, including Run 46508881423. The 2026-12-01 live PR and develop refs were reverified by Luna before dispatch; Run 46508881423 predates this develop baseline and must be labeled stale where base-bound.
 - Determine which current failures are explained by coverage classification, missing executable gate declarations, stale integration inputs, or unrelated runner behavior. Cite exact job names, log lines, source file:line and candidate/base SHAs.
 - Recommend the narrowest next step for the existing card. Keep prior implementation ideas as historical context only.
 - No edits, tests, CI triggers/reruns, PR operations, checkout, or product changes. No write set; a worktree is unnecessary.
-- Stop if PR head or develop differs from the stated baseline; report the measured values and wait for Luna.
+- Stop if PR head differs from 08510d6bc1efaf4a5d15748ef440088e16aeeb64 or develop differs from 96f18baafd6cf25705a6c6c13324ca5de06324a9; report measured refs and wait for Luna. No new checks or PR actions.
 
 ## Acceptance
 ## Acceptance — current diagnostic round
@@ -81,7 +81,7 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 ## Handoff
 ## Handoff
 
-Current round: read-only diagnosis of PR #1901 at 08510d6bc1efaf4a5d15748ef440088e16aeeb64 against develop 59205b274d004dc7c71bd6e114660e9c73440267; starting evidence includes Run 46508881423. Re-measure both refs before analysis. No implementation or CI action.
+Current round after Luna rebaseline: read-only diagnosis of open PR #1901 at 08510d6bc1efaf4a5d15748ef440088e16aeeb64 against develop 96f18baafd6cf25705a6c6c13324ca5de06324a9 (both reverified 2026-12-01). Starting evidence includes Run 46508881423 from the prior develop baseline; inspect it as historical and identify any existing current-head runs. Re-measure both refs before analysis; stop if either changed. No implementation, tests, CI triggers, or PR actions.
 
 ## Recovery provenance
 
@@ -185,3 +185,8 @@ The published claim names w453, but the live Codeman API and pool snapshot no lo
 - Trace why Candidate-added checks selected `atomic/podman/lifecycle` without an executable declaration; cite the manifest/planner/job `file:line` and propose the smallest valid correction.
 - Compare the failure to PR #1901’s exact base/head/integration SHAs and state whether a normal merge of current `origin/develop` would address either failure. Do not edit code/catalog/workflows, run tests/CI, push, or change PR state. Return a read-only diagnosis to Luna; no further implementation until a separate PO disposition.
 - Prior w453 session was released by Flash (Handoff 1129); its worktree and evidence must remain preserved. A fresh worker claim is required for this bounded diagnosis.
+
+
+## Luna-Rebaseline / Dispatch-Freigabe — 2026-12-01
+
+Flash hielt den Dispatch gemäß der damaligen Stop-Klausel korrekt an. Luna hat PR #1901 via GitHub API als OPEN mit Head `08510d6bc1efaf4a5d15748ef440088e16aeeb64` und `develop` `96f18baafd6cf25705a6c6c13324ca5de06324a9` live verifiziert. Die Diagnose bleibt als read-only-Task sinnvoll; Scope und Stop-Klausel sind auf genau diese Werte rebaselined. Run 46508881423 ist nur historische Evidenz und bei base-abhängigen Aussagen stale. Keine CI-/PR-Aktion autorisiert.
