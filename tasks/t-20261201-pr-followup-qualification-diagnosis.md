@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w519-0428-381-followqual
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Determine the current terminal qualification state and missing evidence for PRs #1892, #1904 and #1887 so Luna can choose the…"
 kanban_title: 0428-381 · PR qualification followup
 priority: high
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md"]
 ---
 
-- [ ] t-20261201-pr-followup-qualification-diagnosis · CI: diagnose PR followup qualification evidence #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-pr-followup-qualification-diagnosis · CI: diagnose PR followup qualification evidence #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w519-0428-381-followqual · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892), [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w519-0428-381-followqual  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892), [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
 **Source:** 
@@ -70,3 +71,5 @@ No tests or CI runs. Read-only GitHub and Plan evidence only.
 ## Handoff
 
 Provide the evidence path, exact heads, missing or satisfied signatures/checks, and one-line recommendation for each PR. No PR action.
+
+Read-only handoff accepted for PO review. #1887 has one exact-head successful Required run but remains behind develop and lacks independent review; #1892 and #1904 are not qualified. This diagnosis does not accept or merge any product PR.
