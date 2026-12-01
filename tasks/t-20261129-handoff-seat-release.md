@@ -7,9 +7,9 @@ areas: [coordination, tooling]
 release: v0.4.28
 version: ""
 parent: ""
-owner: 
-kanban_status: planned
-kanban_lane: ready
+owner: w517-0428-354-handoffrel
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
 kanban_title: 0428-354 · safe handoff-based lane
 priority: "high"
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
+- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/active #view/active #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w517-0428-354-handoffrel · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w517-0428-354-handoffrel  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
