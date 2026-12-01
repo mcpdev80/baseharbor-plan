@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w510-0428-367-1924rerun (session 08b5e95f-3d01-4732-926d-6bc3ec3f8cd6)
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Capture a second distinct, qualifying successful Hosted CI run for PR #1924 at exact head…"
 kanban_title: 0428-377 · capture the second qualifying
 priority: ""
@@ -19,22 +19,22 @@ prs: [mcpdev80/baseharbor#1924]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: [https://github.com/mcpdev80/baseharbor/pull/1924, https://github.com/mcpdev80/baseharbor/actions/runs/46620765200]
+resolution: accepted
+evidence: [https://github.com/mcpdev80/baseharbor/pull/1924, https://github.com/mcpdev80/baseharbor/actions/runs/46620765200, https://github.com/mcpdev80/baseharbor/actions/runs/46630020137, https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-second-run-attempt.md]
 ---
 
-- [ ] t-20261201-pr1924-second-run-evidence · CI: capture the second qualifying run for PR 1924 #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261201-pr1924-second-run-evidence · CI: capture the second qualifying run for PR 1924 #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w510-0428-367-1924rerun (session 08b5e95f-3d01-4732-926d-6bc3ec3f8cd6)  
+    **Owner:** Luna (PO disposition)  
     **PR:** [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1924), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46620765200)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1924), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46620765200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46630020137), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-second-run-attempt.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w510-0428-367-1924rerun (session 08b5e95f-3d01-4732-926d-6bc3ec3f8cd6)  
+**Owner:** Luna (PO disposition)  
 **Priority:** not set  
 **PRs:** [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 
@@ -69,3 +69,8 @@ No new test execution. Read-only hosted run inspection or the specific safe qual
 ## Handoff
 
 - Current state, exact head, two distinct run IDs/job outcomes and evidence links. No merge or acceptance.
+
+
+## PO-Disposition — 2026-12-01
+
+Der Auftrag ist als Diagnose geschlossen/angenommen, nicht als qualifizierte Zweitlauf-Evidence. Am exakten Head `d34ea3fff7f4ce462c4b279d159c94a9d9024a11` bleibt nur Run `46620765200` (`pull_request`, success, PR Selected Checks Integration 15368). Run `46630020137` (`workflow_dispatch`) endete cancelled; `validate` wurde abgebrochen und `PR Selected Checks` strukturell übersprungen (`if: github.event_name == 'pull_request'`). Damit erfüllt er die geforderte zweite Run-ID nicht. Ein GitHub-Rerun würde denselben Run erneut versuchen und erzeugt keine unabhängige Run-ID; keine PR-Manipulation oder unbelegte Rerun-Annahme. 0428-367/#1924 bleibt unter Merge-/Accept-Halt, bis ein zulässiger Weg zwei unterschiedliche erfolgreiche qualifizierende IDs am selben Head belegt. Vollständige Worker-Evidence: [Zweitlauf-Versuch](../evidence/2026-12-01/0428-367-pr1924-second-run-attempt.md).

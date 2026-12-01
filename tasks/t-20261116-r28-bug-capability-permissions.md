@@ -7,9 +7,9 @@ areas: [security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w507-0428-291-cappermsr3 (session; w507)
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/46574545161", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/46574545161", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md"]
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/active #view/active #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/review #view/review #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** w507-0428-291-cappermsr3 (session; w507) · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w507-0428-291-cappermsr3 (session; w507)  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
@@ -125,3 +125,8 @@ Review r2 von PR #1864 fordert Änderungen: Der geforderte Default-Wirkpfad ist 
 Ich requeue die bestehende Karte und erweitere den Write-Set zweckgebunden um `cmd/baha/app_init_prompts.go`, damit Default und sichtbarer Grund gemeinsam umgesetzt und getestet werden. Exakter Write-Set: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_prompts.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, `cmd/baha/app_init_wizard.go`. Keine zusätzlichen Dateien, keine Änderung an runtime.create-Grenzen, optionalem Verhalten bei fehlender/ambiger Evidenz oder Auth/Consent.
 
 Red-first ist Hosted-only: zuerst die deterministische Regression als Test-only Vorwärtscommit auf demselben PR-Kandidaten, passenden Hosted-Lauf bis terminal beobachten und den exakten Baseline-FAIL belegen; danach die Produktkorrektur in demselben PR und frische Hosted-Prüfungen auf dem exakten End-Head. Keine lokalen Tests, kein Force-Push/Cherry-pick, kein PR-Accept oder Merge. PR #1864 bleibt der einzige Kandidat.
+
+
+## Luna-Disposition r3 — 2026-12-01
+
+Flash verifizierte w507-END, #1864 exact head `84c687ea2f192a45a355da0f47fd6a2c76b50d6d` und Hosted run `46629234705` success einschließlich cli-0 und `PR Selected Checks` (Integration 15368). Baseline run `46623215330` ist am Test-only head `df004aae73` rot an `TestMessagingQueuePreselectsOnDefaultNoManualEntry`; damit ist die Hosted red-first-/candidate-green-Kette dokumentiert. Karte geht zur unabhängigen r3-Prüfung auf `review`; noch keine Akzeptanz oder Merge. Die Worker-Akte enthält außerdem widersprüchliche Angaben zu lokalen Testausführungen (`go test`/Red-Proof trotz Hosted-only-Regel); dieser Prozessbefund ist ausdrücklich Teil der Review-Eingabe und lokale Resultate zählen nicht als Evidence. Vollständige Akte: [w507 r3 handoff](../evidence/2026-12-01/0428-291-w507-r3-handoff.md).
