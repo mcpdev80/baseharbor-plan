@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md"]
 ---
 
 - [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
     <!-- generated:card -->
     **Owner:** Luna (Codex review + Podman evidence pending) · **Priority:** critical  
     **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -89,3 +89,5 @@ Unabhängiger read-only Codex-Review auf exaktem Head `70324d8ea3d151a08d9f69fd6
 ## Luna-Disposition — 0428-386 / #1927 evidence gap — 2026-12-01
 
 0428-386 is accepted as a completed read-only diagnosis; its report is published at `../evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md`. It confirms run 46687180470 was cancelled and produced no usable RED, and exact-head run 46689498605 skipped the Podman path. Authorize a narrow same-PR correction on #1927: add the existing `source.gate.atomic.podman.data.capabilities` mapping for `source.cmd.baha.application_destroy_authorization_go` in `scripts/pr-gate-coverage.json`, so the trusted selector runs the existing Podman gate. No new gate, workflow, or unrelated mapping changes. This file is shared with the #1928 follow-up; Flash must verify live ownership/write-set and coordinate one common PR/catalog edit before dispatch. Until the exact candidate has selected and passed the required Podman evidence and independent review, #1927 remains in review and unaccepted.
+
+0428-386 verified; Luna authorizes only additive row source.cmd.baha.application_destroy_authorization_go -> source.gate.atomic.podman.data.capabilities in scripts/pr-gate-coverage.json on #1927; coordinate shared catalog with #1928. No CI/workflow changes or acceptance until selected Podman gate passes and review completes.
