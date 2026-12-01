@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: "Luna (PO disposition)"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether PR #1860's Trusted Plan / Selected Checks failure remains current and whether the existing worker worktree or…"
 kanban_title: 0428-387 · reassess PR 1860 catalog
 priority: high
@@ -19,11 +19,11 @@ prs: [mcpdev80/baseharbor#1860]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-387-pr1860-catalog-diagnosis.md"]
 ---
 
-- [ ] t-20261201-pr1860-catalog-refresh-diagnosis · CI: reassess PR 1860 catalog blocker and takeover safety #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
+- [x] t-20261201-pr1860-catalog-refresh-diagnosis · CI: reassess PR 1860 catalog blocker and takeover safety #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO disposition)  
@@ -74,3 +74,5 @@ Determine whether PR #1860's Trusted Plan / Selected Checks failure remains curr
 ## Luna-Disposition — 2026-12-01
 
 Flash verified w546 END and the report at `evidence/2026-12-01/0428-387-pr1860-catalog-diagnosis.md`. PR #1860 remains OPEN at exact head `057ce8c55416f8970a40e88af3dbaf7115ec26ec`; run `45934371723` fails because trusted develop `ea5218d72e263f21e79853b679af50074dab8c25` lacks the source mapping. Candidate-side catalog row cannot authorize the trusted-base validator. The baseline-only Plan PR #136 is open at stale head `c4e4400174dc3fe5c04082c7c85483db9b82543f`, has a broad historical diff and no current check evidence; do not merge it. Follow-up 0428-388 tracks safe additive same-PR source coverage. 0428-312 waits on 0428-388 before requalification.
+
+Read-only report accepted: exact PR head/run and trusted-base catalog absence verified; 0428-388 tracks the bounded same-PR planner correction.
