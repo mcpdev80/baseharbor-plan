@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w549-0428-391-diag1877
-kanban_status: active
-kanban_lane: active
+owner: 
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Determine whether PR #1877's known Trusted Plan and selected-check failures remain current, and whether the related PR #1876…"
 kanban_title: "0428-391 · diagnose PR 1877 gate"
 priority: high
@@ -23,17 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-pr1877-trusted-plan-diagnosis · CI: diagnose PR 1877 Trusted Plan blocker #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
+- [ ] t-20261201-pr1877-trusted-plan-diagnosis · CI: diagnose PR 1877 Trusted Plan blocker #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w549-0428-391-diag1877 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w549-0428-391-diag1877  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
 **Source:** 
@@ -69,3 +70,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating c
 ## Handoff
 
 Current exact heads, relevant run evidence, findings separating base and candidate gates, and one recommended next action. Newest first.
+
+Runtime disposition 2026-12-01: Flash reports w549 session died idle after Ornith model file/mount disappeared; lane released with no messages. Keep this read-only diagnosis Ready and unassigned for dispatch on a healthy channel; preserve all work/evidence.
