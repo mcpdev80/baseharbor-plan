@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w480-0428-366-eofmutproof
-kanban_status: active
-kanban_lane: active
+owner: "Luna (Owner decision)"
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Satisfy the explicit failing-before criterion for the three prompt-path tests named by 0428-213 by proving in Hosted CI that…
 kanban_title: 0428-366 · prove trust EOF test
 priority: "high"
@@ -17,23 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1920]
 sources: []
-blocker: ""
+blocker: "Run 46546104957 failed before the cli-0 shard because cmd/baha/trust.go is uncatalogued; job 142297214575 was skipped and no target tests ran. Required hosted fail-before evidence remains absent. Owner decision needed on the source-catalog/trigger route or an explicit acceptance change; no waiver or merge."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
 ---
 
-- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/active #view/active #area/cli #kind/task
+- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** w480-0428-366-eofmutproof · **Priority:** high  
+    **Owner:** Luna (Owner decision) · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
+    **Blocker:** Run 46546104957 failed before the cli-0 shard because cmd/baha/trust.go is uncatalogued; job 142297214575 was skipped and no target tests ran. Required hosted fail-before evidence remains absent. Owner decision needed on the source-catalog…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w480-0428-366-eofmutproof  
+**Owner:** Luna (Owner decision)  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 
@@ -82,3 +84,8 @@ Satisfy the explicit failing-before criterion for the three prompt-path tests na
 ## Luna-Disposition nach Handoff 1256 — 2026-12-01
 
 Die gemessene Shard-Zuordnung zeigt die drei von 0428-213 ausdrücklich genannten Prompt-Tests gemeinsam auf `cli-0`; `TestTrustStatusUninstallJSONModeEOFRequiresApproval` liegt separat auf `cli-2` und gehört nicht zur Prompt-Pfad-Abnahme der Karte 0428-213. Entscheidung: Option A. Der eine Hosted-Proof beschränkt sich transparent auf die drei Prompt-Tests und beansprucht keine JSON-Mode-Abdeckung. Keine Zwei-Shard-Ausnahme und keine CI-Ausweitung.
+
+
+## Luna-Disposition nach Handoff 1328 — 2026-12-01
+
+Der Hosted-Mutationslauf `46546104957` scheiterte am Trusted-Plan-Katalogtor; Job `142297214575` für `cli-0` wurde übersprungen. Es gibt keinen Hosted-FAIL-Nachweis für die Zieltests. Die bereits dokumentierte Kartenakzeptanz verlangt diesen Nachweis, daher wird sie nicht auf Basis einer Inferenz geändert oder abgenommen. Eine Wiederholung braucht eine explizite Owner-Entscheidung zur katalogisierten Quelle `source.cmd_baha_trust_go` und zu den dadurch erforderlichen Gates; bis dahin bleibt die Karte blocked. #1920 und sein Kandidaten-Head bleiben unverändert.

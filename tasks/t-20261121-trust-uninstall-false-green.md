@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (independent Codex review pending)
-kanban_status: review
-kanban_lane: review
+owner: "Luna (Owner decision)"
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "TestTrustUninstallPromptEOFRejects, TestTrustUninstallPromptUnterminatedAffirmativeEOFRejects and…"
 kanban_title: 0428-213 · 0428-213 trust-uninstall EOF
 priority: high
@@ -17,24 +17,25 @@ depends_on: [t-20261120-cli-operator-entrypoints]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1920]
 sources: []
-blocker: ""
+blocker: "Acceptance criterion 3 requires exact-candidate hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the shard because cmd/baha/trust.go lacks source.cmd_baha_trust_go in the trusted catalog. Owner decision required for an authorized catalog/trigger path or an explicit acceptance change; no acceptance or merge."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
 ---
 
-- [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
+- [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (independent Codex review pending) · **Priority:** high  
+    **Owner:** Luna (Owner decision) · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md)  
+    **Blocker:** Acceptance criterion 3 requires exact-candidate hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the shard because cmd/baha/trust.go lacks source.cmd\_baha\_trust\_go in the trusted cata…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
-**Owner:** Luna (independent Codex review pending)  
+**Owner:** Luna (Owner decision)  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 
@@ -126,3 +127,8 @@ The worker handoff is now a reviewable candidate: PR #1920 is open at exact head
 ## Luna disposition — independent review approved, evidence gate open — 2026-12-01
 
 Independent Codex review r1 returned **APPROVE** on the exact PR #1920 head. Read-only Codeman metadata confirms reviewer session `31a428e3-05e9-4f4c-957f-75cf0c889bf8`, Codex mode, CLI 0.172.0 and displayed model GPT-6-Luna; backend and exact model revision are not exposed. I record the technical review as passed, but withhold card acceptance: the card requires failing-before and passing-after evidence. The exact-head Hosted pass is documented; available older failed runs are on stale heads and do not demonstrate the current assertion failure, while the worker-reported local mutation run is not Hosted evidence. Keep `review`; no acceptance or merge. Evidence: [Codex review and PO disposition](../evidence/2026-12-01/0428-213-codex-review-r1.md).
+
+
+## Luna-Disposition nach Handoff 1328 — 2026-12-01
+
+Der Hosted-Mutationslauf `46546104957` scheiterte am Trusted-Plan-Katalogtor; Job `142297214575` für `cli-0` wurde übersprungen. Es gibt keinen Hosted-FAIL-Nachweis für die Zieltests. Die bereits dokumentierte Kartenakzeptanz verlangt diesen Nachweis, daher wird sie nicht auf Basis einer Inferenz geändert oder abgenommen. Eine Wiederholung braucht eine explizite Owner-Entscheidung zur katalogisierten Quelle `source.cmd_baha_trust_go` und zu den dadurch erforderlichen Gates; bis dahin bleibt die Karte blocked. #1920 und sein Kandidaten-Head bleiben unverändert.
