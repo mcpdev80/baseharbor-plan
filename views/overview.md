@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 10 |
+| active | 11 |
 | review | 27 |
 | wait | 14 |
 | blocked | 16 |
-| ready | 36 |
+| ready | 35 |
 | queued | 25 |
 | waiting | 183 |
 | backlog | 7 |
@@ -33,6 +33,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w542-0428-322-exitcode | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
 | [t-20261201-pr1904-trusted-plan-overlap-diagnosis](../tasks/t-20261201-pr1904-trusted-plan-overlap-diagnosis.md) | CI: assess active planner overlap and #1860 fix path | active | high | w547-0428-389-overlapdiag | — | [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901), [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860) |
+| [t-20261201-pr1908-trusted-plan-diagnosis](../tasks/t-20261201-pr1908-trusted-plan-diagnosis.md) | CI: diagnose PR 1908 Trusted Plan blocker | active | high | w548-0428-390-diag1908 | — | [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908) |
 | [t-20261201-pr1927-evidence-gap-diagnosis](../tasks/t-20261201-pr1927-evidence-gap-diagnosis.md) | CI: diagnose PR 1927 red-first and Podman evidence gaps | active | critical | w544-0428-386-evidencegap | — | [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927) |
 
 ## Ready for review
@@ -146,7 +147,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | ready | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261201-pr1877-trusted-plan-diagnosis](../tasks/t-20261201-pr1877-trusted-plan-diagnosis.md) | CI: diagnose PR 1877 Trusted Plan blocker | ready | high | — | — | [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876) |
-| [t-20261201-pr1908-trusted-plan-diagnosis](../tasks/t-20261201-pr1908-trusted-plan-diagnosis.md) | CI: diagnose PR 1908 Trusted Plan blocker | ready | high | — | — | [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908) |
 
 ## By release
 

@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w548-0428-390-diag1908
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Establish whether the known Trusted Plan failure on PR #1908 is still current at its exact candidate head and identify the…"
 kanban_title: "0428-390 · diagnose PR 1908 gate"
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-pr1908-trusted-plan-diagnosis · CI: diagnose PR 1908 Trusted Plan blocker #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/review
+- [ ] t-20261201-pr1908-trusted-plan-diagnosis · CI: diagnose PR 1908 Trusted Plan blocker #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w548-0428-390-diag1908 · **Priority:** high  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w548-0428-390-diag1908  
 **Priority:** high  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 
