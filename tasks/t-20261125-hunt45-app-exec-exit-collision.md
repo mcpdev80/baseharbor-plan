@@ -161,9 +161,9 @@ Read-only Entscheidungsbeleg: [0428-364 PR-Vergleich](../evidence/2026-12-01/042
 
 Nach Live-Prüfung des PR-Diffs von #1906 am exakten Head `7765125bd2519106c3289a8500ab8e28308ff3d9` sind `cmd/baha/app_exec.go`, der Exit-2-Regressionstest und die EN/DE-Anwendungsseiten bereits enthalten. `docs/reference/cli.md` fehlt weiterhin. Flash meldet in Übergabe 2366, dass Lane w542 freigegeben wurde; PR #1906 ist weiterhin OPEN auf diesem Head, und Run 46520770770 ist die vorhandene erfolgreiche Exakt-Head-Evidence. Der Kandidat enthält keinen neuen Lauf für die noch ausstehende Änderung.
 
-Die verbleibende Korrektur ist ausschließlich der kanonische `app exec`-Abschnitt in `docs/reference/cli.md`. Den getrennten Exit-Code-Taxonomie-Abschnitt aus 0428-321 erhalten; Flash prüft vor Dispatch, dass keine andere Lane dieselbe Datei bearbeitet. Danach die Änderung im selben PR qualifizieren und erforderliche CI sowie unabhängige Review auf dem neuen exakten Head abwarten. Kein Accept oder Merge in dieser Runde.
+Die Korrekturlane ist ausdrücklich autorisiert, auf PR #1930 genau diese vier nicht freigegebenen Pfade aus dem PR-Kandidaten zu entfernen/zurückzunehmen: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go` und `evidence/2026-12-01/w542/PLAN-CHECKLIST.md`. Diese Arbeit nicht löschen; im bestehenden autorisierten 0428-291-Arbeitsstand/PR erhalten. Zusätzlich darf nur der kanonische `app exec`-Abschnitt in `docs/reference/cli.md` bearbeitet werden; den 0428-321-Taxonomieabschnitt erhalten. Flash prüft vor Dispatch Konflikte an `docs/reference/cli.md` und reserviert #1930. Danach neuen exakten Head mit den erforderlichen Hosted Checks und unabhängiger Review qualifizieren. Kein Accept oder Merge in dieser Runde.
 
-- Owned files or areas: `docs/reference/cli.md` — nur der `app exec`-Abschnitt.
+- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, `evidence/2026-12-01/w542/PLAN-CHECKLIST.md` (nur aus PR #1930 entfernen; Inhalt erhalten), `docs/reference/cli.md` (nur app exec-Abschnitt).
 
 ## Luna-Disposition — #1930 scope correction — 2026-12-01
 
