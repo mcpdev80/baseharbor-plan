@@ -7,9 +7,9 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w486-0428-349-uidparity2
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO handoff)
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
@@ -18,25 +18,26 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1893]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Await the 0428-367 trusted-base planner correction and resolution of current required exact-head check failures: the 0428-327 zsh/fish runner blocker and Podman ORAS installation step exit 22 (root cause unknown). After those triggers, refresh develop and candidate, then run exact-head Hosted qualification."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go
 ---
 
-- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w486-0428-349-uidparity2 · **Priority:** low  
+    **Owner:** Luna (PO handoff) · **Priority:** low  
     **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
+    **Waiting:** Await the 0428-367 trusted-base planner correction and resolution of current required exact-head check failures: the 0428-327 zsh/fish runner blocker and Podman ORAS installation step exit 22 (root cause unknown). After those triggers, ref…  
     **Needs:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
-**Owner:** w486-0428-349-uidparity2  
+**Owner:** Luna (PO handoff)  
 **Priority:** low  
 **PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 
@@ -104,3 +105,5 @@ Luna recovered the uncommitted w408 handoff akte as historical evidence on 2026-
 2026-12-01 PO dispatch readiness: prior w408 END is verified and its lane is idle; owner reservation cleared. New lane must refresh current PR/develop and task contract before work. The card still forbids Hosted CI until the 0428-367 trusted-base planner correction is available; implement and prepare the same PR in parallel, then trigger and monitor only the exact-head required Hosted runs.
 
 2026-12-01 verified CLAIM_READY v2 (events 1381/1384) for unique Flash dispatch: fresh isolated path w486-0428-349-uidparity2b, clean porcelain, worktree identity w486, remote branch/head matches PR #1893 at 730b2684375f91a6c01e77b930fa325b9471632b; contaminated legacy worktree preserved untouched. Claim published; GO may follow. Hosted CI remains held per task until 0428-367 trusted-base planner correction is available.
+
+Flash verified w486 END and released the lane. PR #1893 remains OPEN at 6164f3e6ac0aed904d66113fdafeae50f15828f6. Run 46557545604 failed: affected Go packages due missing zsh, Podman data-capabilities due Install verified ORAS for Core bootstrap exit 22, and PR Selected Checks from integration 15368 failed. No accept/merge or unchanged rerun.
