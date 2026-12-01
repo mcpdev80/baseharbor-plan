@@ -41,3 +41,7 @@ Exact review snapshot SHA-256:
 ## Reviewer-Start — Flash handoff 2016
 
 Flash reports that `codex-1906-r1` (session `31a428e3`) began the independent read-only review after checking all five initial hashes against the published `f7e5e843` snapshot; no drift was found. The scope extension in handoff 2014 remains part of the same review, with the additional hashes published in commit `23224d015`. Flash has been asked to relay that extension to the reviewer. Review is in progress, not a verdict; 0428-354 remains blocked and the handoff release path remains disabled.
+
+## Review-Scope bestätigt — Flash handoff 2018
+
+Flash verified all eleven file hashes against the published snapshot; all matched with no drift. The six additional files were added to the same running review (`codex-1906-r1`, session `31a428e3`) with the agreed read-only checks. The reviewer session remains busy and no verdict has been delivered. The card remains blocked; no gate or release behavior changed.
