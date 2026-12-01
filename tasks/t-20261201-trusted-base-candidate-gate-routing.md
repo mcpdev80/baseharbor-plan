@@ -50,13 +50,14 @@ Fix the candidate-only gate dispatcher so a gate selected by the trusted base pl
 
 ## Scope
 
-- In scope: `scripts/pr-candidate-gate-dispatch.py`, `scripts/test_pr_candidate_advisory.py`, and the purpose-bound call-site `scripts/pr-candidate-advisory.py` needed to pass the verified base plan selection and base SHA to the dispatcher. Refresh current develop and the affected PR states before implementation. Correct `required_gates` so the candidate-only executor input is the selected candidate gate set minus trusted base gates; preserve trusted requirements for the existing final-check/native path. `trusted_base_gates()` must derive trusted IDs from the verified trusted base catalog/state, never from `scripts/pr-gate-coverage.json` in the candidate working tree. A candidate must not be able to edit that catalog to relabel gates as trusted.
+- In scope: `scripts/pr-candidate-gate-dispatch.py`, `scripts/test_pr_candidate_advisory.py`, and the purpose-bound call-site `scripts/pr-candidate-advisory.py` needed to pass the verified base plan selection and base SHA to the dispatcher. Refresh current develop and the affected PR states before implementation. Candidate-only declarations may add executable routing for genuinely candidate-only gates, but must never subtract or replace any gate selected by the verified base plan. In particular, if a base-selected gate ID also appears in the candidate manifest, it remains in the trusted/native required set and its native executor row; the candidate declaration is additive only. Derive trusted IDs from the verified base plan/catalog state, never from `scripts/pr-gate-coverage.json` in the candidate working tree. A candidate must not be able to edit that catalog to relabel gates as trusted.
 - Out of scope: `.github/**`, `scripts/pr-gate-coverage.json`, `scripts/pr-candidate-gate-checks.json`, `scripts/pr-gate-plan.py`, trusted final-check/workflow changes, any edits to PR #1868/#1890/#1891 branches, manifest row additions, broad fallback, merge/acceptance of the affected PRs.
 
 
 ## Acceptance
 
 - A trusted-base selected gate absent from the candidate-only manifest is not rejected as a missing candidate declaration, and remains in the exact trusted/native required set and is still executed there.
+- A trusted-base selected gate that also appears in the candidate-only manifest remains required and routed to its native executor; the candidate declaration cannot subtract it.
 - Regression evidence demonstrates that candidate edits to `scripts/pr-gate-coverage.json` cannot change the trusted base gate IDs or remove any native required gate.
 - A genuinely candidate-only gate is still selected and executed from its valid typed declaration; missing, malformed, duplicate or unmatched candidate declarations still fail closed.
 - Add regression cases for both behaviors to `scripts/test_pr_candidate_advisory.py`; do not weaken existing authorization, bounded-executor, or final-check tests.
@@ -107,3 +108,9 @@ The card contract is clarified to three files. `scripts/pr-candidate-advisory.py
 ## Luna-Disposition r3 (2026-12-01)
 
 Independent review r3 returned REQUEST-CHANGES on `778c8b7b5c99ec51a461f7ac80802ad69e721436`; see [review findings](../evidence/2026-12-01/0428-367-r3-findings.md). Return to Ready for r4, limited to the existing three owned files. Add a regression for a base-catalog ID absent from verified base selection and meaningful assertions for trusted/native retention and execution. Preserve fail-closed behavior and valid candidate-only declarations. No manifest, workflow, catalog, planner, or product PR edits. PR #1924 remains open; fresh exact-head Hosted checks and independent Codex review required.
+
+## Luna requeue after r4 review (2026-12-01)
+
+PR #1924 remains open at `666815a95e17bf4cd993e942d5a57480576965bf`; run `46581979385` succeeded on that head, but independent Codex review r4 returned REQUEST-CHANGES. The exact review and worker handoff are preserved in [r4 review](../evidence/2026-12-01/0428-367-codex-review-r4.md) and [r4 handoff](../evidence/2026-12-01/0428-367-r4-worker-handoff.md).
+
+The r5 fix must keep each verified-base-selected gate in the native required/executor set even when that same ID appears in the candidate manifest. Candidate declarations add routing for candidate-only gates; they cannot subtract a base-selected native gate. Add a regression that asserts the exact retained native set and executor route for the overlap case, while preserving fail-closed checks for candidate-only declarations. The r4 worker lane is released; its prior Plan owner is cleared and the card is Ready for a fresh unique claim. Refresh develop and PR state, merge `origin/develop` normally, and use only the existing three-file write-set. No force-push, cherry-pick, workflow/catalog/manifest edits, acceptance or merge.

@@ -103,6 +103,12 @@ Flash reports that candidate `63a2d9df5103b5bd93fd8a76792bf4bc69a50e93` includes
 
 The same w492 lane may correct the identity on the existing assignment, integrate current `origin/develop` with a normal merge, and add a forward commit with the canonical lane identity; do not rewrite or force-push existing history. Update evidence to explain the identity contamination and the purpose-bound wizard file. Run and observe the required Hosted checks on the resulting exact head before handoff. This disposition does not accept or merge PR #1864.
 
+## Luna requeue after independent review r1 (2026-12-01)
+
+Independent review of PR #1864 at `882ad82bd31da37e84ae8d6b78ebf2441330684e` returned REQUEST-CHANGES; see [review evidence](../evidence/2026-12-01/0428-291-codex-review-r1.md). The Messaging Queue capability is still not among the guided defaults, so the positive RabbitMQ path remains deselected unless the user enters it manually. The existing positive test forces selection and does not prove the default. Add a deterministic regression for the default and visible reason, retaining optional behavior for absent or ambiguous findings.
+
+The contract's red-first requirement is also unmet. Demonstrate the regression test failing against the pre-fix behavior and passing after the fix using Hosted CI only; do not run tests locally. Keep test and product fix in this same PR and the four-file write-set already authorized above. Refresh PR #1864 and current develop (`64a16557d2a1493a15acbb8dffb464866c2471ee` was the last verified develop head), merge current `origin/develop` normally, and record exact-head Hosted evidence. w492 is released; the stale owner is cleared and the card is Ready for a fresh unique claim. No force-push, cherry-pick, acceptance or merge.
+
 ## Interim progress — w492 handoff 1537 (2026-12-01)
 
 Flash reports forward commit `882ad82bd3` on top of `63a2d9df51`, authored with the exact w492 lane identity and without rewriting history. GitHub independently confirms PR #1864 head `882ad82bd31da37e84ae8d6b78ebf2441330684e` and run `46574545161` is `in_progress` on that same SHA. w492 is observing the run. Keep this card active and do not accept or merge until terminal run evidence and the remaining task evidence are checked.
