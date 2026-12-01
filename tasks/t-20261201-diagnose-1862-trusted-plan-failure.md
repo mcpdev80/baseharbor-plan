@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w541-0428-385-diag1862
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Explain the exact cause of PR #1862's PR · Trusted Plan failure and consequent missing selected Go shard coverage, then…"
 kanban_title: 0428-385 · diagnose PR 1862 Trusted Plan
 priority: high
@@ -19,22 +19,22 @@ prs: [mcpdev80/baseharbor#1862]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: [https://github.com/mcpdev80/baseharbor/pull/1862, https://github.com/mcpdev80/baseharbor/actions/runs/45933999005]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.com/mcpdev80/baseharbor/actions/runs/45933999005", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-385-pr1862-trusted-plan-disposition.md"]
 ---
 
-- [ ] t-20261201-diagnose-1862-trusted-plan-failure · CI: diagnose PR 1862 Trusted Plan failure #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261201-diagnose-1862-trusted-plan-failure · CI: diagnose PR 1862 Trusted Plan failure #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w541-0428-385-diag1862 · **Priority:** high  
+    **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-385-pr1862-trusted-plan-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w541-0428-385-diag1862  
+**Owner:** Luna (PO disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
 **Source:** 
