@@ -7,9 +7,9 @@ areas: [cli, runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w504-0428-374-1918podman
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether the exact-head Podman remote-Apply readiness failure on PR #1918 is explained by a test fixture/Quadlet timing…"
 kanban_title: "0428-374 · analyze #1918 Podman artifacts"
 priority: high
@@ -25,19 +25,18 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46492820308
 ---
 
-- [ ] t-20261201-pr1918-podman-artifact-source-analysis · Runtime: analyze existing PR 1918 Podman readiness artifacts #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/runtime #kind/task
+- [ ] t-20261201-pr1918-podman-artifact-source-analysis · Runtime: analyze existing PR 1918 Podman readiness artifacts #task #release/v0-4-28 #status/active #view/active #area/cli #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w504-0428-374-1918podman · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w504-0428-374-1918podman  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
