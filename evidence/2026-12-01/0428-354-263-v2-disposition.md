@@ -37,3 +37,7 @@ Exact review snapshot SHA-256:
 - `scripts/runtime_config.py`: `0c4ce741690c82c49be507420225d7137cdcd5bd8a5387f7ed71f2d2c7321a9e`
 - `scripts/v2-handoff.py`: `e52c43f00124e1ef8c3bfe3ca80a05524f49cf40b1163ec3b0df650c9079b99c`
 - `scripts/worker-cleanup.sh`: `e9a121cdb50f086b9afcbcb03018f67f5739cc970cdb7cc7f6f97018a2e6ba67`
+
+## Reviewer-Start — Flash handoff 2016
+
+Flash reports that `codex-1906-r1` (session `31a428e3`) began the independent read-only review after checking all five initial hashes against the published `f7e5e843` snapshot; no drift was found. The scope extension in handoff 2014 remains part of the same review, with the additional hashes published in commit `23224d015`. Flash has been asked to relay that extension to the reviewer. Review is in progress, not a verdict; 0428-354 remains blocked and the handoff release path remains disabled.
