@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md"]
 ---
 
 - [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** w485-0428-367-gatefixr2 · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -93,3 +93,5 @@ PR #1924 ist am exakten Head 7cc13988746e772c8d33ab4d760cfc3d83a50793 offen; Run
 2026-12-01 exact-head CI on r2 head a87299d57fa648110a2c06c053dd42930d76a1a3 is terminal failure (run 46555369644). Candidate gate job 142329222592 fails required_gates with missing executable declaration atomic/docker/data-capabilities and reports test_missing loader error; PR Selected Checks job 142329763032 also fails. Keep 0428-367 active for same-lane correction; do not accept or merge.
 
 2026-12-01 END verifiziert: PR #1924 exakter Head 5ffc93d6c88a111b6c619f4142d27eabe5d6d970; Run 46556619631 completed/success am selben Head. Focused Python job 142333296769, Candidate gate job 142333448844, Candidate workflow results 142333448904 und PR Selected Checks 142334055251 (Integration 15368) erfolgreich. Worker-Lane freigegeben; unabhängiger Review r2 ist beauftragt und noch ausstehend. Status review; keine Abnahme oder Merge.
+
+Detaillierte R2-Handoff-Evidence und Job-Zuordnung: evidence/2026-12-01/0428-367-r2-handoff.md. Reviewurteil steht weiterhin aus.
