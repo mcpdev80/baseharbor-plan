@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w529-0428-384-diag1928 (session 27e5b577-fc6e-41eb-beab-806fd0539fce)
-kanban_status: active
-kanban_lane: active
+owner: Luna (diagnosis verified; Owner action pending)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Explain whether and where existing qualification evidence can prove the required rootless-Podman behavior for PR #1928 at…"
 kanban_title: 0428-384 · diagnose PR 1928 Podman native
 priority: "normal"
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: [https://github.com/mcpdev80/baseharbor/pull/1928, https://github.com/mcpdev80/baseharbor/actions/runs/46695403323]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323"]
 ---
 
-- [ ] t-20261201-diagnose-1928-podman-native-coverage · CI: diagnose PR 1928 Podman native coverage gap #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-diagnose-1928-podman-native-coverage · CI: diagnose PR 1928 Podman native coverage gap #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w529-0428-384-diag1928 (session 27e5b577-fc6e-41eb-beab-806fd0539fce) · **Priority:** normal  
+    **Owner:** Luna (diagnosis verified; Owner action pending) · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w529-0428-384-diag1928 (session 27e5b577-fc6e-41eb-beab-806fd0539fce)  
+**Owner:** Luna (diagnosis verified; Owner action pending)  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -75,3 +75,5 @@ None. This is read-only diagnosis; no tests, builds or Hosted CI runs are author
 ## Handoff
 
 Read-only evidence diagnosis for card 0428-293; does not replace its separate Codex review. Current witness: PR #1928 head 7bb10d043ff562e2f745d982f013f953241ac975, run 46695403323 terminal SUCCESS with Docker selected runtime and Podman skipped; refresh before work.
+
+2026-12-01 PO-Disposition: w529-Bericht und Live-PR/Run geprüft; korrigierter Bericht liegt in evidence/2026-12-01/0428-384-pr1928-podman-coverage-diagnosis.md. Exakter PR-Head 7bb10d043ff562e2f745d982f013f953241ac975; Run 46695403323 SUCCESS. Docker data-capabilities lief erfolgreich, Targeted HA Docker und Podman wurden übersprungen; keine same-SHA Podman-Evidence. Empfehlung: bestehende runtime-validation/ha/.../podman/-Route durch Owner/CI-Owner nutzen; keine Workflow-/Plan-/Produktänderung und kein CI-Trigger durch diese Karte. Lane w529 idle, Arbeitsbericht unabhängig geprüft; Status review, keine Acceptance.
