@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "REQUEST-CHANGES auf dem 11-Datei-Hash-Pin: Handoff-PARTIAL ist nicht ueber den normalen Dispatch wiederanlaufbar; Receipt-Dedupe prueft die OpenCode-ID nicht. Post-Review-Aenderungen an release-lane.py, release_guard.py und auto-release.py sind noch nicht auf stabilem exakten Stand unabhaengig reviewed. Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. --handoff bleibt fail-closed gesperrt."
+blocker: "REQUEST-CHANGES auf dem 11-Datei-Hash-Pin: Handoff-PARTIAL ist nicht ueber den normalen Dispatch wiederanlaufbar; Receipt-Dedupe prueft die OpenCode-ID nicht. Post-Review-Aenderungen an release-lane.py, release_guard.py und auto-release.py sind jetzt hashstabil gepinnt; gezielter unabhaengiger Re-Review der beiden Befunde ist ausstehend. Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. --handoff bleibt fail-closed gesperrt."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md"]

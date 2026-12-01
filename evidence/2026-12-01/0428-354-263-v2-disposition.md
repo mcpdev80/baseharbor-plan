@@ -58,3 +58,25 @@ The review confirmed that process/CI safeguards and the explicit handoff/rotatio
 **Disposition:** keep 0428-354 `blocked`, do not accept, do not release or enable `--handoff`. Flash reports the Owner is correcting the findings directly. No independent review applies to those post-review edits until there is a stable exact snapshot and a fresh review. Hosted Coordinator CI and repository transport remain unavailable.
 
 A post-review hash check at 2026-12-01 15:37 UTC found changes in `release-lane.py`, `release_guard.py`, and `auto-release.py` relative to the reviewed snapshot. Two consecutive reads during this turn also returned different `release-lane.py` hashes (`62846568…` then `93f51e70…`), while its mtime remained near 15:36 UTC. This indicates the working snapshot was not stable during PO reconciliation. Do not treat either read as a final candidate or attribute the edits beyond Flash's report that the Owner is correcting findings. Request a stable, complete hash set and provenance before any re-review or acceptance decision.
+
+## Owner correction snapshot and re-review disposition — handoffs 2023/2024
+
+Flash reports that the Owner's post-review edits are preserved with provenance in the coordinator review dossier: `release-lane.py` `93f51e70…` (15:36:59Z), `release_guard.py` `08bed30b…` (15:36:19Z), and `auto-release.py` `9ae624c0…` (15:38:09Z). Eight other review files remained unchanged. Automation reports targeted isolated host checks passed, but those are not Hosted Coordinator evidence and do not satisfy card acceptance.
+
+Luna measured all eleven review files twice on 2026-12-01; both consecutive measurements matched the following full hashes. This is the stable candidate snapshot for an independent targeted re-review:
+
+- `scripts/release-lane.py`: `93f51e706f5f0116f7b203bcb3817b810b81de30e59fbd234346e872d1b6c932`
+- `scripts/release_guard.py`: `08bed30bcbf883e8437e06492aa6c70dd91468315c3b723a293bc2e80af65009`
+- `scripts/auto-release.py`: `9ae624c0586efaaab1ad2407f0766253085a737f0af80dae16b8f6f24aa7e21f`
+- `scripts/release_scope_guard.py`: `2ebd79472a619f9c43a8e91f75b0a3761f8137f4e4faa5bcd5cebbaa695a3b60`
+- `scripts/release_proc_scan.py`: `3d2b4f6f4f9b8f8ae414c7080a83acb05c4f576dd6b3a9b24d9916867453c3af`
+- `scripts/ci_head_watch.py`: `3373167cdcb56fe0e02a751b51c2cbf2e375cabfdb65f1d0cdc50542c8dfe70f`
+- `scripts/handoff_events.py`: `054e058b9f93ba5f5082ef981d2d8088f79399a3f9f0c78971721b9c38673684`
+- `scripts/maintenance.py`: `7ae96c84436a5364d1deba423094253c34fd363ddc15e04e1434b93ac4142220`
+- `scripts/runtime_config.py`: `0c4ce741690c82c49be507420225d7137cdcd5bd8a5387f7ed71f2d2c7321a9e`
+- `scripts/v2-handoff.py`: `e52c43f00124e1ef8c3bfe3ca80a05524f49cf40b1163ec3b0df650c9079b99c`
+- `scripts/worker-cleanup.sh`: `e9a121cdb50f086b9afcbcb03018f67f5739cc970cdb7cc7f6f97018a2e6ba67`
+
+Luna authorizes Flash to commission an immediate independent read-only re-review of this exact snapshot, focused on the two prior blockers: Handoff-PARTIAL retry through the real dispatch path, and receipt dedupe/session+OpenCode identity pairing through every retry branch. Recheck all eleven hashes immediately before review; any drift stops review pending a new pin. Require the new verdict to record the full reviewer session ID, model/backend, timestamp, all hashes, and exact findings. No tests, CI/reruns, edits, release, or enabling `--handoff` are authorized by this disposition.
+
+Card 0428-354 remains **blocked** pending the independent verdict, authorized repository transport, and an existing Hosted Coordinator gate. No acceptance or release decision is made here. The original reviewer witness-metadata supplement remains separately outstanding.
