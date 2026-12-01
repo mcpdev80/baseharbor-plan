@@ -20,13 +20,13 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md", "https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md", "https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-301-shell-failfast.md"]
 ---
 
 - [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** w494-0428-301-shellff · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-301-shell-failfast.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -77,3 +77,8 @@ Hunt H-V33 fund: zsh/fish validation-matrix cells do not hard-fail when the shel
 The requested source-path comparison is complete. `context_terminal_test.go:460-467` uses the same `exec.LookPath`/`t.Fatalf` fail-fast branch for zsh and fish; `ci.yml:365-373` installs both in the owning `cli-3` CI cell. The behavior was introduced by commit `2e445a14fa56f801a6a80ad9f80bc548035a3b12` (0428-179). Hosted run 46514227784, job 142204218455, passed the `cli-3` cell with both binaries installed. This proves the live cell executes successfully; the absent-binary failure itself is established by the code path, not by that run. No implementation or extra CI run is warranted by this diagnostic. It overlaps the existing 0428-179 fix; Maintainer disposition is needed before closing this PR-less card.
 
 - Evidence target: `evidence/2026-12-01/0428-301-shell-failfast.md`. Commit the read-only report on baseharbor-plan and hand off the measured SHA and file:line evidence.
+
+
+## Luna-Disposition — 2026-12-01
+
+The latest read-only evidence corrects the prior disposition: the fail-fast commit is on an unmerged feature branch and the test/setup are absent from current develop/main. Current mainline behavior is unproven. Hold for explicit Maintainer disposition; if restored, CI shell provisioning is a separately authorized `.github/**` change. No tests or implementation are authorized by this diagnostic. See [current-mainline report](../evidence/2026-12-01/0428-301-shell-failfast.md).

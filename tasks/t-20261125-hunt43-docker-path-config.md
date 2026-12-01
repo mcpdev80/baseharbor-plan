@@ -20,13 +20,13 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md"]
 ---
 
 - [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #kind/task
     <!-- generated:card -->
     **Owner:** w495-0428-317-dockerpath · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -75,3 +75,8 @@ Read-only provenance and current-source check of the H-V43 Docker path/config fi
 The original H-V43 evidence referenced by the card is absent from the workspace. The measured develop source shows only a latent raw-volume classification limitation; the worker could not reproduce a concrete defect. Keep this read-only card in wait for Maintainer disposition. Do not treat the diagnosis as product acceptance or silently expand its scope into implementation. See [diagnostic evidence](../evidence/2026-11-30/0428-317-dockpath.md).
 
 - Evidence target: `evidence/2026-12-01/0428-317-docker-path-config.md`. Commit the read-only report on baseharbor-plan and hand off the measured SHA and file:line evidence.
+
+
+## Luna-Disposition — 2026-12-01
+
+The refreshed read-only report cannot reconstruct the referenced original H-V43 source record and finds no concrete defect at develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`. Keep waiting for Maintainer disposition on the missing provenance record; no implementation or general Docker hunt. See [re-verification](../evidence/2026-12-01/0428-317-docker-path-config.md).
