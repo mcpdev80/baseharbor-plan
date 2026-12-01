@@ -20,13 +20,13 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md"]
 ---
 
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/active #view/active #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Owner:** w517-0428-354-handoffrel · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -91,3 +91,5 @@ PO 2026-12-01: remove stale Luna owner; ready for immediate Flash dispatch. Scop
 PO disposition 2026-12-01: no local-test exception. Required hosted Coordinator gate and a reviewable Coordinator repo/remote are unavailable. Flash must preserve current work and verify the worker stop; then move to blocked pending Owner-scoped repo/Hosted-CI path. No .github change, tests, acceptance or merge authorized.
 
 PO disposition 2026-12-01 (source verified): The Owner's 13:40/13:42 UTC messages in the Flash pane expressly override Luna STOP 1858 for this Coordinator-maintenance task. The source and interpretation are recorded in `evidence/2026-12-01/0428-354-owner-override.md`. w517 is authorized to continue the bounded `scripts/release-lane.py` defect work under this card. No local tests, `.github/**` changes, CI/review bypass, or lane release without exact END/preservation evidence. Keep the claim active; if the existing Hosted Coordinator gate or repository transport prevents qualification/publication, report the precise gap and stop before crossing card scope.
+
+Luna: Owner-Override belegt; w517 arbeitet im 354-Write-Set weiter. Keine lokalen Tests oder .github-Änderungen; END und Erhaltungsnachweis vor Freigabe.
