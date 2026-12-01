@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; no active worker)"
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "destroy --all removes every volume in the selected installation's destruction scope, including volumes labeled for recovery or…"
@@ -20,21 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604"]
 ---
 
 - [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861)  
     **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861)  
 **Source:** 
@@ -51,6 +52,11 @@ evidence: []
 - Add focused regressions proving an owned recovery/backup volume is deleted and a foreign volume remains untouched.
 - Bind the tests to existing checks and native runtime gates where the inventory path requires them; do not add a parallel CI framework.
 - Record exact candidate SHA, tests, selected gates, triggers, and actual results.
+
+## Dependencies and file ownership
+
+- Owned files or areas: `cmd/baha/app_destroy_volumes_recovery_backup_test.go`, `internal/runtime/repository_volume_inventory.go`, `internal/runtime/repository_volume_inventory_test.go`.
+- Shared files: none identified. Do not expand beyond these files without a new PO disposition.
 
 ## Handoff
 
@@ -71,3 +77,8 @@ Historical Plan #139 snapshot is preserved at [w334 evidence](../evidence/2026-1
 ## Superseded Plan PR disposition — 2026-11-30
 
 Plan PR [#139](https://github.com/mcpdev80/baseharbor-plan/pull/139) was closed after its target evidence and seven additional historical task descriptions were preserved on main. Those descriptions and their read-only triage are in [legacy task disposition](../evidence/2026-11-30/legacy-task-disposition/README.md); several still need current-board disposition, and no old card numbers were reactivated. PR head `9e238c7a2daea535da8e7f79f7f64bdd8801e9d5` and its branch/history remain available, including other historical stack material. This closure does not accept or merge the associated product work.
+
+
+## PO scope disposition — 2026-12-01
+
+The current PR body/test claim that an owned backup volume is preserved conflicts with acceptance: full destroy deletes every installation-owned volume, including recovery/backup volumes. Keep ownership derived from authoritative installation scope, and keep foreign volumes untouched regardless of misleading label text. Correct this same PR within the exact three-file write set recorded above. See [scope evidence](../evidence/2026-12-01/0428-329-scope-disposition.md). PR #1861 is stale against current develop; merge develop normally, correct the behavior, then run fresh exact-head Hosted checks. No acceptance or merge.

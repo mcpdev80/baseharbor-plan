@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w506-0428-367-gatefixr7
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: Correction round after independent Codex review r1 returned REQUEST-CHANGES.
 kanban_title: 0428-367 · separate trusted base and
 priority: "high"
@@ -23,19 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46563115376", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r3-findings.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r4.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r6-w503-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r6.md"]
 ---
 
-- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w506-0428-367-gatefixr7 · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46563115376), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r3-findings.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r4.md), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r6-w503-handoff.md), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r6.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
-**Owner:** w506-0428-367-gatefixr7  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 
@@ -133,3 +133,8 @@ The worker evidence also reports a local `pytest` execution, contrary to the Hos
 Der unabhängige r6-Review APPROVE auf `d55488eeedc2d19fb2989e99479718fb583c20c4` und Run `46615944674` sind in Plan-Evidence gesichert. Die frische GitHub-Compare-Messung zeigt jedoch PR #1924 `BEHIND`: current develop `64a16557d2a1493a15acbb8dffb464866c2471ee`, candidate `d55488eeedc2d19fb2989e99479718fb583c20c4`, merge-base `96f18baafd6cf25705a6c6c13324ca5de06324a9`, develop 2 commits ahead/candidate 11 commits ahead. Keine CODEX-MERGE-Qualifikation oder Merge auf diesem Stand.
 
 Requeue dieselbe Karte für r7 innerhalb des bestehenden Drei-Datei-Write-Sets: normal `git merge origin/develop`, danach frische Hosted-Prüfungen auf resultierendem exakten SHA und neuer unabhängiger Review. Keine lokalen Tests; der in r6-Worker-Evidence genannte lokale pytest-Lauf bleibt als Prozessabweichung dokumentiert und wird nicht als Evidence verwendet. Kein PR-Akzeptieren/Mergen.
+
+
+## Luna-Disposition r7 review intake — 2026-12-01
+
+PR #1924 head `d34ea3fff7f4ce462c4b279d159c94a9d9024a11` is current and Hosted run 46620765200 is successful on that exact head, including PR Selected Checks. The r7 APPROVE file lacks reviewer session/backend identity required by the independent-review evidence contract. Keep this card in review; do not accept or merge. Commission a fresh independent review on the same SHA with complete reviewer metadata. If the SHA changes, require fresh exact-head Hosted checks and review. Details: [r7 review intake](../evidence/2026-12-01/0428-367-review-r7-intake.md).
