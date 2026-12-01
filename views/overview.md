@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
+| active | 7 |
 | review | 14 |
 | wait | 11 |
 | blocked | 10 |
-| ready | 49 |
+| ready | 50 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -31,7 +31,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md) | 0428 hunt H-V37: reject cross-permission service duplication | active | not set | codex-0428-308-zsh-runner | — | [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904) |
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w482-0428-322-exitdoc | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
-| [t-20261201-perses-companydev-test-isolation](../tasks/t-20261201-perses-companydev-test-isolation.md) | CI: isolate Perses dashboard target tests | active | high | w489-0428-370-persesiso | — | [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925) |
 
 ## Ready for review
 
@@ -50,7 +49,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-diagnose-1922-company-dev-provisioning](../tasks/t-20261201-diagnose-1922-company-dev-provisioning.md) | CI: trace company-dev fixture setup | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-1922-pr-context](../tasks/t-20261201-diagnose-1922-pr-context.md) | CI: diagnose PR 1922 event-specific failures | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-349-oras-bootstrap](../tasks/t-20261201-diagnose-349-oras-bootstrap.md) | CI: diagnose Podman ORAS bootstrap install failure | review | high | w490-0428-371-orasboot | — | [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893) |
-| [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | review | high | Luna (PO handoff) | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
+| [t-20261201-perses-companydev-test-isolation](../tasks/t-20261201-perses-companydev-test-isolation.md) | CI: isolate Perses dashboard target tests | review | high | Luna (PO handoff) | — | [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925) |
 
 ## Waiting for resources
 
@@ -136,6 +135,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | ready | not set | Luna (handoff; no active worker) | — | [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | ready | high | Luna | — | — |
+| [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | ready | high | — | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
 
 ## By release
 

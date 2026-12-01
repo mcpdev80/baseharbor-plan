@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO handoff)
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Correction round after independent Codex review r1 returned REQUEST-CHANGES.
 kanban_title: 0428-367 · separate trusted base and
 priority: "high"
@@ -20,22 +20,23 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46563115376", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46563115376", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r3-findings.md"]
 ---
 
-- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO handoff) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46563115376), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46563115376), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r3-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
-**Owner:** Luna (PO handoff)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 
@@ -102,3 +103,8 @@ Unabhangiger Codex-Review r2 auf Head 5ffc93d6c88a111b6c619f4142d27eabe5d6d970: 
 ## Luna PO scope disposition — PR #1924 head 778c8b7b (2026-12-01)
 
 The card contract is clarified to three files. `scripts/pr-candidate-advisory.py` must pass the verified `base_plan["selected_gates"]` and `target_base_sha` to `required_gates()`; without this purpose-bound call-site wiring, the trusted-base selection cannot be applied in the candidate-gate job. No other scope is added. Exact PR head and Hosted evidence are recorded in [the PO scope evidence](../evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md). Status is review, not accepted. The PR body must be corrected from its stale two-file claim, the worker handoff dossier must be persisted, and an independent Codex review of this exact SHA must finish before PO acceptance.
+
+
+## Luna-Disposition r3 (2026-12-01)
+
+Independent review r3 returned REQUEST-CHANGES on `778c8b7b5c99ec51a461f7ac80802ad69e721436`; see [review findings](../evidence/2026-12-01/0428-367-r3-findings.md). Return to Ready for r4, limited to the existing three owned files. Add a regression for a base-catalog ID absent from verified base selection and meaningful assertions for trusted/native retention and execution. Preserve fail-closed behavior and valid candidate-only declarations. No manifest, workflow, catalog, planner, or product PR edits. PR #1924 remains open; fresh exact-head Hosted checks and independent Codex review required.

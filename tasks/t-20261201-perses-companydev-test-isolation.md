@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w489-0428-370-persesiso
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO handoff)
+kanban_status: review
+kanban_lane: review
 kanban_summary: Make both Perses dashboard status tests independent of runner-level default-target configuration so the workflow-dispatch…
 kanban_title: 0428-370 · isolate Perses dashboard
 priority: high
@@ -20,23 +20,23 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46561544081"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46561544081", "https://github.com/mcpdev80/baseharbor/actions/runs/46562987687", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-pr1925-handoff.md"]
   - https://github.com/mcpdev80/baseharbor/actions/runs/46547655450
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md
 ---
 
-- [ ] t-20261201-perses-companydev-test-isolation · CI: isolate Perses dashboard target tests #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
+- [ ] t-20261201-perses-companydev-test-isolation · CI: isolate Perses dashboard target tests #task #release/v0-4-28 #status/review #view/review #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** w489-0428-370-persesiso · **Priority:** high  
+    **Owner:** Luna (PO handoff) · **Priority:** high  
     **PR:** [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46561544081), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46561544081), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46562987687), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-370-pr1925-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w489-0428-370-persesiso  
+**Owner:** Luna (PO handoff)  
 **Priority:** high  
 **PRs:** [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925)  
 **Source:** 
@@ -76,3 +76,8 @@ Use the existing Hosted `workflow_dispatch` validation path that ran these two t
 Refresh all sources and claims, implement the fixture isolation in the two functions only, push a normal PR branch, and observe every Hosted run you trigger through terminal completion. Keep the missing-zsh issue separate from this fixture correction.
 
 2026-12-01 exact candidate PR #1925 head a775ac601a6b98658299af1c7358a5722fc2ef10; Run 46561544081 pull_request is still in progress. Affected Go packages job 142350088061 succeeded; Docker/Podman observability gates remain running; no acceptance. w489 must observe its own run to terminal and then run the card-required workflow_dispatch validation on this same head.
+
+
+## Luna-Disposition (2026-12-01)
+
+Flash END receipt verified and lane released. Both required Hosted runs are terminal success at exact head `a775ac601a6b98658299af1c7358a5722fc2ef10`; see [handoff evidence](../evidence/2026-12-01/0428-370-pr1925-handoff.md). PR Selected Checks succeeded on pull_request run 46561544081 via integration 15368. Move to Review; commission independent Codex review of this exact SHA. No acceptance or merge.
