@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md)  
+**Required by:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md), [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md)  
 **Owner:** Luna (CI runner blocker)  
 **Priority:** not set  
 **PRs:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
