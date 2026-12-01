@@ -7,7 +7,7 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w185-0428-287-pr1835-podman
+owner: 
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "baha destroy --yes selects all owned resources, asks for two current-plan confirmations plus deletion consent, but aborts…"
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w185-0428-287-pr1835-podman · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1835](https://github.com/mcpdev80/baseharbor/pull/1835)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w185-0428-287-pr1835-podman  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1835](https://github.com/mcpdev80/baseharbor/pull/1835)  
 **Source:** 
@@ -75,3 +75,5 @@ Start Core; create the same failed J-Commerce app registration; run `baha destro
 ## Handoff
 
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
+
+2026-12-01 Luna-PO-Entscheidung: Historische Zuordnung w185 nach Live-Prüfung entfernt; PR #1835 ist CLOSED und bleibt unangetastet. Neue Lane w529-0428-287-reset arbeitet auf frischem Branch und erstellt einen neuen PR.
