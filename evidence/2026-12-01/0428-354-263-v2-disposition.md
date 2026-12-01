@@ -19,3 +19,21 @@ Flash confirms w521 is released and the task must not be held for independent re
 ## Capacity handoff 2012
 
 The event's one-free-seat snapshot is stale: `pool-reconcile.py status` measured target 5, working 5, idle 0, uncovered seats 0, and listed w528, w529, w530, w532, w533. The published capacity queue is also at prior board SHA `c0219c86fbb48d651b5d3587b799949dc6a3ccec` and has no dispatch candidates. Do not dispatch against this stale snapshot; Flash should refresh on the next live reconcile.
+
+## Review-scope extension — handoff 2014
+
+The requested extension is authorized as a read-only dependency review. These files are called by, or supply state directly to, the release/monitoring paths; this is needed to assess the card's explicit safety requirements for maintenance holds, event idempotency, exact session release, monitor handoff and late CI events. This does not expand implementation scope or change the blocked disposition. Reviewer must verify every hash immediately before review; any drift is reported and excluded until re-scoped. No edits, local tests, CI/reruns, release actions, or enabling the handoff path.
+
+Exact review snapshot SHA-256:
+
+- `scripts/release-lane.py`: `681a655122976839f1a0ededd011500eca5f0b6b210242d30405ff5a2d6868ed`
+- `scripts/release_guard.py`: `5af7f6966d203e961c12a3c9e4f2480b50406cfdea21cc453fe479b419108172`
+- `scripts/release_scope_guard.py`: `2ebd79472a619f9c43a8e91f75b0a3761f8137f4e4faa5bcd5cebbaa695a3b60`
+- `scripts/release_proc_scan.py`: `3d2b4f6f4f9b8f8ae414c7080a83acb05c4f576dd6b3a9b24d9916867453c3af`
+- `scripts/auto-release.py`: `6bff17c349de735a30dcb0d0b10c1058be84960b8c46981861c10fb857104c30`
+- `scripts/ci_head_watch.py`: `3373167cdcb56fe0e02a751b51c2cbf2e375cabfdb65f1d0cdc50542c8dfe70f`
+- `scripts/handoff_events.py`: `054e058b9f93ba5f5082ef981d2d8088f79399a3f9f0c78971721b9c38673684`
+- `scripts/maintenance.py`: `7ae96c84436a5364d1deba423094253c34fd363ddc15e04e1434b93ac4142220`
+- `scripts/runtime_config.py`: `0c4ce741690c82c49be507420225d7137cdcd5bd8a5387f7ed71f2d2c7321a9e`
+- `scripts/v2-handoff.py`: `e52c43f00124e1ef8c3bfe3ca80a05524f49cf40b1163ec3b0df650c9079b99c`
+- `scripts/worker-cleanup.sh`: `e9a121cdb50f086b9afcbcb03018f67f5739cc970cdb7cc7f6f97018a2e6ba67`
