@@ -60,7 +60,7 @@ Identify why PR #1929 at `f748037466ea0f98b0c60cafe085aacfc67f32f3` fails `PR Se
 - Record exact live PR/develop SHAs, run/job IDs, terminal outcomes and failing step.
 - Cite the exact declaration/artifact/source that explains the native requirement failure; mark any missing witness UNKNOWN.
 - State whether the cause is introduced by this candidate or inherited from the trusted base, and name the owning card/file boundary for the smallest next action.
-- Save a redacted report at `evidence/2026-12-01/0428-383-pr1929-native-gate-diagnosis.md` in baseharbor-plan and send Luna a short V2 handoff.
+- Save the redacted report in the worker handoff area and send the facts and local evidence path to Luna by V2. Luna reviews and publishes the report at `evidence/2026-12-01/0428-383-pr1929-native-gate-diagnosis.md` in baseharbor-plan; the worker does not write or push to the Plan repository.
 
 ## Required checks
 
