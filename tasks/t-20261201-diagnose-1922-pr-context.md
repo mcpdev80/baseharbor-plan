@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46545814431", "https://github.com/mcpdev80/baseharbor/actions/runs/46537026927", "https://github.com/mcpdev80/baseharbor/actions/runs/46537027021", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46545814431", "https://github.com/mcpdev80/baseharbor/actions/runs/46537026927", "https://github.com/mcpdev80/baseharbor/actions/runs/46537027021", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md"]
 ---
 
 
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "h
     <!-- generated:card -->
     **Owner:** Luna (PO handoff) · **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46537026927), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46537027021), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46537026927), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46537027021), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -77,3 +77,5 @@ Diagnose the distinct failures observed on PR #1922 at one source SHA: the `pull
 Dispatch after this card is published and Flash verifies the unique claim. Record the evidence path and one-line recommendation; no implementation or CI action.
 
 2026-12-01 PO review: exact PR/event logs independently refreshed; distinct failure profiles and non-equivalent push evidence recorded in the Plan report. The company-dev fixture/provisioning cause remains UNKNOWN; no implementation or CI action authorized by this diagnostic.
+
+Follow-up 0428-369 resolves the earlier UNKNOWN: both Perses cells omit test target isolation. The separate corrective card is 0428-370. Clarified that PR #1922 changes app_exec.go plus EN/DE docs; it does not touch the Perses test file.
