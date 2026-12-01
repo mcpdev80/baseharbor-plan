@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w558-0428-396-order1876
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Establish whether PR #1876 is a safe first integration candidate whose source-catalog row could seed develop and remove PR…"
 kanban_title: "0428-396 · assess PR 1876 merge order"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md"]
 ---
 
-- [ ] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/review
+- [ ] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w558-0428-396-order1876 · **Priority:** high  
     **PR:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1876), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w558-0428-396-order1876  
 **Priority:** high  
 **PRs:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
 **Source:** 
