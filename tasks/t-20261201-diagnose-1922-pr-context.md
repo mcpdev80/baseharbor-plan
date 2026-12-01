@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w484-0428-368-1922ctx
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO handoff)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Diagnose the distinct failures observed on PR #1922 at one source SHA: the pullrequest attempt fails the zsh wrapper test, while…"
 kanban_title: 0428-368 · diagnose 1922 event split
 priority: high
@@ -20,22 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46547655450, https://github.com/mcpdev80/baseharbor/actions/runs/46545814431, https://github.com/mcpdev80/baseharbor/actions/runs/46537026927, https://github.com/mcpdev80/baseharbor/actions/runs/46537027021]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46545814431", "https://github.com/mcpdev80/baseharbor/actions/runs/46537026927", "https://github.com/mcpdev80/baseharbor/actions/runs/46537027021", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md"]
 ---
 
 
-- [ ] t-20261201-diagnose-1922-pr-context · CI: diagnose PR 1922 event-specific failures #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-diagnose-1922-pr-context · CI: diagnose PR 1922 event-specific failures #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w484-0428-368-1922ctx · **Priority:** high  
+    **Owner:** Luna (PO handoff) · **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46537026927), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46537027021)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46537026927), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46537027021), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w484-0428-368-1922ctx  
+**Owner:** Luna (PO handoff)  
 **Priority:** high  
 **PRs:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
 **Source:** 
@@ -75,3 +75,5 @@ Diagnose the distinct failures observed on PR #1922 at one source SHA: the `pull
 ## Handoff
 
 Dispatch after this card is published and Flash verifies the unique claim. Record the evidence path and one-line recommendation; no implementation or CI action.
+
+2026-12-01 PO review: exact PR/event logs independently refreshed; distinct failure profiles and non-equivalent push evidence recorded in the Plan report. The company-dev fixture/provisioning cause remains UNKNOWN; no implementation or CI action authorized by this diagnostic.
