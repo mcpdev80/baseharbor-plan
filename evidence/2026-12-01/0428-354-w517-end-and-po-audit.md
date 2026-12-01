@@ -115,3 +115,15 @@ The END documents a local 16/16 regression run and seven local suite failures. T
 ## PO disposition
 
 0428-354 is **blocked**, not accepted. The blockers are (1) no existing Hosted Coordinator gate and no Git repository/transport for coordinator changes, both recorded in the worker dossier, and (2) unresolved post-END hash drift. Resume trigger: Owner-scoped Hosted gate and repository transport are provided, and Flash reconciles the current hashes and provenance. All local changes remain preserved on disk; no rollback or cleanup was performed.
+
+## Flash follow-up and reconciliation — 2026-12-01
+
+Flash's follow-up (handoff 1890) identifies the live `scripts/release-lane.py` SHA `5e1fe66a…` as an Owner edit at 2026-12-01 14:19:28 local and reports line 575 explicitly returns `handoff release disabled: SHA/evidence and rotation validation require repair; use the verified normal release path`. I independently verified the guard text at line 575. The new handoff/rotation path is therefore deliberately disabled pending repair/review; the unchanged regular `--run` acceptance path was used for w517's release. Do not re-enable or qualify the handoff path from the worker's local tests.
+
+The `board/acceptance.json` difference is explained by the new runtime receipt for `w517-0428-354-handoffrel`: its entry has `status=owner_directed_release`, `by=END (1886) verifiziert…`, and `at=2026-12-01T13:18:04Z`, matching Flash's documented release. This is a release receipt, not task acceptance. Current SHA remains `36562030…`.
+
+The END's `utc: 2026-12-01T14:20:00Z` is inconsistent with the observed host clock at 13:20 UTC and file mtime near 14:20 Europe/Berlin; likely the timestamp used local CET while labeling it Z. Treat the END content and file hashes as the authoritative sequence; correct the timezone label in any future receipt.
+
+## Updated PO blocker
+
+The two hash discrepancies now have a plausible, independently checked explanation: the explicit fail-closed Owner guard in `release-lane.py` and the normal release receipt in `board/acceptance.json`. This resolves provenance only; it does not qualify the new handoff path. 0428-354 remains **blocked** because no Hosted Coordinator gate or coordinator Git transport exists, and the handoff path is deliberately disabled until SHA/evidence/rotation validation is repaired and independently reviewed. Resume trigger: provide the authorized repository transport and Hosted gate, then review and qualify the exact revised candidate. The w517 local 16/16 and full-suite results remain non-acceptance evidence.
