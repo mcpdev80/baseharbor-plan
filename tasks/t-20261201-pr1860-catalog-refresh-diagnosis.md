@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w546-0428-387-diag1860
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether PR #1860's Trusted Plan / Selected Checks failure remains current and whether the existing worker worktree or…"
 kanban_title: 0428-387 · reassess PR 1860 catalog
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-pr1860-catalog-refresh-diagnosis · CI: reassess PR 1860 catalog blocker and takeover safety #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/review
+- [ ] t-20261201-pr1860-catalog-refresh-diagnosis · CI: reassess PR 1860 catalog blocker and takeover safety #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w546-0428-387-diag1860 · **Priority:** high  
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w546-0428-387-diag1860  
 **Priority:** high  
 **PRs:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
 **Source:** 
