@@ -53,7 +53,8 @@ Determine whether the exact-head Podman remote-Apply readiness failure on PR #19
 - Read existing `pr-exact-candidate` artifacts for the Podman failure; correlate connector logs/observations with `TestRemoteApplyCandidateConsentConnectorRuntime` and the `services=[]` readiness result.
 - Read the exact candidate and current develop source for the remote readiness/observation path, including `cmd/baha/app_remote_lifecycle.go` and the relevant `quadlet_runtime.go` implementation. Record exact file:line evidence and separate observed facts from hypotheses.
 - State whether the existing evidence distinguishes fixture/timing from a production-path defect. Recommend the smallest next task and write-set, or continued hold with the missing witness.
-- Execution: read-only. No tests, builds, CI, workflow dispatch/reruns, PR comments/reviews, source edits, branch/worktree mutation, or runtime/container actions.
+- Execution: read-only
+- No tests, builds, CI, workflow dispatch/reruns, PR comments/reviews, source edits, branch/worktree mutation, or runtime/container actions.
 
 ## Acceptance
 
