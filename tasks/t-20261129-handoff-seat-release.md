@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "Unaufgeloeste UUID→ses_-Identitaetsbindung: v5 genehmigte nur Replay; aktueller Quellstand driftet. Owner-Sicherheits-HALT: kein Release oder --handoff/--rotate-to bis Identitaet dauerhaft und eindeutig verifiziert ist."
+blocker: "Isolierter vorgegebener ses_-Start laut Flash bestaetigt angelegt; dauerhafte Codeman-SID↔OpenCode-ses_-Bindung, Negativ-/Recoverybelege und Hosted Coordinator-Gate fehlen. Kein Release, bis diese Punkte am stabilen Kandidaten verifiziert sind."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md"]
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/blocked #view/blocked #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO hold) · **Priority:** high  
-    **Blocker:** Unaufgeloeste UUID→ses\_-Identitaetsbindung: v5 genehmigte nur Replay; aktueller Quellstand driftet. Owner-Sicherheits-HALT: kein Release oder --handoff/--rotate-to bis Identitaet dauerhaft und eindeutig verifiziert ist.  
+    **Blocker:** Isolierter vorgegebener ses\_-Start laut Flash bestaetigt angelegt; dauerhafte Codeman-SID↔OpenCode-ses\_-Bindung, Negativ-/Recoverybelege und Hosted Coordinator-Gate fehlen. Kein Release, bis diese Punkte am stabilen Kandidaten verifiziert…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md)  
     <!-- /generated:card -->
 
@@ -100,3 +100,5 @@ Luna: END und Lane-Freigabe zur Kenntnis genommen. Keine Abnahme: 2 von 4 Live-H
 Luna: Hashdrift reconciled (Owner guard + normaler Release-Receipt); Provenienz geklaert, aber keine Abnahme. Lokale Testresultate bleiben ohne Hosted-Evidence.
 
 PO-Entscheidung 2026-12-01 nach V2 2042/2043/2045/2046/2047/2048: v5 APPROVE bleibt eng auf Rotation-Replay begrenzt und qualifiziert weder aktuellen Quellstand noch die Codeman-UUID/OpenCode-ses_-Bindung. Live-Hashes release-lane.py=4b1e3932e84456543aab93911250c14d9a51accfca1be5ce9f9eef6c184a53bd und auto-release.py=a5e73fff9b8c3e3b6c1ac5c07aca5fae8b6ec99de0eb02bbb1234e6028b31597 weichen vom v5-Pin ab. Receipt-Nonce zeigt moegliche Einzelzuordnung, aber dispatch-lane.sh persistiert keine dauerhafte Receipt-Nonce/Codeman-SID-Korrelation. Kein Zeitstempel-Raten. Sicherheits-HALT bleibt; gesonderte UUID→ses_-Disposition mit dauerhafter, eindeutiger Zuordnung und Negativtests noetig. Danach stabile 11-Pin-Version und unabhaengiges v6-Review, weiterhin keine Entsperrung ohne Hosted-Gate und qualifizierte Evidence. 327 bleibt Owner-blockiert; keine .github-Aenderung.
+
+PO-Fortschritt nach V2 2068: Flash meldet den Isoliertest mit eigener Datenbank und bewusst ungueltigem Modell; die vorgegebene ses_-ID wurde nach erster Eingabe exakt in session_v2 angelegt. Der Artefaktpfad ist coordinator/.tmp/354-nonce-candidate/ (bound_spawn.py, test_bound_spawn.py); Behauptung hier als Flash-Bericht erfasst, kein unabhaengiges Review oder Hosted-Nachweis. Weiterer Pfad: sicheren API-Start mit parentSessionId, SID↔ses_-Bindung dauerhaft speichern, mehrdeutigen Create/Start fail-closed behandeln und Fehler-/Recoveryfaelle abdecken. --handoff/--rotate-to bleiben gesperrt; bestehende Lanes nicht neu starten.
