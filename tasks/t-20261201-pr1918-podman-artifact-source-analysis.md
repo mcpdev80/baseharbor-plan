@@ -7,9 +7,9 @@ areas: [cli, runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w504-0428-374-1918podman
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Determine whether the exact-head Podman remote-Apply readiness failure on PR #1918 is explained by a test fixture/Quadlet timing…"
 kanban_title: "0428-374 · analyze #1918 Podman artifacts"
 priority: high
@@ -25,19 +25,20 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46492820308
 ---
 
-- [ ] t-20261201-pr1918-podman-artifact-source-analysis · Runtime: analyze existing PR 1918 Podman readiness artifacts #task #release/v0-4-28 #status/active #view/active #area/cli #area/runtime #kind/task
+- [ ] t-20261201-pr1918-podman-artifact-source-analysis · Runtime: analyze existing PR 1918 Podman readiness artifacts #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** w504-0428-374-1918podman · **Priority:** high  
+    **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261126-hunt46-damaged-state-reserved-namespace](t-20261126-hunt46-damaged-state-reserved-namespace.md)  
-**Owner:** w504-0428-374-1918podman  
+**Owner:** Luna (PO disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -73,6 +74,10 @@ None. This is a read-only evidence analysis; do not run tests, CI or runtime com
 - Owned files or areas: none; read-only GitHub artifact/log and source inspection only.
 - Preserve 0428-360's exclusive test-file scope and production-path Owner hold; no changes to any PR #1918/#1884 shared files, catalogs or workflow files.
 - Evidence target: `evidence/2026-12-01/0428-374-pr1918-podman-source.md`.
+
+## PO-Disposition nach w504-Handoff — 2026-12-01
+
+Die Diagnose erfüllt ihren Vertrag, trennt These A (Quadlet/Fixture-Timing) und These B (Produktions-Beobachtungspfad) mit den vorhandenen Belegen aber nicht. `services=[]` entscheidet nur, dass keine passenden Services beobachtet wurden; das fehlende systemd-/Unit-Journal lässt die Ursache offen. Cleanup ist nachgelagert. 0428-360 bleibt unverändert `blocked`; keine Produkt-, Testdatei- oder CI-Änderung ist hier autorisiert. Der vollständige Bericht ist in [Plan-Evidence](../evidence/2026-12-01/0428-374-pr1918-podman-source.md) gesichert. Eine separate, read-only Extraktion des bereits vorhandenen Artifacts 15412109037 ist in 0428-376 beauftragt.
 
 ## Handoff
 
