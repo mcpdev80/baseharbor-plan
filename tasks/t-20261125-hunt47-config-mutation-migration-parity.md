@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
-depends_on: []
+depends_on: [t-20261201-trusted-base-candidate-gate-routing, t-20261126-hunt46-collectable-orphans-reserved-namespace]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1893]
 sources: []
