@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md)  
+**Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md), [t-20261126-hunt46-destroy-data-loss-vocabulary](t-20261126-hunt46-destroy-data-loss-vocabulary.md)  
 **Owner:** codex-ci-foundation  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
