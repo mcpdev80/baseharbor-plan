@@ -7,9 +7,9 @@ areas: [ci,testing,runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w501-0428-311-migpre
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qualification and show which real-version stages…
 kanban_title: 0428-311 · real-version runtime
 priority: "high"
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-311-w501-preflight.md"]
 ---
 
-- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #area/testing #kind/task
+- [ ] t-20261125-hunt40-realversion-migration-quali · 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** w501-0428-311-migpre · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md)  
+    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-311-migpreflight.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-311-w501-preflight.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w501-0428-311-migpre  
+**Owner:** Luna (PO disposition)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -67,6 +68,10 @@ Preflight the documented Core Keycloak/PostgreSQL 0.4.27-to-0.4.28 migration qua
 
 ## Handoff
 Read-only preflight of the real-version migration qualification contract and existing hosted routes. No runtime, test, workflow or PR actions.
+
+## Luna disposition — w501 preflight, 2026-12-01
+
+w501 delivered the required S1–S10 source/gate map and a stage-by-stage evidence classification at `evidence/2026-12-01/0428-311-w501-preflight.md`. The lane confirms the v0.4.27 and current develop provider inventory and migration files are unchanged, so there is no provider-version migration to qualify for 0.4.28. Current Hosted run/job evidence remains UNKNOWN because the lane's GitHub API token could not read Actions/check runs; this limitation is recorded accurately rather than treated as absent evidence. The report recommends a future precise impact-selector route, but this diagnosis does not authorize implementation. The read-only deliverable is secured; leave the card planned under Luna for PO disposition. No acceptance or CI action.
 
 ## Task
 
