@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w493-0428-295-pinguards
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Check whether the current CI/runtime workflows make their Docker, Compose and Podman prerequisites explicit and fail clearly…"
 kanban_title: 0428-295 · hunt33-runtime-pin-guards
 priority: "normal"
@@ -17,23 +17,24 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: ""
+blocker: "Owner disposition required: Docker Compose has no explicit prerequisite guard and image-derived runner prerequisites are undocumented. The card authorizes read-only diagnosis only; no .github/** or CI change. Next trigger: Owner decides whether to authorize the narrow workflow/helper correction."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-295-runtime-prerequisites.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-295-runtime-pin-guards.md"]
 ---
 
-- [ ] t-20261125-hunt33-runtime-pin-guards · 0428 hunt H-V33: hunt33-runtime-pin-guards #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261125-hunt33-runtime-pin-guards · 0428 hunt H-V33: hunt33-runtime-pin-guards #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w493-0428-295-pinguards · **Priority:** normal  
+    **Owner:** Luna (PO disposition) · **Priority:** normal  
+    **Blocker:** Owner disposition required: Docker Compose has no explicit prerequisite guard and image-derived runner prerequisites are undocumented. The card authorizes read-only diagnosis only; no .github/\*\* or CI change. Next trigger: Owner decides wh…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-295-runtime-prerequisites.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-295-runtime-pin-guards.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w493-0428-295-pinguards  
+**Owner:** Luna (PO disposition)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -82,3 +83,5 @@ The read-only report at `evidence/2026-11-30/0428-295-runtime-prerequisites.md` 
 ## Luna-Disposition — 2026-12-01
 
 The refreshed read-only report at develop `96f18baafd6cf25705a6c6c13324ca5de06324a9` confirms runtime/image-derived versions and no explicit Docker Compose prerequisite guard. This is an Owner-controlled workflow finding; the card authorizes no `.github/**` change, CI, or product edit. Block pending Owner disposition of the minimal compose guard / runner-image documentation proposal. See [current report](../evidence/2026-12-01/0428-295-runtime-pin-guards.md).
+
+2026-12-01 refreshed audit confirms the prior finding on develop 96f18baafd6cf25705a6c6c13324ca5de06324a9; no implementation authorized.
