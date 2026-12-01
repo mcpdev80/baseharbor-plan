@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w500-0428-372-1922requal
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Bring the existing PR #1922 candidate up to current develop and measure its event-specific validation after the test-only…"
 kanban_title: "0428-372 · requalify PR 1922"
 priority: high
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1922", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1922", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-pr1922-requalification.md"]
 ---
 
-- [ ] t-20261201-pr1922-develop-requalification · CI: requalify PR 1922 after develop sync #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-pr1922-develop-requalification · CI: requalify PR 1922 after develop sync #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w500-0428-372-1922requal · **Priority:** high  
+    **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1922), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1922), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-pr1922-requalification.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w500-0428-372-1922requal  
+**Owner:** Luna (PO disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
 **Source:** 
@@ -72,3 +72,8 @@ Bring the existing PR #1922 candidate up to current `develop` and measure its ev
 ## Handoff
 
 Dispatch after this card is published and a unique claim is verified. Handoff must include branch, merge commit, exact PR head, changed-file list, ancestry evidence, terminal Hosted run/job IDs, and a separate disposition for the Perses and zsh results. No PR acceptance or merge.
+
+
+## PO-Disposition — 2026-12-01
+
+Worker evidence satisfies this card's bounded requalification/reporting scope. Exact candidate head is `55afd4ed42adf6791d5d1284bc428bf727d5bbae`; workflow_dispatch run `46626470004` completed successfully and confirmed the two Perses tests pass. Required PR run `46609893380` is terminal failure because `TestEndToEndInstalledZshAndFishWrappers` cannot find zsh in the runner. This is the separately tracked 0428-327 runner prerequisite; do not treat the PR as qualified or accepted. The qualification handoff is in review, while PR #1922 remains blocked from acceptance/merge pending the applicable required check and independent review. Lane evidence is published at [0428-372 requalification](../evidence/2026-12-01/0428-372-pr1922-requalification.md).
