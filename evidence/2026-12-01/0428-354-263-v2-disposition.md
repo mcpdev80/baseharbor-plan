@@ -80,3 +80,15 @@ Luna measured all eleven review files twice on 2026-12-01; both consecutive meas
 Luna authorizes Flash to commission an immediate independent read-only re-review of this exact snapshot, focused on the two prior blockers: Handoff-PARTIAL retry through the real dispatch path, and receipt dedupe/session+OpenCode identity pairing through every retry branch. Recheck all eleven hashes immediately before review; any drift stops review pending a new pin. Require the new verdict to record the full reviewer session ID, model/backend, timestamp, all hashes, and exact findings. No tests, CI/reruns, edits, release, or enabling `--handoff` are authorized by this disposition.
 
 Card 0428-354 remains **blocked** pending the independent verdict, authorized repository transport, and an existing Hosted Coordinator gate. No acceptance or release decision is made here. The original reviewer witness-metadata supplement remains separately outstanding.
+
+## Follow-up — handoff 2027 (354 snapshot)
+
+Flash confirms the Owner's three-file corrections remained stable for more than 15 minutes and match the full eleven-file snapshot already published in Plan commit `20130ffab86bb0f086480422bf263ba832887dfe`. The two consecutive local measurements recorded above also matched. The targeted re-review remains authorized; Flash can dispatch it against that exact snapshot, with a final pre-review hash verification. The Handoff/Rotate path stays disabled.
+
+## Follow-up — handoff 2028 (0428-263 disposition)
+
+I reviewed w532's forensic report `0428-263-w532-redforensic.md`. It shows both added verifier tests pass against the unchanged `develop` implementation; the candidate's semantic implementation predates these regression tests. The task's acceptance criteria require the executable fail-closed/verified regression and Hosted CI binding, but do not require a separate hosted RED run. I withdraw the extra RED-first gate from the earlier PO note; this is not a waiver of the specified tests, exact-head Hosted checks, independent review, or any required selected check.
+
+Current remote evidence: PR #1887 remains OPEN at `835b9106ca804dbdbfd2550d1da5f456b520ca7d`, behind `develop`; run `46670885564` is terminal FAILURE with `PR · Affected Go packages` (`142725623961`) and `PR Selected Checks` (`142741335051`) failed. The metrics package, including both new tests, was green in that run; the runner failure is the zsh wrapper E2E test owned by blocked card 0428-327. w532 is released; Flash's live pool shows w533 on 0428-327 and a replacement worker w534 on independent 0428-355 work.
+
+PO disposition: 0428-263 now waits on its explicit 0428-327 dependency. After that dependency is resolved, rebase/merge `origin/develop` normally, refresh the exact PR head, run all applicable exact-head Hosted checks including `PR Selected Checks`, and obtain independent review before acceptance. No merge or acceptance now.
