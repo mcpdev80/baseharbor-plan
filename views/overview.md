@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 9 |
+| active | 8 |
 | review | 27 |
 | wait | 14 |
 | blocked | 16 |
-| ready | 37 |
+| ready | 38 |
 | queued | 25 |
 | waiting | 183 |
 | backlog | 7 |
@@ -31,7 +31,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | #1812 post-retry gate failure | active | high | codex-demo-desktop | — | [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183) |
 | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md) | 0428 hunt H-V37: reject cross-permission service duplication | active | not set | w543-0428-308-crossperm | — | [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
-| [t-20261201-pr1879-trusted-plan-diagnosis](../tasks/t-20261201-pr1879-trusted-plan-diagnosis.md) | CI: diagnose PR 1879 Trusted Plan blocker | active | high | w551-0428-393-diag1879 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261201-pr1880-trusted-plan-diagnosis](../tasks/t-20261201-pr1880-trusted-plan-diagnosis.md) | CI: diagnose PR 1880 Trusted Plan blocker | active | high | w550-0428-392-diag1880 | — | [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880) |
 
 ## Ready for review
@@ -146,6 +145,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | ready | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261201-pr1877-trusted-plan-diagnosis](../tasks/t-20261201-pr1877-trusted-plan-diagnosis.md) | CI: diagnose PR 1877 Trusted Plan blocker | ready | high | — | — | [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876) |
+| [t-20261201-pr1879-trusted-plan-diagnosis](../tasks/t-20261201-pr1879-trusted-plan-diagnosis.md) | CI: diagnose PR 1879 Trusted Plan blocker | ready | high | — | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261202-pr1908-pinned-archive-surface-diagnosis](../tasks/t-20261202-pr1908-pinned-archive-surface-diagnosis.md) | CI: classify PR 1908 pinned archive gate surfaces | ready | high | — | — | [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908) |
 
 ## By release
