@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator; zudem weichen END-Hashes fuer release-lane.py und board/acceptance.json vom Live-Arbeitsbaum ab. Resume nach Owner-scope Gate/Transport und geklaerter Hash-Provenienz."
+blocker: "Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. Der neue Handoff-Pfad ist in release-lane.py:575 fail-closed deaktiviert bis SHA/Evidence/Rotation repariert und unabhaengig reviewed sind."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md"]
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/blocked #view/blocked #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO hold) · **Priority:** high  
-    **Blocker:** Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator; zudem weichen END-Hashes fuer release-lane.py und board/acceptance.json vom Live-Arbeitsbaum ab. Resume nach Owner-scope Gate/Transport und geklaerter Hash-Provenienz.  
+    **Blocker:** Kein Hosted-Coordinator-Gate und kein Git-Transport fuer coordinator. Der neue Handoff-Pfad ist in release-lane.py:575 fail-closed deaktiviert bis SHA/Evidence/Rotation repariert und unabhaengig reviewed sind.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md)  
     <!-- /generated:card -->
 
@@ -96,3 +96,5 @@ PO disposition 2026-12-01 (source verified): The Owner's 13:40/13:42 UTC message
 Luna: Owner-Override belegt; w517 arbeitet im 354-Write-Set weiter. Keine lokalen Tests oder .github-Änderungen; END und Erhaltungsnachweis vor Freigabe.
 
 Luna: END und Lane-Freigabe zur Kenntnis genommen. Keine Abnahme: 2 von 4 Live-Hashes weichen ab; lokale 16/16 sind keine Hosted-Evidence. Abweichungen/Zeitzone durch Flash klaeren.
+
+Luna: Hashdrift reconciled (Owner guard + normaler Release-Receipt); Provenienz geklaert, aber keine Abnahme. Lokale Testresultate bleiben ohne Hosted-Evidence.
