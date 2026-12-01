@@ -9,11 +9,11 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: "Fix the trusted PR planner so a PR can register a precise gate mapping for a new or changed source in the same PR, without…"
 kanban_title: 0428-388 · same-PR source coverage
 priority: high
-depends_on: []
+depends_on: [t-20261125-hunt37-cross-perm-dup, t-20261125-hunt47-version-gate-error-surface, t-20261201-pr1904-trusted-plan-overlap-diagnosis]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -23,16 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
+- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/ci #kind/maintenance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261201-pr1904-trusted-plan-overlap-diagnosis](t-20261201-pr1904-trusted-plan-overlap-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261201-pr1904-trusted-plan-overlap-diagnosis](t-20261201-pr1904-trusted-plan-overlap-diagnosis.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
 **Owner:** unassigned  
 **Priority:** high  

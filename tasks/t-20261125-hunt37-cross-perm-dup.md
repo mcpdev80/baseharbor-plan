@@ -34,6 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423"]
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Required by:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
 **Owner:** w543-0428-308-crossperm  
 **Priority:** not set  
 **PRs:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
