@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w547-0428-389-overlapdiag
-kanban_status: active
-kanban_lane: active
+owner: "Luna (PO disposition)"
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether the current changes in PRs #1904 and #1901 already provide the safe same-PR source coverage needed by #1860,…"
 kanban_title: 0428-389 · assess trusted-plan overlap
 priority: high
@@ -19,22 +19,22 @@ prs: [mcpdev80/baseharbor#1904, mcpdev80/baseharbor#1901, mcpdev80/baseharbor#18
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-389-trusted-plan-overlap.md"]
 ---
 
-- [ ] t-20261201-pr1904-trusted-plan-overlap-diagnosis · CI: assess active planner overlap and #1860 fix path #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
+- [x] t-20261201-pr1904-trusted-plan-overlap-diagnosis · CI: assess active planner overlap and #1860 fix path #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w547-0428-389-overlapdiag · **Priority:** high  
+    **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901), [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-389-trusted-plan-overlap.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
-**Owner:** w547-0428-389-overlapdiag  
+**Owner:** Luna (PO disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901), [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
 **Source:** 
@@ -70,4 +70,3 @@ Determine whether the current changes in PRs #1904 and #1901 already provide the
 
 - Current status, exact heads and evidence references. Newest first.
 
-Live session w547-0428-389-overlapdiag is busy on ornith:2; read-only dispatch verified by Runtime.

@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w542-0428-322-exitcode
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: "high"
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** w542-0428-322-exitcode · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w542-0428-322-exitcode  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
@@ -157,8 +158,10 @@ PO-Auftrag für diese Runde: #1906 auf demselben PR um genau den Kommentar und d
 Read-only Entscheidungsbeleg: [0428-364 PR-Vergleich](../evidence/2026-12-01/0428-364-pr1900-diagnosis.md).
 
 
-## Luna-Klarstellung für die aktuelle Korrekturrunde — 2026-12-01
+## Luna-Klarstellung zur aktuellen Korrekturrunde — 2026-12-01
 
-Flash verifizierte den Text an den Kandidatenobjekten: In #1906 Head `7765125bd2519106c3289a8500ab8e28308ff3d9` fehlt die von der Karte verlangte `app_exec.go`-Kommentarkorrektur; der ähnliche Wortlaut ist nur im alten #1900-Head vorhanden. Daher bleiben beide bereits freigegebenen Write-Set-Dateien dieser Runde verpflichtend: `cmd/baha/app_exec.go` (Kommentar zur möglichen Überschneidung der Child-Exitcodes 1/2) und ausschließlich der `app exec`-Abschnitt in `docs/reference/cli.md`. Es gibt kein „Kommentar bereits erledigt“-Delta. Die 0428-321 Shared-Doc-Koordination bleibt bestehen; keine Tests, Seiten, Workflows oder Gate-Routing in dieser Korrekturrunde.
+Nach Live-Prüfung des PR-Diffs von #1906 am exakten Head `7765125bd2519106c3289a8500ab8e28308ff3d9` sind `cmd/baha/app_exec.go`, der Exit-2-Regressionstest und die EN/DE-Anwendungsseiten bereits enthalten. `docs/reference/cli.md` fehlt weiterhin. Flash meldet in Übergabe 2366, dass Lane w542 freigegeben wurde; PR #1906 ist weiterhin OPEN auf diesem Head, und Run 46520770770 ist die vorhandene erfolgreiche Exakt-Head-Evidence. Der Kandidat enthält keinen neuen Lauf für die noch ausstehende Änderung.
 
-- Owned files or areas: `cmd/baha/app_exec.go`, `docs/reference/cli.md`
+Die verbleibende Korrektur ist ausschließlich der kanonische `app exec`-Abschnitt in `docs/reference/cli.md`. Den getrennten Exit-Code-Taxonomie-Abschnitt aus 0428-321 erhalten; Flash prüft vor Dispatch, dass keine andere Lane dieselbe Datei bearbeitet. Danach die Änderung im selben PR qualifizieren und erforderliche CI sowie unabhängige Review auf dem neuen exakten Head abwarten. Kein Accept oder Merge in dieser Runde.
+
+- Owned files or areas: `docs/reference/cli.md` — nur der `app exec`-Abschnitt.

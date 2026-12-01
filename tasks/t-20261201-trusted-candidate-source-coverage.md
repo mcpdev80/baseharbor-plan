@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: "Fix the trusted PR planner so a PR can register a precise gate mapping for a new or changed source in the same PR, without…"
 kanban_title: 0428-388 · same-PR source coverage
 priority: high
-depends_on: [t-20261125-hunt37-cross-perm-dup, t-20261125-hunt47-version-gate-error-surface, t-20261201-pr1904-trusted-plan-overlap-diagnosis]
+depends_on: [t-20261125-hunt37-cross-perm-dup, t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -27,13 +27,13 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261201-pr1904-trusted-plan-overlap-diagnosis](t-20261201-pr1904-trusted-plan-overlap-diagnosis.md)  
+    **Needs:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261201-pr1904-trusted-plan-overlap-diagnosis](t-20261201-pr1904-trusted-plan-overlap-diagnosis.md)  
+**Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
 **Owner:** unassigned  
 **Priority:** high  
@@ -57,8 +57,10 @@ Fix the trusted PR planner so a PR can register a precise gate mapping for a new
 - The full gate set selected from the verified trusted base remains required and unchanged; candidate input can only add checks for files changed in that same candidate and cannot remove, relabel, or replace trusted routes.
 - Missing, malformed, duplicate, unmatched, or unchanged-path candidate mappings fail closed; candidate catalog edits cannot change which trusted-base mappings or native gates apply.
 - Add focused regression cases for positive same-PR source registration, trusted-gate preservation, and invalid or unrelated additions. Preserve existing fail-closed and security tests.
-- Keep product code, tests, and any necessary CI invocation/configuration in this same PR. Use existing Hosted Python/planner and `PR Selected Checks` paths; do not add a new gate or broaden unrelated runtime jobs.
-- Provide exact test IDs, changed-path selection, exact candidate SHA, and terminal Hosted run evidence. No acceptance or merge is part of this card.
+- Keep the implementation and focused regression tests in the same PR. Use existing Hosted planner checks and `PR Selected Checks`; do not add a new gate or broaden unrelated runtime jobs.
+- On the exact candidate head containing both the new source file and its catalog row, prove forward-registration resolves only additively, trusted-base selected routes remain unchanged, and a true ghost row fails closed.
+- Provide exact test IDs, changed-path selection, candidate SHA, and terminal Hosted run evidence. No acceptance or merge is part of this card.
+- Because #1904 and #1901 both edit `scripts/pr-gate-plan.py`, do not implement on a divergent competing candidate. Begin only after the linked planner owners' dependencies are accepted or Flash confirms a common-head integration reservation; validate the combined #1860 file-plus-row path on that common head.
 
 ## Required checks
 
@@ -66,8 +68,8 @@ Fix the trusted PR planner so a PR can register a precise gate mapping for a new
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/validate-pr-gate-coverage.py`, `scripts/test_pr_gate_coverage.py`, and only if needed for candidate input wiring, `.github/workflows/ci.yml`.
-- Shared files: none. Do not edit the 0428-367 write-set or the product catalog as a separate baseline PR.
+- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/test_pr_gate_plan.py`, and `scripts/test_pr_gate_coverage.py` only.
+- Shared files: these planner files overlap open #1904/#1901 work and require a common-head integration plan. Do not edit the 0428-367 candidate advisory write-set or create a separate baseline-catalog PR.
 
 ## Handoff
 
