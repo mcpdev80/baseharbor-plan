@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Two differently-named destructive scopes both delete owned volumes, but the data-loss severity wording is split across…"
 kanban_title: 0428-330 · unify destroy data-loss words
 priority: ""
-depends_on: []
+depends_on: [t-20261129-trusted-plan-additive-coverage]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1888]
 sources: []
@@ -27,12 +27,13 @@ evidence: []
     <!-- generated:card -->
     **Owner:** w515-0428-330-destroyvocab  
     **PR:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
+    **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
 **Owner:** w515-0428-330-destroyvocab  
 **Priority:** not set  
 **PRs:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
@@ -78,3 +79,9 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 PR https://github.com/mcpdev80/baseharbor/pull/1888 is open at c16b52dd60aa90bea6f41229ca1d885af8bac1d1. Trusted Plan and PR Selected Checks fail. BHR-4 identifies invalid Go test selection / uncatalogued changed sources in run 46250902398; inspect the current logs and repair on the existing branch before independent review. Preserve the LobeHub worker workspace.
 
 Active claim published in parallel with the verified Flash dispatch on 2026-12-01 under the Owner immediate-start rule. Mission requires the fresh worktree at the exact current PR head, normal develop integration only, purpose-bound tests and no .github changes; preserve all prior worktrees and artifacts.
+
+## Luna-PO-Entscheidung (2026-12-01)
+
+- PR #1888 behält seine fünf geänderten Source-Zeilen und zwei nativen Gate-Zuordnungen in `scripts/pr-gate-coverage.json`; sie gehören zur Regression dieses Tasks und werden nicht als separates Baseline-PR nach `develop` gehoppt.
+- Den 0428-330-spezifischen Hardcode-Hunk in `scripts/pr-gate-plan.py` entfernen: Karte 0428-355 besitzt diese Datei und die generische Same-PR-Trusted-Coverage-Arbeit. Der Fehler in Run 46668958071 ist `coverage_status=unresolved` für `internal/application/provider_change_consent.go`; keine Abnahme, bis 0428-355 integriert ist und #1888 auf dem exakten neuen Head alle Pflichtchecks erfüllt.
+- Abhängigkeit zu 0428-355 ist erfasst. Karte bleibt aktiv bis w515 den korrigierten Stand und Handoff gesichert hat; danach auf `wait` setzen.
