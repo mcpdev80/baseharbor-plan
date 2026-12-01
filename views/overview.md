@@ -10,15 +10,15 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 9 |
-| review | 16 |
-| wait | 12 |
+| active | 8 |
+| review | 17 |
+| wait | 11 |
 | blocked | 14 |
-| ready | 44 |
+| ready | 42 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
-| closed | 501 |
+| closed | 504 |
 
 ## Active
 
@@ -32,7 +32,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w482-0428-322-exitdoc | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906) |
 | [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | active | not set | w508-0428-329-volheuristic (session 2347d696-6589-45ad-8b98-e71aa5c5b4d2) | — | [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
-| [t-20261201-pr1869-exact-head-diagnosis](../tasks/t-20261201-pr1869-exact-head-diagnosis.md) | CI: diagnose PR 1869 current qualification state | active | high | w511-0428-375-1869refr | — | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 
 ## Ready for review
 
@@ -52,6 +51,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-diagnose-1922-company-dev-provisioning](../tasks/t-20261201-diagnose-1922-company-dev-provisioning.md) | CI: trace company-dev fixture setup | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-1922-pr-context](../tasks/t-20261201-diagnose-1922-pr-context.md) | CI: diagnose PR 1922 event-specific failures | review | high | Luna (PO handoff) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-diagnose-349-oras-bootstrap](../tasks/t-20261201-diagnose-349-oras-bootstrap.md) | CI: diagnose Podman ORAS bootstrap install failure | review | high | w490-0428-371-orasboot | — | [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893) |
+| [t-20261201-pr1869-exact-head-diagnosis](../tasks/t-20261201-pr1869-exact-head-diagnosis.md) | CI: diagnose PR 1869 current qualification state | review | high | Luna (PO review) | — | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261201-pr1922-develop-requalification](../tasks/t-20261201-pr1922-develop-requalification.md) | CI: requalify PR 1922 after develop sync | review | high | Luna (PO disposition) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | review | high | Luna (PO review) | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
 
@@ -68,7 +68,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt47-config-mutation-migration-parity](../tasks/t-20261125-hunt47-config-mutation-migration-parity.md) | 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) | wait | low | Luna (PO handoff) | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) (open), [t-20261126-hunt46-collectable-orphans-reserved-namespace](../tasks/t-20261126-hunt46-collectable-orphans-reserved-namespace.md) (open) | [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893) |
 | [t-20261125-hunt47-deleted-deployment-dangling-binding](../tasks/t-20261125-hunt47-deleted-deployment-dangling-binding.md) | 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) | wait | low | Luna (handoff; no active worker) | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) (open) | [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903) |
 | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces | wait | high | Luna (PO disposition) | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) (open) | [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901) |
-| [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | wait | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) (open) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261126-hunt46-never-delivered-proof-leak](../tasks/t-20261126-hunt46-never-delivered-proof-leak.md) | 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) | wait | normal | Luna (CI follow-up) | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) (open) | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189) |
 | [t-20261128-hunt48-unify-runtime-error-envelope](../tasks/t-20261128-hunt48-unify-runtime-error-envelope.md) | 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses | wait | not set | w435-0428-343-envelope | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) (open) | [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914) |
 
@@ -128,23 +127,21 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt39-restore-identity-regression](../tasks/t-20261125-hunt39-restore-identity-regression.md) | 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) | ready | not set | "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds) | — | — |
 | [t-20261125-hunt39-volume-recovery-manifest](../tasks/t-20261125-hunt39-volume-recovery-manifest.md) | 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes | ready | not set | Luna (handoff; no active worker) | — | [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860) |
 | [t-20261125-hunt40-migration-marker-last](../tasks/t-20261125-hunt40-migration-marker-last.md) | 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) | ready | not set | Codex handoff (no active session) | — | [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881) |
-| [t-20261125-hunt40-realversion-migration-quali](../tasks/t-20261125-hunt40-realversion-migration-quali.md) | 0428 hunt H-V40: real-version runtime qualification of Core Keycloak/PostgreSQL 0.4.27->0.4.28 migration path | ready | high | Luna (PO disposition) | — | — |
 | [t-20261125-hunt42-timeout-constant-matrix](../tasks/t-20261125-hunt42-timeout-constant-matrix.md) | 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) | ready | not set | w400-0428-315-timeoutsfix | — | — |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | ready | not set | w396-0428-306-goldenhelp | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 | [t-20261125-hunt43-low-severity-pair](../tasks/t-20261125-hunt43-low-severity-pair.md) | 0428 hunt H-V43: hunt43-low-severity-pair | ready | not set | Luna (handoff; no active worker) | — | [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862) |
 | [t-20261125-hunt45-error-surface-consistency](../tasks/t-20261125-hunt45-error-surface-consistency.md) | CLI: centralize error classification, canonical auth hints and Next/Remediation discipline | ready | not set | w428-0428-323-correct | — | [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905) |
 | [t-20261125-hunt45-secret-hygiene-error-path](../tasks/t-20261125-hunt45-secret-hygiene-error-path.md) | CLI: scrub external runtime stderr and zero dev credential buffers | ready | not set | w424-0428-324-scrubfresh | — | [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911) |
+| [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | ready | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261126-hunt46-destroy-data-loss-vocabulary](../tasks/t-20261126-hunt46-destroy-data-loss-vocabulary.md) | 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) | ready | not set | Luna (handoff; no active worker) | — | [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | ready | high | Luna | — | — |
-| [t-20261201-pr1918-ownership-defect-analysis](../tasks/t-20261201-pr1918-ownership-defect-analysis.md) | CI: diagnose PR 1918 ownership and defect scope | ready | high | Luna (PO disposition) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
-| [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | Runtime: analyze existing PR 1918 Podman readiness artifacts | ready | high | Luna (PO disposition) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 114 open, 268 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 111 open, 271 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

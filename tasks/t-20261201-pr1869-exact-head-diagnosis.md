@@ -7,9 +7,9 @@ areas: [runtime, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w511-0428-375-1869refr
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Establish whether the existing PR #1869 has an actionable candidate defect or is blocked by stale qualification, trusted-plan…"
 kanban_title: "0428-375 · diagnose PR 1869 qualification"
 priority: high
@@ -25,20 +25,21 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/45875459257
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-diagnosis.md
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-current-refresh.md
 ---
 
-- [ ] t-20261201-pr1869-exact-head-diagnosis · CI: diagnose PR 1869 current qualification state #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #kind/task
+- [ ] t-20261201-pr1869-exact-head-diagnosis · CI: diagnose PR 1869 current qualification state #task #release/v0-4-28 #status/review #view/review #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** w511-0428-375-1869refr · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1869), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45875459257), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-diagnosis.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1869), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45875459257), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-diagnosis.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-current-refresh.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w511-0428-375-1869refr  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
 **Source:** 
@@ -88,4 +89,8 @@ Refresh all remote witnesses first. If checks/logs or ownership cannot be verifi
 
 The prior report is retained as historical evidence. Re-run this card as a bounded read-only refresh from current remote state before making any implementation recommendation: verify current PR/develop refs, latest terminal check/run evidence, active branch ownership, and whether the previously identified catalog/test-surface mismatch still applies. Reconcile specifically with active 0428-329 and #1918 work; these are read-only observations, no shared-file edits. Do not trigger CI, comment/review/close PRs, or change branches/worktrees.
 
-Write the refreshed report to `evidence/2026-12-01/0428-375-pr1869-current-refresh.md`, distinguishing historical observations from current witnesses. Keep the card planned until a unique worker CLAIM_READY has been verified and Luna publishes the claim; then move it to active through the claim protocol.
+Write the refreshed report to `evidence/2026-12-01/0428-375-pr1869-current-refresh.md`, distinguishing historical observations from current witnesses. The refresh is complete; Luna moves the card to review after verifying the report and live END handoff.
+
+## Luna-Entscheidung — Refresh-Handoff 1773, 2026-12-01
+
+Die Refresh-Akte erfüllt den Read-only-Vertrag mit aktuellem exakten Head `467913b72f`, terminalem Run `45875459257`, Fehlerzeilen und Vergleich zu `develop`. Status `review`, Owner Luna. #1869 bleibt ohne Produkt-/CI-Aktion pausiert, bis die gemeinsame `scripts/pr-gate-coverage.json`-Ownership mit #1918 geklärt und die PO den Integrationspfad publiziert. Kein Rerun, Kommentar, Merge oder Produkt-Acceptance. Flash soll w511 nach gesicherter Akte freigeben.

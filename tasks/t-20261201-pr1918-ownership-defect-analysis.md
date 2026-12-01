@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (PO disposition)
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Resolve the current ownership UNKNOWN around PR #1918 / task 0428-292 and refresh the exact-head failure evidence and file…"
 kanban_title: "0428-373 · diagnose #1918 ownership"
 priority: high
@@ -19,20 +19,19 @@ prs: [mcpdev80/baseharbor#1918]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md"]
 ---
 
-- [ ] t-20261201-pr1918-ownership-defect-analysis · CI: diagnose PR 1918 ownership and defect scope #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/task
+- [x] t-20261201-pr1918-ownership-defect-analysis · CI: diagnose PR 1918 ownership and defect scope #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO disposition)  
@@ -81,3 +80,7 @@ Dispatch after publication and unique claim verification. Report exact PR/develo
 Der read-only Bericht ist in Plan-Evidence gesichert. Er belegt: `codex-ci-backlog` hat keine Remote-Ref, keine Live-Session oder Worktree hält den PR-Head; #1918 ist ein herrenloser konservierter Kandidat. Der Podman-Fehler liegt auf dem Readiness-Pfad mit `services=[]`; Docker besteht denselben Kandidaten-Gate-Test. Die Clean-up-Abweichung ist nachgelagert. Die Produktions-Apply-/Consent-Dateien bleiben durch 0428-360 und Owner-Scope geschützt; #1884 und Katalog-PRs überlappen.
 
 Nächster Schritt ist ausschließlich die read-only Auswertung der bestehenden PR-Artefakte und des Podman Observe-/Readiness-Pfads in Folgekarte 0428-374. Kein CI-Lauf, keine PR-Aktion und keine Produktänderung. 0428-360 bleibt blockiert bis zur expliziten Scope-Entscheidung; kein Owner-Freigabepunkt wird vorweggenommen. Diese Diagnose bleibt `planned` unter Luna zur PO-Disposition, da read-only Tasks ohne PR nicht in `review` überführt werden können.
+
+## Luna-Abschluss — PO-Disposition 2026-12-01
+
+Der Read-only-Bericht und die PO-Disposition sind veröffentlicht; Ownership bleibt für Produktänderungen UNKNOWN/geschützt. Diese Annahme schließt nur den Diagnoseauftrag, nicht PR #1918.

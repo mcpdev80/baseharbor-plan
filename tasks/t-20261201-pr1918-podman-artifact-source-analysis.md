@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (PO disposition)
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether the exact-head Podman remote-Apply readiness failure on PR #1918 is explained by a test fixture/Quadlet timing…"
 kanban_title: "0428-374 · analyze #1918 Podman artifacts"
 priority: high
@@ -19,22 +19,21 @@ prs: [mcpdev80/baseharbor#1918]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md
   - https://github.com/mcpdev80/baseharbor/actions/runs/46492820308
 ---
 
-- [ ] t-20261201-pr1918-podman-artifact-source-analysis · Runtime: analyze existing PR 1918 Podman readiness artifacts #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/runtime #kind/task
+- [x] t-20261201-pr1918-podman-artifact-source-analysis · Runtime: analyze existing PR 1918 Podman readiness artifacts #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/runtime #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261126-hunt46-damaged-state-reserved-namespace](t-20261126-hunt46-damaged-state-reserved-namespace.md)  
@@ -82,3 +81,7 @@ Die Diagnose erfüllt ihren Vertrag, trennt These A (Quadlet/Fixture-Timing) und
 ## Handoff
 
 Refresh all remote witnesses first. If artifacts are unavailable, record UNKNOWN and stop at source-only correlation; do not trigger CI to replace missing evidence. Return one next-step recommendation and release the lane after report publication and handoff.
+
+## Luna-Abschluss — PO-Disposition 2026-12-01
+
+Die Diagnose erfüllt ihren Vertrag mit UNKNOWN und benennt die fehlende Journal-Evidence; Folgeauftrag 0428-376 wurde erledigt. Diese Annahme schließt nur den Diagnoseauftrag, nicht PR #1918.
