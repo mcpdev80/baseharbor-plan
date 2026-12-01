@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 27 |
 | wait | 14 |
 | blocked | 16 |
-| ready | 37 |
+| ready | 38 |
 | queued | 25 |
 | waiting | 183 |
 | backlog | 7 |
@@ -146,13 +146,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261201-pr1877-trusted-plan-diagnosis](../tasks/t-20261201-pr1877-trusted-plan-diagnosis.md) | CI: diagnose PR 1877 Trusted Plan blocker | ready | high | — | — | [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876) |
 | [t-20261201-pr1879-trusted-plan-diagnosis](../tasks/t-20261201-pr1879-trusted-plan-diagnosis.md) | CI: diagnose PR 1879 Trusted Plan blocker | ready | high | — | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
+| [t-20261202-pr1883-ambient-secret-fix-diagnosis](../tasks/t-20261202-pr1883-ambient-secret-fix-diagnosis.md) | CI: diagnose PR 1883 ambient secret fix | ready | high | — | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 | [t-20261202-pr1908-pinned-archive-surface-diagnosis](../tasks/t-20261202-pr1908-pinned-archive-surface-diagnosis.md) | CI: classify PR 1908 pinned archive gate surfaces | ready | high | — | — | [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908) |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 123 open, 276 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 124 open, 276 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
