@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w481-0428-340-validatorrefresh
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Refresh the archived-gate validator diagnosis against the current develop SHA. Establish whether the release-gate validator…
 kanban_title: 0428-340 · archived gate validation
 priority: "normal"
@@ -19,21 +19,21 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-340-refresh.md"]
 ---
 
-- [ ] t-20261128-hunt49-archived-gates-validator-blindspot · 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261128-hunt49-archived-gates-validator-blindspot · 0428 hunt H-V49: archived gates in release-requirements.json invisible to validator (dead-name drift undetectable) #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w481-0428-340-validatorrefresh · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md)  
+    **Owner:** unassigned · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-340-w465-diagnostic.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-340-refresh.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w481-0428-340-validatorrefresh  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -76,3 +76,8 @@ Refresh the archived-gate validator diagnosis against the current `develop` SHA.
 ## Handoff
 
 - Prior report: [2026-11-30 diagnosis](../evidence/2026-11-30/0428-340-w465-diagnostic.md), measured on develop `59205b274d004dc7c71bd6e114660e9c73440267`. Refresh against current develop and save to `evidence/2026-12-01/0428-340-refresh.md`; read-only, no tests/CI, implementation, or PR.
+
+
+## Luna-Disposition / Abnahme — 2026-12-01
+
+Der aktuelle Refresh wurde inhaltlich gegengeprüft; Flash bestätigt die Messung am aktuellen develop-Stand. Die vier Commits seit `59205b274d` ändern nur die beiden Development-Guidelines, nicht die geprüften Gate-/Workflow-Dateien. Der w465-Befund bleibt damit gültig: Fail-loud-Pfade bestehen, unreferenzierte tote Katalog-IDs bleiben ohne eigenständigen Flag. Read-only-Akzeptanz des Diagnoseauftrags; keine Produktänderung, CI oder PR-Aktion erfolgt. Die vorgeschlagene Self-Check-Implementierung ist ein Vorschlag und wird nicht stillschweigend in diesen abgeschlossenen Scope aufgenommen.
