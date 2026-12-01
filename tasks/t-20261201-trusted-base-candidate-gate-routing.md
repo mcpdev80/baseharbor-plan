@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w488-0428-367-gatefixr3
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO handoff)
+kanban_status: review
+kanban_lane: review
 kanban_summary: Correction round after independent Codex review r1 returned REQUEST-CHANGES.
 kanban_title: 0428-367 · separate trusted base and
 priority: "high"
@@ -20,22 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46555369644", "https://github.com/mcpdev80/baseharbor/actions/runs/46556619631", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46563115376", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md"]
 ---
 
-- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w488-0428-367-gatefixr3 · **Priority:** high  
+    **Owner:** Luna (PO handoff) · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46563115376), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
-**Owner:** w488-0428-367-gatefixr3  
+**Owner:** Luna (PO handoff)  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 
@@ -50,7 +50,7 @@ Fix the candidate-only gate dispatcher so a gate selected by the trusted base pl
 
 ## Scope
 
-- In scope: `scripts/pr-candidate-gate-dispatch.py` and `scripts/test_pr_candidate_advisory.py`. Refresh current develop and the affected PR states before implementation. Correct `required_gates` so the candidate-only executor input is the selected candidate gate set minus trusted base gates; preserve trusted requirements for the existing final-check/native path. `trusted_base_gates()` must derive trusted IDs from the verified trusted base catalog/state, never from `scripts/pr-gate-coverage.json` in the candidate working tree. A candidate must not be able to edit that catalog to relabel gates as trusted.
+- In scope: `scripts/pr-candidate-gate-dispatch.py`, `scripts/test_pr_candidate_advisory.py`, and the purpose-bound call-site `scripts/pr-candidate-advisory.py` needed to pass the verified base plan selection and base SHA to the dispatcher. Refresh current develop and the affected PR states before implementation. Correct `required_gates` so the candidate-only executor input is the selected candidate gate set minus trusted base gates; preserve trusted requirements for the existing final-check/native path. `trusted_base_gates()` must derive trusted IDs from the verified trusted base catalog/state, never from `scripts/pr-gate-coverage.json` in the candidate working tree. A candidate must not be able to edit that catalog to relabel gates as trusted.
 - Out of scope: `.github/**`, `scripts/pr-gate-coverage.json`, `scripts/pr-candidate-gate-checks.json`, `scripts/pr-gate-plan.py`, trusted final-check/workflow changes, any edits to PR #1868/#1890/#1891 branches, manifest row additions, broad fallback, merge/acceptance of the affected PRs.
 
 
@@ -72,7 +72,7 @@ Fix the candidate-only gate dispatcher so a gate selected by the trusted base pl
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `scripts/pr-candidate-gate-dispatch.py`, `scripts/test_pr_candidate_advisory.py`.
+- Owned files or areas: `scripts/pr-candidate-advisory.py`, `scripts/pr-candidate-gate-dispatch.py`, `scripts/test_pr_candidate_advisory.py`.
 - Shared files: none; do not edit the manifests, gate planner, workflows or the three affected product PRs.
 
 
@@ -97,3 +97,8 @@ PR #1924 ist am exakten Head 7cc13988746e772c8d33ab4d760cfc3d83a50793 offen; Run
 Detaillierte R2-Handoff-Evidence und Job-Zuordnung: evidence/2026-12-01/0428-367-r2-handoff.md. Reviewurteil steht weiterhin aus.
 
 Unabhangiger Codex-Review r2 auf Head 5ffc93d6c88a111b6c619f4142d27eabe5d6d970: REQUEST-CHANGES. Befund: trusted_base_gates ignoriert base_sha und liest Kandidaten-Katalog; manipulierte scope:pr-Zeile kann fehlende Deklaration umgehen. Zudem fehlt ein Assert, dass Trusted/Native-Pflichtgates tatsachlich erhalten und ausgefuhrt werden. Zuruck auf planned ohne Owner fur frischen Claim. Detaillierte Befunde und fokussierte Akzeptanz: evidence/2026-12-01/0428-367-r2-findings.md.
+
+
+## Luna PO scope disposition — PR #1924 head 778c8b7b (2026-12-01)
+
+The card contract is clarified to three files. `scripts/pr-candidate-advisory.py` must pass the verified `base_plan["selected_gates"]` and `target_base_sha` to `required_gates()`; without this purpose-bound call-site wiring, the trusted-base selection cannot be applied in the candidate-gate job. No other scope is added. Exact PR head and Hosted evidence are recorded in [the PO scope evidence](../evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md). Status is review, not accepted. The PR body must be corrected from its stale two-file claim, the worker handoff dossier must be persisted, and an independent Codex review of this exact SHA must finish before PO acceptance.
