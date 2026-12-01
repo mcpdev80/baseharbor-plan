@@ -7,9 +7,9 @@ areas: [ci,runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w495-0428-317-dockerpath
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the…"
 kanban_title: 0428-317 · hunt43-docker-path-config
 priority: "normal"
@@ -23,18 +23,17 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md"]
 ---
 
-- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #kind/task
+- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/active #view/active #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w495-0428-317-dockerpath · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w495-0428-317-dockerpath  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
