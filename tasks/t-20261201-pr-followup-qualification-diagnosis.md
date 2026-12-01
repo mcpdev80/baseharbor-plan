@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w519-0428-381-followqual
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine the current terminal qualification state and missing evidence for PRs #1892, #1904 and #1887 so Luna can choose the…"
 kanban_title: 0428-381 · PR qualification followup
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261201-pr-followup-qualification-diagnosis · CI: diagnose PR followup qualification evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261201-pr-followup-qualification-diagnosis · CI: diagnose PR followup qualification evidence #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w519-0428-381-followqual · **Priority:** high  
     **PR:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892), [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w519-0428-381-followqual  
 **Priority:** high  
 **PRs:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892), [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
 **Source:** 
