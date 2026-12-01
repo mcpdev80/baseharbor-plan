@@ -15,12 +15,12 @@ kanban_title: 0428-370 · isolate Perses dashboard
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1925]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence:
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "https://github.com/mcpdev80/baseharbor/actions/runs/46561544081"]
   - https://github.com/mcpdev80/baseharbor/actions/runs/46547655450
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md
 ---
@@ -28,7 +28,8 @@ evidence:
 - [ ] t-20261201-perses-companydev-test-isolation · CI: isolate Perses dashboard target tests #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** w489-0428-370-persesiso · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md)  
+    **PR:** [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46561544081), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -37,7 +38,7 @@ evidence:
 **Depends on:** none  
 **Owner:** w489-0428-370-persesiso  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1925](https://github.com/mcpdev80/baseharbor/pull/1925)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -73,3 +74,5 @@ Use the existing Hosted `workflow_dispatch` validation path that ran these two t
 ## Handoff
 
 Refresh all sources and claims, implement the fixture isolation in the two functions only, push a normal PR branch, and observe every Hosted run you trigger through terminal completion. Keep the missing-zsh issue separate from this fixture correction.
+
+2026-12-01 exact candidate PR #1925 head a775ac601a6b98658299af1c7358a5722fc2ef10; Run 46561544081 pull_request is still in progress. Affected Go packages job 142350088061 succeeded; Docker/Podman observability gates remain running; no acceptance. w489 must observe its own run to terminal and then run the card-required workflow_dispatch validation on this same head.
