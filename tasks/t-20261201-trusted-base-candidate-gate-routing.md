@@ -7,36 +7,37 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w479-0428-367-gaterouting
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO handoff)
+kanban_status: review
+kanban_lane: review
 kanban_summary: Fix the candidate-only gate dispatcher so a gate selected by the trusted base plan remains a required trusted/native check and…
 kanban_title: 0428-367 · separate trusted base and
 priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1868, mcpdev80/baseharbor#1890, mcpdev80/baseharbor#1891]
+prs: [mcpdev80/baseharbor#1868, mcpdev80/baseharbor#1890, mcpdev80/baseharbor#1891, mcpdev80/baseharbor#1924]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md"]
 ---
 
-- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w479-0428-367-gaterouting · **Priority:** high  
-    **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+    **Owner:** Luna (PO handoff) · **Priority:** high  
+    **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md)  
-**Owner:** w479-0428-367-gaterouting  
+**Owner:** Luna (PO handoff)  
 **Priority:** high  
-**PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+**PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -77,3 +78,7 @@ Fix the candidate-only gate dispatcher so a gate selected by the trusted base pl
 - Finding source: PR #1868 run 46533927349 and [sync handoff](../evidence/2026-12-01/0428-326-sync.md). The same failure may affect #1890/#1891; Flash is checking their existing runs.
 - Dispatch only after published Ready state and a unique verified worker claim. Product implementation and regression tests stay together in one PR.
 
+
+## Luna-Handoff — #1924 candidate und offener Review (2026-12-01)
+
+PR #1924 ist am exakten Head 7cc13988746e772c8d33ab4d760cfc3d83a50793 offen; Run 46549551905 ist erfolgreich. Unabhängiger Codex-Review läuft noch. Karte bleibt review, ohne Abnahme oder Merge. Reviewer soll ausdrücklich belegen, dass ein fehlender Candidate-Manifest-Eintrag den exakten Trusted/Native-Pflichtpfad nicht entfernt; der Regressionstest mit leerem Candidate-Return allein belegt das nicht.
