@@ -7,9 +7,9 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w557-0428-395-diag1883
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Establish whether the current PR #1883 candidate satisfies the security and test contract of 0428-316, and identify the…"
 kanban_title: "0428-395 · diagnose PR 1883 secret fix"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt43-env-leak-disk.md"]
 ---
 
-- [ ] t-20261202-pr1883-ambient-secret-fix-diagnosis · CI: diagnose PR 1883 ambient secret fix #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #kind/review
+- [ ] t-20261202-pr1883-ambient-secret-fix-diagnosis · CI: diagnose PR 1883 ambient secret fix #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w557-0428-395-diag1883 · **Priority:** high  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt43-env-leak-disk.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w557-0428-395-diag1883  
 **Priority:** high  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 
