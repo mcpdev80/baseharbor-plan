@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-378-pr1926-catalog-ownership.md"]
 ---
 
 - [ ] t-20261201-pr1926-catalog-coordination-audit · CI: audit PR 1926 catalog ownership #task #release/v0-4-28 #status/review #view/review #area/ci #area/runtime #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-378-pr1926-catalog-ownership.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
