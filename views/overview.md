@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 14 |
 | wait | 11 |
 | blocked | 14 |
-| ready | 45 |
+| ready | 46 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -137,13 +137,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | ready | not set | Luna (handoff; no active worker) | — | [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | ready | high | Luna | — | — |
+| [t-20261201-pr1869-exact-head-diagnosis](../tasks/t-20261201-pr1869-exact-head-diagnosis.md) | CI: diagnose PR 1869 current qualification state | ready | high | — | — | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261201-pr1918-ownership-defect-analysis](../tasks/t-20261201-pr1918-ownership-defect-analysis.md) | CI: diagnose PR 1918 ownership and defect scope | ready | high | Luna (PO disposition) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 113 open, 266 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 114 open, 266 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

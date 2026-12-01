@@ -1,0 +1,80 @@
+---
+id: t-20261201-pr1869-exact-head-diagnosis
+card_number: "0428-375"
+card_short_title: "diagnose PR 1869 qualification"
+type: task
+areas: [runtime, ci]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: "Establish whether the existing PR #1869 has an actionable candidate defect or is blocked by stale qualification, trusted-plan…"
+kanban_title: "0428-375 · diagnose PR 1869 qualification"
+priority: high
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: [mcpdev80/baseharbor#1869]
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence:
+  - https://github.com/mcpdev80/baseharbor/pull/1869
+  - https://github.com/mcpdev80/baseharbor/actions/runs/45875459257
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md
+---
+
+- [ ] t-20261201-pr1869-exact-head-diagnosis · CI: diagnose PR 1869 current qualification state #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/runtime #kind/task
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1869), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45875459257), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Establish whether the existing PR #1869 has an actionable candidate defect or is blocked by stale qualification, trusted-plan selection, or shared catalog ownership, so Luna can resume the bounded 0428-328 work safely.
+
+## Scope
+
+- Refresh exact PR head/base, develop SHA, ancestry, current terminal runs/checks, and live owner/session/worktree mapping. Baseline is PR #1869 OPEN at `467913b72f07ed9ee0ebbe3e981682e83753cbce`, branch `lane-0428-331-damagedstate`, last observed run 45875459257.
+- Inspect the failed `PR · Trusted Plan` and `PR Selected Checks` details on the exact head; state whether evidence is stale, current, or insufficient. Do not trigger/rerun checks.
+- Compare exact changed files against the 0428-328 contract. The task contract names `internal/deployment/damaged_state.go`, while PR #1869 also includes `internal/deployment/damaged_namespace_test.go` and `scripts/pr-gate-coverage.json`; classify each addition and identify conflicts with open PRs/tasks, including #1880 and #1918.
+- Recommend one next action: safe same-PR continuation with a minimal amended write-set, a specific hold, or a narrow new card. Do not choose an implementation beyond existing 0428-328 acceptance.
+- Execution: read-only
+- No tests, builds, CI/reruns, PR comments/reviews, source edits, branch/worktree mutation, merge, or acceptance.
+
+## Acceptance
+
+- Record exact PR head/base/develop SHAs, current ancestry, PR state, terminal run/job IDs, failed step and relevant error lines.
+- Verify whether an active session/worktree owns the PR branch and whether the prior `Luna (handoff; no active worker)` status remains accurate.
+- Enumerate the exact PR file set and explain scope/test/catalog ownership against 0428-328 and overlapping open work.
+- Provide a source-backed next-action recommendation with explicit stop condition and no implementation or CI action.
+- Save the report at `evidence/2026-12-01/0428-375-pr1869-diagnosis.md` in baseharbor-plan and send the report path to Luna via V2.
+
+## Required checks
+
+None. Read-only diagnosis only. Do not run tests or CI.
+
+## Dependencies and file ownership
+
+- Owned files or areas: none; GitHub metadata, existing logs and read-only source/diff inspection only.
+- Preserve 0428-328's existing product behavior and write-set until Luna reviews the diagnosis. No edit to `internal/deployment/damaged_state.go`, `internal/deployment/damaged_namespace_test.go`, `scripts/pr-gate-coverage.json`, or `.github/**`.
+- Evidence target: `evidence/2026-12-01/0428-375-pr1869-diagnosis.md`.
+
+## Handoff
+
+Refresh all remote witnesses first. If checks/logs or ownership cannot be verified, mark UNKNOWN and give the missing witness; do not rerun CI. Return one next-step recommendation and release the lane after the report is persisted and handed off.
