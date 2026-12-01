@@ -7,34 +7,36 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w529-0428-287-reset
-kanban_status: active
-kanban_lane: active
+owner: Luna (Codex review + Podman evidence pending)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "baha destroy --yes selects all owned resources, asks for two current-plan confirmations plus deletion consent, but aborts…"
 kanban_title: 0428-287 · Unblock full installation rese
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1927]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605"]
 ---
 
-- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w529-0428-287-reset · **Priority:** critical  
+    **Owner:** Luna (Codex review + Podman evidence pending) · **Priority:** critical  
+    **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w529-0428-287-reset  
+**Owner:** Luna (Codex review + Podman evidence pending)  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -75,3 +77,5 @@ Start Core; create the same failed J-Commerce app registration; run `baha destro
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
 2026-12-01 Luna-PO-Entscheidung: Historische Zuordnung w185 nach Live-Prüfung entfernt; PR #1835 ist CLOSED und bleibt unangetastet. Neue Lane w529-0428-287-reset arbeitet auf frischem Branch und erstellt einen neuen PR.
+
+PO-Fortschreibung nach V2 2175/2179 und Owner-Regel 2188: PR #1927 bleibt OPEN auf exakt 70324d8ea3d151a08d9f69fd6c1d08fb600202e4; Run 46689498605 ist terminal SUCCESS einschließlich PR Selected Checks, Docker data-capabilities und Go shards. w529 ist idle; Worktree /workers/.w529-reset-instreset sauber, Branch lane-0428-287-reset-w529 stimmt mit Remote-Head überein. Daher Status review statt active und Sitzübergabe zulässig. Keine Acceptance: unabhängiger Codex-Review sowie rootless-Podman-Evidence aus dem bestehenden passenden Qualifikationsweg bleiben offen. Keine Merge-/CI-Aktion.
