@@ -8,32 +8,33 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "Luna (handoff; no active worker)"
-kanban_status: planned
-kanban_lane: ready
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-312 · assert recovery-manifest
 priority: ""
-depends_on: []
+depends_on: [t-20261201-trusted-candidate-source-coverage]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1860"]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Requalification of PR #1860 depends on 0428-388: same-PR source coverage must be safely admitted by Trusted Plan before #1860 can pass."
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
     **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** Requalification of PR \#1860 depends on 0428-388: same-PR source coverage must be safely admitted by Trusted Plan before \#1860 can pass.  
+    **Needs:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
 **Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
@@ -85,3 +86,8 @@ Cast from hunt H-V39 (akte origin/main ac6b10bfa, evidence/r28-welle6-2026-11-2[
 ## Handoff to Codeman (2026-11-29)
 
 PR #1860 is open at 057ce8c55416 and behind develop; Trusted Plan/Selected Checks failed. Recheck the protected w372 worktree before any takeover.
+
+
+## Luna-Disposition — 2026-12-01
+
+The PR implementation and three tests are present, but Hosted run `45934371723` cannot select them because the trusted-base catalog lacks their mapping. 0428-388 owns the necessary same-PR additive Trusted Plan correction. Requalify #1860 after 0428-388 is accepted and merged; no separate catalog-only baseline PR.
