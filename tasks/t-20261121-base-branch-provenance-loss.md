@@ -1,21 +1,21 @@
 ---
 id: t-20261121-base-branch-provenance-loss
-card_number: "0428-221"
-card_short_title: "Require PR merge evidence"
+card_number: 0428-221
+card_short_title: Require PR merge evidence
 type: bug
 areas: [cli, ci]
-release: "v0.4.28"
+release: v0.4.28
 version: ""
 parent: ""
 owner: codex-vnext-r28
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
 kanban_title: 0428-221 · Require PR merge evidence
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor-plan#299"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,22 +23,27 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299", "https://gith
 created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T07:40:16Z"
 resolution: ""
-
+active_pr: 299
+head_sha: 1c19fc833f06a41ef80869a6bc788f581eb1c496
+kanban_scope: [scripts/plan.py, scripts/tests/test_plan.py, scripts/witness.py, migration/witness/records.json, evidence/handoff-2026-12-02/w618/guard-scope-decision-3076.md]
+kanban_acceptance: [Require a verified merge of the previously reviewed PR head for new acceptance., Report base ancestry for current open PRs., "Cover missing, unmerged, mismatched and valid witnesses with focused regressions."]
+kanban_repository: "mcpdev80/baseharbor-plan"
 ---
 
-- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
+- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/review #view/review #area/ci #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** codex-vnext-r28 · **Priority:** high  
+    **PR:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46907463711)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** codex-vnext-r28  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -82,3 +87,7 @@ No implementation, PR, merge or acceptance claimed. Owner instruction on 2026-12
 2026-12-02 PO clarification: candidate is baseharbor-plan PR #299 at `5f0c22be670886cc2357b65e1e76583113398af1`. Its Hosted Plan validation has 40 missing-witness errors because every extant `review` task is treated as an acceptance failure. Preserve the fail-closed acceptance gate, narrow it to the acceptance/closure transition, and add the missing focused regression tests in this same PR. Do not populate witnesses for the 40 open/review records. Exact live facts for 0428-204: product PR #1726 is closed without merge at `e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4`; Luna reopened 0428-204 as blocked pending reconciliation against merged PR #1615.
 
 2026-12-02 dispatcher compatibility: baseharbor-plan PR #299 is kept as an Evidence URL because the queue index only resolves product-repository PR references. This is the existing candidate for this task, not a new PR or a second implementation. The PR URL remains explicit here while the machine-readable `prs` field is temporarily empty; restore it after the queue can resolve cross-repository PRs or the Plan PR is merged.
+
+## vNext pilot handoff (2026-12-02)
+
+Existing Plan PR #299 was updated without force to `1c19fc833f06a41ef80869a6bc788f581eb1c496`. The worker candidate keeps the existing Plan validation workflow. Its 81 local Plan tests passed, including the cases for changing the reviewed head or removing the PR during acceptance. Hosted validation and independent review of this head are pending. Merge and closure require the Quality route.
