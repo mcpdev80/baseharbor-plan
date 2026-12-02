@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor/pull/1388, https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go]
-kanban_scope: [cmd/baha, internal/application]
+kanban_scope: [cmd/baha/app_repository_identity.go, cmd/baha/app_repository_identity_test.go, cmd/baha/application_adoption.go, cmd/baha/application_adoption_test.go, internal/application/identity_resolution.go, internal/application/app_binding_contract_test.go]
 kanban_acceptance: ["A second authorized checkout can explicitly attach to an existing application identity at the same installation, Target, and environment; it observes the canonical Core-assigned app ID and current revision without creating a per-checkout duplicate.", "Resolve the attachment by explicit installation + application ID + Target + environment. Names, paths, and Git URLs may aid discovery but never grant authorization; ambiguous or unauthorized cross-installation attachment fails closed.", "Add focused positive, negative, authorization, ambiguity, and concurrent attachment regressions; register contract tests through the existing Core REQUIRED_CLIENT_TESTS or package equivalent and prove the selected existing CI route executes them without skips.", "Keep implementation within BaseHarbor Core. Do not add a Demo fixture, new CI framework, credentials/secrets transfer, or broad multi-user/revocation semantics; card 0427-059 owns the Demo two-client fixture and its Docker/Podman qualification."]
 ---
 
@@ -48,7 +48,7 @@ An authorized second checkout can explicitly attach to the same installation's a
 
 ## Scope
 
-- In scope: the callable Core application identity/attachment path and focused regressions for explicit cross-checkout attachment, revision visibility, authorization, ambiguity, and safe concurrent resolution.
+- In scope: `cmd/baha/app_repository_identity.go`, `cmd/baha/app_repository_identity_test.go`, `cmd/baha/application_adoption.go`, `cmd/baha/application_adoption_test.go` (new if required), `internal/application/identity_resolution.go`, and `internal/application/app_binding_contract_test.go` for the callable Core application identity/attachment path and focused regressions.
 - Out of scope: Demo test fixture and gate wiring (0427-059), broad collaborative editing or revocation policy, transferring private Target secrets to clients, and release qualification.
 
 ## Acceptance
@@ -67,7 +67,7 @@ An authorized second checkout can explicitly attach to the same installation's a
 
 ## Dependencies and file ownership
 
-- Owned files or areas: Core application identity/attachment implementation and its focused tests under `cmd/baha` and `internal/application`.
+- Owned files or areas: only the six named application identity/adoption files and tests; add no directory-wide reservation.
 - Shared files: coordinate any shared CI catalog/selector changes with its owner; keep Demo files owned by 0427-059.
 
 ## Handoff
