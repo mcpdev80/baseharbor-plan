@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w603-0428-418-versionjson
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Self-update verifies the candidate's actual release version from baha version -o json, so harmless changes to human-readable…"
 kanban_title: 0428-418 · candidate version JSON
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md]
 ---
 
-- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w603-0428-418-versionjson · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w603-0428-418-versionjson  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -84,3 +83,5 @@ Self-update verifies the candidate's actual release version from `baha version -
 - Source: current develop `cmd/baha/update_mutation.go` calls candidate `version` and parses the human line `baha <target> ...`; `versionCommand` already exposes JSON with a `version` field. Relevant broader finding: 0428-347.
 - Active-claim check: PR #1901 is owned by 0428-351 and changes neither owned file; its shared catalog edit is deferred to same-PR integration after that card releases the catalog.
 - Current state: no product branch or PR yet. Implement and test in one isolated branch; create one product PR for this card, then add its exact coverage rows to that same PR when the catalog write set is available.
+
+2026-12-02 PO assignment: w603 reservation and task worktree/branch verified by Flash. PO confirms implementation may proceed immediately on the two scoped paths. Use the existing tracked cmd/baha/update_mutation_test.go as specified by this card; the proposed new test filename is not approved because no conflicting writer was found. Verify and correct the worktree Git identity before commit, recording git config --show-origin user.name/email; no commit/push until that evidence is correct. Trusted Plan catalog rows remain deferred until #351 releases scripts/pr-gate-coverage.json, then add them to this card’s same PR.
