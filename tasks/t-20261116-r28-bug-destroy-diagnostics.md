@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w595-0428-293-1928fwdfix
-kanban_status: active
-kanban_lane: active
+owner: 
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w595-0428-293-1928fwdfix · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w595-0428-293-1928fwdfix  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -116,3 +117,5 @@ Policy-Update 2656 geprüft: aktuelle AGENTS.md und RUNBOOK erlauben notwendige 
 Live-Abgleich nach Flash-Handoff 2662: PR #1928 head 8a6b3fd59b22e9621bbe876a796048cb5a467308, Run 46822110586 in_progress am selben head; w595 ist aktuell working. Commits e9f4343 und 6471ab8 sowie Merge 8a6b3fd tragen fälschlich author/committer w424-0428-324-scrubfresh. Flash und die geschriebene Lane-Evidence ordnen den Inhalt w595 zu; der Commit-Graph bestätigt keine weitere PR-Änderung nach dem verifizierten Stand 5711. PO-Disposition: Kandidat bleibt für technische Prüfung offen, Metadatenabweichung als Prozessabweichung dokumentieren; keine History-Umschreibung oder Neuimplementierung. Vor einem weiteren Commit effektive Git-Identität von w595 verifizieren. Exakte Hosted-Checks und frischer unabhängiger Review bleiben Pflicht; keine Acceptance, kein Merge und keine Reservationsfreigabe.
 
 Live-Abgleich nach Flash-Handoff 2662: PR #1928 steht auf red-first head 70794fb9f637f3f1ae848e64b06f9a0e9161e22f, Kind von 8a6b3fd. Run 46822110586 auf 8a6b3fd ist in_progress; absichtlicher Red-first-Run 46822765160 auf 70794fb9 ist pending. Commits e9f4343/6471ab8/70794fb/8a6b3fd tragen author/committer w424-0428-324-scrubfresh; Flash-Evidence ordnet Inhalt w595 zu. Diese Provenance-Abweichung ist dokumentiert; 70794fb ist nur der absichtliche Red-first-Kandidat, kein Final-Head. Keine weitere Codeänderung bis beide Runs terminal sind. Danach frische 293-Lane in isoliertem Worktree mit vorab verifizierter Git-Identität beauftragen, die den grünen Fix vorwärts auf demselben PR ergänzt. Keine History-Umschreibung, kein Force-Push/Cherry-Pick. Pflichtchecks, r2-Audit, unabhängiger Review und Reservationsschutz bleiben bestehen.
+
+2026-12-02 PO disposition after w595 release: live Codeman API has no w595 session; PR #1928 remains at red-first 70794fb. Run 46822110586 is completed/cancelled; Run 46822765160 remains in_progress. Transfer passive watch to Flash, preserve worktree/evidence, and keep the task waiting until the current run is terminal. Do not start another run or code correction yet.
