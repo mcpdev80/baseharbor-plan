@@ -7,9 +7,9 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
-kanban_status: blocked
-kanban_lane: blocked
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
@@ -17,25 +17,29 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1936]
 sources: []
-blocker: "Independent Codex round 4 returned CODEX-BLOCK at exact PR #1936 head d20bb0fcab6510c752d9e418ec1e27d3192dd634: the same-basename negative assertion only rejects the exact Docker+Podman pair and allows either gate individually. Required correction: assert neither seam lifecycle gate is selected for cmd/baha/local_runtime.go; retain the resolved, empty-gate metrics negative case. Reviewer session is released. PO dispatch threshold also remains seven ELIGIBLE (currently two plus this card plus four further independent cards); no dispatch before a grouped Plan publication reaches seven. Next trigger: four valid disjoint cards ready for one batch publication."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/actions/runs/46910391649", "https://github.com/mcpdev80/baseharbor/actions/runs/46919012008"]
+active_pr: 1936
+head_sha: d20bb0fcab6510c752d9e418ec1e27d3192dd634
+kanban_scope: [scripts/test_pr_gate_plan.py]
+kanban_acceptance: ["Correct test_same_basename_outside_operatorauth_is_not_the_seam in scripts/test_pr_gate_plan.py to assert an empty intersection with the Docker and Podman lifecycle gate IDs.", "Retain the resolved metrics-only negative case, positive operatorauth lifecycle pair and ordinary Go fallback assertions.", "Continue only PR #1936 from the published exact head. Recheck the live head before editing and before updating the existing branch. If it moved, report the exact new head and stop for reassignment.", "Use the existing affected planner test route and await ordinary selected PR checks after a forward-only candidate update. Manual dispatch and wide gate runs are outside this task. Independent exact-head review is required before integration."]
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/security #area/testing #kind/task
+- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
-    **Blocker:** Independent Codex round 4 returned CODEX-BLOCK at exact PR \#1936 head d20bb0fcab6510c752d9e418ec1e27d3192dd634: the same-basename negative assertion only rejects the exact Docker+Podman pair and allows either gate individually. Required co…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46910391649), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46919012008)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
 **Source:** 
@@ -133,3 +137,7 @@ PR #1936 ist OPEN und CLEAN auf `d20bb0fcab6510c752d9e418ec1e27d3192dd634`; der 
 Der exakte Kandidat `d20bb0fcab6510c752d9e418ec1e27d3192dd634` ist unverändert geprüft. Befund 1 blockiert Acceptance 2: `test_same_basename_outside_operatorauth_is_not_the_seam` verwendet `assertNotEqual` gegen exakt das Gate-Paar; dadurch kann ein einzelnes Seam-Lifecycle-Gate bestehen bleiben. Korrektur im bestehenden Testfile: die Schnittmenge der ausgewählten Gates mit `{atomic/docker/lifecycle, atomic/podman/lifecycle}` muss leer sein; den separaten metrics-only Negativfall weiterhin als `resolved` mit exakt leerer `selected_gates` prüfen. Positiver Operatorauth-Fall muss nach Overlay beide Lifecycle-Gates behalten; ordinary-Go-Fallback-Assertions unverändert lassen. Write-Set bleibt `scripts/pr-gate-plan.py` und `scripts/test_pr_gate_plan.py`; Run 46919012008 ist nur Evidence für den alten Head und qualifiziert keine Korrektur.
 
 Codex-Reviewer `codex-r1936d` hat sein Urteil persistiert und ist freigegeben; der Worker w624 ist ebenfalls freigegeben. Der alte Owner ist entfernt. Wegen der ausdrücklichen PO-Vorgabe werden bis zu einem gemeinsamen Plan-Publish mit sieben geprüften ELIGIBLE keine weiteren Karten in Ready entlassen: derzeit zählen 0428-221 und 0428-326, diese Korrekturrunde 0428-272 sowie vier neue unabhängige Karten. 0428-422 bleibt unveröffentlicht. Danach erfolgt die Besetzung ausschließlich über Auto-Dispatch; kein manuelles GO und keine CI-Ausführung in dieser Disposition.
+
+## Ready correction — 2026-12-02
+
+The current Codeman policy admits an independently executable card as soon as a suitable slot is free. The earlier batch threshold of seven served the retired reserve policy and does not apply to this correction. The round-four independent review is binding. Correct only the negative assertion in the existing test file on the exact current PR #1936 head. Keep the planner behavior, prior evidence and other assertions. The previously selected pull-request run 46919012008 executed the affected validation jobs and skipped 23 other jobs; its green result belongs to the old head. Use the existing normal selected PR path for the new head without a manual workflow dispatch. Require fresh exact-head checks and independent review before integration.
