@@ -7,9 +7,9 @@ areas: [runtime, telemetry]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w568-0428-402-observerprobe
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Establish whether the runtime observer's bounded probe can outlive a caller operation because its context starts from…"
 kanban_title: 0428-402 · Observer probe context audit
 priority: low
@@ -29,18 +29,17 @@ evidence:
 
 Establish whether the runtime observer's bounded probe can outlive a caller operation because its context starts from `context.Background`, and whether that behavior has a user-visible consequence.
 
-- [ ] t-20261202-hunt42-observer-probe-context-audit · 0428 hunt H-V42: assess observer probe caller-cancellation behavior #task #release/v0-4-28 #status/planned #view/ready #area/runtime #area/telemetry #kind/review
+- [ ] t-20261202-hunt42-observer-probe-context-audit · 0428 hunt H-V42: assess observer probe caller-cancellation behavior #task #release/v0-4-28 #status/active #view/active #area/runtime #area/telemetry #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w568-0428-402-observerprobe · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/runtimeobservability/observer.go#L248-L260), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w568-0428-402-observerprobe  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
