@@ -7,9 +7,9 @@ areas: [runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w580-0428-409-ctrlplane
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Determine the real aggregate shutdown delay and cancellation behavior when serveControlPlaneServers uses detached five-second…
 kanban_title: 0428-409 · Control-plane shutdown audit
 priority: low
@@ -19,26 +19,27 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/controlplaneruntime/server_run.go#L492-L529
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-409-controlplane-shutdown-context-audit.md
 ---
 
 ## Goal
 
 Determine the real aggregate shutdown delay and cancellation behavior when `serveControlPlaneServers` uses detached five-second contexts to stop the docs and control-plane servers after its parent run context is canceled.
 
-- [ ] t-20261202-hunt42-controlplane-shutdown-context-audit · 0428 runtime: assess aggregate control-plane shutdown bound #task #release/v0-4-28 #status/active #view/active #area/runtime #kind/review
+- [x] t-20261202-hunt42-controlplane-shutdown-context-audit · 0428 runtime: assess aggregate control-plane shutdown bound #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** w580-0428-409-ctrlplane · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/controlplaneruntime/server_run.go#L492-L529)  
+    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/controlplaneruntime/server_run.go#L492-L529), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-409-controlplane-shutdown-context-audit.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w580-0428-409-ctrlplane  
+**Owner:** Luna (PO disposition)  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -76,3 +77,8 @@ Link the report, measured develop SHA, shutdown call ordering and aggregate boun
 ## Source evidence
 
 Current develop's `serveControlPlaneServers` creates separate background-derived timeout contexts in its docs/server shutdown closures at `internal/controlplaneruntime/server_run.go:496,512`. The audit determines whether their sequential/parallel execution and final error collection preserve the intended shutdown contract.
+
+
+## Luna-Disposition — 2026-12-02
+
+Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Shutdown der Control-plane- und Docs-Server erfolgt bewusst sequenziell mit je frischem `shutdownTimeout()`-Context. Bei 10 s Standardwert beträgt der aggregierte Maximalverzug 20 s; Timeout-/Shutdownfehler werden zurückgegeben. Das ist begrenzt und erhält graceful drain nach Parent-Cancel. Quelle: `evidence/2026-12-02/0428-409-controlplane-shutdown-context-audit.md`.

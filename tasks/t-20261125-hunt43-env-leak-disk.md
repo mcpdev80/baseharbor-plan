@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w577-0428-316-1883fix
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service .env files or passed…
 kanban_title: 0428-316 · hunt43-env-leak-disk
 priority: ""
@@ -23,17 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w577-0428-316-1883fix  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w577-0428-316-1883fix  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 
@@ -118,3 +119,8 @@ The substantive Podman FUND-A and Docker FUND-B goal, scope and acceptance were 
 Plan PRs [#135](https://github.com/mcpdev80/baseharbor-plan/pull/135) and [#134](https://github.com/mcpdev80/baseharbor-plan/pull/134) were closed after their substantive two-runtime acceptance and original investigation were preserved on main. Their original heads and branches remain available. These historical Plan closures do not accept #1883 or the outstanding Docker work.
 
 PO zu Handoff 2436: w557-Bericht bestätigt, dass PR #1883 nur Podman-FUND-A enthält; Docker-FUND-B und dessen eigene Regression fehlen weiter. Claim w396 ist historisch und freigegeben. Folgearbeit bleibt in PR #1883 und umfasst nur Docker-Umgebungspfad (mergeProcessEnvironment, commandEnvironment, runtimeCommandEnv), fokussierte Docker-Tests und erforderliche CI-Abdeckung; Podman-Fix nicht duplizieren. #1884-Gate wird separat verfolgt; kein Produkt-Accept bis beide Runtimepfade und Hosted-Nachweise erfüllt sind.
+
+
+## Luna-Disposition — remote-head reconciliation — 2026-12-02
+
+Der externe Urheber des aktuellen PR-Branches ist ungeklärt; keine Zuschreibung. GitHub zeigt PR #1883 weiterhin auf `66ed3680343b36d6dfff855892867d3c99f349c8`. Im erhaltenen sauberen Worker-Worktree liegt `9bba29c6c6428152ce7183f978fb0d40f798c80e` mit Parent `d59253e43ab600a24705e0f70c8d3045d8e08767`, dessen Parent `66ed3680343b36d6dfff855892867d3c99f349c8` ist. Damit ist der Remote-Head nachweislich Vorfahr des vollständigen FUND-A+B- plus Fixture-Fix-Kandidaten; ein normaler Fast-forward auf denselben PR-Branch ist möglich. Auftrag: unmittelbar vor Push Remote-Head erneut prüfen, nur normalen Fast-forward ausführen, bei jeder Abweichung stoppen; kein Force/Reset. Der lokale Testlauf des Workers ist eine Prozessabweichung und keine Evidence. Nach Zustellung Hosted CI am exakten Head und frische unabhängige Review.

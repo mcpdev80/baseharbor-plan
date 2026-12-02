@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w554-0428-308-plannercorr
-kanban_status: active
-kanban_lane: active
+owner: Owner (transport decision)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
 kanban_title: 0428-308 · reject cross-permission
 priority: ""
@@ -17,25 +17,26 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1904]
 sources: []
-blocker: ""
+blocker: "PR #1904 head 40f26c70 fails required PR Native gate plan and PR Selected Checks (run 46784075647); only reported remedies require prohibited history rewrite/force or prohibited required-gate exception."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297", "https://github.com/mcpdev80/baseharbor/actions/runs/46751458546", "https://github.com/mcpdev80/baseharbor/actions/runs/46763656231"]
 ---
 
-- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w554-0428-308-plannercorr  
+    **Owner:** Owner (transport decision)  
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
+    **Blocker:** PR \#1904 head 40f26c70 fails required PR Native gate plan and PR Selected Checks (run 46784075647); only reported remedies require prohibited history rewrite/force or prohibited required-gate exception.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
-**Owner:** w554-0428-308-plannercorr  
+**Owner:** Owner (transport decision)  
 **Priority:** not set  
 **PRs:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
 **Source:** 
@@ -105,3 +106,8 @@ Flash observes full matrix run 46756186297 at head 7f134b56affe terminally. Inte
 Luna live refresh 2026-12-01: run 46756186297 is terminal CANCELLED at exact head 7f134b56affe39254947c481f7fea3187267ee90. PR Selected Checks and PR Native gate plan in this workflow run are SKIPPED, not failures or passes; validate completed unit/package tests but its runtime integration step was CANCELLED, so downstream required evidence is absent. Flash to establish cancellation cause and arrange only the required exact-head PR qualification; no acceptance/merge. Prior workflow_dispatch run 46752534330 does not replace PR Selected Checks.
 
 Luna-disposition 2026-12-02 after lane w543 release: PR #1904 remains OPEN at exact head 7f134b56affe39254947c481f7fea3187267ee90, base develop 5d7386ffed4531afe264a4195271cd19f9c5cb73. Required correction stays within existing 0428-308 scope (`scripts/pr-gate-plan.py` + scoped tests): run 46751458546 failed PR · Native gate plan step Select exact PR native impact; log says "trusted planner artifact is stale or unresolved" (merge candidate HEAD 8d4197c19a5b6bcc0d69571f37ddcfe05024f41a, PR_HEAD 7f134b56..., BASE 64a16557...). Workflow-dispatch run 46763656231 ended CANCELLED and PR Selected Checks was SKIPPED, not evidence. Ready for a focused correction and a qualifying PR-triggered exact-head Hosted run; no acceptance/merge. Flash must check live ownership/write sets before dispatch.
+
+
+## Luna-Disposition — required-gate / transport blocker — 2026-12-02
+
+PR #1904 remains OPEN at `40f26c702b7766fa28cfca40063a862a40c636d4`; required run `46784075647` failed both `PR · Native gate plan` and `PR Selected Checks`. No gate exception is authorized: required CI cannot be bypassed. A rebase that removes the existing merge commit from branch ancestry would rewrite the published history and require force transport, also prohibited. Keep the PR and retained w554 worktree unchanged, do not accept/merge, and preserve the failed run as evidence. The card is blocked until an authorized forward-only ancestry solution or alternative compliant integration path is established. Owner decision required because current reported remedies conflict with binding no-force and required-CI gates.
