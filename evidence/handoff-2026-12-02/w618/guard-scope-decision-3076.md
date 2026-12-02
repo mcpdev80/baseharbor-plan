@@ -57,3 +57,13 @@ checked-but-un-closed marker stays rejected. This does not touch historical
 - Only these two files staged/committed; debug copies under
   `evidence/handoff-2026-12-02/w618/scripts/` are scratch (not committed).
 - No further changes to `scripts/plan.py` or tests; no witness backfill.
+
+## 0428-221 follow-up
+
+For v0.4.28, the validator also detects direct transitions to Closed by comparing
+with the prior published Git tree, including on the existing Plan workflow.
+New acceptance requires a merged PR whose recorded head agrees with the
+reviewed head in `merge_heads: ["owner/repo#number@sha"]`. Capture a single
+witness using `python3 scripts/witness.py write REPO NUMBER --head SHA`.
+The read-only `report REPO [--lane REF]` command enumerates the currently
+open PRs and compares their base SHAs against the published lane tips.

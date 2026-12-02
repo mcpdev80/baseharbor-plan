@@ -1,226 +1,150 @@
 #!/usr/bin/env python3
-"""Fetch and verify the remote merge witness for a planning vault.
-
-A merge witness proves, from the live GitHub API, that every PR a card depends
-on landed on a living base lane (develop/main) or that its base head is a
-descendant of that lane. The planning guard in ``scripts/plan.py`` reads this
-store and fails any accepted/closed/review card whose PR has no valid record.
-
-    python3 scripts/witness.py write    # refresh the store from GitHub (needs gh)
-    python3 scripts/witness.py verify   # fail-closed check against the store
-
-The write step requires an authenticated `gh` CLI and network. The verify step
-is local and never touches the network.
-"""
+"""Read GitHub merge evidence or report the base ancestry of live open PRs."""
 import argparse
+import datetime
 import json
 import pathlib
 import re
 import subprocess
 import sys
+import tempfile
+from urllib.parse import quote
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-SNAPSHOT = ROOT / "migration" / "source-snapshot"
-WITNESS_DIR = ROOT / "migration" / "witness"
-STORE = WITNESS_DIR / "records.json"
-
-# Base lanes whose ancestry every PR head must descend from before a card may
-# be accepted/closed. The first matching repo key wins.
-BASE_LANES = {
+STORE = pathlib.Path(__file__).resolve().parent.parent / "migration" / "witness" / "records.json"
+LANES = {
     "mcpdev80/baseharbor": "develop",
     "mcpdev80/baseharbor-demo": "develop",
     "mcpdev80/baseharbor-console": "develop",
     "mcpdev80/baseharbor-node-connector": "develop",
-}
-
-# Repos whose only mergeable base is main (the plan repo itself and consumers
-# that publish from main).
-MAIN_LANES = {
     "mcpdev80/baseharbor-plan": "main",
 }
+SHA = re.compile(r"[a-f0-9]{40}").fullmatch
 
 
-def gh_json(args):
-    return subprocess.run(args, check=True, capture_output=True, text=True).stdout
+def api(endpoint, *, paginate=False, missing_ok=False):
+    flags = ["--paginate", "--slurp"] if paginate else []
+    result = subprocess.run(["gh", "api", *flags, endpoint], capture_output=True, text=True, timeout=30)
+    if result.returncode:
+        if missing_ok and re.search(r"\bHTTP 404\b", result.stderr):
+            return None
+        raise RuntimeError(f"GitHub could not read {endpoint}")
+    return json.loads(result.stdout)
 
 
-def resolve_base_lane(repo):
-    return BASE_LANES.get(repo) or MAIN_LANES.get(repo)
-
-
-def pr_witness(repo, number):
-    """Return a witness dict for one PR, or None if it cannot be read.
-
-    The witness records the live PR state and whether the base is living:
-      merged  : the PR landed (mergeCommit + mergedAt) -> base is living
-      base_descends : baseRefName head is an ancestor of the live base lane
-      stale : base head is not a descendant (closed-unmerged or dead lane)
-    """
-    repo = repo.rstrip("/")
-    data = json.loads(
-        gh_json(["gh", "api", f"repos/{repo}/pulls/{number}",
-                 "--jq", "."]))
-    state = data.get("state")
-    merged_at = data.get("mergedAt")
-    merge_commit = data.get("mergeCommit")
-    # `gh api` exposes the base/head under nested objects; fall back to the
-    # flat fields that `gh pr view --json` uses.
-    base_obj = data.get("base") or {}
-    head_obj = data.get("head") or {}
-    base_ref = data.get("baseRefName") or base_obj.get("ref")
-    head_ref = data.get("headRefName") or head_obj.get("ref")
-    head_sha = data.get("headRefOid") or head_obj.get("sha")
-    draft = data.get("isDraft")
-
-    if state == "open" and head_sha:
-        lane = resolve_base_lane(repo)
-        if not lane:
-            return {"repo": repo, "number": number, "verdict": "unmanaged-base"}
-        # The PR head must sit on top of the live base lane: the base lane tip
-        # is an ancestor of the head. The compare API reports "ahead" when the
-        # head is strictly downstream of the base, "behind"/"diverged" when it
-        # is not. A live base lane that the head has absorbed proves provenance.
-        compare = json.loads(gh_json([
-            "gh", "api", f"repos/{repo}/compare/{lane}...{head_sha}"]))
-        status = compare.get("status")
-        behind = compare.get("behind_by", 0)
-        ahead = compare.get("ahead_by", 0)
-        is_descendant = status == "ahead" and behind == 0
-        return {
-            "repo": repo,
-            "number": number,
-            "state": state,
-            "verdict": "base_descends" if is_descendant else "stale",
-            "base_ref": base_ref,
-            "head_ref": head_ref,
-            "head_sha": head_sha,
-            "base_lane": lane,
-            "compare_status": status,
-            "behind_by": behind,
-            "ahead_by": ahead,
-            "draft": draft,
-        }
-
-    if merged_at and merge_commit:
-        return {
-            "repo": repo,
-            "number": number,
-            "state": state,
-            "verdict": "merged",
-            "base_ref": base_ref,
-            "head_ref": head_ref,
-            "head_sha": head_sha,
-            "merge_commit": merge_commit,
-            "merged_at": merged_at,
-            "base_landed": True,
-        }
-
-    if state == "closed":
-        return {
-            "repo": repo,
-            "number": number,
-            "state": state,
-            "verdict": "unmerged-closed",
-            "base_ref": base_ref,
-            "head_sha": head_sha,
-        }
-
-    return {"repo": repo, "number": number, "state": state, "verdict": "unknown"}
-
-
-def collect_referenced_prs():
-    """Return (repo, number) tuples for every *open* PR in the source inventory.
-
-    The witness scope is the live open PRs (the per-open-PR report the guard
-    produces). PRs referenced by a card that is not a current open PR cannot be
-    witnessed, so the guard fails the card.
-    """
-    refs = []
-    try:
-        inventory = json.loads((SNAPSHOT / "inventory.json").read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return refs
-    for pr in inventory.get("open_pull_requests", []):
-        source = pr.get("source", "")
-        if "#" not in source:
-            continue
-        repo, _, number = source.rpartition("#")
-        if not number.isdigit():
-            continue
-        refs.append((repo, int(number)))
-    return refs
-
-
-def build_records(repo, numbers):
-    records = {}
-    for number in numbers:
-        witness = pr_witness(repo, number)
-        key = f"{repo}#{number}"
-        records[key] = witness
-    return records
-
-
-def write_store(records):
-    WITNESS_DIR.mkdir(parents=True, exist_ok=True)
-    payload = {
-        "captured_at": subprocess.run(
-            ["date", "-u", "+%Y-%m-%dT%H:%M:%SZ"], check=True,
-            capture_output=True, text=True).stdout.strip(),
-        "count": len(records),
-        "records": records,
+def merge_record(repo, number, pr):
+    merged = (
+        pr.get("state") == "closed" and pr.get("merged") is True
+        and bool(pr.get("merged_at")) and SHA(pr.get("merge_commit_sha") or "")
+        and SHA((pr.get("head") or {}).get("sha") or "")
+    )
+    return {
+        "repo": repo, "number": number, "state": pr.get("state"),
+        "verdict": "merged" if merged else ("unmerged-closed" if pr.get("state") == "closed" else "pending"),
+        "base_ref": (pr.get("base") or {}).get("ref"),
+        "head_sha": (pr.get("head") or {}).get("sha"),
+        "merge_commit": pr.get("merge_commit_sha") if merged else None,
+        "merged_at": pr.get("merged_at") if merged else None,
     }
-    STORE.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
-                     encoding="utf-8")
+
+
+def branch_tip(repo, branch):
+    data = api(f"repos/{repo}/branches/{quote(branch, safe='')}", missing_ok=True)
+    if data is None:
+        return None
+    sha = data.get("commit", {}).get("sha")
+    if not SHA(sha or ""):
+        raise RuntimeError(f"GitHub returned an invalid SHA for {repo}:{branch}")
+    return sha
+
+
+def report_open(repo, live_lanes=()):
+    """Return one row per live open PR, comparing the base rather than the PR head."""
+    lanes = dict.fromkeys((LANES[repo], *live_lanes))
+    for lane in lanes:
+        lanes[lane] = branch_tip(repo, lane)
+        if lanes[lane] is None:
+            raise RuntimeError(f"Configured live lane does not exist: {repo}:{lane}")
+    pages = api(f"repos/{repo}/pulls?state=open&per_page=100", paginate=True)
+    bases = {lane: (repo, sha) for lane, sha in lanes.items()}
+    comparisons = {}
+    records = []
+    for page in pages:
+        for pr in page:
+            base = pr["base"]
+            ref, sha = base["ref"], base["sha"]
+            key = (base["repo"]["full_name"], ref)
+            if ref in bases and bases[ref][0] == key[0]:
+                tip = bases[ref][1]
+            else:
+                if key not in bases:
+                    bases[key] = (key[0], branch_tip(*key)) if key[0] == repo else (key[0], None)
+                tip = bases[key][1]
+            verdict = "deleted-base" if tip is None else "stale-base"
+            live_lane = None
+            if tip is not None:
+                for lane, lane_sha in lanes.items():
+                    pair = (lane_sha, sha)
+                    if pair not in comparisons:
+                        comparisons[pair] = {"status": "identical"} if lane_sha == sha else api(
+                            f"repos/{repo}/compare/{lane_sha}...{sha}?per_page=1", missing_ok=True)
+                    comparison = comparisons[pair]
+                    if comparison and comparison.get("status") in {"ahead", "identical"}:
+                        verdict, live_lane = "base-descends", lane
+                        break
+                    if comparison is None:
+                        verdict = "unknown-base"
+            records.append({
+                "repo": repo, "number": pr["number"], "base_ref": ref, "base_sha": sha,
+                "head_sha": pr["head"]["sha"], "verdict": verdict, "live_lane": live_lane,
+            })
     return records
 
 
-def read_store():
-    if not STORE.exists():
-        return None
-    return json.loads(STORE.read_text(encoding="utf-8"))
+def write_witness(repo, number, expected_head):
+    key = f"{repo}#{number}"
+    proof = merge_record(repo, number, api(f"repos/{repo}/pulls/{number}"))
+    if proof["verdict"] != "merged" or proof["head_sha"] != expected_head:
+        raise RuntimeError(f"{key} does not prove a merge of {expected_head}")
+    records = json.loads(STORE.read_text(encoding="utf-8"))["records"] if STORE.is_file() else {}
+    records[key] = proof
+    payload = {"captured_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+               "count": len(records), "records": records}
+    STORE.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=STORE.parent, delete=False) as out:
+        path = pathlib.Path(out.name)
+        try:
+            json.dump(payload, out, indent=2, sort_keys=True)
+            out.write("\n")
+            out.flush()
+            path.replace(STORE)
+        finally:
+            path.unlink(missing_ok=True)
+    return proof
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("write")
-    sub.add_parser("verify")
+    report = sub.add_parser("report")
+    report.add_argument("repo", choices=LANES)
+    report.add_argument("--lane", action="append", default=[], help="Additional authorized live base lane")
+    write = sub.add_parser("write")
+    write.add_argument("repo", choices=LANES)
+    write.add_argument("number", type=int)
+    write.add_argument("--head", required=True)
     args = parser.parse_args()
-
-    if args.command == "write":
-        # Collect every PR referenced by the vault (inventory plus any
-        # card `prs:` field), so any card in review/accepted can be
-        # verified against a witness.
-        pr_numbers = collect_referenced_prs()
-        per_repo = {}
-        for repo, number in pr_numbers:
-            per_repo.setdefault(repo, []).append(int(number))
-        records = {}
-        for repo, numbers in per_repo.items():
-            records.update(build_records(repo, numbers))
-        write_store(records)
-        print(f"wrote {len(records)} witness record(s) to {STORE.relative_to(ROOT)}")
-        return 0
-
-    if args.command == "verify":
-        store = read_store()
-        if not store:
-            print(f"missing witness store at {STORE.relative_to(ROOT)}", file=sys.stderr)
-            return 2
-        open_prs = []
-        for key, rec in store["records"].items():
-            if rec.get("verdict") in ("base_descends", "merged"):
-                continue
-            open_prs.append((key, rec.get("verdict")))
-        if open_prs:
-            for key, verdict in open_prs:
-                print(f"UNWITNESSED {key}: {verdict}", file=sys.stderr)
-            print("witness verification failed", file=sys.stderr)
-            return 1
-        print(f"{store['count']} witness records valid")
-        return 0
-
-    return 1
+    try:
+        if args.command == "write":
+            if args.number < 1 or not SHA(args.head):
+                parser.error("write requires a positive PR number and a full head SHA")
+            result = write_witness(args.repo, args.number, args.head)
+        else:
+            result = report_open(args.repo, args.lane)
+    except (RuntimeError, ValueError, OSError, subprocess.SubprocessError) as error:
+        print(str(error), file=sys.stderr)
+        return 1
+    print(json.dumps(result, indent=2))
+    return 0
 
 
 if __name__ == "__main__":
