@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; no active worker)"
+owner: ""
 kanban_status: wait
 kanban_lane: wait
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
     **Waiting:** Requalification of PR \#1860 depends on 0428-388: same-PR source coverage must be safely admitted by Trusted Plan before \#1860 can pass.  
     **Needs:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
@@ -35,7 +35,7 @@ evidence: []
 **State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
 **Source:** 

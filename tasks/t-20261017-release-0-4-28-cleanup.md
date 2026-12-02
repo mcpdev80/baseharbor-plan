@@ -8,7 +8,7 @@ release: v0.4.28
 version: v0.4.28
 release_stage: cleanup
 parent: v0.4.28
-owner: lane-0428-002-r28
+owner: ""
 kanban_lane: wait
 kanban_summary: Reconcile previous-release leftovers before new development.
 kanban_status: wait
@@ -27,7 +27,7 @@ early: true
 
 - [ ] t-20261017-release-0-4-28-cleanup · v0.4.28 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-28 #status/wait #view/wait #area/release #kind/maintenance
     <!-- generated:card -->
-    **Owner:** lane-0428-002-r28 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Waiting:** The previously accepted cleanup inventory (plan commit 2ab26e5f) is delivered. The 0.4.28 cleanup stage remains sequenced after 0427-010. Round-2 evidence resolves the actual BuildKit source binding but identifies a published OCI \`org.open…  
     **Needs:** [t-20261017-release-0-4-27-verify](t-20261017-release-0-4-27-verify.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/commit/2ab26e5f)  
@@ -38,7 +38,7 @@ early: true
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-27-verify](t-20261017-release-0-4-27-verify.md)  
 **Required by:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
-**Owner:** lane-0428-002-r28  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

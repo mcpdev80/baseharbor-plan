@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 
+owner: ""
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: "One or two sentences: the observable outcome."

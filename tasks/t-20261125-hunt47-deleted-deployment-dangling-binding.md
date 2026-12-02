@@ -7,36 +7,36 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w597-0428-350-1903gc
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Removing a deployment removes its provider bindings and unreferenced managed instances, so provider-registry.json cannot…"
 kanban_title: 0428-350 · clean bindings of deleted apps
 priority: low
-depends_on: []
+depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1903]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1903 bleibt OPEN auf 5c24d7e3. Run 46826292966 auf diesem Head ist terminal failure bei Trusted Plan und PR Selected Checks; provider_registry.go ist noch nicht klassifiziert, Native data-capabilities wurde übersprungen. Die gemeinsame Catalog-Zeile ist für 0428-351/#1901 reserviert. Nach Abschluss und Freigabe von #351 dieselbe Zeile im bestehenden #1903 ergänzen, current develop normal mergen und exakten Head qualifizieren; den alten Head nicht erneut laufen lassen."
 resolution: ""
-evidence:
-  - https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go
-  - https://github.com/mcpdev80/baseharbor/actions/runs/46318082327
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966"]
 ---
 
-- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w597-0428-350-1903gc · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327)  
+    **Waiting:** PR \#1903 bleibt OPEN auf 5c24d7e3. Run 46826292966 auf diesem Head ist terminal failure bei Trusted Plan und PR Selected Checks; provider\_registry.go ist noch nicht klassifiziert, Native data-capabilities wurde übersprungen. Die gemeinsame…  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
-**Owner:** w597-0428-350-1903gc  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
 **Source:** 
@@ -90,3 +90,5 @@ Run 46314426508 on #1903 also found two separate blocking failures: `PR · Affec
 ## PO disposition — exact-head run 46318082327
 
 #1903 is OPEN at `0eda463581ecc7683794bc647290ba8dc2805c5f` refreshed 2026-12-02. Its product code and existing regression are present, but `targetDeploymentIDs` conflates successful empty inventory with lookup failure (`len(records) == 0` returns nil), so the explicit acceptance case for an existing provider instance with no deployment record is not implemented. Start only the disjoint correction in `provider_registry.go` and new `provider_registry_gc_test.go`; defer the shared test file and catalog until #1901 releases them. The 0428-351 dependency gates same-PR catalog integration, Hosted qualification, review and acceptance, not this independent code/test work. Preserve the existing runner/ci-executor holds; no local tests, CI reruns, acceptance or merge.
+
+2026-12-02 PO-Entscheidung: w597 hat den disjunkten Code/Test-Slice auf #1903 geliefert; aktueller Candidate-Run belegt den noch fehlenden Catalog-Blocker. w597 ist freigegeben, PR/Branch/Worktree bleiben erhalten. Karte wartet jetzt explizit auf 0428-351, danach folgt nur die gemeinsame Catalog-Integration und Hosted-Requalifikation im selben PR.

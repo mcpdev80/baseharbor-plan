@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 
+owner: ""
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: Pin the sole unpinned Go build-stage image in deploy/control-plane/Dockerfile to an explicit version and digest without changing…

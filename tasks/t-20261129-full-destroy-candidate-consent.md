@@ -7,7 +7,7 @@ areas: [demo]
 release: v0.4.28
 version: ""
 parent: ""
-owner: 
+owner: ""
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: The Demo lifecycle suites execute full-destroy and observability scenarios with explicit candidate consent accepted by the…

@@ -212,7 +212,7 @@ class PlanTests(unittest.TestCase):
         self.assertNotIn("kanban_status: wait", consumer.read_text())
         self.assertEqual(f.run("check")[0], 0)
 
-    def test_explicit_wait_for_runner_capacity_is_not_blocked(self):
+    def test_wait_for_runner_capacity_returns_to_planned_and_clears_owner(self):
         f = self.fixture()
         card = task_note("core-1", "A: waiting for runner", status="wait", extra="worker").replace(
             "blocker:", 'kanban_status: wait\nkanban_lane: wait\nwait_reason: "runner capacity occupied"\nblocker:')
@@ -221,32 +221,37 @@ class PlanTests(unittest.TestCase):
         code, out = f.checked()
         self.assertEqual(code, 0, out)
         content = (f.dir / "tasks/core-1-x.md").read_text()
-        self.assertIn("kanban_lane: wait", content)
-        self.assertIn("#status/wait #view/wait", content)
-        self.assertIn("**Waiting:** runner capacity occupied", content)
-        _, listed = f.run("list", "--status", "wait")
-        self.assertIn("core-1", listed)
+        self.assertIn("kanban_status: planned", content)
+        self.assertIn('owner: ""', content)
+        self.assertNotIn("#status/wait", content)
 
-    def test_explicit_wait_without_reason_or_dependency_is_invalid(self):
+    def test_wait_without_reason_or_dependency_returns_to_planned_and_clears_owner(self):
         f = self.fixture()
         card = task_note("core-1", "A: unexplained", status="wait", extra="worker").replace(
             "blocker:", "kanban_status: wait\nkanban_lane: wait\nblocker:")
         f.add_task("core-1", card)
         f.finish()
-        self.assertCheckFails(f, "status wait requires wait_reason")
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+        content = (f.dir / "tasks/core-1-x.md").read_text()
+        self.assertIn("kanban_status: planned", content)
+        self.assertIn('owner: ""', content)
 
-    def test_drag_from_active_into_wait_requires_reason(self):
+    def test_drag_from_active_into_wait_clears_owner(self):
         f = self.fixture()
-        card = task_note("core-1", "A: worker", status="active", extra="worker").replace(
-            "blocker:", 'kanban_status: active\nkanban_lane: active\nwait_reason: "CI runner busy"\nblocker:')
+        f.add_task("core-0", task_note("core-0", "A: prerequisite"))
+        card = task_note("core-1", "A: worker", status="active", extra="worker", deps="[core-0]").replace(
+            "blocker:", 'kanban_status: active\nkanban_lane: active\nwait_reason: "depends on core-0"\nblocker:')
         f.add_task("core-1", card)
         f.finish()
         path = f.dir / "tasks/core-1-x.md"
         path.write_text(path.read_text().replace("kanban_lane: active", "kanban_lane: wait"))
         code, out = f.checked()
         self.assertEqual(code, 0, out)
-        self.assertIn("kanban_status: wait", path.read_text())
-        self.assertIn("#status/wait", path.read_text())
+        content = path.read_text()
+        self.assertIn("kanban_status: wait", content)
+        self.assertIn('owner: ""', content)
+        self.assertIn("#status/wait", content)
 
     def test_native_base_has_wait_column_for_all_release_boards(self):
         content = (REPO / "BaseHarbor.base").read_text()

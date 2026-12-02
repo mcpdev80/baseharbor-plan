@@ -8,7 +8,7 @@ release: v0.4.27
 version: v0.4.27
 release_stage: qualify
 parent: v0.4.27
-owner: mission-closeout27
+owner: ""
 kanban_lane: wait
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
 kanban_status: wait
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 
 - [ ] t-20261017-release-0-4-27-qualify · v0.4.27 · Pre-release: complete required candidate checks #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** mission-closeout27 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Waiting:** v0.4.27 is already published (run 43991839986), but publication does not itself qualify the release. Card 0427-191 is now accepted; 0427-189 remains active, and prerequisite 0427-006 remains active. The published runtime image also has an…  
     **Needs:** [t-20261017-release-0-4-27-prepare](t-20261017-release-0-4-27-prepare.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/43991839986), [proof 2](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/43971466986)  
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 **Release:** [v0.4.27](../releases/v0.4.27.md) (v0.4.27)  
 **Depends on:** [t-20261017-release-0-4-27-prepare](t-20261017-release-0-4-27-prepare.md)  
 **Required by:** [t-20261017-release-0-4-27-publish](t-20261017-release-0-4-27-publish.md)  
-**Owner:** mission-closeout27  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

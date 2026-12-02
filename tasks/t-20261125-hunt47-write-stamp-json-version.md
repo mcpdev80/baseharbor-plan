@@ -62,8 +62,8 @@ Version-gate diagnostics can name the release that wrote the state. Candidate-ve
 
 ## Required checks
 
-- **Modified features:** save/load round-trip suites in internal/deployment, internal/capability and the metadata packages; update_mutation tests (the `baha 0.2.0 (commit old…)` fixtures in cmd/baha/update_mutation_test.go adapt to the JSON contract).
-- **New tests:** writer-stamp round-trip + version-contract test (packages above); auto-discovered unit lane.
+- **Modified features:** save/load round-trip suites in internal/deployment, internal/capability and the metadata packages.
+- **New tests:** writer-stamp round-trip tests in the affected packages; auto-discovered unit lane.
 - **CI integration and mapping:** no `.github/**` change; package selection via existing pr-gate-plan mapping.
 - **Mapping selection proof:** plan artifact.
 - **Hard acceptance gate:** SHA -> test ID -> gate -> run URL.

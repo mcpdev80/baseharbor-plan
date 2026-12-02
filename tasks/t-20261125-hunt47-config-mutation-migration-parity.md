@@ -7,7 +7,7 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO handoff)
+owner: ""
 kanban_status: wait
 kanban_lane: wait
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 
 - [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (PO handoff) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
     **Waiting:** Await the 0428-367 trusted-base planner correction and resolution of the 0428-327 missing-zsh/fish runner failure. The Podman ORAS exit 22 is diagnosed as a transient GitHub release-CDN HTTP 618 on valid ORAS v1.3.6 asset (see 0428-371 evi…  
     **Needs:** [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
-**Owner:** Luna (PO handoff)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 
