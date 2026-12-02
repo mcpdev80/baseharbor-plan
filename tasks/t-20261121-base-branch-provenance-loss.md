@@ -1,17 +1,17 @@
 ---
 id: t-20261121-base-branch-provenance-loss
 card_number: "0428-221"
-card_short_title: "0428-221 base provenance loss"
+card_short_title: "Require PR merge evidence"
 type: bug
 areas: [cli, ci]
 release: "v0.4.28"
 version: ""
 parent: ""
-owner: "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds)
+owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: ""
-kanban_title: 0428-221 · 0428-221 base provenance loss
+kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
+kanban_title: 0428-221 · Require PR merge evidence
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -20,12 +20,12 @@ sources: []
 blocker: ""
 wait_reason: ""
 created: "2026-11-21T09:35:37Z"
-updated: "2026-11-21T09:35:37Z"
+updated: "2026-12-02T07:40:16Z"
 ---
 
-- [ ] t-20261121-base-branch-provenance-loss · 0428-221 base content of closed-unmerged lane branches must be recovered or the cards reopened #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
+- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -33,30 +33,37 @@ updated: "2026-11-21T09:35:37Z"
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
-## Found by the coordinator (2026-11-21, finding-to-card duty AGENTS 3.3.5)
+## Goal
 
-Measured, not inferred: PR #1726 (cards 0428-198 and 0428-204) is CLOSED without merge (`mergedAt` null, `closedAt` 2026-11-21T09:09:20Z, `mergeable` CONFLICTING) while both cards sit `closed` with `resolution: accepted`. The lane head `e45430f2f1b7` carries 11 commits that are absent from develop (`rev-list --count develop..e45430f2f1b7` = 11, `merge-base --is-ancestor` NEIN for all eight sampled commits). Content proof: develop has 0 occurrences of `withoutOperatorAuthTestContext` in `cmd/baha/app_init_wizard.go`, the lane has 2. Four open PRs (#1737 #1738 #1740 #1741) declare that lane as `baseRefName`, so none of them can ever be green against develop, and the 0428-220 supersede I booked on witness `46017060d` had to be withdrawn.
+Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable merge witness before accepting a PR-linked task and expose open PRs whose base is no longer reachable from `develop` or a live lane.
+
+## Current evidence (2026-12-02)
+
+GitHub PR #1726 is closed, not merged, and based on `develop`; its head is `e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4`. Task 0428-204 remains closed/accepted and 0428-198 remains closed/superseded. Existing hunt evidence documents the missing product delta and stale-base failure. This card adds planning safeguards and reports the exact record disposition to Luna; no historical worker re-audit is in scope.
 
 ## Acceptance
 
-1. For every closed-unmerged lane branch of this window: either its content is re-landed onto develop (a commit whose tree contains the delta) or the cards that recorded `accepted` are reopened with a note naming the lost commits.
-2. A machine check that fails when a card is `accepted`/`closed` while its PR has `mergedAt` null: the state transition must require remote merge witness, per AGENTS 5.2.
-3. A machine check that reports, per open PR, whether `baseRefName` head is an ancestor of develop or a live lane (no silent stale-base ancestry).
+1. Add a plan-side guard requiring an inspectable remote merge witness before a PR-linked task can be accepted/closed; missing, closed-unmerged, or mismatched PR/head evidence must fail validation.
+2. Add a machine-readable report for each open PR showing whether its base head is descended from current `develop` or a live base lane; stale/deleted base ancestry must be explicit.
+3. Add focused regression cases for absent, unmerged, merged, and stale-base witnesses. Identify the exact 0428-204 disposition for Luna; Luna owns edits to other task cards.
+4. Keep evidence limited to the exact PR/card records above; no product branch or PR recovery is part of this card.
 
-## Boundaries
+## Scope
 
-Card fields in `baseharbor-plan/tasks/**` plus the checks in `baseharbor-plan/scripts/**`. `.github/**` and `scripts/**` inside mcpdev80/baseharbor are owner scope: if a guard must live there, report file:line and stop.
+- Owned files or areas: `scripts/plan.py`, `scripts/tests/test_plan.py`.
+- In scope: implement and test the planning validation/reporting behavior in the `baseharbor-plan` repository; use the live PR/card records above as the reproduction fixture and provide the record disposition to Luna.
+- Out of scope: edits to other task notes, product code or PR branches, `.github/**`, product-repository `scripts/**`, merge/close actions, and broad historical audits. If hosted workflow changes are necessary, report the exact owner-scope delta.
 
 ## Verification
 
-`git merge-base --is-ancestor` and `gh pr view --json mergedAt,mergeable` per PR are the witnesses; the hunt aktes `evidence/r28-welle4-2026-11-21/base-branch-liveness/` and `.../closed-unmerged-content-loss/` carry the inventories.
+Use the existing Plan validator and test entry points. Exercise positive and negative fixture cases; for live facts, record exact PR number, current head/base, merged state, and ancestry result. No product CI or release matrix is required for this Plan-repository change.
 
-drei jaegte liefern die materiale: H-V36 (akte accepted-without-merge/hunt-1.md, plan 6d94c6a2) zaehlt 119 karten in v0.4.28 mit resolution accepted/closed und meldet fund-1 0428-049 (prs leer, accepted), fund-2 0428-044..048 (prs leer, accepted, sind integration-vorlaufer; 049 trug die landung), fund-3/4 0428-198 und 0428-204 (beide prs #1726, accepted, PR closed ohne merge). H-V31 und H-V30 dazu: genau EIN echter inhalt-verlust, naemlich #1726 mit 11 commits; die uebrigen 9 closed-unmerged PRs haben lebende folge-lanen. H-V33: tote oder fachfremde autoren in 21 von 22 offenen PRs — die identitaet, nicht die session-tabelle, ist undicht (tooling-issue #23/#24). Damit ist akzeptanz-punkt 1 dieser karte entscheidbar: wieder-offnen der 198/204-buchung ODER inhalt neu landen; punkt 2 (kein accepted ohne merge-zeugen) braucht den check im plan-repo, punkt 3 (base-ancestry je offenem PR) ist als report schon vorhanden.
+## Handoff
 
-stand, gemessen 15:2xZ: die beiden CONTENT-verlust-klassen aus H-V30 sind halb aufgeloest. PR #1665 ist MERGED (mergeCommit 77c1e60f51b9, mergedAt 2026-11-21T10:49:48Z, base develop, head-branch lane-0428-082-perses-dashboards) und PR #1745 ist MERGED (mergedAt 10:34:20Z, head 17bb0ffefbbe, 'merge-base --is-ancestor head develop' = IST in develop, head-branch lane-0428-083-datasources-r2). Damit ist die von H-V30 als 'verloren' klassifizierte 083-basis DOCH gelandet, nur ueber einen anderen PR als die karte 0428-083 in ihrem prs-feld nennt. Nach meinem stand bleibt als ECHTER verlust genau ein fall: PR #1726 (karten 0428-198 und 0428-204), 11 commits, closed ohne merge. Das ist auch die zahl aus H-V36 (119 accepted/closed karten in v0.4.28, davon 6 accepted ohne eigenen PR).
+No implementation, PR, merge or acceptance claimed. Owner instruction on 2026-12-02 selected this candidate for reserve preparation and authorized reactivation after live claim/dependency checks. The prior ghost-owner hold is cleared; no live 0428-221 owner exists and `depends_on` is empty.
