@@ -7,7 +7,7 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w611-0428-250-170demomatrix
+owner: ""
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor-demo]
 prs: [mcpdev80/baseharbor-demo#170]
 sources: []
-blocker: "Cross-repo dispatch is currently rejected for PR #170 in baseharbor-demo, so the existing coordinator queue cannot safely reserve/qualify this card. The exact Config Matrix · full config-matrix acceptance remains mandatory (60-minute timeout); the Owner lifted the cost-control stop, so duration alone is not a blocker. Flash halted w611 before merge/push/CI at remote head b086cf58bb2f7aafee30edf52ac4b8199daf7d0d. Trigger: dispatcher confirms a supported baseharbor-demo route and reconciles the parked lane; then continue the existing PR with normal develop merge and exact-head Hosted CI."
+blocker: "Cross-repo dispatch is currently rejected for PR #170 in baseharbor-demo, so the existing coordinator queue cannot safely reserve/qualify this card. The exact Config Matrix · full config-matrix acceptance remains mandatory (60-minute timeout); the Owner lifted the cost-control stop, so duration alone is not a blocker. Flash halted w611 before merge/push/CI at remote head b086cf58bb2f7aafee30edf52ac4b8199daf7d0d and then verified the remote unchanged and released the seat. Trigger: dispatcher confirms a supported baseharbor-demo route; then continue the existing PR with normal develop merge and exact-head Hosted CI."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7f
 
 - [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** w611-0428-250-170demomatrix · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
     **Blocker:** Cross-repo dispatch is currently rejected for PR \#170 in baseharbor-demo, so the existing coordinator queue cannot safely reserve/qualify this card. The exact Config Matrix · full config-matrix acceptance remains mandatory (60-minute timeo…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7f
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w611-0428-250-170demomatrix  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
 **Source:** 
@@ -133,3 +133,5 @@ The focused #170 correction remains preserved locally at `492e9c043ae4f1a9ed5fe2
 Live PR #170 remains OPEN at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, base `develop`; its only changed path is `tests/config-matrix/run.sh`. Current Demo `develop` is `58ac70679efe5f7e95bd47d602841704fb9ffa67`; GitHub compare reports this candidate 2 commits ahead and 1 behind, so the worker must integrate current `develop` with an ordinary merge before the final push. No live worker owns this card. The previously documented local correction is not on the remote candidate and was not found at its documented worktree path during this preparation. The Owner has lifted the cost-control stop; the existing full Config Matrix check remains mandatory.
 
 2026-12-02 Luna disposition after Flash handoff 2902 and automation 2903: removed from Ready dispatch pending supported cross-repository reservation. Preserve the existing lane/worktree until Flash verifies its state; no merge, push, CI, or second worker. Core #1815 is merged; Demo #181 is closed; #170 alone remains active.
+
+2026-12-02 Flash handoff 2906: w611 parked and safely released, remote #170 remains unchanged. Clear the stale worker claim; preserve its worktree until separately reconciled.
