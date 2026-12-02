@@ -210,14 +210,23 @@ class PlanTests(unittest.TestCase):
         f.finish()
         self.assertCheckFails(f, "witness does not prove a merge")
 
-    def test_direct_closed_transition_requires_matching_reviewed_head(self):
+    def _published_review(self, *, bind_head=True):
         f = self._witness_fixture()
-        f.add_task("core-1", self._pending_review_note())
+        note = self._pending_review_note()
+        if bind_head:
+            note = note.replace('prs: ["mcpdev80/baseharbor#930"]',
+                                'prs: ["mcpdev80/baseharbor#930"]\n'
+                                f'merge_heads: ["mcpdev80/baseharbor#930@{"a" * 40}"]')
+        f.add_task("core-1", note)
         f.finish()
         subprocess.run(["git", "init", "-q", str(f.dir)], check=True)
         subprocess.run(["git", "-C", str(f.dir), "add", "tasks"], check=True)
         subprocess.run(["git", "-C", str(f.dir), "-c", "user.name=Test",
                         "-c", "user.email=test@example.invalid", "commit", "-qm", "base"], check=True)
+        return f
+
+    def test_direct_closed_transition_requires_matching_reviewed_head(self):
+        f = self._published_review()
         (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note())
         records = self._witness_records("merged")
         records["mcpdev80/baseharbor#930"]["head_sha"] = "c" * 40
@@ -226,6 +235,18 @@ class PlanTests(unittest.TestCase):
         self._write_witness_store(f, self._witness_records("merged"))
         code, out = f.checked()
         self.assertEqual(code, 0, out)
+
+    def test_acceptance_cannot_remove_the_linked_pr(self):
+        f = self._published_review()
+        (f.dir / "tasks/core-1-x.md").write_text(
+            self._historical_accepted_note().replace('prs: ["mcpdev80/baseharbor#930"]', "prs: []"))
+        self.assertCheckFails(f, "cannot add or remove reviewed PRs")
+
+    def test_acceptance_cannot_bind_reviewed_head_for_the_first_time(self):
+        f = self._published_review(bind_head=False)
+        (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note())
+        self._write_witness_store(f, self._witness_records("merged"))
+        self.assertCheckFails(f, "merge_heads must match the published review")
 
     def test_open_pr_report_paginates_and_compares_base_sha(self):
         repo = "mcpdev80/baseharbor"

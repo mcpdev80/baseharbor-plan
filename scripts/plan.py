@@ -534,13 +534,13 @@ class Vault:
 
         needs = []
         for task in self.tasks.values():
-            if task["release"] != "v0.4.28" or task["resolution"] != "accepted" or not task["prs"]:
-                continue
-            if task["status"] == "review":
-                needs.append(task)
+            if task["release"] != "v0.4.28" or task["resolution"] != "accepted":
                 continue
             path = self.rel(task["path"])
-            if task["status"] != CLOSED or path not in changed:
+            current_heads = as_list(task["meta"].get("merge_heads"))
+            if path not in changed:
+                if task["status"] == "review" and task["prs"]:
+                    needs.append((task, current_heads))
                 continue
             try:
                 previous = self.git("show", f"{self.acceptance_base}:{path}")
@@ -550,12 +550,20 @@ class Vault:
                 meta, body = parse_frontmatter(previous) if previous else ({}, "")
             except ValueError:
                 meta, body = {}, ""
+            previous_prs = as_list(meta.get("prs"))
+            previous_heads = as_list(meta.get("merge_heads"))
+            if not previous_prs and not task["prs"]:
+                continue
             if (as_str(meta.get("resolution")) == "accepted"
                     and re.search(r"^- \[x\].* #status/closed(?: |$)", body, flags=re.MULTILINE | re.IGNORECASE)
-                    and as_list(meta.get("prs")) == task["prs"]
-                    and as_list(meta.get("merge_heads")) == as_list(task["meta"].get("merge_heads"))):
+                    and previous_prs == task["prs"] and previous_heads == current_heads):
                 continue
-            needs.append(task)
+            if set(previous_prs) != set(task["prs"]):
+                self.err(task["path"], "cannot add or remove reviewed PRs while accepting the card")
+            elif not previous_heads or set(previous_heads) != set(current_heads):
+                self.err(task["path"], "merge_heads must match the published review before acceptance")
+            else:
+                needs.append((task, previous_heads))
         if not needs:
             return
 
@@ -567,8 +575,7 @@ class Vault:
         except (OSError, ValueError, KeyError, TypeError):
             records = {}
 
-        for task in needs:
-            heads = as_list(task["meta"].get("merge_heads"))
+        for task, heads in needs:
             for pr in task["prs"]:
                 repo, number = pr.rsplit("#", 1)
                 record = records.get(pr)
