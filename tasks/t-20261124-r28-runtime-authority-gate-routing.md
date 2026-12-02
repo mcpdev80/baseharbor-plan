@@ -62,7 +62,7 @@ A PR that changes the local-runtime / trusted-authority seam is qualified by at 
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/test_pr_gate_plan.py` (this correction only). Do not edit gate registration data or `.github/**`; report a necessary additional write-set to Luna first.
+- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/test_pr_gate_plan.py` (this correction only). Do not edit workflow files; report any necessary additional write-set to Luna first.
 - Shared files: `.github/workflows/ci.yml` only if a dispatch wiring change is unavoidable — that file is Owner scope and must be reported as a finding with file:line, not edited by a lane.
 
 ## Handoff
