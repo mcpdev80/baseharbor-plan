@@ -415,8 +415,8 @@ class Vault:
             self.err(path, f"status {st} requires an owner")
         if st == "review" and not item["prs"]:
             self.err(path, "status review requires at least one PR")
-        if st == "wait" and not item["owner"]:
-            self.err(path, "status wait requires an assigned owner (work already started)")
+        if st == "wait" and item["owner"]:
+            self.err(path, "status wait must not have an owner; return it to planned/ready when the dependency is accepted")
         if st == "wait" and not item["wait_reason"]:
             self.err(path, "status wait requires wait_reason")
         if st != "wait" and item["wait_reason"] and not done:
@@ -1152,6 +1152,10 @@ def render(vault):
     for task in vault.tasks.values():
         if task["status"] != "wait":
             continue
+        # Wait represents a dependency, not an active assignment. Clear stale
+        # ownership on every render, including a native Kanban drag into Wait.
+        task["owner"] = ""
+        task["meta"]["owner"] = ""
         if any(not vault.accepted(dep) for dep in task["depends_on"]):
             continue
         task["status"] = "planned"
@@ -1203,6 +1207,8 @@ def render(vault):
             head = head.replace("\n---\n", "\nkanban_title: " + dump_value(card_display_title(t)) + "\n---\n", 1)
         if "kanban_status" in t["meta"]:
             head = re.sub(r"(?m)^kanban_status:.*$", "kanban_status: " + t["status"], head, count=1)
+        if t["status"] == "wait" and re.search(r"(?m)^owner:.*$", head):
+            head = re.sub(r"(?m)^owner:.*$", 'owner: ""', head, count=1)
         if "wait_reason" in t["meta"]:
             head = re.sub(r"(?m)^wait_reason:.*$", "wait_reason: " + dump_value(t["wait_reason"]), head, count=1)
         if "kanban_lane" in t["meta"]:

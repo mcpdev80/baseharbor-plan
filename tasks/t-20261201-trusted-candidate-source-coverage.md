@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO; dependency disposition)
+owner: ""
 kanban_status: wait
 kanban_lane: wait
 kanban_summary: "Fix the trusted PR planner so a PR can register a precise gate mapping for a new or changed source in the same PR, without…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/maintenance
     <!-- generated:card -->
-    **Owner:** Luna (PO; dependency disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Waiting:** Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms \#1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies.  
     **Needs:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
-**Owner:** Luna (PO; dependency disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
