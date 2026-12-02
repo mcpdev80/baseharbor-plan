@@ -7,9 +7,9 @@ areas: [cli, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w608-0428-247-247authroute
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-247 · Add target.create authority
 priority: high
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/active #view/active #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w608-0428-247-247authroute · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w608-0428-247-247authroute  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
