@@ -1,39 +1,39 @@
 ---
 id: t-20261128-hunt48-unify-runtime-error-envelope
-card_number: "0428-343"
-card_short_title: "unify runtime error envelope"
+card_number: 0428-343
+card_short_title: unify runtime error envelope
 type: task
 areas: []
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Replace the runtime-resource API's private RFC-7807-style error object with BaseHarbor's canonical apierror.Error JSON envelope…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1914]
+prs: ["mcpdev80/baseharbor#1914"]
 sources: []
 blocker: ""
-wait_reason: "PR #1914 needs two coverage rows, a reviewed focused selection and exact-head checks. #1901 now carries proposed rows but they are not merged; coordinate without unnecessary serialization."
+wait_reason: ""
 resolution: ""
-evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46386762945]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
 ---
 
-- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
-    **Waiting:** PR \#1914 needs two coverage rows, a reviewed focused selection and exact-head checks. \#1901 now carries proposed rows but they are not merged; coordinate without unnecessary serialization.  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
@@ -97,3 +97,7 @@ At #1901 head `028c299f9798a7a9da9dcef19c25ff84a11791ea`, its candidate catalog 
 ## Coverage update — 2026-11-30
 
 Since the earlier `028c299` observation, #1901 advanced to `89b9c755a6d2b04553d75d04074d09ef4ee62880`, and its candidate catalog now contains exact rows for `internal/apierror/error.go` and `internal/runtimeresourceapi/handler.go`. Those rows are not yet on develop; they declare Docker and Podman Data-Capabilities surfaces, whose relevance and cost for #1914 need review. Same-PR additive coverage remains technically possible if coordinated with the current catalog owner; do not assume that waiting for #1901 is the only route or trigger an unnecessary large run. This observation does not qualify either PR or alter ownership.
+
+## Preserved dependency record
+
+PR #1914 needs two coverage rows, a reviewed focused selection and exact-head checks. #1901 now carries proposed rows but they are not merged; coordinate without unnecessary serialization.

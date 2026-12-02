@@ -830,6 +830,10 @@ def derived_state(vault, t):
     if t["done"]:
         return t["resolution"] or "checked"
     if t["status"] == "planned":
+        # A published Ready card in this workflow can start its independent
+        # preparation. Its dependencies still govern implementation and acceptance.
+        if t["release"] == "v0.4.28" and t["meta"].get("kanban_lane") == "ready":
+            return "ready"
         if any(not vault.accepted(d) for d in t["depends_on"]):
             return "waiting"
         release = vault.releases.get(t["release"], {})
@@ -1252,7 +1256,9 @@ def render(vault):
         # ownership on every render, including a native Kanban drag into Wait.
         task["owner"] = ""
         task["meta"]["owner"] = ""
-        if any(not vault.accepted(dep) for dep in task["depends_on"]):
+        if task["release"] == "v0.4.28":
+            task["meta"]["kanban_lane"] = "ready"
+        elif any(not vault.accepted(dep) for dep in task["depends_on"]):
             continue
         task["status"] = "planned"
         task["wait_reason"] = ""

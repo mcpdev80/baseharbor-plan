@@ -1,39 +1,39 @@
 ---
 id: t-20261124-r28-perses-backend-status-real-probe
-card_number: "0428-263"
-card_short_title: "status probe not the verifier"
+card_number: 0428-263
+card_short_title: status probe not the verifier
 type: bug
 areas: [metrics, observability, cli]
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "One definition of the \"real HTTP probe\" behind the Perses three-state status. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-263 · status probe not the verifier
 priority: high
 depends_on: [t-20261120-r28-perses-status-never-verified, t-20261126-hunt46-collectable-orphans-reserved-namespace]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1887]
+prs: ["mcpdev80/baseharbor#1887"]
 sources: []
 blocker: ""
-wait_reason: "Depends on blocked card 0428-327 for the Owner-scope zsh/fish runner correction. w532 forensic evidence confirms both added verifier tests run GREEN against the existing develop implementation; the card acceptance contract does not require a separate hosted RED. PR #1887 remains OPEN@835b9106ca804dbdbfd2550d1da5f456b520ca7d, BEHIND develop; run 46670885564 failed in Affected Go packages (zsh unavailable) and PR Selected Checks. After 0428-327 resolves: merge origin/develop normally, refresh exact head, obtain applicable Hosted checks including PR Selected Checks and independent review before acceptance."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46670885564", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md"]
 ---
 
-- [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
-    **Waiting:** Depends on blocked card 0428-327 for the Owner-scope zsh/fish runner correction. w532 forensic evidence confirms both added verifier tests run GREEN against the existing develop implementation; the card acceptance contract does not require…  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
 **Required by:** [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md), [t-20261124-r28-perses-two-status-faces-disagree](t-20261124-r28-perses-two-status-faces-disagree.md)  
@@ -87,3 +87,7 @@ Die Karte hängt für die Runner-Korrektur von 0428-327 ab, die denselben Owner-
 ## PO correction and wait disposition (2026-12-01)
 
 The additional hosted RED requirement stated in the earlier PO note is withdrawn: it is not part of this card's acceptance contract, and w532's evidence establishes that both regression tests pass against the pre-existing develop semantics. The required regression tests, CI binding, final exact-head Hosted checks, independent review, and all merge gates remain mandatory. Card 0428-263 is now `wait` on its explicit dependency 0428-327; w532 is released. The current #1887 run is red due to the zsh E2E runner failure and `PR Selected Checks` failure, so no acceptance or merge.
+
+## Preserved dependency record
+
+Depends on blocked card 0428-327 for the Owner-scope zsh/fish runner correction. w532 forensic evidence confirms both added verifier tests run GREEN against the existing develop implementation; the card acceptance contract does not require a separate hosted RED. PR #1887 remains OPEN@835b9106ca804dbdbfd2550d1da5f456b520ca7d, BEHIND develop; run 46670885564 failed in Affected Go packages (zsh unavailable) and PR Selected Checks. After 0428-327 resolves: merge origin/develop normally, refresh exact head, obtain applicable Hosted checks including PR Selected Checks and independent review before acceptance.

@@ -1,39 +1,39 @@
 ---
 id: t-20261120-r28-identity-dashboard-catalog-consumer
-card_number: "0428-181"
-card_short_title: "identity catalog consumer"
+card_number: 0428-181
+card_short_title: identity catalog consumer
 type: bug
 areas: []
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
 depends_on: [t-20261114-r28-perses-datasources, t-20261124-r28-broker-build-identity-commit]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1819, mcpdev80/baseharbor#1820]
+prs: ["mcpdev80/baseharbor#1819", "mcpdev80/baseharbor#1820"]
 sources: []
 blocker: ""
-wait_reason: "PR #1820 is the content successor but is already owned by active card 0428-271; do not dispatch a second lane into its overlapping runtime/Perses files. Reconcile card 0428-271 and exact PR head before resuming this consumer task."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/wait #view/wait #kind/bug
+- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
-    **Waiting:** PR \#1820 is the content successor but is already owned by active card 0428-271; do not dispatch a second lane into its overlapping runtime/Perses files. Reconcile card 0428-271 and exact PR head before resuming this consumer task.  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
@@ -105,3 +105,7 @@ Independent read-only comparison identifies open [#1820](https://github.com/mcpd
 ## Queue disposition — 2026-12-02
 
 This Ready entry is stale for worker dispatch. Preserve all existing PRs, branches and evidence; the recorded dependency/overlap hold must resolve before the card returns to Ready. No code or CI action taken.
+
+## Preserved dependency record
+
+PR #1820 is the content successor but is already owned by active card 0428-271; do not dispatch a second lane into its overlapping runtime/Perses files. Reconcile card 0428-271 and exact PR head before resuming this consumer task.

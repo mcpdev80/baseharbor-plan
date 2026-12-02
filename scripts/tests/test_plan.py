@@ -466,15 +466,26 @@ class PlanTests(unittest.TestCase):
         self.assertIn('owner: ""', content)
         self.assertIn("#status/wait", content)
 
-    def test_native_base_has_wait_column_for_all_release_boards(self):
+    def test_native_base_has_no_wait_column_for_v0428(self):
         content = (REPO / "BaseHarbor.base").read_text()
-        groups = content.split("groupOrder:")
-        self.assertGreater(len(groups), 2)
-        for group in groups[1:]:
-            order = group.split("columnWidth:")[0]
-            self.assertIn("      - wait", order)
-            self.assertLess(order.index("      - active"), order.index("      - wait"))
-            self.assertLess(order.index("      - wait"), order.index("      - blocked"))
+        release = content.split("    name: v0.4.28\n", 1)[1].split("  - type: kanban", 1)[0]
+        self.assertIn("      - ready", release)
+        self.assertNotIn("      - wait", release)
+
+    def test_v0428_wait_renders_ready_and_preserves_dependency(self):
+        f = self._witness_fixture()
+        f.add_task("core-0", task_note("core-0", "Prerequisite", release="v0.4.28"))
+        note = task_note("core-1", "Ready preparation", status="wait",
+                         release="v0.4.28", deps="[core-0]").replace(
+            "blocker:", 'kanban_status: wait\nkanban_lane: wait\nwait_reason: "depends on core-0"\nblocker:')
+        f.add_task("core-1", note)
+        f.finish()
+        code, result = f.checked()
+        self.assertEqual(code, 0, result)
+        content = (f.dir / "tasks/core-1-x.md").read_text()
+        self.assertIn("kanban_lane: ready", content)
+        self.assertIn("depends_on: [core-0]", content)
+        self.assertNotIn("#status/wait", content)
 
     def test_native_lane_close_keeps_evidence_guard(self):
         f = self.fixture()

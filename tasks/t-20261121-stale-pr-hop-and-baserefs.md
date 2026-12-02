@@ -1,15 +1,15 @@
 ---
 id: t-20261121-stale-pr-hop-and-baserefs
-card_number: "0428-216"
-card_short_title: "0428-216 stale PR hops"
+card_number: 0428-216
+card_short_title: 0428-216 stale PR hops
 type: task
 areas: [ci, coordination]
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Every open PR that belongs to a Codeman card is either a descendant of current develop, or carries the base ref its card…"
 kanban_title: 0428-216 · 0428-216 stale PR hops
 priority: normal
@@ -17,21 +17,21 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: ""
+blocker: Current disposition prohibits dispatch until the multi-PR task is split into explicit forward-only PR scopes.
 wait_reason: ""
 resolution: ""
-evidence: ['https://github.com/mcpdev80/baseharbor-plan/pull/197', 'https://github.com/mcpdev80/baseharbor-plan/pull/198']
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/197", "https://github.com/mcpdev80/baseharbor-plan/pull/198"]
 ---
 
-- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 hop the stale PRs of our cards and fix their base refs #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/coordination #kind/task
+- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 hop the stale PRs of our cards and fix their base refs #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/coordination #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** Current disposition prohibits dispatch until the multi-PR task is split into explicit forward-only PR scopes.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

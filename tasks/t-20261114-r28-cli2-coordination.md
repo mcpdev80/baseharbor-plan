@@ -1,15 +1,15 @@
 ---
 id: t-20261114-r28-cli2-coordination
-card_number: "0428-072"
-card_short_title: "coordinate five workers"
+card_number: 0428-072
+card_short_title: coordinate five workers
 type: task
 areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme with at most five implementation/audit workers…
 kanban_title: 0428-072 · coordinate five workers
 priority: high
@@ -18,20 +18,20 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: PO coordination umbrella has no independent worker scope. Resume after CLI final-acceptance card 0428-071 is accepted and a new coordination action is needed.
+wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/wait #view/wait #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting:** PO coordination umbrella has no independent worker scope. Resume after CLI final-acceptance card 0428-071 is accepted and a new coordination action is needed.  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Owner:** unassigned  
@@ -81,3 +81,7 @@ This PO-owned umbrella is parked as a coordination handoff while its specific ca
 
 
 2026-12-02 PO-Hold: Die Karte bleibt Luna-Koordination ohne Worker-Write-Set; keine Dispatch-Eligible-Aufgabe.
+
+## Preserved dependency record
+
+PO coordination umbrella has no independent worker scope. Resume after CLI final-acceptance card 0428-071 is accepted and a new coordination action is needed.

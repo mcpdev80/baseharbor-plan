@@ -84,7 +84,6 @@ views:
       - planned
       - ready
       - active
-      - wait
       - review
       - blocked
     order:

@@ -1,15 +1,15 @@
 ---
 id: t-20261125-hunt45-exit-code-taxonomy-docs
-card_number: "0428-321"
-card_short_title: "document baha exit-code"
+card_number: 0428-321
+card_short_title: document baha exit-code
 type: bug
 areas: []
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Document the baha process exit-code taxonomy at the user-facing surface: 0 success, 1 runtime failure, 2 usage error, 130…"
 kanban_title: 0428-321 · document baha exit-code
 priority: ""
@@ -18,22 +18,22 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1866"]
 sources: []
 blocker: ""
-wait_reason: "PR #1866 has failing runtime checks; correction and requalification remain."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f"]
 ---
 
-- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/wait #view/wait #kind/bug
+- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
-    **Waiting:** PR \#1866 has failing runtime checks; correction and requalification remain.  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/277), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
 **Owner:** unassigned  
@@ -94,3 +94,7 @@ Independent Codex is reconciling existing Plan PR [#277](https://github.com/mcpd
 ## Historical evidence merged — 2026-11-30
 
 Plan [PR #277](https://github.com/mcpdev80/baseharbor-plan/pull/277) was independently reviewed, passed [Plan validation 46381630857](https://github.com/mcpdev80/baseharbor-plan/actions/runs/46381630857), and merged as [`c505dc62ae89d4329f8f578331e13342d37db76f`](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f). The evidence file preserves the historical #1866 failure and marks the incorrect Plan PR number, incomplete CI census and unverified cancellation count explicitly. This closes only the planning evidence PR. Product PR #1866 and the card remain waiting for the dependency and correction/requalification; historical failed evidence is not a passing result.
+
+## Preserved dependency record
+
+PR #1866 has failing runtime checks; correction and requalification remain.

@@ -1,7 +1,7 @@
 ---
 id: t-20261128-hunt48-source-transfers-contract
-card_number: "0428-346"
-card_short_title: "source-transfer contract"
+card_number: 0428-346
+card_short_title: source-transfer contract
 aliases: []
 type: task
 areas: []
@@ -9,32 +9,32 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Correct the source-transfer contract on existing PR #1879 in both English and German so its authentication statuses match the…"
 kanban_title: 0428-346 · source-transfer contract
 priority: normal
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1879]
+prs: ["mcpdev80/baseharbor#1879"]
 sources: []
 blocker: ""
-wait_reason: "Required trusted-base executable declaration for atomic/docker/data-capabilities is blocked by 0428-351/#1901. Resume after 0428-351 is accepted and the declaration is available from the trusted base; then run the focused Go package gate on the exact new PR #1879 head."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.com/mcpdev80/baseharbor/actions/runs/46886067661"]
 ---
 
-- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/wait #view/wait #kind/task
+- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
-    **Waiting:** Required trusted-base executable declaration for atomic/docker/data-capabilities is blocked by 0428-351/\#1901. Resume after 0428-351 is accepted and the declaration is available from the trusted base; then run the focused Go package gate o…  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46886067661)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Owner:** unassigned  
@@ -117,3 +117,7 @@ Correct the source-transfer contract on existing PR #1879 so its authentication 
 The German mirror correction is complete on PR #1879 head `ad4db5cd6b090a408f79f90195cfb6eeaed8e286`. Terminal run `46886067661` confirms `documentation-audit` SUCCESS and `PR · Affected Go packages` SUCCESS; `PR · Candidate-added checks` and `PR Selected Checks` fail only because trusted-base declarations for `atomic/docker/data-capabilities` remain unresolved under 0428-351/#1901. Worker evidence and END_BLOCKED record are preserved at `coordinator/evidence/handoff-2026-12-02/w626-346-source-transfer-de-mirror.md` and `w626-346-endblocked-record.md`; w626 is released.
 
 Decision: keep PR #1879 open and unaccepted. Clear the released worker owner and set 0428-346 to `wait` with dependency on 0428-351. Once 0428-351 is accepted and the trusted-base declaration is present, the existing dependency will promote 0428-346 back to Ready; rerun the focused package gate against the then-current exact head. Do not edit the shared catalog row from this card.
+
+## Preserved dependency record
+
+Required trusted-base executable declaration for atomic/docker/data-capabilities is blocked by 0428-351/#1901. Resume after 0428-351 is accepted and the declaration is available from the trusted base; then run the focused Go package gate on the exact new PR #1879 head.

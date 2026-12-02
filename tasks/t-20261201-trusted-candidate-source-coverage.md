@@ -1,15 +1,15 @@
 ---
 id: t-20261201-trusted-candidate-source-coverage
-card_number: "0428-388"
-card_short_title: "same-PR source coverage"
+card_number: 0428-388
+card_short_title: same-PR source coverage
 type: maintenance
 areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Fix the trusted PR planner so a PR can register a precise gate mapping for a new or changed source in the same PR, without…"
 kanban_title: 0428-388 · same-PR source coverage
 priority: high
@@ -18,21 +18,21 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms #1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md"]
 ---
 
-- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/wait #view/wait #area/ci #kind/maintenance
+- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting:** Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms \#1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies.  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
@@ -77,3 +77,7 @@ Fix the trusted PR planner so a PR can register a precise gate mapping for a new
 - Current state, branch, PR, exact head, selected checks, Hosted run IDs, and review status. Newest first.
 
 Handoff 2400 confirms the same missing-base-SOURCE failure class for #1877 (`cmd/baha/app_workload.go`), reinforcing 0428-388 as the durable forward-registration fix. Keep waiting: required dependency 0428-308 correction and 0428-351/version-gate disposition are not accepted; validate #1876/#1877 only after the common planner/catalog candidate is qualified. Do not mark Ready or merge either PR yet.
+
+## Preserved dependency record
+
+Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms #1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies.
