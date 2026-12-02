@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w550-0428-392-diag1880
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Establish the current root cause of PR #1880's trusted-plan and selected-check failures, then identify the smallest safe next…"
 kanban_title: "0428-392 · diagnose PR 1880 gate"
 priority: high
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1880"]
 ---
 
-- [ ] t-20261201-pr1880-trusted-plan-diagnosis · CI: diagnose PR 1880 Trusted Plan blocker #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
+- [ ] t-20261201-pr1880-trusted-plan-diagnosis · CI: diagnose PR 1880 Trusted Plan blocker #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w550-0428-392-diag1880 · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1880)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w550-0428-392-diag1880  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
 **Source:** 
@@ -69,3 +70,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating c
 ## Handoff
 
 Current exact head, failing run/job evidence, relation to 0428-388, and one bounded next action. Newest first.
+
+PO zu Flash-Handoff 2428: Read-only-Bericht zeigt fehlende Base-SOURCE-Zeilen auf #1880 und aktuelle Produktänderung im PR. 0428-388 ist der mögliche dauerhafte Same-PR-Pfad; keine PR-Qualifikation oder Mergefreigabe. Bericht unter coordinator/evidence/handoff-2026-12-01/pr1880-trusted-plan-diagnosis.md.
