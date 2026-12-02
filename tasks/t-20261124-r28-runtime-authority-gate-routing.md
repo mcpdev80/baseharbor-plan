@@ -62,7 +62,7 @@ A PR that changes the local-runtime / trusted-authority seam is qualified by at 
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `scripts/pr-gate-plan.py`, its planner tests, and the gate registration data it reads if the route needs it.
+- Owned files or areas for this correction: `scripts/pr-gate-plan.py`, `scripts/test_pr_gate_plan.py` only. Do not edit gate registration data or `.github/**`; report a necessary additional write-set to Luna first.
 - Shared files: `.github/workflows/ci.yml` only if a dispatch wiring change is unavoidable — that file is Owner scope and must be reported as a finding with file:line, not edited by a lane.
 
 ## Handoff
@@ -78,3 +78,7 @@ LobeHub BHR-7 is paused. Existing workspace: /home/marcel/lobehub-work/agents/fl
 2026-12-02 Flash dispatch-Runde 2984: Live-Lane w614-0428-272-272gateplanroute arbeitet bereits am neuen Kandidaten von develop; Write-Set scripts/pr-gate-plan.py plus Planner-Tests. Mission verlangt Abort/STOP bei Konflikt mit offenem #1901; keine parallele Aenderung desselben Planner-Skripts.
 
 2026-12-02 Luna disposition after independent Codex BLOCK at exact head 89917d15aaf881b0225739060258813a0e4fd8f3: w614 is released; return card to planned and resume the same PR #1936 on a fresh isolated worker lane. Fix both review findings only: route authorization.go to Docker and rootless Podman lifecycle gates; add metrics-only negative planner regression. Local LLM worker implements; no Codex implementation session. Preserve no-merge/no-accept until independent review and exact-head Hosted checks pass.
+
+## Independent review handoff — 2026-12-02
+
+Codex returned BLOCK on PR #1936 at `89917d15aaf881b0225739060258813a0e4fd8f3`; no merge occurred. Finding 1: `internal/operatorauth/authorization.go` is absent from `OPERATORAUTH_POLICY_FILES`, so it does not select both `atomic/docker/lifecycle` and `atomic/podman/lifecycle`. Finding 2: add the metrics-only negative case asserting `selected_gates == []`. Existing hosted Run 46864149317 is green but does not close either gap. Correction must stay on PR #1936, use a fresh isolated worker lane and these two exact files, then run Hosted checks on the new exact head to terminal. Independent review and all required gates remain mandatory.
