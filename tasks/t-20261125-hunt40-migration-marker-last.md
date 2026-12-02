@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w622-0428-310-310migrmarker
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -17,23 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
-blocker: ""
+blocker: "Hosted run 46870924425 on exact PR #1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptance or review commissioning until gate failure is resolved by its owner."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425"]
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w622-0428-310-310migrmarker  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
+    **Blocker:** Hosted run 46870924425 on exact PR \#1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptanc…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w622-0428-310-310migrmarker  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
 **Source:** 
@@ -121,3 +123,5 @@ Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned APPROVE for
 ## PO disposition — 2026-12-02
 
 Current GitHub state: PR #1881 OPEN/DIRTY at `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33`. Its diff includes the three scoped orgconfig paths, the shared coverage catalog, and unrelated deletions of both operator API documents. Keep the card planned and unclaimed; the explicit scope above requires restoring those docs. The only current Write-Set conflict is `scripts/pr-gate-coverage.json` with active 0428-306: Flash must check live ownership before dispatch and hold that catalog portion until 306 releases it. This disposition triggers no CI; all required Hosted checks remain mandatory before acceptance.
+
+2026-12-02 PO disposition: w622 released; PR head verified via GitHub. Normal develop merge was pushed; no catalog edits. Candidate-added checks failed and additional required jobs remain pending. Block pending owning CI-gate correction; preserve PR and branch.
