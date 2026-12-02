@@ -7,11 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-<<<<<<< HEAD
-owner: w51357fef (worker session 0428-205)
-=======
 owner: codeman-51357fef
->>>>>>> origin/main
 kanban_status: active
 kanban_lane: active
 kanban_summary: Re-qualify the already-landed v0.4.28 ci-fast-check route on the current BaseHarbor develop head and publish exact-run evidence.…
@@ -33,11 +29,7 @@ codeman_claim: 51357fef-cff4-4abb-859a-32b680615949
 
 - [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
     <!-- generated:card -->
-<<<<<<< HEAD
-    **Owner:** w51357fef (worker session 0428-205) · **Priority:** normal  
-=======
     **Owner:** codeman-51357fef · **Priority:** normal  
->>>>>>> origin/main
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746)  
     <!-- /generated:card -->
@@ -46,11 +38,7 @@ codeman_claim: 51357fef-cff4-4abb-859a-32b680615949
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-<<<<<<< HEAD
-**Owner:** w51357fef (worker session 0428-205)  
-=======
 **Owner:** codeman-51357fef  
->>>>>>> origin/main
 **Priority:** normal  
 **PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
 **Source:** 
@@ -85,7 +73,7 @@ Re-qualify the already-landed v0.4.28 `ci-fast-check` route on the current BaseH
 | --- | --- |
 | Required check | Existing static `ci-fast-check` workflow route |
 | Test identifier | `ci-fast-check` uncatalogued-test regression |
-| Route | Existing `targeted-demo-acceptance` static dispatch to the atomic gate |
+| Route | Existing `pre-release.yml` `workflow_dispatch` static gate route (`only_gates=atomic/static/ci-fast-check`), which dispatches `pre-release-runtime-suite.yml`; the `targeted-demo-acceptance` static route is unavailable on the current heads because its reusable `Atomic Acceptance Gate` workflow has no retrievable runs on either candidate repository |
 
 ## Current handoff — 2026-11-22
 
@@ -113,3 +101,12 @@ Do not dispatch a worker. PR #1746 is closed without merge, and the task's recor
 ## Owner disposition — 2026-12-02
 
 The Owner reactivated this card and re-scoped it to requalify the gate already present on `develop`, superseding the earlier no-dispatch hold. PR #1746 remains closed and must not be reused. The gate's implementation and CI wiring are not to be edited by this follow-up; exact current-head run evidence and all required outcomes remain mandatory.
+
+## Handoff — 2026-12-02 (worker session 51357fef, card 0428-205)
+
+- Evidence file: evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md (repository-relative path).
+- Candidate: BaseHarbor `develop` head `df7b974c0a3c4dc67d7595465f27bc710509acb8`; catalog row, dispatch branch and sole test-selection source verified read-only at that exact SHA.
+- Executed test-identity route: `bash scripts/ci-fast-check.sh` at the candidate head, which ran the uncatalogued-test regression `scripts.test_pre_release_check_plan.ReleaseCheckPlanTests.test_uncatalogued_static_gate_fails_with_id_and_fix` together with the full module suite (exit 0); retained log `/home/marcel/tmp-ops/ci-fast-check-requal-parallel.log`.
+- The card's Test-binding route, `targeted-demo-acceptance` static dispatch, reached the exact head in hosted runs [#46977554024](https://github.com/mcpdev80/baseharbor/actions/runs/46977554024) and [#46978182883](https://github.com/mcpdev80/baseharbor/actions/runs/46978182883), but its `Validate gate resource declaration` step never reaches `Run static gate` on the `workflow_dispatch` path because the dispatcher supplies no `TAG`; the regression therefore executed in the direct gate-script run at the exact head instead (see the evidence file for the step-level record).
+- Hosted `pre-release.yml` `workflow_dispatch` attempts at the exact head completed with the `Static · ci-fast-check` matrix job skipped despite `static_count=1` (runs 46965841644, 46966865553, 46967264434, 46974020997); root-cause analysis and non-warranted-route exclusion are recorded in the evidence file. Per the Owner disposition no product or workflow files were edited and no PR was opened.
+- `python3 scripts/plan.py render` and `python3 scripts/plan.py check` pass on this handoff commit.
