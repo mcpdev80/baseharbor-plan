@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md"]
 ---
 
 - [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -96,3 +96,8 @@ PO-Fortschreibung zu Flash-Handoff 2449: Run 46775721687 scheiterte am Head `bee
 ## Luna disposition — 2026-12-02
 
 PR #1928 is OPEN at exact head `5ee14cf75ff35c97e561109bd0b4da3653d90cbc`. Hosted run `46794483848` and `PR Selected Checks` succeeded on that head, but the run executed only the selected Docker data-capabilities gate; the Podman path was skipped. The PR currently has no submitted reviews, and the previous independent Codex review is BLOCK on an earlier candidate. Keep this task in review and do not accept or merge until a fresh independent review covers the exact head, the documented multi-provider regression is present, and the required rootless-Podman evidence passes. The owned `scripts/pr-gate-coverage.json` reservation remains in place until acceptance; do not release it based on the green aggregate alone.
+
+
+## Luna status update — 2026-12-02, current PR head
+
+GitHub now reports PR #1928 OPEN at head `46545427b309d43851ca09f679516ad281f9e923`. Hosted run `46800480087` is in progress on that exact head; Docker and rootless-Podman selected runtime jobs are both running. Do not accept, release the `scripts/pr-gate-coverage.json` reservation, or dispatch conflicting work until the run reaches a terminal state and its evidence is reviewed. The PR still has no submitted reviews; the previous Codex BLOCK applies only to the earlier head, so a fresh independent review is required after this candidate is fixed.
