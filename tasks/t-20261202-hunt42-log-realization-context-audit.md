@@ -7,9 +7,9 @@ areas: [runtime, telemetry]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w586-0428-411-loki
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether runtimeLokiRealization.Apply's five-second diagnostic call from context.Background() after failure delays…"
 kanban_title: 0428-411 · Log realization context audit
 priority: low
@@ -29,18 +29,17 @@ evidence:
 
 Determine whether `runtimeLokiRealization.Apply`'s five-second diagnostic call from `context.Background()` after failure delays cancellation or obscures the original error, and whether that detached work is necessary.
 
-- [ ] t-20261202-hunt42-log-realization-context-audit · 0428 hunt H-V42: assess Loki realization diagnostic cancellation #task #release/v0-4-28 #status/planned #view/ready #area/runtime #area/telemetry #kind/review
+- [ ] t-20261202-hunt42-log-realization-context-audit · 0428 hunt H-V42: assess Loki realization diagnostic cancellation #task #release/v0-4-28 #status/active #view/active #area/runtime #area/telemetry #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w586-0428-411-loki · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/logs/realization.go#L125-L153), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w586-0428-411-loki  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
