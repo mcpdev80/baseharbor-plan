@@ -19,7 +19,7 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "The release was actually published at tag v0.4.27 on 6c40fab4 (run 43991839986 succeeded); this historical event is not a license to bypass qualification. 0427-191 is accepted, but prerequisite 0427-008 remains unaccepted while 0427-006 and 0427-189 are open; 0427-010 also records a published OCI source-revision label mismatch. Preserve the immutable tag and complete the current reconciliation before accepting this stage."
+wait_reason: The release was actually published at tag v0.4.27 on 6c40fab4 (run 43991839986 succeeded); this historical event is not a license to bypass qualification. Prerequisite 0427-008 remains unaccepted while preparation 0427-006 and verification 0427-010 are open. Verification records a published OCI source-revision label mismatch. Preserve the immutable tag; complete the formal qualification and verification stages before accepting this stage.
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https://github.com/mcpdev80/baseharbor/tree/v0.4.27"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 - [ ] t-20261017-release-0-4-27-publish · v0.4.27 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting:** The release was actually published at tag v0.4.27 on 6c40fab4 (run 43991839986 succeeded); this historical event is not a license to bypass qualification. 0427-191 is accepted, but prerequisite 0427-008 remains unaccepted while 0427-006 an…  
+    **Waiting:** The release was actually published at tag v0.4.27 on 6c40fab4 (run 43991839986 succeeded); this historical event is not a license to bypass qualification. Prerequisite 0427-008 remains unaccepted while preparation 0427-006 and verification…  
     **Needs:** [t-20261017-release-0-4-27-qualify](t-20261017-release-0-4-27-qualify.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/43991839986), [proof 2](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/tree/v0.4.27)  
     <!-- /generated:card -->

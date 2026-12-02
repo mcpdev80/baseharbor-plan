@@ -7,37 +7,42 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: codex-ci-foundation
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
-depends_on: []
+depends_on: [t-20261129-pr-union-gate-execution]
+blocked_by: [t-20261129-pr-union-gate-execution]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910, mcpdev80/baseharbor#1915]
 sources: []
-blocker: ""
+blocker: "Final independent review of merged PR #1894 head 93c7d15625639fbdc7e52d056b4efb4cbad2368c is not recorded; card 0428-356 owns the review."
 wait_reason: ""
+kanban_followup_needed: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/pull/1915", "https://github.com/mcpdev80/baseharbor/actions/runs/46416613010"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** codex-ci-foundation · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
+    **Blocker:** Final independent review of merged PR \#1894 head 93c7d15625639fbdc7e52d056b4efb4cbad2368c is not recorded; card 0428-356 owns the review.  
+    **Needs:** [t-20261129-pr-union-gate-execution](t-20261129-pr-union-gate-execution.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1915), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261129-pr-union-gate-execution](t-20261129-pr-union-gate-execution.md)  
+**Blocker follow-ups:** [t-20261129-pr-union-gate-execution](t-20261129-pr-union-gate-execution.md)  
 **Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md), [t-20261126-hunt46-destroy-data-loss-vocabulary](t-20261126-hunt46-destroy-data-loss-vocabulary.md)  
-**Owner:** codex-ci-foundation  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
 **Source:** 
@@ -171,3 +176,8 @@ The active isolated CI worktree no longer contains the proposed deletion of the 
 2026-11-30 independent local review: candidate `8a89607b590cdc5010af1d96cdb4521631739e86` remains unpublished. The trusted-base planner reports unresolved ownership for `.github/actions/pr-remote-consent-runtime/action.yml`; a correction is in progress. New manifest gates must still execute on the same PR, including bootstrap. No large CI run has been started for this work.
 
 2026-11-30: [BaseHarbor #1915](https://github.com/mcpdev80/baseharbor/pull/1915) merged as `6f1fa7c89cf179aad2a1e6173ee268130669cd34` from exact head `a6a6ef0869699f2c435f9ac365244862c5f7a8d4`. Hosted PR run [46416613010](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010) passed the selected source format, workflow policy, trusted plan, native gate plan, candidate-added checks, focused Python, five CI validation groups, candidate workflow contract, candidate workflow result, and final PR Selected Checks. Independent exact-head review approved the change. Docker/Podman remote-consent runtime jobs were skipped because no product gate declarations selected them; this merge does not qualify real remote consent runtime behavior. Keep this broader card active: its candidate-specific 0428-292 acceptance and related 0428-356 executor integration remain outstanding.
+
+
+## Planning reconciliation — 2026-12-02
+
+All implementation PRs listed by this card are merged. The remaining gap is a review of the final integrated #1894 head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`; the earlier exact-head review is REVISE and GitHub shows no review submission on the merged PR. Card 0428-356 owns the final-head review. This card waits on that genuine acceptance prerequisite; do not reimplement merged work.

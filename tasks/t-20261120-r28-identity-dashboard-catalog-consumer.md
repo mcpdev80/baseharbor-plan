@@ -9,11 +9,12 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
+early: true
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
-depends_on: [t-20261114-r28-perses-datasources, t-20261124-r28-broker-build-identity-commit]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1819", "mcpdev80/baseharbor#1820"]
 sources: []
@@ -21,22 +22,20 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
-codeman_claim: 7ff307e2-1f64-4716-895c-c8ad1ca9ef12
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
+**Depends on:** none  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Owner:** unassigned  
 **Priority:** not set  
@@ -105,8 +104,8 @@ Independent read-only comparison identifies open [#1820](https://github.com/mcpd
 
 ## Queue disposition — 2026-12-02
 
-This Ready entry is stale for worker dispatch. Preserve all existing PRs, branches and evidence; the recorded dependency/overlap hold must resolve before the card returns to Ready. No code or CI action taken.
+The recorded dependency on 0428-271 was a stale ownership assumption: PR #1820 is the content successor for this card, while 0428-271's preserved local candidate has a disjoint source-file set. The previous Codeman claim `7ff307e2-1f64-4716-895c-c8ad1ca9ef12` is released; its preserved worktree is `/home/marcel/dev/baseharbor-ecosystem/workers/worktrees/vn-7ff307e2-1f64-4716-895c-c8ad1ca9ef12` on branch `vn/7ff307e2-1f64-4716-895c-c8ad1ca9ef12`, with handoff retained. This card is Ready to continue the existing #1820 candidate after a normal current-develop merge and exact qualification. Do not edit the owner-authored workflow file or discard the released worktree.
 
 ## Preserved dependency record
 
-PR #1820 is the content successor but is already owned by active card 0428-271; do not dispatch a second lane into its overlapping runtime/Perses files. Reconcile card 0428-271 and exact PR head before resuming this consumer task.
+PR #1820 is the content successor for this card. Its workflow change is owner-authored; the separate local 0428-271 broker candidates touch disjoint product files. Keep those candidate histories separate and do not infer acceptance of either card from the shared PR title.

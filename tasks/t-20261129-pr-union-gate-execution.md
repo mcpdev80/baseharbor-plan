@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; final-head review pending)"
+owner: "Quality (independent review)"
 kanban_status: review
 kanban_lane: review
 kanban_summary: "For the changed files in Draft PR #1894, select only the focused tests and required checks that cover the changed behavior and…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 
 - [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; final-head review pending) · **Priority:** high  
+    **Owner:** Quality (independent review) · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md)  
     <!-- /generated:card -->
@@ -34,7 +34,8 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; final-head review pending)  
+**Required by:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
+**Owner:** Quality (independent review)  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
 **Source:** 
@@ -100,3 +101,8 @@ Zusatzbeleg von Flash: w411s Stand 5f6a47e350 ist kein Vorfahr von #1894 auf d1f
 ## PO disposition — 2026-11-30
 
 Owner integration and exact-head Hosted checks are complete: PR #1894 merged from head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` as `5d7386ffed4531afe264a4195271cd19f9c5cb73`; `PR Selected Checks`, candidate-only checks, focused Python, planner tests, and candidate workflow results were successful on that head. The older written independent review is blocked/request-changes on head `1662f4a3e70d236dba1994f054bae90d2c571844`; I found no inspectable final-head review record, and the live PR API reports no reviews. Do not accept from merge/green CI alone. Await Maintainer disposition after an independent exact-final-candidate review record is available.
+
+
+## Planning reconciliation — 2026-12-02
+
+Review candidate: merged PR #1894 final head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`. Required Hosted checks were successful on that head, but the previous written review requests changes on `1662f4a3e70d236dba1994f054bae90d2c571844`; GitHub review submissions are absent. Next action is an independent review of the final diff and trusted/candidate boundary, with a specific final-head verdict. Do not infer completion from merge or green CI.

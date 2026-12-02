@@ -7,9 +7,9 @@ areas: [test-isolation, lifecycle]
 release: v0.4.27
 version: ""
 parent: ""
-owner: w410-0428-331-envleak
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Every raw os.Setenv call in a test.go file carries a paired restore (t.Setenv, defer os.Setenv, or os.Unsetenv), so no ambient…"
 kanban_title: 0428-331 · Ambient os.Setenv leaks
 priority: normal
@@ -21,25 +21,22 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md"]
+kanban_followup_needed: "Existing test-only candidate is complete at PR #1892 head 3943abdc602279b2dbbd38ae517b0b943ac034e2, but its base 6944e8761af6f07b801f55e39bb9a5409226c10b is behind current develop df7b974c0a3c4dc67d7595465f27bc710509acb8 and Trusted Plan failed for three uncatalogued changed tests: cmd/baha/shared_core_dedup_runtime_test.go, cmd/baha/test_environment_audit_test.go, and internal/telemetry/otlp_test.go. Merge current develop normally, confirm additive trusted coverage for those exact paths, then collect exact-head Trusted Plan, PR Selected Checks, and independent review. No product or catalog edit is authorized by this card."
 ---
 
-- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/review #view/review #area/lifecycle #area/test-isolation #kind/task
+- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/planned #view/ready #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
-    **Owner:** w410-0428-331-envleak · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md)  
     <!-- /generated:card -->
 
-<!-- generated:card -->
-**Owner:** lane-0428-192-hunt-v51-testenv · **Priority:** normal  
-**Source:** [H-V51 akte](../evidence/r28-welle6-2026-11-27/bughunt-hv51-config-env/w196-0428-224-hunt-v51.md)  
-<!-- /generated:card -->
-
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** w410-0428-331-envleak  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
 **Source:** 

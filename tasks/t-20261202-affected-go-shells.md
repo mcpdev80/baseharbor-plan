@@ -15,7 +15,7 @@ kanban_title: 0428-420 · affected Go shell setup
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1890, mcpdev80/baseharbor#1891]
+prs: [mcpdev80/baseharbor#1890, mcpdev80/baseharbor#1891, mcpdev80/baseharbor#1935]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -31,7 +31,7 @@ kanban_followup_needed: "Owner-only change required in .github/workflows/ci.yml:
 - [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+    **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
     <!-- /generated:card -->
 
@@ -41,7 +41,7 @@ kanban_followup_needed: "Owner-only change required in .github/workflows/ci.yml:
 **Depends on:** none  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+**PRs:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -64,7 +64,7 @@ The `PR · Affected Go packages` job provides `zsh` and `fish` before it runs ch
 ## Required checks
 
 - Existing check: `PR · Affected Go packages`, which invokes `scripts/pr-unit-database.sh affected` for changed Go packages.
-- The Owner selects the targeted workflow-change qualification path; no CI is run while this card is blocked.
+- The Owner selects the targeted workflow-change qualification path and exact candidate before any CI run.
 
 ## Dependencies and file ownership
 
@@ -74,9 +74,9 @@ The `PR · Affected Go packages` job provides `zsh` and `fish` before it runs ch
 
 ## Handoff
 
-This card remains blocked for the Owner's `.github/**` change. Flash must not dispatch it; it does not count as an ELIGIBLE reserve.
+This card remains Planned with `kanban_owner_hold: true` for the Owner's `.github/**` change. Flash must not dispatch it; it is not an eligible worker reserve.
 
 
 ## PO-Disposition nach Korrektur des #1935-Joblogs — 2026-12-02
 
-Der konkrete Hosted-Fehler in PR #1935 Run 46850830228 ist `TestEndToEndInstalledZshAndFishWrappers`: `exec: "zsh": executable file not found in $PATH`. Die `engine inventory unavailable`-/`permission denied`-Zeilen sind erwartete fail-closed Negativtests. Das bestätigt denselben Owner-only `.github/workflows/ci.yml`-Scope wie diese Karte und erzeugt keinen unabhängigen zweiten Auftrag. Karte bleibt `blocked`; keine Worker-Änderung, kein CI-Rerun und keine Scope-Erweiterung.
+Der konkrete Hosted-Fehler in PR #1935 Run 46850830228 ist `TestEndToEndInstalledZshAndFishWrappers`: `exec: "zsh": executable file not found in $PATH`. Die `engine inventory unavailable`-/`permission denied`-Zeilen sind erwartete fail-closed Negativtests. Das bestätigt denselben Owner-only `.github/workflows/ci.yml`-Scope wie diese Karte und erzeugt keinen unabhängigen zweiten Auftrag. Karte bleibt Planned mit Owner-Hold; keine Worker-Änderung, kein CI-Rerun und keine Scope-Erweiterung.

@@ -7,13 +7,14 @@ areas: [runtime, lifecycle, cli]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codex-broker-desktop
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+early: true
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
-depends_on: [t-20261124-gate-catalog-baseline-1820]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -24,18 +25,18 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** codex-broker-desktop · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
-**Required by:** [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
-**Owner:** codex-broker-desktop  
+**Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -121,3 +122,8 @@ A separate desktop review of exact local `0bc954ab29ef9a7b8f582d498998eb28e04928
 ## Focused CI selection assessment — 2026-11-30
 
 Read-only analysis of the full `00093abcedbbf7bb5992256bccfe9732d9ecf83f..0bc954ab29ef9a7b8f582d498998eb28e04928eb` diff found that the existing trusted `runtime_specific: true` mapping for `cmd/baha/app_broker_diagnostics_test.go` causes both Docker and Podman native selections; a prior Docker-only observation covered only the follow-up diff and was incomplete. The full PR plan also selects both data-capabilities Runtime gates, each with a 50-minute job limit. They cover broader secrets/lifecycle behavior and do not specifically exercise the new named identity warnings. Existing base mappings cannot be removed by same-PR additive coverage. A focused trusted route for both affected engine contracts is being investigated without modifying w441's isolated #1901 test-fix work; do not trigger broad runs, weaken existing requirements, or treat the candidate as CI-qualified.
+
+
+## Planning reconciliation — 2026-12-02
+
+The previously named desktop owner has no live Codex thread or Codeman claim in the current inventory. The preserved local candidates remain unpushed at `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` and follow-up `0bc954ab29ef9a7b8f582d498998eb28e04928eb`; both worktrees are retained. The candidate is eligible to resume, but its source/base must be reconciled to current develop `df7b974c0a3c4dc67d7595465f27bc710509acb8`, its broad runtime gate selection resolved under trusted policy, and exact-head required checks plus independent review completed before acceptance. PR #1820 is tracked by 0428-181 and has disjoint changed files; it is not a dependency.

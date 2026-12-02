@@ -7,20 +7,20 @@ areas: [ci, coordination]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "worker-0428-216"
-kanban_status: active
-kanban_lane: active
+owner: "Maintainer"
+kanban_status: review
+kanban_lane: review
 kanban_summary: Produce a current read-only evidence inventory of open BaseHarbor PRs associated with v0.4.28 cards so stale base refs and…
 kanban_title: 0428-216 · PR base audit
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor-plan#197, mcpdev80/baseharbor-plan#198]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/197", "https://github.com/mcpdev80/baseharbor-plan/pull/198"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/197", "https://github.com/mcpdev80/baseharbor-plan/pull/198", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-12-02/stale-pr-hop-and-baserefs/round-2.md"]
 kanban_repository: mcpdev80/baseharbor-plan
 kanban_scope: [evidence/r28-welle4-2026-12-02/stale-pr-hop-and-baserefs/round-2.md]
 kanban_acceptance: ["Use the latest fetched origin/develop SHA and enumerate every open, non-draft BaseHarbor PR mapped to a v0.4.28 card. Record PR, card, live owner/session evidence, head SHA, base ref, ancestry against the recorded develop SHA, declared stack relationship, and disposition.", Use read-only GitHub queries and git merge-base --is-ancestor; include the exact commands and current-head evidence in the report., "Identify stale or non-descendant candidates and explain whether each is active, Owner-held, correctly stacked, or otherwise not actionable. Do not edit PR metadata or branches.", Publish the evidence file on Plan main after python3 scripts/plan.py render and python3 scripts/plan.py check pass. No product CI is required because the task is read-only planning evidence.]
@@ -28,19 +28,20 @@ active_pr: ""
 head_sha: ""
 ---
 
-- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/active #view/active #area/ci #area/coordination #kind/task
+- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/review #view/review #area/ci #area/coordination #kind/task
     <!-- generated:card -->
-    **Owner:** worker-0428-216 · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
+    **Owner:** Maintainer · **Priority:** normal  
+    **PR:** [baseharbor-plan#197](https://github.com/mcpdev80/baseharbor-plan/pull/197), [baseharbor-plan#198](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-12-02/stale-pr-hop-and-baserefs/round-2.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** worker-0428-216  
+**Owner:** Maintainer  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor-plan#197](https://github.com/mcpdev80/baseharbor-plan/pull/197), [baseharbor-plan#198](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -108,3 +109,8 @@ Prior wait reason retained verbatim: `w390 END_DONE: corrected census is 17 open
 ## Owner disposition — 2026-12-02
 
 The Owner reactivated this card for the read-only census above. This supersedes the older force-push and PR-base-edit permissions and the 2026-12-02 no-dispatch note. No PR or branch mutation is authorized by this card; any later action requires a separately scoped task.
+
+
+## Planning reconciliation — 2026-12-02
+
+The completed 30-PR census is published and ready for independent review. The card is in Review pending Maintainer acceptance of the evidence. The Owner's current disposition supersedes older force-push and PR-base-edit permissions; no branch or PR mutation is authorized.
