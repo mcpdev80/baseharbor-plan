@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 10 |
-| review | 30 |
+| review | 29 |
 | wait | 15 |
 | blocked | 16 |
 | ready | 34 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
-| closed | 510 |
+| closed | 511 |
 
 ## Active
 
@@ -68,7 +68,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-pr1922-develop-requalification](../tasks/t-20261201-pr1922-develop-requalification.md) | CI: requalify PR 1922 after develop sync | review | high | Luna (PO disposition) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-pr1926-catalog-coordination-audit](../tasks/t-20261201-pr1926-catalog-coordination-audit.md) | CI: audit PR 1926 catalog ownership | review | high | Luna (PO review) | — | [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
 | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | review | high | Luna (PO review) | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
-| [t-20261202-pr1908-pinned-archive-surface-diagnosis](../tasks/t-20261202-pr1908-pinned-archive-surface-diagnosis.md) | CI: classify PR 1908 pinned archive gate surfaces | review | high | Luna (PO review) | — | [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908) |
 
 ## Waiting for resources
 
@@ -154,7 +153,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 124 open, 277 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 123 open, 278 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: Luna (PO review)
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Determine which existing trusted gate surfaces accurately cover the runtime impact of internal/development/pinnedgitarchive.go…
 kanban_title: 0428-394 · classify archive gate surfaces
 priority: high
@@ -19,11 +19,11 @@ prs: [mcpdev80/baseharbor#1908]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1908", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1908-trusted-plan-diagnosis.md"]
 ---
 
-- [ ] t-20261202-pr1908-pinned-archive-surface-diagnosis · CI: classify PR 1908 pinned archive gate surfaces #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
+- [x] t-20261202-pr1908-pinned-archive-surface-diagnosis · CI: classify PR 1908 pinned archive gate surfaces #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1908", "https://github.c
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO review)  
@@ -70,3 +70,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating p
 - Shared files: none; do not edit `scripts/pr-gate-coverage.json`.
 
 PO zu Flash-Handoff 2428: Read-only-Bericht geprüft; beide geänderten Guards sind other-Prerequisite-Surfaces, passende bestehende Gate-ID bleibt UNKNOWN. Keine Katalogänderung freigegeben; Diagnose liegt zur PO-Abnahme vor.
+
+Abgeschlossen ist ausschließlich die Read-only-Diagnose 0428-394. PR #1908 bleibt offen und nicht qualifiziert.
