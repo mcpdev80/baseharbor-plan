@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w563-0428-316-dockerfundb
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service .env files or passed…
 kanban_title: 0428-316 · hunt43-env-leak-disk
 priority: ""
@@ -23,17 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w563-0428-316-dockerfundb  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w563-0428-316-dockerfundb  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 
@@ -53,13 +54,17 @@ FUND-C (LOW, `BASEHARBOR_RUNTIME_IMAGE` YAML injection) is not tracked by this c
 
 - In scope:
   - Podman Quadlet: bound values collected from `os.Environ()` and substituted by `quadletComposeEnvironment` / `expandQuadletComposeString` before `quadletRenderServiceEnvironment` writes service `.env` files.
-  - Docker Compose: bound the ambient environment assembled by `mergeProcessEnvironment`, `commandEnvironment` and `runtimeCommandEnv` in `internal/runtime/compose_files.go`, `internal/runtime/docker_engine.go` and `internal/runtime/command_env.go`; add focused coverage in `internal/runtime/compose_files_test.go` and `internal/runtime/command_env_test.go`.
+  - Docker Compose: bound the ambient environment assembled by `mergeProcessEnvironment`, `commandEnvironment` and `runtimeCommandEnv` in `internal/runtime/compose_files.go`, `internal/runtime/docker_engine.go` and `internal/runtime/command_env.go`; add focused coverage in `internal/runtime/compose_files_test.go` and `internal/runtime/command_env_test.go`, `internal/runtime/docker_engine_test.go` (PO-Nachtrag: exakt die betroffene Test-Fixture).
   - Define and document the explicitly supported environment inputs for both paths; preserve those values and project-level configuration that is intentionally supported.
   - Prevent arbitrary ambient secrets and unrelated inherited values from reaching generated service files or the Compose child/container environment.
 - Out of scope:
   - `BASEHARBOR_RUNTIME_IMAGE` YAML-input validation (FUND-C; no tracking disposition).
   - Product consent, authentication or authorization behavior.
   - An unrelated environment-variable registry or broad configuration redesign.
+
+## PO-Nachtrag — 2026-12-02
+
+Die Nacharbeit umfasst zusätzlich ausschließlich `internal/runtime/docker_engine_test.go`: `TestBoundDockerAllCommandPathsIgnoreChangedAmbientContext` bezieht `CALL_LOG` aus der ambient environment und scheitert unter der korrekten gefilterten Child-Umgebung. Fixture so anpassen, dass der Logpfad explizit in das Mock-Skript gelangt; keine Produktsemantik ändern. Die bisherige lokale Testausführung von w563 war entgegen Hosted-only-Regel und ist keine Evidence. PR #1883 bleibt offen und unqualifiziert; vorhandene Podman-/Docker-Beiträge und der w563-Worktree bleiben erhalten.
 
 ## Acceptance
 
@@ -88,7 +93,7 @@ FUND-C (LOW, `BASEHARBOR_RUNTIME_IMAGE` YAML injection) is not tracked by this c
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `internal/runtime/compose_files.go`, `internal/runtime/compose_files_test.go`, `internal/runtime/docker_engine.go`, `internal/runtime/command_env.go`, `internal/runtime/command_env_test.go`.
+- Owned files or areas: `internal/runtime/compose_files.go`, `internal/runtime/compose_files_test.go`, `internal/runtime/docker_engine.go`, `internal/runtime/command_env.go`, `internal/runtime/command_env_test.go`, `internal/runtime/docker_engine_test.go` (PO-Nachtrag: exakt die betroffene Test-Fixture).
 - Do not rewrite the completed Podman FUND-A files in `internal/providers/runtime/podman/`; preserve that contribution in the same PR.
 - Shared files: `scripts/pr-gate-coverage.json` is reserved by active 0428-293; do not edit it until w545's handoff. After that handoff, check whether these paths need source rows and coordinate the exact additive rows on PR #1883. No `.github/**` changes unless an existing task explicitly owns the exact trigger path.
 
