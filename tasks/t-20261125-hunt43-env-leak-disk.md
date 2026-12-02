@@ -54,7 +54,7 @@ FUND-C (LOW, `BASEHARBOR_RUNTIME_IMAGE` YAML injection) is not tracked by this c
 
 - In scope:
   - Podman Quadlet: bound values collected from `os.Environ()` and substituted by `quadletComposeEnvironment` / `expandQuadletComposeString` before `quadletRenderServiceEnvironment` writes service `.env` files.
-  - Docker Compose: bound the ambient environment assembled by `mergeProcessEnvironment`, `commandEnvironment` and `runtimeCommandEnv` before invoking the Compose subprocess.
+  - Docker Compose: bound the ambient environment assembled by `mergeProcessEnvironment`, `commandEnvironment` and `runtimeCommandEnv` in `internal/runtime/compose_files.go`, `internal/runtime/docker_engine.go` and `internal/runtime/command_env.go`; add focused coverage in `internal/runtime/compose_files_test.go` and `internal/runtime/command_env_test.go`.
   - Define and document the explicitly supported environment inputs for both paths; preserve those values and project-level configuration that is intentionally supported.
   - Prevent arbitrary ambient secrets and unrelated inherited values from reaching generated service files or the Compose child/container environment.
 - Out of scope:
@@ -89,13 +89,7 @@ FUND-C (LOW, `BASEHARBOR_RUNTIME_IMAGE` YAML injection) is not tracked by this c
 
 ## Dependencies and file ownership
 
-- Owned files or areas for the remaining Docker FUND-B slice:
-  - `internal/runtime/compose_files.go`
-  - `internal/runtime/compose_files_test.go`
-  - `internal/runtime/docker_engine.go`
-  - `internal/runtime/command_env.go`
-  - `internal/runtime/command_env_test.go`
-  - `scripts/pr-gate-coverage.json` only if the existing coverage check proves a new source row is required.
+- Owned files or areas: `internal/runtime/compose_files.go`, `internal/runtime/compose_files_test.go`, `internal/runtime/docker_engine.go`, `internal/runtime/command_env.go`, `internal/runtime/command_env_test.go`, `scripts/pr-gate-coverage.json`.
 - Do not rewrite the completed Podman FUND-A files in `internal/providers/runtime/podman/`; preserve that contribution in the same PR.
 - Shared files: `scripts/pr-gate-coverage.json` must be coordinated with any active catalog writer before editing; no `.github/**` changes unless an existing task explicitly owns the exact trigger path.
 
