@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Owner (workflow scope; no worker dispatch)"
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Register scripts/ci-fast-check.sh as a real v0.4.28 Pre-Release static gate, with the full catalog/dispatcher wiring and…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "h
 
 - [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** Owner (workflow scope; no worker dispatch) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746)  
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "h
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Owner (workflow scope; no worker dispatch)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
 **Source:** 
@@ -85,3 +85,6 @@ cli-3-failure 45027607903 = workflow-ref-Fehler (main statt kandidat), nicht #17
 ## PO-Disposition — 2026-11-30
 
 Do not dispatch a worker. PR #1746 is closed without merge, and the task's recorded full Pre-Release run failed. The remaining .github/workflows/pre-release* scope is Owner-controlled; keep this card waiting for an Owner-designated continuation and current candidate. This is not a reason to bypass release or CI gates.
+
+
+2026-12-02 Live-Abgleich: #1746 CLOSED, #1761/#1771/#1774 MERGED. Der Task-Handoff verlangt eine Owner-designierte Fortsetzung für den verbleibenden .github Pre-Release-Umfang; bis zu einem aktuellen Owner-Kandidaten bleibt die Karte wait.

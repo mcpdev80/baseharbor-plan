@@ -7,7 +7,7 @@ areas: [ci, coordination]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Coordinator (Codeman)"
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Every open PR that belongs to a Codeman card is either a descendant of current develop, or carries the base ref its card…"
@@ -25,7 +25,7 @@ evidence: ['https://github.com/mcpdev80/baseharbor-plan/pull/197', 'https://gith
 
 - [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 hop the stale PRs of our cards and fix their base refs #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/coordination #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (Codeman) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ['https://github.com/mcpdev80/baseharbor-plan/pull/197', 'https://gith
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Coordinator (Codeman)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -97,3 +97,6 @@ COMMISSIONED from hunt H-V25: metadata + hop sweep over our own PRs, hard-bounde
 ## Status reconciliation history (2026-11-27)
 
 Prior wait reason retained verbatim: `w390 END_DONE: corrected census is 17 open PRs; 11 are not descendants of develop (9 BaseHarbor, 2 Demo), all merge-clean. #1819 is superseded by #1820; #1650 remains owner-held. Required hop actions are outstanding and the hop-plan evidence is not yet published/reviewed under the Plan write-freeze. Coordinator must sequence the authorized hops.`
+
+
+2026-12-02 Disposition: Kein Worker-Dispatch, bis der Multi-PR-Auftrag auf normale forward-only Develop-Merges und konkrete PR-Scopes begrenzt ist; der dokumentierte Force-Push-Pfad widerspricht der geltenden Coordinator-Regel.
