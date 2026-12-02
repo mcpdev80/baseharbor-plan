@@ -1,0 +1,19 @@
+updated releases/v0.4.28.md
+updated roadmap/cards.md
+updated views/overview.md
+updated views/kanban-dashboard.md
+updated views/ready.md
+updated views/releases/v0.4.28.md
+warning: tasks/t-20261018-r27-access-proof.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261018-r27-node-service.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261018-r27-node-streams.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261018-r27-node-trust.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261018-r27-promote.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261018-r27-remote-rollout.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261104-r27-vm-smoke-docker-podman.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261105-r27-test-wire-helper.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261109-r27-ci-go-shard-reuse.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates']
+warning: tasks/t-20261109-r27-local-delta-delivery.md: accepted although dependencies are not accepted: ['t-20261017-release-0-4-28-updates', 't-20261109-r27-target-policy-presets']
+warning: tasks/t-20261116-r28-bug-apply-consent-ux.md: active although dependencies are not accepted: ['t-20261130-0428-292-podman-consent-readiness']
+warning: tasks/t-20261124-r28-broker-build-identity-commit.md: active although dependencies are not accepted: ['t-20261124-gate-catalog-baseline-1820']
+833 tasks, 7 epics, 13 releases, 25 decisions; 0 errors, 12 warnings
