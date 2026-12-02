@@ -1207,7 +1207,7 @@ def render(vault):
             head = head.replace("\n---\n", "\nkanban_title: " + dump_value(card_display_title(t)) + "\n---\n", 1)
         if "kanban_status" in t["meta"]:
             head = re.sub(r"(?m)^kanban_status:.*$", "kanban_status: " + t["status"], head, count=1)
-        if t["status"] == "wait" and re.search(r"(?m)^owner:.*$", head):
+        if "owner" in t["meta"] and not as_str(t["meta"].get("owner")) and re.search(r"(?m)^owner:.*$", head):
             head = re.sub(r"(?m)^owner:.*$", 'owner: ""', head, count=1)
         if "wait_reason" in t["meta"]:
             head = re.sub(r"(?m)^wait_reason:.*$", "wait_reason: " + dump_value(t["wait_reason"]), head, count=1)
