@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w632-0428-421-421diag
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine why PR #1868 still fails PR · Candidate-added checks after the trusted-base candidate dispatcher correction in PR…"
 kanban_title: 0428-421 · 1868 gate fix diagnosis
 priority: high
@@ -27,19 +27,18 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/pull/1924
 ---
 
-- [ ] t-20261202-pr1868-postfix-gate-declaration · Diagnose PR #1868's post-fix candidate-gate declaration failure #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261202-pr1868-postfix-gate-declaration · Diagnose PR #1868's post-fix candidate-gate declaration failure #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w632-0428-421-421diag · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1868), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46832014022), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1924)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
-**Owner:** unassigned  
+**Owner:** w632-0428-421-421diag  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
 **Source:** 
