@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex planning (owner-authorized 2026-12-02)
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Register scripts/ci-fast-check.sh as a real v0.4.28 Pre-Release static gate, with the full catalog/dispatcher wiring and…"
 kanban_title: "0428-205 · Gate catalog: ci-fast-check"
 priority: normal
@@ -21,20 +21,23 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "https://github.com/mcpdev80/baseharbor/actions/runs/44944570763", "https://github.com/mcpdev80/baseharbor/pull/1746"]
+kanban_scope: [.github/workflows/pre-release-runtime-suite.yml, .github/workflows/pre-release.yml]
+kanban_acceptance: ["Use a new PR against current develop; PR #1746 is closed and is historical evidence only. Inspect current develop before editing and keep the task to the remaining ci-fast-check release-gate contract.", Keep the catalog and dispatch route in .github/workflows/pre-release-runtime-suite.yml. Use scripts/ci-fast-check.sh as the sole test-selection source; do not create a second test list., Limit .github/workflows/pre-release.yml changes to the one authorized zsh install step for the existing cli-3 source test. Do not add fish and do not modify .github/workflows/ci.yml., "Prove the ci-fast-check gate passes and the uncatalogued-test regression fails with the missing catalog ID and corrective action. Record the exact test, gate, trigger, and result.", Run PR Selected Checks and the required Release Suite jobs on the same exact PR head. Every required result must be green and non-skipped; red or missing checks block handoff. Do not merge or accept the PR.]
 ---
 
-- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
+- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex planning (owner-authorized 2026-12-02) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex planning (owner-authorized 2026-12-02)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
 **Source:** 
@@ -87,3 +90,7 @@ Do not dispatch a worker. PR #1746 is closed without merge, and the task's recor
 
 
 2026-12-02 Live-Abgleich: #1746 CLOSED, #1761/#1771/#1774 MERGED. Der Task-Handoff verlangt eine Owner-designierte Fortsetzung für den verbleibenden .github Pre-Release-Umfang; bis zu einem aktuellen Owner-Kandidaten bleibt die Karte wait.
+
+## Owner disposition — 2026-12-02
+
+The Owner designates a fresh continuation for the remaining ci-fast-check release-gate proof, superseding the 2026-11-30 no-dispatch disposition. PR #1746 remains closed and must not be reused. This direction does not waive PR Selected Checks, exact-head CI, or the task's narrow workflow boundary.
