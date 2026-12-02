@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w631-0428-360-360impl
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
@@ -21,21 +21,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46904885203", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w631-0428-360-360impl · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46904885203), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w631-0428-360-360impl  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -50,7 +51,7 @@ The focused rootless Podman remote-consent test reaches application readiness an
 - Overall implementation goal: correct only the evidenced remote Apply/Readiness cause and its focused Podman regression on existing PR #1918.
 - Current phase write scope: `cmd/baha/app_remote_candidate_consent_linux_test.go` only; `cmd/baha/app_remote_lifecycle.go` is reserved for a later Luna scope decision after the new hosted evidence.
 - The PO expands this same-PR slice from test-only to the implicated production lifecycle path plus its test. Preserve exact candidate consent, digest binding, refusal/no-mutation, and bounded test-owned cleanup. `services=[]` is a symptom; do not treat it as the root cause without evidence.
-- Current Phase 3 (authorized): change only `cmd/baha/app_remote_candidate_consent_linux_test.go` to capture bounded, nonce-scoped Podman evidence for the exact generated unit(s) at readiness timeout, before cleanup: unit state/journal history plus `podman ps -a` history for the test project. Derive exact unit identifiers from the test-owned nonce/project; diagnostic commands are read-only, bounded, and must not mask the original failure or emit secrets.
+- Current correction round (authorized by PO 2026-12-02): change only `cmd/baha/app_remote_candidate_consent_linux_test.go` to attribute test-created units narrowly. Exclude host-owned Podman units such as `podman-user-wait-network-online.service`; use the test Quadlet directory/FragmentPath, DropInPaths, or this-run nonce/project identity. Keep cleanup bounded to resources created by this test. Exact-head run 46904885203 confirmed this host unit appears during the run but is not a test-created `bh-unit`.
 - Do not change `cmd/baha/app_remote_lifecycle.go`, connector/runtime/targetsession code, `scripts/**`, `.github/**`, runner/global state, or consent semantics in this phase. If the evidence identifies a production defect, return the exact logs and proposed minimal file scope to Luna before touching another path.
 - The Owner transferred this disjoint Podman test work from the Codex Desktop session to Codeman (Flash Handoff 996). PR #1884 is open, but its current remote file list does not include this test file. While this card is claimed, this file is an exclusive write-set; coordinate any later ownership transfer through Luna.
 - Out of scope: other production files, all files shared with PR #1884, `scripts/**`, `.github/**`, runner/global runtime state, other tests, consent/auth behavior changes, and new runtime gates.
@@ -77,7 +78,11 @@ The focused rootless Podman remote-consent test reaches application readiness an
 
 ## Parallel approval — 2026-12-02
 
-`parallel_with_cards: [0428-292]` is an explicit PO exception for the shared PR #1918. The split is disjoint: 0428-360 exclusively owns `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go`; the active 0428-292 owner must not edit either path and continues only on the remaining parent-owned paths. Serialize pushes and qualify the common final head before either card is accepted. The parent owner and claim remain unchanged.
+`parallel_with_cards: [0428-292]` is an explicit PO exception for the shared PR #1918. For this correction round, 0428-360 owns only `cmd/baha/app_remote_candidate_consent_linux_test.go`; 0428-292 must not edit that path and continues only on its other owned paths. Serialize pushes and qualify the common final head before either card is accepted. The parent owner and claim remain unchanged.
+
+## PO disposition — latest exact-head result — 2026-12-02
+
+Run 46904885203 at `27318f37dd5bc3365f77f9907e719146868bd34c` completed FAILURE: `candidate_remote_consent_podman` reports the host-owned `podman-user-wait-network-online.service` as an unexpected test unit. This names an in-scope test attribution defect; continue on the existing PR and the single test-file write set. The former w631 claim ended blocked and is cleared. No acceptance or merge; serialize any push with the parent card and qualify the common exact head under the existing gates.
 
 ## Dependencies and file ownership
 
