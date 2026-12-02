@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w562-0428-293-destroy1928
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w562-0428-293-destroy1928 · **Priority:** normal  
+    **Owner:** Luna (PO review) · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w562-0428-293-destroy1928  
+**Owner:** Luna (PO review)  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -91,3 +91,8 @@ Korrekturrunde am selben PR #1928: `cmd/baha/runtime_destroy_report.go` muss die
 PO-Fortschreibung zu Flash-Handoff 2449: Run 46775721687 scheiterte am Head `bee282683da` bei Source format, Candidate-added checks und PR Selected Checks. Die erste Arbeitssequenz prüft den exakten Job-Output und meldet jede konkrete Formatdatei; danach wird auf dem unveränderten Ausgangs-Head zunächst die verpflichtende Mehrfach-Provider-Regression hosted als rot nachgewiesen. Implementierung bleibt auf die Ursache aus Review sowie die fehlende/fehlerhafte Auswahl der betroffenen Regression und erforderlichen Runtime-Gates begrenzt. Bestehende Tests/Zeilen bleiben erhalten. PR #1928 allein; keine neue Gate-/Workflow-Definition, keine Consent/Auth-Änderung. Hosted Baseline- und finale Runs werden nach exaktem SHA und tatsächlicher Gate-Auswahl dokumentiert; rote, übersprungene oder unsichere Pflichtchecks blockieren Acceptance.
 
 - Owned files or areas: `cmd/baha/runtime_destroy_report.go`, `cmd/baha/app_destroy_provider_diagnostics_0428_293_test.go`, `scripts/pr-gate-coverage.json`
+
+
+## Luna disposition — 2026-12-02
+
+PR #1928 is OPEN at exact head `5ee14cf75ff35c97e561109bd0b4da3653d90cbc`. Hosted run `46794483848` and `PR Selected Checks` succeeded on that head, but the run executed only the selected Docker data-capabilities gate; the Podman path was skipped. The PR currently has no submitted reviews, and the previous independent Codex review is BLOCK on an earlier candidate. Keep this task in review and do not accept or merge until a fresh independent review covers the exact head, the documented multi-provider regression is present, and the required rootless-Podman evidence passes. The owned `scripts/pr-gate-coverage.json` reservation remains in place until acceptance; do not release it based on the green aggregate alone.
