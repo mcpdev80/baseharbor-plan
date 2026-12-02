@@ -153,3 +153,9 @@ Test-only Nacharbeit bleibt in `cmd/baha/app_remote_candidate_consent_linux_test
 ## PO-Klarstellung nach 3305 — Terminalmatrix 46899020963
 
 Flash bestätigt die vollständige Matrix am exakten Head `77095487e6b173c776e2f77a3747a553bd16da4b`: `PR · Trusted Plan` und Docker SUCCESS; `PR · Candidate-added checks`, `PR Selected Checks`, `PR · Validation · pr-planner-tests` sowie Podman FAILURE. Der Podman-Job meldet einen neu aufgetauchten `bh-unit-<hash>.service` ohne Nonce in Unitname/ExecStart, zugleich aber den exakten Nonce-Drop-in-Pfad. Worker soll diesen Befund über `FragmentPath`/`DropInPaths` korrelieren; bis zur eindeutigen Zuordnung bleibt er ambiguous, nicht als fremd oder alt etikettieren und nicht entfernen. Kein Accept und keine breite Matrix.
+
+## PO-Entscheidung nach 3321 — Unit-Zuordnung bleibt unbewiesen
+
+Run `46902167319` am exakten PR #1918 Head `7e6060ec2cb745f376c15371c1a5755ea1c480b4` ist terminal FAILURE. Trusted Plan, Candidate-added checks und Docker Candidate SUCCESS; Podman Job `143535523777` FAILURE mit der jetzt expliziten Ambiguity: die `bh-unit-<hash>.service` lässt sich weder per FragmentPath noch DropInPaths dem Nonce-Drop-in dieses Laufs zuordnen. `PR · Validation · pr-planner-tests` Job `143534618269` und `PR Selected Checks` Job `143539577584` sind ebenfalls FAILURE; zusätzlich schlagen drei ausgewählte Docker Runtime Jobs fehl. Kein Accept und kein dritter Push.
+
+Die freigegebene Testdatei hat die fehlende Zuordnung nun konkret belegt, kann sie im aktuellen Scope aber nicht herstellen. Nach w631s Abschluss bleibt 0428-360 offen/blockiert auf einen separaten Read-only-Check im gepinnten `baseharbor-node-connector`-Unit-Generator: festzustellen, welches minimale, nonce-sichere Signal eine opaque Unit exakt mit der Test-Invocation verbindet und ob dafür ein eigener Connector-Scope nötig ist. Keine Connector-/Produktänderung, CI oder neuer Push, bevor diese Evidence vorliegt und Luna neu dispositioniert.
