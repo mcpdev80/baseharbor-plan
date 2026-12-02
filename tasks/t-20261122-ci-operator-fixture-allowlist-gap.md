@@ -7,9 +7,9 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "Owner (workflow scope)"
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
 kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
@@ -17,25 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor-demo]
 prs: [mcpdev80/baseharbor-demo#186]
 sources: []
-blocker: ""
+blocker: "Required exact-head Hosted Config Matrix check has not run on open PR #186; trigger/path selection remains unresolved in Owner-owned `.github/workflows/pr-config-matrix.yml`."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** Owner (workflow scope) · **Priority:** high  
     **PR:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** Required exact-head Hosted Config Matrix check has not run on open PR \#186; trigger/path selection remains unresolved in Owner-owned \`.github/workflows/pr-config-matrix.yml\`.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** Owner (workflow scope)  
 **Priority:** high  
 **PRs:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
 **Source:** 
@@ -161,3 +161,8 @@ Keep this task in `wait`. Live PR #186 is OPEN at `6d0826b15239b9c8b961e244757a6
 
 
 2026-12-02 PO-Hold: Owner-Nachfolger PR #186 bleibt offen ohne Checks; die Queue stuft den verpflichtenden Config-Matrix-Lauf als groß ein. Keine Dispatch-Freigabe in dieser Runde.
+
+
+## PO correction — V2 3252 (2026-12-02)
+
+The older Aufbereitung note referring to a `kein Voll-CI` constraint is superseded: the Owner revoked the cost stop. This card is blocked because no qualifying exact-head Hosted Config Matrix result exists and workflow trigger/path ownership is reserved to the Owner, not because of CI cost. Resume after the Owner resolves the trigger/path and PR #186 receives the required check. No bypass or workflow edit from this card.
