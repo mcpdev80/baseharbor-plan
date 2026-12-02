@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w396-0428-306-goldenhelp
+owner: 
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service .env files or passed…
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w396-0428-306-goldenhelp  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w396-0428-306-goldenhelp  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 
@@ -112,3 +112,5 @@ Historical evidence [Plan PR #272](https://github.com/mcpdev80/baseharbor-plan/p
 The substantive Podman FUND-A and Docker FUND-B goal, scope and acceptance were restored from Plan #135 without altering this card’s current owner, wait state or later handoffs. The original investigation from Plan #134 is preserved at [w331 historical evidence](../evidence/2026-11-27/w331-0428-316-hunt43envleak/hunt43-env-leak-disk.md). FUND-C is not included absent a demonstrated untrusted source or privilege boundary. Product PR #1883 currently addresses the Podman path and is not accepted; Docker FUND-B remains separately required.
 
 Plan PRs [#135](https://github.com/mcpdev80/baseharbor-plan/pull/135) and [#134](https://github.com/mcpdev80/baseharbor-plan/pull/134) were closed after their substantive two-runtime acceptance and original investigation were preserved on main. Their original heads and branches remain available. These historical Plan closures do not accept #1883 or the outstanding Docker work.
+
+PO zu Handoff 2436: w557-Bericht bestätigt, dass PR #1883 nur Podman-FUND-A enthält; Docker-FUND-B und dessen eigene Regression fehlen weiter. Claim w396 ist historisch und freigegeben. Folgearbeit bleibt in PR #1883 und umfasst nur Docker-Umgebungspfad (mergeProcessEnvironment, commandEnvironment, runtimeCommandEnv), fokussierte Docker-Tests und erforderliche CI-Abdeckung; Podman-Fix nicht duplizieren. #1884-Gate wird separat verfolgt; kein Produkt-Accept bis beide Runtimepfade und Hosted-Nachweise erfüllt sind.
