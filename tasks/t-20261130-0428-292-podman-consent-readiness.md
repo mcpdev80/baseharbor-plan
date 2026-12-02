@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w1796223620714-0428-360-autofill
-kanban_status: active
-kanban_lane: active
+owner: Luna (Maintainer disposition)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
@@ -18,24 +18,25 @@ parallel_with_cards: [0428-292]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1918]
 sources: []
-blocker: ""
+blocker: "Run 46912053011 on exact head d771b51674c43f65373d4797fcce350b9d4e4443 is terminal FAILURE; readiness cause remains unproven and quadlet residue remains. Owner halt b722b26 prohibits further PR pushes/reruns. Worker lane released; next trigger: new PO disposition from existing source evidence or an explicit superseding Owner instruction."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46904885203", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46904885203", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46912053011"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w1796223620714-0428-360-autofill · **Priority:** critical  
+    **Owner:** Luna (Maintainer disposition) · **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46904885203), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
+    **Blocker:** Run 46912053011 on exact head d771b51674c43f65373d4797fcce350b9d4e4443 is terminal FAILURE; readiness cause remains unproven and quadlet residue remains. Owner halt b722b26 prohibits further PR pushes/reruns. Worker lane released; next tri…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46904885203), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46912053011)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w1796223620714-0428-360-autofill  
+**Owner:** Luna (Maintainer disposition)  
 **Priority:** critical  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -173,3 +174,8 @@ Remote PR #1918 steht auf `27318f37dd5bc3365f77f9907e719146868bd34c`; dessen Com
 Der exakte Head `d771b51674c43f65373d4797fcce350b9d4e4443` beseitigt den zuvor falsch zugeordneten host-eigenen Podman-Dienst. Run 46912053011 belegt weiterhin den Readiness-Timeout und einen verbliebenen Quadlet-Eintrag, trennt aber nicht die Ursache (Aktivierung/Request oder Produkt-Beobachtungspfad). Das ist keine ausreichende Evidenz für eine Produktionsänderung.
 
 Die spätere Scope-Disposition nach 0428-419 und die konkrete Testdiagnose-Disposition nach Evidence 3284 haben Vorrang vor der früheren „Scope-Erweiterung und Split“-Notiz: In dieser Phase ist ausschließlich `cmd/baha/app_remote_candidate_consent_linux_test.go` freigegeben. Der frühere Halt `b722b26b` gegen weitere Pushes bleibt verbindlich; Run 46912053011 wird nicht rückwirkend zurückgerollt, autorisiert aber keine weitere PR-Änderung oder CI. `cmd/baha/app_remote_lifecycle.go` bleibt gesperrt, bis eine getrennte, bereits vorhandene Read-only-Evidence die Produktionsursache belegt und Luna den Scope erneut entscheidet. Falls diese Evidence nicht vorliegt, bleibt die Karte blockiert und meldet die konkreten Datenlücken. Kein Merge oder Task-Acceptance; PR #1918 behält seine bestehenden Gates.
+
+
+## PO-Status nach END_BLOCKED — 2026-12-02
+
+Automation meldet Lane `w1796223620714-0428-360-autofill` freigegeben und blockiert übergeben. Der exakte Run 46912053011 auf `d771b51674c43f65373d4797fcce350b9d4e4443` ist terminal FAILURE; die Ursache ist damit weiterhin nicht isoliert. Karte auf `blocked` gesetzt und den Worker-Owner entfernt. Der Owner-Halt `b722b26b` gegen weitere #1918-Pushes/Reruns bleibt verbindlich. PR, Branch und Worktree bleiben erhalten; kein Accept/Merge.
