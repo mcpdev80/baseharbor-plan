@@ -10,7 +10,7 @@ parent: ""
 owner: w193-0428-224-hunt-v47-intake
 kanban_status: planned
 kanban_lane: planned
-kanban_summary: "Version-gate diagnostics can name the release that wrote the state, and self-update candidate verification reads a machine…"
+kanban_summary: Version-gate diagnostics can name the release that wrote the state. Candidate-version verification is tracked independently in…
 kanban_title: 0428-347 · stamp writer release in state
 priority: low
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
@@ -24,7 +24,7 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go
 ---
 
-- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: state files carry no writer-release stamp and self-update verification binds the human `baha version` format #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** w193-0428-224-hunt-v47-intake · **Priority:** low  
     **Waiting for prerequisites**  
@@ -44,22 +44,21 @@ evidence:
 
 ## Summary
 
-Version-gate diagnostics can name the release that wrote the state, and self-update candidate verification reads a machine contract instead of human text.
+Version-gate diagnostics can name the release that wrote the state. Candidate-version verification is tracked independently in 0428-418.
 
 ## Scope
 
 - In scope:
   - A `written_by` release field (or reuse of an existing digest-bearing structure) on the versioned state writers: `internal/deployment/target.go:19` (config), `deployment_store.go:19` (record), `internal/capability/registry.go:16`, `internal/hosttrust/hosttrust.go:20`, `internal/externalprovider/store.go:16`, `internal/runtime/control_plane_credentials.go:132-155`, `internal/application/{backup,update,recovery}_metadata.go`, `internal/devgateway/gateway.go:23`, `internal/exposure/caddy.go:25`, `internal/serviceaccess/pki.go:525`. Intake witness: `git grep -l written_by` hits ONLY `cmd/baha/agent.go` (the agent report struct), never a state writer.
-  - Version-gate errors (0428-345's surface) include the stamp when present.
-  - Machine-readable version: keep `baha version -o json` ("version": version at cmd/baha/commands.go:200), retarget `verifyCandidateVersion` (cmd/baha/update_mutation.go:289-301, string-matches `"baha <target> "`) at the JSON output of the candidate (`<candidate> version -o json`), and pin the two human formats (`BaseHarbor %s` at main.go:139 vs `baha %s (commit…)` at commands.go:205) with a contract test so future humanization cannot silently break every self-update.
+  - Version-gate errors include the writer stamp when present; keep this portion dependent on 0428-351's message-surface work.
 - Out of scope:
   - Direction/next-action wording of the gates themselves (0428-345 — dependency).
 
 ## Acceptance
 
 - State writers persist the release identity they were written by; loaders surface it in mismatch diagnostics (no behavior change for matching versions).
-- `verifyCandidateVersion` no longer parses human prose; a renamed/embellished `baha version` human line keeps self-update working (regression test with a candidate script printing a different human line but valid JSON).
 - No format break for existing files: unknown/missing stamp loads as "unrecorded" (forward-compatible `omitempty`).
+- Candidate machine-version verification was split into independent card 0428-418, which owns `cmd/baha/update_mutation.go` and `cmd/baha/update_mutation_test.go`.
 
 ## Required checks
 
@@ -71,7 +70,7 @@ Version-gate diagnostics can name the release that wrote the state, and self-upd
 
 ## Dependencies and file ownership
 
-- Owned files or areas: the writer sites above + `cmd/baha/update_mutation.go` (verification) + `cmd/baha/commands.go` (contract test).
+- Owned files or areas: the writer sites above only. `cmd/baha/update_mutation.go` and `cmd/baha/update_mutation_test.go` belong to 0428-418.
 - Shared files: gate message helpers from 0428-345 (depends edge pins the order).
 
 ## Handoff
