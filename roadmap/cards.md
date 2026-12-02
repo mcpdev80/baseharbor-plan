@@ -16,7 +16,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 266/426 · **Blocked:** 35 · **Waiting:** 40  
+    **Accepted tasks:** 266/426 · **Blocked:** 35 · **Waiting:** 41  
     **Blocker:** [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md) — PR \#1809 is merged, but required acceptance evidence is missing; reconcile exact-head review and CI before closing.  
     **Blocker:** [t-20261114-r28-perses-contact-routing](../tasks/t-20261114-r28-perses-contact-routing.md) — No compatible Alertmanager exists at develop \`59205b274d\`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification…  
     Plus 33 further blockers in the task list.  
