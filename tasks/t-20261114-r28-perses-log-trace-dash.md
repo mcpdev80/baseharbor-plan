@@ -7,36 +7,38 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w610-0428-085-085persesdash
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Provide native Perses log/trace dashboards using validated Loki/Tempo plugin versions and actual telemetry.
 kanban_title: 0428-085 · Perses log and trace views
 priority: normal
 depends_on: [t-20261114-r28-perses-loki-source, t-20261114-r28-perses-tempo-source]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1935]
 sources: []
-blocker: ""
+blocker: "Owner-/CI-Entscheidung erforderlich: Hosted Run 46850830228 scheiterte ausserhalb des Owned Sets an Owner-reservierten scripts/pr-gate-coverage.json-Zeilen und OQ-10 Runner-/Engine-Fehlern. Keine sichere Requalifikation bis beide Gaps aufgeloest sind."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1619", "https://github.com/mcpdev80/baseharbor/pull/1616", "https://github.com/mcpdev80/baseharbor/pull/1645"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1619", "https://github.com/mcpdev80/baseharbor/pull/1616", "https://github.com/mcpdev80/baseharbor/pull/1645", "https://github.com/mcpdev80/baseharbor/actions/runs/46850830228"]
 ---
 
-- [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/active #view/active #area/observability #kind/task
+- [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/blocked #view/blocked #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** w610-0428-085-085persesdash · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1619), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1616), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1645)  
+    **Owner:** unassigned · **Priority:** normal  
+    **PR:** [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
+    **Blocker:** Owner-/CI-Entscheidung erforderlich: Hosted Run 46850830228 scheiterte ausserhalb des Owned Sets an Owner-reservierten scripts/pr-gate-coverage.json-Zeilen und OQ-10 Runner-/Engine-Fehlern. Keine sichere Requalifikation bis beide Gaps aufg…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1619), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1616), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1645), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** w610-0428-085-085persesdash  
+**Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -73,3 +75,5 @@ No release or deployment is authorized. Independent exact-head review and requir
 Supersedes [t-20261113-r28-grafana-log-trace-dash](t-20261113-r28-grafana-log-trace-dash.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
 BOARD-KORREKTUR: #1619 is closed without merge (head `fbffb965f72585b160d4fee7bcc6050287c10fc2`) and is not a current candidate. Dependencies are now satisfied: #1616 and #1645 are merged. Current product `develop` is `df7b974c0a3c4dc67d7595465f27bc710509acb8`; the new lane must start there and use the exact bounded file list above.
+
+2026-12-02 Flash-Handoff 2973: PR #1935 steht OPEN auf 7bf1eabc51379b4e44161eac40823a78af50e2ed mit exakt vier Kartendateien und einem sauberen Commit. Run 46850830228 ist terminal FAILURE: (1) TestEndToEndInstalledZshAndFishWrappers in cmd/baha konnte wegen engine inventory unavailable / permission denied nicht fertigstellen (OQ-10 Runner-Health, ausserhalb Owned Set); (2) PR Selected Checks/Go unit wurden wegen fehlender trusted catalog rows fuer die vier PR-Quellen und die bereits existierende internal/logs/loki_datasource.go skipped, scripts/pr-gate-coverage.json ist Owner-reserviert (OQ-11). w610 wurde nach END_DONE freigegeben; Worktree/Evidence bleiben erhalten. Kein weiterer Push, keine Katalogaenderung durch diese Karte und kein CI bis Owner-/CI-Owner-Gaps geloest sind.
