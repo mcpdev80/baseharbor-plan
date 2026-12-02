@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (Codex review + Podman evidence pending)
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "baha destroy --yes selects all owned resources, asks for two current-plan confirmations plus deletion consent, but aborts…"
 kanban_title: 0428-287 · Unblock full installation rese
 priority: critical
@@ -23,20 +23,25 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md"]
 active_pr: 1927
 head_sha: 70324d8ea3d151a08d9f69fd6c1d08fb600202e4
+kanban_scope: [cmd/baha/application_destroy_authorization.go, cmd/baha/w287_destroy_after_failed_apply_test.go, cmd/baha/installation_reset_preservation_test.go, scripts/pr-gate-coverage.json]
+kanban_acceptance: ["Address exact-head REVISE: Independent review found a routing correctness defect in cmd/baha/application_destroy_authorization.go:isStuckUnmaterializedApply: it treats every nonempty Observed.State with Ready=false as a failed apply and returns true when either Compose or env file is absent. It does not constrain the state to an unfinished apply or prove the runtime was never materialized. A stopped/partially cleaned deployment can therefore take the incomplete-inventory branch, which deliberately omits the provider retirement plan; add negative regressions for stopped/Ready=false and partially materialized runtime, alongside the applying/no-runtime positive case, and narrow the predicate. Separately, the card's explicit PO disposition authorized the additive scripts/pr-gate-coverage.json mapping to select the existing native rootless-Podman data-capabilities gate, coordinated with the shared #1928 catalog edit. This PR changes only three Go files; its exact-head run skipped Podman, so required evidence is absent. GitHub also reports BEHIND (8 commits). Coordinate the catalog change, sync current develop normally, and provide passing exact-head Docker and rootless-Podman evidence before review."]
+quality_revise_head: 70324d8ea3d151a08d9f69fd6c1d08fb600202e4
+merge_heads: []
 ---
 
-- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (Codex review + Podman evidence pending) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (Codex review + Podman evidence pending)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
 **Source:** 
