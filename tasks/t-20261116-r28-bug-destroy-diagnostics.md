@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w545-0428-293-destroyfix
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w545-0428-293-destroyfix · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w545-0428-293-destroyfix  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -87,5 +88,7 @@ PO-Disposition nach Flash-Handoff 2161 und Live-Verifikation: Lane w530 ist nach
 Unabhängiger read-only Codex-Review auf exaktem Head `7bb10d043ff562e2f745d982f013f953241ac975`: **BLOCK**. Report: [0428-293 Codex-Review](../evidence/2026-12-01/0428-293-codex-review.md). Run 46695403323 ist SUCCESS mit Docker `data-capabilities`, rootless Podman jedoch übersprungen. Zusätzlich überschreibt `runtime_destroy_report.go:231-245` bei mehreren Providerfehlern wiederholt denselben Summary-Eintrag, sodass nur der letzte Provider in Human/Verbose sichtbar ist; der Mehrfachfall hat keinen Regressionstest.
 
 Korrekturrunde am selben PR #1928: `cmd/baha/runtime_destroy_report.go` muss die Providerursachen vollständig und redigiert zusammenfassen; `cmd/baha/app_destroy_provider_diagnostics_0428_293_test.go` erhält eine Regression mit mindestens zwei fehlerhaften Providern und prüft, dass jede Ursache sichtbar bleibt. Die neue Regression muss zuerst auf dem unveränderten Baseline-Verhalten in einem Hosted-Lauf fehlschlagen; danach implementieren und den finalen exakten Kandidaten mit den erforderlichen Hosted Checks qualifizieren. Weil der Task-Vertrag rootless-Podman-Evidence ausdrücklich verlangt, ist eine ausschließlich zweckgebundene Ergänzung in `scripts/pr-gate-coverage.json` erlaubt, damit der bestehende rootless-Podman-Gate für genau diese Abdeckung ausgewählt wird. Keine neue Gate-/Workflow-Definition und keine Änderungen an Auth/Consent. Ein Skip oder Docker-Pass gilt nicht als Podman-Nachweis. Status auf `planned`, damit Flash die unabhängige Korrektur sofort zuweisen kann. Nach Änderung: frischer unabhängiger Codex-Review; keine Acceptance/Merge.
+
+PO-Fortschreibung zu Flash-Handoff 2449: Run 46775721687 scheiterte am Head `bee282683da` bei Source format, Candidate-added checks und PR Selected Checks. Die erste Arbeitssequenz prüft den exakten Job-Output und meldet jede konkrete Formatdatei; danach wird auf dem unveränderten Ausgangs-Head zunächst die verpflichtende Mehrfach-Provider-Regression hosted als rot nachgewiesen. Implementierung bleibt auf die Ursache aus Review sowie die fehlende/fehlerhafte Auswahl der betroffenen Regression und erforderlichen Runtime-Gates begrenzt. Bestehende Tests/Zeilen bleiben erhalten. PR #1928 allein; keine neue Gate-/Workflow-Definition, keine Consent/Auth-Änderung. Hosted Baseline- und finale Runs werden nach exaktem SHA und tatsächlicher Gate-Auswahl dokumentiert; rote, übersprungene oder unsichere Pflichtchecks blockieren Acceptance.
 
 - Owned files or areas: `cmd/baha/runtime_destroy_report.go`, `cmd/baha/app_destroy_provider_diagnostics_0428_293_test.go`, `scripts/pr-gate-coverage.json`

@@ -89,9 +89,9 @@ FUND-C (LOW, `BASEHARBOR_RUNTIME_IMAGE` YAML injection) is not tracked by this c
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `internal/runtime/compose_files.go`, `internal/runtime/compose_files_test.go`, `internal/runtime/docker_engine.go`, `internal/runtime/command_env.go`, `internal/runtime/command_env_test.go`, `scripts/pr-gate-coverage.json`.
+- Owned files or areas: `internal/runtime/compose_files.go`, `internal/runtime/compose_files_test.go`, `internal/runtime/docker_engine.go`, `internal/runtime/command_env.go`, `internal/runtime/command_env_test.go`.
 - Do not rewrite the completed Podman FUND-A files in `internal/providers/runtime/podman/`; preserve that contribution in the same PR.
-- Shared files: `scripts/pr-gate-coverage.json` must be coordinated with any active catalog writer before editing; no `.github/**` changes unless an existing task explicitly owns the exact trigger path.
+- Shared files: `scripts/pr-gate-coverage.json` is reserved by active 0428-293; do not edit it until w545's handoff. After that handoff, check whether these paths need source rows and coordinate the exact additive rows on PR #1883. No `.github/**` changes unless an existing task explicitly owns the exact trigger path.
 
 ## Handoff
 
