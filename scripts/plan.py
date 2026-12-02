@@ -1330,7 +1330,8 @@ def acceptance_base(root, explicit):
     if explicit:
         return explicit
     event_file = os.environ.get("GITHUB_EVENT_PATH") if os.environ.get("GITHUB_ACTIONS") == "true" else None
-    if event_file:
+    workspace = os.environ.get("GITHUB_WORKSPACE")
+    if event_file and workspace and root == pathlib.Path(workspace).resolve():
         event = json.loads(pathlib.Path(event_file).read_text(encoding="utf-8"))
         base = (event.get("pull_request") or {}).get("base", {}).get("sha") or event.get("before")
         if base:
