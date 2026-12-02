@@ -1,21 +1,21 @@
 ---
 id: t-20261124-r28-runtime-authority-gate-routing
-card_number: "0428-272"
-card_short_title: "authority seam no runtime gate"
+card_number: 0428-272
+card_short_title: authority seam no runtime gate
 type: task
 areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-61542de3
+kanban_status: active
+kanban_lane: active
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1936]
+prs: ["mcpdev80/baseharbor#1936"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -24,22 +24,22 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.c
 active_pr: 1936
 head_sha: d20bb0fcab6510c752d9e418ec1e27d3192dd634
 kanban_scope: [scripts/test_pr_gate_plan.py]
-kanban_acceptance: ["Correct test_same_basename_outside_operatorauth_is_not_the_seam in scripts/test_pr_gate_plan.py to assert an empty intersection with the Docker and Podman lifecycle gate IDs.", "Retain the resolved metrics-only negative case, positive operatorauth lifecycle pair and ordinary Go fallback assertions.", "Continue only PR #1936 from the published exact head. Recheck the live head before editing and before updating the existing branch. If it moved, report the exact new head and stop for reassignment.", "Use the existing affected planner test route and await ordinary selected PR checks after a forward-only candidate update. Manual dispatch and wide gate runs are outside this task. Independent exact-head review is required before integration."]
+kanban_acceptance: [Correct test_same_basename_outside_operatorauth_is_not_the_seam in scripts/test_pr_gate_plan.py to assert an empty intersection with the Docker and Podman lifecycle gate IDs., "Retain the resolved metrics-only negative case, positive operatorauth lifecycle pair and ordinary Go fallback assertions.", "Continue only PR #1936 from the published exact head. Recheck the live head before editing and before updating the existing branch. If it moved, report the exact new head and stop for reassignment.", Use the existing affected planner test route and await ordinary selected PR checks after a forward-only candidate update. Manual dispatch and wide gate runs are outside this task. Independent exact-head review is required before integration.]
+codeman_claim: 61542de3-efb6-44f6-a5e8-ab7654bae22f
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #area/testing #kind/task
+- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Owner:** codeman-61542de3 · **Priority:** normal  
     **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46910391649), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46919012008)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** codeman-61542de3  
 **Priority:** normal  
 **PRs:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
 **Source:** 
