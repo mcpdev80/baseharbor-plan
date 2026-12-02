@@ -7,9 +7,9 @@ areas: [runtime, traces]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w565-0428-399-tempo142
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Determine whether Driver.Verify should stop collecting optional runtime diagnostics when its caller context is canceled. At…
 kanban_title: 0428-399 · Tempo diagnostic cancellation
 priority: low
@@ -19,23 +19,24 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/traces/tempo.go#L360-L365
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-399-hunt42-tempo-diagnosis.md
 ---
 
-- [ ] t-20261202-hunt42-tempo-diagnostic-context · 0428-399 · Diagnose Tempo cancellation during diagnostics #task #release/v0-4-28 #status/active #view/active #area/runtime #area/traces #kind/review
+- [x] t-20261202-hunt42-tempo-diagnostic-context · 0428-399 · Diagnose Tempo cancellation during diagnostics #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/traces #kind/review
     <!-- generated:card -->
-    **Owner:** w565-0428-399-tempo142 · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/traces/tempo.go#L360-L365), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
+    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/traces/tempo.go#L360-L365), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-399-hunt42-tempo-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w565-0428-399-tempo142  
+**Owner:** Luna (PO disposition)  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -77,3 +78,8 @@ Link the report, measured develop SHA, and one bounded recommendation. This diag
 ## Source evidence
 
 H-V42 finding F5 identified the `context.Background()` diagnostic at `internal/traces/tempo.go:360`; current develop `64a16557d2a1493a15acbb8dffb464866c2471ee` still contains it. This is separate from task 0428-314, which audited cancellation-resource leaks and was dropped because the cited per-attempt contexts were already canceled.
+
+
+## Luna-Disposition — 2026-12-02
+
+Die Diagnose ist angenommen und geschlossen. `Driver.Verify` leitet den Diagnose-Probe-Context aus dem Caller-Context ab und propagiert Cancellation; `context.Background()` betrifft nur den separaten, auf 15 Sekunden begrenzten Provisionierungsfehler-Pfad. Keine Produktänderung und kein Folgeauftrag: die optionale Entry-Guard wäre nur eine redundante Frühprüfung, da die nachfolgende HTTP-Probe den bereits beendeten Context ohnehin respektiert. Dieses Ergebnis schließt ausschließlich die Diagnosekarte, nicht den übrigen H-V42-Befund. Quelle: `evidence/2026-12-02/0428-399-hunt42-tempo-diagnosis.md`.
