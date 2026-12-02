@@ -1,17 +1,17 @@
 ---
 id: t-20261122-target-create-operator-auth-decision
 card_number: "0428-247"
-card_short_title: "target create opauth decision"
+card_short_title: "Add target.create authority"
 type: task
 areas: [cli, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Owner / Core"
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: ""
-kanban_title: 0428-247 · target create opauth decision
+kanban_title: 0428-247 · Add target.create authority
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -23,9 +23,9 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · target create reaches the managed-operator auth boundary with no local-workload hook; owner decides the consent/auth path #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** Owner / Core · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Owner / Core  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -51,11 +51,29 @@ Exact chain (file:line, read-only verified):
 
 ## Owner decision — 2026-11-25
 
-Select the product path: `target.create` is a mutating operation and requires an authenticated, authorized operator through the existing managed-operator/local-workload authority seam. Add the target-create route and authorization hook; do not weaken the shared authorization guard or carve out a managed-boundary exception. Reads remain unchanged. #1746 must verify that an authorized operator can create the target and an unauthorized caller is denied.
+`target.create` is mutating and requires an authenticated, authorized operator through the existing managed-operator/local-workload authority seam. Add the target-create route and authorization hook; do not weaken the shared authorization guard or carve out a managed-boundary exception. Reads remain unchanged. This decision is settled; no further Owner/Core decision is pending.
 
-## Boundaries
+## Acceptance
 
-Owner/Core decision record only. No lane edits to mcp.go / local_workload_authority.go / main.go guard logic. Blocks #1746 static/mcp acceptance until ruled.
+1. Route `baha target create` through the approved operator-auth seam without changing shared authorization semantics.
+2. A positively authorized operator can create the target; unauthenticated and unauthorized callers fail closed and do not persist a target.
+3. Existing read-only target operations and recovery safety behavior remain unchanged.
+4. Add deterministic positive and negative regressions, discovered by the existing `cmd/baha` Go unit/PR checks on the exact candidate SHA. Do not rely on the historical #1746 run as current evidence.
 
-Scope durch H-V27+H-V28 belegt: target.create only. app footprint show/list/mcp-reads OK.
+## Scope
 
+- Owned files or areas: `cmd/baha/main.go`, `cmd/baha/main_test.go`, `cmd/baha/target_create_authorization_test.go`.
+- In scope: map the `target create` invocation to the approved auth context; test the command boundary for authorized creation and fail-closed denial.
+- Out of scope: shared `cmd/baha/mcp.go` guard logic, `internal/operatorauth/**`, auth/consent policy changes, read-only target behavior, unrelated target commands, `.github/**`, and unrelated gate/catalog files. If existing CI does not discover the test through `cmd/baha` unit checks, report the exact owner-scope routing delta.
+
+## Dependencies and claims
+
+No task dependencies. Live pool/claim reconciliation found no active 0428-247 owner. The prior Owner/Core decision resolves the former decision hold. The old PR #1746 is closed unmerged and is not the implementation candidate; start the correction from current `develop` in a new product PR.
+
+## Verification
+
+Capture the exact candidate SHA, test identifiers, existing CI check/selector, and terminal hosted result. Verify the denied cases leave target configuration unchanged. No workflow or protection change is authorized by this card.
+
+## Handoff
+
+No implementation, PR, merge or acceptance claimed. Ready for assignment under the settled 2026-11-25 Owner decision.
