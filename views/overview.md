@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
-| review | 25 |
+| active | 7 |
+| review | 26 |
 | wait | 3 |
 | blocked | 8 |
 | ready | 7 |
@@ -28,7 +28,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261116-r28-bug-apply-consent-ux](../tasks/t-20261116-r28-bug-apply-consent-ux.md) | Clarify apply candidate consent | active | normal | codex-ci-backlog | — | [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 | [t-20261116-r28-bug-capability-permissions](../tasks/t-20261116-r28-bug-capability-permissions.md) | Scope inferred provider grants | active | high | codeman-7461d97f | — | [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864) |
 | [t-20261116-r28-bug-installation-reset-recovery](../tasks/t-20261116-r28-bug-installation-reset-recovery.md) | Unblock full installation reset | active | critical | codeman-28ba0bd9 | — | [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927) |
-| [t-20261122-target-create-operator-auth-decision](../tasks/t-20261122-target-create-operator-auth-decision.md) | Implement the approved target.create operator authorization route | active | high | codeman-33f53c20 | — | [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934) |
 | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | #1812 post-retry gate failure | active | high | codex-demo-desktop | — | [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183) |
 | [t-20261125-hunt45-cli-unknown-command-hardening](../tasks/t-20261125-hunt45-cli-unknown-command-hardening.md) | CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents | active | not set | codeman-49f635a1 | — | [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912) |
 | [t-20261202-shared-app-checkout-attachment](../tasks/t-20261202-shared-app-checkout-attachment.md) | Identity: explicitly attach a checkout to an existing application | active | normal | codeman-4aa10cb0 | — | — |
@@ -40,6 +39,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261120-r28-valkey-dashboard-unavailable-only](../tasks/t-20261120-r28-valkey-dashboard-unavailable-only.md) | Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable | review | not set | Quality (independent exact-head acceptance review) | [t-20261121-loki-verify-probe](../tasks/t-20261121-loki-verify-probe.md), [t-20261121-develop-full-suite-red](../tasks/t-20261121-develop-full-suite-red.md) | [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714) |
 | [t-20261121-stale-pr-hop-and-baserefs](../tasks/t-20261121-stale-pr-hop-and-baserefs.md) | 0428-216 current PR-base audit for v0.4.28 cards | review | normal | Maintainer | — | [baseharbor-plan#197](https://github.com/mcpdev80/baseharbor-plan/pull/197), [baseharbor-plan#198](https://github.com/mcpdev80/baseharbor-plan/pull/198) |
 | [t-20261122-footprint-human-surface-doc-gaps](../tasks/t-20261122-footprint-human-surface-doc-gaps.md) | Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract | review | normal | Quality (independent merged-diff review) | — | [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783) |
+| [t-20261122-target-create-operator-auth-decision](../tasks/t-20261122-target-create-operator-auth-decision.md) | Implement the approved target.create operator authorization route | review | high | luna-quality | — | [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934) |
 | [t-20261124-gate-catalog-baseline-1816](../tasks/t-20261124-gate-catalog-baseline-1816.md) | CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json | review | not set | Quality (independent final-diff review) | — | [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817) |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | review | not set | Luna (CI disposition) | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | review | high | luna-quality | — | [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933) |

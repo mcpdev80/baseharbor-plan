@@ -7,9 +7,9 @@ areas: [cli, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codeman-33f53c20
-kanban_status: active
-kanban_lane: active
+owner: luna-quality
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-247 · Add target.create authority
 priority: high
@@ -30,18 +30,18 @@ merge_heads: []
 codeman_claim: 33f53c20-978c-4454-947a-53e3d7ddbca5
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/active #view/active #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** codeman-33f53c20 · **Priority:** high  
+    **Owner:** luna-quality · **Priority:** high  
     **PR:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46839979224), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codeman-33f53c20  
+**Owner:** luna-quality  
 **Priority:** high  
 **PRs:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
 **Source:** 
