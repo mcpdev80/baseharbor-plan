@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 10 |
-| review | 28 |
+| review | 27 |
 | wait | 15 |
 | blocked | 16 |
 | ready | 34 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
-| closed | 512 |
+| closed | 513 |
 
 ## Active
 
@@ -62,7 +62,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-pr-scrubfresh-family-lane-diagnosis](../tasks/t-20261201-pr-scrubfresh-family-lane-diagnosis.md) | CI: diagnose scrubfresh family lane ownership | review | high | Luna (PO review) | — | [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911), [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1902](https://github.com/mcpdev80/baseharbor/pull/1902) |
 | [t-20261201-pr1864-acceptance-gate-audit](../tasks/t-20261201-pr1864-acceptance-gate-audit.md) | Security: audit PR 1864 acceptance gates | review | high | Luna (PO review) | — | [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864) |
 | [t-20261201-pr1869-exact-head-diagnosis](../tasks/t-20261201-pr1869-exact-head-diagnosis.md) | CI: diagnose PR 1869 current qualification state | review | high | Luna (PO review) | — | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
-| [t-20261201-pr1879-trusted-plan-diagnosis](../tasks/t-20261201-pr1879-trusted-plan-diagnosis.md) | CI: diagnose PR 1879 Trusted Plan blocker | review | high | Luna (PO review) | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261201-pr1920-blocker-diagnosis](../tasks/t-20261201-pr1920-blocker-diagnosis.md) | CI: refresh PR 1920 blocker evidence | review | high | Luna (PO review) | — | [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920) |
 | [t-20261201-pr1922-develop-requalification](../tasks/t-20261201-pr1922-develop-requalification.md) | CI: requalify PR 1922 after develop sync | review | high | Luna (PO disposition) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-pr1926-catalog-coordination-audit](../tasks/t-20261201-pr1926-catalog-coordination-audit.md) | CI: audit PR 1926 catalog ownership | review | high | Luna (PO review) | — | [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
@@ -152,7 +151,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 122 open, 279 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 121 open, 280 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

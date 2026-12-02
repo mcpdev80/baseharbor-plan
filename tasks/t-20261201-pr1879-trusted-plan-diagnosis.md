@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: Luna (PO review)
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Refresh the current blocker on PR #1879 and determine whether its source-transfer test and contract changes can proceed through…"
 kanban_title: "0428-393 · diagnose PR 1879 gate"
 priority: high
@@ -19,11 +19,11 @@ prs: [mcpdev80/baseharbor#1879]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879"]
 ---
 
-- [ ] t-20261201-pr1879-trusted-plan-diagnosis · CI: diagnose PR 1879 Trusted Plan blocker #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
+- [x] t-20261201-pr1879-trusted-plan-diagnosis · CI: diagnose PR 1879 Trusted Plan blocker #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879"]
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO review)  
@@ -74,3 +74,5 @@ Current exact head, canonical task identity, failing run/job evidence, relation 
 Runtime disposition 2026-12-01: Flash reports w551 session died idle after Ornith model file/mount disappeared; lane released with no messages. Keep this read-only diagnosis Ready and unassigned for dispatch on a healthy channel; preserve all work/evidence.
 
 PO zu Flash-Handoff 2428: Read-only-Bericht zeigt fehlende executable declaration für atomic/podman/data-capabilities in Candidate-added checks; das ist vom 0428-388 Trusted-Base-Pfad verschieden. Kein PR-Accept oder Merge. Bericht unter coordinator/evidence/handoff-2026-12-02/pr1879-trusted-plan-diagnosis.md.
+
+Abgeschlossen ist nur die Read-only-Diagnose 0428-393. PR #1879 und die Produktkarte 0428-346 bleiben separat offen.
