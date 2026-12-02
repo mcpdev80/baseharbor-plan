@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-4b9f21af
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: high
@@ -27,21 +27,21 @@ kanban_scope: [docs/de/reference/cli.md]
 kanban_acceptance: ["Address exact-head REVISE: Independent review found the German nav links restored and the app-exec section semantically aligned with the canonical English section; the fenced example is identical. The card explicitly says no Accept/Merge in this round. In addition, the exact candidate has since fallen behind develop: GitHub reports BEHIND (7 commits; merge base df7b974c0a3c4dc67d7595465f27bc710509acb8 versus current base 567b072639f163c286646979d092f4fa5bd27777). The latest Hosted run is green on this head, but the prior disposition requires a normal merge of current develop and fresh exact-head Hosted qualification before independent review. Please synchronize the existing PR normally, preserve history and scope, and return the new exact head for review; do not accept or merge."]
 quality_revise_head: f10be2df650bdc6197347f72d55f892429d65725
 merge_heads: []
+codeman_claim: 4b9f21af-fdb1-436d-9a65-df3f1f530679
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** codeman-4b9f21af · **Priority:** high  
     **PR:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46832869549), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46832989294), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/46843408302)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** codeman-4b9f21af  
 **Priority:** high  
 **PRs:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
 **Source:** 
