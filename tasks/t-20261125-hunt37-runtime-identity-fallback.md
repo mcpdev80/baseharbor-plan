@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w397-0428-307-idfallback
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: Remove the shared legacy app-token fallback for broker-consuming services that lack an explicit runtime permission. Each service…
@@ -20,21 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877"]
 ---
 
 - [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w397-0428-307-idfallback  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1875](https://github.com/mcpdev80/baseharbor/pull/1875), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876), [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
     **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w397-0428-307-idfallback  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1875](https://github.com/mcpdev80/baseharbor/pull/1875), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876), [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
 **Source:** 
@@ -133,3 +134,5 @@ Cast from hunt H-V37 (akte plan main 687af1678, evidence/r28-welle6-2026-11-26/b
 ## Duplicate PR disposition — 2026-11-30
 
 After independent review and exact file-blob comparison, [#1875](https://github.com/mcpdev80/baseharbor/pull/1875) was closed as superseded by the canonical-identity reissue [#1877](https://github.com/mcpdev80/baseharbor/pull/1877). Both heads have identical blobs for `cmd/baha/app_workload.go`, `cmd/baha/app_workload_runtime_identity_fallback_test.go` and `scripts/pr-gate-coverage.json`; #1875 head `254621f5655051d087d79fb7668b683dcfda5b93` and its branch/history remain available. #1877 stays open and is not qualified or merged; separate catalog PR #1876 also stays open. Closing #1875 does not accept this card or assert that the product fix has landed.
+
+2026-12-02 PO-Requalifikation nach Flash 2937: PR #1877 bleibt OPEN auf 013fdfb82cf9dcab862aa430459bd880c0a806fd; der letzte Trusted-Plan-Fail liegt vor dem candidate-coverage-Landing in develop. Ghost-Claim w397 entfernt; keine Live-w397-Session. Das erhaltene Worktree /home/marcel/dev/baseharbor-ecosystem/workers/w397-0428-307-idfallback-wt ist dirty (lokale Loeschung scripts/pr-gate-coverage.json und untracked evidence) und bleibt unangetastet. Fuer Nacharbeit nach 0428-306 nur frisches isoliertes Worktree auf Basis des bestehenden PR #1877 verwenden; keine parallele Aenderung am gemeinsamen scripts/pr-gate-coverage.json. #1876 nur nach Live-Abgleich behandeln; normale develop-Merge-Regel, keine Force-Aktion.
