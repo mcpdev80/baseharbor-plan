@@ -18,6 +18,13 @@ Every task handoff must state test -> check/gate -> trigger -> execution result 
 The native Obsidian Bases board [BaseHarbor.base](BaseHarbor.base) replaces the unsupported CardBoard plugin. All task notes carry `kanban_status` (canonical lifecycle for agents), `kanban_lane` (writable Obsidian board column, including derived ready/waiting/queued), `kanban_title` and `kanban_summary` (generated display text). **Never modify generated #status/ tags or checkboxes directly.** Agents change `kanban_status`, Obsidian drag-and-drop changes `kanban_lane`; the renderer reconciles both and derives Ready from prerequisites. `active` means the assigned worker or Codex session is currently busy on that card; an owner field or historical claim alone is insufficient. The Coordinator verifies the live session-to-card mapping; only work parked behind an unaccepted task dependency may use Wait, and render returns it to Planned when the dependency is accepted. Handed-off work moves to Review and unstarted work stays Planned. Run `python3 scripts/plan.py render && python3 scripts/plan.py check` before committing and pushing. `plan.py claim` keeps both lifecycle fields in sync. Moving to closed requires a resolution and genuine HTTPS evidence; active/review/blocked retain owner/PR/blocker validation. Read [BASES-KANBAN.md](BASES-KANBAN.md) for details.
 
 
+For v0.4.28, use Planning for unresolved work that has no identified follow-up.
+A new Blocked card requires a concrete reason and existing canonical task IDs
+in `blocked_by`. Use `kanban_followup_needed` to hold unresolved triage in
+Planning. The renderer returns a Blocked card to Ready only after the linked
+follow-ups and normal prerequisites are accepted. Preserve explicit
+`kanban_owner_hold` and every current Owner decision.
+
 ## Current v0.4.27 CI execution — 2026-11-03
 
 Marcel explicitly resumes Codeman. The binding work order is [CODEMAN-START.md](evidence/r27-ci-replacement-2026-10-26/CODEMAN-START.md). Work autonomously in small parallel iterations, preserve existing claims and unpublished work, and coordinate non-overlapping file ownership. There is no CI timebox or legacy-check fallback for product development. Complete ordinary CI before regular feature work. No gate manifests, evidence verification/reuse, run/job rechecking or additional receipt approval/shadow chain remains active. The only CI record contains merge SHA and PR number. Rulesets stay disabled while CI is repaired. Existing tests remain required. Owner delegation below applies. No release or tag is authorized by this planning change.
