@@ -7,9 +7,9 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w80-0428-279-mcpcontract
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-279 · MCP contract drift: app.pull
 priority: normal
@@ -19,25 +19,26 @@ prs: [mcpdev80/baseharbor#1826]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence:
+resolution: superseded
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45394505629", "https://github.com/mcpdev80/baseharbor-demo/pull/171", "https://github.com/mcpdev80/baseharbor/pull/1826", "https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-0428-283-static-mcp-gate-operator-gap.md"]
   - https://github.com/mcpdev80/baseharbor/actions/runs/45394505629
   - https://github.com/mcpdev80/baseharbor/pull/1826
+superseded_by: t-20261125-0428-283-static-mcp-gate-operator-gap
+
 ---
 
-- [ ] t-20261124-0428-279-mcp-contract-app-pull-unexpected · MCP contract drift: app.pull #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [x] t-20261124-0428-279-mcp-contract-app-pull-unexpected · MCP contract drift: app.pull #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w80-0428-279-mcpcontract · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1826](https://github.com/mcpdev80/baseharbor/pull/1826)  
-    **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45394505629), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1826)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45394505629), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/171), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1826), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-0428-283-static-mcp-gate-operator-gap.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/45394505629), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1826)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w80-0428-279-mcpcontract  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1826](https://github.com/mcpdev80/baseharbor/pull/1826)  
 **Source:** 
@@ -58,3 +59,5 @@ evidence:
 - The v0.4.28 static/mcp gate passes on the exact candidate with zero unexpected/missing methods.
 - A test asserts the MCP server's exposed method set == the contract expected set (fail-loud on drift), and explicitly covers baseharbor.app.pull.
 - New test discovered by the static/mcp selected check; no scripts/** or .github/** change (if the contract list lives in a CI file, STOP + report file:line for the owner).
+
+2026-12-02 Luna disposition after automation 2918: the app.pull expected-set fix is already in merged Demo PR #171 (commit 019bd3867e849c54bd08c16c6a84fd7c61035e8b), pinned and qualified through merged Core PR #1826. The accepted 0428-283 card contains the exact static/mcp gate evidence and integration; this separate Ready card is superseded, not separately accepted. Current Owner precedence also says the #1826 app.pull finding is v0.5.x scope and not a v0.4.28 blocker.
