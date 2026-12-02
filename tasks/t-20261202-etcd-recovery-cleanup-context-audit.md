@@ -7,9 +7,9 @@ areas: [runtime, deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w593-0428-417-etcd
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether the Etcd recovery bootstrap's 30-second Background-derived cleanup context reliably stops the isolated…"
 kanban_title: 0428-417 · Etcd recovery cleanup audit
 priority: low
@@ -28,18 +28,17 @@ evidence:
 
 Determine whether the Etcd recovery bootstrap's 30-second Background-derived cleanup context reliably stops the isolated recovery cluster after caller cancellation or boot failure, and whether cleanup failures remain visible.
 
-- [ ] t-20261202-etcd-recovery-cleanup-context-audit · 0428 runtime: assess Etcd recovery cleanup bound #task #release/v0-4-28 #status/planned #view/ready #area/deployment #area/runtime #kind/review
+- [ ] t-20261202-etcd-recovery-cleanup-context-audit · 0428 runtime: assess Etcd recovery cleanup bound #task #release/v0-4-28 #status/active #view/active #area/deployment #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w593-0428-417-etcd · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/update_etcd_recovery_boot.go#L110-L145)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w593-0428-417-etcd  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
