@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w600-0428-293-1928greenfix
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1928]
 sources: []
-blocker: ""
+blocker: "PR #1928 remains OPEN at exact head 551aa7a4e937cb4f95f9f4c618c537fd96d446d0; run 46832131657 is terminal FAILURE. PR · Candidate workflow results and PR Selected Checks failed because required candidate child jobs were skipped: workflow matrix names were not expanded (literal PR · Native · ${{ matrix.id }}) and integration_matrix resolved not-required although runtime_required=true. This is the OQ-6 Owner-scope workflow/dispatcher defect; workers may not edit .github/**. Trigger: Owner fix lands on develop; then resume the same PR with a normal merge of current develop, exact-head Hosted qualification, and independent review. Preserve candidate/worktree; no acceptance or merge."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46822765160"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46822765160", "https://github.com/mcpdev80/baseharbor/actions/runs/46832131657"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/blocked #view/blocked #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w600-0428-293-1928greenfix · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46822765160)  
+    **Blocker:** PR \#1928 remains OPEN at exact head 551aa7a4e937cb4f95f9f4c618c537fd96d446d0; run 46832131657 is terminal FAILURE. PR · Candidate workflow results and PR Selected Checks failed because required candidate child jobs were skipped: workflow m…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46822765160), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46832131657)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w600-0428-293-1928greenfix  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -122,3 +123,5 @@ Live-Abgleich nach Flash-Handoff 2662: PR #1928 steht auf red-first head 70794fb
 2026-12-02 PO clarification: active owner is Flash solely for passive status observation of run 46822765160; the independent watcher runs it without a worker-seat reservation. w595 lane is released. Do not dispatch another 0428-293 worker until this run is terminal; then resume the already published fresh-lane fix-forward sequence.
 
 2026-12-02 PO disposition: run 46822765160 reached terminal failure on the deliberate red-first head 70794fb9f637f3f1ae848e64b06f9a0e9161e22f; Candidate-added checks, cli-1 and PR Selected Checks are red as expected, Docker data-capabilities passed. Gate is now clear for w600 fresh forward-fix. Before any commit/push, Flash verifies isolated full worktree/PR branch at 70794fb and effective Git identity exactly matches w600; worker observes its own exact-head Hosted requalification to terminal. No rerun or broad matrix.
+
+2026-12-02 PO disposition from Flash handoff 2837: w600 lane released; product and cause.Next evidence are present, but required workflow aggregator is red on exact head. Move to blocked with Owner trigger, no duplicate product dispatch. PR is BEHIND, so after Owner fix the fresh lane must merge current develop normally before qualifying.
