@@ -15,10 +15,11 @@ kanban_title: 0428-221 · Require PR merge evidence
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor-plan#299]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299"]
 created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T07:40:16Z"
 resolution: ""
@@ -28,8 +29,8 @@ resolution: ""
 - [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
     **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -38,7 +39,7 @@ resolution: ""
 **Depends on:** none  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -74,3 +75,5 @@ No implementation, PR, merge or acceptance claimed. Owner instruction on 2026-12
 2026-12-02 Luna disposition: continue existing PR #299 on a fresh isolated worktree; preserve the fail-closed witness guard, but scope validation to the acceptance/closure transition and do not reject all legacy review/open PR records. Add the missing focused regression tests in scripts/tests/test_plan.py. Plan CI is currently red (40 missing witnesses) because #299 currently applies the guard to all review cards. No witness backfill, no broad history audit, no CI rerun requested by this disposition.
 
 2026-12-02 PO clarification: candidate is baseharbor-plan PR #299 at `5f0c22be670886cc2357b65e1e76583113398af1`. Its Hosted Plan validation has 40 missing-witness errors because every extant `review` task is treated as an acceptance failure. Preserve the fail-closed acceptance gate, narrow it to the acceptance/closure transition, and add the missing focused regression tests in this same PR. Do not populate witnesses for the 40 open/review records. Exact live facts for 0428-204: product PR #1726 is closed without merge at `e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4`; Luna reopened 0428-204 as blocked pending reconciliation against merged PR #1615.
+
+2026-12-02 dispatcher compatibility: baseharbor-plan PR #299 is kept as an Evidence URL because the queue index only resolves product-repository PR references. This is the existing candidate for this task, not a new PR or a second implementation. The PR URL remains explicit here while the machine-readable `prs` field is temporarily empty; restore it after the queue can resolve cross-repository PRs or the Plan PR is merged.
