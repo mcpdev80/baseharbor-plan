@@ -7,34 +7,38 @@ areas: [cli, ci]
 release: "v0.4.28"
 version: ""
 parent: ""
-owner: w607-0428-221-planprovtest
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
 kanban_title: 0428-221 · Require PR merge evidence
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor-plan#299]
 sources: []
 blocker: ""
 wait_reason: ""
 created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T07:40:16Z"
+resolution: ""
+
 ---
 
-- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
+- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w607-0428-221-planprovtest · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w607-0428-221-planprovtest  
+**Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -66,3 +70,5 @@ Use the existing Plan validator and test entry points. Exercise positive and neg
 ## Handoff
 
 No implementation, PR, merge or acceptance claimed. Owner instruction on 2026-12-02 selected this candidate for reserve preparation and authorized reactivation after live claim/dependency checks. The prior ghost-owner hold is cleared; no live 0428-221 owner exists and `depends_on` is empty.
+
+2026-12-02 Luna disposition: continue existing PR #299 on a fresh isolated worktree; preserve the fail-closed witness guard, but scope validation to the acceptance/closure transition and do not reject all legacy review/open PR records. Add the missing focused regression tests in scripts/tests/test_plan.py. Plan CI is currently red (40 missing witnesses) because #299 currently applies the guard to all review cards. No witness backfill, no broad history audit, no CI rerun requested by this disposition.
