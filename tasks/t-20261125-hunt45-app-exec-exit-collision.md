@@ -15,7 +15,7 @@ kanban_title: 0428-322 · decide app exec exit-status
 priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1930, mcpdev80/baseharbor#1933]
+prs: [mcpdev80/baseharbor#1933]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "h
 - [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930), [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
+    **PR:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46832869549), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46832989294)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "h
 **Depends on:** none  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930), [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
+**PRs:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -80,7 +80,7 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `docs/de/reference/cli.md` (strictly the German mirror of the canonical app-exec section). The product behavior, regression test, and English canonical section are already present in PR #1930 and must not be rewritten in this correction. Do not modify bilingual application pages, scripts, or workflow files.
+- Owned files or areas: `docs/de/reference/cli.md` (strictly the German mirror of the canonical app-exec section). The product behavior, regression test, and English canonical section are carried by current PR #1933 (from the original PR #1930 candidate) and must not be rewritten in this correction. Do not modify bilingual application pages, scripts, or workflow files.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
