@@ -10,7 +10,7 @@ parent: ""
 owner: Luna (PO handoff disposition)
 kanban_status: review
 kanban_lane: review
-kanban_summary: "Refresh the read-only delta for PR #1912 at head 510aa808a1499806520ee4c4a1ec0f2546063eb1 against develop…"
+kanban_summary: "Refresh the read-only delta for PR #1912 at head 510aa808a1499806520ee4c4a1ec0f2546063eb1 against current develop…"
 kanban_title: 0428-365 · refresh PR 1912 delta
 priority: "high"
 depends_on: []
@@ -43,12 +43,15 @@ head_sha: 510aa808a1499806520ee4c4a1ec0f2546063eb1
 
 ## Goal
 
-Refresh the read-only delta for PR #1912 at head `510aa808a1499806520ee4c4a1ec0f2546063eb1` against develop `567b072639f163c286646979d092f4fa5bd27777`: 9 ahead / 14 behind, merge-base `59205b27`, and out-of-scope catalog change present. Run 46986324105 is still in progress; refresh the semantic decision after it terminates.
+Refresh the read-only delta for PR #1912 at head `510aa808a1499806520ee4c4a1ec0f2546063eb1` against current develop `567b072639f163c286646979d092f4fa5bd27777`. The PR is 9 commits ahead / 14 behind from merge-base `59205b274d004dc7c71bd6e114660e9c73440267`; PR checks on the exact head completed successfully, and GitHub reports BEHIND but MERGEABLE.
 
 ## Outcome and acceptance
 
-PR #1912 is at head `510aa808a1499806520ee4c4a1ec0f2546063eb1` against current develop `567b072639f163c286646979d092f4fa5bd27777`. Compare reports 9 ahead / 14 behind from merge-base `59205b27`; the candidate also changes out-of-scope `scripts/pr-gate-coverage.json`. Exact-head run 46986324105 is still in progress. Refresh the semantic integration decision after that run terminates; preserve the PO direction to remove the catalog change before acceptance.
+The exact current comparison reports no changed-path overlap between the PR and develop sides. PR-only paths are `cmd/baha/main.go`, `cmd/baha/main_test.go`, `cmd/baha/ux.go`, `internal/cli/cli.go`, `internal/cli/cli_test.go`, and `scripts/pr-gate-coverage.json`. Develop-only paths are `cmd/baha/app_perses_cli_test.go`, `docs/DEVELOPMENT_GUIDELINES.md`, `docs/de/DEVELOPMENT_GUIDELINES.md`, `scripts/pr-candidate-advisory.py`, `scripts/pr-candidate-gate-dispatch.py`, `scripts/pr-gate-plan.py`, `scripts/test_pr_candidate_advisory.py`, and `scripts/test_pr_gate_plan.py`. PR #1912 is open; GitHub merge state is BEHIND / mergeable, with no path overlap.
 
+Hosted run 46986324105 completed SUCCESS on exact PR head `510aa808a1499806520ee4c4a1ec0f2546063eb1`, against base `59205b274d004dc7c71bd6e114660e9c73440267`. Required Trusted Plan, PR Selected Checks, affected Go/CLI validation, selected Docker and rootless Podman data-capabilities gates passed. No independent review submission is present. The single catalog row `source.cmd_baha_ux_go` is authorized by the later PO disposition following Handoff 862; the earlier remove-row direction is revoked.
+
+The prior semantic-reversion concern was measured against older head/develop pairs and no longer follows from this current comparison: develop has no changed paths overlapping the current PR. A normal develop synchronization into the PR branch is the next scoped integration action. Verify the runnable-parent guard and tests remain on the resulting exact head, rerun required Hosted checks there, and obtain independent review before acceptance. Do not treat the old-base green run as current-base qualification.
 
 ## Scope
 
