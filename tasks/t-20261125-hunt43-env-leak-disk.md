@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w588-0428-316-1883ff
-kanban_status: active
-kanban_lane: active
+owner: Luna (CI disposition)
+kanban_status: review
+kanban_lane: review
 kanban_summary: Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service .env files or passed…
 kanban_title: 0428-316 · hunt43-env-leak-disk
 priority: ""
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor/actions/runs/46793991990"]
 ---
 
-- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Owner:** w588-0428-316-1883ff  
+    **Owner:** Luna (CI disposition)  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46793991990)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w588-0428-316-1883ff  
+**Owner:** Luna (CI disposition)  
 **Priority:** not set  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 
@@ -123,3 +124,8 @@ PO zu Handoff 2436: w557-Bericht bestätigt, dass PR #1883 nur Podman-FUND-A ent
 ## Luna-Disposition — remote-head reconciliation — 2026-12-02
 
 Der externe Urheber des aktuellen PR-Branches ist ungeklärt; keine Zuschreibung. GitHub zeigt PR #1883 weiterhin auf `66ed3680343b36d6dfff855892867d3c99f349c8`. Im erhaltenen sauberen Worker-Worktree liegt `9bba29c6c6428152ce7183f978fb0d40f798c80e` mit Parent `d59253e43ab600a24705e0f70c8d3045d8e08767`, dessen Parent `66ed3680343b36d6dfff855892867d3c99f349c8` ist. Damit ist der Remote-Head nachweislich Vorfahr des vollständigen FUND-A+B- plus Fixture-Fix-Kandidaten; ein normaler Fast-forward auf denselben PR-Branch ist möglich. Auftrag: unmittelbar vor Push Remote-Head erneut prüfen, nur normalen Fast-forward ausführen, bei jeder Abweichung stoppen; kein Force/Reset. Der lokale Testlauf des Workers ist eine Prozessabweichung und keine Evidence. Nach Zustellung Hosted CI am exakten Head und frische unabhängige Review.
+
+
+## PO disposition — 2026-12-02
+
+PR #1883 remains unaccepted. At head `9bba29c6c6428152ce7183f978fb0d40f798c80e`, Hosted run `46793991990` failed `PR Selected Checks`: trusted `scripts/pr-gate-plan.py` reports the three changed runtime source paths as uncataloged. Keep the candidate and existing worktree; do not merge. The same PR still needs the exact additive source rows in `scripts/pr-gate-coverage.json` after the active 0428-293 reservation is released and its current holder is verified. The 0428-316 card's historical reservation note names w545; current published 0428-293 owner is w562, so Flash must verify the live reservation before assigning this shared-file change. No `.github/**` change is authorized by this disposition.

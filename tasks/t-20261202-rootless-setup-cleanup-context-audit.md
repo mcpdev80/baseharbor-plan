@@ -7,9 +7,9 @@ areas: [runtime, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w592-0428-416-rootless
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether runApprovedRootlessSetup's Background-derived restoration context guarantees cleanup after a canceled or…"
 kanban_title: 0428-416 · Rootless setup cleanup audit
 priority: low
@@ -19,8 +19,9 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-416-rootless-setup-cleanup-context-audit.md
   - https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/rootless_bootstrap.go#L215-L260
 ---
 
@@ -28,17 +29,17 @@ evidence:
 
 Determine whether `runApprovedRootlessSetup`'s Background-derived restoration context guarantees cleanup after a canceled or failed setup tool, and whether that cleanup can exceed the caller's expected operation lifetime.
 
-- [ ] t-20261202-rootless-setup-cleanup-context-audit · 0428 runtime: assess rootless bootstrap cleanup bound #task #release/v0-4-28 #status/active #view/active #area/runtime #area/security #kind/review
+- [x] t-20261202-rootless-setup-cleanup-context-audit · 0428 runtime: assess rootless bootstrap cleanup bound #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** w592-0428-416-rootless · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/rootless_bootstrap.go#L215-L260)  
+    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-416-rootless-setup-cleanup-context-audit.md), [proof 2](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/rootless_bootstrap.go#L215-L260)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w592-0428-416-rootless  
+**Owner:** Luna (PO disposition)  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
