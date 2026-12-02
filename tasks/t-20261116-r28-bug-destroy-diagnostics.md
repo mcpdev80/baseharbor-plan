@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w562-0428-293-destroy1928
+kanban_status: active
+kanban_lane: active
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Owner:** w562-0428-293-destroy1928 · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w562-0428-293-destroy1928  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 

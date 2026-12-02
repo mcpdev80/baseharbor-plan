@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 
-kanban_status: planned
-kanban_lane: ready
+owner: w563-0428-316-dockerfundb
+kanban_status: active
+kanban_lane: active
 kanban_summary: Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service .env files or passed…
 kanban_title: 0428-316 · hunt43-env-leak-disk
 priority: ""
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** w563-0428-316-dockerfundb  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w563-0428-316-dockerfundb  
 **Priority:** not set  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 
