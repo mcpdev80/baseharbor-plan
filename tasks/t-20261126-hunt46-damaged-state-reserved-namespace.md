@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; no active worker)"
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "DamagedDeploymentNamespace (internal/deployment/damagedstate.go:266) iterates deployments/ children and calls…"
 kanban_title: 0428-328 · skip reserved damaged scan
 priority: ""
@@ -17,24 +17,25 @@ depends_on: [t-20261201-pr1918-podman-artifact-source-analysis]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1869"]
 sources: []
-blocker: ""
+blocker: "Owner-Entscheidung erforderlich: Die Karte verlangt laut eigener Disposition weiterhin, den gemeinsamen scripts/pr-gate-coverage.json-Overlap mit offenem PR #1918 zu klaeren. #1918 bleibt OPEN/BEHIND; 0428-292 ist fuer den noetigen Produktions-Scope blockiert. Keine Wiederaufnahme bis zur Aufloesung oder Freigabe."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918"]
 ---
 
-- [ ] t-20261126-hunt46-damaged-state-reserved-namespace · 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261126-hunt46-damaged-state-reserved-namespace · 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** Owner-Entscheidung erforderlich: Die Karte verlangt laut eigener Disposition weiterhin, den gemeinsamen scripts/pr-gate-coverage.json-Overlap mit offenem PR \#1918 zu klaeren. \#1918 bleibt OPEN/BEHIND; 0428-292 ist fuer den noetigen Produkt…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-pr1918-podman-artifact-source-analysis](t-20261201-pr1918-podman-artifact-source-analysis.md)  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
 **Source:** 
@@ -80,3 +81,5 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 ## Handoff to Codeman (2026-11-29)
 
 PR #1869 is open at 467913b72f07 and behind develop; Trusted Plan/Selected Checks failed. Recheck head and catalog mapping before correction.
+
+2026-12-02 Flash 2937 belegt, dass der Trusted-Plan-Fail am #1869-Head 467913b72f07ed9ee0ebbe3e981682e83753cbce vom 2026-11-26 vor dem candidate-coverage-Landing kam; stale-run allein ist kein Owner-Kataloggrund. Aktueller #1918 ist aber weiterhin OPEN/BEHIND bei bb65fbb4c9ecf19d5561731fa82107b7ac3a7199 und aendert dieselbe scripts/pr-gate-coverage.json. Die explizite PO-Sperre vom 2026-12-01 bleibt deshalb bestehen. Keine Lane, kein Merge und kein CI fuer #1869 bis zur Klaerung.
