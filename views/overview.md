@@ -13,7 +13,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | active | 8 |
 | review | 30 |
 | wait | 20 |
-| blocked | 31 |
+| blocked | 32 |
 | ready | 5 |
 | queued | 25 |
 | waiting | 183 |
@@ -128,6 +128,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261129-full-destroy-candidate-consent](../tasks/t-20261129-full-destroy-candidate-consent.md) | Demo: preserve explicit candidate consent in lifecycle gates | blocked | high | — | — | [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185) |
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | blocked | high | Luna (PO hold) | — | — |
 | [t-20261201-diagnose-213-eof-test-sensitivity](../tasks/t-20261201-diagnose-213-eof-test-sensitivity.md) | CLI: prove trust EOF test sensitivity | blocked | high | Luna (Owner decision) | — | [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920) |
+| [t-20261202-affected-go-shells](../tasks/t-20261202-affected-go-shells.md) | Install wrapper shells in PR affected Go test cell | blocked | high | — | — | [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
 
 ## Ready to assign
 
@@ -143,7 +144,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 114 open, 310 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 115 open, 310 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
