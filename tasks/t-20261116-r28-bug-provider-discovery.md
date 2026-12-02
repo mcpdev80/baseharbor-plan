@@ -7,7 +7,7 @@ areas: [wizard]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w399-0428-289-providers
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "J-Commerce has productdb (MongoDB), vectordb (pgvector Postgres), floci (local S3-compatible emulator); Wizard proposed six…"
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/planned #view/ready #area/wizard #kind/bug
     <!-- generated:card -->
-    **Owner:** w399-0428-289-providers · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w399-0428-289-providers  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
 **Source:** 
@@ -68,9 +68,16 @@ Run `baha app init` in original J-Commerce repository and compare Compose images
 - Validate the changed test is discovered and executed in the *real* appropriate hosted CI check with a positive path-selection proof; show that unrelated changes do not relaunch costly native suites. Capture exact commit SHA, test ID, check name, selector/trigger, run URL and assertion result. Never count a skipped, mocked-only or non-executed assertion as native PASS.
 - Where lifecycle behavior is supported for both engines, provide independent native Docker and rootless Podman verification, using existing acceptance/release qualification runs rather than adding duplicate heavyweight PR gates. Do not change gate/permission/security semantics merely to turn tests green.
 
+## Scope
+
+- Owned files or areas: `internal/repositoryinspect/capability_detection_runtime.go`, `internal/repositoryinspect/compose_analysis.go`, `internal/repositoryinspect/compose_detection.go`, `internal/repositoryinspect/w399_provider_discovery_repro_test.go`, `scripts/pr-gate-coverage.json`.
+- In scope: continue the existing PR #1880 candidate; resolve its current hosted `PR · Trusted Plan` failure, ensure the regression is selected and actually executes, then complete the documented red-first and provider-detection acceptance evidence on the resulting exact head.
+- Out of scope: `.github/**`, consent/auth/authorization changes, unrelated provider or wizard refactors, and bypassing Trusted Plan or required CI. If evidence shows a workflow-owned change is strictly required, report the exact missing owner-scope delta and stop only that portion.
+
 ## Dependencies and file ownership
 
-- Coordinate shared CLI, wizard, lifecycle and provider files with existing v0.4.28 CLI redesign owners; no competing writes or blanket permissions.
+- PR #1880 is the existing candidate; no dependency on another product PR. Live claim/session reconciliation found no active owner for the stale w399 claim.
+- Coordinate any discovered shared CLI, wizard, lifecycle or provider-file overlap before touching files outside the exact owned list above.
 
 ## Handoff
 
