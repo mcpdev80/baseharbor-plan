@@ -16,7 +16,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 266/427 · **Blocked:** 5 · **Waiting:** 42  
+    **Accepted tasks:** 267/427 · **Blocked:** 5 · **Waiting:** 42  
     **Blocker:** [t-20261121-trust-uninstall-false-green](../tasks/t-20261121-trust-uninstall-false-green.md) — Acceptance criterion 3 requires exact-candidate hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the sh…  
     **Blocker:** [t-20261125-hunt33-unguarded-git-sudo](../tasks/t-20261125-hunt33-unguarded-git-sudo.md) — Owner-Entscheidung erforderlich: PR \#1908 fehlt Coverage-Zeilen fuer cmd/baha/dev\_hosts.go und internal/development/pinned\_git\_archive.go. scripts/pr-gate-cove…  
     Plus 3 further blockers in the task list.  

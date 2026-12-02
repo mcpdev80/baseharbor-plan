@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (Maintainer disposition)
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify…"
 kanban_title: 0428-298 · hunt33-action-pins-audit
 priority: "normal"
@@ -19,20 +19,20 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv"]
-kanban_owner_hold: true
-kanban_followup_needed: "Read-only inventory is complete and evidence is published. Only the Maintainer may accept/close this PR-less diagnostic. Next trigger: Maintainer disposition; no workflow pin changes authorized by this card."
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv", "https://github.com/mcpdev80/baseharbor/tree/df7b974c0a3c4dc67d7595465f27bc710509acb8/.github/workflows"]
+kanban_owner_hold: false
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [x] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** Luna (Maintainer disposition) · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv), [proof 4](https://github.com/mcpdev80/baseharbor/tree/df7b974c0a3c4dc67d7595465f27bc710509acb8/.github/workflows)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (Maintainer disposition)  
@@ -107,3 +107,9 @@ The previous inventory measured develop `59205b274d004dc7c71bd6e114660e9c7344026
 The full read-only inventory and TSV are preserved at [report](../evidence/2026-12-01/0428-298-actionpins-refresh.md) and [line inventory](../evidence/2026-12-01/0428-298-actionpins-inventory.tsv). It contains 265 actual `uses:` references (248 full-SHA pins, 7 mutable version tags, 10 internal refs, 0 branches/unknown); the TSV also has one separator/comment row. The measured develop `96f18baafd6cf25705a6c6c13324ca5de06324a9` is a direct parent of current develop merge commit `64a16557d2a1493a15acbb8dffb464866c2471ee`. PR #1925 changed only `cmd/baha/app_perses_cli_test.go`, so the workflow inventory is unchanged at current develop. The seven mutable tags and corrected classification are reported as Owner-scope findings only; no workflow edit is authorized by this read-only card. Handoff is complete; await Maintainer acceptance/closure.
 
 2026-12-01 refresh: 265 refs, 248 immutable SHA pins, 7 mutable version tags, 10 internal, zero branches/unknown; exact inventory TSV linked. Findings are Owner-scope recommendations only.
+
+## Maintainer acceptance — 2026-12-02
+
+Independent Plan-only validation at Plan base `21a73da597bc0cb254b8abe62be452ac2176c6e2` confirms the refresh evidence is complete. At measured develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`, all 20 workflow files contain 265 `uses:` references, and the published TSV matches every reference by file, line, action, ref, and class: 248 immutable SHA pins, 7 mutable tags, 10 internal workflow refs, and zero branch or unknown refs. Current develop `df7b974c0a3c4dc67d7595465f27bc710509acb8` descends from that measured SHA; a fresh inventory there returns the same 20 files and counts. No workflow files changed between those SHAs.
+
+This accepts the read-only inventory only. The seven mutable tags remain Owner-scope findings; this card authorizes no pin repair, and no repair is included in this acceptance. Current Plan main `91cfa7b8e02e83e6ceeb1ed47510b5c78e269f0b` carries the Maintainer disposition hold as `planned` plus `kanban_owner_hold`; this acceptance resolves that hold and its follow-up notice. The repository's linked-follow-up policy remains applicable to future Blocked cards; this completed card is accepted/Closed and creates no follow-up work.
