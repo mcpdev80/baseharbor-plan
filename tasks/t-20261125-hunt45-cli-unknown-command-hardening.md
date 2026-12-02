@@ -1,40 +1,47 @@
 ---
 id: t-20261125-hunt45-cli-unknown-command-hardening
-card_number: "0428-325"
-card_short_title: "unknown-command exit-2"
+card_number: 0428-325
+card_short_title: unknown-command exit-2
 type: bug
 areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (review handoff)
-kanban_status: review
-kanban_lane: review
+owner: codeman-49f635a1
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1912]
+prs: ["mcpdev80/baseharbor#1912"]
+active_pr: 1912
+head_sha: b5155cb7f4a98f434801b3a9e744e1765592e8fb
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md"]
+kanban_scope: [cmd/baha/ux.go, internal/cli/cli.go, internal/cli/cli_test.go]
+kanban_acceptance: ["Address exact-head REVISE: At exact head b5155cb7f4a98f434801b3a9e744e1765592e8fb, acceptance is not met: internal/cli/cli_test.go:55-78 tests a namespace with Run=nil; lines 80-88 are a no-op (construct a Command, call unrelated SuggestClosest, return), so they cannot detect removal of the runnable-parent guard. Also the shared hint contract is incomplete: cli.go:185-198 formats helpPath hints inline, cli.go:492-516 retains a separate Levenshtein/ranking loop instead of sharing SuggestClosest, and cmd/baha/ux.go:55-60 builds another hint inline. Unify hint/distance construction and add an executable regression for a parent with both Run and Children asserting exit 2 plus suggestion, or a real static registration assertion."]
+quality_revise_head: b5155cb7f4a98f434801b3a9e744e1765592e8fb
+merge_heads: []
+codeman_claim: 49f635a1-eae8-4ca7-a530-127964598abb
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (review handoff)  
+    **Owner:** codeman-49f635a1  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (review handoff)  
+**Owner:** codeman-49f635a1  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 

@@ -1,7 +1,7 @@
 ---
 id: t-20261116-r28-bug-failed-apply-destroy
-card_number: "0428-286"
-card_short_title: "Recover failed apply destroy"
+card_number: 0428-286
+card_short_title: Recover failed apply destroy
 type: bug
 areas: [deployment]
 release: v0.4.28
@@ -15,12 +15,14 @@ kanban_title: 0428-286 · Recover failed apply destroy
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1929]
+prs: ["mcpdev80/baseharbor#1929"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46697287939"]
+active_pr: 1929
+head_sha: f748037466ea0f98b0c60cafe085aacfc67f32f3
 ---
 
 - [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/review #view/review #area/deployment #kind/bug

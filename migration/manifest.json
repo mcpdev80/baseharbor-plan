@@ -748,6 +748,11 @@
           "path": "tasks/t-20261106-r27-remote-up-cli-path.md",
           "kind": "task",
           "role": "primary"
+        },
+        {
+          "path": "tasks/t-20261202-shared-app-checkout-attachment.md",
+          "kind": "task",
+          "role": "primary"
         }
       ]
     },

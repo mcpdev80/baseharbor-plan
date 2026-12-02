@@ -8,11 +8,11 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 priority: normal
-owner: worker-3afd75c5(opencode)
-kanban_lane: planned
+owner: ""
+kanban_lane: blocked
 wait_reason: ""
 kanban_summary: "Two isolated homes/checkouts attach one app on Docker VM; A changes, B sees same IDs and current revision. Race same…"
-kanban_status: planned
+kanban_status: blocked
 kanban_title: 0427-059 · prove two workstations share
 depends_on: [t-20261017-release-0-4-27-updates, t-20261018-r27-maintenance-client, t-20261018-r27-public-surfaces, t-20261018-r27-stage-versions, t-20261018-r27-state-recovery, t-20261022-r27-ci-access]
 repos: [mcpdev80/baseharbor-demo]
@@ -20,26 +20,28 @@ prs: []
 sources: ["mcpdev80/baseharbor#777"]
 aliases: []
 early: true
-blocker: ""
+blocker: "Await Core follow-up 0428-423 for the missing explicit cross-checkout application-attachment path; then continue this card's bounded Demo fixture and Docker/rootless-Podman qualification."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md"]
 kanban_scope: [tests/team-authority, scripts/acceptance.sh, tests/gates.json, tests/gate-resources.json, .github/workflows/pr-config-matrix.yml]
 kanban_acceptance: ["Implement the callable shared-deployment path and a bounded two-client fixture for two isolated homes/checkouts attaching the same application. After A changes it, B observes the same server-assigned IDs and current revision.", "Cover concurrent mutation serialization, stale approval rejection, lost response and management restart without duplicate mutation, revoking A while preserving B, private target secrets never reaching clients, and cross-installation/equal-alias denial.", Name every exact test and fixture in the PR. Register the team-authority gate in the existing Demo gate/resource selectors and make tests/team-authority path changes select it through pr-config-matrix; the gate must execute real assertions without skips., Run the Demo PR gate on the exact Demo PR head with Docker. Then run the existing targeted-demo-acceptance workflow with runtime=both and demo_ref set to that same exact PR head; require successful Docker and rootless Podman/Quadlet evidence for the applicable gate., "Record exact Demo and Core SHAs, test IDs, selector route, trigger, and run URLs in the handoff. Preserve accepted predecessor interfaces and do not self-review or claim acceptance."]
-kanban_followup_needed: "shared-deployment attachment path is Core-side (out of this card Demo-only scope); see Blocked section"
+blocked_by: [t-20261202-shared-app-checkout-attachment]
 ---
 
-- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/planned #view/planned #area/acceptance #kind/acceptance
+- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/blocked #view/blocked #area/acceptance #kind/acceptance
     <!-- generated:card -->
-    **Owner:** worker-3afd75c5(opencode) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
+    **Blocker:** Await Core follow-up 0428-423 for the missing explicit cross-checkout application-attachment path; then continue this card's bounded Demo fixture and Docker/rootless-Podman qualification.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-maintenance-client](t-20261018-r27-maintenance-client.md), [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
+**Blocker follow-ups:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md)  
 **Required by:** [console-2](console-2-live-core-adapter-workflow-proofs.md), [t-20261018-r27-video-proof](t-20261018-r27-video-proof.md)  
-**Owner:** worker-3afd75c5(opencode)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -97,3 +99,7 @@ Plan PR [#130](https://github.com/mcpdev80/baseharbor-plan/pull/130) was closed 
 ## Owner disposition — 2026-12-02
 
 The Owner reactivated this v0.4.28 acceptance task and superseded the stale ghost-claim hold. The task remains limited to the two-client shared-deployment acceptance. It must deliver its test selector and exact-head Docker plus rootless Podman route in the task's PR; independent Quality acceptance and all required CI evidence remain mandatory.
+
+## Follow-up disposition — 2026-12-02
+
+Technical handoff claim `3afd75c5-30c5-4e20-898d-f2efec6b418c` confirmed that current Core `develop` `df7b974c0a3c4dc67d7595465f27bc710509acb8` has no callable explicit cross-checkout attachment path that lets the two Demo clients observe one server-owned application identity and revision. Accepted task 0427-014 / PR #1388 established the identity tuple (installation + application ID + Target + environment), but does not supply the needed callable local two-client path. No open, exact Core resolver exists. Created Core follow-up 0428-423 `t-20261202-shared-app-checkout-attachment` for that bounded prerequisite and linked it in `blocked_by`. This does not expand 0427-059's Demo file ownership: the Demo fixture, selector, and Docker/rootless-Podman qualification remain in 0427-059. Keep this card Blocked until 0428-423 is accepted, then resume its existing acceptance unchanged.

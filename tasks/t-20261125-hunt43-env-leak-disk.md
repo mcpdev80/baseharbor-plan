@@ -1,7 +1,7 @@
 ---
 id: t-20261125-hunt43-env-leak-disk
-card_number: "0428-316"
-card_short_title: "hunt43-env-leak-disk"
+card_number: 0428-316
+card_short_title: hunt43-env-leak-disk
 type: task
 areas: []
 release: v0.4.28
@@ -21,6 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor/actions/runs/46793991990"]
+active_pr: 1883
+head_sha: 9bba29c6c6428152ce7183f978fb0d40f798c80e
 ---
 
 - [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/review #view/review #kind/task
