@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: Luna (PO review)
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Establish whether PR #1876 is a safe first integration candidate whose source-catalog row could seed develop and remove PR…"
 kanban_title: "0428-396 · assess PR 1876 merge order"
 priority: high
@@ -19,11 +19,11 @@ prs: [mcpdev80/baseharbor#1876]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md"]
 ---
 
-- [ ] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
+- [x] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.c
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO review)  
@@ -70,3 +70,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, PR comments/r
 - Shared files: none; do not touch the PR or catalog.
 
 PO zu Flash-Handoff 2433: Bericht bestätigt #1876 als vorgelagerte Catalog-Registrierung für #1877; beide PRs sind hinter develop, #1876 hat kein bestätigtes unabhängiges Review. Diagnose zur Abnahme, kein Mergeauftrag.
+
+Abgeschlossen ist nur die Read-only-Diagnose 0428-396. #1876 bleibt offen; vor jeder Merge-Entscheidung sind Rebase/CI und unabhängiges Review zu verifizieren.
