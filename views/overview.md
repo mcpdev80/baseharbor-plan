@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 9 |
+| active | 10 |
 | review | 27 |
 | wait | 15 |
 | blocked | 16 |
-| ready | 34 |
+| ready | 33 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -32,6 +32,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md) | 0428 hunt H-V37: reject cross-permission service duplication | active | not set | w554-0428-308-plannercorr | — | [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904) |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | active | not set | w577-0428-316-1883fix | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
+| [t-20261202-hunt42-controlplane-shutdown-context-audit](../tasks/t-20261202-hunt42-controlplane-shutdown-context-audit.md) | 0428 runtime: assess aggregate control-plane shutdown bound | active | low | w580-0428-409-ctrlplane | — | — |
 | [t-20261202-hunt42-otlp-realization-context-audit](../tasks/t-20261202-hunt42-otlp-realization-context-audit.md) | 0428 hunt H-V42: assess OTLP realization diagnostic cancellation | active | low | w579-0428-408-otlprealization | — | — |
 
 ## Ready for review
@@ -144,7 +145,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | ready | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261202-coreupdate-provider-cancellation-audit](../tasks/t-20261202-coreupdate-provider-cancellation-audit.md) | 0428 runtime: assess native provider update cancellation semantics | ready | low | — | — | — |
-| [t-20261202-hunt42-controlplane-shutdown-context-audit](../tasks/t-20261202-hunt42-controlplane-shutdown-context-audit.md) | 0428 runtime: assess aggregate control-plane shutdown bound | ready | low | — | — | — |
 
 ## By release
 

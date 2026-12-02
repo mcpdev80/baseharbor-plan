@@ -7,9 +7,9 @@ areas: [runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w580-0428-409-ctrlplane
+kanban_status: active
+kanban_lane: active
 kanban_summary: Determine the real aggregate shutdown delay and cancellation behavior when serveControlPlaneServers uses detached five-second…
 kanban_title: 0428-409 · Control-plane shutdown audit
 priority: low
@@ -28,18 +28,17 @@ evidence:
 
 Determine the real aggregate shutdown delay and cancellation behavior when `serveControlPlaneServers` uses detached five-second contexts to stop the docs and control-plane servers after its parent run context is canceled.
 
-- [ ] t-20261202-hunt42-controlplane-shutdown-context-audit · 0428 runtime: assess aggregate control-plane shutdown bound #task #release/v0-4-28 #status/planned #view/ready #area/runtime #kind/review
+- [ ] t-20261202-hunt42-controlplane-shutdown-context-audit · 0428 runtime: assess aggregate control-plane shutdown bound #task #release/v0-4-28 #status/active #view/active #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w580-0428-409-ctrlplane · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/controlplaneruntime/server_run.go#L492-L529)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w580-0428-409-ctrlplane  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
