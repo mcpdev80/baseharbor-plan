@@ -7,9 +7,9 @@ areas: [ci, coordination]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "worker-0428-216"
+kanban_status: active
+kanban_lane: active
 kanban_summary: Produce a current read-only evidence inventory of open BaseHarbor PRs associated with v0.4.28 cards so stale base refs and…
 kanban_title: 0428-216 · PR base audit
 priority: normal
@@ -28,18 +28,17 @@ active_pr: ""
 head_sha: ""
 ---
 
-- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/coordination #kind/task
+- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/active #view/active #area/ci #area/coordination #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** worker-0428-216 · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** worker-0428-216  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -89,6 +88,12 @@ If a hop would require touching a file an Owner rail owns, stop at that PR, reco
 Evidence: `evidence/r28-welle4-2026-11-21/stale-pr-hop-and-baserefs/round-1.md`. No product commit by this card is
 expected; if one appears, the card was exceeded.
 
+Round 2 census published 2026-12-02: `evidence/r28-welle4-2026-12-02/stale-pr-hop-and-baserefs/round-2.md`. 30 open
+non-draft BaseHarbor PRs censused against develop `df7b974c0a3c4dc67d7595465f27bc710509acb8`: 7 descendants, 23 active
+unmerged lanes with correct base refs (develop), and one Owner-scope `main`-base guard PR (#1909). No stale hop remains
+actionable; all hops/base-edits are superseded by the Owner disposition 2026-12-02. Read-only; no product commit. This
+card is complete pending Maintainer acceptance.
+
 COMMISSIONED from hunt H-V25: metadata + hop sweep over our own PRs, hard-bounded to PRs whose card has no live session (no force-push under a working lane).
 
 ## Status reconciliation history (2026-11-27)
@@ -97,6 +102,8 @@ Prior wait reason retained verbatim: `w390 END_DONE: corrected census is 17 open
 
 
 2026-12-02 Disposition: Kein Worker-Dispatch, bis der Multi-PR-Auftrag auf normale forward-only Develop-Merges und konkrete PR-Scopes begrenzt ist; der dokumentierte Force-Push-Pfad widerspricht der geltenden Coordinator-Regel.
+
+2026-12-02 Worker (0428-216): read-only census implemented and published on Plan main; plan.py render + check pass. Census of 30 open PRs done, no hop performed. Awaiting Maintainer acceptance.
 
 ## Owner disposition — 2026-12-02
 
