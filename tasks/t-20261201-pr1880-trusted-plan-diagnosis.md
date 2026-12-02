@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: Luna (PO review)
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Establish the current root cause of PR #1880's trusted-plan and selected-check failures, then identify the smallest safe next…"
 kanban_title: "0428-392 · diagnose PR 1880 gate"
 priority: high
@@ -19,11 +19,11 @@ prs: [mcpdev80/baseharbor#1880]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1880"]
 ---
 
-- [ ] t-20261201-pr1880-trusted-plan-diagnosis · CI: diagnose PR 1880 Trusted Plan blocker #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
+- [x] t-20261201-pr1880-trusted-plan-diagnosis · CI: diagnose PR 1880 Trusted Plan blocker #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1880"]
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO review)  
@@ -72,3 +72,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating c
 Current exact head, failing run/job evidence, relation to 0428-388, and one bounded next action. Newest first.
 
 PO zu Flash-Handoff 2428: Read-only-Bericht zeigt fehlende Base-SOURCE-Zeilen auf #1880 und aktuelle Produktänderung im PR. 0428-388 ist der mögliche dauerhafte Same-PR-Pfad; keine PR-Qualifikation oder Mergefreigabe. Bericht unter coordinator/evidence/handoff-2026-12-01/pr1880-trusted-plan-diagnosis.md.
+
+Abgeschlossen ist nur die Read-only-Diagnose 0428-392. Die Produktkarte 0428-289 und PR #1880 bleiben separat offen.
