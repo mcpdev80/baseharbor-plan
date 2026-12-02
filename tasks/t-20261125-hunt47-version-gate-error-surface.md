@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (PO disposition)
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: high
@@ -18,24 +18,23 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1901]
 sources: []
 blocker: ""
-wait_reason: "Warten auf unabhängigen Review und qualifizierte Landung von 0428-367; danach PR #1901 normal mit develop integrieren und Native-Plan sowie Candidate-Gates am exakten neuen Head erneut prüfen."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844", "https://github.com/mcpdev80/baseharbor/actions/runs/46493412225", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/wait #view/wait #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** high  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Waiting:** Warten auf unabhängigen Review und qualifizierte Landung von 0428-367; danach PR \#1901 normal mit develop integrieren und Native-Plan sowie Candidate-Gates am exakten neuen Head erneut prüfen.  
-    **Needs:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46493412225), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md), [proof 13](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md), [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
