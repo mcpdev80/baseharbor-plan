@@ -7,9 +7,9 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w620-0428-272-272codexfix
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936"]
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
+- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** w620-0428-272-272codexfix · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w620-0428-272-272codexfix  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
 **Source:** 
@@ -55,13 +56,13 @@ A PR that changes the local-runtime / trusted-authority seam is qualified by at 
 
 ## Acceptance
 
-1. A PR touching `internal/operatorauth/local_runtime.go` (or `authorization.go`) selects at least one native runtime gate for Docker and one for rootless Podman, visible in the plan artifact of the exact-head run.
-2. A PR touching an unrelated path (for example `internal/metrics/**`) still does NOT select that runtime gate, so the escalation stays precise instead of broadening every PR.
-3. The existing planner tests cover both directions in the same PR, registered in the CI group that executes the `scripts/pr-gate-plan.py` tests; the evidence names the job, trigger and run URL for both selections (AGENTS 5.3).
+1. A trusted-catalog-covered PR touching `internal/operatorauth/authorization.go` resolves to the required Docker and rootless Podman native runtime gates in the final plan artifact; verify the catalog result after all planner overrides, not only an intermediate routing branch.
+2. A catalog-resolved unrelated source path that should not select these authority runtime gates stays resolved and does not select them; an unresolved fixture is not valid negative evidence.
+3. Regression tests cover both routes in this PR and run in the existing planner validation job. Record test -> job -> trigger -> exact-head result and the run URL (AGENTS 5.3).
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/test_pr_gate_plan.py` (this correction only). Do not edit workflow files; report any necessary additional write-set to Luna first.
+- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/pr-gate-coverage.json`, `scripts/test_pr_gate_plan.py` (this correction only). Update the trusted catalog only as needed to make the required source routing correct. Do not edit workflow files; report any necessary additional write-set to Luna first.
 - Shared files: `.github/workflows/ci.yml` only if a dispatch wiring change is unavoidable — that file is Owner scope and must be reported as a finding with file:line, not edited by a lane.
 
 ## Handoff
@@ -81,3 +82,10 @@ LobeHub BHR-7 is paused. Existing workspace: /home/marcel/lobehub-work/agents/fl
 ## Independent review handoff — 2026-12-02
 
 Codex returned BLOCK on PR #1936 at `89917d15aaf881b0225739060258813a0e4fd8f3`; no merge occurred. Finding 1: `internal/operatorauth/authorization.go` is absent from `OPERATORAUTH_POLICY_FILES`, so it does not select both `atomic/docker/lifecycle` and `atomic/podman/lifecycle`. Finding 2: add the metrics-only negative case asserting `selected_gates == []`. Existing hosted Run 46864149317 is green but does not close either gap. Correction must stay on PR #1936, use a fresh isolated worker lane and these two exact files, then run Hosted checks on the new exact head to terminal. Independent review and all required gates remain mandatory.
+
+
+## PO disposition — independent re-review round 2 (2026-12-02)
+
+Independent Codex re-review of PR #1936 at exact head `d1060938e65625ab64b25c74643608c3e2ba3a9d` returned **BLOCK**; PR remains OPEN and unmerged. Run `46874978268` is green on that SHA, including `PR Selected Checks`, `PR · Native gate plan`, `PR · Candidate-added checks`, and `PR · Focused Python`, but does not close the findings. The trusted coverage catalog overrides the intermediate planner route: the actual `authorization.go` input resolves only to Docker `data-capabilities` and omits the required Podman route. The metrics-only regression fixture is uncataloged/unresolved and returns an empty gate list even on the pre-fix planner, so it does not prove a resolved no-gate route.
+
+Reopen the same PR for correction. The owned scope now includes the trusted coverage catalog together with the planner and its tests; keep workflow and product files out of scope. The correction must validate final catalog-resolved routing and use a resolved negative fixture that fails against the old planner. After correction, run required Hosted checks on the exact new head to terminal and request a fresh independent review. No approval or merge is authorized by this disposition.
