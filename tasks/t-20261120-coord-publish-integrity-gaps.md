@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w628-0428-175-175integrity
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Every published planning text passes the same integrity gates a dispatched payload passes, and the watch registry can be cleaned…"
 kanban_title: 0428-175 · card-status.py bypasses the
 priority: ""
@@ -23,16 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261120-coord-publish-integrity-gaps · Coordinator tooling: card-status.py bypasses the payload integrity gates; watch.py rm signature unusable #task #release/v0-4-28 #status/active #view/active #kind/maintenance
+- [ ] t-20261120-coord-publish-integrity-gaps · Coordinator tooling: card-status.py bypasses the payload integrity gates; watch.py rm signature unusable #task #release/v0-4-28 #status/planned #view/ready #kind/maintenance
     <!-- generated:card -->
-    **Owner:** w628-0428-175-175integrity  
+    **Owner:** unassigned  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w628-0428-175-175integrity  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -73,3 +74,8 @@ delegate statt selbst: die beiden defekte habe ich gemessen (card-status.py laes
 
 
 2026-12-02 Aufbereitung: Beide Scope-Dateien sind im gemeinsamen Checkout geändert. 0428-175 bleibt daher wait; keine Lane darf den aktuellen Arbeitsstand überschreiben.
+
+
+## PO-Disposition after V2 3258 — 2026-12-02
+
+Owner-directed restart is authorized through an isolated Coordinator worktree from `5eb4c42b7`. w628 was safely released without edits; the dirty primary checkout remains untouched, and its 335-line diff is preserved at `coordinator/evidence/handoff-2026-12-02/w627-coordinator-delta/uncommitted-175-targets.patch`. Clear the stale w628 claim and return this card to planned for Flash to dispatch the prepared w630 mission in an isolated worktree. Preserve both dirty primary files, do not merge into the primary checkout, and do not push or run CI.
