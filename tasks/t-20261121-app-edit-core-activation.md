@@ -27,6 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44890430911", "h
     <!-- generated:card -->
     **Owner:** coordinator · **Priority:** high  
     **PR:** [baseharbor#1735](https://github.com/mcpdev80/baseharbor/pull/1735)  
+    **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44890430911), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1735), [proof 3](https://github.com/mcpdev80/baseharbor/commit/72ebc9d10ec247f24853af579655fd95c387214b), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/app-edit-core-activation/round-2.md)  
     <!-- /generated:card -->
 
