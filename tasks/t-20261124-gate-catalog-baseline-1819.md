@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; no active worker)"
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Unblock #1819 / card 0428-181 (identity dashboard catalog consumer). Exact head 69f76b94 fails Trusted Plan because three…"
 kanban_title: "0428-273 · add #1819 catalog rows"
 priority: ""
@@ -19,22 +19,21 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45320885286"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45320885286", "https://github.com/mcpdev80/baseharbor/pull/1822"]
 ---
 
-- [ ] t-20261124-gate-catalog-baseline-1819 · CI/catalog: add #1819 source rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [x] t-20261124-gate-catalog-baseline-1819 · CI/catalog: add #1819 source rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker)  
-    **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45320885286)  
+    **Owner:** unassigned  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45320885286), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1822)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -81,3 +80,5 @@ Prep evidence remains in evidence/w376-0428-273-1819pre/akte.md. Disjoint prepar
 ## Current PR state — 2026-11-30
 
 Product [#1819](https://github.com/mcpdev80/baseharbor/pull/1819) is CLOSED without merge at `b3c5055ad2566b639c2b0d4f4c2848b045221ebf`. The catalog rows previously recorded as merged through #1822 remain historical evidence; compare the underlying 0428-181 acceptance against current Perses work before determining any remaining scope. Do not infer that #1819 merged or that #1812 requires serializing unrelated work.
+
+2026-12-02 verifiziert: Merge-Commit 90086a1f938e106171b08c76e9bcbc98d89d1de4 enthaelt exakt die drei geforderten #1819-Coverage-Zeilen mit Docker- und Podman-data-capabilities surfaces. Nur diese Katalogkarte ist angenommen; #1819 Produkt-PR wurde nicht gemerged oder akzeptiert.
