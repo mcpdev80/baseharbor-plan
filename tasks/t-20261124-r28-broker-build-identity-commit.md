@@ -34,6 +34,7 @@ evidence:
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
+**Required by:** [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
 **Owner:** codex-broker-desktop  
 **Priority:** normal  
 **PRs:** none  
