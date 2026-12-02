@@ -7,7 +7,7 @@ areas: [cli, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: codex-vnext-r28
+owner: luna-quality
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
@@ -19,29 +19,30 @@ prs: ["mcpdev80/baseharbor-plan#299"]
 sources: []
 blocker: ""
 wait_reason: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299", "https://github.com/mcpdev80/baseharbor/actions/runs/46907463711"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299", "https://github.com/mcpdev80/baseharbor/actions/runs/46907463711", "https://github.com/mcpdev80/baseharbor-plan/actions/runs/46944229775"]
 created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T07:40:16Z"
 resolution: ""
 active_pr: 299
-head_sha: 82ab8e37e8e58e33706daa6447deb1e0fccc2d39
+head_sha: df40090cbc302f804a44d7eae56ac5cf06264820
 kanban_scope: [scripts/plan.py, scripts/tests/test_plan.py, scripts/witness.py, migration/witness/records.json, evidence/handoff-2026-12-02/w618/guard-scope-decision-3076.md]
 kanban_acceptance: [Require a verified merge of the previously reviewed PR head for new acceptance., Report base ancestry for current open PRs., "Cover missing, unmerged, mismatched and valid witnesses with focused regressions."]
-kanban_repository: "mcpdev80/baseharbor-plan"
+kanban_repository: mcpdev80/baseharbor-plan
+merge_heads: ["mcpdev80/baseharbor-plan#299@df40090cbc302f804a44d7eae56ac5cf06264820"]
 ---
 
 - [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/review #view/review #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** codex-vnext-r28 · **Priority:** high  
+    **Owner:** luna-quality · **Priority:** high  
     **PR:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46907463711)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46907463711), [proof 3](https://github.com/mcpdev80/baseharbor-plan/actions/runs/46944229775)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codex-vnext-r28  
+**Owner:** luna-quality  
 **Priority:** high  
 **PRs:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
 **Source:** 
@@ -93,3 +94,5 @@ No implementation, PR, merge or acceptance claimed. Owner instruction on 2026-12
 Existing Plan PR #299 was updated without force to `1c19fc833f06a41ef80869a6bc788f581eb1c496`. The worker candidate keeps the existing Plan validation workflow. Its 81 local Plan tests passed, including the cases for changing the reviewed head or removing the PR during acceptance. Hosted validation and independent review of this head are pending. Merge and closure require the Quality route.
 
 The current review candidate is `82ab8e37e8e58e33706daa6447deb1e0fccc2d39`. Its 82 local Plan tests passed, including a card rename combined with a release change during acceptance. No merge or release is claimed.
+
+Hosted Plan validation passed on `df40090cbc302f804a44d7eae56ac5cf06264820` in run 46944229775. Independent Quality review confirmed the two-line fixture context repair on this head. Only task metadata has changed on main since the candidate base. Integration awaits Luna Quality; the card remains open.

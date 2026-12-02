@@ -11,10 +11,10 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 5 |
-| review | 31 |
+| review | 32 |
 | wait | 20 |
 | blocked | 33 |
-| ready | 6 |
+| ready | 5 |
 | queued | 25 |
 | waiting | 183 |
 | backlog | 7 |
@@ -37,7 +37,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261116-r28-bug-capability-permissions](../tasks/t-20261116-r28-bug-capability-permissions.md) | Scope inferred provider grants | review | high | Luna (PO review) | — | [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864) |
 | [t-20261116-r28-bug-failed-apply-destroy](../tasks/t-20261116-r28-bug-failed-apply-destroy.md) | Recover failed apply destroy | review | critical | Luna (CI disposition) | — | [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929) |
 | [t-20261116-r28-bug-installation-reset-recovery](../tasks/t-20261116-r28-bug-installation-reset-recovery.md) | Unblock full installation reset | review | critical | Luna (Codex review + Podman evidence pending) | — | [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927) |
-| [t-20261121-base-branch-provenance-loss](../tasks/t-20261121-base-branch-provenance-loss.md) | Require PR merge evidence | review | high | codex-vnext-r28 | — | [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299) |
+| [t-20261121-base-branch-provenance-loss](../tasks/t-20261121-base-branch-provenance-loss.md) | Require PR merge evidence | review | high | luna-quality | — | [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299) |
 | [t-20261122-footprint-human-surface-doc-gaps](../tasks/t-20261122-footprint-human-surface-doc-gaps.md) | Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract | review | normal | 0847d100 (finalhop 7880a8f6 laeuft) / Coordinator | — | [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783) |
 | [t-20261122-target-create-operator-auth-decision](../tasks/t-20261122-target-create-operator-auth-decision.md) | Implement the approved target.create operator authorization route | review | high | codex-luna-ch | — | [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934) |
 | [t-20261124-gate-catalog-baseline-1816](../tasks/t-20261124-gate-catalog-baseline-1816.md) | CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json | review | not set | w51-0428-261-catalog | — | [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817) |
@@ -46,6 +46,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | review | not set | Luna (CI disposition) | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | review | high | codex-luna-ch | — | [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933) |
 | [t-20261125-hunt45-cli-unknown-command-hardening](../tasks/t-20261125-hunt45-cli-unknown-command-hardening.md) | CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents | review | not set | Luna (review handoff) | — | [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912) |
+| [t-20261126-hunt46-never-delivered-proof-leak](../tasks/t-20261126-hunt46-never-delivered-proof-leak.md) | 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) | review | normal | luna-quality | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868) |
 | [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | review | not set | Luna (PO review) | — | [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926) |
 | [t-20261129-candidate-only-pr-gates](../tasks/t-20261129-candidate-only-pr-gates.md) | CI: require candidate-only PR gates additively | review | high | Luna (handoff; final-head review pending) | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 | [t-20261129-pr-union-gate-execution](../tasks/t-20261129-pr-union-gate-execution.md) | 0428-356 CI: execute focused union gates on PRs | review | high | Luna (handoff; final-head review pending) | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
@@ -138,7 +139,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261120-gate-catalog-ci-fast-check](../tasks/t-20261120-gate-catalog-ci-fast-check.md) | 0428-205 · Wire ci-fast-check into the release gate catalog | ready | normal | — | — | [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774) |
 | [t-20261121-stale-pr-hop-and-baserefs](../tasks/t-20261121-stale-pr-hop-and-baserefs.md) | 0428-216 hop the stale PRs of our cards and fix their base refs | ready | normal | — | — | — |
 | [t-20261122-runtime-image-registry-artifact-unknown](../tasks/t-20261122-runtime-image-registry-artifact-unknown.md) | Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) | ready | high | — | [t-20261124-r28-release-candidate-testonly-binary](../tasks/t-20261124-r28-release-candidate-testonly-binary.md) | [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) |
-| [t-20261126-hunt46-never-delivered-proof-leak](../tasks/t-20261126-hunt46-never-delivered-proof-leak.md) | 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) | ready | normal | — | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868) |
 
 ## By release
 
