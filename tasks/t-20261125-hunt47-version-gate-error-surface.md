@@ -47,45 +47,38 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 
 Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer BaseHarbor) and what to do next.
 
-## Scope
+## Scope — same-PR develop integration and exact-head requalification (2026-12-02)
 
-- Execution: read-only
-## Scope — current bounded read-only round (2026-12-01)
+- Execution: normal develop merge into existing PR #1901, Hosted qualification, and forward-only same-card corrections only where current exact-head evidence proves they are required.
+- 0428-367 / PR #1924 has landed. Luna verified PR #1901 OPEN at head `08510d6bc1efaf4a5d15748ef440088e16aeeb64`; current `develop` is `df7b974c0a3c4dc67d7595465f27bc710509acb8`. Refresh both refs before acting.
+- In a fresh isolated worktree on the existing PR branch, verify lane Git identity and clean state, fetch origin, then integrate with ordinary `git merge origin/develop` and a normal push. Preserve all prior changes. On any merge conflict or foreign-head mismatch, stop and report; no force push, cherry-pick, or history rewrite.
+- The ordinary PR update must trigger the existing Hosted workflow. The assigned worker observes the resulting required checks on the exact new head through terminal status and records run ID, head SHA, failing job/log lines, and Docker/Podman execution or skip status. No local test run and no manual broad CI dispatch.
+- Do not repeat the already completed read-only diagnosis by w483. If exact post-merge required checks pass, hand off the qualified candidate for independent review. If they fail, make only the narrow, forward-only correction already authorized by this card and directly supported by those exact logs. Existing authorization covers the specified source/test path mappings and planner regressions, plus test-only isolation at the identified `cmd/baha/app_perses_cli_test.go` cases. No broad fallback, package wildcard, unrelated catalog rows, `.github/**`, workflow change, or new runtime gate. If evidence points outside those paths or a conflicting writer exists, stop and return the exact evidence to Luna before editing.
+- No acceptance or merge in this task round. A fresh independent Codex review of the final exact SHA and all required green Hosted checks remain mandatory.
 
-- Inspect only open PR #1901 at head 08510d6bc1efaf4a5d15748ef440088e16aeeb64, current develop df7b974c0a3c4dc67d7595465f27bc710509acb8, and existing Hosted failure evidence, including Run 46508881423. The 2026-12-01 live PR and develop refs were reverified by Luna before dispatch; Run 46508881423 predates this develop baseline and must be labeled stale where base-bound.
-- Determine which current failures are explained by coverage classification, missing executable gate declarations, stale integration inputs, or unrelated runner behavior. Cite exact job names, log lines, source file:line and candidate/base SHAs.
-- Recommend the narrowest next step for the existing card. Keep prior implementation ideas as historical context only.
-- No edits, tests, CI triggers/reruns, PR operations, checkout, or product changes. No write set; a worktree is unnecessary.
-- Stop if PR head differs from 08510d6bc1efaf4a5d15748ef440088e16aeeb64 or develop differs from df7b974c0a3c4dc67d7595465f27bc710509acb8; report measured refs and wait for Luna. No new checks or PR actions.
+## Acceptance — post-merge qualification
 
-## Acceptance
-## Acceptance — current diagnostic round
-
-- Report the exact current PR head and develop SHA, the terminal run and each relevant failing job.
-- For every actionable failure, distinguish candidate defect from trusted-base/runner state and cite exact evidence; do not infer a fix from a failed summary alone.
-- Give one narrow recommendation and state explicitly that no changes or checks were performed.
-- Do not accept the implementation task; this handoff only completes the read-only diagnosis round.
+- Existing PR #1901 is based on current `develop` through an ordinary merge and remains the only candidate for this card.
+- Exact-head Hosted evidence establishes whether the 0428-367 trusted-base correction resolves the prior `PR · Native gate plan` / `PR · Candidate-added checks` failures. All required checks reach terminal success; no skipped required gate is counted as passing.
+- If a same-card correction is required, it stays within the approved paths, includes its regression and exact mapping in this same PR, and is requalified on the resulting exact SHA.
+- Version-gate messages still identify mismatch direction and next action, fail closed, and preserve the existing version gate behavior.
+- The final exact SHA is ready for independent Codex review; this handoff does not accept or merge it.
 
 ## Required checks
-## Required checks
 
-- Read-only evidence inspection only; no tests, CI, or PR actions are authorized in this round.
+- Hosted `PR Selected Checks` / integration 15368, `PR · Native gate plan`, `PR · Candidate-added checks`, and any other required checks selected for the final exact head.
+- Existing relevant Go/package and test-mapping checks must pass. Preserve Docker and rootless Podman selected gates where the planner requires them; a skipped required gate blocks acceptance.
+- The lane that pushes the PR update monitors its own run to terminal and records exact SHA, run ID, job outcomes, and failure evidence. No local test execution.
 
 ## Dependencies and file ownership
-## Dependencies and file ownership
 
-- Owned files or areas: none; GitHub metadata, hosted logs/artifacts and immutable source trees only.
-- Shared files: none; no checkout or changes.
+- Existing PR #1901 is the only integration candidate. Current task-level authorized paths are the exact catalog/planner/test paths already listed in the PO dispositions below; test-only isolation is limited to the identified dashboard tests in `cmd/baha/app_perses_cli_test.go`.
+- Shared files remain subject to live writer checks and serial integration. Preserve rows already qualified by other open PRs. Any conflict or new path needs a separate Luna disposition.
 
 ## Handoff
-## Handoff
 
-Current round after Luna rebaseline: read-only diagnosis of open PR #1901 at 08510d6bc1efaf4a5d15748ef440088e16aeeb64 against develop df7b974c0a3c4dc67d7595465f27bc710509acb8 (both reverified 2026-12-01). Starting evidence includes Run 46508881423 from the prior develop baseline; inspect it as historical and identify any existing current-head runs. Re-measure both refs before analysis; stop if either changed. No implementation, tests, CI triggers, or PR actions.
+Refresh live PR/develop refs and active claims, merge current develop normally, and qualify the exact resulting PR head with Hosted CI. Return only measured evidence and any narrowly actionable failure; no broad diagnosis, acceptance, or merge.
 
-
-## PO rebaseline after 0428-367 merge — 2026-12-02
-
-Flash's read-only ref check (handoff 2690) confirmed PR #1901 remains OPEN at `08510d6bc1efaf4a5d15748ef440088e16aeeb64`; the task's pinned develop changed because PR #1924 / 0428-367 merged. Luna reverified current develop as `df7b974c0a3c4dc67d7595465f27bc710509acb8`. Resume only the same bounded read-only diagnosis against these exact refs. If either ref changes, stop and report. No edits, tests, CI triggers/reruns, or PR operations.
 
 ## Recovery provenance
 
@@ -203,3 +196,8 @@ W483s read-only Diagnose ist unter `evidence/2026-12-01/0428-351-gate1901-refres
 #1924/0428-367 verändert nur den Candidate-added-Dispatcher und dessen Tests. Es kann den zweiten Fehler beheben, doch der unabhängige Native-gate-plan-Fehler bleibt davon unbewiesen. Die #351-Akte zeigt außerdem, dass Candidate-Plan und Trusted-Plan verschiedene Lifecycle-Mengen auswählten. Ich lasse #351 auf `wait` bis 0428-367 unabhängig reviewed und gelandet ist; danach auf #1901 `git merge origin/develop` und die aktuelle Trusted-Plan-/Candidate-Gate-Auswahl am exakten neuen Head erneut prüfen. Erst dann entscheiden, ob eine zusätzliche gezielte Planner-/Katalogkarte nötig ist. Keine Gate-Abschwächung, keine Abnahme.
 
 0428-367 is accepted after verified merge of PR #1924 (develop=df7b974). No live claim exists for #1901; clear Luna PO owner so Flash can assign the existing bounded read-only recheck. Task contract forbids edits, tests, CI runs and PR operations; its previous develop pin is stale and must be reconciled by Luna before any substantive diagnostic continuation.
+
+
+## PO-Disposition after 0428-367 landing — 2026-12-02
+
+The bounded read-only diagnosis is complete in w483 evidence. PR #1924 / 0428-367 is merged, so #1901 now proceeds to normal develop integration and exact-head Hosted requalification. Handoff 2694's request to avoid another stale diagnosis is accepted within the existing task contract: first measure current refs/claims, merge develop normally, then let current required-gate evidence determine whether any already authorized same-card correction is needed. No independent scope expansion is approved.
