@@ -7,9 +7,9 @@ areas: [runtime, development]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w587-0428-412-goadapter
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Determine whether the Go development adapter's five-second diagnostic call from context.Background() after apply failure delays…"
 kanban_title: 0428-412 · Go adapter diagnostic audit
 priority: low
@@ -29,17 +29,18 @@ evidence:
 
 Determine whether the Go development adapter's five-second diagnostic call from `context.Background()` after apply failure delays cancellation or obscures the original error, and whether detaching diagnostics is necessary in this development-only path.
 
-- [ ] t-20261202-goadapter-diagnostic-context-audit · 0428 hunt H-V42: assess Go adapter diagnostic cancellation #task #release/v0-4-28 #status/active #view/active #area/development #area/runtime #kind/review
+- [ ] t-20261202-goadapter-diagnostic-context-audit · 0428 hunt H-V42: assess Go adapter diagnostic cancellation #task #release/v0-4-28 #status/planned #view/ready #area/development #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** w587-0428-412-goadapter · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/development/goadapter/adapter.go#L295-L330), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w587-0428-412-goadapter  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -77,3 +78,5 @@ Link the report, measured develop SHA, caller/error trace, and disposition. This
 ## Source evidence
 
 H-V42 F5 identifies detached Background-derived probes as a systematic cancellation question. Current develop contains a five-second Background diagnostics context in `internal/development/goadapter/adapter.go:314`; this card is limited to that development adapter.
+
+2026-12-02 claim reconcile: prior owner w587-0428-412-goadapter is absent from the current Codeman live-session inventory; no worker handoff/report was found. Returned to planned/ready with owner cleared. Reassign only after live reservation and session verification.
