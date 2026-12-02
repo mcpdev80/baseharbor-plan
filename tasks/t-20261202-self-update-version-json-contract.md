@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Self-update verifies the candidate's actual release version from baha version -o json, so harmless changes to human-readable…"
 kanban_title: 0428-418 · candidate version JSON
 priority: high
-depends_on: []
+depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
