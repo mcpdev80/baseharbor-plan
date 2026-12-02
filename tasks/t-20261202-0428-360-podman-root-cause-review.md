@@ -7,9 +7,9 @@ areas: [cli, runtime, testing]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w629-0428-419-419readonly
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine why the rootless Podman TestRemoteApplyCandidateConsentConnectorRuntime run on PR #1918 creates Quadlet unit…"
 kanban_title: 0428-419 · Podman readiness RCA
 priority: high
@@ -26,20 +26,19 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-360-podman-root-cause.md
 ---
 
-- [ ] t-20261202-0428-360-podman-root-cause-review · Podman remote consent readiness root-cause review #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/runtime #area/testing #kind/review
+- [ ] t-20261202-0428-360-podman-root-cause-review · Podman remote consent readiness root-cause review #task #release/v0-4-28 #status/active #view/active #area/cli #area/runtime #area/testing #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w629-0428-419-419readonly · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-360-podman-root-cause.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261130-0428-292-podman-consent-readiness](t-20261130-0428-292-podman-consent-readiness.md)  
-**Owner:** unassigned  
+**Owner:** w629-0428-419-419readonly  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
