@@ -7,34 +7,37 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w614-0428-272-272gateplanroute
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1936]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936"]
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
+- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** w614-0428-272-272gateplanroute · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
+    **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w614-0428-272-272gateplanroute  
+**Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -73,3 +76,5 @@ A PR that changes the local-runtime / trusted-authority seam is qualified by at 
 LobeHub BHR-7 is paused. Existing workspace: /home/marcel/lobehub-work/agents/flash-worker-1/core on baha-runner-docker; branch lane-0428-272-authority-gate. Before dispatch inspect branch, dirty changes, current develop, and task instructions. This overlaps planner files with 0428-278; avoid concurrent writes. Data-capabilities routing policy must be checked against the task and repository rules before implementation. No product PR is recorded.
 
 2026-12-02 Flash dispatch-Runde 2984: Live-Lane w614-0428-272-272gateplanroute arbeitet bereits am neuen Kandidaten von develop; Write-Set scripts/pr-gate-plan.py plus Planner-Tests. Mission verlangt Abort/STOP bei Konflikt mit offenem #1901; keine parallele Aenderung desselben Planner-Skripts.
+
+2026-12-02 Luna disposition after independent Codex BLOCK at exact head 89917d15aaf881b0225739060258813a0e4fd8f3: w614 is released; return card to planned and resume the same PR #1936 on a fresh isolated worker lane. Fix both review findings only: route authorization.go to Docker and rootless Podman lifecycle gates; add metrics-only negative planner regression. Local LLM worker implements; no Codex implementation session. Preserve no-merge/no-accept until independent review and exact-head Hosted checks pass.
