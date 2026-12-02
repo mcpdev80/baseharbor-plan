@@ -7,35 +7,36 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w428-0428-323-correct
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
 kanban_title: 0428-323 · centralize error
 priority: ""
-depends_on: []
+depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1905]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1905"]
 ---
 
-- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
-    **Owner:** w428-0428-323-correct  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
-    **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586)  
+    **Waiting:** PR \#1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head.  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1905)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
-**Owner:** w428-0428-323-correct  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
 **Source:** 
@@ -76,7 +77,7 @@ Consistent, actionable machine error surface: every machine ErrorCode has one ca
 
 ## Dependencies and file ownership
 
-- Owned files or areas: as listed in Scope.
+- Owned files or areas: `cmd/baha/main.go`, `cmd/baha/mcp.go`, `cmd/baha/node_owner_context.go`, `cmd/baha/node_disconnect_client.go`, `cmd/baha/node.go`, `cmd/baha/control_plane_destroy.go`, `cmd/baha/control_plane_stop.go`, `cmd/baha/node_disconnect_lifecycle.go`, `cmd/baha/target_definition_change.go`, `cmd/baha/application_stop_impact.go`, `cmd/baha/target_definition_change_plan.go`, `cmd/baha/runtime_explorer_authority.go`, `cmd/baha/provider_external_removal.go`, `cmd/baha/application_provider_plan.go`, `internal/machine/contract.go`, `internal/machine/contract_test.go`, `internal/operatorauth/authorization.go`, `cmd/baha/error_surface_sentinel_test.go`, `docs/reference/errors.md`. Shared `scripts/pr-gate-coverage.json` remains reserved to 0428-351 and is not owned by this card.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
@@ -96,3 +97,12 @@ The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership 
 2026-11-30: w428 CLAIM_READY v3 independently verified at worktree workers/w421-0428-323-errsurface-wt, branch lane-0428-323-errsurface, HEAD and ls-remote 76ec44f87b2d309957c9ca59eacdc43344b93650, worktree-only name/email identify w428. No tracked pre-GO changes; untracked runtime artifacts are preserved and outside correction paths. PR HEAD still contains the helper and unauthorized coverage edits by design; remove/reset them only after Flash GO, keeping the 49 product files unchanged.
 
 2026-11-30 Luna disposition h554: choose wait path (c), preserving the no-self-edit coverage ownership rule. Verified #1905 exact head and failed Hosted run 46326951586; no acceptance. w428 remains read-only; no GO until blocker resolution.
+
+2026-12-02 PO-Abgleich: w428 ist keine Live-Session; Ghost-Owner entfernt. #1901 ist weiterhin OPEN und 0428-351 blockiert. #1905 steht aktuell offen auf 3ac151a818a40d73e82a7641cdcd899d69b56902. Kein neuer Claim, bis die gemeinsame Datei freigegeben ist; danach Scope, bestehende Hilfsdateien und exakten Head frisch prüfen.
+
+2026-12-02 PO disposition: Ghost-Owner w428 entfernt. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt; danach exakten PR-Head, prior failed run, vorhandene Dateien und Schreibumfang frisch prüfen.
+
+
+## Queue disposition — 2026-12-02
+
+PR #1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head. Keep existing #1905 and its worktree preserved; this is a dependency hold, not an acceptance or a new worker task.

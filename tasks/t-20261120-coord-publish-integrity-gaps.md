@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds)
-kanban_status: planned
-kanban_lane: ready
+owner: w630-0428-175-175integrity
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Every published planning text passes the same integrity gates a dispatched payload passes, and the watch registry can be cleaned…"
 kanban_title: 0428-175 · card-status.py bypasses the
 priority: ""
@@ -19,21 +19,21 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-175-integrity.md"]
 ---
 
-- [ ] t-20261120-coord-publish-integrity-gaps · Coordinator tooling: card-status.py bypasses the payload integrity gates; watch.py rm signature unusable #task #release/v0-4-28 #status/planned #view/ready #kind/maintenance
+- [x] t-20261120-coord-publish-integrity-gaps · Coordinator tooling: card-status.py bypasses the payload integrity gates; watch.py rm signature unusable #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/maintenance
     <!-- generated:card -->
-    **Owner:** "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds)  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w630-0428-175-175integrity  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-175-integrity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** "" (ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds)  
+**Owner:** w630-0428-175-175integrity  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -71,3 +71,16 @@ Every published planning text passes the same integrity gates a dispatched paylo
 second live instance measured 2026-11-20, by me: a non-latin token entered the note of card t-20261114-r28-perses-tempo-source through card-status.py and reached origin/main while plan.py check reported 0 errors. the token was stripped and republished (board-sha 232ff2cbfb1c). additionally the same call printed NOTHING and did not publish once, then published silently on retry with a token of the same class: the failure mode is inconsistent and must be pinned. implementation of both fixes is coordinator tooling (coordinator/scripts), not product code, and runs after the merge window clears unless a free seat appears first
 
 delegate statt selbst: die beiden defekte habe ich gemessen (card-status.py laesst den zeichensatz-gate von sanitize.py passieren — zweimal live belegt, board-sha 232ff2cbfb1c und die 091-note; watch.py rm nimmt keine short session id — 'error: argument c: invalid choice', zweimal belegt). write-set ist coordinator/scripts, damit keine beruehrung mit den laufenden produktkarten. abnahme macht eine andere session, nicht der coordinator ueber sich selbst
+
+
+2026-12-02 Aufbereitung: Beide Scope-Dateien sind im gemeinsamen Checkout geändert. 0428-175 bleibt daher wait; keine Lane darf den aktuellen Arbeitsstand überschreiben.
+
+
+## PO-Disposition after V2 3258 — 2026-12-02
+
+Owner-directed restart is authorized through an isolated Coordinator worktree from `5eb4c42b7`. w628 was safely released without edits; the dirty primary checkout remains untouched, and its 335-line diff is preserved at `coordinator/evidence/handoff-2026-12-02/w627-coordinator-delta/uncommitted-175-targets.patch`. Clear the stale w628 claim and return this card to planned for Flash to dispatch the prepared w630 mission in an isolated worktree. Preserve both dirty primary files, do not merge into the primary checkout, and do not push or run CI.
+
+
+## Luna-Abnahme nach Automatik 3275 — 2026-12-02
+
+Der w630-Worktree wurde read-only geprüft: Evidence-Commit `aab4a35f000603e0af09107ae9ce84029d6f4b0c` liegt sauber auf Branch `lane-0428-175-integrity`; Basis `5eb4c42b7` enthält bereits den Implementierungscommit `b2ddb78e747ad3da62593c28a722a785a4947d96`. Regressionstranskript und 13 bestandene lokale Coordinator-Tooling-Selbsttests erfüllen den Task-Vertrag. Der Bericht ist dauerhaft unter `evidence/2026-12-02/0428-175-integrity.md` gesichert. Karte angenommen/geschlossen; keine CI oder Änderung am gemeinsamen dirty Checkout.

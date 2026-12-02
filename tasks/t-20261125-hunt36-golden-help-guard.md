@@ -7,35 +7,35 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w615-0428-306-306requal1874
-kanban_status: active
-kanban_lane: active
+owner: Luna (handoff; no active worker)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-306 · add golden --help snapshot CI
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1874"]
+prs: [mcpdev80/baseharbor#1874]
 sources: []
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068", "https://github.com/mcpdev80/baseharbor/actions/runs/46859457777"]
 blocker: ""
 
 ---
 
-- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Owner:** w615-0428-306-306requal1874  
+    **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w615-0428-306-306requal1874  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
 **Source:** 
@@ -93,3 +93,5 @@ Hosted qualification update for active lane w396-0428-306-goldenhelp: product PR
 2026-12-02 PO-Requalifikation nach Flash 2937: PR #1874 steht offen auf b143395545bd2c5c4bd637ad476a5c4cc78630a4; die Trusted-Plan-Fails vom 2026-11-27 liegen vor dem develop-Landing von candidate-coverage. Der Ghost-Claim w396 wurde entfernt; es gibt keine Live-w396-Session. Flash darf nach Konflikt-/Write-Set-Pruefung genau diesen PR in einem frischen isolierten Worktree durch normalen Merge des aktuellen develop df7b974c0a3c4dc67d7595465f27bc710509acb8 requalifizieren. Keine Aenderung oder Neuerstellung von Katalogzeilen; bei Konflikt an scripts/pr-gate-coverage.json stoppen. Alle vom Kandidaten tatsaechlich selektierten Pflichtchecks auf dem finalen Head bis terminal beobachten.
 
 2026-12-02 Flash hat nach Scope-Publikation eine frische Lane reserviert. Live-API sieht w615-0428-306-306requal1874 als working; Claim ist an diese Karte gebunden. 0428-307 bleibt wegen gemeinsamem scripts/pr-gate-coverage.json sequenziell bereit und darf nicht parallel gestartet werden.
+
+2026-12-02: candidate #1874 at 9b50e3470ae2808a113764bdfe8069fe13987b12; Run 46859457777 terminal FAILURE. PR · Trusted Plan SUCCESS; PR · Candidate-added checks FAILURE (job 143384736054, Execute additive checks on the integration candidate). Lane w615 released; no acceptance. Shared catalog write-set is no longer actively owned by this card.

@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
-depends_on: [t-20261130-0428-292-podman-consent-readiness]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1884, mcpdev80/baseharbor#1918]
 sources: []
@@ -27,14 +27,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
     <!-- generated:card -->
     **Owner:** codex-ci-backlog · **Priority:** normal  
     **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Needs:** [t-20261130-0428-292-podman-consent-readiness](t-20261130-0428-292-podman-consent-readiness.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261130-0428-292-podman-consent-readiness](t-20261130-0428-292-podman-consent-readiness.md)  
+**Depends on:** none  
 **Owner:** codex-ci-backlog  
 **Priority:** normal  
 **PRs:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
@@ -54,6 +53,8 @@ Run `baha app apply` from repo on first candidate and accept initial prompt; ins
 - Preserve exact candidate-bound authorization and noninteractive fail-closed behavior; make separate approvals explicit before prompting, show concise actionable command and context. Clarify name-vs-repository lookup and error diagnosis with regression tests.
 - Preserve existing BaseHarbor safety, immutable candidate consent, source ownership and shared-provider isolation. Never bypass preflight or delete foreign resources.
 - Include positive/negative regressions and classify baseline-red vs candidate-green.
+
+- PR #1918 is a shared integration candidate for disjoint work. The parent scope and 0428-360 must both be completed and qualified on the same final exact PR head before this parent card is accepted or closed. Work on the remaining parent-owned paths may proceed in parallel with 0428-360; serialize pushes and never edit 0428-360's exclusive paths.
 
 ## Required checks and CI mapping
 
@@ -178,3 +179,11 @@ The source/test correction is not yet independently reviewed or executed on the 
 The Owner transferred the Podman readiness/cleanup slice on PR #1918 to Codeman. It is split into [0428-360](t-20261130-0428-292-podman-consent-readiness.md), whose exclusive Write-Set is `cmd/baha/app_remote_candidate_consent_linux_test.go`. The current remote file list for PR #1884 does not contain this path. While 0428-360 is claimed, `codex-ci-backlog` retains the parent task's other files and must not edit that test file. The parent acceptance depends on 0428-360; the child has no dependency on the parent and may proceed in parallel. Since both contribute to PR #1918, coordinate and serialize its pushes against the latest remote head; no force-push or cherry-pick. No other overlapping work is authorized by this split.
 
 PO zu Handoff 993: Die Plan-Evidence bestätigt codex-ci-backlog als autorisierte Codex-Desktop-Session in /home/marcel/dev/codex-consent-1884; keine Codeman-Lane und keine Doppel-Implementierung dispatchen. PR #1918 wird als aktueller M2-Kandidat dieser Karte verknüpft; #1884 bleibt bestehen und ist nicht angenommen. Run 46492820308 auf exaktem PR-Head bb65fbb4c9ecf19d5561731fa82107b7ac3a7199 ist failure: candidate_remote_consent_podman scheitert in TestRemoteApplyCandidateConsentConnectorRuntime (app_remote_candidate_consent_linux_test.go:342), remote Application readiness context deadline exceeded, observations []. Der Test-Cleanup meldet noch test-created Quadlet entries und rmdir failure. Candidate Docker gate ist grün; zusätzlich sind die drei ausgewählten Docker runtime jobs guided/data-capabilities/lifecycle rot und PR Selected Checks rot. Diagnoseauftrag an denselben Desktop-Owner: Podman readiness/Connector logs und eng begrenzte Cleanup-Ursache getrennt prüfen; die drei Docker runtime failures separat anhand der exakten Joblogs klassifizieren. Kein breitflächiger CI-Rerun, keine Änderung an Auth/Consent-Semantik oder Workflow-Scope. Required checks und unabhängiges Review bleiben Pflicht.
+
+## PO write-set split — 2026-12-02
+
+0428-360 now exclusively owns `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go` for the focused production readiness correction and regression. The parent implementation must not edit those paths; all parent contributions continue on the same PR #1918 and pushes must be serialized. `scripts/test_pr_gate_plan.py` and `scripts/pr-gate-coverage.json` remain held by active 0428-272 and 0428-306 respectively. This split does not waive exact-head CI, independent review, consent safety or merge gates; no CI run is triggered by this note.
+
+## PO coordination correction — 2026-12-02
+
+The previous `depends_on` edge to 0428-360 incorrectly blocked an active parent while the child slice was independently executable. Remove that execution dependency: the existing `codex-ci-backlog` owner and active status are preserved, and the child keeps exclusive ownership of `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go`. The parent continues only on its other assigned paths. Since both contribute to PR #1918, serialize pushes; the parent acceptance above retains the shared final-head gate. This makes 0428-292 and 0428-360 independently executable without changing or replacing either claim.

@@ -7,33 +7,34 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO/coordinator)
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme with at most five implementation/audit workers…
 kanban_title: 0428-072 · coordinate five workers
 priority: high
-depends_on: []
+depends_on: [t-20261114-r28-cli2-final-acceptance]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: PO coordination umbrella has no independent worker scope. Resume after CLI final-acceptance card 0428-071 is accepted and a new coordination action is needed.
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/wait #view/wait #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO/coordinator) · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** unassigned · **Priority:** high  
+    **Waiting:** PO coordination umbrella has no independent worker scope. Resume after CLI final-acceptance card 0428-071 is accepted and a new coordination action is needed.  
+    **Needs:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
-**Owner:** Luna (PO/coordinator)  
+**Depends on:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -77,3 +78,6 @@ karte haelt den vertrag der CLI2-familie; der zustand der kette steht auf 0428-0
 ## Luna status reconciliation — 2026-11-30
 
 This PO-owned umbrella is parked as a coordination handoff while its specific candidate cards carry the active/review states. Next trigger is the CLI final-acceptance dossier after its open review and merge gates. This status does not pause independent Ready work.
+
+
+2026-12-02 PO-Hold: Die Karte bleibt Luna-Koordination ohne Worker-Write-Set; keine Dispatch-Eligible-Aufgabe.

@@ -7,35 +7,37 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w400-0428-315-timeoutsfix
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-315 · unify/align timeout constant
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1882]
 sources: []
-blocker: ""
+blocker: "Hosted run 46868731087 on exact PR #1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan says trusted planner artifact is stale or unresolved; PR · Candidate-added checks reports unresolved coverage for the in-scope paths internal/application/timeouts.go and internal/application/timeouts_test.go; PR · Affected Go packages fails TestEndToEndInstalledZshAndFishWrappers because zsh is absent from PATH in the CI job. The earlier claims of internal/application package test failures and runtimePermissionRequiresAttribution are withdrawn; they do not occur in this run. Keep blocked pending trusted-base planner disposition, release of the shared coverage file by 0428-306, and a CI-cell fix for zsh; then qualify all applicable checks at a fresh exact head."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46055569861", "https://github.com/mcpdev80/baseharbor/pull/1882", "https://github.com/mcpdev80/baseharbor/actions/runs/46868731087", "https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087"]
 ---
 
-- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w400-0428-315-timeoutsfix  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** unassigned  
+    **PR:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
+    **Blocker:** Hosted run 46868731087 on exact PR \#1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan says trusted planner artifact is stale or unresolved; PR · Candidate-added checks reports unresolved coverage for the in-s…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1882), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46868731087), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w400-0428-315-timeoutsfix  
+**Owner:** unassigned  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -45,8 +47,9 @@ One or two sentences: the observable outcome.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: `cmd/baha/app_observe.go`, `internal/application/timeouts.go`, `internal/application/timeouts_test.go`, `internal/metrics/perses_contract_test.go`, `internal/metrics/perses_tempo_datasource.go`, `internal/objectstorage/runtime_resources_test.go`, `internal/objectstorage/seaweedfs.go`, `scripts/pr-gate-coverage.json`.
+- Align only timeout values with identical semantics and document the resulting timeout matrix; preserve caller-specific budgets where the operations differ.
+- Out of scope: unrelated lifecycle behavior, global runner timeout changes, workflow files, broad refactors, and any gate bypass.
 
 ## Acceptance
 
@@ -70,8 +73,8 @@ One or two sentences: the observable outcome.
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Owned files or areas: `cmd/baha/app_observe.go`, `internal/application/timeouts.go`, `internal/application/timeouts_test.go`, `internal/metrics/perses_contract_test.go`, `internal/metrics/perses_tempo_datasource.go`, `internal/objectstorage/runtime_resources_test.go`, `internal/objectstorage/seaweedfs.go`.
+- Shared files: `scripts/pr-gate-coverage.json`; wait until active 0428-306 releases the shared catalog before editing it. Do not resume the historical w402 worktree; use a fresh isolated worktree after reservation.
 
 ## Handoff
 
@@ -80,3 +83,13 @@ One or two sentences: the observable outcome.
 ## Task
 
 Cast from hunt H-V42: timeout constants diverge (perses_tempo_datasource.go:66 10s vs perses_tempo_verify.go; objectstorage 120s/90s vs others). Produce single documented timeout matrix constant + align values where semantics identical; behavior-neutral.
+
+## PO disposition — 2026-12-02
+
+PR #1882 is OPEN/BEHIND at `78ab390579afeb483fb1c181ad9eb11e0e317ea3`, and its current eight-file diff matches the scoped timeout task. Clear the stale w400 owner; old w402 work remains historical under the clean-restart rule. Keep the card planned and unclaimed. The shared catalog path currently overlaps active #1874/0428-306, so Flash must wait for that lane's terminal run and release before dispatching this card. No CI rerun is authorized by this disposition.
+
+2026-12-02 Luna disposition after w616 release: PR #1882 remains OPEN/BEHIND at remote head 78ab390579afeb483fb1c181ad9eb11e0e317ea3; Run 46055569861 at that head has PR Trusted Plan and PR Selected Checks FAILURE. The announced workers/evidence/w616-0428-315-315timeoutmatrix/EVIDENCE.md is not present in the shared workspace, so no successful candidate handoff is established. Keep the existing PR; restart in a fresh isolated lane from the current remote head, merge current develop normally and push with ls-remote verification, then observe Hosted checks at the new exact head to terminal. Do not run local tests; format/vet/build are non-test prechecks only. Preserve the released detached worktree and its untracked outputs; do not clean it or reuse it. Classify the 13 reported pre-existing internal/application failures with their actual hosted run evidence before any acceptance.
+
+2026-12-02 PO disposition after w621 terminal evidence: lane released, candidate retained, no acceptance. In-scope evidence is preserved at coordinator/evidence/w621-0428-315-315observe.md. Work may resume after out-of-scope regression fixes land on develop and a new exact candidate is qualified.
+
+2026-12-02 correction after Flash event 3175 and direct inspection of terminal job logs 143417032613, 143417032781, 143417032813. Prior PO note misattributed the failures to #1379/0428-291; this is withdrawn. Actual failed wrapper test: cmd/baha/context_terminal_test.go:467, zsh executable missing. No acceptance or bypass.

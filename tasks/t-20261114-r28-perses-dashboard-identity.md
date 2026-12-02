@@ -7,36 +7,37 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w385-0428-078-pr1650pre
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: Deliver identity-provider panels only for verified current Keycloak metrics; do not rely on obsolete SPI assumptions.
 kanban_title: 0428-078 · Perses identity dashboard
 priority: normal
-depends_on: [t-20261114-r28-perses-dashboard-selection]
+depends_on: [t-20261114-r28-perses-dashboard-selection, t-20261120-r28-identity-dashboard-catalog-consumer]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1818", "mcpdev80/baseharbor#1650", "mcpdev80/baseharbor#1855", "mcpdev80/baseharbor#1867"]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "Identity dashboard delivery depends on the production consumer in 0428-181. That task is held by active 0428-271 on PR #1820; PR #1818/#1650/#1855 also contain overlapping identity-dashboard writes, so do not start a parallel lane."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
 ---
 
-- [ ] t-20261114-r28-perses-dashboard-identity · Perses identity dashboard #task #release/v0-4-28 #status/planned #view/ready #area/observability #kind/task
+- [ ] t-20261114-r28-perses-dashboard-identity · Perses identity dashboard #task #release/v0-4-28 #status/wait #view/wait #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** w385-0428-078-pr1650pre · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1818](https://github.com/mcpdev80/baseharbor/pull/1818), [baseharbor#1650](https://github.com/mcpdev80/baseharbor/pull/1650), [baseharbor#1855](https://github.com/mcpdev80/baseharbor/pull/1855), [baseharbor#1867](https://github.com/mcpdev80/baseharbor/pull/1867)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** Identity dashboard delivery depends on the production consumer in 0428-181. That task is held by active 0428-271 on PR \#1820; PR \#1818/\#1650/\#1855 also contain overlapping identity-dashboard writes, so do not start a parallel lane.  
+    **Needs:** [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md)  
+**Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md), [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md), [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md), [t-20261120-r28-registerprovider-signal-failclosed](t-20261120-r28-registerprovider-signal-failclosed.md), [t-20261120-r28-restart-persist-signal-dump](t-20261120-r28-restart-persist-signal-dump.md), [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md), [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md), [t-20261120-r28-signalregistry-race](t-20261120-r28-signalregistry-race.md)  
-**Owner:** w385-0428-078-pr1650pre  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1818](https://github.com/mcpdev80/baseharbor/pull/1818), [baseharbor#1650](https://github.com/mcpdev80/baseharbor/pull/1650), [baseharbor#1855](https://github.com/mcpdev80/baseharbor/pull/1855), [baseharbor#1867](https://github.com/mcpdev80/baseharbor/pull/1867)  
 **Source:** 
@@ -277,3 +278,8 @@ The earlier [w323](../evidence/2026-11-26/w323-0428-078-pr1855gate/akte.md) and 
 ## Shared dashboard-test fixture observation — 2026-11-30
 
 Independent read-only review of #1901 run [46391594581](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581) found two dashboard tests failing because `company-dev` is not configured. A plausible test-only fix is to use the existing `configureIsolatedTestTarget(t)` in each affected test; the exact source of the leaked/ambient target is not yet proven and the tests have not been rerun. `cmd/baha/app_perses_cli_test.go` is also changed by this card’s #1855, so any correction must be coordinated with its owner and the #1901 investigation, preserving both changes. This note does not accept #1855 or change its current owner/state.
+
+
+## Queue disposition — 2026-12-02
+
+This Ready entry is stale for worker dispatch. Preserve all existing PRs, branches and evidence; the recorded dependency/overlap hold must resolve before the card returns to Ready. No code or CI action taken.

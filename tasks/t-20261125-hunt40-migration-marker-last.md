@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Codex handoff (no active session)"
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
-blocker: ""
+blocker: "Hosted run 46870924425 on exact PR #1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptance or review commissioning until gate failure is resolved by its owner."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425"]
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** Codex handoff (no active session)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** Hosted run 46870924425 on exact PR \#1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptanc…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex handoff (no active session)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
 **Source:** 
@@ -46,9 +47,11 @@ Migrate a legacy world-writable organization selection into the private canonica
 
 ## Scope
 
-- Keep the established data-before-marker ordering; verify marker contents and propagate marker-write or directory-sync errors while preserving a valid migrated selection.
-- Cover interruption, retry and idempotence in focused `internal/orgconfig` tests, including failure of the final marker-directory sync.
-- Keep unrelated operator API documentation and unrelated product behavior outside this change. Include only the CI mapping needed for the changed paths and tests, coordinated with the shared catalog owner.
+- In scope: `internal/orgconfig/migration.go`, `internal/orgconfig/store.go`, `internal/orgconfig/migration_marker_test.go`, `scripts/pr-gate-coverage.json`, `docs/de/how-to/operator-api.md`, `docs/how-to/operator-api.md`.
+- Keep the established data-before-marker ordering; verify marker contents and propagate marker-write or directory-sync errors while preserving a valid migrated selection. Cover interruption, retry and idempotence in focused tests, including failure of the final marker-directory sync.
+- Restore the unrelated operator API documentation deletions currently present in PR #1881 so the final candidate contains no documentation changes.
+- Include only additive CI mapping needed for these changed paths and tests in this same PR. Coordinate `scripts/pr-gate-coverage.json` with active card 0428-306; do not write that shared file until its current owner releases it. No workflow changes or CI rerun in this disposition.
+- Out of scope: unrelated product behavior, API documentation changes, workflow files, separate catalog PRs, and any CI/branch-protection bypass.
 
 ## Acceptance
 
@@ -74,8 +77,8 @@ Migrate a legacy world-writable organization selection into the private canonica
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Owned files or areas: `internal/orgconfig/migration.go`, `internal/orgconfig/store.go`, `internal/orgconfig/migration_marker_test.go`, `scripts/pr-gate-coverage.json`, `docs/de/how-to/operator-api.md`, `docs/how-to/operator-api.md` (documentation paths only to restore the current out-of-scope PR deletions).
+- Shared files: `scripts/pr-gate-coverage.json`; sequence only this mapping edit after 0428-306 releases the file.
 
 ## Handoff
 
@@ -116,3 +119,9 @@ Compile-only precheck on local head `6d308fe115528bf85728cc410a91367da4b243f6`: 
 ## Independent review and handoff — 2026-11-30
 
 Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned APPROVE for the complete local candidate `6d308fe115528bf85728cc410a91367da4b243f6` against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`. It confirmed file-then-directory sync and its new regression, and removal of the unrelated docs changes. `go test -c` compiled the package tests but ran none; Hosted qualification remains outstanding. Existing trusted catalog surfaces still select Data-Capabilities runtime, with no proven package-only substitute; do not bypass it or start that large gate under the current Owner constraint. The local worktree `/home/marcel/dev/codex-orgconfig-1881` and commits are preserved, no product push occurred, and this handoff releases the active Codex claim. Reconcile this candidate before dispatching duplicate implementation.
+
+## PO disposition — 2026-12-02
+
+Current GitHub state: PR #1881 OPEN/DIRTY at `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33`. Its diff includes the three scoped orgconfig paths, the shared coverage catalog, and unrelated deletions of both operator API documents. Keep the card planned and unclaimed; the explicit scope above requires restoring those docs. The only current Write-Set conflict is `scripts/pr-gate-coverage.json` with active 0428-306: Flash must check live ownership before dispatch and hold that catalog portion until 306 releases it. This disposition triggers no CI; all required Hosted checks remain mandatory before acceptance.
+
+2026-12-02 PO disposition: w622 released; PR head verified via GitHub. Normal develop merge was pushed; no catalog edits. Candidate-added checks failed and additional required jobs remain pending. Block pending owning CI-gate correction; preserve PR and branch.

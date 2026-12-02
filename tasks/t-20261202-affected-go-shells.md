@@ -1,0 +1,81 @@
+---
+id: t-20261202-affected-go-shells
+card_number: "0428-420"
+card_short_title: "affected Go shell setup"
+type: task
+areas: [ci, testing]
+release: v0.4.28
+version: ""
+parent: v0.4.28
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
+kanban_summary: The PR · Affected Go packages job provides zsh and fish before it runs changed Go packages. Keep…
+kanban_title: 0428-420 · affected Go shell setup
+priority: high
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: [mcpdev80/baseharbor#1890, mcpdev80/baseharbor#1891]
+sources: []
+blocker: "Owner-only change required in .github/workflows/ci.yml: install zsh and fish in pr_affected_go before scripts/pr-unit-database.sh affected; workers must not edit .github/**."
+wait_reason: ""
+resolution: ""
+evidence:
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46850830228
+---
+
+- [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/task
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+    **Blocker:** Owner-only change required in .github/workflows/ci.yml: install zsh and fish in pr\_affected\_go before scripts/pr-unit-database.sh affected; workers must not edit .github/\*\*.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** blocked  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+The `PR · Affected Go packages` job provides `zsh` and `fish` before it runs changed Go packages. Keep `TestEndToEndInstalledZshAndFishWrappers` fail-loud and executed; do not skip, fake, or weaken it.
+
+## Scope
+
+- In scope: the `pr_affected_go` job in `mcpdev80/baseharbor/.github/workflows/ci.yml`; install `zsh` and `fish` before `bash scripts/pr-unit-database.sh affected ...`.
+- Out of scope: Go test changes, product files, other workflow jobs, gate selection, broad matrix changes, and any CI execution during preparation.
+
+## Acceptance
+
+- The affected-Go job installs both shells unconditionally for this non-matrix job, or uses an equivalent condition proven true for this job.
+- On current successor heads for PRs #1890 and #1891, `TestEndToEndInstalledZshAndFishWrappers` runs instead of failing with `exec: "zsh": executable file not found`.
+- The change preserves the test's fail-loud behavior and does not alter required checks or skip unrelated test coverage.
+- Record the workflow-change PR and exact-head results for `PR · Affected Go packages` and required `PR Selected Checks`; do not launch the Config Matrix or another full CI matrix as part of this task.
+
+## Required checks
+
+- Existing check: `PR · Affected Go packages`, which invokes `scripts/pr-unit-database.sh affected` for changed Go packages.
+- The Owner selects the targeted workflow-change qualification path; no CI is run while this card is blocked.
+
+## Dependencies and file ownership
+
+- Owned files or areas: `.github/workflows/ci.yml` — Owner-only; this card is not worker-dispatchable.
+- Existing accepted card 0428-229 installs shells in `pr_unit_shards` for `cli-3`; this follow-up is the distinct non-matrix `pr_affected_go` cell and does not overlap that job's scope.
+- The failures are independently recorded on #1890 head `6a0f494ce9d805244122c3915aa8daad91fb916e` (Run 46533406090, job 142265413767) and #1891 head `6ec80beeb521cc568ee1319021e7d68145a0ccfc` (Run 46534740754, job 142257720813). Both logs fail at `cmd/baha/context_terminal_test.go:467` because `zsh` is absent.
+
+## Handoff
+
+This card remains blocked for the Owner's `.github/**` change. Flash must not dispatch it; it does not count as an ELIGIBLE reserve.
+
+
+## PO-Disposition nach Korrektur des #1935-Joblogs — 2026-12-02
+
+Der konkrete Hosted-Fehler in PR #1935 Run 46850830228 ist `TestEndToEndInstalledZshAndFishWrappers`: `exec: "zsh": executable file not found in $PATH`. Die `engine inventory unavailable`-/`permission denied`-Zeilen sind erwartete fail-closed Negativtests. Das bestätigt denselben Owner-only `.github/workflows/ci.yml`-Scope wie diese Karte und erzeugt keinen unabhängigen zweiten Auftrag. Karte bleibt `blocked`; keine Worker-Änderung, kein CI-Rerun und keine Scope-Erweiterung.

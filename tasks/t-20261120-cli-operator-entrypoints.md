@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: coordinator
-kanban_status: closed
-kanban_lane: closed
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-204 · CLI operator entry points
 priority: high
@@ -17,21 +17,22 @@ depends_on: [t-20261120-r28-cli-shard-operator-env]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1726]
 sources: []
-blocker: ""
+blocker: "Referenced PR #1726 is CLOSED without merge (head e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4); existing acceptance evidence does not establish a merged delivery. Reconcile the claimed outcome against merged PR #1615 and update exact evidence before re-acceptance."
 wait_reason: ""
-resolution: accepted
+resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1726", "https://github.com/mcpdev80/baseharbor/actions/runs/44864365574", "https://github.com/mcpdev80/baseharbor/actions/runs/44885697655", "https://github.com/mcpdev80/baseharbor/actions/runs/44887314441", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md"]
 ---
 
-- [x] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/security #kind/bug
+- [ ] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #area/security #kind/bug
     <!-- generated:card -->
     **Owner:** coordinator · **Priority:** high  
     **PR:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
+    **Blocker:** Referenced PR \#1726 is CLOSED without merge (head e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4); existing acceptance evidence does not establish a merged delivery. Reconcile the claimed outcome against merged PR \#1615 and update exact evidence…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1726), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44864365574), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44885697655), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-cli-shard-operator-env](t-20261120-r28-cli-shard-operator-env.md)  
 **Required by:** [t-20261120-other-domain-test-split](t-20261120-other-domain-test-split.md), [t-20261121-all-targets-config-loss](t-20261121-all-targets-config-loss.md), [t-20261121-app-edit-core-activation](t-20261121-app-edit-core-activation.md), [t-20261121-destroy-authority-stamp](t-20261121-destroy-authority-stamp.md), [t-20261121-mcp-operator-seam-uncovered](t-20261121-mcp-operator-seam-uncovered.md), [t-20261121-native-cell-operator-seam](t-20261121-native-cell-operator-seam.md), [t-20261121-secure-profile-export-interactive-auth](t-20261121-secure-profile-export-interactive-auth.md), [t-20261121-trust-uninstall-false-green](t-20261121-trust-uninstall-false-green.md)  
@@ -117,3 +118,5 @@ Ergaenzung zu C8 aus dem supersession-desk (round-1.md, plan 88a6b2fb): die KETT
 ## Acceptance closure — 2026-11-21
 
 The test-only helper `testOperatorContext` now covers the enforcement-relevant entry-point classes. It lives in `_test.go` files, so production behavior has no injected principal; the exact PR run also passed `PR · Validation · cli-build`. Local focused tests at `c43d816120651c33a7a9c02f6ee805ae78440602` passed for the four direct-context regressions. Hosted run [44887314441](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441) then passed every CLI shard and aggregate `PR Selected Checks` at exact head `f0f25e49753ad6b06b490072739437eeec42de8a`. The class-by-class before/after table is in [round-1](../evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md).
+
+2026-12-02 PO disposition from 0428-221 live witness check: reopen as blocked for evidence reconciliation; do not infer delivery from an unmerged PR.

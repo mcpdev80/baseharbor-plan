@@ -7,7 +7,7 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Owner (workflow scope; no worker dispatch)"
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** Owner (workflow scope; no worker dispatch) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306)  
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-release-candidate-testonly-binary](t-20261124-r28-release-candidate-testonly-binary.md)  
-**Owner:** Owner (workflow scope; no worker dispatch)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
 **Source:** 
@@ -214,3 +214,6 @@ Plan PR [#130](https://github.com/mcpdev80/baseharbor-plan/pull/130) contained a
 ## Historical #1812 run report retained — 2026-11-30
 
 Plan #122 head `c0e25e9788d6383f108066469029fc0f99cbc6df` contains the original [w322 exact-head report](../evidence/2026-11-26/w322-0428-249-pr1812gate/akte.md), preserved verbatim here. Its failed run 45814943294 concerns historical product head `7e42c1e686574b1317f8262696c0abd10d8f7e47`, not current qualification; the old sequential PR-chain language is historical and does not prohibit independent parallel work. Pagination of the full PR file list found 552 changed paths including 530 added paths absent from main. Only the report above is dispositioned here; Plan #122 remains open while the remaining historical stack is reviewed. The product PR/card remain unaccepted and their owner/status unchanged.
+
+
+2026-12-02 Live-Abgleich: PR #1812 bleibt OPEN auf c2dd3ff04, Basis develop, GitHub mergeStateStatus DIRTY. Verbleibende .github-Änderungen und Requalifikation sind Owner-handled; Karte zählt bis zu einer delegierbaren nicht-Workflow-Folgearbeit nicht als Ready-Reserve.

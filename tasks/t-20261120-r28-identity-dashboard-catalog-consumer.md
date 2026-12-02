@@ -7,35 +7,37 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w54-0428-181-export
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
-depends_on: [t-20261114-r28-perses-datasources]
+depends_on: [t-20261114-r28-perses-datasources, t-20261124-r28-broker-build-identity-commit]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1819, mcpdev80/baseharbor#1820]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1820 is the content successor but is already owned by active card 0428-271; do not dispatch a second lane into its overlapping runtime/Perses files. Reconcile card 0428-271 and exact PR head before resuming this consumer task."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
-    **Owner:** w54-0428-181-export  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** PR \#1820 is the content successor but is already owned by active card 0428-271; do not dispatch a second lane into its overlapping runtime/Perses files. Reconcile card 0428-271 and exact PR head before resuming this consumer task.  
+    **Needs:** [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md)  
-**Owner:** w54-0428-181-export  
+**Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
+**Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
 **Source:** 
@@ -98,3 +100,8 @@ GitHub confirms [#1819](https://github.com/mcpdev80/baseharbor/pull/1819) CLOSED
 ## Content-successor review — 2026-11-30
 
 Independent read-only comparison identifies open [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) head `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97` as the explicit content successor of closed #1819 head `b3c5055ad2566b639c2b0d4f4c2848b045221ebf`: the closure comment records four identical changed file blobs. Despite its broker title, its actual diff contains the Perses consumer, lifecycle hook, tests and workflow. Current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` does not contain that provisioner. #1818 and #1855 do not themselves provide the consumer. Before acceptance, reconcile #1820 with current develop and verify target-scoped authorization against the #1855 witness, relevant tests, independent review and exact required CI. Run [46183163003](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003) failed on the historical head. The related broker task 0428-271 remains separately open; the current #1820 content does not establish its implementation. No owner/status change or product mutation is implied.
+
+
+## Queue disposition — 2026-12-02
+
+This Ready entry is stale for worker dispatch. Preserve all existing PRs, branches and evidence; the recorded dependency/overlap hold must resolve before the card returns to Ready. No code or CI action taken.

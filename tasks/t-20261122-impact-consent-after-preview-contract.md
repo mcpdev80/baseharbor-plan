@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w21-pr1702-0428-142-compat
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Define and enforce one consent contract for env destroy so that an impact consent produced by a preview is still authoritative…
 kanban_title: 0428-226 · impact consent validated after
 priority: ""
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1627]
 sources: []
-blocker: ""
+blocker: PR #1627 merged on 2026-11-22, but GitHub currently exposes no submitted PR review and no combined status checks on the merge commit. Reconcile the card-specific Docker and Podman exact-head evidence against the merged candidate before closing; do not dispatch implementation.
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627"]
 ---
 
-- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w21-pr1702-0428-142-compat  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** PR \#1627 merged on 2026-11-22, but GitHub currently exposes no submitted PR review and no combined status checks on the merge commit. Reconcile the card-specific Docker and Podman exact-head evidence against the merged candidate before clo…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w21-pr1702-0428-142-compat  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
 **Source:** 
@@ -110,3 +111,8 @@ STAND DER ERKENNTNIS, mit korrekter bescheidenheit (04:1xZ): die klassifikation 
 lane hat den fixture-only fix gelauncht und gemeldet (END_BLOCKED): proposal i, cmd/baha/env_destroy_integration_test.go, kein internal/**; akten auf origin/main
 
 both coreless application shards execute TestEnvironmentDestroyNativeLifecycle at head 2f0f80786d8 and fail with stale-impact-consent (docker job 137070915973, podman job 137070916251); fix round is the next action
+
+
+## Stale Ready disposition — 2026-12-02
+
+GitHub confirms PR #1627 merged at 2026-11-22T07:24:02Z (head `fe4027f7986502a825b2c701fb53725f39434435`, merge commit `acc343239681feb235a33cf00c8ea754c537291f`). The PR review query is empty and the merge-commit status query has no checks; no accepted/closed status is asserted. Preserve the merged implementation and reconcile exact-head Docker/Podman evidence before disposition.
