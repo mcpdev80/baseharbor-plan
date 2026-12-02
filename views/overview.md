@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 12 |
+| active | 13 |
 | review | 27 |
 | wait | 15 |
 | blocked | 17 |
-| ready | 33 |
+| ready | 32 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -36,6 +36,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261202-goadapter-diagnostic-context-audit](../tasks/t-20261202-goadapter-diagnostic-context-audit.md) | 0428 hunt H-V42: assess Go adapter diagnostic cancellation | active | low | w587-0428-412-goadapter | — | — |
 | [t-20261202-health-doctor-context-audit](../tasks/t-20261202-health-doctor-context-audit.md) | 0428 hunt H-V42: assess health doctor check cancellation bounds | active | low | w591-0428-415-healthdoctor | — | — |
 | [t-20261202-machine-terminal-disconnect-audit](../tasks/t-20261202-machine-terminal-disconnect-audit.md) | 0428 runtime: assess terminal client-disconnect cancellation | active | low | w589-0428-413-machinedisconnect | — | — |
+| [t-20261202-rootless-setup-cleanup-context-audit](../tasks/t-20261202-rootless-setup-cleanup-context-audit.md) | 0428 runtime: assess rootless bootstrap cleanup bound | active | low | w592-0428-416-rootless | — | — |
 
 ## Ready for review
 
@@ -147,7 +148,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | ready | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261202-etcd-recovery-cleanup-context-audit](../tasks/t-20261202-etcd-recovery-cleanup-context-audit.md) | 0428 runtime: assess Etcd recovery cleanup bound | ready | low | — | — | — |
-| [t-20261202-rootless-setup-cleanup-context-audit](../tasks/t-20261202-rootless-setup-cleanup-context-audit.md) | 0428 runtime: assess rootless bootstrap cleanup bound | ready | low | — | — | — |
 
 ## By release
 
