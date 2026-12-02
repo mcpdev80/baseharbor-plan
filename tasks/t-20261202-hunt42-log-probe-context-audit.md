@@ -7,9 +7,9 @@ areas: [runtime, telemetry]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w569-0428-403-logprobe
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Verify whether H-V42's alleged overwritten 20-second log-probe context exists in current code, and determine whether any probe…"
 kanban_title: 0428-403 · Log probe context audit
 priority: low
@@ -30,18 +30,17 @@ evidence:
 
 Verify whether H-V42's alleged overwritten 20-second log-probe context exists in current code, and determine whether any probe cancel function or caller deadline is lost.
 
-- [ ] t-20261202-hunt42-log-probe-context-audit · 0428 hunt H-V42: verify log-query probe context cancellation #task #release/v0-4-28 #status/planned #view/ready #area/runtime #area/telemetry #kind/review
+- [ ] t-20261202-hunt42-log-probe-context-audit · 0428 hunt H-V42: verify log-query probe context cancellation #task #release/v0-4-28 #status/active #view/active #area/runtime #area/telemetry #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w569-0428-403-logprobe · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/logs/query.go#L163-L178), [proof 2](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/logs/query.go#L255-L275), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w569-0428-403-logprobe  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
