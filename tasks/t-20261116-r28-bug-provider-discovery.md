@@ -7,9 +7,9 @@ areas: [wizard]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w605-0428-289-1880provdisco
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "J-Commerce has productdb (MongoDB), vectordb (pgvector Postgres), floci (local S3-compatible emulator); Wizard proposed six…"
 kanban_title: 0428-289 · Detect mixed Compose providers
 priority: high
@@ -17,23 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1880]
 sources: []
-blocker: ""
+blocker: "PR #1880 remains OPEN at 8c7f54b679bc75a258040b5d38c6e84533add7f2 and is BEHIND. Required PR Selected Checks failed in run 46011641329 because the CI migration controller is pinned to 85965486154284d4ae7974573f504002335d4523, whose pr-gate-coverage.json lacks the repositoryinspect mapping; the workflow selects tests from this pinned content, not the candidate catalog. The exact catalog write set is also reserved by 0428-351. Trigger: Owner fixes the controller pin/selection on develop and 0428-351 releases the shared catalog; then resume same PR with normal develop merge and exact-head Hosted qualification. The tmp-cov-fix branch b280787c is one commit ahead but 616 behind develop and modifies only the shared catalog; do not merge it."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46011641329"]
 ---
 
-- [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/active #view/active #area/wizard #kind/bug
+- [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/blocked #view/blocked #area/wizard #kind/bug
     <!-- generated:card -->
-    **Owner:** w605-0428-289-1880provdisco · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
+    **Blocker:** PR \#1880 remains OPEN at 8c7f54b679bc75a258040b5d38c6e84533add7f2 and is BEHIND. Required PR Selected Checks failed in run 46011641329 because the CI migration controller is pinned to 85965486154284d4ae7974573f504002335d4523, whose pr-gate…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w605-0428-289-1880provdisco  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
 **Source:** 
@@ -81,3 +83,5 @@ Run `baha app init` in original J-Commerce repository and compare Compose images
 ## Handoff
 
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
+
+2026-12-02 PO disposition from Flash 2854/2859/2860: w605 is END_DONE and released; product/test files are persisted. Root cause is the Owner-controlled MIGRATION_CONTROLLER pin, not a missing product test. The lane-created tmp-cov-fix branch is not an Owner-authored correction; preserve it but do not merge/integrate it. PR #1880 awaits the Owner controller fix and 0428-351 catalog release.
