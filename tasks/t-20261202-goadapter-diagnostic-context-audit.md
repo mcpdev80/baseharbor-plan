@@ -7,9 +7,9 @@ areas: [runtime, development]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w606-0428-412-412audit
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether the Go development adapter's five-second diagnostic call from context.Background() after apply failure delays…"
 kanban_title: 0428-412 · Go adapter diagnostic audit
 priority: low
@@ -29,18 +29,17 @@ evidence:
 
 Determine whether the Go development adapter's five-second diagnostic call from `context.Background()` after apply failure delays cancellation or obscures the original error, and whether detaching diagnostics is necessary in this development-only path.
 
-- [ ] t-20261202-goadapter-diagnostic-context-audit · 0428 hunt H-V42: assess Go adapter diagnostic cancellation #task #release/v0-4-28 #status/planned #view/ready #area/development #area/runtime #kind/review
+- [ ] t-20261202-goadapter-diagnostic-context-audit · 0428 hunt H-V42: assess Go adapter diagnostic cancellation #task #release/v0-4-28 #status/active #view/active #area/development #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w606-0428-412-412audit · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/development/goadapter/adapter.go#L295-L330), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w606-0428-412-412audit  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
