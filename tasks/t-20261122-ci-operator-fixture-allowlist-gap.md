@@ -135,3 +135,5 @@ Live PR #170 remains OPEN at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, ba
 2026-12-02 Luna disposition after Flash handoff 2902 and automation 2903: removed from Ready dispatch pending supported cross-repository reservation. Preserve the existing lane/worktree until Flash verifies its state; no merge, push, CI, or second worker. Core #1815 is merged; Demo #181 is closed; #170 alone remains active.
 
 2026-12-02 Flash handoff 2906: w611 parked and safely released, remote #170 remains unchanged. Clear the stale worker claim; preserve its worktree until separately reconciled.
+
+2026-12-02 Flash handoff 2906 verified: w611 parked and its seat safely released; remote #170 is unchanged. Clear the stale worker claim and retain its worktree until independently reconciled.
