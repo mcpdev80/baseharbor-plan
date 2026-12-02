@@ -82,7 +82,7 @@ For **previously accepted** cards, an acceptance record remains historical, but 
 | `[ ]` `#status/backlog` | Explicitly unscheduled or awaiting triage | release `backlog` or `triage` |
 | `[ ]` `#status/planned` | Scheduled. Derived: **waiting** (a dependency is not accepted), **queued** (dependencies accepted, release not yet `active`), **ready** (dependencies accepted and release `active`, or `early: true`) | — |
 | `[ ]` `#status/active` | Work is being performed now by the named, currently busy worker/Codex session; a claim alone is not active | `owner` matched to the live session |
-| `[ ]` `#status/wait` | Parked only while at least one linked task dependency is not accepted; renderer returns it to `planned` after dependencies are accepted | owner, `wait_reason`, open `depends_on` |
+| `[ ]` `#status/wait` | Parked only while at least one linked task dependency is not accepted; the card is unassigned and must have an empty `owner`; renderer returns it to `planned` after dependencies are accepted | empty `owner`, `wait_reason`, open `depends_on` |
 | `[ ]` `#status/blocked` | Cannot proceed | `blocker` text |
 | [ ] #status/review | Implementation handed off; Codex review and/or configured exact-head CI is pending. Any missing gate wiring belongs in the same implementation card before handoff. | owner, at least one PR |
 | `[x]` `#status/closed` | Closed (checked ⇔ closed) | `resolution` and `evidence` |
