@@ -24,7 +24,7 @@ created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T07:40:16Z"
 resolution: ""
 active_pr: 299
-head_sha: 1c19fc833f06a41ef80869a6bc788f581eb1c496
+head_sha: 82ab8e37e8e58e33706daa6447deb1e0fccc2d39
 kanban_scope: [scripts/plan.py, scripts/tests/test_plan.py, scripts/witness.py, migration/witness/records.json, evidence/handoff-2026-12-02/w618/guard-scope-decision-3076.md]
 kanban_acceptance: [Require a verified merge of the previously reviewed PR head for new acceptance., Report base ancestry for current open PRs., "Cover missing, unmerged, mismatched and valid witnesses with focused regressions."]
 kanban_repository: "mcpdev80/baseharbor-plan"
@@ -91,3 +91,5 @@ No implementation, PR, merge or acceptance claimed. Owner instruction on 2026-12
 ## vNext pilot handoff (2026-12-02)
 
 Existing Plan PR #299 was updated without force to `1c19fc833f06a41ef80869a6bc788f581eb1c496`. The worker candidate keeps the existing Plan validation workflow. Its 81 local Plan tests passed, including the cases for changing the reviewed head or removing the PR during acceptance. Hosted validation and independent review of this head are pending. Merge and closure require the Quality route.
+
+The current review candidate is `82ab8e37e8e58e33706daa6447deb1e0fccc2d39`. Its 82 local Plan tests passed, including a card rename combined with a release change during acceptance. No merge or release is claimed.
