@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w400-0428-315-timeoutsfix
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "One or two sentences: the observable outcome."
@@ -15,7 +15,7 @@ kanban_title: 0428-315 · unify/align timeout constant
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1882]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -25,7 +25,8 @@ evidence: []
 
 - [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w400-0428-315-timeoutsfix  
+    **Owner:** unassigned  
+    **PR:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -33,9 +34,9 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w400-0428-315-timeoutsfix  
+**Owner:** unassigned  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -45,8 +46,9 @@ One or two sentences: the observable outcome.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: `cmd/baha/app_observe.go`, `internal/application/timeouts.go`, `internal/application/timeouts_test.go`, `internal/metrics/perses_contract_test.go`, `internal/metrics/perses_tempo_datasource.go`, `internal/objectstorage/runtime_resources_test.go`, `internal/objectstorage/seaweedfs.go`, `scripts/pr-gate-coverage.json`.
+- Align only timeout values with identical semantics and document the resulting timeout matrix; preserve caller-specific budgets where the operations differ.
+- Out of scope: unrelated lifecycle behavior, global runner timeout changes, workflow files, broad refactors, and any gate bypass.
 
 ## Acceptance
 
@@ -70,8 +72,8 @@ One or two sentences: the observable outcome.
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Owned files or areas: `cmd/baha/app_observe.go`, `internal/application/timeouts.go`, `internal/application/timeouts_test.go`, `internal/metrics/perses_contract_test.go`, `internal/metrics/perses_tempo_datasource.go`, `internal/objectstorage/runtime_resources_test.go`, `internal/objectstorage/seaweedfs.go`.
+- Shared files: `scripts/pr-gate-coverage.json`; wait until active 0428-306 releases the shared catalog before editing it. Do not resume the historical w402 worktree; use a fresh isolated worktree after reservation.
 
 ## Handoff
 
@@ -80,3 +82,7 @@ One or two sentences: the observable outcome.
 ## Task
 
 Cast from hunt H-V42: timeout constants diverge (perses_tempo_datasource.go:66 10s vs perses_tempo_verify.go; objectstorage 120s/90s vs others). Produce single documented timeout matrix constant + align values where semantics identical; behavior-neutral.
+
+## PO disposition — 2026-12-02
+
+PR #1882 is OPEN/BEHIND at `78ab390579afeb483fb1c181ad9eb11e0e317ea3`, and its current eight-file diff matches the scoped timeout task. Clear the stale w400 owner; old w402 work remains historical under the clean-restart rule. Keep the card planned and unclaimed. The shared catalog path currently overlaps active #1874/0428-306, so Flash must wait for that lane's terminal run and release before dispatching this card. No CI rerun is authorized by this disposition.

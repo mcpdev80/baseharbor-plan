@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1918]
 sources: []
-blocker: "The readiness failure is in the production Apply/Admit path, outside this task’s sole test-file write set; Owner scope decision required before any production-path work."
+blocker: "The PO has assigned app_remote_lifecycle.go plus the test file to this slice, but both are already changed on shared PR #1918 under the parent assignment. Hold until the parent owner confirms the split and Flash verifies the exact branch/write-set reservation; no CI rerun during the handoff."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md"]
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "h
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Blocker:** The readiness failure is in the production Apply/Admit path, outside this task’s sole test-file write set; Owner scope decision required before any production-path work.  
+    **Blocker:** The PO has assigned app\_remote\_lifecycle.go plus the test file to this slice, but both are already changed on shared PR \#1918 under the parent assignment. Hold until the parent owner confirms the split and Flash verifies the exact branch/w…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md)  
     <!-- /generated:card -->
 
@@ -48,9 +48,10 @@ The focused rootless Podman remote-consent test reaches application readiness an
 
 ## Scope
 
-- In scope: `cmd/baha/app_remote_candidate_consent_linux_test.go` only; diagnose and correct the Podman readiness timeout and test-owned Quadlet cleanup reported by Run 46492820308 on PR #1918 head `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`.
+- In scope: `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go`; diagnose and correct only the evidenced remote Apply/Readiness cause and its focused Podman regression on existing PR #1918.
+- The PO expands this same-PR slice from test-only to the implicated production lifecycle path plus its test. Preserve exact candidate consent, digest binding, refusal/no-mutation, and bounded test-owned cleanup. `services=[]` is a symptom; do not treat it as the root cause without evidence.
 - The Owner transferred this disjoint Podman test work from the Codex Desktop session to Codeman (Flash Handoff 996). PR #1884 is open, but its current remote file list does not include this test file. While this card is claimed, this file is an exclusive write-set; coordinate any later ownership transfer through Luna.
-- Out of scope: all production Go files, all files shared with PR #1884, `scripts/**`, `.github/**`, runner/global runtime state, other tests, consent/auth behavior, and new runtime gates.
+- Out of scope: other production files, all files shared with PR #1884, `scripts/**`, `.github/**`, runner/global runtime state, other tests, consent/auth behavior changes, and new runtime gates.
 
 ## Acceptance
 
@@ -73,8 +74,8 @@ The focused rootless Podman remote-consent test reaches application readiness an
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/app_remote_candidate_consent_linux_test.go` exclusively while this card is active.
-- Shared files: no shared paths with the current PR #1884 remote diff or the parent desktop owner's retained Write-Set. PR #1918 is the shared integration candidate; serialize pushes, reconcile its latest remote head and current `origin/develop` with normal merges, and never force-push or cherry-pick.
+- Owned files or areas: `cmd/baha/app_remote_lifecycle.go`, `cmd/baha/app_remote_candidate_consent_linux_test.go` exclusively for this slice.
+- Shared files: PR #1918 is the shared integration candidate; the parent 0428-292 assignment must exclude these two paths. Serialize pushes, reconcile the latest remote head and current `origin/develop` with normal merges, and never force-push or cherry-pick.
 
 ## Handoff
 
@@ -107,3 +108,7 @@ Phase-1 ist dokumentiert; mangels aktiver Lane steht die Karte wieder auf Ready 
 ## Luna-Disposition nach Phase 2 — Owner-Scope-Entscheid offen
 
 Phase 2 zeigt eine kodierte 2-s-Admit-Frist, aber keine Logs zur kausalen Trennung von Race und NAT-Auslöser. `services=[]` ist Symptom, nicht Ursache; Cleanup ist separat. Weil die Karte ausschließlich die Testdatei erlaubt und die Ursache im Produktionspfad liegt, ist sie bis zur Owner-Entscheidung über einen getrennten Produktions-Scope blocked. Keine Produktänderung, kein CI-Rerun, keine Cleanup-only Runde. Siehe [0428-360 Phase-2-Evidence](../evidence/2026-11-30/0428-360-diagnosis-v4.md).
+
+## PO-Disposition — Scope-Erweiterung und Split — 2026-12-02
+
+Die production Apply/Readiness-Pfad-Erweiterung ist innerhalb des gemeinsamen Consent-Ziels autorisiert. 0428-360 besitzt künftig `cmd/baha/app_remote_lifecycle.go` und `cmd/baha/app_remote_candidate_consent_linux_test.go`; die Elternkarte 0428-292 darf diese beiden Pfade nicht mehr bearbeiten. Die Erweiterung löst den bisherigen Owner-Scope-Hold, aber nicht die bestehende Branch-/Owner-Kollision: beide Pfade sind bereits Teil des offenen PR #1918 unter der Elternzuweisung. Karte bleibt deshalb blockiert, bis der Elternowner die Übergabe bestätigt und Flash den isolierten Write-Set-Claim reserviert. Keine CI-Ausführung in dieser Handoff-Runde.
