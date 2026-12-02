@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
 kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
@@ -17,22 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor-demo]
 prs: [mcpdev80/baseharbor-demo#170]
 sources: []
-blocker: "Cross-repo dispatch is currently rejected for PR #170 in baseharbor-demo, so the existing coordinator queue cannot safely reserve/qualify this card. The exact Config Matrix · full config-matrix acceptance remains mandatory (60-minute timeout); the Owner lifted the cost-control stop, so duration alone is not a blocker. Flash halted w611 before merge/push/CI at remote head b086cf58bb2f7aafee30edf52ac4b8199daf7d0d and then verified the remote unchanged and released the seat. Trigger: dispatcher confirms a supported baseharbor-demo route; then continue the existing PR with normal develop merge and exact-head Hosted CI."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
-    **Blocker:** Cross-repo dispatch is currently rejected for PR \#170 in baseharbor-demo, so the existing coordinator queue cannot safely reserve/qualify this card. The exact Config Matrix · full config-matrix acceptance remains mandatory (60-minute timeo…  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
@@ -137,3 +137,5 @@ Live PR #170 remains OPEN at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, ba
 2026-12-02 Flash handoff 2906: w611 parked and safely released, remote #170 remains unchanged. Clear the stale worker claim; preserve its worktree until separately reconciled.
 
 2026-12-02 Flash handoff 2906 verified: w611 parked and its seat safely released; remote #170 is unchanged. Clear the stale worker claim and retain its worktree until independently reconciled.
+
+2026-12-02 Luna disposition after Flash DB handoff 2916: supported mission-based cross-repo dispatch is confirmed. Dispatch through an explicit baseharbor-demo mission; verify #170/develop on mcpdev80/baseharbor-demo, normal merge of current develop, preserve one-file scope tests/config-matrix/run.sh, trigger and personally observe the required 60-minute Config Matrix Hosted job to terminal. Worker may start immediately after reservation; no GO. w611 remains released and its worktree preserved.
