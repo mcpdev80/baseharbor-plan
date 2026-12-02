@@ -7,7 +7,7 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: 
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 
 - [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46493412225), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md), [proof 13](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
@@ -38,7 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Required by:** [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md), [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
 **Source:** 
@@ -197,3 +197,5 @@ Flash hielt den Dispatch gemäß der damaligen Stop-Klausel korrekt an. Luna hat
 W483s read-only Diagnose ist unter `evidence/2026-12-01/0428-351-gate1901-refresh.md` gesichert. Gegen den geprüften Stand develop `96f18baafd6cf25705a6c6c13324ca5de06324a9` ist PR #1901 weiterhin OPEN auf `08510d6bc1efaf4a5d15748ef440088e16aeeb64`. Run `46508881423` ist kein aktueller Qualifikationsbeleg: die Integration nutzte den älteren Stand `59205b274d004dc7c71bd6e114660e9c73440267`; `PR · Native gate plan` scheiterte mit `trusted planner artifact is stale or unresolved`, und `PR · Candidate-added checks` mit fehlender Ausführungserklärung für `atomic/podman/lifecycle`.
 
 #1924/0428-367 verändert nur den Candidate-added-Dispatcher und dessen Tests. Es kann den zweiten Fehler beheben, doch der unabhängige Native-gate-plan-Fehler bleibt davon unbewiesen. Die #351-Akte zeigt außerdem, dass Candidate-Plan und Trusted-Plan verschiedene Lifecycle-Mengen auswählten. Ich lasse #351 auf `wait` bis 0428-367 unabhängig reviewed und gelandet ist; danach auf #1901 `git merge origin/develop` und die aktuelle Trusted-Plan-/Candidate-Gate-Auswahl am exakten neuen Head erneut prüfen. Erst dann entscheiden, ob eine zusätzliche gezielte Planner-/Katalogkarte nötig ist. Keine Gate-Abschwächung, keine Abnahme.
+
+0428-367 is accepted after verified merge of PR #1924 (develop=df7b974). No live claim exists for #1901; clear Luna PO owner so Flash can assign the existing bounded read-only recheck. Task contract forbids edits, tests, CI runs and PR operations; its previous develop pin is stale and must be reconciled by Luna before any substantive diagnostic continuation.
