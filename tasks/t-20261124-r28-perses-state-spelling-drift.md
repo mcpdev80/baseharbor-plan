@@ -9,10 +9,10 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "One canonical spelling per state across every Perses status field. Witnessed on develop 3ebfb90d, all in the same JSON output…"
 kanban_title: 0428-267 · three spellings one state
-priority: ""
+priority: "normal"
 depends_on: [t-20261124-r28-perses-witness-producer-cli, t-20261124-r28-perses-backend-status-real-probe]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -23,19 +23,19 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/docs #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/docs #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** unassigned · **Priority:** normal  
     **Waiting for prerequisites**  
     **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
 **Owner:** unassigned  
-**Priority:** not set  
+**Priority:** normal  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
@@ -67,3 +67,7 @@ String constants in `cmd/baha/perses_lifecycle.go` / `cmd/baha/app_status_result
 
 - F9 is this card; F8 (stale symbol name, comment-only) is intake here as acceptance item 2 — same status surfaces, one sweep. The dossier's F8 site list is INCOMPLETE: measured on develop 3ebfb90d, `grep -rn 'PersesBackendAnswers' | grep -v StatusNow` outside test files hits EXACTLY the three cited comments (`internal/capability/perses.go:213` and `:252`, `internal/application/perses_lifecycle.go:162`) and nothing else — the dossier's "4 references" counts the definition-site note in `internal/metrics/perses_backend_status.go:18`, which names no symbol and needs no fix.
 - Start after the probe/witness wiring of 0428-263 and 0428-265 so the vocabulary sweep covers the final call sites, not intermediate shapes.
+
+## Ready preparation — 2026-12-02
+
+On the current develop commit, enumerate the actual producer and consumer fields for the Perses state values and compare their exact serialized values with the EN and DE management access spec. List each obsolete `PersesBackendAnswers` reference and the narrow regression coverage for enum vocabulary. Report file and line evidence through the preparation handoff. Read source and existing evidence only. The existing probe and witness prerequisites remain binding for changing the final call sites and accepting the implementation.
