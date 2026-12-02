@@ -16,10 +16,10 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 262/423 · **Blocked:** 26 · **Waiting:** 26  
+    **Accepted tasks:** 262/423 · **Blocked:** 27 · **Waiting:** 26  
     **Blocker:** [t-20261114-r28-perses-contact-routing](../tasks/t-20261114-r28-perses-contact-routing.md) — No compatible Alertmanager exists at develop \`59205b274d\`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification…  
     **Blocker:** [t-20261114-r28-perses-log-trace-dash](../tasks/t-20261114-r28-perses-log-trace-dash.md) — Owner-/CI-Entscheidung erforderlich: Hosted Run 46850830228 scheiterte ausserhalb des Owned Sets an Owner-reservierten scripts/pr-gate-coverage.json-Zeilen und…  
-    Plus 24 further blockers in the task list.  
+    Plus 25 further blockers in the task list.  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next

@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w617-0428-307-307requal1877
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Remove the shared legacy app-token fallback for broker-consuming services that lack an explicit runtime permission. Each service…
 kanban_title: 0428-307 · runtime-identity fallback
 priority: ""
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1877]
 sources: []
-blocker: ""
+blocker: "Hosted Run 46867282075 am exakten Head 1d06bd10d56eb7b1ea31540b0274fd8eedde5940 ist fehlgeschlagen: PR · Candidate-added checks meldet fehlende ausführbare Deklaration für atomic/docker/data-capabilities (Job 143411980303). Ursache und zuständige Korrektur liegen außerhalb des aktuellen Write-Sets. Vor erneutem Hosted Run zuständige Lane/Karte bestimmen; kein CI-Rerun und keine Änderung an .github/** durch diese Karte."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877", "https://github.com/mcpdev80/baseharbor/actions/runs/46867282075"]
 ---
 
-- [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w617-0428-307-307requal1877  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877)  
+    **Blocker:** Hosted Run 46867282075 am exakten Head 1d06bd10d56eb7b1ea31540b0274fd8eedde5940 ist fehlgeschlagen: PR · Candidate-added checks meldet fehlende ausführbare Deklaration für atomic/docker/data-capabilities (Job 143411980303). Ursache und zus…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46867282075)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w617-0428-307-307requal1877  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
 **Source:** 
@@ -135,3 +136,5 @@ Cast from hunt H-V37 (akte plan main 687af1678, evidence/r28-welle6-2026-11-26/b
 After independent review and exact file-blob comparison, [#1875](https://github.com/mcpdev80/baseharbor/pull/1875) was closed as superseded by the canonical-identity reissue [#1877](https://github.com/mcpdev80/baseharbor/pull/1877). Both heads have identical blobs for `cmd/baha/app_workload.go`, `cmd/baha/app_workload_runtime_identity_fallback_test.go` and `scripts/pr-gate-coverage.json`; #1875 head `254621f5655051d087d79fb7668b683dcfda5b93` and its branch/history remain available. #1877 stays open and is not qualified or merged; separate catalog PR #1876 also stays open. Closing #1875 does not accept this card or assert that the product fix has landed.
 
 2026-12-02 PO-Requalifikation nach Flash 2937: PR #1877 bleibt OPEN auf 013fdfb82cf9dcab862aa430459bd880c0a806fd; der letzte Trusted-Plan-Fail liegt vor dem candidate-coverage-Landing in develop. Ghost-Claim w397 entfernt; keine Live-w397-Session. Das erhaltene Worktree /home/marcel/dev/baseharbor-ecosystem/workers/w397-0428-307-idfallback-wt ist dirty (lokale Loeschung scripts/pr-gate-coverage.json und untracked evidence) und bleibt unangetastet. Fuer Nacharbeit nach 0428-306 nur frisches isoliertes Worktree auf Basis des bestehenden PR #1877 verwenden; keine parallele Aenderung am gemeinsamen scripts/pr-gate-coverage.json. #1876 nur nach Live-Abgleich behandeln; normale develop-Merge-Regel, keine Force-Aktion.
+
+2026-12-02 PO-Disposition: w617 freigegeben. PR #1877 ist offen bei SHA 1d06bd10d56eb7b1ea31540b0274fd8eedde5940; der develop-Abgleich ist abgeschlossen. Keine Abnahme wegen des terminal fehlgeschlagenen Zusatzchecks. PR und Worktree bleiben erhalten. Flash ermittelt die zuständige Karte für die fehlende Gate-Deklaration. Erst nach dieser Korrektur gezielte Hosted-CI-Verifikation.
