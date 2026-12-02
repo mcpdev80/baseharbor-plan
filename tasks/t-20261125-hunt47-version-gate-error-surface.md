@@ -53,11 +53,11 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 - Execution: read-only
 ## Scope — current bounded read-only round (2026-12-01)
 
-- Inspect only open PR #1901 at head 08510d6bc1efaf4a5d15748ef440088e16aeeb64, current develop 96f18baafd6cf25705a6c6c13324ca5de06324a9, and existing Hosted failure evidence, including Run 46508881423. The 2026-12-01 live PR and develop refs were reverified by Luna before dispatch; Run 46508881423 predates this develop baseline and must be labeled stale where base-bound.
+- Inspect only open PR #1901 at head 08510d6bc1efaf4a5d15748ef440088e16aeeb64, current develop df7b974c0a3c4dc67d7595465f27bc710509acb8, and existing Hosted failure evidence, including Run 46508881423. The 2026-12-01 live PR and develop refs were reverified by Luna before dispatch; Run 46508881423 predates this develop baseline and must be labeled stale where base-bound.
 - Determine which current failures are explained by coverage classification, missing executable gate declarations, stale integration inputs, or unrelated runner behavior. Cite exact job names, log lines, source file:line and candidate/base SHAs.
 - Recommend the narrowest next step for the existing card. Keep prior implementation ideas as historical context only.
 - No edits, tests, CI triggers/reruns, PR operations, checkout, or product changes. No write set; a worktree is unnecessary.
-- Stop if PR head differs from 08510d6bc1efaf4a5d15748ef440088e16aeeb64 or develop differs from 96f18baafd6cf25705a6c6c13324ca5de06324a9; report measured refs and wait for Luna. No new checks or PR actions.
+- Stop if PR head differs from 08510d6bc1efaf4a5d15748ef440088e16aeeb64 or develop differs from df7b974c0a3c4dc67d7595465f27bc710509acb8; report measured refs and wait for Luna. No new checks or PR actions.
 
 ## Acceptance
 ## Acceptance — current diagnostic round
@@ -81,7 +81,12 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 ## Handoff
 ## Handoff
 
-Current round after Luna rebaseline: read-only diagnosis of open PR #1901 at 08510d6bc1efaf4a5d15748ef440088e16aeeb64 against develop 96f18baafd6cf25705a6c6c13324ca5de06324a9 (both reverified 2026-12-01). Starting evidence includes Run 46508881423 from the prior develop baseline; inspect it as historical and identify any existing current-head runs. Re-measure both refs before analysis; stop if either changed. No implementation, tests, CI triggers, or PR actions.
+Current round after Luna rebaseline: read-only diagnosis of open PR #1901 at 08510d6bc1efaf4a5d15748ef440088e16aeeb64 against develop df7b974c0a3c4dc67d7595465f27bc710509acb8 (both reverified 2026-12-01). Starting evidence includes Run 46508881423 from the prior develop baseline; inspect it as historical and identify any existing current-head runs. Re-measure both refs before analysis; stop if either changed. No implementation, tests, CI triggers, or PR actions.
+
+
+## PO rebaseline after 0428-367 merge — 2026-12-02
+
+Flash's read-only ref check (handoff 2690) confirmed PR #1901 remains OPEN at `08510d6bc1efaf4a5d15748ef440088e16aeeb64`; the task's pinned develop changed because PR #1924 / 0428-367 merged. Luna reverified current develop as `df7b974c0a3c4dc67d7595465f27bc710509acb8`. Resume only the same bounded read-only diagnosis against these exact refs. If either ref changes, stop and report. No edits, tests, CI triggers/reruns, or PR operations.
 
 ## Recovery provenance
 
