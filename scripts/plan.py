@@ -524,32 +524,35 @@ class Vault:
 
     def check_merge_witness(self):
         """Check new v0.4.28 acceptances against their PR and reviewed head."""
-        changed = set()
+        changed, published = set(), {}
         if self.acceptance_base:
             try:
-                changed = set(self.git("diff", "--name-only", self.acceptance_base, "--", "tasks").splitlines())
+                changed = set(self.git("diff", "--name-only", "--no-renames",
+                                       self.acceptance_base, "--", "tasks").splitlines())
             except (OSError, subprocess.SubprocessError):
                 self.err(self.root, "cannot compare the acceptance base")
                 return
+            for path in changed:
+                try:
+                    meta, body = parse_frontmatter(self.git("show", f"{self.acceptance_base}:{path}"))
+                except (ValueError, subprocess.CalledProcessError):
+                    continue
+                published[as_str(meta.get("id"))] = (meta, body)
 
         needs = []
         for task in self.tasks.values():
-            if task["release"] != "v0.4.28" or task["resolution"] != "accepted":
+            if task["resolution"] != "accepted":
                 continue
             path = self.rel(task["path"])
             current_heads = as_list(task["meta"].get("merge_heads"))
+            meta, body = published.get(task["id"], ({}, ""))
+            old_release = as_str(meta.get("release"))
+            if "v0.4.28" not in {task["release"], old_release}:
+                continue
             if path not in changed:
                 if task["status"] == "review" and task["prs"]:
                     needs.append((task, current_heads))
                 continue
-            try:
-                previous = self.git("show", f"{self.acceptance_base}:{path}")
-            except subprocess.CalledProcessError:
-                previous = ""
-            try:
-                meta, body = parse_frontmatter(previous) if previous else ({}, "")
-            except ValueError:
-                meta, body = {}, ""
             previous_prs = as_list(meta.get("prs"))
             previous_heads = as_list(meta.get("merge_heads"))
             if not previous_prs and not task["prs"]:
@@ -558,7 +561,9 @@ class Vault:
                     and re.search(r"^- \[x\].* #status/closed(?: |$)", body, flags=re.MULTILINE | re.IGNORECASE)
                     and previous_prs == task["prs"] and previous_heads == current_heads):
                 continue
-            if set(previous_prs) != set(task["prs"]):
+            if old_release and old_release != task["release"]:
+                self.err(task["path"], "cannot change the release while accepting the card")
+            elif set(previous_prs) != set(task["prs"]):
                 self.err(task["path"], "cannot add or remove reviewed PRs while accepting the card")
             elif not previous_heads or set(previous_heads) != set(current_heads):
                 self.err(task["path"], "merge_heads must match the published review before acceptance")
@@ -577,6 +582,8 @@ class Vault:
 
         for task, heads in needs:
             for pr in task["prs"]:
+                if not SOURCE_REF.fullmatch(pr):
+                    continue  # The task schema already reports malformed PR references.
                 repo, number = pr.rsplit("#", 1)
                 record = records.get(pr)
                 if not isinstance(record, dict):

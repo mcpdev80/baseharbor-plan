@@ -248,6 +248,16 @@ class PlanTests(unittest.TestCase):
         self._write_witness_store(f, self._witness_records("merged"))
         self.assertCheckFails(f, "merge_heads must match the published review")
 
+    def test_acceptance_cannot_move_a_scoped_card_out_of_the_release(self):
+        f = self._published_review()
+        old = f.dir / "tasks/core-1-x.md"
+        old.unlink()
+        new = f.dir / "tasks/core-1-renamed.md"
+        new.write_text(self._historical_accepted_note().replace("release: v0.4.28", "release: v1.0")
+                       .replace("#release/v0-4-28", "#release/v1-0"))
+        subprocess.run(["git", "-C", str(f.dir), "add", "-A", "tasks"], check=True)
+        self.assertCheckFails(f, "cannot change the release while accepting")
+
     def test_open_pr_report_paginates_and_compares_base_sha(self):
         repo = "mcpdev80/baseharbor"
         default, topic, head = "a" * 40, "b" * 40, "c" * 40
