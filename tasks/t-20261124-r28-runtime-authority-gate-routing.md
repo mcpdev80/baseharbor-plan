@@ -7,9 +7,9 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: luna-quality
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
@@ -19,8 +19,8 @@ prs: ["mcpdev80/baseharbor#1936"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/actions/runs/46910391649", "https://github.com/mcpdev80/baseharbor/actions/runs/46919012008"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/commit/567b072639f163c286646979d092f4fa5bd27777"]
 active_pr: 1936
 head_sha: 2b8b0ac9850118490eb92841d8cea4dd8a8a5064
 kanban_scope: [scripts/test_pr_gate_plan.py]
@@ -29,18 +29,18 @@ codeman_claim: 61542de3-efb6-44f6-a5e8-ab7654bae22f
 merge_heads: ["mcpdev80/baseharbor#1936@2b8b0ac9850118490eb92841d8cea4dd8a8a5064"]
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/review #view/review #area/ci #area/security #area/testing #kind/task
+- [x] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** luna-quality · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46910391649), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46919012008)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/commit/567b072639f163c286646979d092f4fa5bd27777)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** luna-quality  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
 **Source:** 
