@@ -1,4 +1,16 @@
 {
-  "count": 0,
-  "records": {}
+  "captured_at": "2026-12-02T19:04:36.584702+00:00",
+  "count": 1,
+  "records": {
+    "mcpdev80/baseharbor-plan#299": {
+      "base_ref": "main",
+      "head_sha": "df40090cbc302f804a44d7eae56ac5cf06264820",
+      "merge_commit": "b0d9b272eb634c7de4cc1771a939f86dc256a17a",
+      "merged_at": "2026-12-02T19:04:27Z",
+      "number": 299,
+      "repo": "mcpdev80/baseharbor-plan",
+      "state": "closed",
+      "verdict": "merged"
+    }
+  }
 }

@@ -7,9 +7,9 @@ areas: [cli, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: luna-quality
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
 kanban_title: 0428-221 · Require PR merge evidence
 priority: high
@@ -19,10 +19,10 @@ prs: ["mcpdev80/baseharbor-plan#299"]
 sources: []
 blocker: ""
 wait_reason: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299", "https://github.com/mcpdev80/baseharbor/actions/runs/46907463711", "https://github.com/mcpdev80/baseharbor-plan/actions/runs/46944229775"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299", "https://github.com/mcpdev80/baseharbor/actions/runs/46907463711", "https://github.com/mcpdev80/baseharbor-plan/actions/runs/46944229775", "https://github.com/mcpdev80/baseharbor-plan/commit/b0d9b272eb634c7de4cc1771a939f86dc256a17a"]
 created: "2026-11-21T09:35:37Z"
-updated: "2026-12-02T07:40:16Z"
-resolution: ""
+updated: "2026-12-02T19:04:27Z"
+resolution: accepted
 active_pr: 299
 head_sha: df40090cbc302f804a44d7eae56ac5cf06264820
 kanban_scope: [scripts/plan.py, scripts/tests/test_plan.py, scripts/witness.py, migration/witness/records.json, evidence/handoff-2026-12-02/w618/guard-scope-decision-3076.md]
@@ -31,18 +31,18 @@ kanban_repository: mcpdev80/baseharbor-plan
 merge_heads: ["mcpdev80/baseharbor-plan#299@df40090cbc302f804a44d7eae56ac5cf06264820"]
 ---
 
-- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/review #view/review #area/ci #area/cli #kind/bug
+- [x] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** luna-quality · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46907463711), [proof 3](https://github.com/mcpdev80/baseharbor-plan/actions/runs/46944229775)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46907463711), [proof 3](https://github.com/mcpdev80/baseharbor-plan/actions/runs/46944229775), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/b0d9b272eb634c7de4cc1771a939f86dc256a17a)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** luna-quality  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-plan#299](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
 **Source:** 
