@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 27 |
 | wait | 15 |
 | blocked | 17 |
-| ready | 33 |
+| ready | 35 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -145,13 +145,15 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | ready | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | not set | w392-0428-284-demo183fix5 | — | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261202-coreupdate-mixed-transaction-cancellation-audit](../tasks/t-20261202-coreupdate-mixed-transaction-cancellation-audit.md) | 0428 runtime: assess mixed provider update cancellation semantics | ready | low | — | — | — |
+| [t-20261202-etcd-recovery-cleanup-context-audit](../tasks/t-20261202-etcd-recovery-cleanup-context-audit.md) | 0428 runtime: assess Etcd recovery cleanup bound | ready | low | — | — | — |
 | [t-20261202-health-doctor-context-audit](../tasks/t-20261202-health-doctor-context-audit.md) | 0428 hunt H-V42: assess health doctor check cancellation bounds | ready | low | — | — | — |
+| [t-20261202-rootless-setup-cleanup-context-audit](../tasks/t-20261202-rootless-setup-cleanup-context-audit.md) | 0428 runtime: assess rootless bootstrap cleanup bound | ready | low | — | — | — |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 121 open, 299 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 123 open, 299 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
