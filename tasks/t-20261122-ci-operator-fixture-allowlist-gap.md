@@ -7,9 +7,9 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w612-0428-250-170demomatrix
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
 kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor-demo]
 prs: [mcpdev80/baseharbor-demo#170]
 sources: []
-blocker: ""
+blocker: "Owner-Entscheidung erforderlich: Demo PR #170 wurde am 2026-12-02 durch mcpdev80 ohne Merge geschlossen und der Branch geloescht. Der Kartenvertrag verbietet einen zweiten PR; Wiederaufnahme braucht Owner-Freigabe oder angepassten Scope."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/active #view/active #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** w612-0428-250-170demomatrix · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
+    **Blocker:** Owner-Entscheidung erforderlich: Demo PR \#170 wurde am 2026-12-02 durch mcpdev80 ohne Merge geschlossen und der Branch geloescht. Der Kartenvertrag verbietet einen zweiten PR; Wiederaufnahme braucht Owner-Freigabe oder angepassten Scope.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w612-0428-250-170demomatrix  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
 **Source:** 
@@ -138,3 +139,5 @@ Live PR #170 remains OPEN at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, ba
 2026-12-02 Flash handoff 2906 verified: w611 parked and its seat safely released; remote #170 is unchanged. Clear the stale worker claim and retain its worktree until independently reconciled.
 
 2026-12-02 Luna disposition after Flash DB handoff 2916: supported mission-based cross-repo dispatch is confirmed. Dispatch through an explicit baseharbor-demo mission; verify #170/develop on mcpdev80/baseharbor-demo, normal merge of current develop, preserve one-file scope tests/config-matrix/run.sh, trigger and personally observe the required 60-minute Config Matrix Hosted job to terminal. Worker may start immediately after reservation; no GO. w611 remains released and its worktree preserved.
+
+2026-12-02 Live-Abgleich: PR #170 ist CLOSED, nicht gemerged; closedAt 2026-12-02T09:38:09Z, actor mcpdev80, head branch lane-0428-250-demo-operator-root wurde geloescht. Kein Worker-Neustart, kein Push und kein CI. Wegen des Task-Vertrags gegen einen neuen PR bleibt die Karte bis zur Owner-Entscheidung blockiert.
