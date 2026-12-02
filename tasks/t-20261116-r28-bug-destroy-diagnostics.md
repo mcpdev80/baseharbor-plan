@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO review)
-kanban_status: planned
-kanban_lane: ready
+owner: w595-0428-293-1928fwdfix
+kanban_status: active
+kanban_lane: active
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -23,19 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** normal  
+    **Owner:** w595-0428-293-1928fwdfix · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
+**Owner:** w595-0428-293-1928fwdfix  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -111,3 +110,5 @@ PR #1928 remains OPEN at exact head `46545427b309d43851ca09f679516ad281f9e923`. 
 Independent Codex BLOCK on PR #1928 HEAD 46545427b309d43851ca09f679516ad281f9e923 vs develop 64a16557d2a1493a15acbb8dffb464866c2471ee; review session dcf5bb88-1f50-4993-b424-3ac244ccab83, report baseharbor/coordinator/evidence/0428-293-review/review-46545427.md. Correction on same PR: expose cause.Next in normal and --verbose CLI error and assert both; complete existing test/fixture/assertion/skip/CI-selector audit with inspectable J-Commerce journey evidence through Compose detection, generated manifest, apply/preflight, interrupted deployment, app destroy and installation destroy; verify exact red-first hosted assertion. Preserve ownership/preflight safety; no workflow/gate framework change. Docker, Podman and Selected Checks passed current HEAD; rerun required for changed head. Fresh independent review required; no acceptance/merge/reservation release until all criteria pass.
 
 PO-Entscheidung nach Flash 2649/2650: PR #1928/Branch lane-0428-293-diag-w530 bleibt der 0428-293-Kandidat mit genau einem künftigen Writer; 0428-324 darf dort nicht mehr pushen und setzt seine eigene Arbeit auf #1907/#1911 fort. Keine Historie umschreiben. Head 5711cbbbe ist nicht abnahmefähig (Run 46816992709 zeigt Go cli-1 und Candidate-added FAILURE); Flash meldet den Run terminal, aber Live-GitHub zeigt ihn weiterhin in_progress — vor jedem Push erneut prüfen und bis terminal nicht pushen. e5e8ad2bc ist ein sauberer 293-Beitrag, aber sein Hosted-Run wurde abgebrochen und ist kein final qualifizierter Kandidat. Danach einzige 293-Lane: forward-fix am bestehenden PR, alle Providerursachen samt cause.Next sichtbar halten, offene r2-Testaudit/J-Commerce/Red-first-Nachweise vervollständigen; kein Force-Push/Cherry-Pick, keine konkurrierenden Pushes, finalen exakten SHA qualifizieren und unabhängig reviewen. Runner-Health-Concurrency-Mangel separat mit Workflow-Datei/Zeile berichten; keine .github-Änderung in dieser Karte. Keine Acceptance/Merge/Reservationsfreigabe.
+
+Policy-Update 2656 geprüft: aktuelle AGENTS.md und RUNBOOK erlauben notwendige Test-, Gate- und Workflow-Änderungen innerhalb des vereinbarten Scopes im selben PR; keine pauschalen seriellen Fenster. 0428-293 arbeitet auf PR #1928, head e9f43433e070eab8192f540045a7c2e44add18d0, Owner w595-0428-293-1928fwdfix. Commit e9f4343 ändert nur runtime_destroy_report.go (+11/-4); Hosted-Run 46819906424 läuft am exakten head. Scope bleibt bei den offenen Review-Findings; Pflichtchecks, Red-first, Audit und unabhängiges Review bleiben erforderlich. Keine Acceptance, kein Merge und keine Reservationsfreigabe.
