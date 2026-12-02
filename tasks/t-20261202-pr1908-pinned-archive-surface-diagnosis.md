@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w556-0428-394-surface1908
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: Determine which existing trusted gate surfaces accurately cover the runtime impact of internal/development/pinnedgitarchive.go…
 kanban_title: 0428-394 · classify archive gate surfaces
 priority: high
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1908", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1908-trusted-plan-diagnosis.md"]
 ---
 
-- [ ] t-20261202-pr1908-pinned-archive-surface-diagnosis · CI: classify PR 1908 pinned archive gate surfaces #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
+- [ ] t-20261202-pr1908-pinned-archive-surface-diagnosis · CI: classify PR 1908 pinned archive gate surfaces #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w556-0428-394-surface1908 · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1908), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1908-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w556-0428-394-surface1908  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 
@@ -68,3 +68,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating p
 - Dependencies: none; diagnosis is read-only and can run alongside 0428-294 without writing its files.
 - Owned files or areas: none; report artifact only.
 - Shared files: none; do not edit `scripts/pr-gate-coverage.json`.
+
+PO zu Flash-Handoff 2428: Read-only-Bericht geprüft; beide geänderten Guards sind other-Prerequisite-Surfaces, passende bestehende Gate-ID bleibt UNKNOWN. Keine Katalogänderung freigegeben; Diagnose liegt zur PO-Abnahme vor.
