@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w558-0428-396-order1876
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Establish whether PR #1876 is a safe first integration candidate whose source-catalog row could seed develop and remove PR…"
 kanban_title: "0428-396 · assess PR 1876 merge order"
 priority: high
@@ -23,18 +23,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md"]
 ---
 
-- [ ] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
+- [ ] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/review #view/review #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w558-0428-396-order1876 · **Priority:** high  
+    **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1876), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w558-0428-396-order1876  
+**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
 **Source:** 
@@ -68,3 +68,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, PR comments/r
 - Dependencies: none; read-only evidence review only.
 - Owned files or areas: none; report artifact only.
 - Shared files: none; do not touch the PR or catalog.
+
+PO zu Flash-Handoff 2433: Bericht bestätigt #1876 als vorgelagerte Catalog-Registrierung für #1877; beide PRs sind hinter develop, #1876 hat kein bestätigtes unabhängiges Review. Diagnose zur Abnahme, kein Mergeauftrag.
