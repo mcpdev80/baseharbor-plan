@@ -22,6 +22,9 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
+active_pr: 1820
+head_sha: abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97
+kanban_acceptance: ["Continue only the existing content successor PR #1820 after a normal merge of current develop 567b072639f163c286646979d092f4fa5bd27777. Preserve the owner-authored workflow file and released worktree/handoff; do not fold in the disjoint 0428-271 broker candidate.", "After synchronization, inspect the exact resulting diff and current guard/test behavior, then run the ordinary required Hosted checks on that exact head. Every required check must succeed; the historical run 46183163003 is red and cannot qualify a new head.", "Obtain an independent review of the exact resulting head, then record its SHA, base SHA, changed files, review and required-check evidence here. No acceptance or merge is implied by this planning update."]
 ---
 
 - [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/ready #kind/bug
@@ -109,3 +112,9 @@ The recorded dependency on 0428-271 was a stale ownership assumption: PR #1820 i
 ## Preserved dependency record
 
 PR #1820 is the content successor for this card. Its workflow change is owner-authored; the separate local 0428-271 broker candidates touch disjoint product files. Keep those candidate histories separate and do not infer acceptance of either card from the shared PR title.
+
+## Current exact-head reconciliation — 2026-12-03
+
+Fresh GitHub inspection confirms #1820 is OPEN at head `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97`, based on `6944e8761af6f07b801f55e39bb9a5409226c10b`; it is marked BEHIND but GitHub reports it mergeable. It is 19 commits ahead / 50 behind current develop `567b072639f163c286646979d092f4fa5bd27777` (merge base `6944e8761af6f07b801f55e39bb9a5409226c10b`). The actual four-file diff is `.github/workflows/pre-release-runtime-suite.yml`, `internal/application/runtime_postgres.go`, `internal/metrics/perses_dashboard_provision.go` and its test. This is the Perses content successor for this card even though the PR title/body says “fix for 0428-271”; the changed files do not implement 0428-271's broker-readiness contract. Do not assign #1820 to 0428-271 or add a dependency between the cards.
+
+Latest recorded exact-head run [46183163003](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003) completed FAILURE. Trusted Plan, PR Selected Checks prerequisites, source-format, runner, candidate and Go-unit checks passed, but selected Docker and Podman runtime checks failed for connectivity, full-destroy, policy and reconciliation; PR Selected Checks consequently failed. These results belong only to the recorded head/base and do not qualify any synchronized candidate. GitHub has no independent review decision for the current PR head. Normal current-develop synchronization must preserve the owner-authored workflow change; after it, inspect the exact diff and guard/test behavior, run required Hosted checks on the resulting head, and obtain an independent exact-head review. Keep the released 7ff Codeman worktree and handoff intact. No product repository was changed by this reconciliation.
