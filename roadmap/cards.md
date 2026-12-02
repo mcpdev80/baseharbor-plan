@@ -16,7 +16,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 242/408 · **Blocked:** 16 · **Waiting:** 25  
+    **Accepted tasks:** 243/408 · **Blocked:** 16 · **Waiting:** 25  
     **Blocker:** [t-20261114-r28-perses-contact-routing](../tasks/t-20261114-r28-perses-contact-routing.md) — No compatible Alertmanager exists at develop \`59205b274d\`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification…  
     **Blocker:** [t-20261121-trust-uninstall-false-green](../tasks/t-20261121-trust-uninstall-false-green.md) — Acceptance criterion 3 requires exact-candidate hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the sh…  
     Plus 14 further blockers in the task list.  
