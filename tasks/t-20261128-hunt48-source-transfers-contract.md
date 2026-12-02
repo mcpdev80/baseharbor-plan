@@ -8,10 +8,10 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w625-0428-346-346spectest
-kanban_status: active
-kanban_lane: active
-kanban_summary: "Correct the source-transfer contract on existing PR #1879 so its authentication statuses match the current handler, and add an…"
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: "Correct the source-transfer contract on existing PR #1879 in both English and German so its authentication statuses match the…"
 kanban_title: 0428-346 · source-transfer contract
 priority: normal
 depends_on: []
@@ -24,18 +24,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879"]
 ---
 
-- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w625-0428-346-346spectest · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w625-0428-346-346spectest  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
 **Source:** 
@@ -44,18 +45,18 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879"]
 
 ## Goal
 
-Correct the source-transfer contract on existing PR #1879 so its authentication statuses match the current handler, and add an executable regression for a TLS request without a verified operator identity.
+Correct the source-transfer contract on existing PR #1879 in both English and German so its authentication statuses match the current handler, and add an executable regression for a TLS request without a verified operator identity.
 
 ## Scope
 
-- In scope: `docs/spec/machine-http-v1.md` and `internal/machinehttp/source_transfer_test.go` only.
-- Preserve the current handler behavior: plaintext HTTP returns 426; TLS without a verified identity returns 401; policy denial remains 403. Correct the contract's current conflation and add a handler-level regression for the TLS/no-identity case.
+- In scope: `docs/spec/machine-http-v1.md`, its paired German mirror `docs/de/spec/machine-http-v1.md`, and `internal/machinehttp/source_transfer_test.go` only.
+- Preserve the current handler behavior: plaintext HTTP returns 426; TLS without a verified identity returns 401; policy denial remains 403. Correct both paired contracts without losing required literal technical details, and add a handler-level regression for the TLS/no-identity case.
 - Do not change production handler behavior unless the regression proves the measured contract wrong; any such finding returns to Luna for a separate scope decision.
 - Out of scope: `scripts/pr-gate-coverage.json`, `.github/**`, other product files, broader source-transfer behavior, runtime changes, merge or acceptance. Keep PR #1879's existing coverage row untouched; it remains part of that same PR and is coordinated with 0428-351's catalog reservation.
 
 ## Acceptance
 
-- The contract states distinct results for plaintext (426) and TLS without verified identity (401), and preserves the 403 policy-denial behavior.
+- Both paired contracts state distinct results for plaintext (426), TLS without verified identity (401), and policy denial (403), and pass the documentation integrity audit.
 - `TestSourceTransferHTTPSRequiresVerifiedIdentity` sends a TLS request with a valid source-transfer manifest and no identity, and asserts HTTP 401; the existing plaintext assertion remains 426.
 - Changes are committed to the existing PR #1879 branch without modifying its catalog row or overlapping the separate 0428-343 product worktree.
 - Focused Hosted `PR · Go unit · packages` executes `go test ./internal/machinehttp` on the exact new head after the shared catalog row is available from the trusted base. Record exact head, run and result; do not trigger a full CI matrix.
@@ -67,13 +68,13 @@ Correct the source-transfer contract on existing PR #1879 so its authentication 
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `docs/spec/machine-http-v1.md`, `internal/machinehttp/source_transfer_test.go`
+- Owned files or areas: `docs/spec/machine-http-v1.md`, `docs/de/spec/machine-http-v1.md`, `internal/machinehttp/source_transfer_test.go`
 - Shared files: `scripts/pr-gate-coverage.json` remains reserved to 0428-351 until it lands; do not edit or reset it.
 - Active claims checked 2026-12-02: no live w392 session and no worktree for PR #1879's branch. The separate `lane-0428-343-product` worktree is preserved; its changed files are disjoint from this scope.
 
 ## Handoff
 
-- Existing PR #1879, current head `7d3ca40a485cdc1162c41dd98736aa33a448777b`; base remains behind develop and the catalog row is not yet available in trusted base. Worker owns only the two listed paths, preserves the existing branch and row, and reports the exact diff and focused Hosted result when eligible.
+- Existing PR #1879 is OPEN at head `692efd1ea8e97acc335f5bdd8ea0c0a71812327a`; its latest run `46880827912` failed required `documentation-audit`, `PR · Candidate-added checks`, and `PR Selected Checks`. The German mirror is now in scope to fix the audit failure. `scripts/pr-gate-coverage.json` is inherited from 0428-343 and remains shared/reserved to 0428-351; do not edit or revert it. Keep the existing branch and wait for 0428-351 to make the row available from trusted base before focused Go qualification. No merge or acceptance.
 
 
 ## Goal
@@ -82,14 +83,14 @@ Correct the source-transfer contract on existing PR #1879 so its authentication 
 
 ## Scope
 
-- In scope: `docs/spec/machine-http-v1.md` and `internal/machinehttp/source_transfer_test.go` only.
+- In scope: `docs/spec/machine-http-v1.md`, `docs/de/spec/machine-http-v1.md`, and `internal/machinehttp/source_transfer_test.go` only.
 - Preserve current handler behavior: plaintext HTTP returns 426; TLS without verified identity returns 401; policy denial remains 403. Correct the contract's conflation and add a handler-level regression for TLS without identity.
 - Do not change production handler behavior unless the regression disproves the measured behavior; return any such finding to Luna for a separate scope decision.
 - Out of scope: `scripts/pr-gate-coverage.json`, `.github/**`, other product files, runtime changes, merge or acceptance. Keep PR #1879's existing coverage row untouched; it remains part of that same PR and is coordinated with 0428-351's catalog reservation.
 
 ## Acceptance
 
-- The contract states distinct results for plaintext (426) and TLS without verified identity (401), preserving the 403 policy-denial behavior.
+- Both paired contracts state distinct results for plaintext (426), TLS without verified identity (401), and policy denial (403), and pass the documentation integrity audit.
 - `TestSourceTransferHTTPSRequiresVerifiedIdentity` sends a TLS request with a valid source-transfer manifest and no identity, and asserts HTTP 401; the existing plaintext assertion remains 426.
 - Commit to the existing PR #1879 branch, changing only the two owned paths and preserving its coverage row.
 - The focused Hosted `PR · Go unit · packages` check executes `go test ./internal/machinehttp` on the exact new head after the shared catalog row is available from trusted base. Record exact head, run and result; no full CI matrix.
@@ -101,7 +102,7 @@ Correct the source-transfer contract on existing PR #1879 so its authentication 
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `docs/spec/machine-http-v1.md`, `internal/machinehttp/source_transfer_test.go`
+- Owned files or areas: `docs/spec/machine-http-v1.md`, `docs/de/spec/machine-http-v1.md`, `internal/machinehttp/source_transfer_test.go`
 - Shared files: `scripts/pr-gate-coverage.json` remains reserved to 0428-351; do not edit or reset it.
 - Live-claim check 2026-12-02: no w392 session and no worktree for PR #1879's branch. The separate `lane-0428-343-product` worktree is preserved; its changed files are disjoint from this scope.
 
