@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 10 |
-| review | 27 |
+| active | 9 |
+| review | 28 |
 | wait | 15 |
 | blocked | 16 |
 | ready | 34 |
@@ -33,7 +33,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w552-0428-322-1930corr | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
 | [t-20261202-pr1876-merge-order-readiness](../tasks/t-20261202-pr1876-merge-order-readiness.md) | CI: assess PR 1876 merge order | active | high | w558-0428-396-order1876 | — | [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876) |
-| [t-20261202-pr1883-ambient-secret-fix-diagnosis](../tasks/t-20261202-pr1883-ambient-secret-fix-diagnosis.md) | CI: diagnose PR 1883 ambient secret fix | active | high | w557-0428-395-diag1883 | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 
 ## Ready for review
 
@@ -66,6 +65,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-pr1922-develop-requalification](../tasks/t-20261201-pr1922-develop-requalification.md) | CI: requalify PR 1922 after develop sync | review | high | Luna (PO disposition) | — | [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922) |
 | [t-20261201-pr1926-catalog-coordination-audit](../tasks/t-20261201-pr1926-catalog-coordination-audit.md) | CI: audit PR 1926 catalog ownership | review | high | Luna (PO review) | — | [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
 | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | CI: separate trusted base and candidate gates | review | high | Luna (PO review) | — | [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924) |
+| [t-20261202-pr1883-ambient-secret-fix-diagnosis](../tasks/t-20261202-pr1883-ambient-secret-fix-diagnosis.md) | CI: diagnose PR 1883 ambient secret fix | review | high | Luna (PO review) | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 
 ## Waiting for resources
 
