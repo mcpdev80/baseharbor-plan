@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1619", "https://github.com/mcpdev80/baseharbor/pull/1616", "https://github.com/mcpdev80/baseharbor/pull/1645", "https://github.com/mcpdev80/baseharbor/actions/runs/46850830228"]
-kanban_owner_hold: true
-kanban_followup_needed: "Owner-/CI-Entscheidung erforderlich: Hosted Run 46850830228 scheiterte ausserhalb des Owned Sets an Owner-reservierten scripts/pr-gate-coverage.json-Zeilen und OQ-10 Runner-/Engine-Fehlern. Keine sichere Requalifikation bis beide Gaps aufgeloest sind."
+blocked_by: [t-20261202-affected-go-shells]
+kanban_followup_needed: "The exact shared cause in run 46850830228 is missing zsh for TestEndToEndInstalledZshAndFishWrappers. Trusted Plan and Native gate plan passed; engine-inventory/permission-denied text is from expected fail-closed negative tests. Wait for Owner-only shell setup 0428-420, then qualify the current exact PR head."
 ---
 
 - [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/planned #view/planned #area/observability #kind/task
@@ -36,6 +36,7 @@ kanban_followup_needed: "Owner-/CI-Entscheidung erforderlich: Hosted Run 4685083
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
+**Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
 **Owner:** unassigned  
 **Priority:** normal  

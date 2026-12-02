@@ -7,38 +7,39 @@ areas: [cli, security]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: Owner (acceptance disposition)
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-204 · CLI operator entry points
 priority: high
-depends_on: [t-20261120-r28-cli-shard-operator-env]
+depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1726]
+prs: [mcpdev80/baseharbor#1726, mcpdev80/baseharbor#1615]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1726", "https://github.com/mcpdev80/baseharbor/actions/runs/44864365574", "https://github.com/mcpdev80/baseharbor/actions/runs/44885697655", "https://github.com/mcpdev80/baseharbor/actions/runs/44887314441", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md"]
-kanban_followup_needed: "Referenced PR #1726 is CLOSED without merge (head e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4); existing acceptance evidence does not establish a merged delivery. Reconcile the claimed outcome against merged PR #1615 and update exact evidence before re-acceptance."
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1726", "https://github.com/mcpdev80/baseharbor/pull/1615", "https://github.com/mcpdev80/baseharbor/commit/9bd76324ec6d1364f512d718cb82f1fffc9105a4", "https://github.com/mcpdev80/baseharbor/actions/runs/44864365574", "https://github.com/mcpdev80/baseharbor/actions/runs/44885697655", "https://github.com/mcpdev80/baseharbor/actions/runs/44887314441", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md"]
+kanban_owner_hold: true
+kanban_followup_needed: "Compare the merged #1615 test helper and its exact final-head checks/review to the entry-point classes in this card. If coverage is incomplete, create only the missing bounded follow-up after the Owner disposition; do not resume closed-unmerged #1726 or infer acceptance from its earlier run."
 ---
 
 - [ ] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** high  
-    **PR:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1726), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44864365574), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44885697655), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md)  
+    **Owner:** Owner (acceptance disposition) · **Priority:** high  
+    **PR:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726), [baseharbor#1615](https://github.com/mcpdev80/baseharbor/pull/1615)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1726), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1615), [proof 3](https://github.com/mcpdev80/baseharbor/commit/9bd76324ec6d1364f512d718cb82f1fffc9105a4), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44864365574), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44885697655), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-r28-cli-shard-operator-env](t-20261120-r28-cli-shard-operator-env.md)  
+**Depends on:** none  
 **Required by:** [t-20261120-other-domain-test-split](t-20261120-other-domain-test-split.md), [t-20261121-all-targets-config-loss](t-20261121-all-targets-config-loss.md), [t-20261121-app-edit-core-activation](t-20261121-app-edit-core-activation.md), [t-20261121-destroy-authority-stamp](t-20261121-destroy-authority-stamp.md), [t-20261121-mcp-operator-seam-uncovered](t-20261121-mcp-operator-seam-uncovered.md), [t-20261121-native-cell-operator-seam](t-20261121-native-cell-operator-seam.md), [t-20261121-secure-profile-export-interactive-auth](t-20261121-secure-profile-export-interactive-auth.md), [t-20261121-trust-uninstall-false-green](t-20261121-trust-uninstall-false-green.md)  
-**Owner:** coordinator  
+**Owner:** Owner (acceptance disposition)  
 **Priority:** high  
-**PRs:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
+**PRs:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726), [baseharbor#1615](https://github.com/mcpdev80/baseharbor/pull/1615)  
 **Source:** 
 <!-- /generated:links -->
 

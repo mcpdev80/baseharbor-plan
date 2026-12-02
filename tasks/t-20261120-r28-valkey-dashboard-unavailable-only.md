@@ -7,35 +7,34 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: planned
+owner: Quality (independent exact-head acceptance review)
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-183 · valkey dashboards gate
 priority: ""
-depends_on: [t-20261121-loki-verify-probe, t-20261120-r28-cli-shard-operator-env]
+depends_on: [t-20261121-loki-verify-probe, t-20261121-develop-full-suite-red]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1714]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/actions/runs/44853938826"]
-kanban_followup_needed: "PR #1714 is merged, but required acceptance evidence is missing; reconcile exact-head review and CI before closing."
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1714", "https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/actions/runs/44853938826"]
 ---
 
-- [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/planned #view/planned #kind/bug
+- [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** Quality (independent exact-head acceptance review)  
     **PR:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44853938826)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1714), [proof 3](https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1734), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44853938826)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261121-loki-verify-probe](t-20261121-loki-verify-probe.md), [t-20261120-r28-cli-shard-operator-env](t-20261120-r28-cli-shard-operator-env.md)  
-**Owner:** unassigned  
+**Depends on:** [t-20261121-loki-verify-probe](t-20261121-loki-verify-probe.md), [t-20261121-develop-full-suite-red](t-20261121-develop-full-suite-red.md)  
+**Owner:** Quality (independent exact-head acceptance review)  
 **Priority:** not set  
 **PRs:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714)  
 **Source:** 

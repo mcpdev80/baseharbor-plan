@@ -7,7 +7,7 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
+owner: Owner (workflow change)
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: The PR · Affected Go packages job provides zsh and fish before it runs changed Go packages. Keep…
@@ -25,12 +25,12 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813
   - https://github.com/mcpdev80/baseharbor/actions/runs/46850830228
 kanban_owner_hold: true
-kanban_followup_needed: "Owner-only change required in .github/workflows/ci.yml: install zsh and fish in pr_affected_go before scripts/pr-unit-database.sh affected; workers must not edit .github/**."
+kanban_followup_needed: "Owner must add zsh and fish to the existing pr_affected_go cell, then qualify the exact scoped workflow change. Run 46850830228 confirms TestEndToEndInstalledZshAndFishWrappers fails because zsh is absent; the engine-inventory and permission-denied output is expected fail-closed negative-test evidence."
 ---
 
 - [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** Owner (workflow change) · **Priority:** high  
     **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ kanban_followup_needed: "Owner-only change required in .github/workflows/ci.yml:
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** Owner (workflow change)  
 **Priority:** high  
 **PRs:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
 **Source:** 
