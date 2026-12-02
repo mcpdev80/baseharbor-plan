@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w561-0428-398-surface1908
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Find an evidence-backed existing trusted source surface for the two prerequisite guards in PR #1908, or establish that the…"
 kanban_title: 0428-398 · identify existing surfaces for
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261202-pr1908-source-surface-routing · CI: identify existing surfaces for PR 1908 #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/review
+- [ ] t-20261202-pr1908-source-surface-routing · CI: identify existing surfaces for PR 1908 #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w561-0428-398-surface1908 · **Priority:** high  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w561-0428-398-surface1908  
 **Priority:** high  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 

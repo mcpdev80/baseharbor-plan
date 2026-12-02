@@ -7,9 +7,9 @@ areas: [cli, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w559-0428-299-hunt33diag
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether PR #1863 implements the Go-tool prerequisite behavior from H-V33 and identify the exact safe next step for its…"
 kanban_title: 0428-299 · hunt33-go-runtime-prereq
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/review
+- [ ] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w559-0428-299-hunt33diag · **Priority:** high  
     **PR:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w559-0428-299-hunt33diag  
 **Priority:** high  
 **PRs:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
 **Source:** 
