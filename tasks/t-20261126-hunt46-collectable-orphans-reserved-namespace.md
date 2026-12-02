@@ -21,6 +21,7 @@ blocker: "Owner-scope CI runner correction: affected Go package job lacks zsh an
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1890", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46285754600", "https://github.com/mcpdev80/baseharbor/actions/runs/46533406090"]
+blocked_by: [t-20261202-affected-go-shells]
 ---
 
 - [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
@@ -35,6 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md)  
 **Required by:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md), [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md)  
 **Owner:** Luna (CI runner blocker)  
 **Priority:** not set  

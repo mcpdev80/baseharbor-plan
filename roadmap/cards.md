@@ -16,10 +16,10 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 266/426 · **Blocked:** 35 · **Waiting:** 42  
+    **Accepted tasks:** 266/427 · **Blocked:** 34 · **Waiting:** 42  
     **Blocker:** [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) — shared-deployment attachment path is Core-side (out of this card Demo-only scope); see Blocked section  
     **Blocker:** [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md) — PR \#1809 is merged, but required acceptance evidence is missing; reconcile exact-head review and CI before closing.  
-    Plus 33 further blockers in the task list.  
+    Plus 32 further blockers in the task list.  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next

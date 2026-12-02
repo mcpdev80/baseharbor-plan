@@ -23,6 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844", "https://github.com/mcpdev80/baseharbor/actions/runs/46493412225", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46829744505"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
+blocked_by: [t-20261202-r28-ci-pr-integration-binding]
 ---
 
 - [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #area/deployment #kind/bug
@@ -37,6 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
+**Blocker follow-ups:** [t-20261202-r28-ci-pr-integration-binding](t-20261202-r28-ci-pr-integration-binding.md)  
 **Required by:** [t-20261125-hunt45-error-surface-consistency](t-20261125-hunt45-error-surface-consistency.md), [t-20261125-hunt45-secret-hygiene-error-path](t-20261125-hunt45-secret-hygiene-error-path.md), [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-source-transfers-contract](t-20261128-hunt48-source-transfers-contract.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md), [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md), [t-20261202-self-update-version-json-contract](t-20261202-self-update-version-json-contract.md)  
 **Owner:** unassigned  
 **Priority:** high  

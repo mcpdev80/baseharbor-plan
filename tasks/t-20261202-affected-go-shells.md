@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: The PR · Affected Go packages job provides zsh and fish before it runs changed Go packages. Keep…
 kanban_title: 0428-420 · affected Go shell setup
 priority: high
@@ -17,25 +17,26 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1890, mcpdev80/baseharbor#1891]
 sources: []
-blocker: "Owner-only change required in .github/workflows/ci.yml: install zsh and fish in pr_affected_go before scripts/pr-unit-database.sh affected; workers must not edit .github/**."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767
   - https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813
   - https://github.com/mcpdev80/baseharbor/actions/runs/46850830228
+kanban_owner_hold: true
+kanban_followup_needed: "Owner-only change required in .github/workflows/ci.yml: install zsh and fish in pr_affected_go before scripts/pr-unit-database.sh affected; workers must not edit .github/**."
 ---
 
-- [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/task
+- [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Blocker:** Owner-only change required in .github/workflows/ci.yml: install zsh and fish in pr\_affected\_go before scripts/pr-unit-database.sh affected; workers must not edit .github/\*\*.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

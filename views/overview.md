@@ -13,7 +13,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | active | 8 |
 | review | 31 |
 | wait | 3 |
-| blocked | 35 |
+| blocked | 34 |
 | ready | 1 |
 | queued | 25 |
 | waiting | 199 |
@@ -114,7 +114,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261129-handoff-seat-release](../tasks/t-20261129-handoff-seat-release.md) | Coordinator: safe handoff-based lane release | blocked | high | Luna (PO hold) | — | — |
 | [t-20261130-0428-292-podman-consent-readiness](../tasks/t-20261130-0428-292-podman-consent-readiness.md) | 0428-292: diagnose Podman consent readiness | blocked | critical | Luna (Maintainer disposition) | — | [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 | [t-20261201-diagnose-213-eof-test-sensitivity](../tasks/t-20261201-diagnose-213-eof-test-sensitivity.md) | CLI: prove trust EOF test sensitivity | blocked | high | Luna (Owner decision) | — | [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920) |
-| [t-20261202-affected-go-shells](../tasks/t-20261202-affected-go-shells.md) | Install wrapper shells in PR affected Go test cell | blocked | high | — | — | [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
 | [t-20261202-self-update-version-json-contract](../tasks/t-20261202-self-update-version-json-contract.md) | 0428-418: self-update candidate verification uses machine-readable version JSON | blocked | high | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) (open) | [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932) |
 
 ## Ready to assign
@@ -127,7 +126,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 114 open, 312 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 115 open, 312 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
