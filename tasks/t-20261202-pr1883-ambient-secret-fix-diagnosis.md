@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: Luna (PO review)
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Establish whether the current PR #1883 candidate satisfies the security and test contract of 0428-316, and identify the…"
 kanban_title: "0428-395 · diagnose PR 1883 secret fix"
 priority: high
@@ -19,11 +19,11 @@ prs: [mcpdev80/baseharbor#1883]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt43-env-leak-disk.md"]
 ---
 
-- [ ] t-20261202-pr1883-ambient-secret-fix-diagnosis · CI: diagnose PR 1883 ambient secret fix #task #release/v0-4-28 #status/review #view/review #area/ci #area/security #kind/review
+- [x] t-20261202-pr1883-ambient-secret-fix-diagnosis · CI: diagnose PR 1883 ambient secret fix #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/security #kind/review
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** high  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.c
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO review)  
@@ -70,3 +70,5 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns or runtime ope
 - Shared files: none; do not touch the PR branch or 0428-316 worktree.
 
 PO zu Flash-Handoff 2436: Bericht zeigt Podman-Fix und zugehörige Tests, aber Docker-FUND-B fehlt; #1884 bleibt externer CI-Blocker. Diagnose zur Abnahme, kein Accept von #1883 oder 0428-316.
+
+Abgeschlossen ist nur die Read-only-Diagnose 0428-395. Produktarbeit 0428-316 bleibt offen für Docker-FUND-B und die spätere Qualifikation nach #1884.
