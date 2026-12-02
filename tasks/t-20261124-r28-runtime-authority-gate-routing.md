@@ -7,7 +7,7 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w624-0428-272-272catalogfix
+owner: codex-r1936d
 kanban_status: active
 kanban_lane: active
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/actions/runs/46910391649"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/actions/runs/46910391649", "https://github.com/mcpdev80/baseharbor/actions/runs/46919012008"]
 ---
 
 - [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** w624-0428-272-272catalogfix · **Priority:** normal  
+    **Owner:** codex-r1936d · **Priority:** normal  
     **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46910391649)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46910391649), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46919012008)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w624-0428-272-272catalogfix  
+**Owner:** codex-r1936d  
 **Priority:** normal  
 **PRs:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
 **Source:** 
@@ -120,3 +120,8 @@ PR #1936 is open at exact head `3a4dbe0b6cc07a0545839b00d405d7b6787aca44`; Hoste
 ## PO disposition after independent Codex review round 3 — 2026-12-02
 
 Codex returned `CODEX-BLOCK` at unchanged PR #1936 head `3a4dbe0b6cc07a0545839b00d405d7b6787aca44`; report: `coordinator/evidence/handoff-2026-12-02/0428-272-codex-review-1936-round3.md`. B1 and B2 pass, but the new retention guard at `scripts/pr-gate-plan.py:2236-2238` matches seam files by basename and unions all trusted package fallback paths into the seam set. This can classify an unrelated same-basename path as a seam and replace catalog selection. Keep the existing 0428-272 owner, status, and two-file write set active. Correct the match to qualified operatorauth paths (or prove each fallback belongs to the exact seam) and add a negative same-basename path outside `internal/operatorauth` regression in `scripts/test_pr_gate_plan.py`. Preserve the positive B1 lifecycle pair, resolved B2 metrics negative case, and the ordinary Go fallback assertion. Re-run the required Hosted checks at the exact corrected head and obtain a fresh independent review; no merge or acceptance before both.
+
+
+## Handoff nach Run 46919012008 / Auto-Finish 3408 — 2026-12-02
+
+PR #1936 ist OPEN und CLEAN auf `d20bb0fcab6510c752d9e418ec1e27d3192dd634`; der Kandidat ändert weiterhin ausschließlich `scripts/pr-gate-plan.py` und `scripts/test_pr_gate_plan.py`. Hosted Run 46919012008 ist am identischen Head terminal SUCCESS: `PR · Trusted Plan`, `PR · Native gate plan`, `PR · Candidate-added checks`, `PR · Validation · pr-planner-tests`, `PR · Validation · ci-executor-tests` und `PR Selected Checks` erfolgreich. Auto-Finish hat die Implementierungslane w624 freigegeben. Unabhängige Codex-Runde 4 prüft den exakten Head read-only in Session `codex-r1936d`, Mission `coordinator/missions/codex-r1936d-272review4.txt`; deshalb bleibt die Karte `active` und der Live-Owner ist auf den Reviewer gesetzt. Kein Merge oder Acceptance vor Review-Urteil.
