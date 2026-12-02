@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: Provide native Perses log/trace dashboards using validated Loki/Tempo plugin versions and actual telemetry.
@@ -15,20 +15,19 @@ kanban_title: 0428-085 · Perses log and trace views
 priority: normal
 depends_on: [t-20261114-r28-perses-loki-source, t-20261114-r28-perses-tempo-source]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1619]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1619", "https://github.com/mcpdev80/baseharbor/pull/1616", "https://github.com/mcpdev80/baseharbor/pull/1645"]
 ---
 
 - [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/planned #view/ready #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** coord · **Priority:** normal  
-    **PR:** [baseharbor#1619](https://github.com/mcpdev80/baseharbor/pull/1619)  
+    **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1619), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1616), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1645)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,9 +35,9 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** normal  
-**PRs:** [baseharbor#1619](https://github.com/mcpdev80/baseharbor/pull/1619)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -46,19 +45,11 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 Provide native Perses log/trace dashboards using validated Loki/Tempo plugin versions and actual telemetry.
 
-## Scope and file ownership
+## Scope
 
-Own log/trace dashboard assets and focused tests. Inspect the current Core source before implementing; use existing provider/capability, ownership, TLS and lifecycle contracts. Coordinate shared registry, CLI, CI and generated docs with their owners. Preserve unrelated work.
-
-## Verified starting points and bounded implementation
-
-All referenced paths exist at Core `cd77e20e`; fetch actual current `develop` and recheck behavior before editing. Do not treat this static reference as a runtime proof.
-
-- [internal/logs/query.go](https://github.com/mcpdev80/baseharbor/blob/cd77e20e107d7f29020c167ae143eaf1e6598b40/internal/logs/query.go)
-- [internal/traces/tempo.go](https://github.com/mcpdev80/baseharbor/blob/cd77e20e107d7f29020c167ae143eaf1e6598b40/internal/traces/tempo.go)
-- [internal/metrics/prometheus_files.go](https://github.com/mcpdev80/baseharbor/blob/cd77e20e107d7f29020c167ae143eaf1e6598b40/internal/metrics/prometheus_files.go)
-
-Create first actual log/trace views using supported Perses plugins and authorized Loki/Tempo data; include meaningful no-data and verify real query results on fixtures. No placeholder dashboard counted as done.
+- In scope: `internal/logs/perses_log_views.go`, `internal/logs/perses_log_views_test.go`, `internal/traces/perses_trace_views.go`, and `internal/traces/perses_trace_views_test.go` only. Rebase implementation on current `develop`; consume the already merged Loki and Tempo adapters and existing authorization/capability contracts. Build native Perses views with real Loki/Tempo query expressions and meaningful empty-data behavior.
+- Out of scope: `cmd/baha/**`, `internal/capability/**`, `internal/metrics/**`, shared registries, `.github/**`, provider/runtime behavior, and unrelated dashboard or documentation work. Do not reuse or reopen closed PR #1619; create one current candidate PR from current `develop`.
+- Shared CI catalog: `scripts/pr-gate-coverage.json` may need exact rows for the new source files. Keep this shared write out of the first disjoint code/test contribution; coordinate its rows with the current catalog owner, then include them in this same PR before qualification.
 
 ## Acceptance
 
@@ -71,10 +62,15 @@ Create first actual log/trace views using supported Perses plugins and authorize
 
 Record exact candidate SHA and focused tests by name. Route every changed test through an existing CI check/native gate with trigger and actual execution; no skipped/faked native proof. Require isolated Docker and rootless Podman only when runtime risk requires them; no blanket full matrix. Produce deterministic negative/authorization/ownership tests as appropriate.
 
-## Dependencies and handoff
+## Dependencies and file ownership
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+- Owned files or areas: `internal/logs/perses_log_views.go`, `internal/logs/perses_log_views_test.go`, `internal/traces/perses_trace_views.go`, `internal/traces/perses_trace_views_test.go`.
+- Shared files: `scripts/pr-gate-coverage.json` only for exact rows required by this PR, after coordinating with its current owner; do not modify another PR's rows.
+- Dependencies: `t-20261114-r28-perses-loki-source` and `t-20261114-r28-perses-tempo-source` are both closed/accepted; product PRs #1616 and #1645 are merged.
+- Prior candidate #1619 is closed without merge and is historical evidence only. A worker must create one fresh PR from current `develop` and coordinate a single writer for any shared catalog integration.
+
+No release or deployment is authorized. Independent exact-head review and required Hosted CI remain mandatory.
 
 Supersedes [t-20261113-r28-grafana-log-trace-dash](t-20261113-r28-grafana-log-trace-dash.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
-BOARD-KORREKTUR: #1619 closed-ohne-merge (merged=false, 2026-11-16T12:58Z), head fbffb965f kein ancestor von develop — auch hier ist der 'review'-zustand ein irregefuehrender rest. Die karte haengt inhaltlich an 0428-086 (loki) und 0428-091 (tempo); 086 ist gemergt-qualifiziert in abnahme, 091 selbst hat nur den DRAFT #1645 (draft ist kein kandidat, §5.2). Neue lane noetig, sobald #1616/#1645 geklaert sind
+BOARD-KORREKTUR: #1619 is closed without merge (head `fbffb965f72585b160d4fee7bcc6050287c10fc2`) and is not a current candidate. Dependencies are now satisfied: #1616 and #1645 are merged. Current product `develop` is `df7b974c0a3c4dc67d7595465f27bc710509acb8`; the new lane must start there and use the exact bounded file list above.
