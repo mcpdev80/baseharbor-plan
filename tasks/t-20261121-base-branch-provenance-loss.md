@@ -7,9 +7,9 @@ areas: [cli, ci]
 release: "v0.4.28"
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w607-0428-221-planprovtest
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
 kanban_title: 0428-221 · Require PR merge evidence
 priority: high
@@ -23,17 +23,16 @@ created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T07:40:16Z"
 ---
 
-- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
+- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w607-0428-221-planprovtest · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w607-0428-221-planprovtest  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
