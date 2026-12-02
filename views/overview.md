@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
+| active | 9 |
 | review | 27 |
 | wait | 15 |
 | blocked | 16 |
@@ -18,7 +18,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
-| closed | 526 |
+| closed | 528 |
 
 ## Active
 
@@ -32,9 +32,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md) | 0428 hunt H-V37: reject cross-permission service duplication | active | not set | w554-0428-308-plannercorr | — | [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904) |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | active | not set | w577-0428-316-1883fix | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
-| [t-20261202-hunt42-keycloak-timeout-semantics-audit](../tasks/t-20261202-hunt42-keycloak-timeout-semantics-audit.md) | 0428 hunt H-V42: resolve Keycloak readiness/secret timeout semantics | active | low | w575-0428-406-keycloak | — | — |
 | [t-20261202-hunt42-otlp-realization-context-audit](../tasks/t-20261202-hunt42-otlp-realization-context-audit.md) | 0428 hunt H-V42: assess OTLP realization diagnostic cancellation | active | low | w579-0428-408-otlprealization | — | — |
-| [t-20261202-hunt42-shared-backend-diagnostic-context-audit](../tasks/t-20261202-hunt42-shared-backend-diagnostic-context-audit.md) | 0428 hunt H-V42: assess shared backend diagnostic cancellation | active | low | w576-0428-407-sharedbackend | — | — |
 
 ## Ready for review
 
@@ -152,7 +150,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 122 open, 293 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 120 open, 295 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
