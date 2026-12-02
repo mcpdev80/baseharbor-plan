@@ -138,13 +138,25 @@ class PlanTests(unittest.TestCase):
         return store
 
     def _accepted_note(self, number=930):
-        # A PR-linked task at the acceptance/closure transition: checked,
-        # #status/closed, with resolution=accepted set. This is the state the
-        # fail-closed witness guard gates (0428-221).
+        # A PR-linked task in the FRESH acceptance/closure transition: checked
+        # (accepted now, resolution=accepted) yet still shown in `#status/review`.
+        # This in-flight state is exactly what the fail-closed witness guard
+        # gates (0428-221 / Luna-3076). It is NOT yet #status/closed, so the
+        # check must still require the remote merge witness here.
+        note = task_note("core-1", "A: a", status="review", done=True, tags=" #status/review", extra="tester")
+        note = note.replace('resolution: ""', 'resolution: accepted')
+        note = note.replace("evidence: []", 'evidence: ["https://example.org/proof/930"]')
+        return note.replace("prs: []", 'prs: ["mcpdev80/baseharbor#%d"]' % number)
+
+    def _historical_accepted_note(self, number=930):
+        # An ALREADY-closed accepted card (resolution=accepted, #status/closed).
+        # It was gated at its own transition; the ongoing check never re-opens
+        # it (historical, no backfill). It must stay valid even without a
+        # witness in the current store.
         note = task_note("core-1", "A: a", status="review", done=True, tags=" #status/closed", extra="tester")
         note = note.replace('resolution: ""', 'resolution: accepted')
         note = note.replace("evidence: []", 'evidence: ["https://example.org/proof/930"]')
-        return note.replace("prs: []", 'prs: ["mcpdev80/baseharbor#930"]')
+        return note.replace("prs: []", 'prs: ["mcpdev80/baseharbor#%d"]' % number)
 
     def _pending_review_note(self, number=930):
         return task_note("core-1", "A: a", status="review", extra="tester").replace(
@@ -190,6 +202,29 @@ class PlanTests(unittest.TestCase):
         f.finish()
         code, out = f.checked()
         self.assertEqual(code, 0, out)
+
+    def test_fresh_accepted_transition_without_witness_fails_closed(self):
+        # Luna-3076 proof (1): a checked card still in review (the fresh
+        # acceptance/closure transition THIS publication writes) with no
+        # witness must reject with a witness error and a non-zero exit.
+        f = self.fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, {})
+        f.finish()
+        self.assertCheckFails(f, "PR mcpdev80/baseharbor#930 has no merge witness")
+
+    def test_historical_accepted_card_without_witness_stays_valid(self):
+        # Luna-3076 proof (2): an already-closed accepted card (historical,
+        # gated at its own transition) must remain valid without a witness in
+        # the current store — the ongoing check never re-opens it.
+        f = self.fixture()
+        f.add_task("core-1", self._historical_accepted_note())
+        self._write_witness_store(f, {})
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+        # And no witness error is emitted for the historical card at all.
+        self.assertNotIn("witness", out.lower())
 
     def test_review_pending_task_without_witness_is_not_an_acceptance_failure(self):
         # Per the 0428-221 disposition: a pending `review` task with an open

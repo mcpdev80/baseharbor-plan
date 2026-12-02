@@ -385,10 +385,19 @@ class Vault:
                            f" (expected #{release_tag(item['release'])})")
         if done:
             if status_tags != [CLOSED]:
-                self.err(path, "conflicting lifecycle markers: a checked card must carry exactly #status/closed;"
-                               f" found {['#status/' + s for s in status_tags]} — replace it and record resolution"
-                               " and evidence")
-            if item["resolution"] not in RESOLUTIONS:
+                # A checked card is being accepted in this publication yet is
+                # still shown in `review` (the in-flight acceptance/closure
+                # transition). This is the only checked-but-un-closed state we
+                # allow: it carries `resolution` and evidence, and the fail-
+                # closed merge-evidence gate (0428-221) owns it. Any other
+                # checked lifecycle marker is a stale/duplicated status edit.
+                if status_tags != ["review"] or not item["resolution"]:
+                    self.err(path, "conflicting lifecycle markers: a checked card must carry exactly #status/closed;"
+                                   f" found {['#status/' + s for s in status_tags]} — replace it and record resolution"
+                                   " and evidence")
+                if item["resolution"] not in RESOLUTIONS:
+                    self.err(path, f"a checked card requires resolution in {RESOLUTIONS}")
+            elif item["resolution"] not in RESOLUTIONS:
                 self.err(path, f"a checked card requires resolution in {RESOLUTIONS}")
             if not item["evidence"]:
                 self.err(path, "a checked card requires evidence links (a checkbox alone is not acceptance)")
@@ -519,10 +528,10 @@ class Vault:
         GitHub API, that the PR either landed on a living base lane
         (develop/main) or that its base head is a descendant of that lane.
         Missing, unmerged-closed or stale-base PRs fail the check, per AGENTS
-        5.2. The gate fires only on the acceptance/closure transition; the
-        ongoing check never re-opens an already closed card or a pending
-        `review` task, so open review cards with unverified PRs do not fail
-        the run (per the 0428-221 disposition).
+        5.2. The gate fires only on the fresh acceptance/closure transition
+        (a checked card still in `review`); the ongoing check never re-opens an
+        already closed card or a pending `review` task, so open review cards
+        with unverified PRs do not fail the run (per the 0428-221 disposition).
         """
         needs = [t for t in self.tasks.values() if self.witness_required(t)]
         if not needs:
@@ -555,17 +564,23 @@ class Vault:
 
     @staticmethod
     def witness_required(task):
-        """A card needs a witness at the acceptance/closure transition.
+        """A card needs a witness at the fresh acceptance/closure transition.
 
-        `resolution=accepted` is the transition where a PR-linked task is
-        accepted (see the 0428-221 contract): the remote merge witness must
-        prove the base is living before the card may be accepted/closed. A
-        pending `review` task with an empty `resolution` is pending work, not
-        an acceptance failure, so it is not gated (per the 0428-221
-        disposition). An already `status == review` task that has not set
-        `resolution` is likewise not gated.
+        The guard fires only while THIS publication is accepting a PR-linked
+        task: the card is checked (`resolution=accepted`) yet still in
+        `status == review` (the in-flight acceptance/closure transition, per
+        the 0428-221 contract). The remote merge witness must prove the base
+        is living before the card may close. A pending `review` task with an
+        empty `resolution` is pending work, not an acceptance failure, so it
+        is not gated (per the 0428-221 disposition). An already-closed card
+        (`status == closed`, `resolution=accepted`) was gated at its own
+        transition; it is historical and is never re-opened by the ongoing
+        check (per AGENTS 5.2 and the no-backfill disposition).
         """
-        return as_str(task["meta"].get("resolution")) == "accepted"
+        return (
+            task["status"] == "review"
+            and as_str(task["meta"].get("resolution")) == "accepted"
+        )
 
     def accepted(self, tid):
         t = self.tasks.get(tid)
