@@ -7,9 +7,9 @@ areas: [cli, ci]
 release: "v0.4.28"
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codex-vnext-r28
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
 kanban_title: 0428-221 · Require PR merge evidence
 priority: high
@@ -26,18 +26,17 @@ resolution: ""
 
 ---
 
-- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
+- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** codex-vnext-r28 · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46907463711)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** codex-vnext-r28  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
