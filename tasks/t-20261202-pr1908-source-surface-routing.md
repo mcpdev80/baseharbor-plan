@@ -7,9 +7,9 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w561-0428-398-surface1908
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Find an evidence-backed existing trusted source surface for the two prerequisite guards in PR #1908, or establish that the…"
 kanban_title: 0428-398 · identify existing surfaces for
 priority: high
@@ -19,21 +19,22 @@ prs: [mcpdev80/baseharbor#1908]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1908", "https://github.com/mcpdev80/baseharbor/actions/runs/46328195859"]
 ---
 
-- [ ] t-20261202-pr1908-source-surface-routing · CI: identify existing surfaces for PR 1908 #task #release/v0-4-28 #status/active #view/active #area/ci #kind/review
+- [x] t-20261202-pr1908-source-surface-routing · CI: identify existing surfaces for PR 1908 #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w561-0428-398-surface1908 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1908), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w561-0428-398-surface1908  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 
@@ -71,3 +72,7 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
+
+## Luna PO-Disposition — Handoff 2461
+
+The read-only diagnosis is accepted as a diagnosis only. Both changed paths are host-side guards; no existing surface ID semantically fits. Keep the source class `other` and executable surface mapping UNKNOWN; do not map to Docker/Podman data-capabilities or invent a new ID without Planner semantics. Prefer the existing 0428-388 forward-registration route only after its current dependencies and same-PR behavior are verified. PR #1908 remains open and unaccepted; no CI rerun was authorized by this diagnosis.

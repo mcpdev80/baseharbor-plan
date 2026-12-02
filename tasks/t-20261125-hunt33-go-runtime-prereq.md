@@ -7,9 +7,9 @@ areas: [cli, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w559-0428-299-hunt33diag
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether PR #1863 implements the Go-tool prerequisite behavior from H-V33 and identify the exact safe next step for its…"
 kanban_title: 0428-299 · hunt33-go-runtime-prereq
 priority: high
@@ -19,21 +19,22 @@ prs: ["mcpdev80/baseharbor#1863"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1863", "https://github.com/mcpdev80/baseharbor/actions/runs/45935170048"]
 ---
 
-- [ ] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/review
+- [x] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/review
     <!-- generated:card -->
-    **Owner:** w559-0428-299-hunt33diag · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1863), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45935170048)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w559-0428-299-hunt33diag  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
 **Source:** 
@@ -87,3 +88,7 @@ The distinct local pre-hop recheck from Plan #184 is also preserved at [w378 his
 ## Superseded evidence PR disposition — 2026-11-30
 
 Plan evidence PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) and [#184](https://github.com/mcpdev80/baseharbor-plan/pull/184) were closed as superseded after their distinct #299 reports were preserved on main. The original PRs, heads `f08d1c0f45c2076b689103ec03dfdbf02e4185bb` and `1250f02bbf3b98cc8c5ecab992e42924573e5816`, and branch history remain available. Product #1863 remains open; no product acceptance implied.
+
+## Luna PO-Disposition — Handoff 2463
+
+The read-only diagnosis is accepted as a diagnosis only. It records PR #1863 head `0eafa9f5a42dc068f653b565f9f5c8c91bed4c5f`, develop `64a16557d2a1493a15acbb8dffb464866c2471ee`, and failing run 45935170048 with Trusted Plan failure and downstream Selected Checks/gates skipped. Classification: trusted-base source-catalog gap, not a product defect; a further hop alone is insufficient. Product #1863 remains open and unaccepted. The w559 lane is released.
