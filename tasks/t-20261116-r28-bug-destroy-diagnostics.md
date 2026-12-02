@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: Luna (PO review)
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -23,15 +23,16 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md"]
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
     <!-- generated:card -->
     **Owner:** Luna (PO review) · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO review)  
@@ -106,3 +107,5 @@ GitHub now reports PR #1928 OPEN at head `46545427b309d43851ca09f679516ad281f9e9
 ## Luna status update — 2026-12-02, hosted qualification terminal
 
 PR #1928 remains OPEN at exact head `46545427b309d43851ca09f679516ad281f9e923`. Hosted run `46800480087` reached terminal SUCCESS on that head; the Docker and rootless-Podman selected `data-capabilities` runtime gates both executed successfully, and `PR Selected Checks` succeeded. GitHub still lists no submitted reviews. Keep the card in review and the `scripts/pr-gate-coverage.json` reservation in place until an independent Codex review covers this exact head. No acceptance or merge is recorded.
+
+Independent Codex BLOCK on PR #1928 HEAD 46545427b309d43851ca09f679516ad281f9e923 vs develop 64a16557d2a1493a15acbb8dffb464866c2471ee; review session dcf5bb88-1f50-4993-b424-3ac244ccab83, report baseharbor/coordinator/evidence/0428-293-review/review-46545427.md. Correction on same PR: expose cause.Next in normal and --verbose CLI error and assert both; complete existing test/fixture/assertion/skip/CI-selector audit with inspectable J-Commerce journey evidence through Compose detection, generated manifest, apply/preflight, interrupted deployment, app destroy and installation destroy; verify exact red-first hosted assertion. Preserve ownership/preflight safety; no workflow/gate framework change. Docker, Podman and Selected Checks passed current HEAD; rerun required for changed head. Fresh independent review required; no acceptance/merge/reservation release until all criteria pass.
