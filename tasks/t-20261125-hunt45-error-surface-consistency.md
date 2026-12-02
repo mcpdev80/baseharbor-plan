@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w428-0428-323-correct
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "h
 
 - [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** w428-0428-323-correct  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586)  
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "h
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w428-0428-323-correct  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
 **Source:** 
@@ -96,3 +96,5 @@ The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership 
 2026-11-30: w428 CLAIM_READY v3 independently verified at worktree workers/w421-0428-323-errsurface-wt, branch lane-0428-323-errsurface, HEAD and ls-remote 76ec44f87b2d309957c9ca59eacdc43344b93650, worktree-only name/email identify w428. No tracked pre-GO changes; untracked runtime artifacts are preserved and outside correction paths. PR HEAD still contains the helper and unauthorized coverage edits by design; remove/reset them only after Flash GO, keeping the 49 product files unchanged.
 
 2026-11-30 Luna disposition h554: choose wait path (c), preserving the no-self-edit coverage ownership rule. Verified #1905 exact head and failed Hosted run 46326951586; no acceptance. w428 remains read-only; no GO until blocker resolution.
+
+2026-12-02 PO-Abgleich: w428 ist keine Live-Session; Ghost-Owner entfernt. #1901 ist weiterhin OPEN und 0428-351 blockiert. #1905 steht aktuell offen auf 3ac151a818a40d73e82a7641cdcd899d69b56902. Kein neuer Claim, bis die gemeinsame Datei freigegeben ist; danach Scope, bestehende Hilfsdateien und exakten Head frisch prüfen.
