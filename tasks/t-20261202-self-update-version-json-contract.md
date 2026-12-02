@@ -7,35 +7,38 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w603-0428-418-versionjson
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Self-update verifies the candidate's actual release version from baha version -o json, so harmless changes to human-readable…"
 kanban_title: 0428-418 · candidate version JSON
 priority: high
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1932]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "0428-351 has the shared scripts/pr-gate-coverage.json write set and is blocked on an Owner-scope CI workflow defect. After 0428-351 is accepted/releases that file, resume this same PR #1932 to add its exact Trusted Plan coverage rows and requalify the new exact head. PR run 46832186386 is still in progress; Flash observes it to terminal, but no further card implementation may write the shared catalog while 0428-351 is unresolved."
 resolution: ""
 evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md]
 ---
 
-- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
-    **Owner:** w603-0428-418-versionjson · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
+    **Waiting:** 0428-351 has the shared scripts/pr-gate-coverage.json write set and is blocked on an Owner-scope CI workflow defect. After 0428-351 is accepted/releases that file, resume this same PR \#1932 to add its exact Trusted Plan coverage rows and r…  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
-**Owner:** w603-0428-418-versionjson  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -85,3 +88,5 @@ Self-update verifies the candidate's actual release version from `baha version -
 - Current state: no product branch or PR yet. Implement and test in one isolated branch; create one product PR for this card, then add its exact coverage rows to that same PR when the catalog write set is available.
 
 2026-12-02 PO assignment: w603 reservation and task worktree/branch verified by Flash. PO confirms implementation may proceed immediately on the two scoped paths. Use the existing tracked cmd/baha/update_mutation_test.go as specified by this card; the proposed new test filename is not approved because no conflicting writer was found. Verify and correct the worktree Git identity before commit, recording git config --show-origin user.name/email; no commit/push until that evidence is correct. Trusted Plan catalog rows remain deferred until #351 releases scripts/pr-gate-coverage.json, then add them to this card’s same PR.
+
+2026-12-02: w603 completed and persisted code/tests in PR #1932 at head 63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f71 with the exact two owned files and correct lane identity; its session/reservation is released. The only remaining implementation is catalog integration/qualification, which explicitly waits for 0428-351. Flash must reconcile new w604 same-card session and observe run 46832186386 to terminal. No local test run, acceptance, or merge.
