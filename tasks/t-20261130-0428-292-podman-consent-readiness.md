@@ -7,35 +7,37 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w623-0428-360-360consentslice
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
-depends_on: []
+depends_on: [t-20261202-0428-360-podman-root-cause-review]
 parallel_with_cards: [0428-292]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1918]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "The latest hosted evidence does not distinguish request loss, Quadlet/systemd activation failure, or immediate removal. Resume implementation after read-only diagnosis 0428-419 is accepted and Luna confirms the minimal supported fix scope."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/wait #view/wait #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w623-0428-360-360consentslice · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+    **Waiting:** The latest hosted evidence does not distinguish request loss, Quadlet/systemd activation failure, or immediate removal. Resume implementation after read-only diagnosis 0428-419 is accepted and Luna confirms the minimal supported fix scope.  
+    **Needs:** [t-20261202-0428-360-podman-root-cause-review](t-20261202-0428-360-podman-root-cause-review.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
-**Owner:** w623-0428-360-360consentslice  
+**Depends on:** [t-20261202-0428-360-podman-root-cause-review](t-20261202-0428-360-podman-root-cause-review.md)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -117,3 +119,10 @@ Phase 2 zeigt eine kodierte 2-s-Admit-Frist, aber keine Logs zur kausalen Trennu
 Die production Apply/Readiness-Pfad-Erweiterung ist innerhalb des gemeinsamen Consent-Ziels autorisiert. 0428-360 besitzt künftig `cmd/baha/app_remote_lifecycle.go` und `cmd/baha/app_remote_candidate_consent_linux_test.go`; die Elternkarte 0428-292 darf diese beiden Pfade nicht mehr bearbeiten. Die Erweiterung löst den bisherigen Owner-Scope-Hold, aber nicht die bestehende Branch-/Owner-Kollision: beide Pfade sind bereits Teil des offenen PR #1918 unter der Elternzuweisung. Karte bleibt deshalb blockiert, bis der Elternowner die Übergabe bestätigt und Flash den isolierten Write-Set-Claim reserviert. Keine CI-Ausführung in dieser Handoff-Runde.
 
 2026-12-02 PO decision after Flash handoff 3167: exact PR #1918 remains OPEN at bb65fbb4c9ecf19d5561731fa82107b7ac3a7199. Flash verified the two owned paths have no overlap with the 11 other open product PRs or active Codeman lanes. Parent card 0428-292 is retained by its existing desktop owner on the remaining files; 0428-360 exclusively owns the two declared paths. Keep pushes serialized on the shared PR. Dispatch may start on those paths only; preserve existing consent guarantees and all hosted/review gates.
+
+
+## PO-Disposition after STOP evidence — V2 3247 (2026-12-02)
+
+The STOP evidence proves the container is absent at the readiness timeout and that the Podman reset removes one test-owned network. It does not distinguish a failed/dropped request or Quadlet activation from a container that started and was immediately removed. The worker correctly made no speculative fix.
+
+I created read-only review 0428-419 to trace the existing Podman setup, hosted artifacts and activation call path, with no tests, CI, branch writes or runtime mutation. 0428-360 is unassigned and in `wait` on this review. After 0428-419 is accepted, Luna will set the smallest evidence-backed implementation scope; the current two-file 0428-360 write-set remains exclusive and unchanged until then. PR #1918 and the preserved worktree remain untouched.
