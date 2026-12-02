@@ -7,15 +7,15 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w581-0428-322-1930demos
-kanban_status: active
-kanban_lane: active
+owner: Luna (handoff; no active worker)
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: "high"
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1900, mcpdev80/baseharbor#1906, mcpdev80/baseharbor#1930]
+prs: [mcpdev80/baseharbor#1930]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,20 +23,21 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46751579236", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** w581-0428-322-1930demos · **Priority:** high  
-    **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930)  
+    **Owner:** Luna (handoff; no active worker) · **Priority:** high  
+    **PR:** [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w581-0428-322-1930demos  
+**Owner:** Luna (handoff; no active worker)  
 **Priority:** high  
-**PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930)  
+**PRs:** [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -79,7 +80,7 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 
 ## Dependencies and file ownership
 
-- Owned files or areas for this correction: `cmd/baha/app_exec.go`, `cmd/baha/app_interact_test.go` (existing required regression only), `docs/reference/cli.md` (canonical app-exec section only), and `docs/de/reference/cli.md` (strictly mirrored app-exec section only; PO-authorized 2026-12-02 to preserve the required EN/DE technical-integrity gate). Do not modify bilingual application pages, scripts or workflow files in this round.
+- Owned files or areas: `docs/de/reference/cli.md` (strictly the German mirror of the canonical app-exec section). The product behavior, regression test, and English canonical section are already present in PR #1930 and must not be rewritten in this correction. Do not modify bilingual application pages, scripts, or workflow files.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
@@ -188,3 +189,7 @@ PR #1930 is OPEN at `50bd504849fa29214238113947156182839fe4c0`; exact-head Run `
 PO authorizes a narrow same-PR extension to `docs/de/reference/cli.md`, limited to the exact German mirror of the canonical app-exec section. Source inspection of `scripts/check_de_translation_integrity.py` confirms the required documentation audit compares paired EN/DE fenced examples and technical literals. Removing only the German section while retaining the English section would make the paired code-fence lists differ and fail the required gate. The mirror is therefore necessary to fulfill this card and its required checks; it does not change product behavior or broaden the feature contract. Keep wording semantically aligned, remove redundant/awkward German prose, and preserve all other sections.
 
 The active lane has been released and the head is unqualified after review. Return 0428-322 to Ready. Dispatch the same-PR correction when a healthy worker seat is available: only the authorized files above; normal develop merge/push if needed; no local tests; observe the required Hosted CI on the exact new head and obtain fresh independent Codex review. Do not accept or merge. Evidence: `evidence/2026-12-02/0428-322-review-1930-r1.md` and source `scripts/check_de_translation_integrity.py`.
+
+## Ready-Korrekturauftrag — PR #1930 — 2026-12-02
+
+PR #1930 ist weiterhin offen auf `50bd504849fa29214238113947156182839fe4c0`. Die unabhängige Review r1 beanstandet ausschließlich `docs/de/reference/cli.md:20-38`; die PO hat diese enge Spiegelung am 2026-12-02 autorisiert, weil der bestehende EN/DE-Integritätscheck gepaarte technische Beispiele vergleicht. Der Worker bearbeitet nur den deutschen App-Exec-Abschnitt und gleicht ihn semantisch mit dem bereits vorhandenen englischen Abschnitt ab. Danach normale Develop-Synchronisierung/Push nur falls nötig, Hosted-Pflichtchecks auf dem neuen exakten Head und frische unabhängige Review; kein Accept/Merge.
