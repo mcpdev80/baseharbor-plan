@@ -48,8 +48,12 @@ checked-but-un-closed marker stays rejected. This does not touch historical
 - Branch `w607-0428-221-witness-guard` created at `fcce889d4`, pushed normally
   (no force, no cherry-pick): `5f0c22be6..fcce889d4`.
 - Remote proof `git ls-remote origin w607-0428-221-witness-guard`:
-  `fcce889d43dd4dd3e878cc2b20415173b85d382f` (== local commit).
+  `fcce889d43dd4dd3e878cc2b20415173b85d382f` (== first commit).
+- Second commit `9a67d7674` (docs: record scope decision) pushed normally:
+  `fcce889d4..9a67d7674`. Remote proof `git ls-remote`:
+  `9a67d76743161c83e1a63a874e68f74020245fbd` (== local branch HEAD).
 - Base was PR #299 head `5f0c22be670886cc2357b65e1e76583113398af1`; remote
   branch was pinned there, fast-forward confirmed before push.
 - Only these two files staged/committed; debug copies under
   `evidence/handoff-2026-12-02/w618/scripts/` are scratch (not committed).
+- No further changes to `scripts/plan.py` or tests; no witness backfill.
