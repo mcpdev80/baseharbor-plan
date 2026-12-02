@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w609-0428-322-1933requal
-kanban_status: active
-kanban_lane: active
+owner: codex-luna-ch
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: "high"
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46751579236", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832869549", "https://github.com/mcpdev80/baseharbor/actions/runs/46832989294"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46751579236", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832869549", "https://github.com/mcpdev80/baseharbor/actions/runs/46832989294", "https://github.com/mcpdev80/baseharbor/actions/runs/46843408302"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
-    **Owner:** w609-0428-322-1933requal · **Priority:** high  
+    **Owner:** codex-luna-ch · **Priority:** high  
     **PR:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46832869549), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46832989294)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46832869549), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46832989294), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/46843408302)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w609-0428-322-1933requal  
+**Owner:** codex-luna-ch  
 **Priority:** high  
 **PRs:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
 **Source:** 
@@ -196,3 +196,5 @@ PR #1930 ist weiterhin offen auf `50bd504849fa29214238113947156182839fe4c0`. Die
 2026-12-02 live claim reconcile: Flash verified w596 released and w602-0428-322-1930links as the sole busy writer on this card; exact task worktree is mapped to PR #1930 head 55d8470ba4a1ff6bb7e074881cc84fbdb9d3677e. Updated owner to the live lane to prevent duplicate dispatch. Its worktree is detached and still carries inherited w424 identity; before any commit/push, bind an isolated branch to the authorized #1930 correction, set lane-local identity, and verify git config --show-origin. Preserve exact card write-set and all foreign changes; no local tests, accept or merge.
 
 2026-12-02 PO disposition after Flash 2845/2847: PR #1930 was closed unmerged; retain OPEN PR #1933 as the current candidate at 8f2eb2194015c15b5498bf6b0463f21efb89b836. The force-update and closure were a process deviation; record it, do not repeat or rewrite history. Commit c87c7c60 and 8f2eb219 are sibling children of 55d8470; their only diff is docs/de/reference/cli.md, within this card scope. Run 46832869549 is pull_request SUCCESS at the exact current head, including PR Selected Checks. Run 46832989294 is workflow_dispatch, not PR qualification; its broad validate job failed two app_perses tests because target company-dev is not configured. Candidate branch is BEHIND current develop. Ready for fresh lane: normal merge origin/develop, no force/cherry-pick, then applicable Hosted checks on the new exact head and fresh independent review. No acceptance or merge.
+
+2026-12-02 Flash handoff 2914 and Luna live verification: PR #1933 is OPEN/CLEAN at exact head f10be2df650bdc6197347f72d55f892429d65725; run 46843408302 is pull_request SUCCESS on that SHA, and every applicable selected check including documentation, Go shards, Docker and Podman data-capabilities passed. w609 handoff evidence is persisted and the lane was released. Await independent Codex review of this exact head; no acceptance or merge.
