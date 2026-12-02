@@ -35,7 +35,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "h
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261116-r28-bug-apply-consent-ux](t-20261116-r28-bug-apply-consent-ux.md)  
 **Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
