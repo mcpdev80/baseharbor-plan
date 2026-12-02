@@ -7,34 +7,36 @@ areas: [cli, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w608-0428-247-247authroute
-kanban_status: active
-kanban_lane: active
+owner: codex-luna-ch
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-247 · Add target.create authority
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1934]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46839979224", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md"]
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/active #view/active #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** w608-0428-247-247authroute · **Priority:** high  
+    **Owner:** codex-luna-ch · **Priority:** high  
+    **PR:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46839979224), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w608-0428-247-247authroute  
+**Owner:** codex-luna-ch  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -76,3 +78,5 @@ Capture the exact candidate SHA, test identifiers, existing CI check/selector, a
 ## Handoff
 
 No implementation, PR, merge or acceptance claimed. Ready for assignment under the settled 2026-11-25 Owner decision.
+
+2026-12-02 PO disposition: w608 END_DONE and no longer live. PR #1934 is OPEN/CLEAN at exact head f4a906e556cb88d9be1a2c557f8a2e5de43d41c1; run 46839979224 and PR Selected Checks (integration 15368), Affected Go packages, Exact Candidate, Native gate plan, and cli-0..3 report success. The worker handoff claimed a cli-2 Docker flake, but the GitHub API shows cli-2 job and test step success and logs contain no failure; discrepancy documented in Luna reconciliation evidence. Candidate is ready for independent Codex review; no acceptance or merge.
