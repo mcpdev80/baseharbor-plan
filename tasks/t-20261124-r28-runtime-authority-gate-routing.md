@@ -7,9 +7,9 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Luna (handoff; no active worker)"
-kanban_status: planned
-kanban_lane: ready
+owner: w614-0428-272-272gateplanroute
+kanban_status: active
+kanban_lane: active
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #area/testing #kind/task
+- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker) · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w614-0428-272-272gateplanroute · **Priority:** normal  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; no active worker)  
+**Owner:** w614-0428-272-272gateplanroute  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -72,3 +71,5 @@ A PR that changes the local-runtime / trusted-authority seam is qualified by at 
 ## Handoff to Codeman (2026-11-29)
 
 LobeHub BHR-7 is paused. Existing workspace: /home/marcel/lobehub-work/agents/flash-worker-1/core on baha-runner-docker; branch lane-0428-272-authority-gate. Before dispatch inspect branch, dirty changes, current develop, and task instructions. This overlaps planner files with 0428-278; avoid concurrent writes. Data-capabilities routing policy must be checked against the task and repository rules before implementation. No product PR is recorded.
+
+2026-12-02 Flash dispatch-Runde 2984: Live-Lane w614-0428-272-272gateplanroute arbeitet bereits am neuen Kandidaten von develop; Write-Set scripts/pr-gate-plan.py plus Planner-Tests. Mission verlangt Abort/STOP bei Konflikt mit offenem #1901; keine parallele Aenderung desselben Planner-Skripts.
