@@ -1,21 +1,21 @@
 ---
 id: t-20261122-ci-operator-fixture-allowlist-gap
 card_number: "0428-250"
-card_short_title: "ci operator fixture allow-list"
+card_short_title: "config-matrix bootstrap root"
 type: bug
 areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Codex handoff (no active session)"
+owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: ""
-kanban_title: 0428-250 · ci operator fixture allow-list
+kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
+kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
 depends_on: []
-repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor-demo#170, mcpdev80/baseharbor#1815, mcpdev80/baseharbor-demo#181]
+repos: [mcpdev80/baseharbor-demo]
+prs: [mcpdev80/baseharbor-demo#170]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,10 +23,10 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Add the missing command forms to the test-only CI-operator fixture allow-list so static/core gates stamp the synthetic operator instead of failing closed #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex handoff (no active session) · **Priority:** high  
-    **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170), [baseharbor#1815](https://github.com/mcpdev80/baseharbor/pull/1815), [baseharbor-demo#181](https://github.com/mcpdev80/baseharbor-demo/pull/181)  
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
@@ -35,27 +35,48 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7f
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex handoff (no active session)  
+**Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170), [baseharbor#1815](https://github.com/mcpdev80/baseharbor/pull/1815), [baseharbor-demo#181](https://github.com/mcpdev80/baseharbor-demo/pull/181)  
+**PRs:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
 **Source:** 
 <!-- /generated:links -->
 
-## Found by H-V30 (f0f6c8b4) on develop 3cbb2bac
+## Background and current finding
 
-The 'authenticated BaseHarbor operator' needed by the static/core gates is a synthetic, test-only fixture present on develop via `cmd/baha/ci_integration_operator_enabled.go:24-119` (`withCIIntegrationOperator`, guarded by `DEMO_ATOMIC_GATE=1` + build tag `baseharbor_ci_operator_testonly`), stamped by `ciIntegrationOperatorContext` (:369-377, Subject `ci-acceptance-operator`, IssuerVerified true). The non-tagged build is a no-op (`ci_integration_operator_disabled.go:10`).
+H-V30 initially suspected a missing Core test-only operator allow-list form. Later evidence cleared Core PR #1815 and isolated the remaining defect to Demo PR #170: `tests/config-matrix/run.sh` exports the allowed bootstrap root but invokes `baha up` and `baha doctor` from another working directory. Independent review of #170 at `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d` returned REVISE on this cwd mismatch. Do not widen the Core allow-list.
 
-`ciIntegrationManagedLocalGateReason` (`:96-195`) builds an exact command-form allow-list (12 managedWorkload=true exceptions: read-only status :116, guided/observability/doctor :123-155, root-identity/init :161, local-core-bootstrap :304-352). A command form NOT in that allow-list (or a binary built without the tag) reaches `mcp.go:300/314-323` with no verified principal and fails closed with 'missing authenticated BaseHarbor operator'. The `coreinstallation.Load` check (:188-195) returns core-installation-not-loadable (:195), matching the atomic-podman-data-capabilities failure.
+## Goal
+
+Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes, preserving fail-closed Core authorization and the rest of the matrix.
+
+## Scope
+
+- In scope: `tests/config-matrix/run.sh` in the Demo repository, on the existing PR #170 branch. Run the initial `baha up` bootstrap and `baha doctor` from `bootstrap_root` so the working directory equals `BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT`; preserve isolated temp-root naming and cleanup.
+- Out of scope: Core allow-list or production authorization changes, any other Demo file, `.github/**`, and unrelated config-matrix cases. Do not broaden the test fixture or alter workflow routing.
+- Refresh PR #170 and `develop` before changing the branch; integrate current `origin/develop` using a normal merge and push normally. Do not create another PR.
 
 ## Acceptance
 
-1. Identify which failing command forms (init, up-as-bootstrap, config-matrix, reference-journey, shell-ux) are missing from the allow-list and add them to the TEST-ONLY fixture (`ci_integration_operator_enabled.go`), so the gate cells stamp the synthetic operator and proceed. Do NOT weaken production `operatorauth` / `mcp.go` boundary.
-2. Confirm the affected pre-release/workflow invocations build with the `baseharbor_ci_operator_testonly` tag (if the gap is a missing build tag rather than an allow-list entry, report the exact place as a finding, do not fabricate).
-3. Regression via existing static/CI cells; prove one previously-failing static cell now passes because the operator is stamped.
+1. The bootstrap process and readiness check execute with the same `bootstrap_root` as both current directory and `BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT`; the real script path must exercise this.
+2. The test-only Core allow-list, production authorization behavior, app cases, and cleanup trap remain unchanged.
+3. The exact changed-file set is only `tests/config-matrix/run.sh` in PR #170; record final head and current base.
+4. The existing `Config Matrix · full config-matrix acceptance` Hosted job executes and passes on the final exact PR head. No workflow edit or gate bypass.
 
-## Boundaries
+## Required checks
 
-cmd/baha test-only fixture file(s) with the build tag only. NOT operatorauth production code, NOT .github workflows (report any needed workflow tag/ordering as owner file:line, do not edit), NOT #1771 (local-workload layer), NOT target.create (247).
+- **Test binding (select exactly one):** ☒ normal (existing path-triggered acceptance) · ☐ contract · ☐ new check.
+- Exact suite: `tests/config-matrix/run.sh`, invoked by `bash scripts/acceptance.sh config-matrix`.
+- **Hosted CI route:** changes to `tests/config-matrix/run.sh` trigger `.github/workflows/pr-config-matrix.yml`, job `Config Matrix · full config-matrix acceptance`, which checks out the exact PR head. Its configured timeout is 60 minutes; observe the run to terminal and record the URL and outcome.
+- No local acceptance/runtime test, selective skip, or alternate green claim. Final handoff records exact PR head, base, changed file, trigger, and terminal Hosted result.
+
+## Dependencies and file ownership
+
+- Owned files or areas: `tests/config-matrix/run.sh` (Demo repository).
+- Shared files: none.
+- Dependencies: none. PR #170 is open at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, base `develop`; no live worker owns this card. Core PR #1815 is merged and is not part of this task. Demo PR #181 is closed and is not part of this task.
+- Existing `gh pr checks` reports no checks on the present PR head. The older failure run and review note remain context, not qualification evidence for the corrected head.
+
+No release or deployment is authorized; independent review and required Hosted CI remain mandatory.
 
 UMKLASSIFIZIERT (f0f6c8b4 H-V30): KEIN baseharbor allow-list gap. baseharbor ci_integration_operator_enabled.go ist bewusst eng+korrekt (:327-330 prefix baseharbor-core-bootstrap.*). Fix liegt in baseharbor-demo/tests/config-matrix/run.sh + reference-journey: temp-root prefix auf baseharbor-core-bootstrap.* + BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT exportieren (core-bootstrap.sh:9 muster). 0847d100 drauf. Entblockt #1746 static core-bootstrap/config-matrix/reference-journey/shell-ux zellen.
 
@@ -87,7 +108,7 @@ OWNER took over #1815: rebased the single commit onto develop cd2fcda7, force-wi
 
 Owner merged #1815 (squash 3ebfb90d) after exact-head run 45309374778+45309392763 SUCCESS. Core operator-fixture allowlist gap closed; develop now 3ebfb90d. Downstream: #1818/#1650 inherit shared ci_integration_operator_enabled.go fixture from develop.
 
-## Related demo route note — W16
+## Historical handoff log — 2026-11-30 (superseded by current contract above)
 
 Core PR #1815 remains accepted; this card now waits because related Demo PR #170 remains OPEN with a distinct payload not superseded by #1815. Demo PR #181 is also OPEN, targets `main`, and is `CONFLICTING`; that base-branch conflict remains recorded for routing.
 
@@ -106,3 +127,7 @@ Independent Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned
 ## Handoff — 2026-11-30
 
 The focused #170 correction remains preserved locally at `492e9c043ae4f1a9ed5fe258f76da9a42ad9ef61` in `/home/marcel/dev/codex-demo-170`, independently reviewed and not published because the existing workflow would trigger a full Config Matrix. No acceptance is claimed. The independent Codex session releases its claim while the appropriately focused qualification path remains unresolved; retain this wait and do not dispatch duplicate work against the local candidate without reconciling it first.
+
+## Current dispatch disposition — 2026-12-02
+
+Live PR #170 remains OPEN at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, base `develop`; its only changed path is `tests/config-matrix/run.sh`. Current Demo `develop` is `58ac70679efe5f7e95bd47d602841704fb9ffa67`; GitHub compare reports this candidate 2 commits ahead and 1 behind, so the worker must integrate current `develop` with an ordinary merge before the final push. No live worker owns this card. The previously documented local correction is not on the remote candidate and was not found at its documented worktree path during this preparation. The Owner has lifted the cost-control stop; the existing full Config Matrix check remains mandatory.
