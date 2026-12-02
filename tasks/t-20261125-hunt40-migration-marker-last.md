@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -17,21 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
-blocker: ""
+blocker: "Live-Abgleich: PR #1881 ist OPEN/CONFLICTING am Head 2e81d55fd019c54fecc79875f21b1ba5c6fdfc33. Er ändert scripts/pr-gate-coverage.json, ebenso der offene PR #1874. Keine Lane starten, bis der Konflikt und die gemeinsame Katalog-Datei mit der #1874-Karte koordiniert sind; kein CI-Rerun in dieser Disposition."
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881"]
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** Live-Abgleich: PR \#1881 ist OPEN/CONFLICTING am Head 2e81d55fd019c54fecc79875f21b1ba5c6fdfc33. Er ändert scripts/pr-gate-coverage.json, ebenso der offene PR \#1874. Keine Lane starten, bis der Konflikt und die gemeinsame Katalog-Datei mit d…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
@@ -122,3 +123,5 @@ Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned APPROVE for
 ## PO disposition — 2026-12-02
 
 Current GitHub state: PR #1881 OPEN/DIRTY at `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33`. Its diff includes the three scoped orgconfig paths, the shared coverage catalog, and unrelated deletions of both operator API documents. Keep the card planned and unclaimed; the explicit scope above requires restoring those docs. The only current Write-Set conflict is `scripts/pr-gate-coverage.json` with active 0428-306: Flash must check live ownership before dispatch and hold that catalog portion until 306 releases it. This disposition triggers no CI; all required Hosted checks remain mandatory before acceptance.
+
+2026-12-02 PO-Disposition nach Live-Prüfung: Queue-Reconcile meldete fälschlich ELIGIBLE, aber #1881 ist CONFLICTING und teilt scripts/pr-gate-coverage.json mit offenem #1874. Karte bis zur Konfliktauflösung und Katalogkoordination blockiert. Der unabhängige Scope darf danach neu geprüft werden; keine bestehende Lane oder PR-Historie verändern.
