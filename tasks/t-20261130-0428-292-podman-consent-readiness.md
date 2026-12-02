@@ -14,6 +14,7 @@ kanban_summary: The focused rootless Podman remote-consent test reaches applicat
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
 depends_on: []
+parallel_with_cards: [0428-292]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1918]
 sources: []
@@ -70,6 +71,10 @@ The focused rootless Podman remote-consent test reaches application readiness an
 - Changed test and runtime: `cmd/baha / TestRemoteApplyCandidateConsentConnectorRuntime`, Linux with Docker and rootless Podman/Quadlet.
 - Existing CI check: `Candidate gate · candidate_remote_consent_podman`; current trigger: PR #1918 pull_request push. Exact previous execution evidence is Run 46492820308 (failure); corrected exact-head results are required.
 - The parent task retains the full PR acceptance and all required-check/independent-review conditions.
+
+## Parallel approval — 2026-12-02
+
+`parallel_with_cards: [0428-292]` is an explicit PO exception for the shared PR #1918. The split is disjoint: 0428-360 exclusively owns `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go`; the active 0428-292 owner must not edit either path and continues only on the remaining parent-owned paths. Serialize pushes and qualify the common final head before either card is accepted. The parent owner and claim remain unchanged.
 
 ## Dependencies and file ownership
 
