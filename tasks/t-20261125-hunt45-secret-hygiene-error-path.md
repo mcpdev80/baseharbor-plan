@@ -8,33 +8,34 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
-depends_on: []
+depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1907, mcpdev80/baseharbor#1911]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "The clean replacement PR #1911 must wait for 0428-351 to release the shared scripts/pr-gate-coverage.json row reservation. Product and test paths are disjoint, but this card is explicitly held until the shared catalog can be integrated in the same PR."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911"]
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** The clean replacement PR \#1911 must wait for 0428-351 to release the shared scripts/pr-gate-coverage.json row reservation. Product and test paths are disjoint, but this card is explicitly held until the shared catalog can be integrated in…  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
@@ -115,3 +116,8 @@ Flash has created a read-only handoff package under `coordinator/evidence/handof
 2026-12-02 PO-Abgleich: keine Live-Session w424. #1901 ist weiterhin OPEN; #1911 steht weiterhin auf f2be7d04655465e4138250ee9988f95e62344e4e, #1907 bleibt historischer Kandidat. Ghost-Owner entfernt. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
 
 2026-12-02 PO disposition: Ghost-Owner w424 entfernt. #1907 bleibt historisch/contaminiert; kein Wiederverwenden. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
+
+
+## Queue disposition — 2026-12-02
+
+The clean replacement PR #1911 must wait for 0428-351 to release the shared scripts/pr-gate-coverage.json row reservation. Product and test paths are disjoint, but this card is explicitly held until the shared catalog can be integrated in the same PR. Keep existing #1911 and its worktree preserved; this is a dependency hold, not an acceptance or a new worker task.

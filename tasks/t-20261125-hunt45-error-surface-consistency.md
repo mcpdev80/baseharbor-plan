@@ -8,33 +8,34 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: wait
+kanban_lane: wait
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
 kanban_title: 0428-323 · centralize error
 priority: ""
-depends_on: []
+depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1905]
 sources: []
 blocker: ""
-wait_reason: ""
+wait_reason: "PR #1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1905"]
 ---
 
-- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting:** PR \#1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head.  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1905)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
@@ -100,3 +101,8 @@ The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership 
 2026-12-02 PO-Abgleich: w428 ist keine Live-Session; Ghost-Owner entfernt. #1901 ist weiterhin OPEN und 0428-351 blockiert. #1905 steht aktuell offen auf 3ac151a818a40d73e82a7641cdcd899d69b56902. Kein neuer Claim, bis die gemeinsame Datei freigegeben ist; danach Scope, bestehende Hilfsdateien und exakten Head frisch prüfen.
 
 2026-12-02 PO disposition: Ghost-Owner w428 entfernt. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt; danach exakten PR-Head, prior failed run, vorhandene Dateien und Schreibumfang frisch prüfen.
+
+
+## Queue disposition — 2026-12-02
+
+PR #1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head. Keep existing #1905 and its worktree preserved; this is a dependency hold, not an acceptance or a new worker task.
