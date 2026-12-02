@@ -8,36 +8,36 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
 kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor-demo]
-prs: [mcpdev80/baseharbor-demo#170]
+prs: [mcpdev80/baseharbor-demo#186]
 sources: []
-blocker: "Owner-Entscheidung erforderlich: Demo PR #170 wurde am 2026-12-02 durch mcpdev80 ohne Merge geschlossen und der Branch geloescht. Der Kartenvertrag verbietet einen zweiten PR; Wiederaufnahme braucht Owner-Freigabe oder angepassten Scope."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
-    **Blocker:** Owner-Entscheidung erforderlich: Demo PR \#170 wurde am 2026-12-02 durch mcpdev80 ohne Merge geschlossen und der Branch geloescht. Der Kartenvertrag verbietet einen zweiten PR; Wiederaufnahme braucht Owner-Freigabe oder angepassten Scope.  
+    **PR:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor-demo#170](https://github.com/mcpdev80/baseharbor-demo/pull/170)  
+**PRs:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -51,15 +51,15 @@ Run the Demo config-matrix bootstrap from the exact isolated project root that t
 
 ## Scope
 
-- In scope: `tests/config-matrix/run.sh` in the Demo repository, on the existing PR #170 branch. Run the initial `baha up` bootstrap and `baha doctor` from `bootstrap_root` so the working directory equals `BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT`; preserve isolated temp-root naming and cleanup.
+- In scope: exactly `tests/config-matrix/run.sh` in `mcpdev80/baseharbor-demo`, on the Owner-opened successor PR #186 branch. For the bootstrap, set `bootstrap_root` to the isolated `baseharbor-core-bootstrap.*` directory, set `BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT` to that exact path, and run both `baha up` and `baha doctor` from a subshell whose current directory is `bootstrap_root`. Preserve temp-root cleanup and all existing config-matrix cases.
 - Out of scope: Core allow-list or production authorization changes, any other Demo file, `.github/**`, and unrelated config-matrix cases. Do not broaden the test fixture or alter workflow routing.
-- Refresh PR #170 and `develop` before changing the branch; integrate current `origin/develop` using a normal merge and push normally. Do not create another PR.
+- Before editing, refresh PR #186 and `develop`; merge current `origin/develop` normally if needed, preserve the current PR head and push normally. No force-push, no edits to historical #170 worktrees, and no new PR.
 
 ## Acceptance
 
 1. The bootstrap process and readiness check execute with the same `bootstrap_root` as both current directory and `BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT`; the real script path must exercise this.
 2. The test-only Core allow-list, production authorization behavior, app cases, and cleanup trap remain unchanged.
-3. The exact changed-file set is only `tests/config-matrix/run.sh` in PR #170; record final head and current base.
+3. The exact changed-file set is only `tests/config-matrix/run.sh` in PR #186; record final head and current base.
 4. The existing `Config Matrix · full config-matrix acceptance` Hosted job executes and passes on the final exact PR head. No workflow edit or gate bypass.
 
 ## Required checks
@@ -73,8 +73,8 @@ Run the Demo config-matrix bootstrap from the exact isolated project root that t
 
 - Owned files or areas: `tests/config-matrix/run.sh` (Demo repository).
 - Shared files: none.
-- Dependencies: none. PR #170 is open at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, base `develop`; no live worker owns this card. Core PR #1815 is merged and is not part of this task. Demo PR #181 is closed and is not part of this task.
-- Existing `gh pr checks` reports no checks on the present PR head. The older failure run and review note remain context, not qualification evidence for the corrected head.
+- Dependencies: none. Live PR #186 is OPEN at head `6d0826b15239b9c8b961e244757a6dac0018110d`, base `develop` `58ac70679efe5f7e95bd47d602841704fb9ffa67`, and contains only the owned file. The Owner opened #186 as the successor after closing #170; this disposition authorizes continuation on #186 and supersedes the older no-second-PR instruction for this card only. Live session inventory has no 0428-250 worker; preserve all detached/historical worktrees. Core PR #1815 is merged and is not part of this task.
+- `gh pr checks 186` reports no checks on the current head. That is not qualification evidence. The first normal PR update must trigger the existing focused Config Matrix workflow and its required exact-head check.
 
 No release or deployment is authorized; independent review and required Hosted CI remain mandatory.
 
@@ -145,3 +145,8 @@ Live PR #170 remains OPEN at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, ba
 2026-12-02 aktueller Abgleich nach Flash 2945: PR bleibt CLOSED und nicht gemerged (GitHub headRefOid 0378a2fa69bdc2ca69588a1ccd12265c69029e7e); dieses Objekt ist im Repo nicht vorhanden. Der Remote-Branch wurde nach dem berichteten Vorwaerts-Push erneut angelegt und zeigt aktuell 6d0826b15239b9c8b961e244757a6dac0018110d; der letzte nachgewiesene Push c64a91f3fc45a379afd7fedc99ab30459900af75 hatte Parent 0249c9f73c21f46ba532fddc94a764e772f69acf und lag vor dem Owner-Schliessen. PR-Ref und Branch-Ref stimmen nicht ueberein. Keine PR-/Branch-Aenderung oder CI durch Luna; Owner-Entscheidung bleibt erforderlich.
 
 2026-12-02 Flash 2945 zusaetzlich: Vor dem Owner-Schliessen (09:38:09Z) wurde c64a91f3fc45a379afd7fedc99ab30459900af75 gepusht; fuer diesen Push fand Flash keinen pull_request-Run. Die bestehende Demo-Workflow-Datei .github/workflows/pr-config-matrix.yml deklariert pull_request, aber Trigger/Path-Auswahl bleibt ungeklaert. Das liegt ausserhalb dieser Karte und im Owner-Workflow-Scope. Vor einer Wiederaufnahme muessen Owner die Branch-/PR-Referenz und die Moeglichkeit der geforderten Hosted-Matrix klaeren; keine Lane darf den Workflow selbst aendern oder den Gate umgehen.
+
+
+## Owner successor disposition — 2026-12-02
+
+The Owner opened Demo PR #186 (`lane-0428-250-demo-operator-root`) at `6d0826b15239b9c8b961e244757a6dac0018110d` after closing #170. PR #186 sets the allow-listed root but still invokes `baha up` without changing into that root; the current `develop` script already uses a `cd` subshell, so the remaining defect is directly evidenced and bounded to this one file. Continue the same 0428-250 objective on #186; do not touch Core authorization, workflows, or the preserved #170 worktrees.
