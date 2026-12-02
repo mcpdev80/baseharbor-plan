@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w615-0428-306-306requal1874
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-306 · add golden --help snapshot CI
 priority: ""
@@ -24,19 +24,18 @@ blocker: ""
 
 ---
 
-- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** w615-0428-306-306requal1874  
     **PR:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w615-0428-306-306requal1874  
 **Priority:** not set  
 **PRs:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
 **Source:** 
@@ -92,3 +91,5 @@ Plan PR #220 published the same card claim and is now redundant with this active
 Hosted qualification update for active lane w396-0428-306-goldenhelp: product PR #1874 is open at exact head 60d4d4906c686aa867f1c8d5f3d910ddba769999. Exact-head run 45987934493 completed FAILURE (pull_request). PR Trusted Plan failed because cmd/baha/help_golden_guard_test.go, cmd/baha/help_golden_invocation_test.go, cmd/baha/testdata/cli-help-golden.txt, and internal/cli/help_surface_test.go are uncatalogued sources; PR Selected Checks reports REJECT: Go test selection missing or invalid (UNIT_SCOPE blank, UNIT_RESULT skipped). Existing Plan PR #220 stays recorded as redundant; this update does not close it.
 
 2026-12-02 PO-Requalifikation nach Flash 2937: PR #1874 steht offen auf b143395545bd2c5c4bd637ad476a5c4cc78630a4; die Trusted-Plan-Fails vom 2026-11-27 liegen vor dem develop-Landing von candidate-coverage. Der Ghost-Claim w396 wurde entfernt; es gibt keine Live-w396-Session. Flash darf nach Konflikt-/Write-Set-Pruefung genau diesen PR in einem frischen isolierten Worktree durch normalen Merge des aktuellen develop df7b974c0a3c4dc67d7595465f27bc710509acb8 requalifizieren. Keine Aenderung oder Neuerstellung von Katalogzeilen; bei Konflikt an scripts/pr-gate-coverage.json stoppen. Alle vom Kandidaten tatsaechlich selektierten Pflichtchecks auf dem finalen Head bis terminal beobachten.
+
+2026-12-02 Flash hat nach Scope-Publikation eine frische Lane reserviert. Live-API sieht w615-0428-306-306requal1874 als working; Claim ist an diese Karte gebunden. 0428-307 bleibt wegen gemeinsamem scripts/pr-gate-coverage.json sequenziell bereit und darf nicht parallel gestartet werden.
