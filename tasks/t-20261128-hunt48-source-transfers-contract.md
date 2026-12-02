@@ -8,9 +8,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w625-0428-346-346spectest
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Correct the source-transfer contract on existing PR #1879 so its authentication statuses match the current handler, and add an…"
 kanban_title: 0428-346 · source-transfer contract
 priority: normal
@@ -24,19 +24,18 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879"]
 ---
 
-- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Owner:** w625-0428-346-346spectest · **Priority:** normal  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w625-0428-346-346spectest  
 **Priority:** normal  
 **PRs:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
 **Source:** 
