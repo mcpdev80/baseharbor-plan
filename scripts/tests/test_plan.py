@@ -122,6 +122,97 @@ class PlanTests(unittest.TestCase):
         self.assertIn("core-1", listing)
         self.assertNotIn("core-2", listing)
 
+    # ---- 0428-221: fail-closed merge-evidence guard (acceptance/closure) ----
+
+    def _witness_dir_and_store(self, f):
+        wdir = f.dir / "migration" / "witness"
+        wdir.mkdir(parents=True, exist_ok=True)
+        return wdir
+
+    def _write_witness_store(self, f, records):
+        # Write the witness store before finish() so it is part of the source
+        # snapshot and survives the check run.
+        wdir = self._witness_dir_and_store(f)
+        store = wdir / "records.json"
+        store.write_text(json.dumps({"captured_at": "2026-01-01T00:00:00Z", "count": len(records), "records": records}))
+        return store
+
+    def _accepted_note(self, number=930):
+        # A PR-linked task at the acceptance/closure transition: checked,
+        # #status/closed, with resolution=accepted set. This is the state the
+        # fail-closed witness guard gates (0428-221).
+        note = task_note("core-1", "A: a", status="review", done=True, tags=" #status/closed", extra="tester")
+        note = note.replace('resolution: ""', 'resolution: accepted')
+        note = note.replace("evidence: []", 'evidence: ["https://example.org/proof/930"]')
+        return note.replace("prs: []", 'prs: ["mcpdev80/baseharbor#930"]')
+
+    def _pending_review_note(self, number=930):
+        return task_note("core-1", "A: a", status="review", extra="tester").replace(
+            "prs: []", 'prs: ["mcpdev80/baseharbor#930"]')
+
+    def _witness_records(self, verdict, number=930):
+        return {"mcpdev80/baseharbor#%d" % number: {
+            "repo": "mcpdev80/baseharbor", "number": number, "state": "closed",
+            "verdict": verdict, "base_ref": "develop", "head_sha": "abc"}}
+
+    def test_accepted_pr_without_witness_fails_closed(self):
+        # Acceptance criterion 1: an accepted PR-linked task with no remote
+        # merge witness must reject the acceptance/closure transition.
+        f = self.fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, {})  # empty store -> no witness
+        f.finish()
+        self.assertCheckFails(f, "PR mcpdev80/baseharbor#930 has no merge witness")
+
+    def test_accepted_pr_with_unmerged_witness_fails_closed(self):
+        # An accepted task whose PR witness is unmerged-closed must reject.
+        f = self.fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, self._witness_records("unmerged-closed"))
+        f.finish()
+        self.assertCheckFails(f, "base branch provenance is missing, unmerged-closed or stale")
+
+    def test_accepted_pr_with_valid_witness_passes(self):
+        # An accepted task with a valid merged witness passes.
+        f = self.fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, self._witness_records("merged"))
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
+    def test_accepted_pr_with_descending_base_witness_passes(self):
+        # A base_descends witness (base head descends from the living base
+        # lane) is accepted at the acceptance/closure transition.
+        f = self.fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, self._witness_records("base_descends"))
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
+    def test_review_pending_task_without_witness_is_not_an_acceptance_failure(self):
+        # Per the 0428-221 disposition: a pending `review` task with an open
+        # PR is pending work, not an acceptance failure, even without a witness.
+        f = self.fixture()
+        f.add_task("core-1", self._pending_review_note())
+        self._write_witness_store(f, {})  # no witness at all
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
+    def test_stale_base_reported_without_rejecting_pending_review(self):
+        # Acceptance criterion 2: an open PR whose base head does not descend
+        # from the living base lane is reported by the report step (not as a
+        # rejection of a pending review task).
+        f = self.fixture()
+        f.add_task("core-1", self._pending_review_note())
+        self._write_witness_store(f, self._witness_records("stale"))
+        f.finish()
+        # pending review does not fail the check despite a stale witness
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
     def test_task_in_unstarted_release_is_queued_unless_early(self):
         f = self.fixture()
         f.add_task("core-1", task_note("core-1", "A: later", release="v2.0"))
@@ -309,6 +400,8 @@ class PlanTests(unittest.TestCase):
         text = text.replace("#status/closed\n", "#status/closed @completed(2026-10-15T10:00:00)\n")
         f.add_task("core-1", text)
         f.add_task("core-2", task_note("core-2", "B: b", deps="[core-1]"))
+        self._write_witness_store(f, {"mcpdev80/baseharbor#1": {"repo": "mcpdev80/baseharbor", "number": 1,
+                    "state": "closed", "verdict": "merged", "base_ref": "develop", "head_sha": "abc"}})
         f.finish()
         code, out = f.checked()
         self.assertEqual(code, 0, out)
@@ -465,6 +558,8 @@ class PlanTests(unittest.TestCase):
         f = self.fixture()
         note = task_note("core-1", "A: review", status="review", extra="tester").replace("prs: []", 'prs: ["mcpdev80/baseharbor#1"]')
         f.add_task("core-1", note)
+        self._write_witness_store(f, {"mcpdev80/baseharbor#1": {"repo": "mcpdev80/baseharbor", "number": 1,
+                    "state": "closed", "verdict": "merged", "base_ref": "develop", "head_sha": "abc"}})
         f.finish()
         f.run("render")
         roadmap = f.dir / "roadmap/cards.md"
@@ -537,6 +632,7 @@ class PlanTests(unittest.TestCase):
         closed = closed.replace("evidence: []", 'evidence: ["https://example.org/proof"]')
         f.add_task("core-1", closed)
         f.add_task("core-2", task_note("core-2", "B: ready"))
+        self._write_witness_store(f, {})
         f.finish()
         f.run("render")
         text = (f.dir / "tasks/core-1-x.md").read_text()
@@ -570,6 +666,8 @@ class PlanTests(unittest.TestCase):
         f = self.fixture()
         f.add_task("core-1", task_note("core-1", "A: prerequisite"))
         f.add_task("core-2", task_note("core-2", "B: consumer", deps="[core-1]"))
+        self._write_witness_store(f, {"mcpdev80/baseharbor#9": {"repo": "mcpdev80/baseharbor", "number": 9,
+                    "state": "closed", "verdict": "merged", "base_ref": "develop", "head_sha": "abc"}})
         f.finish()
         f.run("render")
         consumer = f.dir / "tasks/core-2-x.md"

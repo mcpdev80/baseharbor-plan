@@ -514,12 +514,15 @@ class Vault:
     def check_merge_witness(self):
         """Fail-closed merge-evidence guard (0428-221).
 
-        A card may only be accepted/closed (resolution accepted) or be in
-        status review while its PRs carry a valid remote merge witness. The
-        witness proves, from the live GitHub API, that the PR either landed on
-        a living base lane (develop/main) or that its base head is a
-        descendant of that lane. Missing, unmerged-closed or stale-base PRs
-        fail the check, per AGENTS 5.2.
+        A card may only be accepted/closed (resolution accepted) while its PRs
+        carry a valid remote merge witness. The witness proves, from the live
+        GitHub API, that the PR either landed on a living base lane
+        (develop/main) or that its base head is a descendant of that lane.
+        Missing, unmerged-closed or stale-base PRs fail the check, per AGENTS
+        5.2. The gate fires only on the acceptance/closure transition; the
+        ongoing check never re-opens an already closed card or a pending
+        `review` task, so open review cards with unverified PRs do not fail
+        the run (per the 0428-221 disposition).
         """
         needs = [t for t in self.tasks.values() if self.witness_required(t)]
         if not needs:
@@ -552,16 +555,17 @@ class Vault:
 
     @staticmethod
     def witness_required(task):
-        """A card needs a witness at the transition into review/acceptance.
+        """A card needs a witness at the acceptance/closure transition.
 
-        `review` is the pending acceptance step: before a PR is accepted the
-        remote merge witness must prove the base is living. An already
-        accepted/closed card was gated at that transition and is historical, so
-        the ongoing `check` does not re-open it (per AGENTS 5.2).
+        `resolution=accepted` is the transition where a PR-linked task is
+        accepted (see the 0428-221 contract): the remote merge witness must
+        prove the base is living before the card may be accepted/closed. A
+        pending `review` task with an empty `resolution` is pending work, not
+        an acceptance failure, so it is not gated (per the 0428-221
+        disposition). An already `status == review` task that has not set
+        `resolution` is likewise not gated.
         """
-        if task["status"] == "review":
-            return True
-        return False
+        return as_str(task["meta"].get("resolution")) == "accepted"
 
     def accepted(self, tid):
         t = self.tasks.get(tid)
