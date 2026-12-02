@@ -7,9 +7,9 @@ areas: [runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w571-0428-404-readinesstimeout
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether the runtime executor's /readyz resource check is correctly bounded by both the incoming request and the fixed…"
 kanban_title: 0428-404 · Executor readiness timeout
 priority: low
@@ -29,18 +29,17 @@ evidence:
 
 Determine whether the runtime executor's `/readyz` resource check is correctly bounded by both the incoming request and the fixed three-second cap, and whether timeout outcomes accurately represent readiness.
 
-- [ ] t-20261202-hunt42-runtimeexecutor-readiness-timeout-audit · 0428 hunt H-V42: assess runtime executor readiness timeout contract #task #release/v0-4-28 #status/planned #view/ready #area/runtime #kind/review
+- [ ] t-20261202-hunt42-runtimeexecutor-readiness-timeout-audit · 0428 hunt H-V42: assess runtime executor readiness timeout contract #task #release/v0-4-28 #status/active #view/active #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w571-0428-404-readinesstimeout · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/runtimeexecutor/server.go#L101-L118), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w571-0428-404-readinesstimeout  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
