@@ -7,7 +7,7 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Flash (CI watch: run 46822765160)
+owner: w600-0428-293-1928greenfix
 kanban_status: active
 kanban_lane: active
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46822765160"]
 ---
 
 - [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** Flash (CI watch: run 46822765160) · **Priority:** normal  
+    **Owner:** w600-0428-293-1928greenfix · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46822765160)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Flash (CI watch: run 46822765160)  
+**Owner:** w600-0428-293-1928greenfix  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -120,3 +120,5 @@ Live-Abgleich nach Flash-Handoff 2662: PR #1928 steht auf red-first head 70794fb
 2026-12-02 PO disposition after w595 release: live Codeman API has no w595 session; PR #1928 remains at red-first 70794fb. Run 46822110586 is completed/cancelled; Run 46822765160 remains in_progress. Transfer passive watch to Flash, preserve worktree/evidence, and keep the task waiting until the current run is terminal. Do not start another run or code correction yet.
 
 2026-12-02 PO clarification: active owner is Flash solely for passive status observation of run 46822765160; the independent watcher runs it without a worker-seat reservation. w595 lane is released. Do not dispatch another 0428-293 worker until this run is terminal; then resume the already published fresh-lane fix-forward sequence.
+
+2026-12-02 PO disposition: run 46822765160 reached terminal failure on the deliberate red-first head 70794fb9f637f3f1ae848e64b06f9a0e9161e22f; Candidate-added checks, cli-1 and PR Selected Checks are red as expected, Docker data-capabilities passed. Gate is now clear for w600 fresh forward-fix. Before any commit/push, Flash verifies isolated full worktree/PR branch at 70794fb and effective Git identity exactly matches w600; worker observes its own exact-head Hosted requalification to terminal. No rerun or broad matrix.
