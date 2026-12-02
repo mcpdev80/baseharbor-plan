@@ -16,7 +16,7 @@ kanban_title: 0428-326 · consume never-delivered proof
 priority: normal
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1868, mcpdev80/baseharbor-plan#189]
+prs: [mcpdev80/baseharbor#1868]
 sources: []
 wait_reason: ""
 resolution: ""
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 - [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
+    **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45884782982), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46271217587), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46286862417), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46286910972), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Owner:** unassigned  
 **Priority:** normal  
-**PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor-plan#189](https://github.com/mcpdev80/baseharbor-plan/pull/189)  
+**PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -56,7 +56,7 @@ The never-delivered proof at `never-delivered/<applicationID>/<environment>.json
 
 ## Ready requalification round — 2026-12-02
 
-PR #1924 / task 0428-367 is merged to develop, so the recorded candidate-only dispatcher hold is cleared. Dispatch this existing #1868 candidate for a fresh normal integration and exact-head qualification; refresh the live PR head, develop, dependencies, and claims immediately before branch work. The last verified candidate was `c7e4ec74cf0cc432aedc03dfa57d2590ac43d6a5` with old base `59205b274d004dc7c71bd6e114660e9c73440267`; both are historical inputs only. On the existing PR branch, merge current `origin/develop` normally, preserve all changes, and stop on semantic conflict. Push normally, then observe all applicable exact-head Hosted checks to terminal. Keep the existing same-PR source rows and the exact code/test scope below; no acceptance, review substitution, or merge.
+PR #1924 / task 0428-367 is merged to develop, so the recorded candidate-only dispatcher hold is cleared. Planning PR #189 is closed unmerged and is historical evidence only; #1868 is the sole active PR for this card. Dispatch this existing #1868 candidate for a fresh normal integration and exact-head qualification; refresh the live PR head, develop, dependencies, and claims immediately before branch work. The last verified candidate was `c7e4ec74cf0cc432aedc03dfa57d2590ac43d6a5` with old base `59205b274d004dc7c71bd6e114660e9c73440267`; both are historical inputs only. On the existing PR branch, merge current `origin/develop` normally, preserve all changes, and stop on semantic conflict. Push normally, then observe all applicable exact-head Hosted checks to terminal. Keep the existing same-PR source rows and the exact code/test scope below; no acceptance, review substitution, or merge.
 
 ## Same-PR CI correction — Owner directive 2026-11-29
 
