@@ -1,7 +1,7 @@
 ---
 id: t-20261126-hunt46-never-delivered-proof-leak
-card_number: "0428-326"
-card_short_title: "consume never-delivered proof"
+card_number: 0428-326
+card_short_title: consume never-delivered proof
 type: task
 areas: []
 release: v0.4.28
@@ -16,11 +16,15 @@ kanban_title: 0428-326 · consume never-delivered proof
 priority: normal
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1868]
+prs: ["mcpdev80/baseharbor#1868"]
 sources: []
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45884782982", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46271217587", "https://github.com/mcpdev80/baseharbor/actions/runs/46286862417", "https://github.com/mcpdev80/baseharbor/actions/runs/46286910972", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md"]
+active_pr: 1868
+head_sha: 17f75e697bfbde56b91563b222eecb3f2e2b84cb
+kanban_scope: [cmd/baha/app_runtime_retirement.go, cmd/baha/w341_never_delivered_retire_proof_test.go, scripts/pr-gate-coverage.json]
+kanban_acceptance: ["Continue only existing PR #1868 and its published remote branch. Fetch fresh origin/develop and recheck PR head and dependency. Integrate with a normal merge; stop on semantic conflict.", "Preserve the proof consumption behavior, focused regression coverage and exact previously authorized coverage rows. Run focused applicable checks only.", "Push normally to w341-0428-326-proofleak if the candidate is clean. No acceptance, merge into develop, new PR, workflow-wide dispatch or other write scope. Record the exact handoff."]
 ---
 
 - [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
