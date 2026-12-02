@@ -7,9 +7,9 @@ areas: [runtime, deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w593-0428-417-etcd
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether the Etcd recovery bootstrap's 30-second Background-derived cleanup context reliably stops the isolated…"
 kanban_title: 0428-417 · Etcd recovery cleanup audit
 priority: low
@@ -19,8 +19,9 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-417-etcd-recovery-cleanup-context-audit.md
   - https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/update_etcd_recovery_boot.go#L110-L145
 ---
 
@@ -28,17 +29,17 @@ evidence:
 
 Determine whether the Etcd recovery bootstrap's 30-second Background-derived cleanup context reliably stops the isolated recovery cluster after caller cancellation or boot failure, and whether cleanup failures remain visible.
 
-- [ ] t-20261202-etcd-recovery-cleanup-context-audit · 0428 runtime: assess Etcd recovery cleanup bound #task #release/v0-4-28 #status/active #view/active #area/deployment #area/runtime #kind/review
+- [x] t-20261202-etcd-recovery-cleanup-context-audit · 0428 runtime: assess Etcd recovery cleanup bound #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/deployment #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** w593-0428-417-etcd · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/update_etcd_recovery_boot.go#L110-L145)  
+    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-417-etcd-recovery-cleanup-context-audit.md), [proof 2](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/update_etcd_recovery_boot.go#L110-L145)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w593-0428-417-etcd  
+**Owner:** Luna (PO disposition)  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
