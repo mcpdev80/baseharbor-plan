@@ -7,10 +7,10 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex planning (owner-authorized 2026-12-02)
-kanban_status: active
-kanban_lane: active
-kanban_summary: "Register scripts/ci-fast-check.sh as a real v0.4.28 Pre-Release static gate, with the full catalog/dispatcher wiring and…"
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: Re-qualify the already-landed v0.4.28 ci-fast-check route on the current BaseHarbor develop head and publish exact-run evidence.…
 kanban_title: "0428-205 · Gate catalog: ci-fast-check"
 priority: normal
 depends_on: []
@@ -21,22 +21,24 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "https://github.com/mcpdev80/baseharbor/actions/runs/44944570763", "https://github.com/mcpdev80/baseharbor/pull/1746"]
-kanban_scope: [.github/workflows/pre-release-runtime-suite.yml, .github/workflows/pre-release.yml]
-kanban_acceptance: ["Use a new PR against current develop; PR #1746 is closed and is historical evidence only. Inspect current develop before editing and keep the task to the remaining ci-fast-check release-gate contract.", Keep the catalog and dispatch route in .github/workflows/pre-release-runtime-suite.yml. Use scripts/ci-fast-check.sh as the sole test-selection source; do not create a second test list., Limit .github/workflows/pre-release.yml changes to the one authorized zsh install step for the existing cli-3 source test. Do not add fish and do not modify .github/workflows/ci.yml., "Prove the ci-fast-check gate passes and the uncatalogued-test regression fails with the missing catalog ID and corrective action. Record the exact test, gate, trigger, and result.", Run PR Selected Checks and the required Release Suite jobs on the same exact PR head. Every required result must be green and non-skipped; red or missing checks block handoff. Do not merge or accept the PR.]
+kanban_repository: mcpdev80/baseharbor-plan
+kanban_scope: [evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md]
+kanban_acceptance: ["Read the current BaseHarbor develop SHA and verify that atomic/static/ci-fast-check is registered for v0.4.28, dispatched by pre-release-runtime-suite, and uses scripts/ci-fast-check.sh as its sole test-selection source.", Run the existing supported static ci-fast-check route against the exact recorded develop SHA. The run must execute the uncatalogued-test regression and demonstrate its expected missing-catalog-ID failure behavior within the regression harness., "Record the exact test ID, catalog row, workflow trigger, candidate SHA, run URL, and actual outcome. Do not rely on historical PR #1746 evidence.", "Write only the specified evidence file in baseharbor-plan and publish it after python3 scripts/plan.py render and python3 scripts/plan.py check pass. Do not modify product code, workflows, or open a replacement PR."]
 ---
 
-- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
+- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex planning (owner-authorized 2026-12-02) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex planning (owner-authorized 2026-12-02)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
 **Source:** 
@@ -50,22 +52,28 @@ The authorization is retained here as the decision record. The canonical `blocke
 
 ## Goal
 
-Register `scripts/ci-fast-check.sh` as a real v0.4.28 Pre-Release static gate, with the full catalog/dispatcher wiring and exact-head proof in PR #1746.
+Re-qualify the already-landed v0.4.28 `ci-fast-check` route on the current BaseHarbor `develop` head and publish exact-run evidence. This follow-up makes no product changes.
 
 ## Scope
 
-- The catalog entry and its associated dispatch wiring in `.github/workflows/pre-release-runtime-suite.yml`.
-- The single zsh installation step in `.github/workflows/pre-release.yml`, solely for PR #1746 and its existing cli-3 source test.
-- No change to `.github/workflows/ci.yml` and no other `.github` file.
-- Use `scripts/ci-fast-check.sh` as the gate's source of test selection; do not add a second test list.
+- Read-only inspection of current `develop` catalog and dispatch wiring for `atomic/static/ci-fast-check`.
+- The only write is `evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md` in baseharbor-plan.
+- Do not edit product files or workflows, reuse closed PR #1746, or create a replacement PR.
 
 ## Acceptance
 
-- PR #1746 contains the full catalog entry, workflow entry, and gate proof together.
-- Positive proof: the existing Release Suite jobs and the new gate run unchanged and pass on the same exact PR head.
-- Negative proof: an intentionally uncatalogued test makes the gate exit nonzero on the PR candidate; the message names the missing catalog ID and the one corrective action.
-- Coordinator and Release Owner confirmations are recorded on PR #1746.
-- Keep this card in Wait until all acceptance evidence is present; do not mark it accepted based on the isolated gate result alone.
+- Record the current `develop` SHA and confirm the v0.4.28 catalog row and dispatch route use `scripts/ci-fast-check.sh` as the sole test-selection source.
+- Run the existing supported static `ci-fast-check` workflow route on that exact SHA. The run must execute the uncatalogued-test regression and its expected missing-catalog-ID behavior.
+- Record the exact test ID, workflow trigger, candidate SHA, run URL, and actual outcome. Historical PR #1746 evidence does not qualify.
+- Publish the evidence after `python3 scripts/plan.py render` and `python3 scripts/plan.py check` pass. No code PR or product CI changes are part of this follow-up.
+
+## Test binding
+
+| Attribute | Value |
+| --- | --- |
+| Required check | Existing static `ci-fast-check` workflow route |
+| Test identifier | `ci-fast-check` uncatalogued-test regression |
+| Route | Existing `targeted-demo-acceptance` static dispatch to the atomic gate |
 
 ## Current handoff — 2026-11-22
 
@@ -92,4 +100,4 @@ Do not dispatch a worker. PR #1746 is closed without merge, and the task's recor
 
 ## Owner disposition — 2026-12-02
 
-The Owner designates a fresh continuation for the remaining ci-fast-check release-gate proof, superseding the 2026-11-30 no-dispatch disposition. PR #1746 remains closed and must not be reused. This direction does not waive PR Selected Checks, exact-head CI, or the task's narrow workflow boundary.
+The Owner reactivated this card and re-scoped it to requalify the gate already present on `develop`, superseding the earlier no-dispatch hold. PR #1746 remains closed and must not be reused. The gate's implementation and CI wiring are not to be edited by this follow-up; exact current-head run evidence and all required outcomes remain mandatory.
