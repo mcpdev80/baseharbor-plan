@@ -1,7 +1,7 @@
 ---
 id: t-20261125-hunt45-app-exec-exit-collision
-card_number: "0428-322"
-card_short_title: "decide app exec exit-status"
+card_number: 0428-322
+card_short_title: decide app exec exit-status
 type: bug
 areas: []
 release: v0.4.28
@@ -12,15 +12,17 @@ kanban_status: review
 kanban_lane: review
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
-priority: "high"
+priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1933]
+prs: ["mcpdev80/baseharbor#1933"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46751579236", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832869549", "https://github.com/mcpdev80/baseharbor/actions/runs/46832989294", "https://github.com/mcpdev80/baseharbor/actions/runs/46843408302"]
+active_pr: 1933
+head_sha: f10be2df650bdc6197347f72d55f892429d65725
 ---
 
 - [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug

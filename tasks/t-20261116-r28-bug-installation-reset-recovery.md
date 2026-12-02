@@ -1,7 +1,7 @@
 ---
 id: t-20261116-r28-bug-installation-reset-recovery
-card_number: "0428-287"
-card_short_title: "Unblock full installation rese"
+card_number: 0428-287
+card_short_title: Unblock full installation rese
 type: bug
 areas: [lifecycle]
 release: v0.4.28
@@ -15,12 +15,14 @@ kanban_title: 0428-287 · Unblock full installation rese
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1927]
+prs: ["mcpdev80/baseharbor#1927"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md"]
+active_pr: 1927
+head_sha: 70324d8ea3d151a08d9f69fd6c1d08fb600202e4
 ---
 
 - [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug

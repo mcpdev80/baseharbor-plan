@@ -1,7 +1,7 @@
 ---
 id: t-20261122-target-create-operator-auth-decision
-card_number: "0428-247"
-card_short_title: "Add target.create authority"
+card_number: 0428-247
+card_short_title: Add target.create authority
 type: task
 areas: [cli, security]
 release: v0.4.28
@@ -15,12 +15,14 @@ kanban_title: 0428-247 · Add target.create authority
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1934]
+prs: ["mcpdev80/baseharbor#1934"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46839979224", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md"]
+active_pr: 1934
+head_sha: f4a906e556cb88d9be1a2c557f8a2e5de43d41c1
 ---
 
 - [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/task

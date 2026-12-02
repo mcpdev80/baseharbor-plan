@@ -1,7 +1,7 @@
 ---
 id: t-20261116-r28-bug-capability-permissions
-card_number: "0428-291"
-card_short_title: "Scope inferred provider grants"
+card_number: 0428-291
+card_short_title: Scope inferred provider grants
 type: bug
 areas: [security]
 release: v0.4.28
@@ -15,12 +15,14 @@ kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1864]
+prs: ["mcpdev80/baseharbor#1864"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/46574545161", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md"]
+active_pr: 1864
+head_sha: 84c687ea2f192a45a355da0f47fd6a2c76b50d6d
 ---
 
 - [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/review #view/review #area/security #kind/bug

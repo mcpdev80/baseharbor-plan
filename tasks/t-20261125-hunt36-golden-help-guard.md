@@ -1,7 +1,7 @@
 ---
 id: t-20261125-hunt36-golden-help-guard
-card_number: "0428-306"
-card_short_title: "add golden --help snapshot CI"
+card_number: 0428-306
+card_short_title: add golden --help snapshot CI
 type: task
 areas: []
 release: v0.4.28
@@ -15,13 +15,14 @@ kanban_title: 0428-306 · add golden --help snapshot CI
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1874]
+prs: ["mcpdev80/baseharbor#1874"]
 sources: []
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068", "https://github.com/mcpdev80/baseharbor/actions/runs/46859457777"]
 blocker: ""
-
+active_pr: 1874
+head_sha: 9b50e3470ae2808a113764bdfe8069fe13987b12
 ---
 
 - [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/review #view/review #kind/task
