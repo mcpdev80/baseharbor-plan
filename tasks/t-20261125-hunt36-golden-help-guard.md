@@ -48,8 +48,8 @@ One or two sentences: the observable outcome.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: requalify the existing PR #1874 after a normal merge of current `develop`; preserve its current implementation and run the checks selected for the final exact head. Existing PR paths: `cmd/baha/help_golden_guard_test.go`, `cmd/baha/help_golden_invocation_test.go`, `cmd/baha/testdata/cli-help-golden.txt`, `docs/de/reference/help-surface.md`, `docs/reference/help-surface.md`, `internal/cli/cli.go`, `internal/cli/help_surface_test.go`, and `scripts/pr-gate-coverage.json`.
+- Out of scope: workflow files, additional catalog rows, unrelated CLI changes, another PR, or editing other workers' worktrees. If the normal merge conflicts in the shared catalog file, stop and report the conflict.
 
 ## Acceptance
 
@@ -73,7 +73,7 @@ One or two sentences: the observable outcome.
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
+- Owned files or areas: `cmd/baha/help_golden_guard_test.go`, `cmd/baha/help_golden_invocation_test.go`, `cmd/baha/testdata/cli-help-golden.txt`, `docs/de/reference/help-surface.md`, `docs/reference/help-surface.md`, `internal/cli/cli.go`, `internal/cli/help_surface_test.go`, `scripts/pr-gate-coverage.json` (existing rows only; no new catalog edits).
 - Shared files: coordinate through the owning task.
 
 ## Handoff

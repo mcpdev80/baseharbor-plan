@@ -15,7 +15,7 @@ kanban_title: 0428-307 · runtime-identity fallback
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1875, mcpdev80/baseharbor#1876, mcpdev80/baseharbor#1877]
+prs: [mcpdev80/baseharbor#1877]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877"]
 - [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
-    **PR:** [baseharbor#1875](https://github.com/mcpdev80/baseharbor/pull/1875), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876), [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
+    **PR:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
     **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877"]
 **Depends on:** none  
 **Owner:** unassigned  
 **Priority:** not set  
-**PRs:** [baseharbor#1875](https://github.com/mcpdev80/baseharbor/pull/1875), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876), [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
+**PRs:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -47,8 +47,8 @@ Remove the shared legacy app-token fallback for broker-consuming services that l
 
 ## Scope
 
-- In scope: the broker identity selection/fallback path and focused identity authorization tests.
-- Out of scope: changing candidate consent rules, adding a new identity store, or broad authorization redesign.
+- In scope: requalify the canonical existing product/test PR #1877 after a normal merge of current `develop`; preserve its implementation and run the checks selected for the final exact head. Existing PR paths: `cmd/baha/app_workload.go`, `cmd/baha/app_workload_runtime_identity_fallback_test.go`, and `scripts/pr-gate-coverage.json` (existing rows only).
+- Out of scope: candidate consent changes, a new identity store, broad authorization redesign, edits to separate catalog PR #1876, a new PR, or edits to the preserved dirty w397 worktree. Requalify #1877 only in a fresh isolated worktree after 0428-306 releases the shared coverage-file lane; if its normal merge conflicts in that file, stop and report.
 
 ## Acceptance
 
@@ -76,7 +76,7 @@ Remove the shared legacy app-token fallback for broker-consuming services that l
 
 ## Dependencies and file ownership
 
-- Owned files or areas:
+- Owned files or areas: `cmd/baha/app_workload.go`, `cmd/baha/app_workload_runtime_identity_fallback_test.go`, `scripts/pr-gate-coverage.json` (existing rows only; no new catalog edits).
 - Shared files: coordinate through the owning task.
 
 
