@@ -23,6 +23,7 @@ resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767
   - https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46850830228
 ---
 
 - [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/task
@@ -30,7 +31,7 @@ evidence:
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
     **Blocker:** Owner-only change required in .github/workflows/ci.yml: install zsh and fish in pr\_affected\_go before scripts/pr-unit-database.sh affected; workers must not edit .github/\*\*.  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -73,3 +74,8 @@ The `PR · Affected Go packages` job provides `zsh` and `fish` before it runs ch
 ## Handoff
 
 This card remains blocked for the Owner's `.github/**` change. Flash must not dispatch it; it does not count as an ELIGIBLE reserve.
+
+
+## PO-Disposition nach Korrektur des #1935-Joblogs — 2026-12-02
+
+Der konkrete Hosted-Fehler in PR #1935 Run 46850830228 ist `TestEndToEndInstalledZshAndFishWrappers`: `exec: "zsh": executable file not found in $PATH`. Die `engine inventory unavailable`-/`permission denied`-Zeilen sind erwartete fail-closed Negativtests. Das bestätigt denselben Owner-only `.github/workflows/ci.yml`-Scope wie diese Karte und erzeugt keinen unabhängigen zweiten Auftrag. Karte bleibt `blocked`; keine Worker-Änderung, kein CI-Rerun und keine Scope-Erweiterung.
