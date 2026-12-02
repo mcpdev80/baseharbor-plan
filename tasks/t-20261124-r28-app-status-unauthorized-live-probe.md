@@ -1,18 +1,18 @@
 ---
 id: t-20261124-r28-app-status-unauthorized-live-probe
-card_number: "0428-266"
-card_short_title: "status probes without operator"
+card_number: 0428-266
+card_short_title: status probes without operator
 type: bug
 areas: [cli, observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-925201f0
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Align the baha app status --json Perses probe with the operator-context contract. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-266 · status probes without operator
-priority: "high"
+priority: high
 depends_on: [t-20261120-r28-perses-status-never-verified, t-20261124-r28-perses-witness-producer-cli]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -21,20 +21,20 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+codeman_claim: 925201f0-f052-4087-af1b-7214c5001b1a
 ---
 
-- [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/observability #kind/bug
+- [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/active #view/active #area/cli #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-925201f0 · **Priority:** high  
     **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
-**Owner:** unassigned  
+**Owner:** codeman-925201f0  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

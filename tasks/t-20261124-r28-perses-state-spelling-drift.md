@@ -1,18 +1,18 @@
 ---
 id: t-20261124-r28-perses-state-spelling-drift
-card_number: "0428-267"
-card_short_title: "three spellings one state"
+card_number: 0428-267
+card_short_title: three spellings one state
 type: bug
 areas: [metrics, observability, cli, docs]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-0fa0886e
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One canonical spelling per state across every Perses status field. Witnessed on develop 3ebfb90d, all in the same JSON output…"
 kanban_title: 0428-267 · three spellings one state
-priority: "normal"
+priority: normal
 depends_on: [t-20261124-r28-perses-witness-producer-cli, t-20261124-r28-perses-backend-status-real-probe]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -21,20 +21,20 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+codeman_claim: 0fa0886e-c477-4781-8c43-9fdc92120504
 ---
 
-- [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/docs #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/active #view/active #area/cli #area/docs #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-0fa0886e · **Priority:** normal  
     **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
-**Owner:** unassigned  
+**Owner:** codeman-0fa0886e  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
