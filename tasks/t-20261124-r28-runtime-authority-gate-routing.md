@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/actions/runs/46910391649"]
 ---
 
 - [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
     **Owner:** w624-0428-272-272catalogfix · **Priority:** normal  
     **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46910391649)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -112,3 +112,7 @@ Die PR-Validation `pr-planner-tests` Job `143523326213` im terminalen Run `46899
 ## PO-Nachtrag nach 3321 — wiederholter Planner-Fehler
 
 Run `46902167319`, Head `7e6060ec2cb745f376c15371c1a5755ea1c480b4`, wiederholt denselben Fehler in `pr-planner-tests` Job `143534618269`: `test_unowned_ordinary_go_product_source_uses_affected_package_checks` erwartet Fallback für `cmd/baha/app_remote_lifecycle.go`, erhält aber `[]`. 0428-272/w624 soll die Ursache im bestehenden Planner-/Test-Write-Set nachweisen; eine Catalog-Row-Änderung bleibt ausdrücklich außerhalb dieses Scopes und braucht eigene PO-Disposition. Zusätzlich scheitern in demselben PR-1918-Lauf die ausgewählten Docker runtime Jobs `143535716025`, `143535716045` und `143535716360`; Ursache nicht aus dem Planner-Fehler ableiten. Flash soll die exakten Fehlerzeilen/Artefakte dem jeweiligen bestehenden Owner zuordnen, bevor weitere Claims/Slices entstehen. Kein Acceptance auf Basis der grünen Candidate-added Checks.
+
+## PO-Evidence-Update — 2026-12-02
+
+PR #1936 is open at exact head `3a4dbe0b6cc07a0545839b00d405d7b6787aca44`; Hosted Run `46910391649` completed successfully for `PR Selected Checks`, `PR · Native gate plan`, `PR · Candidate-added checks`, `PR · Validation · pr-planner-tests`, `PR · Focused Python`, `PR · Validation · ci-executor-tests`, and `PR · Validation · receipt-execution-tests`. The active card remains unaccepted pending the two independent Codex decisions and the worker's terminal handoff.
