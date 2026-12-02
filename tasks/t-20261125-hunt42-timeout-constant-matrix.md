@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w616-0428-315-315timeoutmatrix
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-315 · unify/align timeout constant
 priority: ""
@@ -20,20 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46055569861"]
 ---
 
-- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** w616-0428-315-315timeoutmatrix  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w616-0428-315-315timeoutmatrix  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
 **Source:** 
@@ -85,3 +87,5 @@ Cast from hunt H-V42: timeout constants diverge (perses_tempo_datasource.go:66 1
 ## PO disposition — 2026-12-02
 
 PR #1882 is OPEN/BEHIND at `78ab390579afeb483fb1c181ad9eb11e0e317ea3`, and its current eight-file diff matches the scoped timeout task. Clear the stale w400 owner; old w402 work remains historical under the clean-restart rule. Keep the card planned and unclaimed. The shared catalog path currently overlaps active #1874/0428-306, so Flash must wait for that lane's terminal run and release before dispatching this card. No CI rerun is authorized by this disposition.
+
+2026-12-02 Luna disposition after w616 release: PR #1882 remains OPEN/BEHIND at remote head 78ab390579afeb483fb1c181ad9eb11e0e317ea3; Run 46055569861 at that head has PR Trusted Plan and PR Selected Checks FAILURE. The announced workers/evidence/w616-0428-315-315timeoutmatrix/EVIDENCE.md is not present in the shared workspace, so no successful candidate handoff is established. Keep the existing PR; restart in a fresh isolated lane from the current remote head, merge current develop normally and push with ls-remote verification, then observe Hosted checks at the new exact head to terminal. Do not run local tests; format/vet/build are non-test prechecks only. Preserve the released detached worktree and its untracked outputs; do not clean it or reuse it. Classify the 13 reported pre-existing internal/application failures with their actual hosted run evidence before any acceptance.
