@@ -18,18 +18,18 @@ repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1932]
 sources: []
 blocker: ""
-wait_reason: "0428-351 has the shared scripts/pr-gate-coverage.json write set and is blocked on an Owner-scope CI workflow defect. After 0428-351 is accepted/releases that file, resume this same PR #1932 to add its exact Trusted Plan coverage rows and requalify the new exact head. PR run 46832186386 is still in progress; Flash observes it to terminal, but no further card implementation may write the shared catalog while 0428-351 is unresolved."
+wait_reason: "PR #1932 is OPEN, non-draft at exact head 63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f71. Run 46832186386 is terminal SUCCESS with PR Selected Checks and Native gate plan green, but Candidate-added checks and PR · Exact Candidate are SKIPPED. The required same-PR Trusted Plan coverage rows remain unadded because 0428-351 holds the shared scripts/pr-gate-coverage.json write set and is blocked on an Owner-scope .github/workflows/ci.yml fix. Resume this same PR after that blocker is resolved; no acceptance or merge."
 resolution: ""
-evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832186386"]
 ---
 
 - [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/wait #view/wait #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
-    **Waiting:** 0428-351 has the shared scripts/pr-gate-coverage.json write set and is blocked on an Owner-scope CI workflow defect. After 0428-351 is accepted/releases that file, resume this same PR \#1932 to add its exact Trusted Plan coverage rows and r…  
+    **Waiting:** PR \#1932 is OPEN, non-draft at exact head 63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f71. Run 46832186386 is terminal SUCCESS with PR Selected Checks and Native gate plan green, but Candidate-added checks and PR · Exact Candidate are SKIPPED. Th…  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46832186386)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -90,3 +90,5 @@ Self-update verifies the candidate's actual release version from `baha version -
 2026-12-02 PO assignment: w603 reservation and task worktree/branch verified by Flash. PO confirms implementation may proceed immediately on the two scoped paths. Use the existing tracked cmd/baha/update_mutation_test.go as specified by this card; the proposed new test filename is not approved because no conflicting writer was found. Verify and correct the worktree Git identity before commit, recording git config --show-origin user.name/email; no commit/push until that evidence is correct. Trusted Plan catalog rows remain deferred until #351 releases scripts/pr-gate-coverage.json, then add them to this card’s same PR.
 
 2026-12-02: w603 completed and persisted code/tests in PR #1932 at head 63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f71 with the exact two owned files and correct lane identity; its session/reservation is released. The only remaining implementation is catalog integration/qualification, which explicitly waits for 0428-351. Flash must reconcile new w604 same-card session and observe run 46832186386 to terminal. No local test run, acceptance, or merge.
+
+2026-12-02 PO reconciliation of Flash handoffs 2806/2813: PR-ready and exact-head unit/native/Selected Checks evidence confirmed; Candidate-added checks are actually SKIPPED in GitHub API, despite Flash handoff saying green. Keep waiting for catalog integration and full applicable qualification.
