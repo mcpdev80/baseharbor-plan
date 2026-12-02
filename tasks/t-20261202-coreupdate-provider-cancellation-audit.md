@@ -7,9 +7,9 @@ areas: [runtime, deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w585-0428-410-coreupdate
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether RunNativeProviderUpdates should honor its caller's context or intentionally detach provider updates from…"
 kanban_title: 0428-410 · Core update cancellation audit
 priority: low
@@ -28,18 +28,17 @@ evidence:
 
 Determine whether `RunNativeProviderUpdates` should honor its caller's context or intentionally detach provider updates from caller cancellation while applying a two-minute operation bound.
 
-- [ ] t-20261202-coreupdate-provider-cancellation-audit · 0428 runtime: assess native provider update cancellation semantics #task #release/v0-4-28 #status/planned #view/ready #area/deployment #area/runtime #kind/review
+- [ ] t-20261202-coreupdate-provider-cancellation-audit · 0428 runtime: assess native provider update cancellation semantics #task #release/v0-4-28 #status/active #view/active #area/deployment #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w585-0428-410-coreupdate · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/coreupdate/provider_driver.go#L90-L125)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w585-0428-410-coreupdate  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
