@@ -16,6 +16,8 @@ priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1912]
+active_pr: 1912
+head_sha: b5155cb7f4a98f434801b3a9e744e1765592e8fb
 sources: []
 blocker: ""
 wait_reason: ""
