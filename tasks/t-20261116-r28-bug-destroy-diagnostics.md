@@ -101,3 +101,8 @@ PR #1928 is OPEN at exact head `5ee14cf75ff35c97e561109bd0b4da3653d90cbc`. Hoste
 ## Luna status update — 2026-12-02, current PR head
 
 GitHub now reports PR #1928 OPEN at head `46545427b309d43851ca09f679516ad281f9e923`. Hosted run `46800480087` is in progress on that exact head; Docker and rootless-Podman selected runtime jobs are both running. Do not accept, release the `scripts/pr-gate-coverage.json` reservation, or dispatch conflicting work until the run reaches a terminal state and its evidence is reviewed. The PR still has no submitted reviews; the previous Codex BLOCK applies only to the earlier head, so a fresh independent review is required after this candidate is fixed.
+
+
+## Luna status update — 2026-12-02, hosted qualification terminal
+
+PR #1928 remains OPEN at exact head `46545427b309d43851ca09f679516ad281f9e923`. Hosted run `46800480087` reached terminal SUCCESS on that head; the Docker and rootless-Podman selected `data-capabilities` runtime gates both executed successfully, and `PR Selected Checks` succeeded. GitHub still lists no submitted reviews. Keep the card in review and the `scripts/pr-gate-coverage.json` reservation in place until an independent Codex review covers this exact head. No acceptance or merge is recorded.
