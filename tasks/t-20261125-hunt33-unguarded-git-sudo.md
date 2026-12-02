@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w426-0428-294-gitguards
-kanban_status: planned
-kanban_lane: ready
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before…"
 kanban_title: 0428-294 · hunt33-unguarded-git-sudo
 priority: ""
@@ -17,25 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1908]
 sources: []
-blocker: ""
+blocker: "Owner-Entscheidung erforderlich: PR #1908 fehlt Coverage-Zeilen fuer cmd/baha/dev_hosts.go und internal/development/pinned_git_archive.go. scripts/pr-gate-coverage.json ist fuer die Owner-Katalogreservierung 0428-293 gebunden; Karte listet die Datei nicht als Owned Set."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46328195859"]
 ---
 
-- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w426-0428-294-gitguards  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
-    **Ready to assign** · prerequisites accepted  
+    **Blocker:** Owner-Entscheidung erforderlich: PR \#1908 fehlt Coverage-Zeilen fuer cmd/baha/dev\_hosts.go und internal/development/pinned\_git\_archive.go. scripts/pr-gate-coverage.json ist fuer die Owner-Katalogreservierung 0428-293 gebunden; Karte listet…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w426-0428-294-gitguards  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 
@@ -100,3 +100,5 @@ Luna disposition h569, 2026-11-30: choose path (c) shared with 0428-323. Do not 
 ## Test-policy disclosure — 2026-11-30
 
 Worker w426 later confirmed in V2 handoff 574 that local `go test` commands were run, including four focused commands and three `cmd/baha` full-suite attempts. Reported outcomes and exact command families are preserved at `evidence/handoff-2026-11-30/0428-294-local-tests.md`. These reports are not acceptance evidence and violate the Hosted-only test rule in AGENTS.md §4.5. No further local runs or reruns are authorized. The card remains waiting on the separate pre-existing coverage ownership blocker; exact-head Hosted run 46328195859 failed.
+
+2026-12-02 Flash-Triage 2937 verifiziert: aktueller PR #1908 Head a0c3608fb94f52c7d472bb962f62c5e1098ca27f, Fail-Run 46328195859 vom 2026-11-30 nach dem develop-Landing. Anders als bei #1869/#1874/#1877 sind die benoetigten zwei Coverage-Zeilen im PR-Kandidaten selbst nicht vorhanden. Die benoetigte Datei ist Owner-reserviert und nicht im Owned Set dieser Karte. Keine Worker-Aenderung bis zu einer Owner-Disposition.
