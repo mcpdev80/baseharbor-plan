@@ -9,10 +9,10 @@ version: ""
 parent: v0.4.28
 priority: normal
 owner: worker-3afd75c5(opencode)
-kanban_lane: blocked
+kanban_lane: planned
 wait_reason: ""
 kanban_summary: "Two isolated homes/checkouts attach one app on Docker VM; A changes, B sees same IDs and current revision. Race same…"
-kanban_status: blocked
+kanban_status: planned
 kanban_title: 0427-059 · prove two workstations share
 depends_on: [t-20261017-release-0-4-27-updates, t-20261018-r27-maintenance-client, t-20261018-r27-public-surfaces, t-20261018-r27-stage-versions, t-20261018-r27-state-recovery, t-20261022-r27-ci-access]
 repos: [mcpdev80/baseharbor-demo]
@@ -20,22 +20,22 @@ prs: []
 sources: ["mcpdev80/baseharbor#777"]
 aliases: []
 early: true
-blocker: "shared-deployment attachment path is Core-side (out of this card Demo-only scope); see Blocked section"
+blocker: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md"]
 kanban_scope: [tests/team-authority, scripts/acceptance.sh, tests/gates.json, tests/gate-resources.json, .github/workflows/pr-config-matrix.yml]
 kanban_acceptance: ["Implement the callable shared-deployment path and a bounded two-client fixture for two isolated homes/checkouts attaching the same application. After A changes it, B observes the same server-assigned IDs and current revision.", "Cover concurrent mutation serialization, stale approval rejection, lost response and management restart without duplicate mutation, revoking A while preserving B, private target secrets never reaching clients, and cross-installation/equal-alias denial.", Name every exact test and fixture in the PR. Register the team-authority gate in the existing Demo gate/resource selectors and make tests/team-authority path changes select it through pr-config-matrix; the gate must execute real assertions without skips., Run the Demo PR gate on the exact Demo PR head with Docker. Then run the existing targeted-demo-acceptance workflow with runtime=both and demo_ref set to that same exact PR head; require successful Docker and rootless Podman/Quadlet evidence for the applicable gate., "Record exact Demo and Core SHAs, test IDs, selector route, trigger, and run URLs in the handoff. Preserve accepted predecessor interfaces and do not self-review or claim acceptance."]
+kanban_followup_needed: "shared-deployment attachment path is Core-side (out of this card Demo-only scope); see Blocked section"
 ---
 
-- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/blocked #view/blocked #area/acceptance #kind/acceptance
+- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/planned #view/planned #area/acceptance #kind/acceptance
     <!-- generated:card -->
     **Owner:** worker-3afd75c5(opencode) · **Priority:** normal  
-    **Blocker:** shared-deployment attachment path is Core-side (out of this card Demo-only scope); see Blocked section  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-maintenance-client](t-20261018-r27-maintenance-client.md), [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [console-2](console-2-live-core-adapter-workflow-proofs.md), [t-20261018-r27-video-proof](t-20261018-r27-video-proof.md)  

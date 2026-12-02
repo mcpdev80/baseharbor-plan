@@ -19,7 +19,7 @@ The native Obsidian Bases board [BaseHarbor.base](BaseHarbor.base) replaces the 
 
 
 For v0.4.28, use Planning for unresolved work that has no identified follow-up.
-A new Blocked card requires a concrete reason and existing canonical task IDs
+A Blocked card requires a concrete reason and existing canonical task IDs
 in `blocked_by`. Use `kanban_followup_needed` to hold unresolved triage in
 Planning. The renderer returns a Blocked card to Ready only after the linked
 follow-ups and normal prerequisites are accepted. Preserve explicit

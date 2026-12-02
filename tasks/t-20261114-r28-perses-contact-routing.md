@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: Luna (Owner decision)
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: Implement opt-in alert notification routing. No route configured means no external notification leaves the system. First…
 kanban_title: 0428-074 · Define alert notification
 priority: normal
@@ -17,21 +17,21 @@ depends_on: [t-20261114-r28-perses-alerts, t-20261114-r28-perses-secure-access]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: No compatible Alertmanager exists at develop `59205b274d`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification routing has no authorized implementation path.
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-074-alertmanager-preflight.md"]
+kanban_followup_needed: No compatible Alertmanager exists at develop `59205b274d`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification routing has no authorized implementation path.
 ---
 
-- [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/blocked #view/blocked #area/observability #kind/task
+- [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/planned #view/planned #area/observability #kind/task
     <!-- generated:card -->
     **Owner:** Luna (Owner decision) · **Priority:** normal  
-    **Blocker:** No compatible Alertmanager exists at develop \`59205b274d\`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification routing has no authorized implementation path.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-074-alertmanager-preflight.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-249 · light-runtime blob unknown
 priority: high
@@ -17,7 +17,7 @@ depends_on: [t-20261124-r28-release-candidate-testonly-binary]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1812", "mcpdev80/baseharbor#1837", "mcpdev80/baseharbor-plan#182"]
 sources: []
-blocker: "Worker handoff requires coordinator follow-up. Claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e"
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor-demo/pull/175", "https://github.com/mcpdev80/baseharbor/actions/runs/45944501306"]
@@ -26,18 +26,18 @@ kanban_acceptance: ["Continue only PR #1812 at its freshly observed head. Refres
 active_pr: 1812
 head_sha: c2dd3ff04e30c73046b4eeecb56f3cab20e56c92
 codeman_claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e
+kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e"
 ---
 
-- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/bug
+- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
-    **Blocker:** Worker handoff requires coordinator follow-up. Claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-release-candidate-testonly-binary](t-20261124-r28-release-candidate-testonly-binary.md)  
 **Owner:** unassigned  

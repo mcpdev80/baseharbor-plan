@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -17,22 +17,23 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1928]
 sources: []
-blocker: "PR #1928 remains OPEN at exact head 551aa7a4e937cb4f95f9f4c618c537fd96d446d0; run 46832131657 is terminal FAILURE. PR · Candidate workflow results and PR Selected Checks failed because required candidate child jobs were skipped: workflow matrix names were not expanded (literal PR · Native · ${{ matrix.id }}) and integration_matrix resolved not-required although runtime_required=true. This is the OQ-6 Owner-scope workflow/dispatcher defect; workers may not edit .github/**. Trigger: Owner fix lands on develop; then resume the same PR with a normal merge of current develop, exact-head Hosted qualification, and independent review. Preserve candidate/worktree; no acceptance or merge."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46822765160", "https://github.com/mcpdev80/baseharbor/actions/runs/46832131657", "https://github.com/mcpdev80/baseharbor/actions/runs/46855632560"]
+kanban_owner_hold: true
+kanban_followup_needed: "PR #1928 remains OPEN at exact head 551aa7a4e937cb4f95f9f4c618c537fd96d446d0; run 46832131657 is terminal FAILURE. PR · Candidate workflow results and PR Selected Checks failed because required candidate child jobs were skipped: workflow matrix names were not expanded (literal PR · Native · ${{ matrix.id }}) and integration_matrix resolved not-required although runtime_required=true. This is the OQ-6 Owner-scope workflow/dispatcher defect; workers may not edit .github/**. Trigger: Owner fix lands on develop; then resume the same PR with a normal merge of current develop, exact-head Hosted qualification, and independent review. Preserve candidate/worktree; no acceptance or merge."
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/blocked #view/blocked #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/planned #area/lifecycle #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Blocker:** PR \#1928 remains OPEN at exact head 551aa7a4e937cb4f95f9f4c618c537fd96d446d0; run 46832131657 is terminal FAILURE. PR · Candidate workflow results and PR Selected Checks failed because required candidate child jobs were skipped: workflow m…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46822765160), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46832131657), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46855632560)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

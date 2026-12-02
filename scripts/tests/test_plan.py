@@ -436,18 +436,11 @@ class PlanTests(unittest.TestCase):
         return task_note(tid, "Blocker follow-up", status="closed", release="v0.4.28", done=True).replace(
             'resolution: ""\nevidence: []', f'resolution: {resolution}\nevidence: [https://example.com/follow-up]')
 
-    def test_new_r28_blocked_requires_link_and_historical_exception_is_exact(self):
+    def test_r28_blocked_requires_link(self):
         f = self._witness_fixture()
         f.add_task("core-1", self.blocked_note("core-1"))
         f.finish()
-        self.assertCheckFails(f, "new v0.4.28 Blocked requires an existing linked task in blocked_by")
-        baseline = f.dir / plan.BLOCKED_BASELINE
-        baseline.write_text(json.dumps({"blocker_sha256": {"core-1": hashlib.sha256(b"Repair required.").hexdigest()}}))
-        code, out = f.checked()
-        self.assertEqual(code, 0, out)
-        task = f.dir / "tasks/core-1-x.md"
-        task.write_text(task.read_text().replace("Repair required.", "Unrelated blocker."))
-        self.assertCheckFails(f, "new v0.4.28 Blocked requires an existing linked task in blocked_by")
+        self.assertCheckFails(f, "v0.4.28 Blocked requires an existing linked task in blocked_by")
 
     def test_accepted_followup_only_moves_to_ready_when_real_dependencies_are_accepted(self):
         f = self._witness_fixture()

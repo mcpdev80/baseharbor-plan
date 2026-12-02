@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: "Owner (workflow scope)"
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
 kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
@@ -17,22 +17,23 @@ depends_on: []
 repos: [mcpdev80/baseharbor-demo]
 prs: [mcpdev80/baseharbor-demo#186]
 sources: []
-blocker: "Required exact-head Hosted Config Matrix check has not run on open PR #186; trigger/path selection remains unresolved in Owner-owned `.github/workflows/pr-config-matrix.yml`."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190"]
+kanban_owner_hold: true
+kanban_followup_needed: "Required exact-head Hosted Config Matrix check has not run on open PR #186; trigger/path selection remains unresolved in Owner-owned `.github/workflows/pr-config-matrix.yml`."
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** Owner (workflow scope) · **Priority:** high  
     **PR:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
-    **Blocker:** Required exact-head Hosted Config Matrix check has not run on open PR \#186; trigger/path selection remains unresolved in Owner-owned \`.github/workflows/pr-config-matrix.yml\`.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Owner (workflow scope)  

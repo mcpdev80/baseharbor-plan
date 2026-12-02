@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (Maintainer disposition)
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify…"
 kanban_title: 0428-298 · hunt33-action-pins-audit
 priority: "normal"
@@ -17,21 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "Read-only inventory is complete and evidence is published. Only the Maintainer may accept/close this PR-less diagnostic. Next trigger: Maintainer disposition; no workflow pin changes authorized by this card."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv"]
+kanban_owner_hold: true
+kanban_followup_needed: "Read-only inventory is complete and evidence is published. Only the Maintainer may accept/close this PR-less diagnostic. Next trigger: Maintainer disposition; no workflow pin changes authorized by this card."
 ---
 
-- [ ] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** Luna (Maintainer disposition) · **Priority:** normal  
-    **Blocker:** Read-only inventory is complete and evidence is published. Only the Maintainer may accept/close this PR-less diagnostic. Next trigger: Maintainer disposition; no workflow pin changes authorized by this card.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (Maintainer disposition)  

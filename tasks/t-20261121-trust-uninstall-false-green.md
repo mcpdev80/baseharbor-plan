@@ -21,6 +21,8 @@ blocker: "Acceptance criterion 3 requires exact-candidate hosted failing-before 
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
+kanban_owner_hold: true
+blocked_by: [t-20261201-diagnose-213-eof-test-sensitivity]
 ---
 
 - [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
@@ -36,6 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
+**Blocker follow-ups:** [t-20261201-diagnose-213-eof-test-sensitivity](t-20261201-diagnose-213-eof-test-sensitivity.md)  
 **Owner:** Luna (Owner decision)  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: "Luna (Owner decision)"
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: Satisfy the explicit failing-before criterion for the three prompt-path tests named by 0428-213 by proving in Hosted CI that…
 kanban_title: 0428-366 · prove trust EOF test
 priority: "high"
@@ -17,22 +17,23 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1920]
 sources: []
-blocker: "Run 46546104957 failed before the cli-0 shard because cmd/baha/trust.go is uncatalogued; job 142297214575 was skipped and no target tests ran. Required hosted fail-before evidence remains absent. Owner decision needed on the source-catalog/trigger route or an explicit acceptance change; no waiver or merge."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
+kanban_owner_hold: true
+kanban_followup_needed: "Run 46546104957 failed before the cli-0 shard because cmd/baha/trust.go is uncatalogued; job 142297214575 was skipped and no target tests ran. Required hosted fail-before evidence remains absent. Owner decision needed on the source-catalog/trigger route or an explicit acceptance change; no waiver or merge."
 ---
 
-- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/task
+- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** Luna (Owner decision) · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
-    **Blocker:** Run 46546104957 failed before the cli-0 shard because cmd/baha/trust.go is uncatalogued; job 142297214575 was skipped and no target tests ran. Required hosted fail-before evidence remains absent. Owner decision needed on the source-catalog…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (Owner decision)  

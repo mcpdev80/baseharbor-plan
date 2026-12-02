@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "DamagedDeploymentNamespace (internal/deployment/damagedstate.go:266) iterates deployments/ children and calls…"
 kanban_title: 0428-328 · skip reserved damaged scan
 priority: ""
@@ -17,22 +17,23 @@ depends_on: [t-20261201-pr1918-podman-artifact-source-analysis]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1869"]
 sources: []
-blocker: "Owner-Entscheidung erforderlich: Die Karte verlangt laut eigener Disposition weiterhin, den gemeinsamen scripts/pr-gate-coverage.json-Overlap mit offenem PR #1918 zu klaeren. #1918 bleibt OPEN/BEHIND; 0428-292 ist fuer den noetigen Produktions-Scope blockiert. Keine Wiederaufnahme bis zur Aufloesung oder Freigabe."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918"]
+kanban_owner_hold: true
+kanban_followup_needed: "Owner-Entscheidung erforderlich: Die Karte verlangt laut eigener Disposition weiterhin, den gemeinsamen scripts/pr-gate-coverage.json-Overlap mit offenem PR #1918 zu klaeren. #1918 bleibt OPEN/BEHIND; 0428-292 ist fuer den noetigen Produktions-Scope blockiert. Keine Wiederaufnahme bis zur Aufloesung oder Freigabe."
 ---
 
-- [ ] t-20261126-hunt46-damaged-state-reserved-namespace · 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261126-hunt46-damaged-state-reserved-namespace · 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
-    **Blocker:** Owner-Entscheidung erforderlich: Die Karte verlangt laut eigener Disposition weiterhin, den gemeinsamen scripts/pr-gate-coverage.json-Overlap mit offenem PR \#1918 zu klaeren. \#1918 bleibt OPEN/BEHIND; 0428-292 ist fuer den noetigen Produkt…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-pr1918-podman-artifact-source-analysis](t-20261201-pr1918-podman-artifact-source-analysis.md)  
 **Owner:** unassigned  

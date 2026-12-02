@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-315 · unify/align timeout constant
 priority: ""
@@ -17,22 +17,23 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1882]
 sources: []
-blocker: "Hosted run 46868731087 on exact PR #1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan says trusted planner artifact is stale or unresolved; PR · Candidate-added checks reports unresolved coverage for the in-scope paths internal/application/timeouts.go and internal/application/timeouts_test.go; PR · Affected Go packages fails TestEndToEndInstalledZshAndFishWrappers because zsh is absent from PATH in the CI job. The earlier claims of internal/application package test failures and runtimePermissionRequiresAttribution are withdrawn; they do not occur in this run. Keep blocked pending trusted-base planner disposition, release of the shared coverage file by 0428-306, and a CI-cell fix for zsh; then qualify all applicable checks at a fresh exact head."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46055569861", "https://github.com/mcpdev80/baseharbor/pull/1882", "https://github.com/mcpdev80/baseharbor/actions/runs/46868731087", "https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087"]
+kanban_owner_hold: true
+kanban_followup_needed: "Hosted run 46868731087 on exact PR #1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan says trusted planner artifact is stale or unresolved; PR · Candidate-added checks reports unresolved coverage for the in-scope paths internal/application/timeouts.go and internal/application/timeouts_test.go; PR · Affected Go packages fails TestEndToEndInstalledZshAndFishWrappers because zsh is absent from PATH in the CI job. The earlier claims of internal/application package test failures and runtimePermissionRequiresAttribution are withdrawn; they do not occur in this run. Keep blocked pending trusted-base planner disposition, release of the shared coverage file by 0428-306, and a CI-cell fix for zsh; then qualify all applicable checks at a fresh exact head."
 ---
 
-- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
-    **Blocker:** Hosted run 46868731087 on exact PR \#1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan says trusted planner artifact is stale or unresolved; PR · Candidate-added checks reports unresolved coverage for the in-s…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1882), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46868731087), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
