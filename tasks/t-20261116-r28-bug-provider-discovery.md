@@ -70,13 +70,13 @@ Run `baha app init` in original J-Commerce repository and compare Compose images
 
 ## Scope
 
-- Owned files or areas: `internal/repositoryinspect/capability_detection_runtime.go`, `internal/repositoryinspect/compose_analysis.go`, `internal/repositoryinspect/compose_detection.go`, `internal/repositoryinspect/w399_provider_discovery_repro_test.go`, `scripts/pr-gate-coverage.json`.
-- In scope: continue the existing PR #1880 candidate; resolve its current hosted `PR · Trusted Plan` failure, ensure the regression is selected and actually executes, then complete the documented red-first and provider-detection acceptance evidence on the resulting exact head.
-- Out of scope: `.github/**`, consent/auth/authorization changes, unrelated provider or wizard refactors, and bypassing Trusted Plan or required CI. If evidence shows a workflow-owned change is strictly required, report the exact missing owner-scope delta and stop only that portion.
+- Owned files or areas: `internal/repositoryinspect/capability_detection_runtime.go`, `internal/repositoryinspect/compose_analysis.go`, `internal/repositoryinspect/compose_detection.go`, `internal/repositoryinspect/w399_provider_discovery_repro_test.go`.
+- In scope: continue product and deterministic regression work in the existing PR #1880 candidate; finish the documented red-first and provider-detection acceptance evidence on the exact candidate head. Inspect its current hosted `PR · Trusted Plan` failure and verify the existing test selection.
+- Out of scope: `scripts/pr-gate-coverage.json` while 0428-293 owns that shared file, `.github/**`, consent/auth/authorization changes, unrelated provider or wizard refactors, and bypassing Trusted Plan or required CI. Record any exact gate-map delta for integration into PR #1880 after 0428-293 releases the file; if a workflow-owned change is required, report its exact delta without editing it.
 
 ## Dependencies and file ownership
 
-- PR #1880 is the existing candidate; no dependency on another product PR. Live claim/session reconciliation found no active owner for the stale w399 claim.
+- PR #1880 is the existing candidate; there is no product-code dependency. 0428-293 exclusively owns the shared gate-map file; its required mapping contribution is integrated into this same PR after that file is released. Live claim/session reconciliation found no active owner for the stale w399 claim.
 - Coordinate any discovered shared CLI, wizard, lifecycle or provider-file overlap before touching files outside the exact owned list above.
 
 ## Handoff
