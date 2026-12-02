@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 10 |
+| active | 11 |
 | review | 27 |
 | wait | 15 |
 | blocked | 16 |
-| ready | 36 |
+| ready | 35 |
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
@@ -31,6 +31,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | #1812 post-retry gate failure | active | high | codex-demo-desktop | — | [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183) |
 | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md) | 0428 hunt H-V37: reject cross-permission service duplication | active | not set | w554-0428-308-plannercorr | — | [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904) |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | active | not set | w577-0428-316-1883fix | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
+| [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w581-0428-322-1930demos | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
 | [t-20261202-hunt42-controlplane-shutdown-context-audit](../tasks/t-20261202-hunt42-controlplane-shutdown-context-audit.md) | 0428 runtime: assess aggregate control-plane shutdown bound | active | low | w580-0428-409-ctrlplane | — | — |
 | [t-20261202-hunt42-otlp-realization-context-audit](../tasks/t-20261202-hunt42-otlp-realization-context-audit.md) | 0428 hunt H-V42: assess OTLP realization diagnostic cancellation | active | low | w579-0428-408-otlprealization | — | — |
@@ -139,7 +140,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt37-runtime-identity-fallback](../tasks/t-20261125-hunt37-runtime-identity-fallback.md) | 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) | ready | not set | w397-0428-307-idfallback | — | [baseharbor#1875](https://github.com/mcpdev80/baseharbor/pull/1875), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876), [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877) |
 | [t-20261125-hunt40-migration-marker-last](../tasks/t-20261125-hunt40-migration-marker-last.md) | 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) | ready | not set | Codex handoff (no active session) | — | [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881) |
 | [t-20261125-hunt42-timeout-constant-matrix](../tasks/t-20261125-hunt42-timeout-constant-matrix.md) | 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) | ready | not set | w400-0428-315-timeoutsfix | — | — |
-| [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | ready | high | — | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930) |
 | [t-20261125-hunt45-error-surface-consistency](../tasks/t-20261125-hunt45-error-surface-consistency.md) | CLI: centralize error classification, canonical auth hints and Next/Remediation discipline | ready | not set | w428-0428-323-correct | — | [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905) |
 | [t-20261125-hunt45-secret-hygiene-error-path](../tasks/t-20261125-hunt45-secret-hygiene-error-path.md) | CLI: scrub external runtime stderr and zero dev credential buffers | ready | not set | w424-0428-324-scrubfresh | — | [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911) |
 | [t-20261126-hunt46-damaged-state-reserved-namespace](../tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md) | 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) | ready | not set | Luna (handoff; no active worker) | [t-20261201-pr1918-podman-artifact-source-analysis](../tasks/t-20261201-pr1918-podman-artifact-source-analysis.md) | [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869) |
