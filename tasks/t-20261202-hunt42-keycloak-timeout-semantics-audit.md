@@ -7,9 +7,9 @@ areas: [identity, runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w575-0428-406-keycloak
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Resolve H-V42's reported mismatch between the four-minute Keycloak endpoint readiness bound and a 30-second client-secret…"
 kanban_title: 0428-406 · Keycloak timeout audit
 priority: low
@@ -29,18 +29,17 @@ evidence:
 
 Resolve H-V42's reported mismatch between the four-minute Keycloak endpoint readiness bound and a 30-second client-secret propagation bound, and determine whether those bounds govern the same operation in current code.
 
-- [ ] t-20261202-hunt42-keycloak-timeout-semantics-audit · 0428 hunt H-V42: resolve Keycloak readiness/secret timeout semantics #task #release/v0-4-28 #status/planned #view/ready #area/identity #area/runtime #kind/review
+- [ ] t-20261202-hunt42-keycloak-timeout-semantics-audit · 0428 hunt H-V42: resolve Keycloak readiness/secret timeout semantics #task #release/v0-4-28 #status/active #view/active #area/identity #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w575-0428-406-keycloak · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/identityprovider/keycloak_driver.go#L680-L740), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w575-0428-406-keycloak  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
