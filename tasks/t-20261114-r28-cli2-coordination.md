@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO/coordinator)
+owner: ""
 kanban_status: planned
 kanban_lane: ready
 kanban_summary: Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme with at most five implementation/audit workers…
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO/coordinator) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: []
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO/coordinator)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -77,3 +77,6 @@ karte haelt den vertrag der CLI2-familie; der zustand der kette steht auf 0428-0
 ## Luna status reconciliation — 2026-11-30
 
 This PO-owned umbrella is parked as a coordination handoff while its specific candidate cards carry the active/review states. Next trigger is the CLI final-acceptance dossier after its open review and merge gates. This status does not pause independent Ready work.
+
+
+2026-12-02 PO-Hold: Die Karte bleibt Luna-Koordination ohne Worker-Write-Set; keine Dispatch-Eligible-Aufgabe.
