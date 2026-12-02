@@ -23,6 +23,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md"]
+kanban_scope: [cmd/baha/ux.go, internal/cli/cli.go, internal/cli/cli_test.go]
 kanban_acceptance: ["Address exact-head REVISE: At exact head b5155cb7f4a98f434801b3a9e744e1765592e8fb, acceptance is not met: internal/cli/cli_test.go:55-78 tests a namespace with Run=nil; lines 80-88 are a no-op (construct a Command, call unrelated SuggestClosest, return), so they cannot detect removal of the runnable-parent guard. Also the shared hint contract is incomplete: cli.go:185-198 formats helpPath hints inline, cli.go:492-516 retains a separate Levenshtein/ranking loop instead of sharing SuggestClosest, and cmd/baha/ux.go:55-60 builds another hint inline. Unify hint/distance construction and add an executable regression for a parent with both Run and Children asserting exit 2 plus suggestion, or a real static registration assertion."]
 quality_revise_head: b5155cb7f4a98f434801b3a9e744e1765592e8fb
 merge_heads: []
