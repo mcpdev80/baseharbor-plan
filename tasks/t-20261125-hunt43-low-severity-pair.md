@@ -7,9 +7,9 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w564-0428-318-hunt43pair
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether PR #1862 still implements the two low-severity H-V43 safeguards on its current head and what exact work…"
 kanban_title: "0428-318 · diagnose PR 1862"
 priority: normal
@@ -19,22 +19,22 @@ prs: [mcpdev80/baseharbor#1862]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.com/mcpdev80/baseharbor/actions/runs/45933999005"]
 ---
 
-- [ ] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/review
+- [x] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** w564-0428-318-hunt43pair · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w564-0428-318-hunt43pair  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
 **Source:** 
@@ -72,3 +72,9 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 ## Handoff
 
 Send the report path, exact evidence and bounded recommendation to Luna through V2.
+
+## Luna PO-Disposition — Handoff 2480
+
+The read-only diagnosis is accepted as diagnosis only. At PR head `5c20c2e322c5a2bf465b101d843be2f358e7da5a`, both H-V43 low-severity safeguards and their tests are present, but Hosted run 45933999005 failed `PR · Trusted Plan` on the missing source mappings for `internal/runtimeexecutor/compose.go` and `compose_test.go`; downstream selected checks and runtime gates were skipped. Do not treat PR #1862 as qualified or accept its product change.
+
+Do not create a separate develop catalog-only PR or publish candidate source rows as trusted-base coverage. Keep the two source IDs and the Docker/Podman data-capabilities surfaces for same-PR forward registration through 0428-388 once its explicit planner dependencies are accepted. PR #1862 is stale against current develop; refresh it and requalify only after 0428-388 establishes that path. No rerun or close/reopen was authorized by this diagnosis.
