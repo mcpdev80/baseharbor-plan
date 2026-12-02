@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911"]
 ---
 
 - [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/planned #view/ready #kind/bug
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-w
     **Owner:** unassigned  
     **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
     **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -113,3 +113,5 @@ Flash has created a read-only handoff package under `coordinator/evidence/handof
 2026-11-30 PO-Entscheidung zu Handoff 666: Abdeckungszeilen nur für internal/runtime/compose_command.go, internal/runtime/compose_files.go, internal/apierror/scrub.go und cmd/baha/dev_access.go. Je Zeile ausschließlich source.gate.atomic.docker.data.capabilities und source.gate.atomic.podman.data.capabilities; keine breiteren oder Full-Matrix-Surfaces. Testdateien werden nicht als zusätzliche Quellzeilen aufgenommen. PR #1911 Head f2be7d04655465e4138250ee9988f95e62344e4e bleibt offen und unqualifiziert; #1907 bleibt historischer, kontaminierter Kandidat und wird nicht wiederverwendet. Nach #1901: normalen Forward-Merge von origin/develop, nur die vier eigenen Zeilen ergänzen, Planner-Auswahl validieren, erforderliche Hosted-Gates am exakten neuen Head laufen lassen. Da die Karte bis dahin auf die Katalogabhängigkeit wartet, darf Flash w424 nach gesichertem Handoff freigeben und nur auf eine andere konfliktfreie, tatsächlich ausführungsreife Karte setzen.
 
 2026-12-02 PO-Abgleich: keine Live-Session w424. #1901 ist weiterhin OPEN; #1911 steht weiterhin auf f2be7d04655465e4138250ee9988f95e62344e4e, #1907 bleibt historischer Kandidat. Ghost-Owner entfernt. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
+
+2026-12-02 PO disposition: Ghost-Owner w424 entfernt. #1907 bleibt historisch/contaminiert; kein Wiederverwenden. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
