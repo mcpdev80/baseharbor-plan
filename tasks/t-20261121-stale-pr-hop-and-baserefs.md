@@ -1,17 +1,17 @@
 ---
 id: t-20261121-stale-pr-hop-and-baserefs
 card_number: 0428-216
-card_short_title: 0428-216 stale PR hops
+card_short_title: PR base audit
 type: task
 areas: [ci, coordination]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex planning (owner-authorized 2026-12-02)
-kanban_status: active
-kanban_lane: active
-kanban_summary: "Every open PR that belongs to a Codeman card is either a descendant of current develop, or carries the base ref its card…"
-kanban_title: 0428-216 · 0428-216 stale PR hops
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: Produce a current read-only evidence inventory of open BaseHarbor PRs associated with v0.4.28 cards so stale base refs and…
+kanban_title: 0428-216 · PR base audit
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -21,19 +21,25 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/197", "https://github.com/mcpdev80/baseharbor-plan/pull/198"]
+kanban_repository: mcpdev80/baseharbor-plan
+kanban_scope: [evidence/r28-welle4-2026-12-02/stale-pr-hop-and-baserefs/round-2.md]
+kanban_acceptance: ["Use the latest fetched origin/develop SHA and enumerate every open, non-draft BaseHarbor PR mapped to a v0.4.28 card. Record PR, card, live owner/session evidence, head SHA, base ref, ancestry against the recorded develop SHA, declared stack relationship, and disposition.", Use read-only GitHub queries and git merge-base --is-ancestor; include the exact commands and current-head evidence in the report., "Identify stale or non-descendant candidates and explain whether each is active, Owner-held, correctly stacked, or otherwise not actionable. Do not edit PR metadata or branches.", Publish the evidence file on Plan main after python3 scripts/plan.py render and python3 scripts/plan.py check pass. No product CI is required because the task is read-only planning evidence.]
+active_pr: ""
+head_sha: ""
 ---
 
-- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 hop the stale PRs of our cards and fix their base refs #task #release/v0-4-28 #status/active #view/active #area/ci #area/coordination #kind/task
+- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/coordination #kind/task
     <!-- generated:card -->
-    **Owner:** Codex planning (owner-authorized 2026-12-02) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex planning (owner-authorized 2026-12-02)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -41,8 +47,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/197", "https://gith
 
 ## Goal
 
-Every open PR that belongs to a Codeman card is either a descendant of current `develop`, or carries the base ref its card
-declares - so CODEX-MERGE can act inside the window without rediscovering staleness per PR.
+Produce a current read-only evidence inventory of open BaseHarbor PRs associated with v0.4.28 cards so stale base refs and ancestry are visible before any PR action.
 
 ## Why
 
@@ -56,31 +61,24 @@ same `ExistingTLSMaterial`/`client-cert` fixture material (#1734 supersedes #173
 
 ## Scope
 
-Allowed:
-
-- `git push --force-with-lease` on the **lane branches of Codeman-owned cards only**, after `merge-base --is-ancestor` was
-  recorded per PR
-- `gh pr edit <n> --base <ref>` where the card's `depends_on` declares a different base lane (stacked PRs keep their stack)
-
-Forbidden:
-
-- any PR whose card is Owner-held: #1614, #1615, #1650/#1606 (0428-078), #1731, #1704 (0428-073) - list them, do not touch
-- closing PRs (only the coordinator closes, after proof), and `.github/**` / `scripts/**` content changes
+- Read-only inventory of open, non-draft BaseHarbor PRs mapped to v0.4.28 cards.
+- The only write is `evidence/r28-welle4-2026-12-02/stale-pr-hop-and-baserefs/round-2.md` in baseharbor-plan.
+- No branch updates, force-pushes, PR base edits, merges, closures, or product-file changes.
 
 ## Acceptance criteria
 
-1. A table in the evidence: `PR | card | base-ref vorher | ancestor(entwickelt)? vorher | aktion | base-ref nachher |
-   ancestor nachher`, one row per open PR of a Codeman card.
-2. Every action names the command that proved it before and after (`git merge-base --is-ancestor`, `gh pr view --json baseRefName`).
-3. Stacked PRs are re-stated as stacked, not flattened: after a base merge, the follow-up lanes hop - documented in §3.3.8.
+1. Record the exact fetched `develop` SHA and a table with `PR | card | owner/session | head SHA | base ref | ancestor(develop)? | declared stack | disposition`.
+2. Cover every open, non-draft PR mapped to a v0.4.28 task; use read-only GitHub queries and `git merge-base --is-ancestor`, recording exact commands.
+3. Classify each non-descendant or non-develop base as active, Owner-held, correctly stacked, stale, or unresolved, with evidence for the classification.
+4. Commit the evidence on Plan `main` after `python3 scripts/plan.py render` and `python3 scripts/plan.py check` pass.
 
 ## Test binding
 
 | Attribute | Value |
 | --- | --- |
-| Required check(s) | PR Selected Checks on each affected PR |
+| Required check(s) | `python3 scripts/plan.py render` and `python3 scripts/plan.py check` |
 | Test identifier | `0428-216` |
-| Route | `new check/catalog not needed - metadata only` |
+| Route | Planning-only evidence; no product PR is modified |
 
 ## Stop and report
 
@@ -99,3 +97,7 @@ Prior wait reason retained verbatim: `w390 END_DONE: corrected census is 17 open
 
 
 2026-12-02 Disposition: Kein Worker-Dispatch, bis der Multi-PR-Auftrag auf normale forward-only Develop-Merges und konkrete PR-Scopes begrenzt ist; der dokumentierte Force-Push-Pfad widerspricht der geltenden Coordinator-Regel.
+
+## Owner disposition — 2026-12-02
+
+The Owner reactivated this card for the read-only census above. This supersedes the older force-push and PR-base-edit permissions and the 2026-12-02 no-dispatch note. No PR or branch mutation is authorized by this card; any later action requires a separately scoped task.
