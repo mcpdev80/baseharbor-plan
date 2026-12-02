@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
-**Required by:** [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md), [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md), [t-20261202-self-update-version-json-contract](t-20261202-self-update-version-json-contract.md)  
+**Required by:** [t-20261125-hunt45-error-surface-consistency](t-20261125-hunt45-error-surface-consistency.md), [t-20261125-hunt45-secret-hygiene-error-path](t-20261125-hunt45-secret-hygiene-error-path.md), [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md), [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md), [t-20261202-self-update-version-json-contract](t-20261202-self-update-version-json-contract.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
