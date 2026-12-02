@@ -7,9 +7,9 @@ areas: [runtime, traces]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w565-0428-399-tempo142
+kanban_status: active
+kanban_lane: active
 kanban_summary: Determine whether Driver.Verify should stop collecting optional runtime diagnostics when its caller context is canceled. At…
 kanban_title: 0428-399 · Tempo diagnostic cancellation
 priority: low
@@ -25,18 +25,17 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md
 ---
 
-- [ ] t-20261202-hunt42-tempo-diagnostic-context · 0428-399 · Diagnose Tempo cancellation during diagnostics #task #release/v0-4-28 #status/planned #view/ready #area/runtime #area/traces #kind/review
+- [ ] t-20261202-hunt42-tempo-diagnostic-context · 0428-399 · Diagnose Tempo cancellation during diagnostics #task #release/v0-4-28 #status/active #view/active #area/runtime #area/traces #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** w565-0428-399-tempo142 · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/traces/tempo.go#L360-L365), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w565-0428-399-tempo142  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
