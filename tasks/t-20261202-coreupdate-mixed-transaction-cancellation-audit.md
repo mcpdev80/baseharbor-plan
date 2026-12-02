@@ -7,9 +7,9 @@ areas: [runtime, deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w590-0428-414-mixedtx
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Determine whether RunMixedProviderUpdates intentionally detaches its mixed-provider transaction from caller cancellation while…
 kanban_title: 0428-414 · Mixed update cancel audit
 priority: low
@@ -19,26 +19,27 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/coreupdate/provider_mixed_transaction.go#L90-L145
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-414-mixed-provider-cancellation-audit.md
 ---
 
 ## Goal
 
 Determine whether `RunMixedProviderUpdates` intentionally detaches its mixed-provider transaction from caller cancellation while applying a two-minute bound, and whether rollback and journal state remain correct if the caller cancels.
 
-- [ ] t-20261202-coreupdate-mixed-transaction-cancellation-audit · 0428 runtime: assess mixed provider update cancellation semantics #task #release/v0-4-28 #status/active #view/active #area/deployment #area/runtime #kind/review
+- [x] t-20261202-coreupdate-mixed-transaction-cancellation-audit · 0428 runtime: assess mixed provider update cancellation semantics #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/deployment #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** w590-0428-414-mixedtx · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/coreupdate/provider_mixed_transaction.go#L90-L145)  
+    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/coreupdate/provider_mixed_transaction.go#L90-L145), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-414-mixed-provider-cancellation-audit.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w590-0428-414-mixedtx  
+**Owner:** Luna (PO disposition)  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

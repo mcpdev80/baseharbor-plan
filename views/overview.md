@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 14 |
+| active | 12 |
 | review | 27 |
 | wait | 15 |
 | blocked | 17 |
@@ -18,7 +18,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | queued | 25 |
 | waiting | 182 |
 | backlog | 7 |
-| closed | 532 |
+| closed | 534 |
 
 ## Active
 
@@ -32,11 +32,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | active | not set | w588-0428-316-1883ff | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 | [t-20261125-hunt45-app-exec-exit-collision](../tasks/t-20261125-hunt45-app-exec-exit-collision.md) | CLI: decide app exec exit-status passthrough collision with reserved codes | active | high | w581-0428-322-1930demos | — | [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930) |
 | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md) | 0428-355 CI: validate additive source coverage in same PR | active | high | codex-ci-foundation | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915) |
-| [t-20261202-coreupdate-mixed-transaction-cancellation-audit](../tasks/t-20261202-coreupdate-mixed-transaction-cancellation-audit.md) | 0428 runtime: assess mixed provider update cancellation semantics | active | low | w590-0428-414-mixedtx | — | — |
 | [t-20261202-etcd-recovery-cleanup-context-audit](../tasks/t-20261202-etcd-recovery-cleanup-context-audit.md) | 0428 runtime: assess Etcd recovery cleanup bound | active | low | w593-0428-417-etcd | — | — |
 | [t-20261202-goadapter-diagnostic-context-audit](../tasks/t-20261202-goadapter-diagnostic-context-audit.md) | 0428 hunt H-V42: assess Go adapter diagnostic cancellation | active | low | w587-0428-412-goadapter | — | — |
 | [t-20261202-health-doctor-context-audit](../tasks/t-20261202-health-doctor-context-audit.md) | 0428 hunt H-V42: assess health doctor check cancellation bounds | active | low | w591-0428-415-healthdoctor | — | — |
-| [t-20261202-machine-terminal-disconnect-audit](../tasks/t-20261202-machine-terminal-disconnect-audit.md) | 0428 runtime: assess terminal client-disconnect cancellation | active | low | w589-0428-413-machinedisconnect | — | — |
 | [t-20261202-rootless-setup-cleanup-context-audit](../tasks/t-20261202-rootless-setup-cleanup-context-audit.md) | 0428 runtime: assess rootless bootstrap cleanup bound | active | low | w592-0428-416-rootless | — | — |
 
 ## Ready for review
@@ -153,7 +151,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 123 open, 299 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 121 open, 301 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

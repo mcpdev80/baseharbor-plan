@@ -7,9 +7,9 @@ areas: [runtime, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w589-0428-413-machinedisconnect
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether removing the stream context's cancellation before applying the terminal deadline lets command execution…"
 kanban_title: 0428-413 · Terminal disconnect audit
 priority: low
@@ -19,9 +19,10 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/machinehttp/terminal.go#L35-L75
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-413-machine-terminal-disconnect-audit.md
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md
 ---
 
@@ -29,17 +30,17 @@ evidence:
 
 Determine whether removing the stream context's cancellation before applying the terminal deadline lets command execution continue after a client disconnect, and whether that is the intended session lifecycle contract.
 
-- [ ] t-20261202-machine-terminal-disconnect-audit · 0428 runtime: assess terminal client-disconnect cancellation #task #release/v0-4-28 #status/active #view/active #area/runtime #area/security #kind/review
+- [x] t-20261202-machine-terminal-disconnect-audit · 0428 runtime: assess terminal client-disconnect cancellation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** w589-0428-413-machinedisconnect · **Priority:** low  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/machinehttp/terminal.go#L35-L75), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
+    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/machinehttp/terminal.go#L35-L75), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-413-machine-terminal-disconnect-audit.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w589-0428-413-machinedisconnect  
+**Owner:** Luna (PO disposition)  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
