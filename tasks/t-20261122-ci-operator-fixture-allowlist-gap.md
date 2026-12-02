@@ -150,3 +150,6 @@ Live PR #170 remains OPEN at head `b086cf58bb2f7aafee30edf52ac4b8199daf7d0d`, ba
 ## Owner successor disposition — 2026-12-02
 
 The Owner opened Demo PR #186 (`lane-0428-250-demo-operator-root`) at `6d0826b15239b9c8b961e244757a6dac0018110d` after closing #170. PR #186 sets the allow-listed root but still invokes `baha up` without changing into that root; the current `develop` script already uses a `cd` subshell, so the remaining defect is directly evidenced and bounded to this one file. Continue the same 0428-250 objective on #186; do not touch Core authorization, workflows, or the preserved #170 worktrees.
+
+
+2026-12-02 Aufbereitung: Nach Owner-Eröffnung von #186 ist die Karte inhaltlich auf das eine Demo-Testskript begrenzt; der Live-Queue-Check liefert jedoch `großer Pflicht-CI-Lauf; aktuell nicht dispatchieren`. Wegen der aktuellen Vorgabe „kein Voll-CI“ steht sie auf waiting und zählt nicht als Ready-Reserve.
