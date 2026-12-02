@@ -9,8 +9,8 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
-kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
+kanban_lane: planned
+kanban_summary: "Permit exact source ownership additions without weakening trusted gates. PR #1894 merged and its required Hosted checks passed,…"
 kanban_title: 0428-355 · validate additive source
 priority: "high"
 depends_on: [t-20261129-pr-union-gate-execution]
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261129-pr-union-gate-execution](t-20261129-pr-union-gate-execution.md)  
 **Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md), [t-20261126-hunt46-destroy-data-loss-vocabulary](t-20261126-hunt46-destroy-data-loss-vocabulary.md)  
@@ -49,7 +49,11 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 
 ## Goal
 
-Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted base gates and mappings. Prove the planner chooses the declared focused gates plus a conservative Go validation floor, and rejects unsafe or incomplete candidate data.
+Permit exact source ownership additions without weakening trusted gates. PR #1894 merged and its required Hosted checks passed, but independent final-head review at `93c7d15625639fbdc7e52d056b4efb4cbad2368c` is still missing under 0428-356; this card stays Planned behind that prerequisite.
+
+## Outcome and acceptance
+
+PR #1894 merged from head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`; required Hosted checks passed, but GitHub exposes no independent final-head review. This card shares that integrated candidate with 0428-356, so its remaining action is the Quality verdict recorded by 0428-356; do not duplicate implementation or accept from merge/checks alone.
 
 ## Scope
 

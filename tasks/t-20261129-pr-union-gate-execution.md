@@ -10,7 +10,7 @@ parent: ""
 owner: "Quality (independent review)"
 kanban_status: review
 kanban_lane: review
-kanban_summary: "For the changed files in Draft PR #1894, select only the focused tests and required checks that cover the changed behavior and…"
+kanban_summary: "For PR #1894, focused gates and required Hosted checks are complete on merged head 93c7d15625639fbdc7e52d056b4efb4cbad2368c; no…"
 kanban_title: 0428-356 · execute focused PR gates
 priority: high
 depends_on: []
@@ -43,7 +43,11 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 
 ## Goal
 
-For the changed files in Draft PR #1894, select only the focused tests and required checks that cover the changed behavior and its actual dependencies. Each selected check must have a real blocking PR execution path and inspectable exact-head evidence; do not apply a blanket 58 Area + 15 Native fallback.
+For PR #1894, focused gates and required Hosted checks are complete on merged head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`; no independent final-head review is exposed by GitHub. Quality must inspect the exact diff and record its verdict before this card closes.
+
+## Outcome and acceptance
+
+PR #1894 merged from exact head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` and required Hosted checks passed. GitHub exposes no independent review on that head. Quality must inspect the final diff and trusted/candidate boundary and record an exact-head verdict before this card and dependent 0428-355 can close.
 
 ## Scope
 

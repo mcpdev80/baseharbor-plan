@@ -10,7 +10,7 @@ parent: ""
 owner: Luna (PO handoff disposition)
 kanban_status: review
 kanban_lane: review
-kanban_summary: "Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide…"
+kanban_summary: "Refresh the read-only delta for PR #1912 at head 510aa808a1499806520ee4c4a1ec0f2546063eb1 against develop…"
 kanban_title: 0428-365 · refresh PR 1912 delta
 priority: "high"
 depends_on: []
@@ -20,14 +20,15 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46986324105"]
+head_sha: 510aa808a1499806520ee4c4a1ec0f2546063eb1
 ---
 
 - [ ] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/review #view/review #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO handoff disposition) · **Priority:** high  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46986324105)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -42,7 +43,11 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 ## Goal
 
-Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide current, exact ancestry/path-overlap and Hosted-evidence facts so Luna can decide whether any synchronization is still needed.
+Refresh the read-only delta for PR #1912 at head `510aa808a1499806520ee4c4a1ec0f2546063eb1` against develop `567b072639f163c286646979d092f4fa5bd27777`: 9 ahead / 14 behind, merge-base `59205b27`, and out-of-scope catalog change present. Run 46986324105 is still in progress; refresh the semantic decision after it terminates.
+
+## Outcome and acceptance
+
+PR #1912 is at head `510aa808a1499806520ee4c4a1ec0f2546063eb1` against current develop `567b072639f163c286646979d092f4fa5bd27777`. Compare reports 9 ahead / 14 behind from merge-base `59205b27`; the candidate also changes out-of-scope `scripts/pr-gate-coverage.json`. Exact-head run 46986324105 is still in progress. Refresh the semantic integration decision after that run terminates; preserve the PO direction to remove the catalog change before acceptance.
 
 
 ## Scope

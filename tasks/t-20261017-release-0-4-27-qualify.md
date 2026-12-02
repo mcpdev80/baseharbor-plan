@@ -19,7 +19,7 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "v0.4.27 is already published (run 43991839986), but publication does not itself qualify the release. The current prerequisite 0427-006 is executable and remains unaccepted; its completed owner-release decision is no longer an active card. The published runtime image also has an OCI source-revision label mismatch documented in round-2 evidence. Complete preparation and resolve the artifact discrepancy through an explicitly versioned follow-up or owner-approved exception before accepting qualification."
+wait_reason: "The published v0.4.27 release (run 43991839986) does not itself prove qualification. The sole direct prerequisite is 0427-006, which remains unaccepted; complete that preparation dossier before qualifying the frozen candidate. The published-image OCI revision-label mismatch belongs to downstream verification card 0427-010 and is recorded there; it is not an additional qualification dependency. Do not change the immutable v0.4.27 tag."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https://github.com/mcpdev80/baseharbor/actions/runs/43971466986"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 - [ ] t-20261017-release-0-4-27-qualify · v0.4.27 · Pre-release: complete required candidate checks #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting:** v0.4.27 is already published (run 43991839986), but publication does not itself qualify the release. The current prerequisite 0427-006 is executable and remains unaccepted; its completed owner-release decision is no longer an active card.…  
+    **Waiting:** The published v0.4.27 release (run 43991839986) does not itself prove qualification. The sole direct prerequisite is 0427-006, which remains unaccepted; complete that preparation dossier before qualifying the frozen candidate. The publishe…  
     **Needs:** [t-20261017-release-0-4-27-prepare](t-20261017-release-0-4-27-prepare.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/43991839986), [proof 2](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/43971466986)  
     <!-- /generated:card -->

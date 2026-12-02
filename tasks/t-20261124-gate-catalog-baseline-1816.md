@@ -7,10 +7,10 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w51-0428-261-catalog
+owner: Quality (independent final-diff review)
 kanban_status: review
 kanban_lane: review
-kanban_summary: "One or two sentences: the observable outcome."
+kanban_summary: "Add the seven exact Trusted Plan source rows needed by #1816, #1810, and #1809, each mapped to Docker and Podman…"
 kanban_title: 0428-261 · add 3 Trusted Plan rows to
 priority: ""
 depends_on: []
@@ -20,21 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1817", "https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f"]
+head_sha: d76aea570adafb670af2e4a620bb1f1bd30e8ce1
 ---
 
 - [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Owner:** w51-0428-261-catalog  
+    **Owner:** Quality (independent final-diff review)  
     **PR:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1817), [proof 3](https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w51-0428-261-catalog  
+**Owner:** Quality (independent final-diff review)  
 **Priority:** not set  
 **PRs:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817)  
 **Source:** 
@@ -42,16 +43,22 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Add the seven exact Trusted Plan source rows needed by #1816, #1810, and #1809, each mapped to Docker and Podman `data-capabilities` gates.
+
+## Outcome and acceptance
+
+PR #1817 merged the seven rows at head `d76aea570adafb670af2e4a620bb1f1bd30e8ce1` as merge `6df6807e7651b38fc142559ea9780238264b6d8f`. The live GitHub API exposes no check run or review attached to that head. Quality must inspect the merged mapping and exact evidence before acceptance.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: three rows for #1816, three for #1810, and one for #1809 in `scripts/pr-gate-coverage.json`, each naming Docker and Podman `data-capabilities` surfaces.
+- Out of scope: product-source changes, workflow changes, broad coverage expansion, and bypasses for missing Trusted Plan evidence.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- All seven source rows are present at the exact merged head and pass the trusted coverage catalog validator.
+- The exact Trusted Plan selection and Hosted outcome are recorded for the affected candidates; skipped or absent gate evidence does not count as a pass.
+- Independent Quality review confirms that the rows match only the three named PR source sets and select both required runtime surfaces.
 
 ## Required checks
 

@@ -7,42 +7,47 @@ areas: [deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (CI disposition)
-kanban_status: review
-kanban_lane: review
-kanban_summary: A failed baha app apply may register a DEGRADED deployment without a materialized application runtime; baha app destroy --yes…
+owner: Quality (independent review after 0428-422)
+kanban_status: blocked
+kanban_lane: blocked
+kanban_summary: "Recover failed baha app destroy without creating new runtime state. Existing PR #1929 is blocked by its exact Native gate plan…"
 kanban_title: 0428-286 · Recover failed apply destroy
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1929"]
 sources: []
-blocker: ""
+blocker: "PR #1929 cannot be qualified because run 46697287939 failed the shared Native gate plan and selected-check summary; 0428-422 owns the integration-SHA binding and executable lifecycle-route correction."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46697287939"]
 active_pr: 1929
 head_sha: f748037466ea0f98b0c60cafe085aacfc67f32f3
+blocked_by: [t-20261202-r28-ci-pr-integration-binding]
 ---
 
-- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/review #view/review #area/deployment #kind/bug
+- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/blocked #view/blocked #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (CI disposition) · **Priority:** critical  
+    **Owner:** Quality (independent review after 0428-422) · **Priority:** critical  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
+    **Blocker:** PR \#1929 cannot be qualified because run 46697287939 failed the shared Native gate plan and selected-check summary; 0428-422 owns the integration-SHA binding and executable lifecycle-route correction.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (CI disposition)  
+**Blocker follow-ups:** [t-20261202-r28-ci-pr-integration-binding](t-20261202-r28-ci-pr-integration-binding.md)  
+**Owner:** Quality (independent review after 0428-422)  
 **Priority:** critical  
 **PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 
 <!-- /generated:links -->
 
 ## Goal
+
+Recover failed `baha app destroy` without creating new runtime state. Existing PR #1929 is blocked by its exact Native gate plan and Selected Checks failures at head `f748037466ea0f98b0c60cafe085aacfc67f32f3`; wait for shared Owner correction 0428-422, then sync and qualify the exact new head before independent review.
 
 A failed `baha app apply` may register a DEGRADED deployment without a materialized application runtime; `baha app destroy --yes` then fails `retained provider ownership could not be verified through its canonical deployment and native renderer`. `baha app list` reports DEGRADED while `baha app status` reports NOT APPLIED.
 

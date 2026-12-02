@@ -7,11 +7,11 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: luna-quality
-kanban_status: review
+owner: ""
+kanban_status: planned
 blocker: ""
-kanban_lane: review
-kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption…"
+kanban_lane: ready
+kanban_summary: "PR #1868 remains open at 4ea555ea092674002308257813a7e995212a364d on old base df7b974c; run 46944994966 failed because the…"
 kanban_title: 0428-326 · consume never-delivered proof
 priority: normal
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
@@ -20,25 +20,26 @@ prs: ["mcpdev80/baseharbor#1868"]
 sources: []
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45884782982", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46271217587", "https://github.com/mcpdev80/baseharbor/actions/runs/46286862417", "https://github.com/mcpdev80/baseharbor/actions/runs/46286910972", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45884782982", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46271217587", "https://github.com/mcpdev80/baseharbor/actions/runs/46286862417", "https://github.com/mcpdev80/baseharbor/actions/runs/46286910972", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46944994966"]
 active_pr: 1868
 head_sha: 4ea555ea092674002308257813a7e995212a364d
 kanban_scope: [cmd/baha/app_runtime_retirement.go, cmd/baha/w341_never_delivered_retire_proof_test.go, scripts/pr-gate-coverage.json]
 kanban_acceptance: ["Continue only existing PR #1868 and its published remote branch. Fetch fresh origin/develop and recheck PR head and dependency. Integrate with a normal merge; stop on semantic conflict.", "Preserve the proof consumption behavior, focused regression coverage and exact previously authorized coverage rows. Run focused applicable checks only.", "Push normally to w341-0428-326-proofleak if the candidate is clean. No acceptance, merge into develop, new PR, workflow-wide dispatch or other write scope. Record the exact handoff."]
 ---
 
-- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Owner:** luna-quality · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45884782982), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46271217587), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46286862417), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46286910972), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45884782982), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46271217587), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46286862417), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46286910972), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46944994966)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
-**Owner:** luna-quality  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
 **Source:** 
@@ -46,10 +47,13 @@ kanban_acceptance: ["Continue only existing PR #1868 and its published remote br
 
 ## Goal
 
+PR #1868 remains open at `4ea555ea092674002308257813a7e995212a364d` on old base `df7b974c`; run 46944994966 failed because the selected Docker/Podman data-capabilities gates lacked executable declarations. Merge current develop normally, requalify the new exact head, then obtain independent review.
+
 The never-delivered proof at `never-delivered/<applicationID>/<environment>.json` is created by guided adoption (`CreateNeverDeliveredProof`, O_EXCL) and consumed by the first successful deployment (`ConsumeNeverDeliveredProof`, `deployment_store.go:562`). On the never-delivered destroy/retire path (`app_runtime_retirement.go:57-86`, `verifyOwnershipWhenNoDeploymentRecord`) the proof is verified but never consumed. An app initialized but destroyed/downed before ever being delivered leaves a stale one-shot witness. This card makes that path consume the proof (and remove a now-empty `never-delivered/<applicationID>` dir) so the O_EXCL collision between the guided adoption flow and the lifecycle destroy flow cannot occur.
 
 ## Scope
 
+- Current exact candidate: PR #1868 is open at `4ea555ea092674002308257813a7e995212a364d`, based on `df7b974c` while current develop is `567b0726`. Run 46944994966 failed Candidate-added checks because `atomic/docker/data-capabilities` and `atomic/podman/data-capabilities` lacked executable declarations. Resume with a normal merge of current develop, then requalify the new exact head and obtain independent review; no active writer is recorded.
 - In scope:
   - `cmd/baha/app_runtime_retirement.go`: on the never-delivered retire branch, call `deployment.ConsumeNeverDeliveredProof(e.resolved.DeploymentIdentity)` after successful retirement (parallel to the existing `ReleaseApplicationProviderRegistryAt` + `recordApplicationAudit`), and remove a now-empty `never-delivered/<applicationID>` directory.
   - Regression test via the existing `runWithIO` deployment test harness (positive: proof file gone after never-delivered retire; negative: a pre-existing foreign proof keeps the path fail-closed on the verify gate, unchanged).

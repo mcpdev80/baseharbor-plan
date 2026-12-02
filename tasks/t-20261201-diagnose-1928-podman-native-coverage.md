@@ -10,7 +10,7 @@ parent: ""
 owner: Luna (diagnosis verified; Owner action pending)
 kanban_status: review
 kanban_lane: review
-kanban_summary: "Explain whether and where existing qualification evidence can prove the required rootless-Podman behavior for PR #1928 at…"
+kanban_summary: "Refresh the Podman evidence for current PR #1928 head ec6d6c1e: prior successful run 46695403323 is only on older head 7bb10d04;…"
 kanban_title: 0428-384 · diagnose PR 1928 Podman native
 priority: "normal"
 depends_on: []
@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46862885889"]
 ---
 
 - [ ] t-20261201-diagnose-1928-podman-native-coverage · CI: diagnose PR 1928 Podman native coverage gap #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** Luna (diagnosis verified; Owner action pending) · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46862885889)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -42,7 +42,11 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.c
 
 ## Goal
 
-Explain whether and where existing qualification evidence can prove the required rootless-Podman behavior for PR #1928 at `7bb10d043ff562e2f745d982f013f953241ac975`; identify the smallest safe next step without triggering CI.
+Refresh the Podman evidence for current PR #1928 head `ec6d6c1e`: prior successful run 46695403323 is only on older head `7bb10d04`; current run 46862885889 failed Candidate workflow results and PR Selected Checks, with job-level cause still unknown. Recheck exact job evidence before the Owner selects the trusted route.
+
+## Outcome and acceptance
+
+The earlier successful run 46695403323 is only for head `7bb10d04`; it has no same-SHA Podman execution. Current PR #1928 is at `ec6d6c1e`; run 46862885889 failed Candidate workflow results and PR Selected Checks. The job-level cause remains unknown, so refresh that evidence before the Owner selects the trusted Podman route.
 
 ## Scope
 

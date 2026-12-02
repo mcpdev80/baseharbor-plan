@@ -7,10 +7,10 @@ areas: [cli, documentation]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: 0847d100 (finalhop 7880a8f6 laeuft) / Coordinator
+owner: Quality (independent merged-diff review)
 kanban_status: review
 kanban_lane: review
-kanban_summary: ""
+kanban_summary: "PR #1773 merged the presenter-only change at head e5a82c2e43b0b611059becd43db9d597d5fb2ecd as merge…"
 kanban_title: 0428-246 · footprint human doc gaps
 priority: normal
 depends_on: []
@@ -20,20 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1773", "https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5", "https://github.com/mcpdev80/baseharbor/pull/1783"]
 ---
 
 - [ ] t-20261122-footprint-human-surface-doc-gaps · Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract #task #release/v0-4-28 #status/review #view/review #area/cli #area/documentation #kind/maintenance
     <!-- generated:card -->
-    **Owner:** 0847d100 (finalhop 7880a8f6 laeuft) / Coordinator · **Priority:** normal  
+    **Owner:** Quality (independent merged-diff review) · **Priority:** normal  
     **PR:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1773), [proof 2](https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1783)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0847d100 (finalhop 7880a8f6 laeuft) / Coordinator  
+**Owner:** Quality (independent merged-diff review)  
 **Priority:** normal  
 **PRs:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
 **Source:** 
@@ -46,6 +47,10 @@ design a curated subset, but two divergences are undocumented and read like defe
 
 - B3: a status value is rendered with a switched/reworded human label vs the machine status token, without noting the mapping.
 - B4: scope/ownership fields that the JSON contract carries are absent from the human view with no explanatory line.
+
+## Outcome and acceptance
+
+PR #1773 merged the presenter-only change at head `e5a82c2e43b0b611059becd43db9d597d5fb2ecd` as merge `b3df96348a9c56de00d67a060c9a5f0ddf6593d5`; #1783 also merged. GitHub exposes no final-head review record. Quality should verify the merged presenter against B3/B4 before this card closes.
 
 ## Acceptance
 
