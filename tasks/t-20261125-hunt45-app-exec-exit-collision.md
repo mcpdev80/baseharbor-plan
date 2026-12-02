@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w570-0428-322-1930corr2
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: "high"
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46751579236", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Owner:** w570-0428-322-1930corr2 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w570-0428-322-1930corr2  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1900](https://github.com/mcpdev80/baseharbor/pull/1900), [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906), [baseharbor#1930](https://github.com/mcpdev80/baseharbor/pull/1930)  
 **Source:** 
@@ -79,7 +80,7 @@ The child process exit code is passed through unchanged. Exit values 1 and 2 may
 
 ## Dependencies and file ownership
 
-- Owned files or areas for this correction: `cmd/baha/app_exec.go`, `docs/reference/cli.md`. Do not modify the existing bilingual application pages, regression tests, scripts or workflow files in this round.
+- Owned files or areas for this correction: `cmd/baha/app_exec.go`, `cmd/baha/app_interact_test.go` (existing required regression only), `docs/reference/cli.md` (canonical app-exec section only), and `docs/de/reference/cli.md` (strictly mirrored app-exec section only; PO-authorized 2026-12-02 to preserve the required EN/DE technical-integrity gate). Do not modify bilingual application pages, scripts or workflow files in this round.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
@@ -179,3 +180,12 @@ Authorized correction write-set explicitly lists the four out-of-scope PR paths 
 ## Luna-Disposition — Codex review r1 of #1930 — 2026-12-02
 
 Independent Codex review returned REQUEST-CHANGES for exact head `50bd504849fa29214238113947156182839fe4c0`. The four formerly out-of-scope app-init/evidence paths are gone, and the exact-head Run `46766890831` passes selected checks, CLI shards, affected packages, docs/source checks and Docker/Podman data-capabilities. Remaining blocker: `docs/de/reference/cli.md:20-38` is outside the explicit correction authorization, which permits only the canonical app-exec section in `docs/reference/cli.md`; remove the German reference path from the PR. Keep the candidate unaccepted and unmerged. Rework the same PR, normal develop merge/push as needed, new exact-head Hosted CI and a fresh independent review are required. Reviewer session `181a0fb5-3934-446f-a975-7b4fc25d51ea` (Codeman; identity unavailable; model reported GPT-6); complete evidence: `evidence/2026-12-02/0428-322-review-1930-r1.md`.
+
+
+## Luna-Disposition — #1930 review r1 / translation-integrity scope — 2026-12-02
+
+PR #1930 is OPEN at `50bd504849fa29214238113947156182839fe4c0`; exact-head Run `46766890831` succeeded, while independent Codex review r1 returned REQUEST-CHANGES because `docs/de/reference/cli.md` was outside the previously published correction write-set. That finding was correct against the old scope.
+
+PO authorizes a narrow same-PR extension to `docs/de/reference/cli.md`, limited to the exact German mirror of the canonical app-exec section. Source inspection of `scripts/check_de_translation_integrity.py` confirms the required documentation audit compares paired EN/DE fenced examples and technical literals. Removing only the German section while retaining the English section would make the paired code-fence lists differ and fail the required gate. The mirror is therefore necessary to fulfill this card and its required checks; it does not change product behavior or broaden the feature contract. Keep wording semantically aligned, remove redundant/awkward German prose, and preserve all other sections.
+
+The active lane has been released and the head is unqualified after review. Return 0428-322 to Ready. Dispatch the same-PR correction when a healthy worker seat is available: only the authorized files above; normal develop merge/push if needed; no local tests; observe the required Hosted CI on the exact new head and obtain fresh independent Codex review. Do not accept or merge. Evidence: `evidence/2026-12-02/0428-322-review-1930-r1.md` and source `scripts/check_de_translation_integrity.py`.
