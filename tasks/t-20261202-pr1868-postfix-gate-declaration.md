@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: w632-0428-421-421diag
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine why PR #1868 still fails PR · Candidate-added checks after the trusted-base candidate dispatcher correction in PR…"
 kanban_title: 0428-421 · 1868 gate fix diagnosis
 priority: high
@@ -19,23 +19,24 @@ prs: [mcpdev80/baseharbor#1868]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/pull/1868
   - https://github.com/mcpdev80/baseharbor/actions/runs/46832014022
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md
   - https://github.com/mcpdev80/baseharbor/pull/1924
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md
 ---
 
-- [ ] t-20261202-pr1868-postfix-gate-declaration · Diagnose PR #1868's post-fix candidate-gate declaration failure #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261202-pr1868-postfix-gate-declaration · Diagnose PR #1868's post-fix candidate-gate declaration failure #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** w632-0428-421-421diag · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1868), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46832014022), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1924)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1868), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46832014022), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1924), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Owner:** w632-0428-421-421diag  
@@ -78,3 +79,8 @@ None. This is read-only diagnosis; no tests, builds, Hosted CI runs, runtime wor
 ## Handoff
 
 This diagnosis is disjoint from implementation/requalification card 0428-326 and the Owner-only workflow blocker 0428-351. Current witness: PR #1868 head `17f75e697bfbde56b91563b222eecb3f2e2b84cb`; run 46832014022 failed at candidate declaration validation on post-merge base `df7b974c0a3c4dc67d7595465f27bc710509acb8`. Refresh all refs and claims before starting.
+
+
+## Luna-Abnahme nach Flash 3334 — 2026-12-02
+
+Die read-only Diagnose ist angenommen und geschlossen. Sie belegt, dass Run 46832014022 durch den Rebase-Integrationshead die trusted-native Witness-Referenzen verlor; aktuelles `develop` ist weiterhin `df7b974c0a3c4dc67d7595465f27bc710509acb8`, PR #1868 steht OPEN/BEHIND auf `17f75e697bfbde56b91563b222eecb3f2e2b84cb`. Siehe [Diagnosebericht](../evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md). PO-Disposition: 0428-326 reaktiviert für den normalen Develop-Merge und exakte Hosted-Requalifikation gemäß bestehendem Task-Vertrag.
