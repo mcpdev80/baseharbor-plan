@@ -90,3 +90,8 @@ Independent Codex re-review of PR #1936 at exact head `d1060938e65625ab64b25c746
 PO decision: use the scope-preserving correction on the same PR. Keep `scripts/pr-gate-coverage.json` out of this card because it is a shared write-set with other open catalog work. Make the final planner result retain both required lifecycle gates after catalog overlay, and replace the negative fixture with a catalog-resolved unrelated source path that asserts the authority lifecycle gates are absent. This correction stays in `scripts/pr-gate-plan.py` and `scripts/test_pr_gate_plan.py`.
 
 The card is planned and unassigned for correction. After correction, run required Hosted checks at the exact new head to terminal and obtain a fresh independent review. No approval or merge is authorized by this disposition.
+
+
+## Process contamination record — V2 3262 (2026-12-02)
+
+Flash reported w624 working in the shared product checkout `/home/marcel/dev/baseharbor-ecosystem/baseharbor` on branch `_w624-catalogfix`, HEAD `d1060938e`, with uncommitted changes to the task-owned `scripts/pr-gate-plan.py` and `scripts/test_pr_gate_plan.py`. The complete observed delta was preserved at `coordinator/evidence/handoff-2026-12-02/w624-shared-checkpoint-delta/w624-diff.patch` before relocation. This violates the isolated-worktree requirement. Keep the published w624 claim and task scope; no reset, restore, stash, or overwrite of the shared checkout until Flash verifies the preserved patch against the exact two-file diff and confirms the fresh isolated worktree. No push or CI from the relocation. Untracked `workers/` and `worktrees/` remain untouched.

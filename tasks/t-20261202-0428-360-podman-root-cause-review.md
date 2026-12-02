@@ -7,9 +7,9 @@ areas: [cli, runtime, testing]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w629-0428-419-419readonly
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine why the rootless Podman TestRemoteApplyCandidateConsentConnectorRuntime run on PR #1918 creates Quadlet unit…"
 kanban_title: 0428-419 · Podman readiness RCA
 priority: high
@@ -19,26 +19,26 @@ prs: [mcpdev80/baseharbor#1918]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/pull/1918
   - https://github.com/mcpdev80/baseharbor/actions/runs/46492820308
-  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-360-podman-root-cause.md
+  - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-419-podman-root-cause.md
+  - https://github.com/mcpdev80/baseharbor/actions/runs/46492820308
 ---
 
-- [ ] t-20261202-0428-360-podman-root-cause-review · Podman remote consent readiness root-cause review #task #release/v0-4-28 #status/active #view/active #area/cli #area/runtime #area/testing #kind/review
+- [x] t-20261202-0428-360-podman-root-cause-review · Podman remote consent readiness root-cause review #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/runtime #area/testing #kind/review
     <!-- generated:card -->
-    **Owner:** w629-0428-419-419readonly · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-360-podman-root-cause.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-419-podman-root-cause.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261130-0428-292-podman-consent-readiness](t-20261130-0428-292-podman-consent-readiness.md)  
-**Owner:** w629-0428-419-419readonly  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -76,3 +76,8 @@ Determine why the rootless Podman `TestRemoteApplyCandidateConsentConnectorRunti
 ## Handoff
 
 Return the exact hypothesis-by-hypothesis evidence matrix, terminal run IDs, source line references, unresolved evidence gaps, and one narrowly scoped recommendation.
+
+
+## Luna disposition — V2 3262 (2026-12-02)
+
+Accepted the read-only review. It excludes H1 (the invoke chain returned success), finds H2 (Quadlet `enable=true` with a silent restart failure) plausible, and correctly leaves H2 versus H3 unresolved without unit journal/process history. No speculative product fix is authorized by this report. Durable worker evidence: `evidence/2026-12-02/0428-419-podman-root-cause.md`.

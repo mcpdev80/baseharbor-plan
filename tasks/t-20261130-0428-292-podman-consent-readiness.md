@@ -8,35 +8,34 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: wait
-kanban_lane: wait
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
-depends_on: [t-20261202-0428-360-podman-root-cause-review]
+depends_on: []
 parallel_with_cards: [0428-292]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1918]
 sources: []
 blocker: ""
-wait_reason: "The latest hosted evidence does not distinguish request loss, Quadlet/systemd activation failure, or immediate removal. Resume implementation after read-only diagnosis 0428-419 is accepted and Luna confirms the minimal supported fix scope."
+wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/wait #view/wait #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Waiting:** The latest hosted evidence does not distinguish request loss, Quadlet/systemd activation failure, or immediate removal. Resume implementation after read-only diagnosis 0428-419 is accepted and Luna confirms the minimal supported fix scope.  
-    **Needs:** [t-20261202-0428-360-podman-root-cause-review](t-20261202-0428-360-podman-root-cause-review.md)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** wait  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261202-0428-360-podman-root-cause-review](t-20261202-0428-360-podman-root-cause-review.md)  
+**Depends on:** none  
 **Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
@@ -51,12 +50,15 @@ The focused rootless Podman remote-consent test reaches application readiness an
 
 - In scope: `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go`; diagnose and correct only the evidenced remote Apply/Readiness cause and its focused Podman regression on existing PR #1918.
 - The PO expands this same-PR slice from test-only to the implicated production lifecycle path plus its test. Preserve exact candidate consent, digest binding, refusal/no-mutation, and bounded test-owned cleanup. `services=[]` is a symptom; do not treat it as the root cause without evidence.
+- Current Phase 3 (authorized): change only `cmd/baha/app_remote_candidate_consent_linux_test.go` to capture bounded, nonce-scoped Podman evidence for the exact generated unit(s) at readiness timeout, before cleanup: unit state/journal history plus `podman ps -a` history for the test project. Derive exact unit identifiers from the test-owned nonce/project; diagnostic commands are read-only, bounded, and must not mask the original failure or emit secrets.
+- Do not change `cmd/baha/app_remote_lifecycle.go`, connector/runtime/targetsession code, `scripts/**`, `.github/**`, runner/global state, or consent semantics in this phase. If the evidence identifies a production defect, return the exact logs and proposed minimal file scope to Luna before touching another path.
 - The Owner transferred this disjoint Podman test work from the Codex Desktop session to Codeman (Flash Handoff 996). PR #1884 is open, but its current remote file list does not include this test file. While this card is claimed, this file is an exclusive write-set; coordinate any later ownership transfer through Luna.
 - Out of scope: other production files, all files shared with PR #1884, `scripts/**`, `.github/**`, runner/global runtime state, other tests, consent/auth behavior changes, and new runtime gates.
 
 ## Acceptance
 
-- Identify from the hosted diagnostics why `TestRemoteApplyCandidateConsentConnectorRuntime` times out at `app_remote_candidate_consent_linux_test.go:342` with `services=[]`, and why cleanup reports remaining test-created Quadlet entries.
+- Phase 3 Hosted evidence distinguishes Quadlet activation failure from a started-then-removed container, or precisely identifies the remaining missing signal without presenting H2 as proven. Record exact head, run/job IDs, unit/process state, and cleanup findings.
+- Keep the original acceptance: identify why `TestRemoteApplyCandidateConsentConnectorRuntime` times out and why cleanup reports remaining test-created Quadlet entries; if a product fix is supported, get a separate Luna scope decision before editing outside the test file.
 - Correct the fixture/readiness/cleanup cause in the single owned test file. Cleanup remains bounded to resources created by the test; no broad reset or removal of unrelated runner resources.
 - Preserve positive consent and actual remote apply, exact displayed/accepted candidate digest, refusal/no-mutation assertions, and successful Docker behavior.
 - On the final exact PR #1918 head, the existing focused `candidate_remote_consent_podman` gate must execute and pass the exact test. Record run ID, head, test name, result and URL. The existing Docker candidate gate must remain passing on that head.
@@ -80,6 +82,7 @@ The focused rootless Podman remote-consent test reaches application readiness an
 ## Dependencies and file ownership
 
 - Owned files or areas: `cmd/baha/app_remote_lifecycle.go`, `cmd/baha/app_remote_candidate_consent_linux_test.go` exclusively for this slice.
+- Current Phase 3 write-set: `cmd/baha/app_remote_candidate_consent_linux_test.go` only; the lifecycle file is reserved for a later Luna decision after the new evidence.
 - Shared files: PR #1918 is the shared integration candidate; the parent 0428-292 assignment must exclude these two paths. Serialize pushes, reconcile the latest remote head and current `origin/develop` with normal merges, and never force-push or cherry-pick.
 
 ## Handoff
@@ -126,3 +129,8 @@ Die production Apply/Readiness-Pfad-Erweiterung ist innerhalb des gemeinsamen Co
 The STOP evidence proves the container is absent at the readiness timeout and that the Podman reset removes one test-owned network. It does not distinguish a failed/dropped request or Quadlet activation from a container that started and was immediately removed. The worker correctly made no speculative fix.
 
 I created read-only review 0428-419 to trace the existing Podman setup, hosted artifacts and activation call path, with no tests, CI, branch writes or runtime mutation. 0428-360 is unassigned and in `wait` on this review. After 0428-419 is accepted, Luna will set the smallest evidence-backed implementation scope; the current two-file 0428-360 write-set remains exclusive and unchanged until then. PR #1918 and the preserved worktree remain untouched.
+
+
+## Luna-Disposition after accepted 0428-419 — V2 3262 (2026-12-02)
+
+0428-419 is accepted and closed; its evidence excludes H1 but cannot separate H2 from H3. The wait condition is resolved. Return this card to planned and authorize a single-file diagnostic update in the existing remote-consent Linux test: capture bounded, nonce-filtered unit journal/state and Podman container history before cleanup. Preserve the current two-file overall implementation scope, but only the test file is writable in this phase. Keep pushes serialized on #1918. After exact-head Hosted Podman/Docker checks, inspect the evidence and return any production-path expansion to Luna; no speculative implementation or `.github/**`/`scripts/**` changes.
