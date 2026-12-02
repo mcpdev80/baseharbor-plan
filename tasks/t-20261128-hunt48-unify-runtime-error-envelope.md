@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w435-0428-343-envelope
+owner: ""
 kanban_status: wait
 kanban_lane: wait
 kanban_summary: "Replace the runtime-resource API's private RFC-7807-style error object with BaseHarbor's canonical apierror.Error JSON envelope…"
@@ -25,7 +25,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46386762945]
 
 - [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** w435-0428-343-envelope  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
     **Waiting:** PR \#1914 needs two coverage rows, a reviewed focused selection and exact-head checks. \#1901 now carries proposed rows but they are not merged; coordinate without unnecessary serialization.  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
@@ -37,7 +37,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/46386762945]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
-**Owner:** w435-0428-343-envelope  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
 **Source:** 

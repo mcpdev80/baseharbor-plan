@@ -8,7 +8,7 @@ release: v0.4.27
 version: v0.4.27
 release_stage: verify
 parent: v0.4.27
-owner: mission-closeout27
+owner: ""
 kanban_lane: wait
 kanban_summary: Prove the published release is usable and close the release cycle.
 kanban_status: wait
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 
 - [ ] t-20261017-release-0-4-27-verify · v0.4.27 · Release: verify publication, artifacts, Pages and closeout #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** mission-closeout27 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Waiting:** The previously suspected source-binding gap is resolved by round-2 evidence: GitHub-signed SLSA attestation binds the published OCI index digest to the runtime-image workflow, and both embedded BuildKit platform provenance statements bind…  
     **Needs:** [t-20261017-release-0-4-27-publish](t-20261017-release-0-4-27-publish.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/43991839986), [proof 2](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/43991826173), [proof 4](https://github.com/mcpdev80/baseharbor/tree/v0.4.27), [proof 5](https://github.com/mcpdev80/baseharbor/actions/workflows/runtime-image.yml), [proof 6](https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime)  
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 **Release:** [v0.4.27](../releases/v0.4.27.md) (v0.4.27)  
 **Depends on:** [t-20261017-release-0-4-27-publish](t-20261017-release-0-4-27-publish.md)  
 **Required by:** [t-20261017-release-0-4-28-cleanup](t-20261017-release-0-4-28-cleanup.md)  
-**Owner:** mission-closeout27  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

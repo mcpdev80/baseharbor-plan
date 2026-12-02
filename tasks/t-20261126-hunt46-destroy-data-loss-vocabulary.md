@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (dependency wait; no active lane)
+owner: ""
 kanban_status: wait
 kanban_lane: wait
 kanban_summary: "Two differently-named destructive scopes both delete owned volumes, but the data-loss severity wording is split across…"
@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/wait #view/wait #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (dependency wait; no active lane)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
     **Waiting:** Abhaengigkeit t-20261129-trusted-plan-additive-coverage (0428-355) ist unaccepted. Live-Pool enthaelt w515 nicht; PR \#1888 steht auf 91b56c86b22016f84f3f0f4db1dd79ea0a4a8e2a, base develop 64a16557d2a1493a15acbb8dffb464866c2471ee, mergeStat…  
     **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
@@ -35,7 +35,7 @@ evidence: []
 **State:** wait  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
-**Owner:** Luna (dependency wait; no active lane)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
 **Source:** 

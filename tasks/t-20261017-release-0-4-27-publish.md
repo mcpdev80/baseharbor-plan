@@ -8,7 +8,7 @@ release: v0.4.27
 version: v0.4.27
 release_stage: publish
 parent: v0.4.27
-owner: mission-closeout27
+owner: ""
 kanban_lane: wait
 kanban_summary: Promote only approved content and provide the complete exact tagging command to the Maintainer.
 kanban_status: wait
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 
 - [ ] t-20261017-release-0-4-27-publish · v0.4.27 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** mission-closeout27 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Waiting:** The release was actually published at tag v0.4.27 on 6c40fab4 (run 43991839986 succeeded); this historical event is not a license to bypass qualification. 0427-191 is accepted, but prerequisite 0427-008 remains unaccepted while 0427-006 an…  
     **Needs:** [t-20261017-release-0-4-27-qualify](t-20261017-release-0-4-27-qualify.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/43991839986), [proof 2](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/tree/v0.4.27)  
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "h
 **Release:** [v0.4.27](../releases/v0.4.27.md) (v0.4.27)  
 **Depends on:** [t-20261017-release-0-4-27-qualify](t-20261017-release-0-4-27-qualify.md)  
 **Required by:** [t-20261017-release-0-4-27-verify](t-20261017-release-0-4-27-verify.md)  
-**Owner:** mission-closeout27  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
