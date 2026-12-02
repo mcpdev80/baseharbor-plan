@@ -7,9 +7,9 @@ areas: [cli, ci]
 release: "v0.4.28"
 version: ""
 parent: ""
-owner: w618-0428-221-221guardfix
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Close the specific accepted-without-merge and stale-base guard gap demonstrated by PR #1726. Planning must require a verifiable…"
 kanban_title: 0428-221 · Require PR merge evidence
 priority: high
@@ -19,24 +19,25 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299", "https://github.com/mcpdev80/baseharbor/actions/runs/46907463711"]
 created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T07:40:16Z"
 resolution: ""
 
 ---
 
-- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
+- [ ] t-20261121-base-branch-provenance-loss · Require PR merge evidence #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w618-0428-221-221guardfix · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299)  
+    **Owner:** unassigned · **Priority:** high  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/299), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46907463711)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w618-0428-221-221guardfix  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -59,9 +60,15 @@ GitHub PR #1726 is closed, not merged, and based on `develop`; its head is `e454
 
 ## Scope
 
-- Owned files or areas: `scripts/plan.py`, `scripts/tests/test_plan.py`.
+- Owned files or areas: `scripts/plan.py`, `scripts/tests/test_plan.py`, `scripts/witness.py`, `migration/witness/records.json`, `evidence/handoff-2026-12-02/w618/guard-scope-decision-3076.md`.
 - In scope: implement and test the planning validation/reporting behavior in the `baseharbor-plan` repository; use the live PR/card records above as the reproduction fixture and provide the record disposition to Luna.
 - Out of scope: edits to other task notes, product code or PR branches, `.github/**`, product-repository `scripts/**`, merge/close actions, and broad historical audits. If hosted workflow changes are necessary, report the exact owner-scope delta.
+
+## PO disposition — latest base reconciliation — 2026-12-02
+
+PR #299 is open at exact head `66f3f3161ac4cba8fe62e36165e9aabf28c15c0d`; Hosted `Plan · validate` run 46907463711 succeeded on that head. Its current base is older than published `baseharbor-plan/main` at `642c67253ce2120f0318b85e615960763378b8bc` (compare: diverged, 5 commits ahead and 76 behind). Do not accept this stale-base candidate. Reopen the same task and PR for a normal `git merge origin/main` in the preserved isolated worktree, then rerun the required Hosted validation on the resulting exact head. No force-push, cherry-pick, witness backfill, or additional historical audit.
+
+The PO expands the task's machine-readable witness deliverable to its purpose-bound support files `scripts/witness.py` and `migration/witness/records.json`; the redacted scope rationale remains in the listed handoff evidence file. These support the existing acceptance criteria and do not authorize unrelated CI or repository changes.
 
 ## Verification
 
