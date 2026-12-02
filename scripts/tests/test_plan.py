@@ -9,12 +9,15 @@ import io
 import json
 import pathlib
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 import plan  # noqa: E402
+import witness  # noqa: E402
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 
@@ -121,6 +124,216 @@ class PlanTests(unittest.TestCase):
         _, listing = f.run("list", "--ready")
         self.assertIn("core-1", listing)
         self.assertNotIn("core-2", listing)
+
+    # ---- 0428-221: fail-closed merge-evidence guard (acceptance/closure) ----
+
+    def _witness_fixture(self):
+        f = self.fixture()
+        (f.dir / "releases" / "v0.4.28.md").write_text(
+            "---\nid: v0.4.28\nkind: release\ntitle: v0.4.28\nstatus: active\norder: 3\nsources: []\nevidence: []\n---\n\n# v0.4.28\n")
+        return f
+
+    def _witness_dir_and_store(self, f):
+        wdir = f.dir / "migration" / "witness"
+        wdir.mkdir(parents=True, exist_ok=True)
+        return wdir
+
+    def _write_witness_store(self, f, records):
+        # Write the witness store before finish() so it is part of the source
+        # snapshot and survives the check run.
+        wdir = self._witness_dir_and_store(f)
+        store = wdir / "records.json"
+        store.write_text(json.dumps({"captured_at": "2026-01-01T00:00:00Z", "count": len(records), "records": records}))
+        return store
+
+    def _accepted_note(self, number=930):
+        # A PR-linked task in the FRESH acceptance/closure transition: checked
+        # (accepted now, resolution=accepted) yet still shown in `#status/review`.
+        # This in-flight state is exactly what the fail-closed witness guard
+        # gates (0428-221 / Luna-3076). It is NOT yet #status/closed, so the
+        # check must still require the remote merge witness here.
+        note = task_note("core-1", "A: a", status="review", done=True, tags=" #status/review", extra="tester", release="v0.4.28")
+        note = note.replace('resolution: ""', 'resolution: accepted')
+        note = note.replace("evidence: []", 'evidence: ["https://example.org/proof/930"]')
+        return note.replace("prs: []", f'prs: ["mcpdev80/baseharbor#{number}"]\nmerge_heads: ["mcpdev80/baseharbor#{number}@{"a" * 40}"]')
+
+    def _historical_accepted_note(self, number=930):
+        # An ALREADY-closed accepted card (resolution=accepted, #status/closed).
+        # It was gated at its own transition; the ongoing check never re-opens
+        # it (historical, no backfill). It must stay valid even without a
+        # witness in the current store.
+        note = task_note("core-1", "A: a", status="review", done=True, tags=" #status/closed", extra="tester", release="v0.4.28")
+        note = note.replace('resolution: ""', 'resolution: accepted')
+        note = note.replace("evidence: []", 'evidence: ["https://example.org/proof/930"]')
+        return note.replace("prs: []", f'prs: ["mcpdev80/baseharbor#{number}"]\nmerge_heads: ["mcpdev80/baseharbor#{number}@{"a" * 40}"]')
+
+    def _pending_review_note(self, number=930):
+        return task_note("core-1", "A: a", status="review", extra="tester", release="v0.4.28").replace(
+            "prs: []", 'prs: ["mcpdev80/baseharbor#930"]')
+
+    def _witness_records(self, verdict, number=930):
+        return {"mcpdev80/baseharbor#%d" % number: {
+            "repo": "mcpdev80/baseharbor", "number": number, "state": "closed",
+            "verdict": verdict, "base_ref": "develop", "head_sha": "a" * 40,
+            "merge_commit": "b" * 40, "merged_at": "2026-12-02T10:00:00Z"}}
+
+    def test_accepted_pr_without_witness_fails_closed(self):
+        # Acceptance criterion 1: an accepted PR-linked task with no remote
+        # merge witness must reject the acceptance/closure transition.
+        f = self._witness_fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, {})  # empty store -> no witness
+        f.finish()
+        self.assertCheckFails(f, "PR mcpdev80/baseharbor#930 has no merge witness")
+
+    def test_accepted_pr_with_unmerged_witness_fails_closed(self):
+        # An accepted task whose PR witness is unmerged-closed must reject.
+        f = self._witness_fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, self._witness_records("unmerged-closed"))
+        f.finish()
+        self.assertCheckFails(f, "witness does not prove a merge")
+
+    def test_accepted_pr_with_valid_witness_passes(self):
+        # An accepted task with a valid merged witness passes.
+        f = self._witness_fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, self._witness_records("merged"))
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
+    def test_ancestry_is_not_evidence_of_merge(self):
+        f = self._witness_fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, self._witness_records("base-descends"))
+        f.finish()
+        self.assertCheckFails(f, "witness does not prove a merge")
+
+    def _published_review(self, *, bind_head=True):
+        f = self._witness_fixture()
+        note = self._pending_review_note()
+        if bind_head:
+            note = note.replace('prs: ["mcpdev80/baseharbor#930"]',
+                                'prs: ["mcpdev80/baseharbor#930"]\n'
+                                f'merge_heads: ["mcpdev80/baseharbor#930@{"a" * 40}"]')
+        f.add_task("core-1", note)
+        f.finish()
+        subprocess.run(["git", "init", "-q", str(f.dir)], check=True)
+        subprocess.run(["git", "-C", str(f.dir), "add", "tasks"], check=True)
+        subprocess.run(["git", "-C", str(f.dir), "-c", "user.name=Test",
+                        "-c", "user.email=test@example.invalid", "commit", "-qm", "base"], check=True)
+        return f
+
+    def test_direct_closed_transition_requires_matching_reviewed_head(self):
+        f = self._published_review()
+        (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note())
+        records = self._witness_records("merged")
+        records["mcpdev80/baseharbor#930"]["head_sha"] = "c" * 40
+        self._write_witness_store(f, records)
+        self.assertCheckFails(f, "witness does not match the reviewed head")
+        self._write_witness_store(f, self._witness_records("merged"))
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
+    def test_acceptance_cannot_remove_the_linked_pr(self):
+        f = self._published_review()
+        (f.dir / "tasks/core-1-x.md").write_text(
+            self._historical_accepted_note().replace('prs: ["mcpdev80/baseharbor#930"]', "prs: []"))
+        self.assertCheckFails(f, "cannot add or remove reviewed PRs")
+
+    def test_acceptance_cannot_bind_reviewed_head_for_the_first_time(self):
+        f = self._published_review(bind_head=False)
+        (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note())
+        self._write_witness_store(f, self._witness_records("merged"))
+        self.assertCheckFails(f, "merge_heads must match the published review")
+
+    def test_acceptance_cannot_move_a_scoped_card_out_of_the_release(self):
+        f = self._published_review()
+        old = f.dir / "tasks/core-1-x.md"
+        old.unlink()
+        new = f.dir / "tasks/core-1-renamed.md"
+        new.write_text(self._historical_accepted_note().replace("release: v0.4.28", "release: v1.0")
+                       .replace("#release/v0-4-28", "#release/v1-0"))
+        subprocess.run(["git", "-C", str(f.dir), "add", "-A", "tasks"], check=True)
+        self.assertCheckFails(f, "cannot change the release while accepting")
+
+    def test_open_pr_report_paginates_and_compares_base_sha(self):
+        repo = "mcpdev80/baseharbor"
+        default, topic, head = "a" * 40, "b" * 40, "c" * 40
+        def pull(number, ref):
+            return {"number": number, "head": {"sha": head},
+                    "base": {"sha": topic, "ref": ref, "repo": {"full_name": repo}}}
+
+        def api(endpoint, **kwargs):
+            if "branches/develop" in endpoint:
+                return {"commit": {"sha": default}}
+            if "branches/current" in endpoint:
+                return {"commit": {"sha": topic}}
+            if "branches/deleted" in endpoint:
+                return None
+            if "/pulls?" in endpoint:
+                self.assertTrue(kwargs["paginate"])
+                return [[pull(1, "current")], [pull(2, "deleted")]]
+            self.assertIn(f"/compare/{default}...{topic}", endpoint)
+            return {"status": "diverged"}
+
+        with patch.object(witness, "api", side_effect=api):
+            result = witness.report_open(repo)
+        self.assertEqual([row["verdict"] for row in result], ["stale-base", "deleted-base"])
+        self.assertEqual([row["number"] for row in result], [1, 2])
+
+    def test_witness_uses_rest_merge_fields(self):
+        repo = "mcpdev80/baseharbor"
+        data = {"state": "closed", "merged": True, "merged_at": "2026-12-02T10:00:00Z",
+                "merge_commit_sha": "a" * 40, "head": {"sha": "b" * 40}, "base": {"ref": "develop"}}
+        self.assertEqual(witness.merge_record(repo, 930, data)["verdict"], "merged")
+        self.assertEqual(witness.merge_record(repo, 930, {**data, "merged": False})["verdict"], "unmerged-closed")
+
+    def test_fresh_accepted_transition_without_witness_fails_closed(self):
+        # Luna-3076 proof (1): a checked card still in review (the fresh
+        # acceptance/closure transition THIS publication writes) with no
+        # witness must reject with a witness error and a non-zero exit.
+        f = self._witness_fixture()
+        f.add_task("core-1", self._accepted_note())
+        self._write_witness_store(f, {})
+        f.finish()
+        self.assertCheckFails(f, "PR mcpdev80/baseharbor#930 has no merge witness")
+
+    def test_historical_accepted_card_without_witness_stays_valid(self):
+        # Luna-3076 proof (2): an already-closed accepted card (historical,
+        # gated at its own transition) must remain valid without a witness in
+        # the current store — the ongoing check never re-opens it.
+        f = self._witness_fixture()
+        f.add_task("core-1", self._historical_accepted_note())
+        self._write_witness_store(f, {})
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+        # And no witness error is emitted for the historical card at all.
+        self.assertNotIn("witness", out.lower())
+
+    def test_review_pending_task_without_witness_is_not_an_acceptance_failure(self):
+        # Per the 0428-221 disposition: a pending `review` task with an open
+        # PR is pending work, not an acceptance failure, even without a witness.
+        f = self._witness_fixture()
+        f.add_task("core-1", self._pending_review_note())
+        self._write_witness_store(f, {})  # no witness at all
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
+    def test_stale_base_reported_without_rejecting_pending_review(self):
+        # Acceptance criterion 2: an open PR whose base head does not descend
+        # from the living base lane is reported by the report step (not as a
+        # rejection of a pending review task).
+        f = self._witness_fixture()
+        f.add_task("core-1", self._pending_review_note())
+        self._write_witness_store(f, self._witness_records("stale"))
+        f.finish()
+        # pending review does not fail the check despite a stale witness
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
 
     def test_task_in_unstarted_release_is_queued_unless_early(self):
         f = self.fixture()
@@ -309,6 +522,8 @@ class PlanTests(unittest.TestCase):
         text = text.replace("#status/closed\n", "#status/closed @completed(2026-10-15T10:00:00)\n")
         f.add_task("core-1", text)
         f.add_task("core-2", task_note("core-2", "B: b", deps="[core-1]"))
+        self._write_witness_store(f, {"mcpdev80/baseharbor#1": {"repo": "mcpdev80/baseharbor", "number": 1,
+                    "state": "closed", "verdict": "merged", "base_ref": "develop", "head_sha": "abc"}})
         f.finish()
         code, out = f.checked()
         self.assertEqual(code, 0, out)
@@ -465,6 +680,8 @@ class PlanTests(unittest.TestCase):
         f = self.fixture()
         note = task_note("core-1", "A: review", status="review", extra="tester").replace("prs: []", 'prs: ["mcpdev80/baseharbor#1"]')
         f.add_task("core-1", note)
+        self._write_witness_store(f, {"mcpdev80/baseharbor#1": {"repo": "mcpdev80/baseharbor", "number": 1,
+                    "state": "closed", "verdict": "merged", "base_ref": "develop", "head_sha": "abc"}})
         f.finish()
         f.run("render")
         roadmap = f.dir / "roadmap/cards.md"
@@ -537,6 +754,7 @@ class PlanTests(unittest.TestCase):
         closed = closed.replace("evidence: []", 'evidence: ["https://example.org/proof"]')
         f.add_task("core-1", closed)
         f.add_task("core-2", task_note("core-2", "B: ready"))
+        self._write_witness_store(f, {})
         f.finish()
         f.run("render")
         text = (f.dir / "tasks/core-1-x.md").read_text()
@@ -570,6 +788,8 @@ class PlanTests(unittest.TestCase):
         f = self.fixture()
         f.add_task("core-1", task_note("core-1", "A: prerequisite"))
         f.add_task("core-2", task_note("core-2", "B: consumer", deps="[core-1]"))
+        self._write_witness_store(f, {"mcpdev80/baseharbor#9": {"repo": "mcpdev80/baseharbor", "number": 9,
+                    "state": "closed", "verdict": "merged", "base_ref": "develop", "head_sha": "abc"}})
         f.finish()
         f.run("render")
         consumer = f.dir / "tasks/core-2-x.md"

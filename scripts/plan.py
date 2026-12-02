@@ -14,8 +14,10 @@ import argparse
 import datetime
 import hashlib
 import json
+import os
 import pathlib
 import re
+import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -206,8 +208,9 @@ def card_display_title(task):
 # ---------------------------------------------------------------- model
 
 class Vault:
-    def __init__(self, root):
+    def __init__(self, root, acceptance_base=None):
         self.root = root
+        self.acceptance_base = acceptance_base
         self.errors = []
         self.warnings = []
         self.tasks = {}
@@ -384,10 +387,19 @@ class Vault:
                            f" (expected #{release_tag(item['release'])})")
         if done:
             if status_tags != [CLOSED]:
-                self.err(path, "conflicting lifecycle markers: a checked card must carry exactly #status/closed;"
-                               f" found {['#status/' + s for s in status_tags]} — replace it and record resolution"
-                               " and evidence")
-            if item["resolution"] not in RESOLUTIONS:
+                # A checked card is being accepted in this publication yet is
+                # still shown in `review` (the in-flight acceptance/closure
+                # transition). This is the only checked-but-un-closed state we
+                # allow: it carries `resolution` and evidence, and the fail-
+                # closed merge-evidence gate (0428-221) owns it. Any other
+                # checked lifecycle marker is a stale/duplicated status edit.
+                if status_tags != ["review"] or not item["resolution"]:
+                    self.err(path, "conflicting lifecycle markers: a checked card must carry exactly #status/closed;"
+                                   f" found {['#status/' + s for s in status_tags]} — replace it and record resolution"
+                                   " and evidence")
+                if item["resolution"] not in RESOLUTIONS:
+                    self.err(path, f"a checked card requires resolution in {RESOLUTIONS}")
+            elif item["resolution"] not in RESOLUTIONS:
                 self.err(path, f"a checked card requires resolution in {RESOLUTIONS}")
             if not item["evidence"]:
                 self.err(path, "a checked card requires evidence links (a checkbox alone is not acceptance)")
@@ -507,7 +519,91 @@ class Vault:
         self.check_sources()
         self.check_cardboard()
         self.check_git_settings()
+        self.check_merge_witness()
         return self
+
+    def check_merge_witness(self):
+        """Check new v0.4.28 acceptances against their PR and reviewed head."""
+        changed, published = set(), {}
+        if self.acceptance_base:
+            try:
+                changed = set(self.git("diff", "--name-only", "--no-renames",
+                                       self.acceptance_base, "--", "tasks").splitlines())
+            except (OSError, subprocess.SubprocessError):
+                self.err(self.root, "cannot compare the acceptance base")
+                return
+            for path in changed:
+                try:
+                    meta, body = parse_frontmatter(self.git("show", f"{self.acceptance_base}:{path}"))
+                except (ValueError, subprocess.CalledProcessError):
+                    continue
+                published[as_str(meta.get("id"))] = (meta, body)
+
+        needs = []
+        for task in self.tasks.values():
+            if task["resolution"] != "accepted":
+                continue
+            path = self.rel(task["path"])
+            current_heads = as_list(task["meta"].get("merge_heads"))
+            meta, body = published.get(task["id"], ({}, ""))
+            old_release = as_str(meta.get("release"))
+            if "v0.4.28" not in {task["release"], old_release}:
+                continue
+            if path not in changed:
+                if task["status"] == "review" and task["prs"]:
+                    needs.append((task, current_heads))
+                continue
+            previous_prs = as_list(meta.get("prs"))
+            previous_heads = as_list(meta.get("merge_heads"))
+            if not previous_prs and not task["prs"]:
+                continue
+            if (as_str(meta.get("resolution")) == "accepted"
+                    and re.search(r"^- \[x\].* #status/closed(?: |$)", body, flags=re.MULTILINE | re.IGNORECASE)
+                    and previous_prs == task["prs"] and previous_heads == current_heads):
+                continue
+            if old_release and old_release != task["release"]:
+                self.err(task["path"], "cannot change the release while accepting the card")
+            elif set(previous_prs) != set(task["prs"]):
+                self.err(task["path"], "cannot add or remove reviewed PRs while accepting the card")
+            elif not previous_heads or set(previous_heads) != set(current_heads):
+                self.err(task["path"], "merge_heads must match the published review before acceptance")
+            else:
+                needs.append((task, previous_heads))
+        if not needs:
+            return
+
+        witness_store = self.root / "migration" / "witness" / "records.json"
+        try:
+            records = json.loads(witness_store.read_text(encoding="utf-8"))["records"]
+            if not isinstance(records, dict):
+                raise ValueError("records must be an object")
+        except (OSError, ValueError, KeyError, TypeError):
+            records = {}
+
+        for task, heads in needs:
+            for pr in task["prs"]:
+                if not SOURCE_REF.fullmatch(pr):
+                    continue  # The task schema already reports malformed PR references.
+                repo, number = pr.rsplit("#", 1)
+                record = records.get(pr)
+                if not isinstance(record, dict):
+                    self.err(task["path"], f"PR {pr} has no merge witness")
+                    continue
+                head = record.get("head_sha")
+                commit = record.get("merge_commit")
+                if not (record.get("repo") == repo and record.get("number") == int(number)
+                        and record.get("state") == "closed" and record.get("verdict") == "merged"
+                        and record.get("merged_at") and isinstance(commit, str)
+                        and re.fullmatch(r"[a-f0-9]{40}", commit)):
+                    self.err(task["path"], f"PR {pr} witness does not prove a merge")
+                elif not (isinstance(head, str) and re.fullmatch(r"[a-f0-9]{40}", head)
+                          and f"{pr}@{head}" in heads):
+                    self.err(task["path"], f"PR {pr} witness does not match the reviewed head in merge_heads")
+
+    def git(self, *args):
+        return subprocess.check_output(
+            ["git", "-C", str(self.root), *args], text=True, stderr=subprocess.PIPE, timeout=30
+        )
 
     def accepted(self, tid):
         t = self.tasks.get(tid)
@@ -1230,8 +1326,37 @@ def render(vault):
 
 # ---------------------------------------------------------------- commands
 
-def cmd_check(root):
-    vault = Vault(root).load().validate()
+def acceptance_base(root, explicit):
+    if explicit:
+        return explicit
+    event_file = os.environ.get("GITHUB_EVENT_PATH") if os.environ.get("GITHUB_ACTIONS") == "true" else None
+    workspace = os.environ.get("GITHUB_WORKSPACE")
+    if event_file and workspace and root == pathlib.Path(workspace).resolve():
+        event = json.loads(pathlib.Path(event_file).read_text(encoding="utf-8"))
+        base = (event.get("pull_request") or {}).get("base", {}).get("sha") or event.get("before")
+        if base:
+            if not re.fullmatch(r"[a-f0-9]{40}", base) or base == "0" * 40:
+                raise ValueError("invalid GitHub acceptance base")
+            vault = Vault(root)
+            try:
+                vault.git("cat-file", "-e", f"{base}^{{commit}}")
+            except subprocess.CalledProcessError:
+                vault.git("fetch", "--quiet", "--no-tags", "--depth=1", "origin", base)
+            return base
+    try:
+        Vault(root).git("rev-parse", "--verify", "HEAD")
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return "HEAD"
+
+
+def cmd_check(root, explicit_base=None):
+    try:
+        base = acceptance_base(root, explicit_base)
+    except (OSError, ValueError, subprocess.SubprocessError) as error:
+        print(f"error: cannot resolve the acceptance base ({type(error).__name__})")
+        return 1
+    vault = Vault(root, acceptance_base=base).load().validate()
     for w in vault.warnings:
         print("warning:", w)
     for e in vault.errors:
@@ -1348,7 +1473,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--root", default=str(ROOT), help=argparse.SUPPRESS)
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("check")
+    p = sub.add_parser("check")
+    p.add_argument("--acceptance-base", help="Compare new card closures with this Git commit")
     sub.add_parser("render")
     p = sub.add_parser("list")
     p.add_argument("--ready", action="store_true")
@@ -1374,7 +1500,7 @@ def main(argv=None):
     CARDBOARD_SETTINGS = root / ".obsidian" / "plugins" / "card-board" / "data.json"
     GIT_SETTINGS = root / ".obsidian" / "plugins" / "obsidian-git" / "data.json"
     if args.command == "check":
-        return cmd_check(root)
+        return cmd_check(root, args.acceptance_base)
     if args.command == "render":
         render(Vault(root).load())
         return 0
