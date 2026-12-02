@@ -77,7 +77,7 @@ Consistent, actionable machine error surface: every machine ErrorCode has one ca
 
 ## Dependencies and file ownership
 
-- Owned files or areas: as listed in Scope.
+- Owned files or areas: `cmd/baha/main.go`, `cmd/baha/mcp.go`, `cmd/baha/node_owner_context.go`, `cmd/baha/node_disconnect_client.go`, `cmd/baha/node.go`, `cmd/baha/control_plane_destroy.go`, `cmd/baha/control_plane_stop.go`, `cmd/baha/node_disconnect_lifecycle.go`, `cmd/baha/target_definition_change.go`, `cmd/baha/application_stop_impact.go`, `cmd/baha/target_definition_change_plan.go`, `cmd/baha/runtime_explorer_authority.go`, `cmd/baha/provider_external_removal.go`, `cmd/baha/application_provider_plan.go`, `internal/machine/contract.go`, `internal/machine/contract_test.go`, `internal/operatorauth/authorization.go`, `cmd/baha/error_surface_sentinel_test.go`, `docs/reference/errors.md`. Shared `scripts/pr-gate-coverage.json` remains reserved to 0428-351 and is not owned by this card.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff

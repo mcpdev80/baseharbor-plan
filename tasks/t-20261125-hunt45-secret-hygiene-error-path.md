@@ -79,7 +79,7 @@ Hunt note: no container or compose project runs on the coordinator host; the lea
 
 ## Dependencies and file ownership
 
-- Owned files or areas: as listed in Scope.
+- Owned files or areas: `cmd/baha/dev_access.go`, `cmd/baha/dev_access_scrub_test.go`, `internal/apierror/scrub.go`, `internal/apierror/scrub_test.go`, `internal/runtime/compose_command.go`, `internal/runtime/compose_files.go`, `internal/runtime/compose_scrub_test.go`. Shared `scripts/pr-gate-coverage.json` remains reserved to 0428-351 and is not owned by this card.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
 ## Handoff
