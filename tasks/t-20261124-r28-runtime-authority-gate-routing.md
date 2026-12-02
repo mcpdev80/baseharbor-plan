@@ -56,13 +56,13 @@ A PR that changes the local-runtime / trusted-authority seam is qualified by at 
 
 ## Acceptance
 
-1. A trusted-catalog-covered PR touching `internal/operatorauth/authorization.go` resolves to the required Docker and rootless Podman native runtime gates in the final plan artifact; verify the catalog result after all planner overrides, not only an intermediate routing branch.
-2. A catalog-resolved unrelated source path that should not select these authority runtime gates stays resolved and does not select them; an unresolved fixture is not valid negative evidence.
-3. Regression tests cover both routes in this PR and run in the existing planner validation job. Record test -> job -> trigger -> exact-head result and the run URL (AGENTS 5.3).
+1. For a trusted-catalog-covered change to `internal/operatorauth/authorization.go`, the final planner output (after catalog overlay) includes both `atomic/docker/lifecycle` and `atomic/podman/lifecycle`.
+2. A catalog-resolved unrelated path, using the existing `internal/metrics/perses_dashboards.go` mapping as the negative case, remains `resolved` and does not acquire either authority lifecycle gate; its own observability gates may remain selected. An unresolved fixture is not valid negative evidence.
+3. Regression tests in this PR assert both final routes and run in the existing planner validation job. Record test -> job -> trigger -> exact-head result and run URL (AGENTS 5.3).
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/pr-gate-coverage.json`, `scripts/test_pr_gate_plan.py` (this correction only). Update the trusted catalog only as needed to make the required source routing correct. Do not edit workflow files; report any necessary additional write-set to Luna first.
+- Owned files or areas: `scripts/pr-gate-plan.py`, `scripts/test_pr_gate_plan.py` (this correction only). Do not edit `scripts/pr-gate-coverage.json` or workflow files; enforce the required route in the final planner result after catalog overlay. Report any necessary additional write-set to Luna first.
 - Shared files: `.github/workflows/ci.yml` only if a dispatch wiring change is unavoidable — that file is Owner scope and must be reported as a finding with file:line, not edited by a lane.
 
 ## Handoff
@@ -88,4 +88,6 @@ Codex returned BLOCK on PR #1936 at `89917d15aaf881b0225739060258813a0e4fd8f3`; 
 
 Independent Codex re-review of PR #1936 at exact head `d1060938e65625ab64b25c74643608c3e2ba3a9d` returned **BLOCK**; PR remains OPEN and unmerged. Run `46874978268` is green on that SHA, including `PR Selected Checks`, `PR · Native gate plan`, `PR · Candidate-added checks`, and `PR · Focused Python`, but does not close the findings. The trusted coverage catalog overrides the intermediate planner route: the actual `authorization.go` input resolves only to Docker `data-capabilities` and omits the required Podman route. The metrics-only regression fixture is uncataloged/unresolved and returns an empty gate list even on the pre-fix planner, so it does not prove a resolved no-gate route.
 
-Reopen the same PR for correction. The owned scope now includes the trusted coverage catalog together with the planner and its tests; keep workflow and product files out of scope. The correction must validate final catalog-resolved routing and use a resolved negative fixture that fails against the old planner. After correction, run required Hosted checks on the exact new head to terminal and request a fresh independent review. No approval or merge is authorized by this disposition.
+PO decision: use the scope-preserving correction on the same PR. Keep `scripts/pr-gate-coverage.json` out of this card because it is a shared write-set with other open catalog work. Make the final planner result retain both required lifecycle gates after catalog overlay, and replace the negative fixture with a catalog-resolved unrelated source path that asserts the authority lifecycle gates are absent. This correction stays in `scripts/pr-gate-plan.py` and `scripts/test_pr_gate_plan.py`.
+
+The card is planned and unassigned for correction. After correction, run required Hosted checks at the exact new head to terminal and obtain a fresh independent review. No approval or merge is authorized by this disposition.
