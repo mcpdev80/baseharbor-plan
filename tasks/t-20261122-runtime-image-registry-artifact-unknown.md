@@ -20,20 +20,20 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor-demo/pull/175", "https://github.com/mcpdev80/baseharbor/actions/runs/45944501306"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor-demo/pull/175", "https://github.com/mcpdev80/baseharbor/actions/runs/45944501306", "https://github.com/mcpdev80/baseharbor/actions/runs/46951656715"]
 kanban_scope: [.github/workflows/pre-release-runtime-suite.yml]
 kanban_acceptance: ["Continue only PR #1812 at its freshly observed head. Refresh develop and PR head before editing; preserve the one-file workflow boundary and the two approved runtime image archive reloads.", "Integrate current develop with a normal forward-only merge and push normally. Do not force-push, modify ci.yml, edit scripts, or add an optional-binary/build-from-source fallback.", "Run all 14 authorized Docker and Podman Light gates plus PR Selected Checks on the exact final PR head. Every required check must succeed on that head; skipped, failed, stale, or missing evidence blocks handoff.", "Record the exact head, base SHA, changed-file list, required-check results, and run URLs in the handoff. Do not merge or accept the PR."]
 active_pr: 1812
-head_sha: c2dd3ff04e30c73046b4eeecb56f3cab20e56c92
+head_sha: c03885619b55d477e6408ea4b05f255cab59d595
 codeman_claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e
-kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e"
+kanban_followup_needed: "PR #1812@c03885619; exact-head run 46951656715 failed: workflow coverage/CI routing unresolved, plus candidate-consent and registry failures in selected runtime gates. No exact non-overlapping resolver: 0428-284 owns Demo #183; 0428-351/422 have separate reserved CI scopes. Keep Planning pending Owner disposition; preserve PR #1812 and do not duplicate a lane."
 ---
 
 - [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46951656715)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -226,3 +226,9 @@ Plan #122 head `c0e25e9788d6383f108066469029fc0f99cbc6df` contains the original 
 ## Owner disposition — 2026-12-02
 
 The Owner reactivated this card and authorized a continuation on the existing PR #1812. This supersedes earlier no-dispatch holds for this bounded task. The workflow-only write boundary, exact-head required CI, normal-push rule, and no-merge boundary remain binding. The live PR head at reactivation was `c2dd3ff04e30c73046b4eeecb56f3cab20e56c92`; refresh it before work.
+
+## Technical blocker handoff — 2026-12-02
+
+The prepared technical-blocker handoff for claim `dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e` records PR #1812 at `c03885619b55d477e6408ea4b05f255cab59d595`, based on current `develop` `df7b974c0a3c4dc67d7595465f27bc710509acb8`. GitHub confirms the PR remains OPEN. Exact-head pull-request run [46951656715](https://github.com/mcpdev80/baseharbor/actions/runs/46951656715) is terminal FAILURE: `PR · Native gate plan`, `PR · Candidate-added checks`, `PR Selected Checks`, and selected Docker/Podman runtime jobs did not qualify the candidate. The handoff attributes the planner failures to unresolved workflow-path classification and the runtime failures to candidate-consent and blob/manifest registry errors. This is not acceptance of the card.
+
+No existing task is an exact, currently assignable resolver for all of these failures. Card 0428-284 remains assigned to its distinct Demo #183 correction; cards 0428-351 and 0428-422 retain their separate reserved CI/catalog scopes, with 0428-351 still blocked by 0428-422; 0428-236 is a dropped historical consent investigation, not a live resolver. Do not reuse those cards as if they owned this exact scope and do not create a duplicate implementation lane. Keep 0428-249 in Planning with this specific `kanban_followup_needed` while the Owner decides the exact workflow-classification and candidate-consent route or assigns a non-overlapping resolver. Preserve PR #1812 and its existing one-file workflow boundary. Do not move the card to Blocked without a concrete linked resolver or to Ready before the required exact-head gates pass.
