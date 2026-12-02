@@ -26,6 +26,7 @@ head_sha: 2b8b0ac9850118490eb92841d8cea4dd8a8a5064
 kanban_scope: [scripts/test_pr_gate_plan.py]
 kanban_acceptance: [Correct test_same_basename_outside_operatorauth_is_not_the_seam in scripts/test_pr_gate_plan.py to assert an empty intersection with the Docker and Podman lifecycle gate IDs., "Retain the resolved metrics-only negative case, positive operatorauth lifecycle pair and ordinary Go fallback assertions.", "Continue only PR #1936 from the published exact head. Recheck the live head before editing and before updating the existing branch. If it moved, report the exact new head and stop for reassignment.", Use the existing affected planner test route and await ordinary selected PR checks after a forward-only candidate update. Manual dispatch and wide gate runs are outside this task. Independent exact-head review is required before integration.]
 codeman_claim: 61542de3-efb6-44f6-a5e8-ab7654bae22f
+merge_heads: ["mcpdev80/baseharbor#1936@2b8b0ac9850118490eb92841d8cea4dd8a8a5064"]
 ---
 
 - [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/review #view/review #area/ci #area/security #area/testing #kind/task
