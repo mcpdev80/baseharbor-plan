@@ -153,3 +153,8 @@ The Owner opened Demo PR #186 (`lane-0428-250-demo-operator-root`) at `6d0826b15
 
 
 2026-12-02 Aufbereitung: Nach Owner-Eröffnung von #186 ist die Karte inhaltlich auf das eine Demo-Testskript begrenzt; der Live-Queue-Check liefert jedoch `großer Pflicht-CI-Lauf; aktuell nicht dispatchieren`. Wegen der aktuellen Vorgabe „kein Voll-CI“ steht sie auf waiting und zählt nicht als Ready-Reserve.
+
+
+## PO disposition — V2 3225 (2026-12-02)
+
+Keep this task in `wait`. Live PR #186 is OPEN at `6d0826b15239b9c8b961e244757a6dac0018110d` and has no check runs. Flash confirms the required Config Matrix workflow has not produced a pull-request run; its trigger/path selection is unresolved in the Owner-owned `.github/workflows/pr-config-matrix.yml`, which is outside this card's allowed scope. Do not dispatch a worker without a qualifying Hosted path, do not edit the workflow here, and do not waive or skip the required gate. Resume when the Owner resolves the PR/branch and workflow trigger so the exact candidate can receive the required check.
