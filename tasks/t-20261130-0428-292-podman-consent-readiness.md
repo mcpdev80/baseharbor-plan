@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
@@ -17,22 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1918]
 sources: []
-blocker: "The PO has assigned app_remote_lifecycle.go plus the test file to this slice, but both are already changed on shared PR #1918 under the parent assignment. Hold until the parent owner confirms the split and Flash verifies the exact branch/write-set reservation; no CI rerun during the handoff."
+blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Blocker:** The PO has assigned app\_remote\_lifecycle.go plus the test file to this slice, but both are already changed on shared PR \#1918 under the parent assignment. Hold until the parent owner confirms the split and Flash verifies the exact branch/w…  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md)  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-apply-consent-ux](t-20261116-r28-bug-apply-consent-ux.md)  
@@ -112,3 +112,5 @@ Phase 2 zeigt eine kodierte 2-s-Admit-Frist, aber keine Logs zur kausalen Trennu
 ## PO-Disposition — Scope-Erweiterung und Split — 2026-12-02
 
 Die production Apply/Readiness-Pfad-Erweiterung ist innerhalb des gemeinsamen Consent-Ziels autorisiert. 0428-360 besitzt künftig `cmd/baha/app_remote_lifecycle.go` und `cmd/baha/app_remote_candidate_consent_linux_test.go`; die Elternkarte 0428-292 darf diese beiden Pfade nicht mehr bearbeiten. Die Erweiterung löst den bisherigen Owner-Scope-Hold, aber nicht die bestehende Branch-/Owner-Kollision: beide Pfade sind bereits Teil des offenen PR #1918 unter der Elternzuweisung. Karte bleibt deshalb blockiert, bis der Elternowner die Übergabe bestätigt und Flash den isolierten Write-Set-Claim reserviert. Keine CI-Ausführung in dieser Handoff-Runde.
+
+2026-12-02 PO decision after Flash handoff 3167: exact PR #1918 remains OPEN at bb65fbb4c9ecf19d5561731fa82107b7ac3a7199. Flash verified the two owned paths have no overlap with the 11 other open product PRs or active Codeman lanes. Parent card 0428-292 is retained by its existing desktop owner on the remaining files; 0428-360 exclusively owns the two declared paths. Keep pushes serialized on the shared PR. Dispatch may start on those paths only; preserve existing consent guarantees and all hosted/review gates.
