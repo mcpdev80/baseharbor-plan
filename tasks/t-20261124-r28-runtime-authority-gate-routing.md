@@ -7,9 +7,9 @@ areas: [ci, testing, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codex-r1936d
-kanban_status: active
-kanban_lane: active
+owner: Luna (PO disposition)
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: A PR that changes the local-runtime / trusted-authority seam is qualified by at least one native runtime gate (Docker and…
 kanban_title: 0428-272 · authority seam no runtime gate
 priority: normal
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1936]
 sources: []
-blocker: ""
+blocker: "Independent Codex round 4 returned CODEX-BLOCK at exact PR #1936 head d20bb0fcab6510c752d9e418ec1e27d3192dd634: the same-basename negative assertion only rejects the exact Docker+Podman pair and allows either gate individually. Required correction: assert neither seam lifecycle gate is selected for cmd/baha/local_runtime.go; retain the resolved, empty-gate metrics negative case. Reviewer session is released. PO dispatch threshold also remains seven ELIGIBLE (currently two plus this card plus four further independent cards); no dispatch before a grouped Plan publication reaches seven. Next trigger: four valid disjoint cards ready for one batch publication."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/actions/runs/46910391649", "https://github.com/mcpdev80/baseharbor/actions/runs/46919012008"]
 ---
 
-- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #area/testing #kind/task
+- [ ] t-20261124-r28-runtime-authority-gate-routing · PR-Gate-Plan routes the runtime-authority seam to package checks only, so a fail-open regression there is never qualified by a native runtime gate. #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/security #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** codex-r1936d · **Priority:** normal  
+    **Owner:** Luna (PO disposition) · **Priority:** normal  
     **PR:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
+    **Blocker:** Independent Codex round 4 returned CODEX-BLOCK at exact PR \#1936 head d20bb0fcab6510c752d9e418ec1e27d3192dd634: the same-basename negative assertion only rejects the exact Docker+Podman pair and allows either gate individually. Required co…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1936), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46910391649), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46919012008)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codex-r1936d  
+**Owner:** Luna (PO disposition)  
 **Priority:** normal  
 **PRs:** [baseharbor#1936](https://github.com/mcpdev80/baseharbor/pull/1936)  
 **Source:** 
@@ -125,3 +126,10 @@ Codex returned `CODEX-BLOCK` at unchanged PR #1936 head `3a4dbe0b6cc07a0545839b0
 ## Handoff nach Run 46919012008 / Auto-Finish 3408 — 2026-12-02
 
 PR #1936 ist OPEN und CLEAN auf `d20bb0fcab6510c752d9e418ec1e27d3192dd634`; der Kandidat ändert weiterhin ausschließlich `scripts/pr-gate-plan.py` und `scripts/test_pr_gate_plan.py`. Hosted Run 46919012008 ist am identischen Head terminal SUCCESS: `PR · Trusted Plan`, `PR · Native gate plan`, `PR · Candidate-added checks`, `PR · Validation · pr-planner-tests`, `PR · Validation · ci-executor-tests` und `PR Selected Checks` erfolgreich. Auto-Finish hat die Implementierungslane w624 freigegeben. Unabhängige Codex-Runde 4 prüft den exakten Head read-only in Session `codex-r1936d`, Mission `coordinator/missions/codex-r1936d-272review4.txt`; deshalb bleibt die Karte `active` und der Live-Owner ist auf den Reviewer gesetzt. Kein Merge oder Acceptance vor Review-Urteil.
+
+
+## PO-Disposition nach CODEX-BLOCK Runde 4 — 2026-12-02
+
+Der exakte Kandidat `d20bb0fcab6510c752d9e418ec1e27d3192dd634` ist unverändert geprüft. Befund 1 blockiert Acceptance 2: `test_same_basename_outside_operatorauth_is_not_the_seam` verwendet `assertNotEqual` gegen exakt das Gate-Paar; dadurch kann ein einzelnes Seam-Lifecycle-Gate bestehen bleiben. Korrektur im bestehenden Testfile: die Schnittmenge der ausgewählten Gates mit `{atomic/docker/lifecycle, atomic/podman/lifecycle}` muss leer sein; den separaten metrics-only Negativfall weiterhin als `resolved` mit exakt leerer `selected_gates` prüfen. Positiver Operatorauth-Fall muss nach Overlay beide Lifecycle-Gates behalten; ordinary-Go-Fallback-Assertions unverändert lassen. Write-Set bleibt `scripts/pr-gate-plan.py` und `scripts/test_pr_gate_plan.py`; Run 46919012008 ist nur Evidence für den alten Head und qualifiziert keine Korrektur.
+
+Codex-Reviewer `codex-r1936d` hat sein Urteil persistiert und ist freigegeben; der Worker w624 ist ebenfalls freigegeben. Der alte Owner ist entfernt. Wegen der ausdrücklichen PO-Vorgabe werden bis zu einem gemeinsamen Plan-Publish mit sieben geprüften ELIGIBLE keine weiteren Karten in Ready entlassen: derzeit zählen 0428-221 und 0428-326, diese Korrekturrunde 0428-272 sowie vier neue unabhängige Karten. 0428-422 bleibt unveröffentlicht. Danach erfolgt die Besetzung ausschließlich über Auto-Dispatch; kein manuelles GO und keine CI-Ausführung in dieser Disposition.
