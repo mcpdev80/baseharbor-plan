@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (PO disposition)
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the…"
 kanban_title: 0428-317 · hunt43-docker-path-config
 priority: "normal"
@@ -17,21 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "Maintainer disposition required: original H-V43 source record and referenced evidence directory are unavailable; current develop evidence shows no concrete reproducible defect. Next trigger: Maintainer decides whether to restore provenance or reconcile historical references."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md"]
+kanban_owner_hold: true
+kanban_followup_needed: "Maintainer disposition required: original H-V43 source record and referenced evidence directory are unavailable; current develop evidence shows no concrete reproducible defect. Next trigger: Maintainer decides whether to restore provenance or reconcile historical references."
 ---
 
-- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #area/runtime #kind/task
+- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/runtime #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** normal  
-    **Blocker:** Maintainer disposition required: original H-V43 source record and referenced evidence directory are unavailable; current develop evidence shows no concrete reproducible defect. Next trigger: Maintainer decides whether to restore provenance…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO disposition)  

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: Remove the shared legacy app-token fallback for broker-consuming services that lack an explicit runtime permission. Each service…
 kanban_title: 0428-307 · runtime-identity fallback
 priority: ""
@@ -17,22 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1877]
 sources: []
-blocker: "Hosted Run 46867282075 am exakten Head 1d06bd10d56eb7b1ea31540b0274fd8eedde5940 ist fehlgeschlagen: PR · Candidate-added checks meldet fehlende ausführbare Deklaration für atomic/docker/data-capabilities (Job 143411980303). Ursache und zuständige Korrektur liegen außerhalb des aktuellen Write-Sets. Vor erneutem Hosted Run zuständige Lane/Karte bestimmen; kein CI-Rerun und keine Änderung an .github/** durch diese Karte."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877", "https://github.com/mcpdev80/baseharbor/actions/runs/46867282075"]
+kanban_followup_needed: "Hosted Run 46867282075 am exakten Head 1d06bd10d56eb7b1ea31540b0274fd8eedde5940 ist fehlgeschlagen: PR · Candidate-added checks meldet fehlende ausführbare Deklaration für atomic/docker/data-capabilities (Job 143411980303). Ursache und zuständige Korrektur liegen außerhalb des aktuellen Write-Sets. Vor erneutem Hosted Run zuständige Lane/Karte bestimmen; kein CI-Rerun und keine Änderung an .github/** durch diese Karte."
 ---
 
-- [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
-    **Blocker:** Hosted Run 46867282075 am exakten Head 1d06bd10d56eb7b1ea31540b0274fd8eedde5940 ist fehlgeschlagen: PR · Candidate-added checks meldet fehlende ausführbare Deklaration für atomic/docker/data-capabilities (Job 143411980303). Ursache und zus…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46867282075)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

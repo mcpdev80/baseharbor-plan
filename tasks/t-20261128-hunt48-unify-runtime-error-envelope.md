@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: "Replace the runtime-resource API's private RFC-7807-style error object with BaseHarbor's canonical apierror.Error JSON envelope…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
@@ -21,9 +21,10 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
+codeman_claim: 36d2c164-1300-4a9d-8753-bc687fd154c2
 ---
 
-- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
@@ -33,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  

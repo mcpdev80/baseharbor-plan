@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Luna (PO disposition)
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Check whether the current CI/runtime workflows make their Docker, Compose and Podman prerequisites explicit and fail clearly…"
 kanban_title: 0428-295 · hunt33-runtime-pin-guards
 priority: "normal"
@@ -17,21 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "Owner disposition required: Docker Compose has no explicit prerequisite guard and image-derived runner prerequisites are undocumented. The card authorizes read-only diagnosis only; no .github/** or CI change. Next trigger: Owner decides whether to authorize the narrow workflow/helper correction."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-295-runtime-prerequisites.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-295-runtime-pin-guards.md"]
+kanban_owner_hold: true
+kanban_followup_needed: "Owner disposition required: Docker Compose has no explicit prerequisite guard and image-derived runner prerequisites are undocumented. The card authorizes read-only diagnosis only; no .github/** or CI change. Next trigger: Owner decides whether to authorize the narrow workflow/helper correction."
 ---
 
-- [ ] t-20261125-hunt33-runtime-pin-guards · 0428 hunt H-V33: hunt33-runtime-pin-guards #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #kind/task
+- [ ] t-20261125-hunt33-runtime-pin-guards · 0428 hunt H-V33: hunt33-runtime-pin-guards #task #release/v0-4-28 #status/planned #view/planned #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** Luna (PO disposition) · **Priority:** normal  
-    **Blocker:** Owner disposition required: Docker Compose has no explicit prerequisite guard and image-derived runner prerequisites are undocumented. The card authorizes read-only diagnosis only; no .github/\*\* or CI change. Next trigger: Owner decides wh…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-295-runtime-prerequisites.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-295-runtime-pin-guards.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** Luna (PO disposition)  

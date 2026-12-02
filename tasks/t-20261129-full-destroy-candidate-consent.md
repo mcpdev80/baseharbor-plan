@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: The Demo lifecycle suites execute full-destroy and observability scenarios with explicit candidate consent accepted by the…
 kanban_title: 0428-358 · preserve explicit candidate
 priority: high
@@ -17,22 +17,23 @@ depends_on: []
 repos: [mcpdev80/baseharbor-demo]
 prs: [mcpdev80/baseharbor-demo#185]
 sources: []
-blocker: "Owner decision required: disposition the new .github/workflows/pr-config-matrix.yml in Demo PR #185. It is absent from main, its pull_request branch filter is develop while #185 targets main, and it supplies neither required Core canary result. Recommendation: remove it from this candidate; no acceptance until the required evidence is available."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/46299976455"]
+kanban_owner_hold: true
+kanban_followup_needed: "Owner decision required: disposition the new .github/workflows/pr-config-matrix.yml in Demo PR #185. It is absent from main, its pull_request branch filter is develop while #185 targets main, and it supplies neither required Core canary result. Recommendation: remove it from this candidate; no acceptance until the required evidence is available."
 ---
 
-- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/blocked #view/blocked #area/demo #kind/task
+- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/planned #area/demo #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185)  
-    **Blocker:** Owner decision required: disposition the new .github/workflows/pr-config-matrix.yml in Demo PR \#185. It is absent from main, its pull\_request branch filter is develop while \#185 targets main, and it supplies neither required Core canary re…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/46299976455)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

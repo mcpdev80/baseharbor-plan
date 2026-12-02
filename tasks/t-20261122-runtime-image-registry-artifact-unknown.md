@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-249 · light-runtime blob unknown
 priority: high
@@ -25,18 +25,19 @@ kanban_scope: [.github/workflows/pre-release-runtime-suite.yml]
 kanban_acceptance: ["Continue only PR #1812 at its freshly observed head. Refresh develop and PR head before editing; preserve the one-file workflow boundary and the two approved runtime image archive reloads.", "Integrate current develop with a normal forward-only merge and push normally. Do not force-push, modify ci.yml, edit scripts, or add an optional-binary/build-from-source fallback.", "Run all 14 authorized Docker and Podman Light gates plus PR Selected Checks on the exact final PR head. Every required check must succeed on that head; skipped, failed, stale, or missing evidence blocks handoff.", "Record the exact head, base SHA, changed-file list, required-check results, and run URLs in the handoff. Do not merge or accept the PR."]
 active_pr: 1812
 head_sha: c2dd3ff04e30c73046b4eeecb56f3cab20e56c92
+codeman_claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e
+kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e"
 ---
 
-- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
+- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-release-candidate-testonly-binary](t-20261124-r28-release-candidate-testonly-binary.md)  
 **Owner:** unassigned  

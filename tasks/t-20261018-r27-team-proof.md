@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 priority: normal
-owner: ""
-kanban_lane: ready
+owner: worker-3afd75c5(opencode)
+kanban_lane: planned
 wait_reason: ""
 kanban_summary: "Two isolated homes/checkouts attach one app on Docker VM; A changes, B sees same IDs and current revision. Race same…"
 kanban_status: planned
@@ -25,21 +25,21 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md"]
 kanban_scope: [tests/team-authority, scripts/acceptance.sh, tests/gates.json, tests/gate-resources.json, .github/workflows/pr-config-matrix.yml]
 kanban_acceptance: ["Implement the callable shared-deployment path and a bounded two-client fixture for two isolated homes/checkouts attaching the same application. After A changes it, B observes the same server-assigned IDs and current revision.", "Cover concurrent mutation serialization, stale approval rejection, lost response and management restart without duplicate mutation, revoking A while preserving B, private target secrets never reaching clients, and cross-installation/equal-alias denial.", Name every exact test and fixture in the PR. Register the team-authority gate in the existing Demo gate/resource selectors and make tests/team-authority path changes select it through pr-config-matrix; the gate must execute real assertions without skips., Run the Demo PR gate on the exact Demo PR head with Docker. Then run the existing targeted-demo-acceptance workflow with runtime=both and demo_ref set to that same exact PR head; require successful Docker and rootless Podman/Quadlet evidence for the applicable gate., "Record exact Demo and Core SHAs, test IDs, selector route, trigger, and run URLs in the handoff. Preserve accepted predecessor interfaces and do not self-review or claim acceptance."]
+kanban_followup_needed: "shared-deployment attachment path is Core-side (out of this card Demo-only scope); see Blocked section"
 ---
 
-- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/planned #view/ready #area/acceptance #kind/acceptance
+- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/planned #view/planned #area/acceptance #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** worker-3afd75c5(opencode) · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-maintenance-client](t-20261018-r27-maintenance-client.md), [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [console-2](console-2-live-core-adapter-workflow-proofs.md), [t-20261018-r27-video-proof](t-20261018-r27-video-proof.md)  
-**Owner:** unassigned  
+**Owner:** worker-3afd75c5(opencode)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -68,6 +68,17 @@ One bounded two-client Docker integration; API/filesystem negatives elsewhere re
 ## Handoff
 
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
+
+## Blocked — technical finding (worker 3afd75c5, 2026-12-02)
+
+The acceptance cannot be met as stated because the callable shared-deployment path it requires does not exist in the pinned Core and would live outside this card's file ownership. Exact findings from local native probes (Docker rootless, host codeman worker, Core candidate `087556457195b6472f98959c8df2d930019c33c3` = Demo `baseharbor-core.ref`, Demo base `58ac70679efe5f7e95bd47d602841704fb9ffa67`):
+
+1. Repository-owned `baha app init` allocates the application identity in the per-repository canonical Store (`<repo>/.baseharbor/apps/<name>/baseharbor.yaml`, `cmd/baha/application_adoption.go` `persistRepositoryApplication` → `Store.InitializeIdentity`, `internal/application/identity_resolution.go`). Two isolated checkouts therefore always receive distinct server-assigned IDs; a shared `BASEHARBOR_STATE_DIR`/XDG root does not change this because the store root is repository-local. Witness: homes A and B resolved `89660618-…` vs `7e2bfa28-…`/`61200fce-…` for one app name.
+2. The only current cross-checkout identity-sharing seam is the remote path (`target.AccessProvider != "local"`, i.e. a workstation Target backed by a Node Connector or the enrolled-workstation Core session in `internal/targetsession`). The Demo acceptance surface is one Docker VM with local Targets; `baha up --control-plane-only` refuses a second same-host Core, so the workstation-onboarding prerequisite is not available on the qualified Demo fixture either. A real shared-app attachment on a local Docker Core would need a new Core-side product seam in baseharbor Core (`cmd/baha`, `internal/application`), which this card explicitly forbids ("Demo tests/team-authority/ independent two-client fixture and scripts only").
+3. Without one shared server-owned identity, the dependent acceptance items are not callable over a local Docker Core either: concurrent mutation serialization on the same deployment, stale-approval rejection against the same pending deployment, lost response/management restart without duplicate mutation, and revoking A while preserving B (the `baha workstation revoke` surface is Keycloak/OpenBao+Postgres-backed Core-host administration, `cmd/baha/workstation_command.go` `openWorkstationAuthority`, not present on the fixture's Coreless app Target).
+4. The 2026-11-21 reopening correctly withdrew the prior evidence: the existing `TestClientCommandsTwoHomesSameDeploymentPrecedence` (Core PR mcpdev80/baseharbor#1420, registered in `scripts/pr-go-unit-shard.py` REQUIRED_CLIENT_TESTS) asserts per-home server-assigned IDs and its own comment concedes IDs are per-home; the round-1 Docker witness recorded two distinct IDs. A Demo `tests/team-authority` fixture using only the accepted predecessor interfaces can reproduce that witness — i.e. an assertion of distinct IDs — but cannot satisfy "B observes the same server-assigned IDs".
+
+Requested disposition: Coordinator/Codex to either (a) extend the card scope/ownership to add the Core-side shared-deployment attachment seam (product change in mcpdev80/baseharbor, with the Demo two-client fixture then exercising it), or (b) amend the acceptance wording, or (c) confirm an existing supported attachment interface I should target. Saved work location: no product changes; probe witnesses in this session's handoff detail and worker log.
 
 ## Reopened for acceptance gap — 2026-11-21
 

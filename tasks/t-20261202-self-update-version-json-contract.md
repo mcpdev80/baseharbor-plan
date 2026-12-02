@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: "Self-update verifies the candidate's actual release version from baha version -o json, so harmless changes to human-readable…"
 kanban_title: 0428-418 · candidate version JSON
 priority: high
@@ -21,9 +21,11 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832186386"]
+codeman_claim: 1564bbb5-da03-46fe-b859-c7d49efd33e5
+kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 1564bbb5-da03-46fe-b859-c7d49efd33e5"
 ---
 
-- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/planned #view/planned #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
@@ -33,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-202611
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Owner:** unassigned  

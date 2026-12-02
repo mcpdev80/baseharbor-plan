@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -17,22 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
 sources: []
-blocker: "Hosted run 46870924425 on exact PR #1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptance or review commissioning until gate failure is resolved by its owner."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425"]
+kanban_followup_needed: "Hosted run 46870924425 on exact PR #1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptance or review commissioning until gate failure is resolved by its owner."
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Blocker:** Hosted run 46870924425 on exact PR \#1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptanc…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

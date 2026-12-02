@@ -16,10 +16,10 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 266/426 · **Blocked:** 33 · **Waiting:** 26  
-    **Blocker:** [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md) — PR \#1809 is merged, but required acceptance evidence is missing; reconcile exact-head review and CI before closing.  
-    **Blocker:** [t-20261114-r28-perses-contact-routing](../tasks/t-20261114-r28-perses-contact-routing.md) — No compatible Alertmanager exists at develop \`59205b274d\`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification…  
-    Plus 31 further blockers in the task list.  
+    **Accepted tasks:** 267/426 · **Blocked:** 5 · **Waiting:** 42  
+    **Blocker:** [t-20261121-trust-uninstall-false-green](../tasks/t-20261121-trust-uninstall-false-green.md) — Acceptance criterion 3 requires exact-candidate hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the sh…  
+    **Blocker:** [t-20261125-hunt33-unguarded-git-sudo](../tasks/t-20261125-hunt33-unguarded-git-sudo.md) — Owner-Entscheidung erforderlich: PR \#1908 fehlt Coverage-Zeilen fuer cmd/baha/dev\_hosts.go und internal/development/pinned\_git\_archive.go. scripts/pr-gate-cove…  
+    Plus 3 further blockers in the task list.  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next

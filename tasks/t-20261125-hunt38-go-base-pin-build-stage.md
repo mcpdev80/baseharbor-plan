@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: Pin the sole unpinned Go build-stage image in deploy/control-plane/Dockerfile to an explicit version and digest without changing…
 kanban_title: 0428-309 · pin unpinned Go base image in
 priority: ""
@@ -17,22 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1898]
 sources: []
-blocker: "PR #1898 remains unsafe: the current head 3355ea80e is unrelated to reviewed head c2886fe2a, contains out-of-scope .github/** changes and manual CI-trigger commits, and conflicts with develop. w414 is idle and stopped. Flash froze the worktree at 3355ea80e with staged deletion of the prior evidence file and untracked evidence; no QUESTION was received. Preserve all artifacts; no reset, restore, cleanup, push, or merge. Resume only after a documented safe recovery plan using normal transport."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46306891178", "https://github.com/mcpdev80/baseharbor/actions/runs/46310376414", "https://github.com/mcpdev80/baseharbor/actions/runs/46310394900"]
+kanban_followup_needed: "PR #1898 remains unsafe: the current head 3355ea80e is unrelated to reviewed head c2886fe2a, contains out-of-scope .github/** changes and manual CI-trigger commits, and conflicts with develop. w414 is idle and stopped. Flash froze the worktree at 3355ea80e with staged deletion of the prior evidence file and untracked evidence; no QUESTION was received. Preserve all artifacts; no reset, restore, cleanup, push, or merge. Resume only after a documented safe recovery plan using normal transport."
 ---
 
-- [ ] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1898](https://github.com/mcpdev80/baseharbor/pull/1898)  
-    **Blocker:** PR \#1898 remains unsafe: the current head 3355ea80e is unrelated to reviewed head c2886fe2a, contains out-of-scope .github/\*\* changes and manual CI-trigger commits, and conflicts with develop. w414 is idle and stopped. Flash froze the work…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46306891178), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46310376414), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46310394900)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

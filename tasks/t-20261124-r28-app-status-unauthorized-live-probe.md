@@ -1,7 +1,7 @@
 ---
 id: t-20261124-r28-app-status-unauthorized-live-probe
-card_number: "0428-266"
-card_short_title: "status probes without operator"
+card_number: 0428-266
+card_short_title: status probes without operator
 type: bug
 areas: [cli, observability]
 release: v0.4.28
@@ -12,7 +12,7 @@ kanban_status: planned
 kanban_lane: planned
 kanban_summary: "Align the baha app status --json Perses probe with the operator-context contract. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-266 · status probes without operator
-priority: ""
+priority: high
 depends_on: [t-20261120-r28-perses-status-never-verified, t-20261124-r28-perses-witness-producer-cli]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -21,11 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+codeman_claim: 925201f0-f052-4087-af1b-7214c5001b1a
 ---
 
 - [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
     **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
     <!-- /generated:card -->
@@ -35,7 +36,7 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
 **Owner:** unassigned  
-**Priority:** not set  
+**Priority:** high  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
@@ -69,3 +70,7 @@ The live Perses probe requires an authenticated, authorized operator. An unautho
 
 - F3 verified real on develop 3ebfb90d (see goal).
 - Same surface family under repair: [0428-263](t-20261124-r28-perses-backend-status-real-probe.md) (probe definition), [0428-265](t-20261124-r28-perses-witness-producer-cli.md) (witness producer). This card gates WHO may run the probe, not WHAT it probes; start after 0428-263/265 so the authorization seam wraps the final probe wiring.
+
+## Ready preparation — 2026-12-02
+
+On the current develop commit, trace the live Perses HTTP call from both `app status --json` and `perses status`. Report file and line evidence for the authenticated operator check, its absence or presence at each entry point, and the narrowest regression test seam that proves no live probe is attempted for an unauthorized caller. Include the current focused `cmd/baha` check mapping. Read source and existing evidence only. The existing probe and witness prerequisites remain binding for implementation and acceptance.

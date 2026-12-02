@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: Define and enforce one consent contract for env destroy so that an impact consent produced by a preview is still authoritative…
 kanban_title: 0428-226 · impact consent validated after
 priority: ""
@@ -17,22 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1627]
 sources: []
-blocker: PR #1627 merged on 2026-11-22, but GitHub currently exposes no submitted PR review and no combined status checks on the merge commit. Reconcile the card-specific Docker and Podman exact-head evidence against the merged candidate before closing; do not dispatch implementation.
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627"]
+kanban_followup_needed: PR #1627 merged on 2026-11-22, but GitHub currently exposes no submitted PR review and no combined status checks on the merge commit. Reconcile the card-specific Docker and Podman exact-head evidence against the merged candidate before closing; do not dispatch implementation.
 ---
 
-- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
-    **Blocker:** PR \#1627 merged on 2026-11-22, but GitHub currently exposes no submitted PR review and no combined status checks on the merge commit. Reconcile the card-specific Docker and Podman exact-head evidence against the merged candidate before clo…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

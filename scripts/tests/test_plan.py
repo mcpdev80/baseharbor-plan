@@ -425,6 +425,85 @@ class PlanTests(unittest.TestCase):
         self.assertNotIn("kanban_status: wait", consumer.read_text())
         self.assertEqual(f.run("check")[0], 0)
 
+    def blocked_note(self, tid, byl="[]", reason="Repair required.", deps="[]", fields=""):
+        return task_note(tid, "Release blocker", status="blocked", release="v0.4.28",
+                         extra="former-worker", deps=deps).replace(
+            'blocker: ""', f'kanban_status: blocked\nkanban_lane: blocked\nblocked_by: {byl}\n{fields}blocker: "{reason}"')
+
+    def followup_note(self, tid, resolution=None, deps="[]"):
+        if not resolution:
+            return task_note(tid, "Blocker follow-up", release="v0.4.28", deps=deps)
+        return task_note(tid, "Blocker follow-up", status="closed", release="v0.4.28", done=True).replace(
+            'resolution: ""\nevidence: []', f'resolution: {resolution}\nevidence: [https://example.com/follow-up]')
+
+    def test_r28_blocked_requires_link(self):
+        f = self._witness_fixture()
+        f.add_task("core-1", self.blocked_note("core-1"))
+        f.finish()
+        self.assertCheckFails(f, "v0.4.28 Blocked requires an existing linked task in blocked_by")
+
+    def test_accepted_followup_only_moves_to_ready_when_real_dependencies_are_accepted(self):
+        f = self._witness_fixture()
+        f.add_task("core-1", self.blocked_note("core-1", "[core-2]", deps="[core-3]",
+                                             fields='kanban_followup_needed: "Triage pending"\n'))
+        f.add_task("core-2", self.followup_note("core-2", "accepted"))
+        f.add_task("core-3", self.followup_note("core-3"))
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+        original = f.dir / "tasks/core-1-x.md"
+        self.assertIn("kanban_lane: blocked", original.read_text())
+        self.assertIn('kanban_followup_needed: ""', original.read_text())
+        (f.dir / "tasks/core-3-x.md").write_text(self.followup_note("core-3", "accepted"))
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+        text = original.read_text()
+        self.assertIn("kanban_lane: ready", text)
+        self.assertIn("blocked_by: [core-2]", text)
+        self.assertIn('blocker: ""', text)
+        self.assertIn('owner: ""', text)
+        self.assertEqual(f.run("render"), (0, ""))
+
+    def test_owner_holds_and_dropped_followups_do_not_unblock(self):
+        f = self._witness_fixture()
+        f.add_task("core-1", self.blocked_note("core-1", "[core-2]", fields="kanban_owner_hold: true\n"))
+        f.add_task("core-2", self.followup_note("core-2", "accepted"))
+        f.add_task("core-3", self.blocked_note("core-3", "[core-2]", reason="Owner-only decision required."))
+        f.add_task("core-4", self.blocked_note("core-4", "[core-5]"))
+        f.add_task("core-5", self.followup_note("core-5", "dropped"))
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+        for number in (1, 3, 4):
+            self.assertIn("kanban_lane: blocked", (f.dir / f"tasks/core-{number}-x.md").read_text())
+            self.assertEqual(f.run("claim", f"core-{number}", "--owner", "worker", "--force")[0], 1)
+
+    def test_pending_followup_stays_in_planning_even_on_an_active_release(self):
+        f = self._witness_fixture()
+        f.add_task("core-1", self.followup_note("core-1").replace(
+            "blocker:", 'kanban_status: planned\nkanban_lane: ready\nkanban_followup_needed: "Find the cause"\nblocker:'))
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+        self.assertIn("kanban_lane: planned", (f.dir / "tasks/core-1-x.md").read_text())
+        self.assertNotIn("core-1", f.run("list", "--ready")[1])
+        self.assertEqual(f.run("claim", "core-1", "--owner", "worker")[0], 1)
+
+    def test_bad_followup_references_do_not_qualify(self):
+        f = self._witness_fixture()
+        f.add_task("core-1", self.blocked_note("core-1", "[core-1, core-2, core-2, core-9, 0428-005]"))
+        f.add_task("core-2", self.followup_note("core-2", deps="[core-1]"))
+        f.finish()
+        code, out = f.checked()
+        self.assertEqual(code, 1, out)
+        self.assertIn("canonical task IDs", out)
+        self.assertIn("cannot be its own blocked_by follow-up", out)
+        self.assertIn("unknown blocked_by follow-up 'core-9'", out)
+        self.assertIn("dependency cycle", out)
+        task = f.dir / "tasks/core-1-x.md"
+        task.write_text(task.read_text().replace(", 0428-005", ""))
+        self.assertCheckFails(f, "blocked_by must not repeat a follow-up")
+
     def test_wait_for_runner_capacity_returns_to_planned_and_clears_owner(self):
         f = self.fixture()
         card = task_note("core-1", "A: waiting for runner", status="wait", extra="worker").replace(

@@ -17,18 +17,19 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1891]
 sources: []
-blocker: "Two independent Hosted blockers on #1891 head 6ec80beeb521cc568ee1319021e7d68145a0ccfc: (1) Owner-scope runner cell lacks zsh for TestEndToEndInstalledZshAndFishWrappers; (2) Candidate-added checks lack atomic/docker/data-capabilities executable declaration, tracked by 0428-367. Trigger: both runner correction and dispatcher fix, then fresh exact-head checks."
+blocker: "Await the linked affected-Go runner setup and candidate gate routing follow-ups, then qualify the new exact head."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
+blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-gate-routing]
 ---
 
 - [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** Luna (CI blockers; w474 END verified) · **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Blocker:** Two independent Hosted blockers on \#1891 head 6ec80beeb521cc568ee1319021e7d68145a0ccfc: (1) Owner-scope runner cell lacks zsh for TestEndToEndInstalledZshAndFishWrappers; (2) Candidate-added checks lack atomic/docker/data-capabilities exec…  
+    **Blocker:** Await the linked affected-Go runner setup and candidate gate routing follow-ups, then qualify the new exact head.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
@@ -36,6 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupd
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md), [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Owner:** Luna (CI blockers; w474 END verified)  
 **Priority:** low  
 **PRs:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
@@ -88,6 +90,8 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 - Shared files: none.
 
 ## Handoff
+
+- Previous exact-head blocker evidence: Two independent Hosted blockers on #1891 head 6ec80beeb521cc568ee1319021e7d68145a0ccfc: (1) Owner-scope runner cell lacks zsh for TestEndToEndInstalledZshAndFishWrappers; (2) Candidate-added checks lack atomic/docker/data-capabilities executable declaration, tracked by 0428-367. Trigger: both runner correction and dispatcher fix, then fresh exact-head checks.
 
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-6 LIVE with two intake corrections: (1) the message conflation is confirmed by direct `Build` probe (installed `17.9-aarch64`, target `18.1` → Unsupported "Core provider downgrade or unverifiable version" — an actually-newer target reported as a downgrade); (2) the akte's cross-parser example is wrong — `26.8.0-rc1` vs `26.8.0` never reaches comparison (parse error), while `providerupgrade.ParseVersion` accepts it as 26.8.0; the real defect is two contradictory parsers in one repository.
 - Current state, branch, PR and evidence links. Newest first.

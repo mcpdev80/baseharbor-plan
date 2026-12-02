@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-313 · restore-identity regression
 priority: ""
@@ -17,20 +17,21 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-blocker: "Explicit Owner exclusion for 0428-313 reactivation remains in force. No new dispatch or reactivation until a newer explicit Owner decision; current task scope and acceptance are placeholders and must not be inferred from unrelated merged PRs."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_owner_hold: true
+kanban_followup_needed: "Explicit Owner exclusion for 0428-313 reactivation remains in force. No new dispatch or reactivation until a newer explicit Owner decision; current task scope and acceptance are placeholders and must not be inferred from unrelated merged PRs."
 ---
 
-- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Blocker:** Explicit Owner exclusion for 0428-313 reactivation remains in force. No new dispatch or reactivation until a newer explicit Owner decision; current task scope and acceptance are placeholders and must not be inferred from unrelated merged P…  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  

@@ -17,19 +17,20 @@ depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1901]
 sources: []
-blocker: "Hosted run 46829744505 is terminal failure on PR #1901 head 2d11bf180a6a449e2b1f4b858748b6ace0a7fb83. PR · Native gate plan fails because .github/workflows/ci.yml:524 sets HEAD_SHA=${{ github.sha }} (the synthetic PR merge ref) and :544 passes it as --integration-sha; the candidate integration SHA succeeds in Flash’s controlled comparison. Candidate-added checks separately fail because atomic/podman/lifecycle has no executable workflow declaration. Both required fixes are in Owner-only .github/**; after that Owner fix, requalify the new exact head. No merge or accept."
+blocker: "Follow-up 0428-422 must provide trusted native candidate binding and executable Podman lifecycle routing. Then requalify PR #1901 on its exact new head and obtain independent review."
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844", "https://github.com/mcpdev80/baseharbor/actions/runs/46493412225", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46829744505"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
+blocked_by: [t-20261202-r28-ci-pr-integration-binding]
 ---
 
 - [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Blocker:** Hosted run 46829744505 is terminal failure on PR \#1901 head 2d11bf180a6a449e2b1f4b858748b6ace0a7fb83. PR · Native gate plan fails because .github/workflows/ci.yml:524 sets HEAD\_SHA=${{ github.sha }} (the synthetic PR merge ref) and :544 pa…  
+    **Blocker:** Follow-up 0428-422 must provide trusted native candidate binding and executable Podman lifecycle routing. Then requalify PR \#1901 on its exact new head and obtain independent review.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46493412225), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/46829744505), [proof 14](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
@@ -37,6 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
+**Blocker follow-ups:** [t-20261202-r28-ci-pr-integration-binding](t-20261202-r28-ci-pr-integration-binding.md)  
 **Required by:** [t-20261125-hunt45-error-surface-consistency](t-20261125-hunt45-error-surface-consistency.md), [t-20261125-hunt45-secret-hygiene-error-path](t-20261125-hunt45-secret-hygiene-error-path.md), [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-source-transfers-contract](t-20261128-hunt48-source-transfers-contract.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md), [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md), [t-20261202-self-update-version-json-contract](t-20261202-self-update-version-json-contract.md)  
 **Owner:** unassigned  
 **Priority:** high  
@@ -208,3 +210,9 @@ The bounded read-only diagnosis is complete in w483 evidence. PR #1924 / 0428-36
 2026-12-02 terminal run update: PR #1901 run 46829744505 finished; Docker and Podman data-capabilities both PASS, but the two required planner jobs failed as stated in the blocker. This does not alter the Owner-only workflow scope or authorize a bypass.
 
 2026-12-02 PO clarification from handoff 2789: the second Candidate-added failure (atomic/podman/lifecycle missing executable declaration) is distinct from the integration-SHA mismatch. Both require the Owner workflow scope; preserve #1901 and the catalog write reservation until its correction and exact-head Hosted requalification.
+
+## Linked blocker source — 2026-12-02
+
+The successor now owns the outstanding fix. Original diagnostic:
+
+> Hosted run 46829744505 is terminal failure on PR #1901 head 2d11bf180a6a449e2b1f4b858748b6ace0a7fb83. PR · Native gate plan fails because .github/workflows/ci.yml:524 sets HEAD_SHA=${{ github.sha }} (the synthetic PR merge ref) and :544 passes it as --integration-sha; the candidate integration SHA succeeds in Flash’s controlled comparison. Candidate-added checks separately fail because atomic/podman/lifecycle has no executable workflow declaration. Both required fixes are in Owner-only .github/**; after that Owner fix, requalify the new exact head. No merge or accept.

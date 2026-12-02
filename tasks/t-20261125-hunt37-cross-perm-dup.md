@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: Owner (transport decision)
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
 kanban_title: 0428-308 · reject cross-permission
 priority: ""
@@ -17,22 +17,22 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1904]
 sources: []
-blocker: "PR #1904 head 40f26c70 fails required PR Native gate plan and PR Selected Checks (run 46784075647); only reported remedies require prohibited history rewrite/force or prohibited required-gate exception."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297", "https://github.com/mcpdev80/baseharbor/actions/runs/46751458546", "https://github.com/mcpdev80/baseharbor/actions/runs/46763656231"]
+kanban_followup_needed: "PR #1904 head 40f26c70 fails required PR Native gate plan and PR Selected Checks (run 46784075647); only reported remedies require prohibited history rewrite/force or prohibited required-gate exception."
 ---
 
-- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** Owner (transport decision)  
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
-    **Blocker:** PR \#1904 head 40f26c70 fails required PR Native gate plan and PR Selected Checks (run 46784075647); only reported remedies require prohibited history rewrite/force or prohibited required-gate exception.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  

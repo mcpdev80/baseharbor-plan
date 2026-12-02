@@ -8,6 +8,17 @@ Columns: **backlog**, **planned**, ready, active, **wait**, review, blocked, clo
 
 Active requires owner. Review requires owner and PRs; it means implementation has been handed off and Codex review and/or the already-configured exact-head CI result is pending. Missing test-to-gate wiring is unfinished implementation and must be completed in the same card/PR before handoff. Wait requires an empty owner, a concrete `wait_reason`, and at least one unaccepted task in `depends_on`. Merely having an unaccepted dependency does not move an unstarted card from Planned. Blocked requires an Owner decision or currently impossible technical implementation with a precise blocker reason. Closed requires resolution (accepted, superseded, dropped) and real HTTPS evidence. Superseded requires superseded_by. Dragging to Closed alone is not acceptance.
 
+For **v0.4.28**, every Blocked card needs one or more existing concrete
+follow-up cards in `blocked_by`, using their canonical task IDs. Plan
+validates references, duplication and cycles. Use Planning with
+`kanban_followup_needed` while the follow-up is still unknown. When all the
+linked cards are closed and accepted, all normal prerequisites are accepted,
+and release timing permits, render clears the blocker and returns the card
+to Ready. The follow-up links stay as evidence. An explicit
+`kanban_owner_hold` or existing Owner hold prevents automatic progression.
+The historical unlinked blockers were reviewed individually. Those without a
+verified successor now keep their original reason in Planning.
+
 After dragging, run `python3 scripts/plan.py render && python3 scripts/plan.py check`, then commit/push. Existing validation remains authoritative. To reopen a closed task, clear resolution before validating. Legacy CardBoard configuration is kept for rollback; native Bases does not depend on that plugin.
 
 https://obsidian.md/help/bases/syntax
