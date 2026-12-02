@@ -7,9 +7,9 @@ areas: [ci, security]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: w560-0428-397-consent1884
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether PR #1884's exact current candidate resolves the shared consent-recording failure seen by #1883 and whether its…"
 kanban_title: 0428-397 · refresh PR 1884 consent-gate
 priority: high
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261202-pr1884-consent-gate-refresh · CI: refresh PR 1884 consent-gate readiness #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/security #kind/review
+- [ ] t-20261202-pr1884-consent-gate-refresh · CI: refresh PR 1884 consent-gate readiness #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** w560-0428-397-consent1884 · **Priority:** high  
     **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** w560-0428-397-consent1884  
 **Priority:** high  
 **PRs:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884)  
 **Source:** 
