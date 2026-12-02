@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w621-0428-315-315observe
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-315 · unify/align timeout constant
 priority: ""
@@ -17,24 +17,25 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1882]
 sources: []
-blocker: ""
+blocker: "Hosted run 46868731087 on exact PR #1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan, PR · Candidate-added checks, and PR · Affected Go packages failed on develop-side regressions outside this card's Write-Set (card #1379 internal/application tests and card 0428-291 app_init_runtime_permission_scope_test.go). No fix, rerun, or re-push in this card; the owner of the regressions must correct them before a fresh exact-head qualification."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46055569861"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46055569861", "https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087"]
 ---
 
-- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** w621-0428-315-315observe  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861)  
+    **Blocker:** Hosted run 46868731087 on exact PR \#1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan, PR · Candidate-added checks, and PR · Affected Go packages failed on develop-side regressions outside this card's Write-S…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w621-0428-315-315observe  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
 **Source:** 
@@ -88,3 +89,5 @@ Cast from hunt H-V42: timeout constants diverge (perses_tempo_datasource.go:66 1
 PR #1882 is OPEN/BEHIND at `78ab390579afeb483fb1c181ad9eb11e0e317ea3`, and its current eight-file diff matches the scoped timeout task. Clear the stale w400 owner; old w402 work remains historical under the clean-restart rule. Keep the card planned and unclaimed. The shared catalog path currently overlaps active #1874/0428-306, so Flash must wait for that lane's terminal run and release before dispatching this card. No CI rerun is authorized by this disposition.
 
 2026-12-02 Luna disposition after w616 release: PR #1882 remains OPEN/BEHIND at remote head 78ab390579afeb483fb1c181ad9eb11e0e317ea3; Run 46055569861 at that head has PR Trusted Plan and PR Selected Checks FAILURE. The announced workers/evidence/w616-0428-315-315timeoutmatrix/EVIDENCE.md is not present in the shared workspace, so no successful candidate handoff is established. Keep the existing PR; restart in a fresh isolated lane from the current remote head, merge current develop normally and push with ls-remote verification, then observe Hosted checks at the new exact head to terminal. Do not run local tests; format/vet/build are non-test prechecks only. Preserve the released detached worktree and its untracked outputs; do not clean it or reuse it. Classify the 13 reported pre-existing internal/application failures with their actual hosted run evidence before any acceptance.
+
+2026-12-02 PO disposition after w621 terminal evidence: lane released, candidate retained, no acceptance. In-scope evidence is preserved at coordinator/evidence/w621-0428-315-315observe.md. Work may resume after out-of-scope regression fixes land on develop and a new exact candidate is qualified.
