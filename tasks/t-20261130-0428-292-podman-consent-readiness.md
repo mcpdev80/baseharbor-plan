@@ -48,7 +48,8 @@ The focused rootless Podman remote-consent test reaches application readiness an
 
 ## Scope
 
-- In scope: `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go`; diagnose and correct only the evidenced remote Apply/Readiness cause and its focused Podman regression on existing PR #1918.
+- Overall implementation goal: correct only the evidenced remote Apply/Readiness cause and its focused Podman regression on existing PR #1918.
+- Current phase write scope: `cmd/baha/app_remote_candidate_consent_linux_test.go` only; `cmd/baha/app_remote_lifecycle.go` is reserved for a later Luna scope decision after the new hosted evidence.
 - The PO expands this same-PR slice from test-only to the implicated production lifecycle path plus its test. Preserve exact candidate consent, digest binding, refusal/no-mutation, and bounded test-owned cleanup. `services=[]` is a symptom; do not treat it as the root cause without evidence.
 - Current Phase 3 (authorized): change only `cmd/baha/app_remote_candidate_consent_linux_test.go` to capture bounded, nonce-scoped Podman evidence for the exact generated unit(s) at readiness timeout, before cleanup: unit state/journal history plus `podman ps -a` history for the test project. Derive exact unit identifiers from the test-owned nonce/project; diagnostic commands are read-only, bounded, and must not mask the original failure or emit secrets.
 - Do not change `cmd/baha/app_remote_lifecycle.go`, connector/runtime/targetsession code, `scripts/**`, `.github/**`, runner/global state, or consent semantics in this phase. If the evidence identifies a production defect, return the exact logs and proposed minimal file scope to Luna before touching another path.
@@ -81,7 +82,8 @@ The focused rootless Podman remote-consent test reaches application readiness an
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/app_remote_lifecycle.go`, `cmd/baha/app_remote_candidate_consent_linux_test.go` exclusively for this slice.
+- Owned files or areas: `cmd/baha/app_remote_candidate_consent_linux_test.go` only for the current diagnostic phase.
+- Reserved for a later Luna scope decision: `cmd/baha/app_remote_lifecycle.go`; do not edit it in this phase.
 - Current Phase 3 write-set: `cmd/baha/app_remote_candidate_consent_linux_test.go` only; the lifecycle file is reserved for a later Luna decision after the new evidence.
 - Shared files: PR #1918 is the shared integration candidate; the parent 0428-292 assignment must exclude these two paths. Serialize pushes, reconcile the latest remote head and current `origin/develop` with normal merges, and never force-push or cherry-pick.
 
