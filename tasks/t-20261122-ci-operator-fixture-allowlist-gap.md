@@ -8,37 +8,36 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
 kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor-demo]
-prs: [mcpdev80/baseharbor-demo#186]
-merge_heads: ["mcpdev80/baseharbor-demo#186@c51374006900b9cef5622d0b1ab21057dfda7b72"]
+prs: [mcpdev80/baseharbor-demo#186, mcpdev80/baseharbor-demo#191]
+merge_heads: ["mcpdev80/baseharbor-demo#186@c51374006900b9cef5622d0b1ab21057dfda7b72", "mcpdev80/baseharbor-demo#191@8cf1c5c219d45c8e9ce1662baf1971539b7811be"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47220919583", "https://github.com/mcpdev80/baseharbor-demo/commit/d998f74cff578c5c4c0cb931721cd34c2909bae7"]
-kanban_owner_hold: true
-kanban_followup_needed: "Demo #186 passed Config Matrix, but the readiness command does not yet inherit BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT as required by acceptance criterion 1."
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/review #view/review #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
+    **PR:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186), [baseharbor-demo#191](https://github.com/mcpdev80/baseharbor-demo/pull/191)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47220919583), [proof 7](https://github.com/mcpdev80/baseharbor-demo/commit/d998f74cff578c5c4c0cb931721cd34c2909bae7)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
+**PRs:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186), [baseharbor-demo#191](https://github.com/mcpdev80/baseharbor-demo/pull/191)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -174,4 +173,4 @@ The older Aufbereitung note referring to a `kein Voll-CI` constraint is supersed
 
 ## Demo follow-through
 
-The follow-through scopes the same temporary project directory and READY fixture variable to both consented `baha up` and `baha doctor`. The Config Matrix must pass on the final candidate before acceptance. [Demo #191](https://github.com/mcpdev80/baseharbor-demo/pull/191).
+The follow-through scopes the same temporary project directory and READY fixture variable to both consented `baha up` and `baha doctor`. The exact-head Config Matrix passed and the follow-through merged to Demo `develop` as `42388fc6886890c9ddd9da08023a99416b649171`. [Demo #191](https://github.com/mcpdev80/baseharbor-demo/pull/191), [hosted run 47227925083](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47227925083).

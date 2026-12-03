@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -21,7 +21,7 @@ head_sha: 9b016b658ffa99efc92a51840fdf772bd1f11f35
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46996213303"]
 blocked_by: []
 kanban_scope: [cmd/baha/ux.go, internal/cli/cli.go, internal/cli/cli_test.go]
@@ -31,16 +31,18 @@ merge_heads: ["mcpdev80/baseharbor#1912@9b016b658ffa99efc92a51840fdf772bd1f11f35
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [x] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46996213303)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -142,3 +144,7 @@ Flash verified the exact current head `b5155cb7f4a98f434801b3a9e744e1765592e8fb`
 ## Current exact integration
 
 The historical PR comparisons belong to the candidates they measured. The integrated version preserves exit 2 and a suggestion for runnable parents, uses the shared hint formatter, and preserves canonical alias and flag hint behavior. An integration reviewer who did not implement the changes inspected the final source and approved exact head `9b016b658ffa99efc92a51840fdf772bd1f11f35`. The [required pull-request run](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430) passed all four CLI shards, Docker and rootless Podman data-capabilities, and PR Selected Checks. [Core #1912](https://github.com/mcpdev80/baseharbor/pull/1912) merged as `df305bbdd048bf12addcb074aeb0b46e2bdd7eb2`. The runtime coverage recorded in 0428-424 addresses the former blocker.
+
+## Acceptance record
+
+Independent review confirmed the runnable-parent guard, canonical alias suggestions and existing flag tolerance. The four CLI shards and the selected Docker and rootless Podman checks passed on the integrated head. [Run 47220646430](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430).

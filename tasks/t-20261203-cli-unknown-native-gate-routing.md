@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Make the existing Docker and rootless-Podman data-capabilities checks execute for the source coverage row added for…
 kanban_title: 0428-424 · route cmd/baha/ux.go to native
 priority: ""
@@ -19,8 +19,8 @@ prs: ["mcpdev80/baseharbor#1912"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47220646430", "https://github.com/mcpdev80/baseharbor/commit/df305bbdd048bf12addcb074aeb0b46e2bdd7eb2"]
 active_pr: 1912
 head_sha: 4df0a6997fe18d744230537f813a9c5627401c18
 kanban_scope: [scripts/pr-gate-coverage.json]
@@ -29,15 +29,18 @@ kanban_followup_needed: ""
 merge_heads: ["mcpdev80/baseharbor#1912@9b016b658ffa99efc92a51840fdf772bd1f11f35"]
 ---
 
-- [ ] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430), [proof 2](https://github.com/mcpdev80/baseharbor/commit/df305bbdd048bf12addcb074aeb0b46e2bdd7eb2)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -79,3 +82,7 @@ Make the existing Docker and rootless-Podman data-capabilities checks execute fo
 ## Current exact integration
 
 Core [#1912](https://github.com/mcpdev80/baseharbor/pull/1912) merged into develop from `9b016b658ffa99efc92a51840fdf772bd1f11f35` as `df305bbdd048bf12addcb074aeb0b46e2bdd7eb2`. The exact pull-request run executed both Docker and rootless Podman data-capabilities checks successfully, together with the four CLI shards and PR Selected Checks. [Hosted run 47220646430](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430).
+
+## Acceptance record
+
+Independent review confirmed the existing Docker and rootless Podman mappings on the integrated candidate. Both data-capabilities checks and the required aggregate completed successfully on its exact head. [Run 47220646430](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430).
