@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codeman-b0a7d886
-kanban_status: active
-kanban_lane: active
+owner: luna-quality
+kanban_status: review
+kanban_lane: review
 kanban_summary: Make the existing Docker and rootless-Podman data-capabilities checks execute for the source coverage row added for…
 kanban_title: 0428-424 · route cmd/baha/ux.go to native
 priority: ""
@@ -22,24 +22,24 @@ wait_reason: ""
 resolution: ""
 evidence: []
 active_pr: 1912
-head_sha: e67dbd43b7c7a92e4c236efd33c7157a844bbfcc
+head_sha: 4df0a6997fe18d744230537f813a9c5627401c18
 kanban_scope: [scripts/pr-gate-coverage.json]
 kanban_acceptance: ["Continue only the existing PR #1912 after refreshing its live head and develop base. Preserve the existing source.cmd_baha_ux_go component row and its Docker/Podman data-capabilities surfaces.", "In scripts/pr-gate-coverage.json, add source.cmd_baha_ux_go to source_components for the existing native/docker/data-capabilities and native/podman/data-capabilities checks. Keep the change limited to these two existing mappings; do not add gates or alter workflow files.", "On the resulting exact PR head, show that the existing native gate planner selects both data-capabilities checks, then record terminal passing results for those Docker and rootless-Podman jobs and PR Selected Checks. Keep the PR open and unaccepted for independent Quality review."]
 kanban_followup_needed: ""
 codeman_claim: b0a7d886-ffb3-408d-b8f2-8a08edba9ee5
 ---
 
-- [ ] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Owner:** codeman-b0a7d886  
+    **Owner:** luna-quality  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codeman-b0a7d886  
+**Owner:** luna-quality  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
