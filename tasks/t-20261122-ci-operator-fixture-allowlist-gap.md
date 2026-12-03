@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
 kanban_title: 0428-250 · config-matrix bootstrap root
 priority: high
@@ -23,10 +23,10 @@ wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd", "https://github.com/mcpdev80/baseharbor-demo/pull/170", "https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47220919583", "https://github.com/mcpdev80/baseharbor-demo/commit/d998f74cff578c5c4c0cb931721cd34c2909bae7"]
 kanban_owner_hold: true
-kanban_followup_needed: ""
+kanban_followup_needed: "Demo #186 passed Config Matrix, but the readiness command does not yet inherit BASEHARBOR_DEMO_ALLOWED_PROJECT_ROOT as required by acceptance criterion 1."
 ---
 
-- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/review #view/review #area/ci #area/testing #kind/bug
+- [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
@@ -34,7 +34,7 @@ kanban_followup_needed: ""
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
@@ -170,4 +170,4 @@ The older Aufbereitung note referring to a `kein Voll-CI` constraint is supersed
 
 ## Current integration evidence
 
-[Demo #186](https://github.com/mcpdev80/baseharbor-demo/pull/186) merged to develop at `d998f74cff578c5c4c0cb931721cd34c2909bae7` from exact reviewed head `c51374006900b9cef5622d0b1ab21057dfda7b72` against `7b6e5a0de6e59b0c7a0b693f87e9e83114bcddd3`. Its complete diff contains only `tests/config-matrix/run.sh`. The [required pull-request run](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47220919583) selected and executed `config-matrix` successfully. The reused helper runs the consented bootstrap in its registered project root and runs the readiness check from the same directory. The environment binding applies to the bootstrap mutation; review the card's wording about the readiness command before acceptance.
+[Demo #186](https://github.com/mcpdev80/baseharbor-demo/pull/186) merged to develop at `d998f74cff578c5c4c0cb931721cd34c2909bae7` from exact reviewed head `c51374006900b9cef5622d0b1ab21057dfda7b72` against `7b6e5a0de6e59b0c7a0b693f87e9e83114bcddd3`. Its complete diff contains only `tests/config-matrix/run.sh`. The [required pull-request run](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47220919583) selected and executed `config-matrix` successfully. The reused helper runs the consented bootstrap in its registered project root and runs the readiness check from the same directory. The helper binds the allowed-root environment variable for the bootstrap mutation only. The readiness command has the same current directory but lacks that binding, so acceptance criterion 1 remains open.
