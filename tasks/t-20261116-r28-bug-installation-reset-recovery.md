@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codeman-15b4b9c0
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "baha destroy --yes selects all owned resources, asks for two current-plan confirmations plus deletion consent, but aborts…"
 kanban_title: 0428-287 · Unblock full installation rese
 priority: critical
@@ -28,20 +28,21 @@ kanban_acceptance: ["Address exact-head REVISE: Independent review found a routi
 quality_revise_head: 82f4caca951ced089baeb68c7b624b85b113e9a4
 merge_heads: []
 codeman_claim: 15b4b9c0-bf7e-4e62-90b6-a3804962360e
+kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 15b4b9c0-bf7e-4e62-90b6-a3804962360e"
 ---
 
-- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/planned #view/planned #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-15b4b9c0 · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codeman-15b4b9c0  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
 **Source:** 
