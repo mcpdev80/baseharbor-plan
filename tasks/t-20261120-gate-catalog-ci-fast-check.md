@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Re-qualify the already-landed v0.4.28 ci-fast-check route on the current BaseHarbor develop head and publish exact-run evidence.…
 kanban_title: "0428-205 · Gate catalog: ci-fast-check"
 priority: normal
@@ -24,19 +24,20 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "h
 kanban_repository: mcpdev80/baseharbor-plan
 kanban_scope: [evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md]
 kanban_acceptance: ["Read the current BaseHarbor develop SHA and verify that atomic/static/ci-fast-check is registered for v0.4.28, dispatched by pre-release-runtime-suite, and uses scripts/ci-fast-check.sh as its sole test-selection source.", Run the existing supported static ci-fast-check route against the exact recorded develop SHA. The run must execute the uncatalogued-test regression and demonstrate its expected missing-catalog-ID failure behavior within the regression harness., "Record the exact test ID, catalog row, workflow trigger, candidate SHA, run URL, and actual outcome. Do not rely on historical PR #1746 evidence.", "Write only the specified evidence file in baseharbor-plan and publish it after python3 scripts/plan.py render and python3 scripts/plan.py check pass. Do not modify product code, workflows, or open a replacement PR."]
-codeman_claim: 51357fef-cff4-4abb-859a-32b680615949
-kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 51357fef-cff4-4abb-859a-32b680615949"
+codeman_claim: ""
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/planned #area/ci #kind/bug
+- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
