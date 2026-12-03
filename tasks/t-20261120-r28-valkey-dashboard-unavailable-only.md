@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-4bb402f2
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-183 · valkey dashboards gate
 priority: ""
@@ -24,22 +24,21 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 kanban_followup_needed: ""
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile exact PR #1714 head 67495fde96837846d9d2b26e8db5ad93b7b7c988 and merge commit 5ca8420c1814f25bea6404e55fd054c60746eae5 against 0428-183 acceptance. Verify from the merged diff whether Valkey dashboard availability has a real configured-and-verified producer; compare existing exact-head CI and independent-review evidence with the required three-state behavior.", "Return the smallest factual follow-up for Planning, including unresolved review findings or missing evidence. Preserve dependencies and open acceptance. Read-only Plan/Git/GitHub queries only; do not edit branches, start tests or CI, accept, or merge."]
-codeman_claim: ""
+codeman_claim: 4bb402f2-17c7-4eac-8c7c-94b51a7f657f
 ---
 
-- [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** codeman-4bb402f2  
     **PR:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44853938826)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261121-loki-verify-probe](t-20261121-loki-verify-probe.md), [t-20261120-r28-cli-shard-operator-env](t-20261120-r28-cli-shard-operator-env.md)  
-**Owner:** unassigned  
+**Owner:** codeman-4bb402f2  
 **Priority:** not set  
 **PRs:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714)  
 **Source:** 
