@@ -1,17 +1,17 @@
 ---
 id: t-20261124-gate-catalog-baseline-1816
 card_number: "0428-261"
-card_short_title: "add 3 Trusted Plan rows to"
+card_short_title: "Perses Trusted Plan baseline"
 type: task
-areas: []
+areas: [ci, observability]
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
 kanban_status: review
 kanban_lane: review
-kanban_summary: "One or two sentences: the observable outcome."
-kanban_title: 0428-261 · add 3 Trusted Plan rows to
+kanban_summary: "Make the changed Perses and environment source paths in Core #1816, #1810 and #1809 discoverable to the existing Docker and…"
+kanban_title: 0428-261 · Perses Trusted Plan baseline
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -23,7 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md", "https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f", "https://github.com/mcpdev80/baseharbor/pull/1816"]
 ---
 
-- [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/review #view/review #area/ci #area/observability #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1816)  
@@ -40,37 +40,17 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Make the changed Perses and environment source paths in Core #1816, #1810 and #1809 discoverable to the existing Docker and rootless Podman data-capabilities checks.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+Core #1817 adds the seven source records in `scripts/pr-gate-coverage.json`. It uses the two existing data-capabilities checks. Product code, workflow definitions and gate scope remain outside this card.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
-
-## Required checks
-
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
-
-
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Handoff must identify exact source SHA, test -> CI gate -> trigger -> actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
-
-## Dependencies and file ownership
-
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Verify the catalog on the final #1817 head and verify that the integrated seven records reference the intended source files and existing gates.
+- Record exact-head hosted qualification for #1817 or recover the corresponding exact integration receipt. Evidence from draft head `3bae61a7` covers that draft only.
+- Verify how the consuming PRs select their required checks. Keep individual Perses and environment product acceptance on the consuming cards.
 
 ## Handoff
 

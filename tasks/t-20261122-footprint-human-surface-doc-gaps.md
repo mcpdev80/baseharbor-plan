@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-246 · footprint human doc gaps
 priority: normal
@@ -21,18 +21,18 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5"]
-progress_source: symphony
 ---
 
-- [ ] t-20261122-footprint-human-surface-doc-gaps · Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract #task #release/v0-4-28 #status/review #view/review #area/cli #area/documentation #kind/maintenance
+- [ ] t-20261122-footprint-human-surface-doc-gaps · Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/documentation #kind/maintenance
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
@@ -71,6 +71,6 @@ scope-clean (files==nur presenter); cd9cc-run green aber stale; final-hop auf 78
 
 ## Live reconciliation (2026-12-03)
 
-- PR #1773 is `MERGED` to `develop`: source head `e5a82c2e43b0b611059becd43db9d597d5fb2ecd`, merge commit `b3df96348a9c56de00d67a060c9a5f0ddf6593d5`. Its diff adds presenter comments for the machine/human label mapping and omitted fields; independently verify the two acceptance points against the integrated source before acceptance.
+- PR #1773 is `MERGED` to `develop`: source head `e5a82c2e43b0b611059becd43db9d597d5fb2ecd`, merge commit `b3df96348a9c56de00d67a060c9a5f0ddf6593d5`. The integrated presenter extracts the existing mapping into `renderProviderStateLabel` and documents the JSON/MCP fields in a source comment. The visible CLI output still needs a short note explaining where to find scope and ownership.
 - PR #1783 is `MERGED` to `codex/0428-237-exact-native-runtime`, not `develop`; it is not a develop integration witness for this card.
-- GitHub currently exposes no reviews for #1773 and reports no checks on its branch. Keep Review pending independent acceptance of the integrated commit; do not infer Done from the merge alone.
+- The [archived exact-head check summary](../evidence/r28-welle5-2026-11-23/sweep-1773/final-hop-f50b.md) covers the earlier presenter change. Keep the remaining user-facing explanation on this card, in the footprint help or human rendering, with the JSON/MCP contract preserved.

@@ -171,3 +171,7 @@ The older Aufbereitung note referring to a `kein Voll-CI` constraint is supersed
 ## Current integration evidence
 
 [Demo #186](https://github.com/mcpdev80/baseharbor-demo/pull/186) merged to develop at `d998f74cff578c5c4c0cb931721cd34c2909bae7` from exact reviewed head `c51374006900b9cef5622d0b1ab21057dfda7b72` against `7b6e5a0de6e59b0c7a0b693f87e9e83114bcddd3`. Its complete diff contains only `tests/config-matrix/run.sh`. The [required pull-request run](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47220919583) selected and executed `config-matrix` successfully. The reused helper runs the consented bootstrap in its registered project root and runs the readiness check from the same directory. The helper binds the allowed-root environment variable for the bootstrap mutation only. The readiness command has the same current directory but lacks that binding, so acceptance criterion 1 remains open.
+
+## Demo follow-through
+
+The follow-through scopes the same temporary project directory and READY fixture variable to both consented `baha up` and `baha doctor`. The Config Matrix must pass on the final candidate before acceptance. [Demo #191](https://github.com/mcpdev80/baseharbor-demo/pull/191).
