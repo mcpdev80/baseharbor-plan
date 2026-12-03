@@ -1,7 +1,7 @@
 ---
 id: t-20261120-r28-restart-persist-signal-dump
-card_number: "0428-189"
-card_short_title: "restart drops signal state"
+card_number: 0428-189
+card_short_title: restart drops signal state
 type: bug
 areas: []
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-189 · restart drops signal state
 priority: ""
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Independent prework for 0428-189 only: inspect the current signal registry dump/reload path and its tests on develop. Map the exact persisted fields and reconstruction order (id, target, class, scope), identify existing coverage and the narrow regression fixture needed for a fresh process state, and distinguish conclusions that depend on the 0428-078 schema change.", "Keep dependency on 0428-078 unchanged. Return an evidence-based implementation/test plan and any questions that must wait for the owner schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Owner:** unassigned  
