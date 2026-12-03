@@ -1,15 +1,15 @@
 ---
 id: t-20261203-cli-unknown-native-gate-routing
-card_number: "0428-424"
-card_short_title: "route cmd/baha/ux.go to native"
+card_number: 0428-424
+card_short_title: route cmd/baha/ux.go to native
 type: task
 areas: []
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-b0a7d886
+kanban_status: active
+kanban_lane: active
 kanban_summary: Make the existing Docker and rootless-Podman data-capabilities checks execute for the source coverage row added for…
 kanban_title: 0428-424 · route cmd/baha/ux.go to native
 priority: ""
@@ -26,20 +26,20 @@ head_sha: e67dbd43b7c7a92e4c236efd33c7157a844bbfcc
 kanban_scope: [scripts/pr-gate-coverage.json]
 kanban_acceptance: ["Continue only the existing PR #1912 after refreshing its live head and develop base. Preserve the existing source.cmd_baha_ux_go component row and its Docker/Podman data-capabilities surfaces.", "In scripts/pr-gate-coverage.json, add source.cmd_baha_ux_go to source_components for the existing native/docker/data-capabilities and native/podman/data-capabilities checks. Keep the change limited to these two existing mappings; do not add gates or alter workflow files.", "On the resulting exact PR head, show that the existing native gate planner selects both data-capabilities checks, then record terminal passing results for those Docker and rootless-Podman jobs and PR Selected Checks. Keep the PR open and unaccepted for independent Quality review."]
 kanban_followup_needed: ""
+codeman_claim: b0a7d886-ffb3-408d-b8f2-8a08edba9ee5
 ---
 
-- [ ] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** codeman-b0a7d886  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** codeman-b0a7d886  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
