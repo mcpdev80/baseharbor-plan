@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-21d5dc54
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-192 · registry has no lock
 priority: ""
@@ -23,21 +23,20 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Independent prework for 0428-192 only: inspect registry file mutation and current callers/tests on develop. Map every read-modify-write path, identify whether a lock, atomic rename, or existing serialization guard is actually present, and propose a deterministic two-writer regression with the exact survival/failure assertion.", "Keep dependency on 0428-078 unchanged and do not alter its shared registry schema. Report an evidence-based implementation plan, explicitly flagging questions that require the owner schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: ""
+codeman_claim: 21d5dc54-1f79-4c55-8c85-f47c2eac30b8
 ---
 
-- [ ] t-20261120-r28-signalregistry-race · The signal registry has no cross-process guard, so two concurrent writers overwrite each other. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-signalregistry-race · The signal registry has no cross-process guard, so two concurrent writers overwrite each other. #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-21d5dc54  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** unassigned  
+**Owner:** codeman-21d5dc54  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
