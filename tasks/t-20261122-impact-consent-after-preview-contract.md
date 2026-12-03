@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: Define and enforce one consent contract for env destroy so that an impact consent produced by a preview is still authoritative…
 kanban_title: 0428-226 · impact consent validated after
 priority: ""
@@ -21,22 +21,21 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627"]
-kanban_followup_needed: ""
+kanban_followup_needed: "Owner disposition is required: register the v0.4.28 Docker and rootless-Podman coreless-lifecycle gates, obtain passing exact-candidate runs, and resolve the keeper #2 runtime/test mismatch. Preserve PR #1627; do not reimplement the consent change."
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile exact PR #1627 head fe4027f7986502a825b2c701fb53725f39434435 and merge commit acc343239681feb235a33cf00c8ea754c537291f against 0428-226 acceptance. Inspect the published evidence and actual Docker/rootless-Podman coreless-lifecycle jobs for TestEnvironmentDestroyNativeLifecycle, including whether the test executed or skipped and whether the stale-impact-consent finding was resolved at the exact candidate.", "Return the smallest factual follow-up for Planning, preserving the original acceptance and open status. Read-only Plan/Git/GitHub queries only; do not edit branches, start tests or CI, accept, or merge."]
 codeman_claim: 29eb2de2-4153-491d-995c-73bb6469cf5c
 ---
 
-- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
