@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
+kanban_status: review
 blocker: ""
-kanban_lane: active
+kanban_lane: review
 kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption…"
 kanban_title: 0428-326 · consume never-delivered proof
 priority: normal
@@ -28,7 +28,7 @@ kanban_acceptance: ["Continue only existing PR #1868 and its published remote br
 progress_source: symphony
 ---
 
-- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
@@ -36,7 +36,7 @@ progress_source: symphony
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** normal  
