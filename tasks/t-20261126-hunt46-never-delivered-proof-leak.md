@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
+kanban_status: active
 blocker: ""
-kanban_lane: review
+kanban_lane: active
 kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption…"
 kanban_title: 0428-326 · consume never-delivered proof
 priority: normal
@@ -25,9 +25,10 @@ active_pr: 1868
 head_sha: 4ea555ea092674002308257813a7e995212a364d
 kanban_scope: [cmd/baha/app_runtime_retirement.go, cmd/baha/w341_never_delivered_retire_proof_test.go, scripts/pr-gate-coverage.json]
 kanban_acceptance: ["Continue only existing PR #1868 and its published remote branch. Fetch fresh origin/develop and recheck PR head and dependency. Integrate with a normal merge; stop on semantic conflict.", "Preserve the proof consumption behavior, focused regression coverage and exact previously authorized coverage rows. Run focused applicable checks only.", "Push normally to w341-0428-326-proofleak if the candidate is clean. No acceptance, merge into develop, new PR, workflow-wide dispatch or other write scope. Record the exact handoff."]
+progress_source: symphony
 ---
 
-- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
@@ -35,7 +36,7 @@ kanban_acceptance: ["Continue only existing PR #1868 and its published remote br
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** normal  
