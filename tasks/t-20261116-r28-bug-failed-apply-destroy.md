@@ -7,9 +7,9 @@ areas: [deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (CI disposition)
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: A failed baha app apply may register a DEGRADED deployment without a materialized application runtime; baha app destroy --yes…
 kanban_title: 0428-286 · Recover failed apply destroy
 priority: critical
@@ -23,20 +23,21 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46697287939"]
 active_pr: 1929
 head_sha: f748037466ea0f98b0c60cafe085aacfc67f32f3
+kanban_followup_needed: "PR #1929 head f7480374 has failing run 46697287939: PR Selected Checks and Native gate plan fail because the trusted planner artifact is stale; native gates did not execute. The read-only handoff also records concrete correctness findings in provider ownership, empty capabilities, broker retention and missing-proof handling. Resolve these on the existing PR and obtain exact-head checks before independent review."
 ---
 
-- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/review #view/review #area/deployment #kind/bug
+- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/planned #view/planned #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (CI disposition) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (CI disposition)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 
