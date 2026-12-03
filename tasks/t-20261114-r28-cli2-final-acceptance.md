@@ -7,9 +7,9 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-7cf5ba7d
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Coordinate final review and acceptance. Follow the owner working brief, command mapping and code entry index; revalidate current…"
 kanban_title: 0428-071 · Coordinate final review and
 priority: high
@@ -23,22 +23,21 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Build a read-only evidence map for the final 0.4.28 CLI acceptance against the published owner brief, command map, code entry index, and current dependent cards.", "Map the 154-command migration and safety matrix, local/remote/runtime evidence, documentation, and CI-routing criteria to existing sources and current evidence; mark what remains gated by each open prerequisite.", "Keep dependencies on 0431-008, 0428-058, 0428-070, and 0428-055 unchanged. No reviews, tests, CI, edits, acceptance, merges, or release actions."]
-codeman_claim: ""
+codeman_claim: 7cf5ba7d-8572-46f4-ae20-ec1de8c2fca7
 ---
 
-- [ ] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-7cf5ba7d · **Priority:** high  
     **Needs:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md)  
 **Required by:** [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md), [t-20261114-r28-cli2-coordination](t-20261114-r28-cli2-coordination.md)  
-**Owner:** unassigned  
+**Owner:** codeman-7cf5ba7d  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
