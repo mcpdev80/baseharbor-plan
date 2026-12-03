@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-439dd326
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-193 · two write paths one signal
 priority: ""
@@ -23,21 +23,20 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Independent prework for 0428-193 only: inspect both public registry mutation entry points and their validators on develop. Map where validation differs and identify the smallest shared-writer seam and same-mutation regression needed to prove both entry points produce the same error and stored record.", "Keep dependency on 0428-078 unchanged. Report which findings depend on its target/state-root schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: ""
+codeman_claim: 439dd326-5512-454f-a602-2d99d9691b5c
 ---
 
-- [ ] t-20261120-r28-signal-one-active-write-path · Update and UpdateSignal are two live paths that write the same signal with different guarantees. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-signal-one-active-write-path · Update and UpdateSignal are two live paths that write the same signal with different guarantees. #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-439dd326  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** unassigned  
+**Owner:** codeman-439dd326  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
