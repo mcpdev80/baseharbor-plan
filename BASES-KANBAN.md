@@ -1,16 +1,19 @@
 # BaseHarbor public product board
 
+Start with [HOME.md](HOME.md) for repository navigation, [WORKFLOW.md](WORKFLOW.md)
+for contributor guidance, and [AGENTS.md](AGENTS.md) for repository rules.
+
 Open [BaseHarbor.base](BaseHarbor.base) with Obsidian 1.15+ and the core Bases plugin.
 
 Each task Markdown note is one public product card. Plan preserves the product
 contract, stable IDs, dependencies, releases, acceptance and evidence.
-Symphony owns internal assignments and execution. This board shows the
-aggregate public milestone, without internal owners, sessions, handoffs,
-retries or temporary execution failures.
+This board records aggregate public product milestones. Updating a card does
+not automatically hand work to an execution system.
 
 The public lifecycle is **Planned**, **In Progress**, **Review**, **Blocked**
-and **Done**. Internally Ready maps to public Planned. When several internal
-work packages implement one public card, publish their aggregate progress;
+and **Done**. A task whose dependencies are accepted and whose release is
+active appears as Ready in the generated board and maps to public Planned.
+When a public card spans several deliverables, publish aggregate progress;
 Review requires all required work to be ready for acceptance. Blocked is only
 for a relevant product blocker. Done requires satisfied acceptance criteria,
 successful mandatory checks, authorized acceptance and actual integration.
@@ -24,13 +27,13 @@ derives display fields such as `kanban_title` and `kanban_summary`; do not use
 them as a second source of product state.
 
 The v0.4.28 view groups the open cards by the five public milestones. Done
-shows accepted completions published by Symphony. Previously closed cards,
+shows accepted product completions. Previously closed cards,
 including superseded and dropped work, remain in **Alle Details**. The formula
 columns display status without writing changes back into card frontmatter.
 
 Card properties include `kanban_title` (display title), `id`, `priority`,
-`areas` and `kanban_summary`. The public `owner` field is not an internal
-worker assignment. Native Kanban cannot collapse columns; inactive states are
+`areas` and `kanban_summary`. The public `owner` field records product
+accountability. Native Kanban cannot collapse columns; inactive states are
 shown in separate inventory views/count tables instead. For wider columns use
 Kanban view settings > Column width in Obsidian (officially supported).
 

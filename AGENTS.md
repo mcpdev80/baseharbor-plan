@@ -1,5 +1,9 @@
 # AGENTS.md
 
+For the contributor workflow, see [WORKFLOW.md](WORKFLOW.md). For the public
+board and its navigation, see [BASES-KANBAN.md](BASES-KANBAN.md) and
+[HOME.md](HOME.md).
+
 ## Mandatory test-to-CI routing for every task (Owner decision 2026-11-07)
 
 Whenever implementation adds or changes a test, the same task owns its executable CI coverage before acceptance: identify the exact test name/package and requirements, register it with an existing selected check or native gate, and prove which source changes or integration events select that check. A green unit CI alone does **not** qualify a Docker, Podman/Quadlet, real database, remote Connector or cross-repository journey. Existing package-wide discovery is valid only when the test actually runs with its needed fixture and does not skip. Use native runtime gates for both relevant families and the existing develop-branch acceptance/release qualification for cross-repository workflows; PR CI remains focused on independently runnable tests. Do not add a parallel pipeline or blanket full-matrix PR tests.
@@ -16,10 +20,10 @@ Every acceptance record must state test → check/gate → trigger → execution
 ## Public product planning
 
 This repository publishes product requirements, release scope, public
-milestones and verified evidence. The internal Symphony board owns work
-assignments and the execution lifecycle. Product requirements and release
-notes remain authoritative in this repository. Historical planning work
-remains available in Git.
+milestones and verified evidence. Product requirements and release notes are
+authoritative here. Historical planning work remains available in Git. Plan
+updates publish public product milestones only; they do not automatically
+dispatch or hand work to an execution system.
 
 Read a card with `python3 scripts/plan.py show <id>`. Follow its linked
 release, dependencies and public acceptance criteria. Product engineering
@@ -41,22 +45,22 @@ For product work, follow the binding [BaseHarbor CI execution discipline](https:
   review evidence and release history.
 - Read the current main branch before editing. Render and validate with
   `python3 scripts/plan.py render` and `python3 scripts/plan.py check`.
-- Plan is the public product board; Symphony owns internal assignments and
-  execution. Publish only aggregate public milestones: Ready → Planned,
+- Plan is the public product board. Publish only aggregate public milestones:
+  Ready → Planned,
   implementation begun → In Progress, acceptance-ready → Review, relevant
   product blocker → Blocked, and accepted, checked and integrated → Done.
-  Keep retries, worker changes, temporary failures and private handoffs in
-  Symphony. See [KANBAN-GUIDE.md](KANBAN-GUIDE.md) for multi-package mapping.
+  See [KANBAN-GUIDE.md](KANBAN-GUIDE.md) for multi-package mapping.
 - `kanban_status` is the published milestone and `kanban_lane` is a generated
   display field. Keep product requirements, dependencies, releases and
   acceptance evidence in the public task records.
 - Publish a successful integration only after independent acceptance,
   mandatory checks and verified merge of the reviewed head.
-- Use a normal Git update and reconcile concurrent changes. Keep
-  deployment execution and internal sessions in Symphony.
+- Use normal Git history and reconcile concurrent changes. Deployment and
+  runtime execution remain outside this public planning repository.
 
-Read [BASES-KANBAN.md](BASES-KANBAN.md) for the board and [HOME.md](HOME.md)
-for product planning navigation.
+Read [WORKFLOW.md](WORKFLOW.md) for contributor guidance,
+[BASES-KANBAN.md](BASES-KANBAN.md) for the board, and [HOME.md](HOME.md) for
+product planning navigation.
 
 ## Recurring release cards
 
