@@ -88,4 +88,4 @@ Flash verifizierte END für w478; die Session ist idle. Die Diagnose ist im Plan
 
 ## Ablösung — 2026-12-04
 
-Der historische Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb` und Base `96f18baafd6cf25705a6c6c13324ca5de06324a9` sind durch den aktuellen Head/Run in 0428-325 überholt. Die wesentliche semantische Gefahr — ein Develop-Sync kann den runnable-parent-Guard und seine Tests entfernen — bleibt dort ausdrücklich erhalten. Der aktuelle Run ist noch offen; diese Diagnose ist keine Qualifikation.
+Der historische Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb` und Base `96f18baafd6cf25705a6c6c13324ca5de06324a9` sind durch den aktuellen Head/Run in 0428-325 überholt. Die wesentliche semantische Gefahr — ein Develop-Sync kann den runnable-parent-Guard und seine Tests entfernen — bleibt dort ausdrücklich erhalten. Der exakte [Run 47220646430](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430) war erfolgreich. [Core #1912](https://github.com/mcpdev80/baseharbor/pull/1912) wurde aus Head `9b016b658ffa99efc92a51840fdf772bd1f11f35` als `df305bbdd048bf12addcb074aeb0b46e2bdd7eb2` integriert. Der Qualifikationsnachweis gehört zu 0428-325.
