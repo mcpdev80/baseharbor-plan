@@ -8,36 +8,33 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Self-update verifies the candidate's actual release version from baha version -o json, so harmless changes to human-readable…"
 kanban_title: 0428-418 · candidate version JSON
 priority: high
-depends_on: [t-20261125-hunt47-version-gate-error-surface]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1932"]
 sources: []
-blocker: "PR #1932 implementation is complete, but same-PR Trusted Plan coverage and candidate checks cannot be completed while 0428-351 owns the shared coverage catalog; 0428-351 is itself blocked by 0428-422. Resume this PR after the linked CI follow-up releases the catalog, then add its rows and qualify the exact new head."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832186386"]
-blocked_by: [t-20261125-hunt47-version-gate-error-surface]
+blocked_by: []
 ---
 
-- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/blocked #view/blocked #kind/bug
+- [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
-    **Blocker:** PR \#1932 implementation is complete, but same-PR Trusted Plan coverage and candidate checks cannot be completed while 0428-351 owns the shared coverage catalog; 0428-351 is itself blocked by 0428-422. Resume this PR after the linked CI fol…  
-    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46832186386)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-**Blocker follow-ups:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Depends on:** none  
 **Priority:** high  
 **PRs:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
 **Source:** 
@@ -51,7 +48,7 @@ Self-update verifies the candidate's actual release version from `baha version -
 
 - In scope: `cmd/baha/update_mutation.go` and `cmd/baha/update_mutation_test.go`; call the candidate with `version -o json`, decode its machine-readable `version` field, normalize it against the requested target, and reject malformed, absent, or mismatching values. Update the existing candidate-script fixtures and add focused positive/negative regressions.
 - Out of scope: writer-release stamps and version-gate remediation text (remain under 0428-347); unrelated update/install behavior; `.github/**` changes.
-- Same-PR coverage: implement code and tests immediately in the isolated product branch. Add only the exact Trusted Plan coverage rows this candidate requires to its same product PR after active card 0428-351 releases the shared `scripts/pr-gate-coverage.json` write set; do not make catalog work a prerequisite to code/test progress, and do not create a separate catalog PR.
+- Same-PR coverage: use the existing trusted CLI package route for both scoped Go files and confirm execution on the exact candidate. The version-gate remediation work in 0428-351 covers a separate behavior.
 
 ## Acceptance
 
@@ -101,3 +98,7 @@ PR #1932 is OPEN, non-draft at exact head 63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f
 ## Follow-up disposition — 2026-12-02
 
 The prepared handoff for claim `1564bbb5-da03-46fe-b859-c7d49efd33e5` is resolved by existing follow-up card 0428-351, which owns the shared coverage-catalog dependency needed by PR #1932. Current PR #1932 is OPEN at `63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f71`; exact-head run 46832186386 is terminal SUCCESS, but Candidate-added checks and PR Exact Candidate were SKIPPED and required coverage rows remain absent. Card 0428-351 is Blocked by existing 0428-422. No duplicate follow-up is needed. Keep this card Blocked by 0428-351 until it is accepted; then add the rows to this same PR and obtain exact-head qualification.
+
+## Current qualification
+
+At [Core #1932](https://github.com/mcpdev80/baseharbor/pull/1932) head `abf1e01aa805415d404208de271475b1ae98c9d4`, the trusted plan resolves both scoped files through CLI package discovery. The [exact pull-request run](https://github.com/mcpdev80/baseharbor/actions/runs/47222018374) passed all four CLI test shards and PR Selected Checks. The plan selects no native gates for this change. The earlier catalog reservation does not block the ordinary Go-package route. Reconfirm current base and required checks before integration.

@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: "One definition of the \"real HTTP probe\" behind the Perses three-state status. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-263 · status probe not the verifier
 priority: high
-depends_on: [t-20261120-r28-perses-status-never-verified, t-20261126-hunt46-collectable-orphans-reserved-namespace]
+depends_on: [t-20261120-r28-perses-status-never-verified, t-20261202-affected-go-shells]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1887"]
 sources: []
@@ -28,14 +28,14 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
     **Priority:** high  
     **PR:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
+    **Needs:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
+**Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md)  
 **Required by:** [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md), [t-20261124-r28-perses-two-status-faces-disagree](t-20261124-r28-perses-two-status-faces-disagree.md)  
 **Priority:** high  
 **PRs:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
@@ -90,3 +90,7 @@ The additional hosted RED requirement stated in the earlier PO note is withdrawn
 ## Preserved dependency record
 
 Depends on blocked card 0428-327 for the Owner-scope zsh/fish runner correction. w532 forensic evidence confirms both added verifier tests run GREEN against the existing develop implementation; the card acceptance contract does not require a separate hosted RED. PR #1887 remains OPEN@835b9106ca804dbdbfd2550d1da5f456b520ca7d, BEHIND develop; run 46670885564 failed in Affected Go packages (zsh unavailable) and PR Selected Checks. After 0428-327 resolves: merge origin/develop normally, refresh exact head, obtain applicable Hosted checks including PR Selected Checks and independent review before acceptance.
+
+## Current CI dependency
+
+The [exact #1887 run](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564) failed in Affected Go packages because its runner lacked zsh. Track that prerequisite directly as [0428-420](t-20261202-affected-go-shells.md). The separate 0428-327 orphan-collection change shares this CI requirement and supplies no behavior used by the Perses probe. Keep the existing probe acceptance criteria and Owner workflow scope.
