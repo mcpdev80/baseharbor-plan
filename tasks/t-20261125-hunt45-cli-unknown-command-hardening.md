@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-1a35a962
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -27,23 +27,22 @@ kanban_scope: [cmd/baha/ux.go, internal/cli/cli.go, internal/cli/cli_test.go]
 kanban_acceptance: ["Continue the existing PR #1912 from the specified exact head. Route unknownOptionUsage through the same hint construction used by unknown-command and help-path handling. Keep the executable runnable-parent exit-2 and suggestion regression green.", Limit edits to the three assigned paths. Preserve the existing blank-Hint guard and authorized additive CI coverage row without editing either. Use only affected local checks and the ordinary selected PR checks after a narrow update. Record a terminal handoff for independent Quality review.]
 quality_revise_head: b5155cb7f4a98f434801b3a9e744e1765592e8fb
 merge_heads: []
-codeman_claim: ""
+codeman_claim: 1a35a962-8368-4e9b-9af2-da3047efa8e2
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** codeman-1a35a962  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** codeman-1a35a962  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
