@@ -10,13 +10,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
+| active | 10 |
 | review | 30 |
 | wait | 3 |
 | blocked | 7 |
 | ready | 8 |
 | queued | 25 |
-| waiting | 193 |
+| waiting | 194 |
 | backlog | 7 |
 | closed | 547 |
 
@@ -26,7 +26,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261102-rcptlink-task](../tasks/t-20261102-rcptlink-task.md) | Receipt post-run writer: add single `Resolves #<issue>` link to merged PRs so tasklink auto-resolves green | active | not set | ornith (rcptlink) | — | [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267), [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268), [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269), [baseharbor#1270](https://github.com/mcpdev80/baseharbor/pull/1270), [baseharbor#1271](https://github.com/mcpdev80/baseharbor/pull/1271), [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274), [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275) |
 | [t-20261114-r28-cli2-cli-docs](../tasks/t-20261114-r28-cli2-cli-docs.md) | CLI redesign: Document and test guided paths | active | high | codeman-13ea13c3 | [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md) (open) | — |
-| [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md) | CLI redesign: Register unified command tree | active | high | codeman-9e15bff0 | [t-20261114-r28-cli2-app-data](../tasks/t-20261114-r28-cli2-app-data.md) (open), [t-20261114-r28-cli2-app-export](../tasks/t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](../tasks/t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](../tasks/t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](../tasks/t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](../tasks/t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md) (open), [t-20261114-r28-cli2-wizard-platform](../tasks/t-20261114-r28-cli2-wizard-platform.md) | — |
 | [t-20261114-r28-perses-native-proof](../tasks/t-20261114-r28-perses-native-proof.md) | Prove Perses native monitoring | active | normal | codeman-81ab2a6d | [t-20261114-r28-perses-alerts](../tasks/t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-contact-routing](../tasks/t-20261114-r28-perses-contact-routing.md) (open), [t-20261114-r28-perses-dashboard-databases](../tasks/t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](../tasks/t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md) (open), [t-20261114-r28-perses-dashboard-messaging](../tasks/t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](../tasks/t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](../tasks/t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](../tasks/t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-log-trace-dash](../tasks/t-20261114-r28-perses-log-trace-dash.md) (open), [t-20261114-r28-perses-loki-source](../tasks/t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](../tasks/t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](../tasks/t-20261114-r28-perses-tempo-source.md) | — |
 | [t-20261116-r28-bug-apply-consent-ux](../tasks/t-20261116-r28-bug-apply-consent-ux.md) | Clarify apply candidate consent | active | normal | codex-ci-backlog | — | [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918) |
 | [t-20261120-gate-catalog-ci-fast-check](../tasks/t-20261120-gate-catalog-ci-fast-check.md) | 0428-205 · Wire ci-fast-check into the release gate catalog | active | normal | codeman-674b4bf9 | — | [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774) |
