@@ -52,6 +52,7 @@ Run `baha app init` in J-Commerce, select SQL/cache/queue/metrics, confirm candi
 ## Acceptance
 
 - Destroy safely reconciles partial provider registration and removes verified exclusively app-owned records/resources. Shared/foreign/ambiguous resources remain protected and are reported. A second destroy is idempotent; app list no longer contains the failed app. Regression reproduces exact ownership error on baseline and passes on fix. Link historical v0.4.27 `t-20261104-r27-destroy-after-aborted-apply` but do not reopen that accepted card.
+- Missing runtime projection is not enough to forgive a failed native-provider detection, inventory lookup, or resource inspection; an inspection error remains ambiguous and must not authorize reclaiming the retained owner. Missing never-delivered proof alone likewise does not prove that runtime resources are absent; a repeated destroy is a no-op only when cleanup is independently established.
 - Preserve existing BaseHarbor safety, immutable candidate consent, source ownership and shared-provider isolation. Never bypass preflight or delete foreign resources.
 - Include positive/negative regressions and classify baseline-red vs candidate-green.
 
