@@ -22,6 +22,7 @@ wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt47-write-stamp-json-version.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832186386"]
 blocked_by: []
+merge_heads: ["mcpdev80/baseharbor#1932@4e75206095fa6c24f970e1677b27a7c8fbd3b2fb"]
 ---
 
 - [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/review #view/review #kind/bug
@@ -101,4 +102,4 @@ The prepared handoff for claim `1564bbb5-da03-46fe-b859-c7d49efd33e5` is resolve
 
 ## Current qualification
 
-At [Core #1932](https://github.com/mcpdev80/baseharbor/pull/1932) head `abf1e01aa805415d404208de271475b1ae98c9d4`, the trusted plan resolves both scoped files through CLI package discovery. The [exact pull-request run](https://github.com/mcpdev80/baseharbor/actions/runs/47222018374) passed all four CLI test shards and PR Selected Checks. The plan selects no native gates for this change. The earlier catalog reservation does not block the ordinary Go-package route. Reconfirm current base and required checks before integration.
+At [Core #1932](https://github.com/mcpdev80/baseharbor/pull/1932) head `abf1e01aa805415d404208de271475b1ae98c9d4`, the trusted plan resolves both scoped files through CLI package discovery. The [exact pull-request run](https://github.com/mcpdev80/baseharbor/actions/runs/47222018374) passed all four CLI test shards and PR Selected Checks. The plan selects no native gates for this change. The earlier catalog reservation does not block the ordinary Go-package route. The corrected candidate was independently reviewed and synchronized with current develop. The [exact new-base run](https://github.com/mcpdev80/baseharbor/actions/runs/47224910975) verified all four CLI shards and PR Selected Checks at `4e75206095fa6c24f970e1677b27a7c8fbd3b2fb`. The resulting development merge is `2daff52a9d6f9afc3a353e272eecdaa023074c50`.
