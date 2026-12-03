@@ -7,9 +7,9 @@ areas: [cli, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codeman-fea2a2a7
-kanban_status: active
-kanban_lane: active
+owner: luna-quality
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-247 · Add target.create authority
 priority: high
@@ -22,7 +22,7 @@ wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46839979224", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md"]
 active_pr: 1934
-head_sha: f4a906e556cb88d9be1a2c557f8a2e5de43d41c1
+head_sha: 0f06fd416ebb9a3aa97123f69a3c1850a67bcea3
 kanban_scope: [cmd/baha/main.go, cmd/baha/main_test.go, cmd/baha/target_create_authorization_test.go]
 kanban_acceptance: ["Address exact-head REVISE: Independent review found the target.create route ineffective: cliLocalWorkloadOperation returns target.create, but localWorkloadScope clears it because operatorauth.LocalWorkloadOperation excludes target.create. verifiedLocalWorkloadAuthorityWithRuntime therefore cannot issue the local-runtime grant, so the existing managed-operator authorization denial remains for the #1746 invocation. The positive test calls authorizeTargetCreation directly with a synthetic operator context and never performs target creation; the negative entrypoint test would deny before this change as well. Please implement the card's approved authorization route in-scope, prove an authorized operator completes actual target creation, and keep unauthenticated/unauthorized callers denied without persistence. Existing checks are green but do not validate this behavior.", "Address exact-head REVISE: Independent review found the target.create route ineffective: cliLocalWorkloadOperation returns target.create, but localWorkloadScope clears it because operatorauth.LocalWorkloadOperation excludes target.create. verifiedLocalWorkloadAuthorityWithRuntime therefore cannot issue the local-runtime grant, so the existing managed-operator authorization denial remains for the #1746 invocation. The positive test calls authorizeTargetCreation directly with a synthetic operator context and never performs target creation; the negative entrypoint test would deny before this change as well. Please implement the card's approved authorization route in-scope, prove an authorized operator completes actual target creation, and keep unauthenticated/unauthorized callers denied without persistence. Existing checks are green but do not validate this behavior."]
 quality_revise_head: f4a906e556cb88d9be1a2c557f8a2e5de43d41c1
@@ -30,18 +30,18 @@ merge_heads: []
 codeman_claim: fea2a2a7-fe22-42f2-a445-722e1655f041
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/active #view/active #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** codeman-fea2a2a7 · **Priority:** high  
+    **Owner:** luna-quality · **Priority:** high  
     **PR:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46839979224), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codeman-fea2a2a7  
+**Owner:** luna-quality  
 **Priority:** high  
 **PRs:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
 **Source:** 
