@@ -1,7 +1,7 @@
 ---
 id: t-20261122-impact-consent-after-preview-contract
-card_number: "0428-226"
-card_short_title: "impact consent validated after"
+card_number: 0428-226
+card_short_title: impact consent validated after
 type: task
 areas: []
 release: v0.4.28
@@ -9,30 +9,34 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Define and enforce one consent contract for env destroy so that an impact consent produced by a preview is still authoritative…
 kanban_title: 0428-226 · impact consent validated after
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1627]
+prs: ["mcpdev80/baseharbor#1627"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627"]
-kanban_followup_needed: PR #1627 merged on 2026-11-22, but GitHub currently exposes no submitted PR review and no combined status checks on the merge commit. Reconcile the card-specific Docker and Podman exact-head evidence against the merged candidate before closing; do not dispatch implementation.
+kanban_followup_needed: ""
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Reconcile exact PR #1627 head fe4027f7986502a825b2c701fb53725f39434435 and merge commit acc343239681feb235a33cf00c8ea754c537291f against 0428-226 acceptance. Inspect the published evidence and actual Docker/rootless-Podman coreless-lifecycle jobs for TestEnvironmentDestroyNativeLifecycle, including whether the test executed or skipped and whether the stale-impact-consent finding was resolved at the exact candidate.", "Return the smallest factual follow-up for Planning, preserving the original acceptance and open status. Read-only Plan/Git/GitHub queries only; do not edit branches, start tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Owner:** unassigned  
