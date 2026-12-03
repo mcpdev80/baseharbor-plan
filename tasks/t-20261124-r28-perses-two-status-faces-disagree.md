@@ -7,9 +7,9 @@ areas: [metrics, observability, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-2b6cd805
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Self-consistency of the two Perses faces in the same baha app status --json render. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-264 · two status faces disagree
 priority: ""
@@ -23,21 +23,20 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On current develop, trace both Perses status faces in one app status JSON render and record where they invoke distinct probe paths and how their verdicts can diverge.", "Map the focused existing cmd/baha tests and the narrowest scripted partial-panel regression for one shared probe result, including the existing CI job and trigger.", "Keep dependency on 0428-263 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: ""
+codeman_claim: 2b6cd805-cd17-462d-b3a7-f0b4acb5f647
 ---
 
-- [ ] t-20261124-r28-perses-two-status-faces-disagree · perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-two-status-faces-disagree · perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. #task #release/v0-4-28 #status/active #view/active #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-2b6cd805  
     **Needs:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
-**Owner:** unassigned  
+**Owner:** codeman-2b6cd805  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
