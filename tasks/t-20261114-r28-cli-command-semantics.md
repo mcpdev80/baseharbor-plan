@@ -7,9 +7,9 @@ areas: [cli, architecture, documentation]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codeman-4a11e2e7
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Make BaseHarbor's human CLI predictable for Linux developers before WSL2 and macOS work relies on that interface. Commands must…"
 kanban_title: 0428-043 · harmonize human CLI semantics
 priority: high
@@ -25,18 +25,19 @@ kanban_acceptance: ["On current develop and the owner CLI working brief/command 
 codeman_claim: 4a11e2e7-e421-4fda-8230-dae70f8b023b
 ---
 
-- [ ] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #area/documentation #kind/task
+- [ ] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #area/documentation #kind/task
     <!-- generated:card -->
-    **Owner:** codeman-4a11e2e7 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md)  
-**Owner:** codeman-4a11e2e7  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
