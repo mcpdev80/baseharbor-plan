@@ -106,4 +106,4 @@ This Ready entry is stale for worker dispatch. Preserve all existing PRs, branch
 
 ## Preserved dependency record
 
-PR #1820 is the content successor but is already owned by active card 0428-271; do not dispatch a second lane into its overlapping runtime/Perses files. Reconcile card 0428-271 and exact PR head before resuming this consumer task.
+[Core #1820](https://github.com/mcpdev80/baseharbor/pull/1820) is the existing successor for this requirement. Its exact head `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97` changes the Perses dashboard provisioner and test, the Postgres Apply path, and the Owner-scoped runtime workflow. Broker build identity is tracked by 0428-271 with its own separate candidate. The [exact hosted run](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003) failed the Docker and Podman connectivity, full-destroy, policy and reconciliation checks. Synchronize #1820 normally to current develop, preserve the Owner workflow scope, and requalify the affected checks before independent acceptance.

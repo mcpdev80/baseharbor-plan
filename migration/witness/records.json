@@ -12,6 +12,16 @@
       "state": "closed",
       "verdict": "merged"
     },
+    "mcpdev80/baseharbor-demo#186": {
+      "base_ref": "develop",
+      "head_sha": "c51374006900b9cef5622d0b1ab21057dfda7b72",
+      "merge_commit": "d998f74cff578c5c4c0cb931721cd34c2909bae7",
+      "merged_at": "2026-12-03T22:56:17Z",
+      "number": 186,
+      "repo": "mcpdev80/baseharbor-demo",
+      "state": "closed",
+      "verdict": "merged"
+    },
     "mcpdev80/baseharbor-plan#299": {
       "base_ref": "main",
       "head_sha": "df40090cbc302f804a44d7eae56ac5cf06264820",
