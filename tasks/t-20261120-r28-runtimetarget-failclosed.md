@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codeman-544ba1dc
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-190 · empty target accepted
 priority: ""
@@ -26,17 +26,18 @@ kanban_acceptance: ["Independent prework for 0428-190 only: inspect the current 
 codeman_claim: 544ba1dc-d066-40d9-ac4f-622d70e241e7
 ---
 
-- [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-544ba1dc  
+    **Owner:** unassigned  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** codeman-544ba1dc  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

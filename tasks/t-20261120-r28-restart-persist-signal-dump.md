@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codeman-db4fe256
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-189 · restart drops signal state
 priority: ""
@@ -26,17 +26,18 @@ kanban_acceptance: ["Independent prework for 0428-189 only: inspect the current 
 codeman_claim: db4fe256-1cdf-43a6-ba5a-ed2e08ae2f35
 ---
 
-- [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-db4fe256  
+    **Owner:** unassigned  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** codeman-db4fe256  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
