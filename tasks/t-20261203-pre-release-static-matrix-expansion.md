@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-425 · static matrix expansion
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1938"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -28,20 +28,22 @@ kanban_acceptance:
   - "Preserve fail-closed behavior for empty, malformed, or invalid gate selections; do not broaden the selection or change unrelated release/runtime jobs."
   - "After the Owner releases the workflow write hold, run the existing exact-head hosted qualification route and show the selected static gate expands, executes scripts/ci-fast-check.sh, and reports its actual terminal result. Do not start CI before documenting the exact candidate and selected jobs."
   - "Record the exact PR head, run URL, job identity and result. Keep the implementation unmerged and unaccepted pending normal independent review and required CI evidence."
+merge_heads: ["mcpdev80/baseharbor#1938@0f389154163665f8f97bd19d009c5fbbbd0a592c"]
 ---
 
-- [ ] t-20261203-pre-release-static-matrix-expansion · 0428-425 · Repair selected static gate matrix expansion in Pre-Release #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
+- [ ] t-20261203-pre-release-static-matrix-expansion · 0428-425 · Repair selected static gate matrix expansion in Pre-Release #task #release/v0-4-28 #status/review #view/review #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#1938](https://github.com/mcpdev80/baseharbor/pull/1938)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47066319793), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1938](https://github.com/mcpdev80/baseharbor/pull/1938)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -56,3 +58,7 @@ The measured failing job is in `.github/workflows/pre-release.yml`. This workflo
 ## Relationship
 
 This task is the technical successor for [0428-205](t-20261120-gate-catalog-ci-fast-check.md). 0428-205 remains blocked until this repair is accepted and its normal exact-head qualification is complete.
+
+## Current exact integration
+
+Core [#1938](https://github.com/mcpdev80/baseharbor/pull/1938) merged into develop from `0f389154163665f8f97bd19d009c5fbbbd0a592c` as `b9ee0f80ad22dc16e9055a6798fb84cf3df795a0`. The targeted Pre-Release run selected and executed the Static ci-fast-check gate after the optional snapshot was skipped. The exact pull-request run separately passed PR Selected Checks. [Hosted run 47187082527](https://github.com/mcpdev80/baseharbor/actions/runs/47187082527) [Hosted run 47186906840](https://github.com/mcpdev80/baseharbor/actions/runs/47186906840).

@@ -26,6 +26,7 @@ head_sha: 4df0a6997fe18d744230537f813a9c5627401c18
 kanban_scope: [scripts/pr-gate-coverage.json]
 kanban_acceptance: ["Continue only the existing PR #1912 after refreshing its live head and develop base. Preserve the existing source.cmd_baha_ux_go component row and its Docker/Podman data-capabilities surfaces.", "In scripts/pr-gate-coverage.json, add source.cmd_baha_ux_go to source_components for the existing native/docker/data-capabilities and native/podman/data-capabilities checks. Keep the change limited to these two existing mappings; do not add gates or alter workflow files.", "On the resulting exact PR head, show that the existing native gate planner selects both data-capabilities checks, then record terminal passing results for those Docker and rootless-Podman jobs and PR Selected Checks. Keep the PR open and unaccepted for independent Quality review."]
 kanban_followup_needed: ""
+merge_heads: ["mcpdev80/baseharbor#1912@9b016b658ffa99efc92a51840fdf772bd1f11f35"]
 ---
 
 - [ ] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/review #view/review #kind/task
@@ -74,3 +75,7 @@ Make the existing Docker and rootless-Podman data-capabilities checks execute fo
 
 - Parent task: [0428-325](t-20261125-hunt45-cli-unknown-command-hardening.md). Its handoff for PR #1912 at `e67dbd43b7c7a92e4c236efd33c7157a844bbfcc` reports that run [46996213303](https://github.com/mcpdev80/baseharbor/actions/runs/46996213303) skipped both required native data-capabilities jobs.
 - That candidate's `source.cmd_baha_ux_go` component has both runtime surfaces, but the existing native check records do not name the component in their `source_components`; this card owns only that missing linkage and its exact-head evidence.
+
+## Current exact integration
+
+Core [#1912](https://github.com/mcpdev80/baseharbor/pull/1912) merged into develop from `9b016b658ffa99efc92a51840fdf772bd1f11f35` as `df305bbdd048bf12addcb074aeb0b46e2bdd7eb2`. The exact pull-request run executed both Docker and rootless Podman data-capabilities checks successfully, together with the four CLI shards and PR Selected Checks. [Hosted run 47220646430](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430).

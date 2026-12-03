@@ -11,7 +11,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 1 |
-| review | 30 |
+| review | 31 |
 | wait | 3 |
 | blocked | 9 |
 | ready | 4 |
@@ -60,6 +60,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261201-pr1926-catalog-coordination-audit](../tasks/t-20261201-pr1926-catalog-coordination-audit.md) | CI: audit PR 1926 catalog ownership | review | high | — | — | [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891) |
 | [t-20261202-self-update-version-json-contract](../tasks/t-20261202-self-update-version-json-contract.md) | 0428-418: self-update candidate verification uses machine-readable version JSON | review | high | — | — | [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932) |
 | [t-20261203-cli-unknown-native-gate-routing](../tasks/t-20261203-cli-unknown-native-gate-routing.md) | CLI gates: route cmd/baha/ux.go to native runtime checks | review | not set | — | — | [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912) |
+| [t-20261203-pre-release-static-matrix-expansion](../tasks/t-20261203-pre-release-static-matrix-expansion.md) | 0428-425 · Repair selected static gate matrix expansion in Pre-Release | review | high | — | — | [baseharbor#1938](https://github.com/mcpdev80/baseharbor/pull/1938) |
 
 ## Waiting for resources
 
