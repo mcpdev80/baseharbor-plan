@@ -1,7 +1,7 @@
 ---
 id: t-20261120-r28-signalregistry-race
-card_number: "0428-192"
-card_short_title: "registry has no lock"
+card_number: 0428-192
+card_short_title: registry has no lock
 type: bug
 areas: []
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-192 · registry has no lock
 priority: ""
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Independent prework for 0428-192 only: inspect registry file mutation and current callers/tests on develop. Map every read-modify-write path, identify whether a lock, atomic rename, or existing serialization guard is actually present, and propose a deterministic two-writer regression with the exact survival/failure assertion.", "Keep dependency on 0428-078 unchanged and do not alter its shared registry schema. Report an evidence-based implementation plan, explicitly flagging questions that require the owner schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261120-r28-signalregistry-race · The signal registry has no cross-process guard, so two concurrent writers overwrite each other. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-signalregistry-race · The signal registry has no cross-process guard, so two concurrent writers overwrite each other. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Owner:** unassigned  
