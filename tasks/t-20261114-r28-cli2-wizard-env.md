@@ -7,9 +7,9 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-8eb0b042
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Environment setup wizards. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
 kanban_title: 0428-066 · Env setup wizards
 priority: high
@@ -23,22 +23,21 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On the current develop commit, map environment setup wizard entry points and focused existing tests, including env new/edit/delete, app setup choices, context resolution, and safe no-input behavior.", "Record exact file paths, test names, and the existing CI route/trigger; identify gaps without running CI or changing code.", "Return a concise read-only handoff. Preserve all prerequisites, including 0428-058, for implementation and acceptance."]
-codeman_claim: ""
+codeman_claim: 8eb0b042-29f4-4ff5-9a35-f61a78837f49
 ---
 
-- [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-8eb0b042 · **Priority:** high  
     **Needs:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
-**Owner:** unassigned  
+**Owner:** codeman-8eb0b042  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
