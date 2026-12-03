@@ -17,10 +17,10 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 268/430 · **Blocked:** 8 · **Waiting:** 41  
+    **Accepted tasks:** 268/430 · **Blocked:** 7 · **Waiting:** 41  
     **Blocker:** [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) — Await Core follow-up 0428-423 for the missing explicit cross-checkout application-attachment path; then continue this card's bounded Demo fixture and Docker/ro…  
     **Blocker:** [t-20261120-gate-catalog-ci-fast-check](../tasks/t-20261120-gate-catalog-ci-fast-check.md) — The exact-head hosted qualification run 47066319793 selected atomic/static/ci-fast-check (static\_count=1), but the Static matrix job was skipped with zero exec…  
-    Plus 6 further blockers in the task list.  
+    Plus 5 further blockers in the task list.  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next

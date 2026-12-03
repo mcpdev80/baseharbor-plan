@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide…"
 kanban_title: 0428-365 · refresh PR 1912 delta
 priority: "high"
@@ -19,21 +19,22 @@ prs: [mcpdev80/baseharbor#1912]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: dropped
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md"]
 ---
 
-- [ ] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/review #view/review #area/cli #kind/task
+- [x] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -84,3 +85,7 @@ Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanc
 ## Luna-Disposition nach Handoff 1248 — 2026-12-01
 
 Flash verifizierte END für w478; die Session ist idle. Die Diagnose ist im Plan-Evidence-Pfad gesichert. Sie belegt PR #1912 Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb`, develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`, Merge-Base `59205b274d004dc7c71bd6e114660e9c73440267`, 7/4 Ahead/Behind und keinen Git-Konflikt. Ein normaler Develop-Merge würde jedoch den gewünschten runnable-parent-Guard semantisch entfernen. 0428-325 wird deshalb bis zu einer gezielten Integrationslösung auf `wait` gesetzt; kein Merge, CI-Rerun oder PR-Edit aus dieser Diagnose. Flash soll den Evidence-Handoff sichern und w478 freigeben.
+
+## Ablösung — 2026-12-04
+
+Der historische Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb` und Base `96f18baafd6cf25705a6c6c13324ca5de06324a9` sind durch den aktuellen Head/Run in 0428-325 überholt. Die wesentliche semantische Gefahr — ein Develop-Sync kann den runnable-parent-Guard und seine Tests entfernen — bleibt dort ausdrücklich erhalten. Der aktuelle Run ist noch offen; diese Diagnose ist keine Qualifikation.

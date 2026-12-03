@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -17,32 +17,30 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1912"]
 active_pr: 1912
-head_sha: e67dbd43b7c7a92e4c236efd33c7157a844bbfcc
+head_sha: 9b016b658ffa99efc92a51840fdf772bd1f11f35
 sources: []
-blocker: "The terminal handoff for PR #1912 head e67dbd43b7c7a92e4c236efd33c7157a844bbfcc confirms Docker and rootless-Podman data-capabilities did not execute (run 46996213303). Its source.cmd_baha_ux_go row maps both runtime surfaces, but the existing native-check source_components links are missing. Follow-up 0428-424 owns the narrow coverage correction and exact-head qualification."
+blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46996213303"]
-blocked_by: [t-20261203-cli-unknown-native-gate-routing]
+blocked_by: []
 kanban_scope: [cmd/baha/ux.go, internal/cli/cli.go, internal/cli/cli_test.go]
 kanban_acceptance: ["Continue the existing PR #1912 from the specified exact head. Route unknownOptionUsage through the same hint construction used by unknown-command and help-path handling. Keep the executable runnable-parent exit-2 and suggestion regression green.", Limit edits to the three assigned paths. Preserve the existing blank-Hint guard and authorized additive CI coverage row without editing either. Use only affected local checks and the ordinary selected PR checks after a narrow update. Record a terminal handoff for independent Quality review.]
 quality_revise_head: b5155cb7f4a98f434801b3a9e744e1765592e8fb
-merge_heads: []
+merge_heads: ["mcpdev80/baseharbor#1912@9b016b658ffa99efc92a51840fdf772bd1f11f35"]
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/blocked #view/blocked #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Blocker:** The terminal handoff for PR \#1912 head e67dbd43b7c7a92e4c236efd33c7157a844bbfcc confirms Docker and rootless-Podman data-capabilities did not execute (run 46996213303). Its source.cmd\_baha\_ux\_go row maps both runtime surfaces, but the exis…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46996213303)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Blocker follow-ups:** [t-20261203-cli-unknown-native-gate-routing](t-20261203-cli-unknown-native-gate-routing.md)  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 
@@ -140,3 +138,7 @@ Flash verified the exact current head `b5155cb7f4a98f434801b3a9e744e1765592e8fb`
 ## Luna-Disposition nach 0428-365 — 2026-12-01
 
 0428-365 bestätigt, dass PR #1912 Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb` keinen Git-Merge-Konflikt mit develop `96f18baafd6cf25705a6c6c13324ca5de06324a9` hat, aber ein normaler `git merge origin/develop` den gewünschten runnable-parent-Guard und zugehörige Tests semantisch entfernen würde. Karte 0428-325 auf `wait`, bis ein gezielter Integrationspfad den Guard erhält und die Gegenrichtung gegen aktuellen develop prüft. Kein automatischer Merge, keine CI-Auslösung und keine Abnahme aus dieser Diagnose. Evidence: [0428-365 Diagnose](../evidence/2026-12-01/0428-365-pr1912-refresh.md).
+
+## Current exact integration
+
+The historical PR comparisons belong to the candidates they measured. The integrated version preserves exit 2 and a suggestion for runnable parents, uses the shared hint formatter, and preserves canonical alias and flag hint behavior. An integration reviewer who did not implement the changes inspected the final source and approved exact head `9b016b658ffa99efc92a51840fdf772bd1f11f35`. The [required pull-request run](https://github.com/mcpdev80/baseharbor/actions/runs/47220646430) passed all four CLI shards, Docker and rootless Podman data-capabilities, and PR Selected Checks. [Core #1912](https://github.com/mcpdev80/baseharbor/pull/1912) merged as `df305bbdd048bf12addcb074aeb0b46e2bdd7eb2`. The runtime coverage recorded in 0428-424 addresses the former blocker.
