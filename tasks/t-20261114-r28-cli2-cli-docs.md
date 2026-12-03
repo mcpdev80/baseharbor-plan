@@ -7,9 +7,9 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-13ea13c3
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Document and test guided paths. Follow the owner working brief, command mapping and code entry index; revalidate current develop…"
 kanban_title: 0428-070 · Document and test guided paths
 priority: high
@@ -23,22 +23,21 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On current develop, map the EN/DE CLI reference, journeys, tutorials, completion/help snapshots, and existing documentation audit/tests relevant to guided CLI paths.", "Record the exact paths and current command behavior for local setup, team join, app source pull, environment protection, and deletion; map the existing validation/CI route and identify gaps without editing or running checks.", "Keep dependency on 0428-069 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: ""
+codeman_claim: 13ea13c3-0dbd-43d0-ad08-cb20a6e5c657
 ---
 
-- [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-13ea13c3 · **Priority:** high  
     **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
-**Owner:** unassigned  
+**Owner:** codeman-13ea13c3  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
