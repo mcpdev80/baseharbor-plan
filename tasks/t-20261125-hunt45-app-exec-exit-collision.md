@@ -15,24 +15,21 @@ kanban_title: 0428-322 · decide app exec exit-status
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1933"]
+prs: ["mcpdev80/baseharbor#1906"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46751579236", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832869549", "https://github.com/mcpdev80/baseharbor/actions/runs/46832989294", "https://github.com/mcpdev80/baseharbor/actions/runs/46843408302"]
-active_pr: 1933
-head_sha: 6be4b952742686664f81a3d0c16722cf5ac392fc
-kanban_scope: [docs/de/reference/cli.md]
-kanban_acceptance: ["Address exact-head REVISE: Independent review found the German nav links restored and the app-exec section semantically aligned with the canonical English section; the fenced example is identical. The card explicitly says no Accept/Merge in this round. In addition, the exact candidate has since fallen behind develop: GitHub reports BEHIND (7 commits; merge base df7b974c0a3c4dc67d7595465f27bc710509acb8 versus current base 567b072639f163c286646979d092f4fa5bd27777). The latest Hosted run is green on this head, but the prior disposition requires a normal merge of current develop and fresh exact-head Hosted qualification before independent review. Please synchronize the existing PR normally, preserve history and scope, and return the new exact head for review; do not accept or merge."]
-quality_revise_head: f10be2df650bdc6197347f72d55f892429d65725
-merge_heads: []
+kanban_scope: [cmd/baha/app_exec.go, cmd/baha/app_interact_test.go, docs/cli/applications.md, docs/de/cli/applications.md, docs/reference/cli.md, docs/de/reference/cli.md, scripts/pr-go-unit-shard.py, scripts/test_pr_go_unit_shard.py]
+kanban_acceptance: ["Preserve the child exit status, including 1 and 2, and distinguish command invocation failures through their diagnostics.", "Keep the English and German command contract aligned, including the distinction between an invocation error and a child failure.", "Prove TestGuidedExecExit2Passthrough through the existing CLI shard and record all required checks on the exact integrated head."]
+merge_heads: ["mcpdev80/baseharbor#1906@0726a40cae8b6a7dfeb14c46fff81781b3244d28"]
 ---
 
 - [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
+    **PR:** [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46832869549), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46832989294), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/46843408302)  
     <!-- /generated:card -->
 
@@ -41,7 +38,7 @@ merge_heads: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
+**PRs:** [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -209,3 +206,7 @@ PR #1930 ist weiterhin offen auf `50bd504849fa29214238113947156182839fe4c0`. Die
 Die frühere direkte Named-Test-Evidence-Lücke aus 0428-361 ist für den späteren #1906-Kandidaten geschlossen: Run [46520770770](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), `PR · Go unit · cli-2` Job `142219000053`, enthält `shard-test-out TestGuidedExecExit2Passthrough pass` am exakten Head `7765125bd2519106c3289a8500ab8e28308ff3d9`. Das ersetzt den älteren, nur indirekten Befund am Head `c34ecc1ddc38569b513d3a95952b225930c3bb87`; es belegt weder Merge noch Gesamt-Acceptance.
 
 0428-364s einziger zusätzlicher vertragsrelevanter Beitrag aus #1900 — der Kommentar in `cmd/baha/app_exec.go` — ist ebenfalls im #1906-Diff dieses Heads enthalten. Run 46520770770 und Codex-Review r2 binden die damalige Kandidatenqualifikation an genau diesen Head. #1900 bleibt eine offene Remote-PR; diese Notiz schließt sie nicht. #1906 bleibt Kandidat, nicht integriert.
+
+## Current exact integration
+
+The Owner approved the consolidated #1906 route. Core merged head `0726a40cae8b6a7dfeb14c46fff81781b3244d28` to `develop` as `5f2bd235c01be22556397719bd94d45b0d336a11` after an independent source review. The exact pull-request run passed all four CLI shards, Docker and rootless Podman data-capabilities, and PR Selected Checks. The `cli-2` log records `TestGuidedExecExit2Passthrough` as passed. The old #1933, #1922 and #1900 heads are retained as source references while their unique contributions are reconciled. [Core #1906](https://github.com/mcpdev80/baseharbor/pull/1906), [run 47227290386](https://github.com/mcpdev80/baseharbor/actions/runs/47227290386), [cli-2 job 144684951606](https://github.com/mcpdev80/baseharbor/actions/runs/47227290386/job/144684951606).

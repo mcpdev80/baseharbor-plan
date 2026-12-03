@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1901", "https://github.com/mcpdev80/baseharbor/actions/runs/46829744505"]
-kanban_owner_hold: true
-kanban_scope: [.github/workflows/ci.yml, scripts/pr-candidate-gate-checks.json]
+kanban_scope: [.github/workflows/ci.yml, scripts/pr-candidate-gate-checks.json, scripts/test_pr_candidate_advisory.py]
+kanban_followup_needed: "Qualify the approved candidate runtime routing with its existing exact-head and runner prerequisites."
 ---
 
 - [ ] t-20261202-r28-ci-pr-integration-binding · CI: bind native PR checks to the candidate #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
@@ -57,11 +57,11 @@ Reproduce the exact existing validation inputs from the two failed checks. Check
 
 ## Acceptance
 
-- Record the actual trusted input tuple and fix the mismatch at the workflow boundary. A positive control accepts the verified integration identity and a wrong-identity control still fails closed.
-- The candidate router selects a real named executable for `atomic/podman/lifecycle` when required and rejects missing or skipped execution. Demonstrate both selection and terminal result on the exact approved candidate.
+- Record the actual trusted input tuple and preserve its verified binding. A positive control accepts the verified integration identity and a wrong-identity control fails closed. Keep missing source classification separate from the identity check.
+- The candidate router selects the named executables for the required Docker data-capabilities and Podman lifecycle checks. An exact-candidate build, a runner check and a verified Demo pin must be available on those paths. Record selection and terminal execution, and reject missing or skipped checks.
 - Normal affected checks cover these changes. Before any hosted execution, document the selected jobs and the exact candidate SHA. Avoid unrelated matrices and manual broad qualification.
 - Independent review confirms exact binding, preserved required checks, and scoped changes. Close this successor only with published implementation evidence and actual selected execution. Card 0428-351 then needs fresh exact-head qualification of its own candidate.
 
 ## Handoff
 
-Independent technical follow-up for card 0428-351. Keep this in Planning under the existing Owner workflow-scope reservation until the precise write-set is authorized. This planning publication does not edit BaseHarbor code or launch CI.
+The Owner approved this routing change for #1877, #1879 and #1901. The #1901 integration identity already matches the verified artifact. The old failure also reported unclassified source paths. Correct the existing candidate job route and its prerequisites, then qualify the three affected product candidates against their actual sources.
