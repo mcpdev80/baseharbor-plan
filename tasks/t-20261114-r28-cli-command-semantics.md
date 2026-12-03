@@ -1,7 +1,7 @@
 ---
 id: t-20261114-r28-cli-command-semantics
-card_number: "0428-043"
-card_short_title: "harmonize human CLI semantics"
+card_number: 0428-043
+card_short_title: harmonize human CLI semantics
 type: task
 areas: [cli, architecture, documentation]
 release: v0.4.28
@@ -9,9 +9,9 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Make BaseHarbor's human CLI predictable for Linux developers before WSL2 and macOS work relies on that interface. Commands must…"
-kanban_title: "0428-043 · harmonize human CLI semantics"
+kanban_title: 0428-043 · harmonize human CLI semantics
 priority: high
 depends_on: [t-20261114-r28-cli2-final-acceptance]
 repos: [mcpdev80/baseharbor]
@@ -20,9 +20,12 @@ sources: []
 blocker: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["On current develop and the owner CLI working brief/command map, inventory shipped baha command semantics by resource, Target/environment defaults, mutability, consent, and next-step guidance; distinguish observed behavior from proposed or unshipped contract.", "Record exact source paths/lines and existing safety-relevant regression coverage for destructive, remote, and target-selecting commands; list concrete contract mismatches without proposing implementation outside this card.", "Keep dependency on 0428-071 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #area/documentation #kind/task
+- [ ] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #area/documentation #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
@@ -30,7 +33,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md)  
