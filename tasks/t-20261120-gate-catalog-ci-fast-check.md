@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: Re-qualify the already-landed v0.4.28 ci-fast-check route on the current BaseHarbor develop head and publish exact-run evidence.…
 kanban_title: "0428-205 · Gate catalog: ci-fast-check"
 priority: normal
@@ -17,28 +17,29 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1746", "mcpdev80/baseharbor#1761", "mcpdev80/baseharbor#1771", "mcpdev80/baseharbor#1774"]
 sources: []
-blocker: ""
+blocker: "The exact-head hosted qualification run 47066319793 selected atomic/static/ci-fast-check (static_count=1), but the Static matrix job was skipped with zero execution steps. The gate cannot be qualified until the owner-held pre-release matrix-expansion repair is accepted."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "https://github.com/mcpdev80/baseharbor/actions/runs/44944570763", "https://github.com/mcpdev80/baseharbor/pull/1746"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44943804395", "https://github.com/mcpdev80/baseharbor/actions/runs/44944570763", "https://github.com/mcpdev80/baseharbor/pull/1746", "https://github.com/mcpdev80/baseharbor/actions/runs/47066319793"]
 kanban_repository: mcpdev80/baseharbor-plan
 kanban_scope: [evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md]
 kanban_acceptance: ["Read the current BaseHarbor develop SHA and verify that atomic/static/ci-fast-check is registered for v0.4.28, dispatched by pre-release-runtime-suite, and uses scripts/ci-fast-check.sh as its sole test-selection source.", Run the existing supported static ci-fast-check route against the exact recorded develop SHA. The run must execute the uncatalogued-test regression and demonstrate its expected missing-catalog-ID failure behavior within the regression harness., "Record the exact test ID, catalog row, workflow trigger, candidate SHA, run URL, and actual outcome. Do not rely on historical PR #1746 evidence.", "Write only the specified evidence file in baseharbor-plan and publish it after python3 scripts/plan.py render and python3 scripts/plan.py check pass. Do not modify product code, workflows, or open a replacement PR."]
-codeman_claim: 674b4bf9-17fa-46ce-811d-ca0390537893
-kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 674b4bf9-17fa-46ce-811d-ca0390537893"
+blocked_by: [t-20261203-pre-release-static-matrix-expansion]
 ---
 
-- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/planned #area/ci #kind/bug
+- [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746)  
+    **Blocker:** The exact-head hosted qualification run 47066319793 selected atomic/static/ci-fast-check (static\_count=1), but the Static matrix job was skipped with zero execution steps. The gate cannot be qualified until the owner-held pre-release matri…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47066319793)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Blocker follow-ups:** [t-20261203-pre-release-static-matrix-expansion](t-20261203-pre-release-static-matrix-expansion.md)  
 **Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
@@ -111,3 +112,10 @@ The Owner reactivated this card and re-scoped it to requalify the gate already p
 - The card's Test-binding route, `targeted-demo-acceptance` static dispatch, reached the exact head in hosted runs [#46977554024](https://github.com/mcpdev80/baseharbor/actions/runs/46977554024) and [#46978182883](https://github.com/mcpdev80/baseharbor/actions/runs/46978182883), but its `Validate gate resource declaration` step never reaches `Run static gate` on the `workflow_dispatch` path because the dispatcher supplies no `TAG`; the regression therefore executed in the direct gate-script run at the exact head instead (see the evidence file for the step-level record).
 - Hosted `pre-release.yml` `workflow_dispatch` attempts at the exact head completed with the `Static · ci-fast-check` matrix job skipped despite `static_count=1` (runs 46965841644, 46966865553, 46967264434, 46974020997, 46979526957); root-cause analysis and non-warranted-route exclusion are recorded in the evidence file. Per the Owner disposition no product or workflow files were edited and no PR was opened.
 - `python3 scripts/plan.py render` and `python3 scripts/plan.py check` pass on this handoff commit.
+
+## Technical blocker handoff — 2026-12-03 (claim 674b4bf9-17fa-46ce-811d-ca0390537893)
+
+- The evidence-only acceptance work was completed at develop `567b072639f163c286646979d092f4fa5bd27777`: catalog, dispatch, sole test source and the uncatalogued-gate regression were verified; the regression passed in `scripts/ci-fast-check.sh`.
+- Hosted exact-head run [47066319793](https://github.com/mcpdev80/baseharbor/actions/runs/47066319793) executed Source Plan/Qualified and all runtime gates successfully, but skipped `Static · ${{ matrix.gate }}` with zero steps while `static_count=1`.
+- The remaining matrix expansion defect is outside this card's evidence-only scope. No product/workflow files were edited and no CI was started as part of this Planning disposition.
+- Follow-up: [0428-425](t-20261203-pre-release-static-matrix-expansion.md) owns the exact pre-release workflow defect. Its workflow write scope remains Owner-held pending explicit release of that scope.
