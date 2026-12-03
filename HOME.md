@@ -2,8 +2,6 @@
 
 **Grafische Roadmap:** [Roadmap.base](Roadmap.base) — übergeordnete Release-Karten (Current, Next, Later, Delivered). **Aufgabenboards:** [BaseHarbor.base](BaseHarbor.base) — jeweils pro Release.
 
-> **Temporary development pause:** [Horde/Codex handover pause](decisions/2026-10-18-horde-codex-handover-pause.md). Exact PR snapshots, unresolved native failures, paused ownership and restart requirements are recorded there. No automatic task takeover or implementation during the handover test.
-
 **Current release:** [v0.4.26](releases/v0.4.26.md) — app wizard, capability editing and development/CI V1 (epic [core-888](epics/core-888-development-and-ci.md)). Next: [v0.4.27](releases/v0.4.27.md). Sequence: [ROADMAP.md](ROADMAP.md).
 
 > Planning authority: this repository on `main`. Source GitHub issues retain discussion/history. [Activation and remaining cleanup](migration/cutover-checklist.md).
@@ -18,7 +16,7 @@ The live state is generated from the task notes, so it is never maintained by ha
 - [views/epics.md](views/epics.md) — tasks per epic.
 - Command line: `python3 scripts/plan.py list --status active`, `--status blocked`, `--ready`.
 
-In Obsidian: [BaseHarbor.base](BaseHarbor.base) provides **one native Kanban view per release** with Ready, Active, Review and Blocked cards; [Kanban release overview](views/kanban-dashboard.md) shows Backlog, Planned and Closed as counts alongside each embedded release board. Cards show task title, ID, owner and an authored 130-character summary. Ready is derived from the actual dependencies, not a manually assigned lifecycle status. Native Kanban does not support collapsed count-only columns.
+In Obsidian: [BaseHarbor.base](BaseHarbor.base) provides **one native Kanban view per release**; the v0.4.28 board groups cards by public product milestone, while earlier boards retain their legacy lanes. [Kanban release overview](views/kanban-dashboard.md) shows Backlog, Planned and Closed counts alongside each embedded release board. Cards show task title, ID and an authored short summary. Readiness is derived from product dependencies; it does not assign work.
 
 ## Navigation
 
@@ -46,7 +44,7 @@ CardBoard **Roadmap** shows one generated card per release/series: current, next
 
 Task cards show `#area/…` and `#kind/…` badges with the `baseharbor-board` CSS snippet enabled. Maintain `areas: [ci]` (lowercase slugs) and the existing `type` in task frontmatter, then run `python3 scripts/plan.py render`. Routing tags stay hidden. Pull with CardBoard disabled, then enable it again to reload shared board settings without overwriting them with cached settings.
 
-Current shows **all Planned tasks**, including tasks waiting for prerequisites. Readiness is a card detail; **Next** remains the filtered assignment view. Planning completeness and execution readiness are distinct.
+Current shows **all Planned tasks**, including tasks waiting for product prerequisites. Readiness is a card detail, and release boards retain the navigation views for lifecycle and dependency state.
 
 ## Release operations
 
@@ -54,4 +52,4 @@ Every concrete scheduled version has visible [release lifecycle cards](RELEASE_W
 
 The already-running v0.4.26 has only preparation, pre-release approval, publication/tagging and post-release verification; its startup is not replayed. All six stages apply to subsequent releases.
 
-The dedicated **v0.4.27** board includes every release task and recurring release card. Columns separate Planned (unfinished prerequisites), Queued (prerequisites accepted, release not started), Ready, Active, Review, Blocked and Closed. It does not change assignment or release status.
+The dedicated **v0.4.27** board includes every release task and recurring release card. Its legacy lanes distinguish unfinished prerequisites, queued work, ready work, active implementation, review, blockers and closed cards. These are planning views; they do not assign work or change product status.

@@ -25,8 +25,8 @@ Reconcile previous-release leftovers before new development.
 
 ## Scope and acceptance
 
-- Read current remote PRs, task claims, branches, release evidence and running CI across BaseHarbor, Demo and this plan repository; archived Console and Node Connector are excluded.
-- Close or supersede obsolete PRs/tasks only with an integration or explicit-obsolescence reference. Preserve genuinely active/future work and owner claims; no blanket deletion of unmerged code.
+- Read current remote PRs, product branches, release evidence and relevant CI across BaseHarbor, Demo and this plan repository; archived Console and Node Connector are excluded.
+- Close or supersede obsolete PRs/tasks only with an integration or explicit-obsolescence reference. Preserve genuinely active/future product work; no blanket deletion of unmerged code.
 - Delete incorporated temporary branches. Preserve maintained tracks, immutable tags, approval/candidate refs and evidence still needed by release verifiers; apply existing artifact-GC retention rules.
 - Publish a concise kept/removed/deferred inventory with reasons on planning main. No product changes, release or task acceptance is implied by cleanup.
 
