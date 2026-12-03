@@ -130,4 +130,4 @@ Independent workflow inspection confirms the `develop` pull-request filter inclu
 
 ## Development reset disposition
 
-Reconcile the Demo #183 capture changes with the current Core pin. The published candidate still needs current qualification on Demo develop.
+Demo [#183](https://github.com/mcpdev80/baseharbor-demo/pull/183) was closed unmerged at `e3ae7008b938ea58f0f4285da68f121ba60a22c9`. On Demo develop both PTY read paths write and capture the same chunks, and existing tests cover immediate exit, the exact retry, and rejection of missing digests and foreign errors. The candidate does not demonstrate a log-only tail from the real read path. Retain the PR and local work as diagnosis. The Core Light-gate qualification remains open.
