@@ -130,3 +130,7 @@ Der externe Urheber des aktuellen PR-Branches ist ungeklärt; keine Zuschreibung
 ## PO disposition — 2026-12-02
 
 PR #1883 remains unaccepted. At head `9bba29c6c6428152ce7183f978fb0d40f798c80e`, Hosted run `46793991990` failed `PR Selected Checks`: trusted `scripts/pr-gate-plan.py` reports the three changed runtime source paths as uncataloged. Keep the candidate and existing worktree; do not merge. The same PR still needs the exact additive source rows in `scripts/pr-gate-coverage.json` after the active 0428-293 reservation is released and its current holder is verified. The 0428-316 card's historical reservation note names w545; current published 0428-293 owner is w562, so Flash must verify the live reservation before assigning this shared-file change. No `.github/**` change is authorized by this disposition.
+
+## Development reset disposition
+
+PR #1883 needs a corrected Trusted Plan route and fresh qualification before acceptance review.

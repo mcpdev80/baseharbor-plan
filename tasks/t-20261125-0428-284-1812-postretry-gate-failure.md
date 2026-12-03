@@ -127,3 +127,7 @@ Desktop owner prepared local `08f2db07bcd0300decbe13211f95f634044d7bf4` on #183 
 Independent workflow inspection confirms the `develop` pull-request filter includes `tests/guided/**` in the full config-matrix workflow, and that filter was added for runtime coverage related to 0428-078. The historical push-event failures with zero jobs do not prove that a future PR synchronize cannot launch the full matrix; no matching historical pull-request matrix run was found. The separate guided-consent workflow can be manually dispatched and was successful on the old #183 head, but has not run on local `08f2db07bcd0300decbe13211f95f634044d7bf4`. Do not remove existing coverage, bypass required checks, publish speculatively, or claim exact-head qualification. Find a genuinely affected-only CI route and independently review the full candidate first.
 
 2026-11-30 local follow-up: Demo #183 correction and a narrower CI selector are prepared in local commit `574b30ac` for review. The selector now binds the exception to reviewed file content and blocks on failed focused checks without starting the broad matrix. Publication remains on hold: first PR-update workflow selection and independent review are not yet established. No CI run or product push was made for this candidate.
+
+## Development reset disposition
+
+Reconcile the Demo #183 capture changes with the current Core pin. The published candidate still needs current qualification on Demo develop.

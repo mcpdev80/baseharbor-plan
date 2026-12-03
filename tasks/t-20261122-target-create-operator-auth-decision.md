@@ -86,3 +86,7 @@ Capture the exact candidate SHA, test identifiers, existing CI check/selector, a
 No implementation, PR, merge or acceptance claimed. Ready for assignment under the settled 2026-11-25 Owner decision.
 
 2026-12-02 PO disposition: w608 END_DONE and no longer live. PR #1934 is OPEN/CLEAN at exact head f4a906e556cb88d9be1a2c557f8a2e5de43d41c1; run 46839979224 and PR Selected Checks (integration 15368), Affected Go packages, Exact Candidate, Native gate plan, and cli-0..3 report success. The worker handoff claimed a cli-2 Docker flake, but the GitHub API shows cli-2 job and test step success and logs contain no failure; discrepancy documented in Luna reconciliation evidence. Candidate is ready for independent Codex review; no acceptance or merge.
+
+## Development reset disposition
+
+PR #1934 requires correction and fresh qualification after its rootless Podman failure. The unpublished test work was preserved for the next candidate.

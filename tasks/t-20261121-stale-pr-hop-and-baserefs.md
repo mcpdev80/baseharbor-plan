@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Produce a current read-only evidence inventory of open BaseHarbor PRs associated with v0.4.28 cards so stale base refs and…
 kanban_title: 0428-216 · PR base audit
 priority: normal
@@ -19,7 +19,7 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: dropped
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/197", "https://github.com/mcpdev80/baseharbor-plan/pull/198"]
 kanban_repository: mcpdev80/baseharbor-plan
 kanban_scope: [evidence/r28-welle4-2026-12-02/stale-pr-hop-and-baserefs/round-2.md]
@@ -28,17 +28,17 @@ active_pr: ""
 head_sha: ""
 ---
 
-- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/coordination #kind/task
+- [x] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/coordination #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
-    **Prerequisites accepted**  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -108,3 +108,7 @@ Prior wait reason retained verbatim: `w390 END_DONE: corrected census is 17 open
 ## Owner disposition — 2026-12-02
 
 The Owner reactivated this card for the read-only census above. This supersedes the older force-push and PR-base-edit permissions and the 2026-12-02 no-dispatch note. No PR or branch mutation is authorized by this card; any later action requires a separately scoped task.
+
+## Development reset disposition
+
+Retired this recurring coordination-only card during the development reset. The published census and its validation remain in Plan PRs #197 and #198. The current review uses the live PR targets and ancestry directly.

@@ -121,3 +121,7 @@ A separate desktop review of exact local `0bc954ab29ef9a7b8f582d498998eb28e04928
 ## Focused CI selection assessment — 2026-11-30
 
 Read-only analysis of the full `00093abcedbbf7bb5992256bccfe9732d9ecf83f..0bc954ab29ef9a7b8f582d498998eb28e04928eb` diff found that the existing trusted `runtime_specific: true` mapping for `cmd/baha/app_broker_diagnostics_test.go` causes both Docker and Podman native selections; a prior Docker-only observation covered only the follow-up diff and was incomplete. The full PR plan also selects both data-capabilities Runtime gates, each with a 50-minute job limit. They cover broader secrets/lifecycle behavior and do not specifically exercise the new named identity warnings. Existing base mappings cannot be removed by same-PR additive coverage. A focused trusted route for both affected engine contracts is being investigated without modifying w441's isolated #1901 test-fix work; do not trigger broad runs, weaken existing requirements, or treat the candidate as CI-qualified.
+
+## Development reset disposition
+
+Qualify broker build identity on an attributable candidate before reopening review. The previous PR #1820 link referred to a different requirement.

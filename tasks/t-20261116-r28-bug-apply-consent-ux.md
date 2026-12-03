@@ -187,3 +187,7 @@ PO zu Handoff 993: Die Plan-Evidence bestätigt codex-ci-backlog als autorisiert
 ## PO coordination correction — 2026-12-02
 
 The previous `depends_on` edge to 0428-360 incorrectly blocked an active parent while the child slice was independently executable. Remove that execution dependency: the existing `codex-ci-backlog` owner and active status are preserved, and the child keeps exclusive ownership of `cmd/baha/app_remote_lifecycle.go` and `cmd/baha/app_remote_candidate_consent_linux_test.go`. The parent continues only on its other assigned paths. Since both contribute to PR #1918, serialize pushes; the parent acceptance above retains the shared final-head gate. This makes 0428-292 and 0428-360 independently executable without changing or replacing either claim.
+
+## Development reset disposition
+
+PR #1884 has a Trusted Plan failure and PR #1918 has runtime and candidate-check failures. The existing candidates need corrections before acceptance review.
