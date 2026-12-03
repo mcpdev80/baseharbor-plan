@@ -24,7 +24,8 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767
   - https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813
   - https://github.com/mcpdev80/baseharbor/actions/runs/46850830228
-kanban_followup_needed: "Qualify the current workflow PR and then verify the affected-Go and required checks on the exact successors for #1890 and #1891."
+merge_heads: ["mcpdev80/baseharbor#1939@20e3e043cea1ba94333271eabdacb39cea485b3b"]
+kanban_followup_needed: "Verify the affected-Go and required checks on the exact successors for #1890 and #1891 against the integrated shell setup."
 ---
 
 - [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
@@ -73,7 +74,7 @@ The `PR · Affected Go packages` job provides `zsh` and `fish` before it runs ch
 
 ## Handoff
 
-The Owner released this specific workflow change. Core #1939 contains only the approved package setup. Its earlier exact head passed after a failed artifact transfer was retried. The refreshed head follows the new `develop` tip and needs its own successful qualification. [Core #1939](https://github.com/mcpdev80/baseharbor/pull/1939), [run 47230363337](https://github.com/mcpdev80/baseharbor/actions/runs/47230363337).
+The Owner released this workflow change. The exact current-base candidate `20e3e043cea1ba94333271eabdacb39cea485b3b` passed its existing required checks and merged to `develop` as `653b909a4141a8923caa966bf6ef3b8853330c03`. The two successor PRs are now based on that change and still need their own checks. [Core #1939](https://github.com/mcpdev80/baseharbor/pull/1939), [run 47231245530](https://github.com/mcpdev80/baseharbor/actions/runs/47231245530).
 
 
 ## PO-Disposition nach Korrektur des #1935-Joblogs — 2026-12-02
