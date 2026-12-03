@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codeman-439dd326
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-193 · two write paths one signal
 priority: ""
@@ -26,17 +26,18 @@ kanban_acceptance: ["Independent prework for 0428-193 only: inspect both public 
 codeman_claim: 439dd326-5512-454f-a602-2d99d9691b5c
 ---
 
-- [ ] t-20261120-r28-signal-one-active-write-path · Update and UpdateSignal are two live paths that write the same signal with different guarantees. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261120-r28-signal-one-active-write-path · Update and UpdateSignal are two live paths that write the same signal with different guarantees. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-439dd326  
+    **Owner:** unassigned  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** codeman-439dd326  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
