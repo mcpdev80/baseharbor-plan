@@ -1,7 +1,7 @@
 ---
 id: t-20261114-r28-perses-native-proof
-card_number: "0428-087"
-card_short_title: "Prove Perses native monitoring"
+card_number: 0428-087
+card_short_title: Prove Perses native monitoring
 type: task
 areas: [observability]
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Qualify exact integrated Perses candidate using real verified metric/log/trace signals, secured access and approved alert…"
 kanban_title: 0428-087 · Prove Perses native monitoring
 priority: normal
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["At one current develop SHA, inventory existing observability Docker and rootless-Podman workflows, tests, selectors, and release-gate routes for real Prometheus/Loki/Tempo signals, dashboards, access/tenant isolation, alerts, lifecycle, and retention.", Map each 0428-087 acceptance area to existing executable tests and triggers or an evidence gap; distinguish source/unit coverage from native runtime proof and record shared-file ownership boundaries., "Preserve all dependencies, including 0428-074, 0428-078, and 0428-085. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/observability #kind/task
+- [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/planned #view/ready #area/observability #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-contact-routing](t-20261114-r28-perses-contact-routing.md), [t-20261114-r28-perses-dashboard-databases](t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261114-r28-perses-dashboard-messaging](t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-log-trace-dash](t-20261114-r28-perses-log-trace-dash.md), [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Owner:** unassigned  
