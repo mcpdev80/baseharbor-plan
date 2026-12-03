@@ -1,7 +1,7 @@
 ---
 id: t-20261120-r28-prune-key-too-coarse
-card_number: "0428-194"
-card_short_title: "prune key too coarse"
+card_number: 0428-194
+card_short_title: prune key too coarse
 type: bug
 areas: []
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-194 · prune key too coarse
 priority: ""
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Independent prework for 0428-194 only: inspect PruneOwnedPlatformSources and its callers/tests on develop. Map the current prune key to the ownership boundary and product, verify with source-level evidence whether a same-provider/class foreign row can match, and identify the narrow foreign-row-survival regression needed by the acceptance.", "Keep dependency on 0428-078 unchanged and account for its shared registry schema before recommending any later edit. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Owner:** unassigned  
