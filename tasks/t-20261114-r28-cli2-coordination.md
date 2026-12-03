@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme with at most five implementation/audit workers…
 kanban_title: 0428-072 · coordinate five workers
 priority: high
@@ -19,25 +19,30 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: dropped
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/BASES-KANBAN.md", "https://github.com/mcpdev80/baseharbor-plan/blob/2ac1c199fb4123a920aceec60c911518fb8d8f51/tasks/t-20261114-r28-cli2-coordination.md"]
 ---
 
-- [ ] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
+- [x] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
-    **Waiting for prerequisites**  
+    **Owner:** unassigned · **Priority:** high  
     **Needs:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/BASES-KANBAN.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/2ac1c199fb4123a920aceec60c911518fb8d8f51/tasks/t-20261114-r28-cli2-coordination.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
+
+## Public disposition
+
+Dropped because this card only coordinates internal workers, claims and handoffs; it has no separate product deliverable. Track product work in the scoped requirement and acceptance cards. The CLI and Perses product dependencies remain on their scoped acceptance cards; no product requirement or Owner hold is removed.
 
 ## Goal
 

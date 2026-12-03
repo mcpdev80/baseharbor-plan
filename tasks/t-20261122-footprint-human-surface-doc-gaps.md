@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5"]
 progress_source: symphony
 ---
 
@@ -28,6 +28,7 @@ progress_source: symphony
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -66,3 +67,10 @@ UNBLOCKT: C-mapping (app_footprint_presenter.go) via #1777 auf develop 68b26bd7 
 abhaengigkeit korrigiert (owner 23:5x): #1773 wartet NICHT nur auf eigenen gruenen exact-head, sondern auf #1753-content (consent/commission-admission von 'baha app footprint show -o json' im managed-workload-set des data-capabilities targets). Der consent-digest ist ok; command-not-in-managed-workload-set ist das admission-defect von 0428-227. Lane arbeitet nicht um.
 
 scope-clean (files==nur presenter); cd9cc-run green aber stale; final-hop auf 7880a8f6 + exact run laeuft, review danach.
+
+
+## Live reconciliation (2026-12-03)
+
+- PR #1773 is `MERGED` to `develop`: source head `e5a82c2e43b0b611059becd43db9d597d5fb2ecd`, merge commit `b3df96348a9c56de00d67a060c9a5f0ddf6593d5`. Its diff adds presenter comments for the machine/human label mapping and omitted fields; independently verify the two acceptance points against the integrated source before acceptance.
+- PR #1783 is `MERGED` to `codex/0428-237-exact-native-runtime`, not `develop`; it is not a develop integration witness for this card.
+- GitHub currently exposes no reviews for #1773 and reports no checks on its branch. Keep Review pending independent acceptance of the integrated commit; do not infer Done from the merge alone.

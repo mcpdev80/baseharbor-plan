@@ -19,7 +19,7 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "v0.4.27 was published at immutable tag 6c40fab4de9a611bc8da2e834417427a83c01ca5, but no complete exact-source pre-release qualification record was established before publication. Prepare 0427-006 remains historically incomplete, and the existing card evidence does not record explicit Maintainer authorization for a complete pre-release or a complete frozen Core+Demo validation result. 0427-189 is accepted (merged as d1acf3f31a360cd2a5e0ebaed1c70ccdd7957cf3) and is not a blocker. Keep qualification open; do not infer PASS from the publication workflow or the later OCI attestation."
+wait_reason: "v0.4.27 was published at tag v0.4.27, currently pointing to 6c40fab4de9a611bc8da2e834417427a83c01ca5, but no complete exact-source pre-release qualification record was established before publication. Prepare 0427-006 remains historically incomplete, and the existing card evidence does not record explicit Maintainer authorization for a complete pre-release or a complete frozen Core+Demo validation result. 0427-189 is accepted (merged as d1acf3f31a360cd2a5e0ebaed1c70ccdd7957cf3) and is not a blocker. Keep qualification open; do not infer PASS from the publication workflow or the later OCI attestation."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https://github.com/mcpdev80/baseharbor/tree/v0.4.27", "https://github.com/mcpdev80/baseharbor/commit/d1acf3f31a360cd2a5e0ebaed1c70ccdd7957cf3", "https://github.com/mcpdev80/baseharbor/pull/1585", "https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml", "https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https
 - [ ] t-20261017-release-0-4-27-qualify · v0.4.27 · Pre-release: complete required candidate checks #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting:** v0.4.27 was published at immutable tag 6c40fab4de9a611bc8da2e834417427a83c01ca5, but no complete exact-source pre-release qualification record was established before publication. Prepare 0427-006 remains historically incomplete, and the ex…  
+    **Waiting:** v0.4.27 was published at tag v0.4.27, currently pointing to 6c40fab4de9a611bc8da2e834417427a83c01ca5, but no complete exact-source pre-release qualification record was established before publication. Prepare 0427-006 remains historically i…  
     **Needs:** [t-20261017-release-0-4-27-prepare](t-20261017-release-0-4-27-prepare.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 2](https://github.com/mcpdev80/baseharbor/tree/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/commit/d1acf3f31a360cd2a5e0ebaed1c70ccdd7957cf3), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1585), [proof 5](https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml), [proof 6](https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime)  
     <!-- /generated:card -->
@@ -76,5 +76,5 @@ Normal required-job result checks and actual Docker/rootless Podman/consumer tes
 
 ## Historical qualification reconciliation — 2026-12-03
 
-- The exact immutable release source is `6c40fab4de9a611bc8da2e834417427a83c01ca5`. The live [tag](https://github.com/mcpdev80/baseharbor/tree/v0.4.27), [GitHub Release](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), and [release workflow definition](https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml) establish the published source and release process; the attestation names publication run 43991839986, whose Actions page now returns HTTP 404. None of these establishes that the complete required Core+Demo pre-release matrix passed before publication.
+- The recorded release source is `6c40fab4de9a611bc8da2e834417427a83c01ca5`. The live [tag](https://github.com/mcpdev80/baseharbor/tree/v0.4.27), [GitHub Release](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), and [release workflow definition](https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml) establish the published source and release process; the attestation names publication run 43991839986, whose Actions page now returns HTTP 404. None of these establishes that the complete required Core+Demo pre-release matrix passed before publication.
 - Keep this stage open. The missing historical qualification cannot be supplied by treating a post-publication workflow or provenance attestation as an earlier pre-release result. Retain the explicit Maintainer authorization and complete exact-source validation requirements; seek an Owner disposition for the historical gate gap rather than fabricating acceptance.

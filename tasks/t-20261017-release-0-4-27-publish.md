@@ -19,7 +19,7 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "Publication actually occurred on 2026-11-17: immutable tag v0.4.27 resolves to 6c40fab4de9a611bc8da2e834417427a83c01ca5, with a public GitHub Release and linux/amd64, linux/arm64, and checksum assets. This records the event only. Required predecessor 0427-008 has no accepted complete pre-release qualification, so the Publish card validation and authorization criteria remain unmet; do not close it or infer acceptance from the existing tag."
+wait_reason: "Publication actually occurred on 2026-11-17: the published tag v0.4.27 resolves to 6c40fab4de9a611bc8da2e834417427a83c01ca5, with a public GitHub Release and linux/amd64, linux/arm64, and checksum assets. This records the event only. Required predecessor 0427-008 has no accepted complete pre-release qualification, so the Publish card validation and authorization criteria remain unmet; do not close it or infer acceptance from the existing tag."
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https://github.com/mcpdev80/baseharbor/tree/v0.4.27", "https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml", "https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https
 - [ ] t-20261017-release-0-4-27-publish · v0.4.27 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting:** Publication actually occurred on 2026-11-17: immutable tag v0.4.27 resolves to 6c40fab4de9a611bc8da2e834417427a83c01ca5, with a public GitHub Release and linux/amd64, linux/arm64, and checksum assets. This records the event only. Required…  
+    **Waiting:** Publication actually occurred on 2026-11-17: the published tag v0.4.27 resolves to 6c40fab4de9a611bc8da2e834417427a83c01ca5, with a public GitHub Release and linux/amd64, linux/arm64, and checksum assets. This records the event only. Requi…  
     **Needs:** [t-20261017-release-0-4-27-qualify](t-20261017-release-0-4-27-qualify.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 2](https://github.com/mcpdev80/baseharbor/tree/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml), [proof 4](https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime)  
     <!-- /generated:card -->
@@ -71,5 +71,5 @@ Direct Git candidate/published-tree checks, normal required jobs and immutable m
 
 ## Verified publication event — 2026-12-03
 
-- The annotated tag object `d940246080791d926780da0b0df32114603b119b` points to immutable source commit `6c40fab4de9a611bc8da2e834417427a83c01ca5`. The public [GitHub Release](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27) is neither draft nor prerelease and lists `baseharbor_linux_amd64.tar.gz` (SHA-256 `0a7aac55a16adfdc7966bbc656eb23044b8436b5d51ff3f10efd0709b5823c27`), `baseharbor_linux_arm64.tar.gz` (SHA-256 `16e2791343d5de42d03e425f70bf3e60787d9abc2d1d3fe1112efbe85bafb8b2`) and `checksums.txt` (SHA-256 `1f92a6c1d7ca7c2d197e77f7da1c9c84a0eefde78c4ed8f94d57e5e970edf708`). The [tag tree](https://github.com/mcpdev80/baseharbor/tree/v0.4.27) is the published source witness. The published OCI attestation identifies publication run `43991839986`; its Actions page currently returns HTTP 404. The live Release page and immutable tag tree remain reachable evidence for the publication event.
+- The annotated tag object `d940246080791d926780da0b0df32114603b119b` points to source commit `6c40fab4de9a611bc8da2e834417427a83c01ca5`. The public [GitHub Release](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27) is neither draft nor prerelease and lists `baseharbor_linux_amd64.tar.gz` (SHA-256 `0a7aac55a16adfdc7966bbc656eb23044b8436b5d51ff3f10efd0709b5823c27`), `baseharbor_linux_arm64.tar.gz` (SHA-256 `16e2791343d5de42d03e425f70bf3e60787d9abc2d1d3fe1112efbe85bafb8b2`) and `checksums.txt` (SHA-256 `1f92a6c1d7ca7c2d197e77f7da1c9c84a0eefde78c4ed8f94d57e5e970edf708`). The [tag tree](https://github.com/mcpdev80/baseharbor/tree/v0.4.27) is the published source witness. The published OCI attestation identifies publication run `43991839986`; its Actions page currently returns HTTP 404. The live Release page and published tag tree remain reachable evidence for the publication event.
 - This proves the publication event, not that its required predecessor was accepted or its authorization/validation criteria were met. Leave status `wait`, retain dependency on Qualify, and preserve the historical gate deviation. Do not rewrite or move the tag.

@@ -20,13 +20,13 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md", "https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f", "https://github.com/mcpdev80/baseharbor/pull/1816"]
 ---
 
 - [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1816)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -85,3 +85,9 @@ Expanded: #1817 now carries 6 develop-baseline rows — 3 for #1816 (cmd/baha ap
 NOT owner-ready yet: head a54df7cf has 6 rows but MISSING source.cmd_baha_environment_operations_go (required by #1809 exact Trusted Plan run 45292500773, docker+podman data.capabilities). w51 re-nudged to push a 7-row head. OWNER: do NOT advance/merge #1817 until all 7 rows present + exact-head CI green. Draft CI now: 5 success/27 skipped/1 active. scripts file only; no lane merge; no Codex.
 
 7 rows now present at head d76aea570 (env_operations 7th landed): 3 for #1816, 3 for #1810, 1 for #1809, all docker+podman data.capabilities, scripts file only, draft to develop d4fa8c589. Owner advance+merge once exact-head Hosted draft/ready checks green -> rebase #1816+#1810+#1809. No lane merge (frost); no Codex.
+
+
+## Live reconciliation (2026-12-03)
+
+- PR #1817 is `MERGED` to `develop` from head `d76aea570adafb670af2e4a620bb1f1bd30e8ce1`, merge commit `6df6807e7651b38fc142559ea9780238264b6d8f`. It carries seven rows, including the three for #1816 and rows for #1810/#1809. Those three consuming PRs are also merged to `develop` (#1816 merge `cd2fcda7e6704781ee59a9b4c25a38afbd09560e`, #1810 merge `951014e98b2fcdbbb870ed4355c6fca7106654c4`, #1809 merge `840c4a6b6f012a2c698a3b0ee5863c7b82753200`).
+- The stored run 45290693530 is on earlier draft head `3bae61a71a66913e50f92b94e486a15a3253d74f`, not the final merged head. The live PR API exposes no reviews and no checks for #1817's branch. Keep Review pending independent review and exact final-head check evidence; catalog integration alone does not establish acceptance.
