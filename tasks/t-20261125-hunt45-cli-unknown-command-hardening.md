@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: "Guarantee unknown-command handling and share hint construction in the CLI layer: baha <garbage> must fail with exit 2 plus a…"
 kanban_title: 0428-325 · unknown-command exit-2
 priority: ""
@@ -19,29 +19,31 @@ prs: ["mcpdev80/baseharbor#1912"]
 active_pr: 1912
 head_sha: e67dbd43b7c7a92e4c236efd33c7157a844bbfcc
 sources: []
-blocker: ""
+blocker: "The terminal handoff for PR #1912 head e67dbd43b7c7a92e4c236efd33c7157a844bbfcc confirms Docker and rootless-Podman data-capabilities did not execute (run 46996213303). Its source.cmd_baha_ux_go row maps both runtime surfaces, but the existing native-check source_components links are missing. Follow-up 0428-424 owns the narrow coverage correction and exact-head qualification."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46432854870", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46996213303"]
+blocked_by: [t-20261203-cli-unknown-native-gate-routing]
 kanban_scope: [cmd/baha/ux.go, internal/cli/cli.go, internal/cli/cli_test.go]
 kanban_acceptance: ["Continue the existing PR #1912 from the specified exact head. Route unknownOptionUsage through the same hint construction used by unknown-command and help-path handling. Keep the executable runnable-parent exit-2 and suggestion regression green.", Limit edits to the three assigned paths. Preserve the existing blank-Hint guard and authorized additive CI coverage row without editing either. Use only affected local checks and the ordinary selected PR checks after a narrow update. Record a terminal handoff for independent Quality review.]
 quality_revise_head: b5155cb7f4a98f434801b3a9e744e1765592e8fb
 merge_heads: []
-codeman_claim: 1a35a962-8368-4e9b-9af2-da3047efa8e2
-kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 1a35a962-8368-4e9b-9af2-da3047efa8e2"
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/planned #view/planned #kind/bug
+- [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/blocked #view/blocked #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md)  
+    **Blocker:** The terminal handoff for PR \#1912 head e67dbd43b7c7a92e4c236efd33c7157a844bbfcc confirms Docker and rootless-Podman data-capabilities did not execute (run 46996213303). Its source.cmd\_baha\_ux\_go row maps both runtime surfaces, but the exis…  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46996213303)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Blocker follow-ups:** [t-20261203-cli-unknown-native-gate-routing](t-20261203-cli-unknown-native-gate-routing.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
