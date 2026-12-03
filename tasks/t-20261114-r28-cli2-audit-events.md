@@ -24,7 +24,6 @@ evidence: []
 kanban_followup_needed: "Exact-head checks and independent Quality review for PR #1809 remain unverified; acceptance stays open. Use the existing PR and evidence, then return the recorded evidence for Planning disposition. Do not repeat the completed read-only audit."
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile the exact original PR #1809 head 0f9f45e0719370a2a417ae7e520d141dd9420ad7 and confirmed merge 840c4a6b6f012a2c698a3b0ee5863c7b82753200 with the acceptance requirements of this card. Locate actual independent review and existing exact-head checks, and state which evidence is absent.", "Return the smallest factual follow-up for Planning. Preserve all dependencies and the open acceptance. Use read-only Git and GitHub queries. Do not edit branches, start tests or CI, accept, or merge."]
-codeman_claim: 9de8bdee-9650-483c-8726-947c99e59e4a
 ---
 
 - [ ] t-20261114-r28-cli2-audit-events · CLI redesign: Audit secret and environment actions #task #release/v0-4-28 #status/planned #view/planned #area/architecture #area/cli #kind/task

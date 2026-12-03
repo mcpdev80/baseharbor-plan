@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911"]
-codeman_claim: ""
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Inspect exact open PR #1911 head f2be7d04655465e4138250ee9988f95e62344e4e against card 0428-324. Assess the current diff and existing handoff for secret/error redaction behavior, including the safety of the scrubber and whether error paths can expose sensitive values. Report any concrete gaps or out-of-scope paths to Planning.", "Keep dependency on 0428-351 unchanged; identify which Trusted Plan/coverage failures belong to that dependency. Read-only source/Plan/GitHub inspection only; do not edit files, run tests or CI, accept, or merge."]
 kanban_followup_needed: ""

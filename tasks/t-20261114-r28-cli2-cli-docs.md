@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On current develop, map the EN/DE CLI reference, journeys, tutorials, completion/help snapshots, and existing documentation audit/tests relevant to guided CLI paths.", "Record the exact paths and current command behavior for local setup, team join, app source pull, environment protection, and deletion; map the existing validation/CI route and identify gaps without editing or running checks.", "Keep dependency on 0428-069 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: 13ea13c3-0dbd-43d0-ad08-cb20a6e5c657
 ---
 
 - [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task

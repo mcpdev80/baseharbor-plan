@@ -23,7 +23,6 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1871", "https://github.com/mcpdev80/baseharbor/pull/1872"]
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Independent prework for 0428-344 only: inspect current runtime list endpoints, response types and tests for pagination behavior. Inventory which endpoints return complete collections versus implicit limits, identify a bounded pagination shape and the exact code/spec/doc/test paths that 0428-344 would need after prerequisite 0428-343 lands.", "Keep dependency on 0428-343 unchanged. Treat shared OpenAPI and EN/DE runtime-resource API docs as reserved until 0428-343 lands; make no edits or proposed parallel write. Read-only inspection only; do not run tests or CI, accept, or merge."]
-codeman_claim: 7c36a13f-f32c-439c-9035-15b538cdbd56
 ---
 
 - [ ] t-20261128-hunt48-runtime-pagination-contract · 0428 hunt H-V48: runtime API list endpoints have no pagination contract #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task

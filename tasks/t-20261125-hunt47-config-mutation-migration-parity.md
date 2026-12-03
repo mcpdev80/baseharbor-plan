@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go"]
-codeman_claim: fac2146a-4ab2-4aae-90fa-a4137819a8ec
 ---
 
 - [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug

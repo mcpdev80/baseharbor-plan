@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["At one current develop SHA, inventory existing observability Docker and rootless-Podman workflows, tests, selectors, and release-gate routes for real Prometheus/Loki/Tempo signals, dashboards, access/tenant isolation, alerts, lifecycle, and retention.", Map each 0428-087 acceptance area to existing executable tests and triggers or an evidence gap; distinguish source/unit coverage from native runtime proof and record shared-file ownership boundaries., "Preserve all dependencies, including 0428-074, 0428-078, and 0428-085. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: 81ab2a6d-2e0f-4fae-8f28-17dfd80616ba
 ---
 
 - [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/observability #kind/task

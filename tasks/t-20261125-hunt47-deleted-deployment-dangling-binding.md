@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966"]
-codeman_claim: c994004d-513d-4ddf-b57b-138be6e6915a
 ---
 
 - [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug

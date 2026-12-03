@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-codeman_claim: 7fdb80e5-52f7-49c6-b4d9-f226c5314505
 ---
 
 - [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task

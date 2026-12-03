@@ -95,7 +95,10 @@ class Fixture:
     def run(self, *args):
         out = io.StringIO()
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
-            code = plan.main(["--root", str(self.dir)] + list(args))
+            try:
+                code = plan.main(["--root", str(self.dir)] + list(args))
+            except SystemExit as error:
+                code = error.code
         return code, out.getvalue()
 
     def checked(self):
@@ -476,7 +479,7 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(code, 0, out)
         for number in (1, 3, 4):
             self.assertIn("kanban_lane: blocked", (f.dir / f"tasks/core-{number}-x.md").read_text())
-            self.assertEqual(f.run("claim", f"core-{number}", "--owner", "worker", "--force")[0], 1)
+            self.assertEqual(f.run("claim", f"core-{number}", "--owner", "worker", "--force")[0], 2)
 
     def test_pending_followup_stays_in_planning_even_on_an_active_release(self):
         f = self._witness_fixture()
@@ -487,7 +490,7 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(code, 0, out)
         self.assertIn("kanban_lane: planned", (f.dir / "tasks/core-1-x.md").read_text())
         self.assertNotIn("core-1", f.run("list", "--ready")[1])
-        self.assertEqual(f.run("claim", "core-1", "--owner", "worker")[0], 1)
+        self.assertEqual(f.run("claim", "core-1", "--owner", "worker")[0], 2)
 
     def test_bad_followup_references_do_not_qualify(self):
         f = self._witness_fixture()
@@ -545,11 +548,14 @@ class PlanTests(unittest.TestCase):
         self.assertIn('owner: ""', content)
         self.assertIn("#status/wait", content)
 
-    def test_native_base_has_no_wait_column_for_v0428(self):
+    def test_v0428_native_base_groups_the_five_public_milestones(self):
         content = (REPO / "BaseHarbor.base").read_text()
         release = content.split("    name: v0.4.28\n", 1)[1].split("  - type: kanban", 1)[0]
-        self.assertIn("      - ready", release)
-        self.assertNotIn("      - wait", release)
+        self.assertIn("property: formula.public_milestone", release)
+        groups = release.split("    groupOrder:\n", 1)[1].split("    order:", 1)[0]
+        self.assertEqual([line.removeprefix("      - ") for line in groups.splitlines()],
+                         ["Planned", "In Progress", "Review", "Blocked", "Done"])
+        self.assertIn('note.resolution == "accepted" && note.progress_source == "symphony"', content)
 
     def test_v0428_wait_renders_ready_and_preserves_dependency(self):
         f = self._witness_fixture()
@@ -720,20 +726,16 @@ class PlanTests(unittest.TestCase):
         path.write_text(json.dumps(cfg))
         self.assertCheckFails(f, "autoPushInterval must be 0")
 
-    def test_claim_sets_owner_and_active(self):
+    def test_public_planner_has_no_internal_claim_command(self):
         f = self.fixture()
         f.add_task("core-1", task_note("core-1", "A: a"))
         f.finish()
         f.run("render")
-        code, out = f.run("claim", "core-1", "--owner", "tester (s1)")
-        self.assertEqual(code, 0, out)
         text = (f.dir / "tasks" / "core-1-x.md").read_text()
-        self.assertIn('owner: tester (s1)', text)
-        self.assertIn("#status/active", text)
-        code, out = f.run("check")
-        self.assertEqual(code, 0, out)
-        code, out = f.run("claim", "core-1", "--owner", "someone else")
-        self.assertEqual(code, 1)
+        code, out = f.run("claim", "core-1", "--owner", "private-worker")
+        self.assertEqual(code, 2)
+        self.assertIn("invalid choice", out)
+        self.assertEqual((f.dir / "tasks" / "core-1-x.md").read_text(), text)
 
     def test_new_creates_valid_task(self):
         f = self.fixture()

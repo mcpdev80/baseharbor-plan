@@ -24,7 +24,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 kanban_followup_needed: "PR #1714 is merged, but exact-head hosted Go-unit evidence and an independent Quality review are absent. Keep acceptance open; the Loki-verification and CLI-shard dependencies remain unresolved. No product reimplementation is needed."
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile exact PR #1714 head 67495fde96837846d9d2b26e8db5ad93b7b7c988 and merge commit 5ca8420c1814f25bea6404e55fd054c60746eae5 against 0428-183 acceptance. Verify from the merged diff whether Valkey dashboard availability has a real configured-and-verified producer; compare existing exact-head CI and independent-review evidence with the required three-state behavior.", "Return the smallest factual follow-up for Planning, including unresolved review findings or missing evidence. Preserve dependencies and open acceptance. Read-only Plan/Git/GitHub queries only; do not edit branches, start tests or CI, accept, or merge."]
-codeman_claim: 4bb402f2-17c7-4eac-8c7c-94b51a7f657f
 ---
 
 - [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/planned #view/planned #kind/bug

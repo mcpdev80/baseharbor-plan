@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On current develop, map the unified command-tree registration and legacy routing seams in cmd/baha/commands.go and related shared help/parser registration without editing them.", "Inventory existing help, completion, CLI/JSON/MCP parity tests relevant to the integration card; record exact paths and the existing CI route/trigger, plus conflicts reserved to this card or other owners.", "Keep all dependencies, including 0428-064 and 0428-066, unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: 9e15bff0-0e31-4b15-8289-a5d4915611e3
 ---
 
 - [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task

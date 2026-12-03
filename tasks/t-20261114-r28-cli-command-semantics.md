@@ -22,7 +22,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On current develop and the owner CLI working brief/command map, inventory shipped baha command semantics by resource, Target/environment defaults, mutability, consent, and next-step guidance; distinguish observed behavior from proposed or unshipped contract.", "Record exact source paths/lines and existing safety-relevant regression coverage for destructive, remote, and target-selecting commands; list concrete contract mismatches without proposing implementation outside this card.", "Keep dependency on 0428-071 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: 4a11e2e7-e421-4fda-8230-dae70f8b023b
 ---
 
 - [ ] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #area/documentation #kind/task

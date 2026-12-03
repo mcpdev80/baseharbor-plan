@@ -7,7 +7,7 @@ areas: []
 release: {{release}}
 version: ""
 parent: ""
-owner: ""
+owner: "" # public product decision/acceptance owner only; never an internal claim
 kanban_status: {{status}}
 kanban_lane: {{status}}
 kanban_summary: ""
@@ -52,13 +52,13 @@ One or two sentences: the observable outcome.
 - Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
 - If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
 - For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Handoff must identify exact source SHA, test -> CI gate -> trigger -> actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
+- Public status history and evidence must identify exact source SHA, test → CI gate → trigger → actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
 
-## Dependencies and file ownership
+## Dependencies and scope
 
-- Owned files or areas:
-- Shared files: coordinate through the owning task.
+- Product prerequisites:
+- Scope boundaries:
 
-## Handoff
+## Public status history and evidence
 
-- Current state, branch, PR and evidence links. Newest first.
+- Public status transitions, linked PRs and verification evidence. Keep internal assignments and handoffs in Symphony.

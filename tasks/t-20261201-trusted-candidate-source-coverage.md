@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md"]
-codeman_claim: 25be957c-6e4c-455d-b444-dad3961ad8f3
 ---
 
 - [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/ci #kind/maintenance

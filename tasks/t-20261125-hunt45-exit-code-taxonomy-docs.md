@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f"]
-codeman_claim: 52392daf-b159-4c78-beb7-5ba3e43b7102
 ---
 
 - [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug

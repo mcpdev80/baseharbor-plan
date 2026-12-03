@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Build a read-only evidence map for the final 0.4.28 CLI acceptance against the published owner brief, command map, code entry index, and current dependent cards.", "Map the 154-command migration and safety matrix, local/remote/runtime evidence, documentation, and CI-routing criteria to existing sources and current evidence; mark what remains gated by each open prerequisite.", "Keep dependencies on 0431-008, 0428-058, 0428-070, and 0428-055 unchanged. No reviews, tests, CI, edits, acceptance, merges, or release actions."]
-codeman_claim: 7cf5ba7d-8572-46f4-ae20-ec1de8c2fca7
 ---
 
 - [ ] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task

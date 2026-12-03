@@ -1,11 +1,8 @@
-# TRIAGE-QUEUE (gemeinsame Datei — Owner-Regel 2026-11-15)
+# Historischer Triage-Stand für v0.4.27 und v0.4.28
 
-Zustaendigkeit: Release-Welt (release/v0.4.27, main, #1574, r27-Dossier) = ChatGPT.
-0.4.28-Lanes + Board = Codeman. Uebergaben NUR ueber diese Queue oder den Owner.
-Codeman traegt Lane-Funde mit v0.4.27-Relevanzbewertung ein; ChatGPT taggt NUR bei leerer Queue.
-Zweifelhafte Faelle: mit `ZWEIFEL` markieren und auf Owner-Entscheidung warten.
+Diese Aufzeichnungen dokumentieren die damaligen Befunde und Freigabeentscheidungen. Der aktuelle Produktfortschritt steht auf den verlinkten Karten.
 
-## Offene Eintraege (Codeman -> ChatGPT)
+## Historische offene Einträge
 
 | Fund | Karte | Bew | v0.4.27-Relevanz | Status/Notiz |
 | --- | --- | --- | --- | --- |

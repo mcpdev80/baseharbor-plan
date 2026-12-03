@@ -1,64 +1,62 @@
-# Kanban-Kurzanleitung (Menschen & LLMs)
+# Public planning status guide
 
-**Quelle:** `tasks/*.md`. Ein Task = eine Karte. Kanban-Status und Zuordnung immer direkt in der Task-Datei pflegen.
+This repository is the public source for BaseHarbor product requirements,
+stable task IDs, dependencies, releases, acceptance criteria and evidence.
+Symphony owns internal assignments and execution. This board shows public
+product progress only; it does not expose worker names, retries, handoffs,
+sessions or temporary execution failures.
 
-## Spalten: Wann verwenden?
+## Public status
 
-| Spalte | Verwendung |
+| Public Plan status | Meaning |
 | --- | --- |
-| **Backlog** (`backlog`) | Idee/unsortierte Arbeit; nur Release `backlog` oder `triage`. |
-| **Planned** (`planned`) | Geplant, **noch nicht begonnen**. Auch wenn Abhängigkeiten offen oder Worker belegt sind. |
-| **Ready** (abgeleitet) | Planned, alle Abhängigkeiten akzeptiert, Release aktiv oder `early: true`. Noch nicht zugewiesen/gestartet. |
-| **Active** (`active`) | Wird **jetzt gerade** von der zugeordneten, aktuell beschäftigten Worker- oder Codex-Session bearbeitet. Eine bloße Zuweisung oder ein alter Claim reicht nicht. `owner` muss zur Live-Session passen. |
-| **Wait** (`wait`) | **Bereits begonnene** Arbeit pausiert: wartet auf andere Karte, Runner, Worker, Ressource oder Rückmeldung. `owner` und `wait_reason` Pflicht. |
-| **Review** (review) | Umsetzung übergeben; Codex-Review und/oder der bereits konfigurierte Exact-Head-CI-Lauf steht aus. Fehlende Gate-Verdrahtung ist noch Umsetzung und gehört in dieselbe Karte/PR. Owner und mindestens ein PR-Eintrag sind Pflicht. |
-| **Blocked** (`blocked`) | **Alarm:** Owner-Entscheidung erforderlich oder Umsetzung derzeit technisch unmöglich. `blocker` mit genauer Ursache/Entscheidungsbedarf Pflicht. Nicht für normale Wartezeiten! |
-| **Closed** (`closed`) | Nach tatsächlicher Abnahme. `resolution` und HTTPS-`evidence` Pflicht. Ein grüner PR allein reicht nicht. |
+| **Planned** (`planned`) | Not yet in product implementation, including internally Ready work and work waiting on internal capacity or dependencies. |
+| **In Progress** (`active`) | Implementation of the public product outcome has begun. |
+| **Review** (`review`) | The complete public outcome is ready for acceptance and its required review/checks are running or complete. A linked PR is required. |
+| **Blocked** (`blocked`) | A relevant product blocker prevents progress and has a concrete linked product follow-up or an explicit Owner decision. Internal retries, worker changes, runner capacity and temporary technical failures do not qualify. |
+| **Done** (`closed`) | Acceptance criteria and mandatory checks passed, acceptance was authorized, and the reviewed change was integrated. A merge witness and HTTPS evidence are required. |
 
-**Regel:** Unbegonnene Karte bleibt **Planned**, selbst mit offenen `depends_on`. Nur bereits begonnene Arbeit wird bei Wartebedarf **Wait**. Ist die Voraussetzung wieder erfüllt: **Wait → Active**, `wait_reason` leeren. **Blocked** nie als Parkplatz nutzen.
+For a public card represented by multiple Symphony work packages, publish the
+aggregate product milestone: Planned until required implementation has begun;
+In Progress while any required work remains underway; Review only when all
+required work is ready for acceptance; Blocked only when a relevant product
+blocker prevents the overall outcome; and Done only after every required
+package satisfies the completion conditions above. Internal task details stay
+in Symphony.
 
-## Felder im YAML-Frontmatter
+Only public card IDs and the five mapped status values cross into this board.
+Keep the public task's product scope, dependencies, release, acceptance and
+evidence in Plan. Do not copy internal owner/session data into the public
+`owner` field. A Plan `wait` status is not a public milestone: preserve the
+last public status (or Planned before implementation begins).
 
-| Feld | Wert / Regel |
+## Task fields and acceptance
+
+| Field | Public purpose |
 | --- | --- |
-| `id` | Eindeutige Task-ID, nie nachträglich ändern. |
-| `card_number` | Release-bezogene Nummer, z. B. `0427-013`. |
-| `card_short_title` | Kurzer Kartentitel, maximal ca. 30 Zeichen. |
-| `kanban_title` | Anzeige `0427-013 · Short Title`; vom Renderer pflegen lassen. |
-| `kanban_status` | Kanonischer Zustand: `backlog/planned/active/wait/review/blocked/closed`. |
-| `kanban_lane` | Obsidian-Spalte; bei Drag & Drop geändert, anschließend durch Renderer synchronisiert. |
-| `kanban_summary` | Kurze Beschreibung; vom Renderer aus Task-Text abgeleitet. |
-| `owner` | Tatsächlicher Bearbeiter/Agent; ab **Active**, **Wait**, **Review** Pflicht. Bei eigener Arbeit eintragen; fremden Owner nicht stillschweigend überschreiben. |
-| `release` | Zugehöriges Release, z. B. `v0.4.27`. |
-| `priority` | `critical`, `high`, `normal`, `low` oder leer. |
-| `depends_on` | Task-IDs offener Voraussetzungen, z. B. `[t-20261018-r27-team-auth]`. **Allein kein Wait!** |
-| `wait_reason` | Konkreter Wartegrund, nur bei `wait`; beim Fortsetzen leeren. |
-| `blocker` | Konkreter Owner-Entscheidungsbedarf oder technische Unmöglichkeit; nur bei `blocked`. |
-| `prs` | Zugehörige PRs als `mcpdev80/baseharbor#1433` (oder anderes betroffenes Repo). |
-| `repos` | Betroffene Repository-Namen, z. B. `[mcpdev80/baseharbor]`. |
-| `resolution` | Nur für Closed: `accepted`, `superseded` oder `dropped`. |
-| `evidence` | Bei Closed mindestens ein echter HTTPS-Nachweis (PR, SHA, CI-Lauf, Acceptance); keine angenommenen PASS-Ergebnisse. |
+| `id` | Stable task identity; never reuse or renumber it. |
+| `card_number`, `card_short_title` | Stable release display number and concise title. |
+| `release`, `parent`, `type`, `areas`, `priority` | Product planning and navigation metadata. |
+| `depends_on`, `blocked_by` | Product dependencies and linked product follow-ups. |
+| `repos`, `sources`, `prs` | Product repository, source and change references. |
+| `blocker`, `wait_reason` | Public product blocker or linked-dependency explanation when applicable. |
+| `resolution`, `evidence` | Authorized outcome and verifiable public evidence for completed records. |
 
-Weitere Felder (`type`, `areas`, `parent`, `sources`, `early`) gemäß `templates/task.md`.
+The task note remains the authoritative product contract. Preserve its Goal,
+Scope, Acceptance, Required checks, Dependencies and evidence. Internal
+assignment and execution history is not part of the public status contract.
 
-## Beispiel: Begonnene Karte wartet auf Runner
+## Updating and validating
 
-```yaml
-owner: "codeman-worker-2"
-kanban_status: wait
-kanban_lane: wait
-wait_reason: "Podman-Runner belegt; native Acceptance ausstehend"
-blocker: ""
-depends_on: []
-prs: [mcpdev80/baseharbor#1433]
-resolution: ""
-evidence: []
-```
-
-## Nach jeder Änderung
+Public progress changes are published through the existing status projection
+and renderer. Do not edit generated status tags, checkboxes, `kanban_lane` or
+`views/` by hand. Keep each change limited to public card IDs and statuses,
+then run:
 
 ```bash
 python3 scripts/plan.py render && python3 scripts/plan.py check
 ```
 
-Danach committen/pushen. `#status/...`, `#view/...`, Checkbox und `views/` **nicht manuell** bearbeiten. Beim Merge/Review immer Karte, Owner, PR, SHA und echte CI-/Abnahmenachweise aktualisieren. **Closed erst nach vollständiger Abnahme.**
+The validator remains authoritative for task identities, dependencies,
+acceptance, evidence and generated views. Preserve release-scoped card numbers
+and all existing product history.

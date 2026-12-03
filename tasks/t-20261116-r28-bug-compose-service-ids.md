@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-codeman_claim: 316488ba-30dd-4b48-81a6-0fa9b5740911
 ---
 
 - [ ] t-20261116-r28-bug-compose-service-ids · Preserve Compose service IDs #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/wizard #kind/bug

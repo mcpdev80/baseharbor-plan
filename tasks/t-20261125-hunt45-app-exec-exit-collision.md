@@ -27,7 +27,6 @@ kanban_scope: [docs/de/reference/cli.md]
 kanban_acceptance: ["Address exact-head REVISE: Independent review found the German nav links restored and the app-exec section semantically aligned with the canonical English section; the fenced example is identical. The card explicitly says no Accept/Merge in this round. In addition, the exact candidate has since fallen behind develop: GitHub reports BEHIND (7 commits; merge base df7b974c0a3c4dc67d7595465f27bc710509acb8 versus current base 567b072639f163c286646979d092f4fa5bd27777). The latest Hosted run is green on this head, but the prior disposition requires a normal merge of current develop and fresh exact-head Hosted qualification before independent review. Please synchronize the existing PR normally, preserve history and scope, and return the new exact head for review; do not accept or merge."]
 quality_revise_head: f10be2df650bdc6197347f72d55f892429d65725
 merge_heads: []
-codeman_claim: 4b9f21af-fdb1-436d-9a65-df3f1f530679
 ---
 
 - [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug

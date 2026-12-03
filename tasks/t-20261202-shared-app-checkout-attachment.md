@@ -15,7 +15,7 @@ kanban_title: 0428-423 · explicitly attach a checkout
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1937"]
 sources: ["mcpdev80/baseharbor#777"]
 blocker: ""
 wait_reason: ""
@@ -23,13 +23,13 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1388", "https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go"]
 kanban_scope: [cmd/baha/app_repository_identity.go, cmd/baha/app_repository_identity_test.go, cmd/baha/application_adoption.go, cmd/baha/application_adoption_test.go, internal/application/identity_resolution.go, internal/application/app_binding_contract_test.go]
 kanban_acceptance: ["A second authorized checkout can explicitly attach to an existing application identity at the same installation, Target, and environment; it observes the canonical Core-assigned app ID and current revision without creating a per-checkout duplicate.", "Resolve the attachment by explicit installation + application ID + Target + environment. Names, paths, and Git URLs may aid discovery but never grant authorization; ambiguous or unauthorized cross-installation attachment fails closed.", "Add focused positive, negative, authorization, ambiguity, and concurrent attachment regressions; register contract tests through the existing Core REQUIRED_CLIENT_TESTS or package equivalent and prove the selected existing CI route executes them without skips.", "Keep implementation within BaseHarbor Core. Do not add a Demo fixture, new CI framework, credentials/secrets transfer, or broad multi-user/revocation semantics; card 0427-059 owns the Demo two-client fixture and its Docker/Podman qualification."]
-codeman_claim: 4aa10cb0-f9ef-4ae6-b78b-13bb98baf971
-kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 4aa10cb0-f9ef-4ae6-b78b-13bb98baf971"
+kanban_followup_needed: "Exact-head review identified a cross-Target application attachment gap. Resolve the target binding in the existing PR and qualify the exact head with the existing required checks."
 ---
 
 - [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/planned #view/planned #area/identity #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
+    **PR:** [baseharbor#1937](https://github.com/mcpdev80/baseharbor/pull/1937)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1388), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go)  
     <!-- /generated:card -->
 
@@ -39,7 +39,7 @@ kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 4
 **Depends on:** none  
 **Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1937](https://github.com/mcpdev80/baseharbor/pull/1937)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
 <!-- /generated:links -->
 

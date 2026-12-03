@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On the current develop commit, map app-data and TLS source entry points and focused existing tests, including secret masking and TLS validation seams.", "Record exact file paths, test names, and the existing CI route/trigger; identify gaps without running CI or changing code.", "Return a concise read-only handoff. Preserve all prerequisites, including 0428-058, for implementation and acceptance."]
-codeman_claim: b2be6155-bf5e-4359-b33c-c2d4c86773c8
 ---
 
 - [ ] t-20261114-r28-cli2-app-data · CLI redesign: Unify app data and TLS #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task

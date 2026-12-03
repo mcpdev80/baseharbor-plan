@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-codeman_claim: 0fa0886e-c477-4781-8c43-9fdc92120504
 ---
 
 - [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/docs #area/metrics #area/observability #kind/bug

@@ -24,7 +24,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1726", "https://github.c
 kanban_followup_needed: "PR #1726 closed without merge. Reconcile the card acceptance with merged PR #1615 and its exact evidence; keep acceptance open and preserve the existing dependency. Do not reimplement or repeat the completed read-only comparison."
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile the original claim for PR #1726 at head e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4 (closed without merge) against merged PR #1615 at exact head 864c2da7319b0db9f8973f94cc690c9b87921660 and merge commit 9bd76324ec6d1364f512d718cb82f1fffc9105a4. Compare the card requirements with the actual merged diff, relevant exact-head CI/review evidence, and the published evidence links. State which portions were delivered by #1615 and which acceptance evidence remains absent.", "Record the smallest factual follow-up for Planning, preserving existing dependencies and open acceptance. Use read-only Git/GitHub/Plan queries only. Do not edit branches, start tests or CI, accept, or merge."]
-codeman_claim: f0c542bf-18e4-4924-a3cc-8446bd0e8520
 ---
 
 - [ ] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/security #kind/bug

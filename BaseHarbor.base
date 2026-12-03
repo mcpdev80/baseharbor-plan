@@ -3,6 +3,14 @@ filters:
     - file.inFolder("tasks")
     - file.ext == "md"
     - kanban_status != null
+formulas:
+  public_milestone: >-
+    if(note.kanban_status == "active", "In Progress",
+      if(note.kanban_status == "review", "Review",
+        if(note.kanban_status == "blocked", "Blocked",
+          if(note.kanban_status == "closed",
+            if(note.resolution == "accepted" && note.progress_source == "symphony", "Done"),
+            "Planned"))))
 properties:
   kanban_title:
     displayName: Aufgabe
@@ -10,6 +18,8 @@ properties:
     displayName: Lebenszyklus
   kanban_lane:
     displayName: Spalte
+  formula.public_milestone:
+    displayName: Produktstatus
   kanban_summary:
     displayName: Kurzbeschreibung
   id:
@@ -18,8 +28,6 @@ properties:
     displayName: Priorität
   areas:
     displayName: Themen
-  owner:
-    displayName: Bearbeiter
   release:
     displayName: Release
 views:
@@ -42,7 +50,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -66,7 +73,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -76,20 +82,19 @@ views:
     filters:
       and:
         - note.release == "v0.4.28"
+        - formula.public_milestone != null
     groupBy:
-      property: note.kanban_lane
+      property: formula.public_milestone
       direction: ASC
     groupOrder:
-      - backlog
-      - planned
-      - ready
-      - active
-      - review
-      - blocked
+      - Planned
+      - In Progress
+      - Review
+      - Blocked
+      - Done
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -113,7 +118,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -137,7 +141,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -161,7 +164,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -185,7 +187,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -209,7 +210,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -233,7 +233,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -257,7 +256,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -281,7 +279,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -305,7 +302,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -329,7 +325,6 @@ views:
     order:
       - note.kanban_title
       - note.id
-      - note.owner
       - note.kanban_summary
       - note.priority
       - note.areas
@@ -340,5 +335,4 @@ views:
       - note.kanban_title
       - note.kanban_status
       - note.priority
-      - note.owner
       - note.release

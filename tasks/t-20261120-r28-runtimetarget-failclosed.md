@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Independent prework for 0428-190 only: inspect the current registry registration path and tests on develop. Map how a registering scope proves target ownership, identify the concrete empty-target and foreign-target rejection points and existing error conventions, and propose the smallest positive/negative regressions for the acceptance criteria.", "Keep dependency on 0428-078 unchanged; do not propose changing its target/state-root schema or the registry path. Return an evidence-based implementation/test plan and any questions that must wait for the owner schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: 544ba1dc-d066-40d9-ac4f-622d70e241e7
 ---
 
 - [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug

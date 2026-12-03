@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
-codeman_claim: ""
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Inspect exact open PR #1914 head 381f937f3305f314a414cc3df97ac8080c3cfd06 against card 0428-343. Review the error-envelope implementation and its tests/spec/docs against the card requirements; report concrete correctness, compatibility, or contract gaps to Planning, and identify any out-of-scope paths.", "Keep dependency on 0428-351 unchanged and distinguish product findings from the existing Trusted Plan/coverage failure. Read-only source/Plan/GitHub inspection only; do not edit files, run tests or CI, accept, or merge."]
 kanban_followup_needed: ""

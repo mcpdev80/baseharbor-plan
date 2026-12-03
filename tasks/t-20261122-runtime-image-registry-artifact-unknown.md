@@ -25,7 +25,6 @@ kanban_scope: [.github/workflows/pre-release-runtime-suite.yml]
 kanban_acceptance: ["Continue only PR #1812 at its freshly observed head. Refresh develop and PR head before editing; preserve the one-file workflow boundary and the two approved runtime image archive reloads.", "Integrate current develop with a normal forward-only merge and push normally. Do not force-push, modify ci.yml, edit scripts, or add an optional-binary/build-from-source fallback.", "Run all 14 authorized Docker and Podman Light gates plus PR Selected Checks on the exact final PR head. Every required check must succeed on that head; skipped, failed, stale, or missing evidence blocks handoff.", "Record the exact head, base SHA, changed-file list, required-check results, and run URLs in the handoff. Do not merge or accept the PR."]
 active_pr: 1812
 head_sha: c03885619b55d477e6408ea4b05f255cab59d595
-codeman_claim: dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e
 kanban_followup_needed: "PR #1812@c03885619; exact-head run 46951656715 failed: workflow coverage/CI routing unresolved, plus candidate-consent and registry failures in selected runtime gates. No exact non-overlapping resolver: 0428-284 owns Demo #183; 0428-351/422 have separate reserved CI scopes. Keep Planning pending Owner disposition; preserve PR #1812 and do not duplicate a lane."
 ---
 

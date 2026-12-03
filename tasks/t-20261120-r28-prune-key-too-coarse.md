@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Independent prework for 0428-194 only: inspect PruneOwnedPlatformSources and its callers/tests on develop. Map the current prune key to the ownership boundary and product, verify with source-level evidence whether a same-provider/class foreign row can match, and identify the narrow foreign-row-survival regression needed by the acceptance.", "Keep dependency on 0428-078 unchanged and account for its shared registry schema before recommending any later edit. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: 58c03cb3-9eab-4d6c-a458-0c0545dcadb2
 ---
 
 - [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug

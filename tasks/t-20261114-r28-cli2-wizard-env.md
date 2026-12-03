@@ -23,7 +23,6 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On the current develop commit, map environment setup wizard entry points and focused existing tests, including env new/edit/delete, app setup choices, context resolution, and safe no-input behavior.", "Record exact file paths, test names, and the existing CI route/trigger; identify gaps without running CI or changing code.", "Return a concise read-only handoff. Preserve all prerequisites, including 0428-058, for implementation and acceptance."]
-codeman_claim: 8eb0b042-29f4-4ff5-9a35-f61a78837f49
 ---
 
 - [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task

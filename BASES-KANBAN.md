@@ -1,54 +1,65 @@
-# BaseHarbor native Obsidian Kanban
+# BaseHarbor public product board
 
 Open [BaseHarbor.base](BaseHarbor.base) with Obsidian 1.15+ and the core Bases plugin.
 
-Each task Markdown note is one card. `kanban_status` is the writable lifecycle source of truth. Dragging a card edits this property. The original task checkbox and `#status/...` tag are compatibility output updated by `python3 scripts/plan.py render`; don't edit the tag independently. Legacy notes without this property continue to work.
+Each task Markdown note is one public product card. Plan preserves the product
+contract, stable IDs, dependencies, releases, acceptance and evidence.
+Symphony owns internal assignments and execution. This board shows the
+aggregate public milestone, without internal owners, sessions, handoffs,
+retries or temporary execution failures.
 
-Columns: **backlog**, **planned**, ready, active, **wait**, review, blocked, closed. Backlog and Planned are visible writable board columns. Unstarted cards with open dependencies stay in **Planned**. **Active** means a worker or Codex session is currently busy doing the card's work; an owner field or historical claim alone is not enough. The Coordinator verifies the live session-to-card mapping. **Wait** is reserved for a card explicitly linked with `depends_on` to another task that is not yet accepted. `wait_reason` describes that dependency; capacity, runner, review, handoff or free-text CI holds are not valid reasons to use Wait. On `render`, once every dependency is accepted, the card automatically returns to `planned`; normal release rules then derive `ready`, `waiting` or `queued`. Unstarted cards with open dependencies remain `planned` and derive `waiting`. For a CI failure, track the CI repair as a separate task and link blocked product work to it. `blocked` is an **alarm**, reserved exclusively for a necessary Owner decision or an implementation that is currently technically impossible; it requires a precise `blocker` explanation. Derived `waiting`/`queued` stay available to CLI/report consumers.
+The public lifecycle is **Planned**, **In Progress**, **Review**, **Blocked**
+and **Done**. Internally Ready maps to public Planned. When several internal
+work packages implement one public card, publish their aggregate progress;
+Review requires all required work to be ready for acceptance. Blocked is only
+for a relevant product blocker. Done requires satisfied acceptance criteria,
+successful mandatory checks, authorized acceptance and actual integration.
+See [KANBAN-GUIDE.md](KANBAN-GUIDE.md) for the status contract.
 
-Active requires owner. Review requires owner and PRs; it means implementation has been handed off and Codex review and/or the already-configured exact-head CI result is pending. Missing test-to-gate wiring is unfinished implementation and must be completed in the same card/PR before handoff. Wait requires an empty owner, a concrete `wait_reason`, and at least one unaccepted task in `depends_on`. Merely having an unaccepted dependency does not move an unstarted card from Planned. Blocked requires an Owner decision or currently impossible technical implementation with a precise blocker reason. Closed requires resolution (accepted, superseded, dropped) and real HTTPS evidence. Superseded requires superseded_by. Dragging to Closed alone is not acceptance.
+Public progress is recorded in task frontmatter and rendered into the
+compatibility checkbox/tag and views. `kanban_status` is the public lifecycle
+field. `kanban_lane`, status tags, checkboxes, generated links and `views/` are
+renderer-maintained projections; do not edit them manually. The renderer also
+derives display fields such as `kanban_title` and `kanban_summary`; do not use
+them as a second source of product state.
 
-For **v0.4.28**, every Blocked card needs one or more existing concrete
-follow-up cards in `blocked_by`, using their canonical task IDs. Plan
-validates references, duplication and cycles. Use Planning with
-`kanban_followup_needed` while the follow-up is still unknown. When all the
-linked cards are closed and accepted, all normal prerequisites are accepted,
-and release timing permits, render clears the blocker and returns the card
-to Ready. The follow-up links stay as evidence. An explicit
-`kanban_owner_hold` or existing Owner hold prevents automatic progression.
-The historical unlinked blockers were reviewed individually. Those without a
-verified successor now keep their original reason in Planning.
+The v0.4.28 view groups the open cards by the five public milestones. Done
+shows accepted completions published by Symphony. Previously closed cards,
+including superseded and dropped work, remain in **Alle Details**. The formula
+columns display status without writing changes back into card frontmatter.
 
-After dragging, run `python3 scripts/plan.py render && python3 scripts/plan.py check`, then commit/push. Existing validation remains authoritative. To reopen a closed task, clear resolution before validating. Legacy CardBoard configuration is kept for rollback; native Bases does not depend on that plugin.
+Card properties include `kanban_title` (display title), `id`, `priority`,
+`areas` and `kanban_summary`. The public `owner` field is not an internal
+worker assignment. Native Kanban cannot collapse columns; inactive states are
+shown in separate inventory views/count tables instead. For wider columns use
+Kanban view settings > Column width in Obsidian (officially supported).
 
-https://obsidian.md/help/bases/syntax
-https://obsidian.md/help/bases/views/kanban
+## Themes and priority colors
 
-## Kanban v2: Ready and compact card details
+Each release Kanban view can show `areas` as topic tags and `priority` as
+priority. These values come from existing task metadata; they are not duplicate
+status or tag sources.
 
-The writable `kanban_lane` property drives Obsidian's status columns. The lifecycle `kanban_status` remains authoritative for all other API and CLI consumers; the planning renderer reconciles a card drag to the lifecycle state and updates the derived `kanban_lane` (ready/waiting/queued are planned tasks with dependency/release computation). Codeman should change `kanban_status` via standard planning processes, not `kanban_lane` directly. Native dragging from Ready to Active or Wait is supported after a render, with ordinary release safeguards; rendering a card into Wait clears its owner automatically. A drag into Wait is valid only when at least one linked task dependency is not accepted. The renderer returns the card to Planned when those dependencies are accepted. A drag back to Active requires clearing `wait_reason`.
+Colored cards require the separately enabled community plugin **Bases Colors**
+(`bases-kanban-card-colors`; https://community.obsidian.md/plugins/bases-kanban-card-colors).
+The plugin is not installed automatically; the board remains usable without it.
 
-Card properties: `kanban_title` (display title), `id`, `owner`, `kanban_summary` (first authored overview paragraph, max 130 chars). No generated claim or invented summary. Native Kanban cannot collapse columns; inactive states are shown in separate inventory views/count tables instead. For wider columns use Kanban view settings > Column width in Obsidian (officially supported).
+Recommended rules under Bases Colors > Card/row colors > Rules by property,
+in this order, only for `BaseHarbor.base` Kanban views:
 
-## Themen-Tags und Prioritaetsfarben
-
-Jede Release-Kanban-Ansicht zeigt jetzt zusaetzlich `areas` als Themen-Tags und `priority` als Prioritaet. Diese Felder stammen aus den bestehenden Aufgaben-Metadaten; es gibt keine duplizierte Status- oder Tag-Datenquelle.
-
-Farbige Karten benoetigen in Obsidian 1.15 das separat zu aktivierende Community-Plugin **Bases Colors** (`bases-kanban-card-colors`; https://community.obsidian.md/plugins/bases-kanban-card-colors). Das Plugin wird **nicht automatisch installiert** und das Board bleibt ohne Plugin benutzbar.
-
-Empfohlene Regeln unter Bases Colors > Card/row colors > Rules by property, in dieser Reihenfolge, nur fuer `BaseHarbor.base` und Kanban:
-
-| Property | Is | Farbe | Darstellung |
+| Property | Is | Color | Display |
 | --- | --- | --- | --- |
-| priority | critical | Rot | Linker Farbstreifen |
-| priority | high | Orange | Linker Farbstreifen |
-| priority | normal | Blau | Linker Farbstreifen |
-| priority | low | Grau | Linker Farbstreifen |
+| priority | critical | Red | Left color bar |
+| priority | high | Orange | Left color bar |
+| priority | normal | Blue | Left color bar |
+| priority | low | Gray | Left color bar |
 
-Unter Property/tag colors die Anzeige fuer `areas` aktivieren, damit ein Thema (zum Beispiel `identity`) immer dieselbe Farbe erhaelt. Falls das Plugin die Kartendatei nicht zuordnen kann, muss auch `file.name` als anzeigbare Karteneigenschaft vorhanden sein; die Plugin-Dokumentation fordert einen sichtbaren Dateinamen. Das ist eine Plugineigenschaft, kein natives Obsidian-Feature.
+Under Property/tag colors, enable `areas` so a topic (for example `identity`)
+keeps the same color. If the plugin cannot identify a card file, include
+`file.name` as a displayed card property. This is a plugin feature, not a
+native Obsidian feature.
 
-Quelle: https://obsidian.md/help/bases/views/kanban
-
+Source: https://obsidian.md/help/bases/views/kanban
 
 ## Release-scoped card identifiers (2026-11-07)
 
@@ -59,7 +70,7 @@ and the editable title in `card_short_title` (maximum 30 characters);
 `id` never change. The four digits encode the concrete release: v0.4.27
 → 0427; v0.5.1 → 0501. The last three digits increment per concrete release.
 For a series without `version`, the initial patch (for example 0500 for
-v0.5.x) is used; specify `version` for concrete work. Existing numbers do
-not change on release moves. `plan.py render` assigns missing numbers
+v0.5.x) is used; specify `version` for concrete work. Existing numbers do not
+change on release moves. `plan.py render` assigns missing numbers
 deterministically, `plan.py check` rejects missing or duplicate numbers.
 Only concrete work from v0.4.27 onward is numbered; older tasks remain unchanged.

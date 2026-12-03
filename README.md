@@ -2,15 +2,15 @@
 
 **Native Obsidian Kanban:** [BaseHarbor.base](BaseHarbor.base) (Obsidian 1.14+) — [Bedienung und sichere Statuswechsel](BASES-KANBAN.md). CardBoard is no longer required.
 
-Planning for [BaseHarbor](https://github.com/mcpdev80/baseharbor): roadmap, releases, epics, tasks, decisions and handoffs as plain Markdown. Code, PRs, reviews, CI execution and releases stay in the product repositories. Starting with v0.4.27, bounded sanitized CI evidence is also automatically archived under this planning repository's `evidence/` tree; source artifacts and trusted CI authorities remain in the product repositories.
+Public product planning for [BaseHarbor](https://github.com/mcpdev80/baseharbor): roadmap, releases, epics, tasks, decisions and verified evidence as plain Markdown. Symphony owns internal assignments and execution. Code, PRs, reviews, CI execution and releases stay in the product repositories. Starting with v0.4.27, bounded sanitized CI evidence is also automatically archived under this planning repository's `evidence/` tree; source artifacts and trusted CI authorities remain in the product repositories.
 
-> **Status: planning authority on `main`.** Maintain scope, dependencies, ownership and handoffs here. Source GitHub issues retain discussion/history. See the [activation record](migration/cutover-checklist.md); actual Obsidian UI behavior remains unverified.
+> **Status: public planning authority on `main`.** Maintain product scope, dependencies, acceptance and evidence here. Source GitHub issues retain discussion/history. See the [activation record](migration/cutover-checklist.md); actual Obsidian UI behavior remains unverified.
 
 ## Start here
 
 - [HOME.md](HOME.md) — current release, navigation and generated views.
 - [ROADMAP.md](ROADMAP.md) — release sequence.
-- [WORKFLOW.md](WORKFLOW.md) — task model, lifecycle, ownership protocol, intake.
+- [WORKFLOW.md](WORKFLOW.md) — public task model, status projection, intake.
 - [AGENTS.md](AGENTS.md) — entry point for coding agents.
 - [views/overview.md](views/overview.md) — read-only overview of all tasks (works on GitHub without Obsidian).
 
@@ -30,7 +30,7 @@ python3 -m unittest discover -s scripts/tests
 
 1. Clone the repository and open its directory as an Obsidian vault.
 2. Use **BaseHarbor.base** (native Obsidian Bases Kanban, Obsidian 1.15+). This is the current board; the historical CardBoard plugin is not needed.
-3. Move a card by editing/dragging the native Kanban property `kanban_lane` in Obsidian. The canonical lifecycle is `kanban_status`; see [BASES-KANBAN.md](BASES-KANBAN.md) for conflict reconciliation, Wait vs Blocked, ownership and acceptance rules.
+3. Public status changes arrive through the public progress path; internal assignment stays in Symphony. See [BASES-KANBAN.md](BASES-KANBAN.md) for public status and acceptance rules.
 4. Run `python3 scripts/plan.py render && python3 scripts/plan.py check` after changes, review the diff, then commit and push. Generated views, card previews and compatibility tags are not maintained by hand.
 5. The optional Obsidian Git plugin can synchronize changes; it is not a workflow/acceptance gate. The old CardBoard configuration is rollback-only.
 
