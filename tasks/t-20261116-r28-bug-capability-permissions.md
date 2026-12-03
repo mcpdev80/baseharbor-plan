@@ -7,9 +7,9 @@ areas: [security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-9b424b0a
+kanban_status: active
+kanban_lane: active
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -27,23 +27,22 @@ kanban_scope: [cmd/baha/app_init_detection.go, cmd/baha/app_init_selection.go, c
 kanban_acceptance: ["Continue existing PR #1864 at the specified exact head. Normally integrate current origin/develop in the preserved branch/worktree, then verify the RabbitMQ preselection behavior and attribution-bound runtime.create guard remain intact. If integration conflicts or removes either behavior, stop and request Planning disposition.", "Keep changes within the five assigned app-init paths. Preserve existing history. On the resulting exact head, obtain the required Hosted checks including affected Docker and rootless-Podman data-capabilities gates; record terminal results before independent Quality review. No manual CI start, acceptance, or merge."]
 quality_revise_head: 84c687ea2f192a45a355da0f47fd6a2c76b50d6d
 merge_heads: []
-codeman_claim: ""
+codeman_claim: 9b424b0a-267a-45b9-b8b6-5c2cb06e51d1
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/planned #view/ready #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/active #view/active #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** codeman-9b424b0a · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** codeman-9b424b0a  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
