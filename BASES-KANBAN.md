@@ -19,17 +19,22 @@ for a relevant product blocker. Done requires satisfied acceptance criteria,
 successful mandatory checks, authorized acceptance and actual integration.
 See [KANBAN-GUIDE.md](KANBAN-GUIDE.md) for the status contract.
 
-Public progress is recorded in task frontmatter and rendered into the
-compatibility checkbox/tag and views. `kanban_status` is the public lifecycle
-field. `kanban_lane`, status tags, checkboxes, generated links and `views/` are
-renderer-maintained projections; do not edit them manually. The renderer also
-derives display fields such as `kanban_title` and `kanban_summary`; do not use
-them as a second source of product state.
+Public progress is recorded in task frontmatter. `kanban_status` is the public
+lifecycle field. `kanban_lane` is the Bases column property: contributors may
+move a card between lanes, and `python3 scripts/plan.py render` reconciles that
+input with the last rendered compatibility status before deriving the
+consistent status, lane and tags. A lane change is not an acceptance override;
+the validator still enforces product dependencies, Owner holds and acceptance
+evidence. The checkbox, status tags, generated links and `views/` are
+compatibility/renderer output; do not edit those manually. Ready is a derived
+lane that maps to the public Planned milestone. The renderer also derives
+display fields such as `kanban_title` and `kanban_summary`; do not use them as a
+second source of product state.
 
-The v0.4.28 view groups the open cards by the five public milestones. Done
-shows accepted product completions. Previously closed cards,
-including superseded and dropped work, remain in **Alle Details**. The formula
-columns display status without writing changes back into card frontmatter.
+Release views group open cards by the five public milestones. Done shows
+accepted product completions. Previously closed cards, including superseded
+and dropped work, remain in **Alle Details**. The formula columns display
+status without writing changes back into card frontmatter.
 
 Card properties include `kanban_title` (display title), `id`, `priority`,
 `areas` and `kanban_summary`. The public `owner` field records product

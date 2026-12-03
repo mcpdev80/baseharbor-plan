@@ -20,9 +20,12 @@ authorized acceptance and actual integration. Do not turn temporary
 execution details into public product milestones.
 
 See [BaseHarbor.base](BaseHarbor.base), [BASES-KANBAN.md](BASES-KANBAN.md) and
-[KANBAN-GUIDE.md](KANBAN-GUIDE.md). The existing renderer maintains the
-compatibility checkbox, status tags, lanes and generated views; do not edit
-generated output manually. Preserve product decisions and linked evidence.
+[KANBAN-GUIDE.md](KANBAN-GUIDE.md). Task frontmatter is the canonical planning
+record. Obsidian Bases displays the public milestone and a derived lane; its
+lane can also be edited as a progress input, which `plan.py render` reconciles
+with the canonical status and dependencies. The checkbox and status/view tags
+are compatibility output for existing tools. Preserve product decisions and
+linked evidence.
 
 
 Product engineering rules (branching, review, CI, release gates) stay in the
@@ -62,9 +65,9 @@ is keyed by merge commit and PR number, not an Issue.
 id: core-912
 areas: [wizard]       # optional topic slugs, shown as badges
 type: task            # task | bug | feature | maintenance | acceptance | architecture | review
-release: v0.4.26      # a file in releases/
+release: v0.4.28      # a file in releases/
 version: ""           # optional patch version inside a series release
-parent: v0.4.26       # an epic id or a release id
+parent: v0.4.28       # an epic id or a release id
 priority: ""          # optional: critical | high | normal | low; empty means not set
 owner: ""             # optional public product decision or acceptance owner
 depends_on: [core-910]
@@ -73,13 +76,15 @@ prs: []               # owner/repo#number
 sources: ["mcpdev80/baseharbor#912"]
 aliases: []           # optional: duplicate source issues this task also answers
 early: false          # optional: true if explicitly pulled ahead of its release
+kanban_status: planned # canonical public lifecycle milestone
+kanban_lane: ready     # Bases lane input/display; renderer reconciles it
 blocker: ""           # required while #status/blocked
 wait_reason: ""       # explanation for a linked, unaccepted task dependency when #status/wait
 resolution: ""        # accepted | superseded | dropped, only on a checked card
 evidence: []          # https links, required on a checked card
 ---
 
-  - [ ] core-912 · Wizard: present a compact needs-first selection #task #release/v0-4-26 #status/planned   ← card line (not indented in a real note)
+  - [ ] core-912 · Wizard: present a compact needs-first selection #task #release/v0-4-28 #status/planned   ← remove the example indentation in the actual task note
 
 <!-- generated:links --> … <!-- /generated:links -->
 
@@ -89,10 +94,10 @@ evidence: []          # https links, required on a checked card
 Rules (enforced by `scripts/plan.py check`):
 
 - Exactly **one checkbox per task note**, not indented: the card line. Write acceptance criteria as plain bullets.
-- The **status tag on the card line is the only maintained lifecycle state**. Do not add a status to the frontmatter. The generated `#view/…` routing tag derives readiness; edit canonical fields and run `render`, never edit the view tag.
-- The indented `generated:card` block is a read-only CardBoard preview of owner, optional priority, PRs, blocker and unfinished prerequisites. It is generated from the same task fields; it is not a second task record. Unset priority is omitted from cards; summaries retain an explicit unknown value.
-- Refresh derived board content with `render` before reviewing or using the board; a checkbox edit in Obsidian does not execute Python automatically. CI rejects stale generated tags/previews.
-- The card's `#release/…` tag equals the `release` field with dots replaced by dashes (CardBoard tags cannot contain dots).
+- `kanban_status` in frontmatter is the canonical public lifecycle milestone. The `#status/…` tag and checkbox on the card line are compatibility output; do not maintain them separately. `#view/…` describes a derived view state, not the public milestone. In Bases, `kanban_lane` is an editable lane input: a lane move is reconciled against the last rendered status, then `render` derives and writes the consistent status, lane and compatibility tags. In particular, Ready is a derived lane for the public Planned milestone, not a sixth milestone.
+- The indented `generated:card` block is a read-only compatibility summary of owner, optional priority, PRs, blocker and unfinished prerequisites. It is generated from the same task fields; it is not a second task record. Unset priority is omitted from the summary; generated overview tables retain an explicit unknown value.
+- Refresh derived board content with `python3 scripts/plan.py render` before reviewing or using the board. Editing a Bases property does not run the repository renderer automatically; CI rejects stale generated output.
+- The compatibility card line's `#release/…` tag equals the `release` field with dots replaced by dashes.
 - The block between `<!-- generated:links -->` markers is rendered from the frontmatter. Run `python3 scripts/plan.py render` after editing metadata.
 - Use relative Markdown links (`[core-910](core-910-….md)`) so navigation works on GitHub too.
 - New task: `python3 scripts/plan.py new --repo core --slug short-name --title "Area: outcome" --release v0.4.27`. IDs are never reused or renumbered ([decision](decisions/2026-10-15-stable-task-ids.md)).
@@ -110,7 +115,7 @@ For **previously accepted** cards, an acceptance record remains historical, but 
 | Card line | Meaning | Requirements |
 | --- | --- | --- |
 | `[ ]` `#status/backlog` | Explicitly unscheduled or awaiting triage | release `backlog` or `triage` |
-| `[ ]` `#status/planned` | Scheduled. Derived: **waiting** (a dependency is not accepted), **queued** (dependencies accepted, release not yet `active`), **ready** (dependencies accepted and release `active`, or `early: true`) | — |
+| `[ ]` `#status/planned` | Scheduled public milestone. Its derived lane is **waiting** (a dependency is not accepted), **queued** (dependencies accepted, release not yet `active`), or **ready** (dependencies accepted and release `active`, or `early: true`) | — |
 | `[ ]` `#status/active` | Public implementation has begun (`In Progress`) | implementation has begun against the public product scope |
 | `[ ]` `#status/wait` | Legacy lifecycle state for a dependency pause; it is not published as a public milestone | linked unaccepted `depends_on`; preserve the prior public status or use Planned before implementation |
 | `[ ]` `#status/blocked` | A relevant product blocker prevents progress (`Blocked`) | concrete product blocker and linked follow-up or explicit Owner decision |
@@ -118,7 +123,7 @@ For **previously accepted** cards, an acceptance record remains historical, but 
 | `[x]` `#status/closed` | Accepted and integrated (`Done`) | `resolution: accepted`, satisfied acceptance, mandatory checks and HTTPS integration evidence |
 
 - **Ready for review ≠ accepted ≠ release qualified.** A task is accepted only when the Maintainer has accepted the result and the required evidence is linked; a merged PR or contributor summary alone is not acceptance. A release is qualified only when its release note says `status: qualified` with evidence — never because all its cards are checked.
-- Ticking the checkbox in CardBoard appends `@completed(…)` but keeps the old status tag; the validator then fails until you change the tag to `#status/closed` and add `resolution` and `evidence`. That is intentional.
+- To record accepted work, update `kanban_status` to `closed` and provide `resolution: accepted` plus the required evidence; then render and validate. A checkbox or compatibility tag alone never records acceptance. A Bases lane move to Done is only an input and remains subject to these acceptance guards.
 - `superseded` needs `superseded_by: <id>`; a superseded task counts as accepted only when its replacement is.
 - Update the canonical task record for public progress, then run the renderer and validator. The public status and generated lane derive from those canonical fields.
 
@@ -160,10 +165,10 @@ See [README.md](README.md).
 
 ## Derived visual planning
 
-`#area/…` and `#kind/…` tags are generated from `areas` and `type`; edit the frontmatter, never a second copy of those tags. `roadmap/cards.md` is a generated read-only CardBoard projection of release scope/status and real task acceptance/blockers. Its presentation checkboxes are not task records and must not be checked; the validator rejects any edits. The Roadmap board uses only `#roadmap`, task boards use task/release tags.
+`#area/…` and `#kind/…` tags are generated from `areas` and `type`; edit the frontmatter, never a second copy of those tags. `roadmap/cards.md` is a generated read-only summary of release scope, public status, acceptance and blockers. Its presentation checkboxes are not task records; the validator rejects edits. The Roadmap Bases view uses `#roadmap`, task views use task/release tags.
 
 Public release boards show product milestone state and acceptance evidence. Derived dependency views remain useful for product planning. Do not duplicate product work in a second list or mark unfinished prerequisites accepted to make work appear ready.
 
 ## Every release has an executable closeout
 
-[Release workflow](RELEASE_WORKFLOW.md) defines the six recurring cards and source checklist. Run `python3 scripts/release_cycles.py sync` when scheduling a concrete release or changing scope. Cleanup and Renovate intake precede future feature work; preparation waits for all scoped work; complete pre-release, promotion/tag commands and verified publication remain separate accepted stages. The already-running v0.4.26 has only the four completion cards; startup cleanup/intake is not retroactively added.
+[Release workflow](RELEASE_WORKFLOW.md) defines the six recurring cards and source checklist. Run `python3 scripts/release_cycles.py sync` when scheduling a concrete release or changing scope. Cleanup and Renovate intake precede future feature work; preparation waits for all scoped work; complete pre-release, promotion/tag commands and verified publication remain separate accepted stages. Historical exception: v0.4.26 was opened with only four completion cards; do not use that past setup as the template for new releases.
