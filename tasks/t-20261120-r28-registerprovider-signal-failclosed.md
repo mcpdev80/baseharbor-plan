@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codeman-0c199739
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-191 · provider signal not closed
 priority: ""
@@ -26,17 +26,18 @@ kanban_acceptance: ["Independent prework for 0428-191 only: inspect provider reg
 codeman_claim: 0c199739-756d-497d-9a52-b06f5019a5d4
 ---
 
-- [ ] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-0c199739  
+    **Owner:** unassigned  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** codeman-0c199739  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
