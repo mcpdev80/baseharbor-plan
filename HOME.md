@@ -2,7 +2,7 @@
 
 **Grafische Roadmap:** [Roadmap.base](Roadmap.base) — übergeordnete Release-Karten (Current, Next, Later, Delivered). **Aufgabenboards:** [BaseHarbor.base](BaseHarbor.base) — jeweils pro Release.
 
-**Current release:** [v0.4.26](releases/v0.4.26.md) — app wizard, capability editing and development/CI V1 (epic [core-888](epics/core-888-development-and-ci.md)). Next: [v0.4.27](releases/v0.4.27.md). Sequence: [ROADMAP.md](ROADMAP.md).
+**Latest published release:** [v0.4.27](releases/v0.4.27.md) — remote development and onboarding. Next development release: [v0.4.28](releases/v0.4.28.md). Sequence: [ROADMAP.md](ROADMAP.md).
 
 > Planning authority: this repository on `main`. Source GitHub issues retain discussion/history. [Activation and remaining cleanup](migration/cutover-checklist.md).
 

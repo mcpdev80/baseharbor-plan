@@ -19,17 +19,17 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "The release was actually published at tag v0.4.27 on 6c40fab4 (run 43991839986 succeeded); this historical event is not a license to bypass qualification. 0427-191 is accepted, but prerequisite 0427-008 remains unaccepted while 0427-006 and 0427-189 are open; 0427-010 also records a published OCI source-revision label mismatch. Preserve the immutable tag and complete the current reconciliation before accepting this stage."
+wait_reason: "Publication actually occurred on 2026-11-17: immutable tag v0.4.27 resolves to 6c40fab4de9a611bc8da2e834417427a83c01ca5, with a public GitHub Release and linux/amd64, linux/arm64, and checksum assets. This records the event only. Required predecessor 0427-008 has no accepted complete pre-release qualification, so the Publish card validation and authorization criteria remain unmet; do not close it or infer acceptance from the existing tag."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/43991839986", "https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https://github.com/mcpdev80/baseharbor/tree/v0.4.27"]
+evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https://github.com/mcpdev80/baseharbor/tree/v0.4.27", "https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml", "https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime"]
 ---
 
 - [ ] t-20261017-release-0-4-27-publish · v0.4.27 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting:** The release was actually published at tag v0.4.27 on 6c40fab4 (run 43991839986 succeeded); this historical event is not a license to bypass qualification. 0427-191 is accepted, but prerequisite 0427-008 remains unaccepted while 0427-006 an…  
+    **Waiting:** Publication actually occurred on 2026-11-17: immutable tag v0.4.27 resolves to 6c40fab4de9a611bc8da2e834417427a83c01ca5, with a public GitHub Release and linux/amd64, linux/arm64, and checksum assets. This records the event only. Required…  
     **Needs:** [t-20261017-release-0-4-27-qualify](t-20261017-release-0-4-27-qualify.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/43991839986), [proof 2](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/tree/v0.4.27)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 2](https://github.com/mcpdev80/baseharbor/tree/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/actions/workflows/release.yml), [proof 4](https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -69,7 +69,7 @@ Direct Git candidate/published-tree checks, normal required jobs and immutable m
 
 - 2026-11-14 (mission-closeout27, review-pending act): promotion not authorized and prerequisites unmet — PR #1574 is CONFLICTING against main (478 conflicted paths, all .github/** = Owner scope), validation missing, pinned Demo SHA unreachable. No tag/Release/publication executed (frozen scope). Ready-to-paste guards and the post-merge block recipe are in the dossier; the final actual-SHA block needs the authorized promotion merge first. Full dossier: [round-1](../evidence/r27-closeout-2026-11-14/round-1.md). Review state deferred: schema requires a card PR (plan.py:417); no admissible product PR exists for this acceptance card.
 
-## Release-state reconciliation — 2026-11-21
+## Verified publication event — 2026-12-03
 
-- Published tag `v0.4.27` resolves to commit `6c40fab4de9a611bc8da2e834417427a83c01ca5`; Release workflow [43991839986](https://github.com/mcpdev80/baseharbor/actions/runs/43991839986) succeeded and the GitHub Release is live. Thus the prior “prepared only / #1574 conflicting” wait note is stale.
-- This card remains in Wait until its qualification predecessor is accepted. 0427-191 has since been accepted; 0427-189 remains active and 0427-006 remains active. The runtime image’s OCI revision label mismatch is documented in the verification dossier. Do not treat the already-created tag as evidence that required stages can be skipped.
+- The annotated tag object `d940246080791d926780da0b0df32114603b119b` points to immutable source commit `6c40fab4de9a611bc8da2e834417427a83c01ca5`. The public [GitHub Release](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27) is neither draft nor prerelease and lists `baseharbor_linux_amd64.tar.gz` (SHA-256 `0a7aac55a16adfdc7966bbc656eb23044b8436b5d51ff3f10efd0709b5823c27`), `baseharbor_linux_arm64.tar.gz` (SHA-256 `16e2791343d5de42d03e425f70bf3e60787d9abc2d1d3fe1112efbe85bafb8b2`) and `checksums.txt` (SHA-256 `1f92a6c1d7ca7c2d197e77f7da1c9c84a0eefde78c4ed8f94d57e5e970edf708`). The [tag tree](https://github.com/mcpdev80/baseharbor/tree/v0.4.27) is the published source witness. The published OCI attestation identifies publication run `43991839986`; its Actions page currently returns HTTP 404. The live Release page and immutable tag tree remain reachable evidence for the publication event.
+- This proves the publication event, not that its required predecessor was accepted or its authorization/validation criteria were met. Leave status `wait`, retain dependency on Qualify, and preserve the historical gate deviation. Do not rewrite or move the tag.

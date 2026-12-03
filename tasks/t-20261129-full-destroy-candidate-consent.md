@@ -15,21 +15,21 @@ kanban_title: 0428-358 · preserve explicit candidate
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor-demo]
-prs: [mcpdev80/baseharbor-demo#185]
+prs: [mcpdev80/baseharbor-demo#189]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/46299976455"]
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/pull/189", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523"]
 kanban_owner_hold: true
-kanban_followup_needed: "Owner decision required: disposition the new .github/workflows/pr-config-matrix.yml in Demo PR #185. It is absent from main, its pull_request branch filter is develop while #185 targets main, and it supplies neither required Core canary result. Recommendation: remove it from this candidate; no acceptance until the required evidence is available."
+kanban_followup_needed: "Core Owner must select the merged Demo pin and qualify the affected Docker full-destroy and Podman observability gates on that exact integration."
 ---
 
 - [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/planned #area/demo #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/46299976455)  
+    **PR:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -37,7 +37,7 @@ kanban_followup_needed: "Owner decision required: disposition the new .github/wo
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185)  
+**PRs:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -85,3 +85,7 @@ The Demo lifecycle suites execute full-destroy and observability scenarios with 
 - Handoff must add the Demo PR/SHA, owner-confirmed Core source pin, and terminal Hosted CI run IDs for both affected gates. Newest first.
 
 Flash END verified: #185 OPEN, target main, mergeability CONFLICTING, head f8e66354461b51eaf96b001ff587e719224a0584 equals the remote lane head. Hosted run 46299976455 completed SUCCESS on that exact head (guided-consent regression only); Core pin 0875564571. The PR adds .github/workflows/pr-config-matrix.yml, which is absent from main and therefore produced no run for this PR. Its pull_request base filter is develop, while #185 targets main; even after integration this filter misses this PR target. It does not provide the required Core Docker full-destroy or Podman observability canary evidence. Owner decision needed on this Owner-scope workflow file. Recommendation: remove it from this candidate; keep Core pin and canary wiring with the Owner. No acceptance.
+
+## Development reset disposition
+
+The isolated fixture fix from [Demo #185](https://github.com/mcpdev80/baseharbor-demo/pull/185) was integrated into Demo develop through [#189](https://github.com/mcpdev80/baseharbor-demo/pull/189), merge `7b6e5a0de6e59b0c7a0b693f87e9e83114bcddd3`. The [required Demo run](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523) passed the Guided regression and selected Config Matrix acceptance. The old main candidate was closed. Core pin selection and exact Docker full-destroy and Podman observability evidence remain required under the existing Owner scope.
