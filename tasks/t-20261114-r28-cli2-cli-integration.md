@@ -1,7 +1,7 @@
 ---
 id: t-20261114-r28-cli2-cli-integration
-card_number: "0428-069"
-card_short_title: "Register unified command tree"
+card_number: 0428-069
+card_short_title: Register unified command tree
 type: task
 areas: [cli, architecture]
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Register unified command tree. Follow the owner working brief, command mapping and code entry index; revalidate current develop…"
 kanban_title: 0428-069 · Register unified command tree
 priority: high
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["On current develop, map the unified command-tree registration and legacy routing seams in cmd/baha/commands.go and related shared help/parser registration without editing them.", "Inventory existing help, completion, CLI/JSON/MCP parity tests relevant to the integration card; record exact paths and the existing CI route/trigger, plus conflicts reserved to this card or other owners.", "Keep all dependencies, including 0428-064 and 0428-066, unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](t-20261114-r28-cli2-wizard-platform.md)  
 **Required by:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md)  
