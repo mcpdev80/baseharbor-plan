@@ -25,7 +25,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "h
 
 - [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
@@ -36,7 +35,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "h
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
 **Source:** 

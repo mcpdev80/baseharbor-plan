@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/ci #kind/maintenance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
@@ -36,7 +36,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

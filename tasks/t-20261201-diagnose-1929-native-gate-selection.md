@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO review)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Identify why PR #1929 at f748037466ea0f98b0c60cafe085aacfc67f32f3 fails PR Selected Checks even though Docker runtime gates…"
@@ -25,7 +25,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1929, https://github.com/
 
 - [ ] t-20261201-diagnose-1929-native-gate-selection · CI: diagnose PR 1929 native gate selection failure #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1929), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1929, https://github.com/
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 

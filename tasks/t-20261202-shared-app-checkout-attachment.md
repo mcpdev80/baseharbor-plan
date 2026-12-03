@@ -28,7 +28,7 @@ kanban_followup_needed: "Exact-head review identified a cross-Target application
 
 - [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/planned #view/planned #area/identity #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **PR:** [baseharbor#1937](https://github.com/mcpdev80/baseharbor/pull/1937)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1388), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ kanban_followup_needed: "Exact-head review identified a cross-Target application
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1937](https://github.com/mcpdev80/baseharbor/pull/1937)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

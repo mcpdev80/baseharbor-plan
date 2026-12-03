@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: luna-quality
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
@@ -31,7 +31,7 @@ merge_heads: []
 
 - [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
-    **Owner:** luna-quality · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46832869549), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46832989294), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/46843408302)  
     <!-- /generated:card -->
@@ -40,7 +40,6 @@ merge_heads: []
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** luna-quality  
 **Priority:** high  
 **PRs:** [baseharbor#1933](https://github.com/mcpdev80/baseharbor/pull/1933)  
 **Source:** 

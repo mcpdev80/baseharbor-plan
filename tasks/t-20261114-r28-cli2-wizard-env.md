@@ -27,7 +27,7 @@ kanban_acceptance: ["On the current develop commit, map environment setup wizard
 
 - [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ kanban_acceptance: ["On the current develop commit, map environment setup wizard
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

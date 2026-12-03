@@ -27,7 +27,7 @@ kanban_acceptance: ["On current develop, map the EN/DE CLI reference, journeys, 
 
 - [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ kanban_acceptance: ["On current develop, map the EN/DE CLI reference, journeys, 
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

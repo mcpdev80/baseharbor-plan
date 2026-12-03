@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 
 - [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
+    **Priority:** low  
     **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
@@ -36,7 +36,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
-**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 

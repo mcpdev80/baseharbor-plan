@@ -25,7 +25,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "h
 
 - [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
@@ -36,7 +35,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "h
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
 **Source:** 

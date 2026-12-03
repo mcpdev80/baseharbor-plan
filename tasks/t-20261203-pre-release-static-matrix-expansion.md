@@ -32,7 +32,7 @@ kanban_acceptance:
 
 - [ ] t-20261203-pre-release-static-matrix-expansion · 0428-425 · Repair selected static gate matrix expansion in Pre-Release #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47066319793), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md)  
     <!-- /generated:card -->
 
@@ -40,7 +40,6 @@ kanban_acceptance:
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

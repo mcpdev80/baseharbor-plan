@@ -28,7 +28,6 @@ kanban_acceptance: ["Reconcile exact PR #1627 head fe4027f7986502a825b2c701fb537
 
 - [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: impact consent validated after preview is structurally stale (five fixture rounds) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627)  
     <!-- /generated:card -->
@@ -37,7 +36,6 @@ kanban_acceptance: ["Reconcile exact PR #1627 head fe4027f7986502a825b2c701fb537
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
 **Source:** 

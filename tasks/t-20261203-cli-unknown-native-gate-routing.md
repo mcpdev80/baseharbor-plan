@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: luna-quality
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: Make the existing Docker and rootless-Podman data-capabilities checks execute for the source coverage row added for…
@@ -30,7 +30,6 @@ kanban_followup_needed: ""
 
 - [ ] t-20261203-cli-unknown-native-gate-routing · CLI gates: route cmd/baha/ux.go to native runtime checks #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Owner:** luna-quality  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     <!-- /generated:card -->
 
@@ -38,7 +37,6 @@ kanban_followup_needed: ""
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** luna-quality  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 

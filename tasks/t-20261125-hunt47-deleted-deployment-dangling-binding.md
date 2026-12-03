@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capabil
 
 - [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
+    **Priority:** low  
     **PR:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
@@ -36,7 +36,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capabil
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
 **Source:** 

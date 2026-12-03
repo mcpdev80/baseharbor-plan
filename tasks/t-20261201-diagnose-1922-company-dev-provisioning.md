@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO handoff)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Identify why the workflow-dispatch validation tests fail because target company-dev is absent, and determine whether the cause…"
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "h
 
 - [ ] t-20261201-diagnose-1922-company-dev-provisioning · CI: trace company-dev fixture setup #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO handoff) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46547655450), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46545814431), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46547655450", "h
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO handoff)  
 **Priority:** high  
 **PRs:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
 **Source:** 

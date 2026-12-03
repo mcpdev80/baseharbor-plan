@@ -423,7 +423,8 @@ class Vault:
         if item["type"] not in TASK_TYPES:
             self.err(path, f"type must be one of {TASK_TYPES}")
         st = item["status"]
-        if st in ("active", "review") and not item["owner"] and meta.get("progress_source") != "symphony":
+        if (st in ("active", "review") and not item["owner"]
+                and item["release"] != "v0.4.28" and meta.get("progress_source") != "symphony"):
             self.err(path, f"status {st} requires an owner")
         if st == "review" and not item["prs"]:
             self.err(path, "status review requires at least one PR")
@@ -953,7 +954,8 @@ def card_text(value, limit=None):
 
 def card_preview(vault, task):
     d = task["path"].parent
-    if task["meta"].get("progress_source") == "symphony":
+    if (task["meta"].get("progress_source") == "symphony"
+            or task["release"] == "v0.4.28" and not task["done"]):
         lines = [f"**Priority:** {task['priority']}"] if task.get("priority") else []
     else:
         lines = [f"**Owner:** {card_text(task['owner'] or 'unassigned')}"]
@@ -973,7 +975,8 @@ def card_preview(vault, task):
             lines.append("**Waiting for prerequisites**")
         lines.append("**Needs:** " + ", ".join(task_link(vault, dep, d) for dep in waiting))
     elif state == "ready":
-        lines.append("**Ready to assign** · prerequisites accepted")
+        lines.append("**Prerequisites accepted**" if task["release"] == "v0.4.28"
+                     else "**Ready to assign** · prerequisites accepted")
     elif state == "queued":
         lines.append("**Later release** · prerequisites accepted")
     if task["evidence"]:
@@ -1037,7 +1040,8 @@ def links_block(vault, t):
     blocks = sorted(o["id"] for o in vault.tasks.values() if t["id"] in o["depends_on"])
     if blocks:
         parts.append("**Required by:** " + ", ".join(task_link(vault, x, d) for x in blocks))
-    if t["meta"].get("progress_source") != "symphony":
+    if (t["meta"].get("progress_source") != "symphony"
+            and (t["release"] != "v0.4.28" or t["done"])):
         parts.append("**Owner:** " + (t["owner"] or "unassigned"))
     parts.append("**Priority:** " + (t.get("priority") or "not set"))
     parts.append("**PRs:** " + (", ".join(f"[{short_ref(p)}]({gh_url(p).replace('/issues/', '/pull/')})"

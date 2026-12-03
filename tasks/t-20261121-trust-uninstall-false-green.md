@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (Owner decision)"
+owner: ""
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: "TestTrustUninstallPromptEOFRejects, TestTrustUninstallPromptUnterminatedAffirmativeEOFRejects and…"
@@ -27,7 +27,7 @@ blocked_by: [t-20261201-diagnose-213-eof-test-sensitivity]
 
 - [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (Owner decision) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
     **Blocker:** Acceptance criterion 3 requires exact-candidate hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the shard because cmd/baha/trust.go lacks source.cmd\_baha\_trust\_go in the trusted cata…  
     **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
@@ -39,7 +39,6 @@ blocked_by: [t-20261201-diagnose-213-eof-test-sensitivity]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
 **Blocker follow-ups:** [t-20261201-diagnose-213-eof-test-sensitivity](t-20261201-diagnose-213-eof-test-sensitivity.md)  
-**Owner:** Luna (Owner decision)  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 

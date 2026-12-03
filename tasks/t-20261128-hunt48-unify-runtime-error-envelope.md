@@ -30,7 +30,6 @@ head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
 
 - [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
@@ -42,7 +41,6 @@ head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
 **Source:** 

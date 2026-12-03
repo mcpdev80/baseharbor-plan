@@ -7,7 +7,7 @@ areas: [coordination, tooling]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO hold)
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
@@ -26,7 +26,7 @@ kanban_followup_needed: "Unabhängige Prüfung bestätigt: Der tatsächliche Auf
 
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/planned #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO hold) · **Priority:** high  
+    **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-bound-id-real-codeman-proof.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-candidate-review-boundary.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-automation-runtime-disposition.md), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-seat-release-automation-correction.md), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-shared-codeman-state-risk.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-state-reconcile-and-preliminary-triage.md), [proof 13](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-flash-writer-cause-confirmed.md), [proof 14](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-installed-cli-and-prfree-review.md), [proof 15](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-review-verification-2252.md)  
     <!-- /generated:card -->
 
@@ -34,7 +34,6 @@ kanban_followup_needed: "Unabhängige Prüfung bestätigt: Der tatsächliche Auf
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO hold)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

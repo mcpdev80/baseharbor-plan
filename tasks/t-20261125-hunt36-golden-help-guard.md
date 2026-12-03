@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (handoff; no active worker)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "One or two sentences: the observable outcome."
@@ -27,7 +27,6 @@ head_sha: 9b50e3470ae2808a113764bdfe8069fe13987b12
 
 - [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; no active worker)  
     **PR:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ head_sha: 9b50e3470ae2808a113764bdfe8069fe13987b12
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; no active worker)  
 **Priority:** not set  
 **PRs:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
 **Source:** 

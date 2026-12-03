@@ -7,7 +7,7 @@ areas: [runtime, lifecycle, cli]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codex-broker-desktop
+owner: ""
 kanban_status: active
 kanban_lane: active
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
@@ -26,7 +26,7 @@ evidence:
 
 - [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** codex-broker-desktop · **Priority:** normal  
+    **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,6 @@ evidence:
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
 **Required by:** [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
-**Owner:** codex-broker-desktop  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

@@ -26,7 +26,7 @@ kanban_acceptance: ["On current develop and the owner CLI working brief/command 
 
 - [ ] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #area/documentation #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
     <!-- /generated:card -->
@@ -36,7 +36,6 @@ kanban_acceptance: ["On current develop and the owner CLI working brief/command 
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md)  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [cli, deployment]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w193-0428-224-hunt-v47-intake
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: Version-gate diagnostics can name the release that wrote the state. Candidate-version verification is tracked independently in…
@@ -26,7 +26,7 @@ evidence:
 
 - [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** w193-0428-224-hunt-v47-intake · **Priority:** low  
+    **Priority:** low  
     **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go)  
@@ -36,7 +36,6 @@ evidence:
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-**Owner:** w193-0428-224-hunt-v47-intake  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

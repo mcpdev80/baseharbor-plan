@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO handoff disposition)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261201-diagnose-1912-current-delta · CLI: refresh PR 1912 delta #task #release/v0-4-28 #status/review #view/review #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO handoff disposition) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-365-pr1912-refresh.md)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO handoff disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 

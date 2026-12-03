@@ -27,7 +27,7 @@ kanban_followup_needed: "PR #1880 remains OPEN at 8c7f54b679bc75a258040b5d38c6e8
 
 - [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/planned #view/planned #area/wizard #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329)  
     <!-- /generated:card -->
@@ -36,7 +36,6 @@ kanban_followup_needed: "PR #1880 remains OPEN at 8c7f54b679bc75a258040b5d38c6e8
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
 **Source:** 

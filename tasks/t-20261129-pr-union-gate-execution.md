@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (handoff; final-head review pending)"
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "For the changed files in Draft PR #1894, select only the focused tests and required checks that cover the changed behavior and…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 
 - [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (handoff; final-head review pending) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (handoff; final-head review pending)  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
 **Source:** 

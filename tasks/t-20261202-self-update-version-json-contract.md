@@ -26,7 +26,7 @@ blocked_by: [t-20261125-hunt47-version-gate-error-surface]
 
 - [ ] t-20261202-self-update-version-json-contract · 0428-418: self-update candidate verification uses machine-readable version JSON #task #release/v0-4-28 #status/blocked #view/blocked #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
     **Blocker:** PR \#1932 implementation is complete, but same-PR Trusted Plan coverage and candidate checks cannot be completed while 0428-351 owns the shared coverage catalog; 0428-351 is itself blocked by 0428-422. Resume this PR after the linked CI fol…  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
@@ -38,7 +38,6 @@ blocked_by: [t-20261125-hunt47-version-gate-error-surface]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Blocker follow-ups:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1932](https://github.com/mcpdev80/baseharbor/pull/1932)  
 **Source:** 

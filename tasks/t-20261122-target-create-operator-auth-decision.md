@@ -7,7 +7,7 @@ areas: [cli, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: luna-quality
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: ""
@@ -31,7 +31,7 @@ merge_heads: []
 
 - [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** luna-quality · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46839979224), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md)  
     <!-- /generated:card -->
@@ -40,7 +40,6 @@ merge_heads: []
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** luna-quality  
 **Priority:** high  
 **PRs:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
 **Source:** 

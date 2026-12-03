@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.c
 
 - [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
@@ -37,7 +37,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.c
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
 **Source:** 

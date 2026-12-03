@@ -27,7 +27,7 @@ kanban_acceptance: ["Build a read-only evidence map for the final 0.4.28 CLI acc
 
 - [ ] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Waiting for prerequisites**  
     **Needs:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ kanban_acceptance: ["Build a read-only evidence map for the final 0.4.28 CLI acc
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md)  
 **Required by:** [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md), [t-20261114-r28-cli2-coordination](t-20261114-r28-cli2-coordination.md)  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Bring the existing PR #1922 candidate up to current develop and measure its event-specific validation after the test-only…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1922", "https://github.c
 
 - [ ] t-20261201-pr1922-develop-requalification · CI: requalify PR 1922 after develop sync #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1922), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-368-pr1922-context.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-369-company-dev-provisioning.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261201-perses-companydev-test-isolation.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-pr1922-requalification.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-372-w516-terminal-check.md)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1922", "https://github.c
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
 **Priority:** high  
 **PRs:** [baseharbor#1922](https://github.com/mcpdev80/baseharbor/pull/1922)  
 **Source:** 

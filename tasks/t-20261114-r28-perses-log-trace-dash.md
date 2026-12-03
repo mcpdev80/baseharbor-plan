@@ -27,7 +27,7 @@ kanban_followup_needed: "Owner-/CI-Entscheidung erforderlich: Hosted Run 4685083
 
 - [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/planned #view/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **PR:** [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1619), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1616), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1645), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ kanban_followup_needed: "Owner-/CI-Entscheidung erforderlich: Hosted Run 4685083
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
 **Source:** 

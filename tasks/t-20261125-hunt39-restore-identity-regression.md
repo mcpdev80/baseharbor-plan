@@ -27,14 +27,12 @@ kanban_followup_needed: "Explicit Owner exclusion for 0428-313 reactivation rema
 
 - [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

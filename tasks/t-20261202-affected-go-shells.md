@@ -30,7 +30,7 @@ kanban_followup_needed: "Owner-only change required in .github/workflows/ci.yml:
 
 - [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090/job/142265413767), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
     <!-- /generated:card -->
@@ -39,7 +39,6 @@ kanban_followup_needed: "Owner-only change required in .github/workflows/ci.yml:
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
 **Source:** 

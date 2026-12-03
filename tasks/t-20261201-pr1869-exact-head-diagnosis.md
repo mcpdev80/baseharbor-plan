@@ -7,7 +7,7 @@ areas: [runtime, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO review)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Establish whether the existing PR #1869 has an actionable candidate defect or is blocked by stale qualification, trusted-plan…"
@@ -30,7 +30,7 @@ evidence:
 
 - [ ] t-20261201-pr1869-exact-head-diagnosis · CI: diagnose PR 1869 current qualification state #task #release/v0-4-28 #status/review #view/review #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1869), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45875459257), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261126-hunt46-damaged-state-reserved-namespace.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-diagnosis.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-375-pr1869-current-refresh.md)  
     <!-- /generated:card -->
@@ -39,7 +39,6 @@ evidence:
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
 **Source:** 

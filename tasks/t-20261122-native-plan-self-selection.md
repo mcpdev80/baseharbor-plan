@@ -26,7 +26,7 @@ evidence: []
 
 - [ ] t-20261122-native-plan-self-selection · CI: catalog and planner self-change selects zero gates #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Waiting for prerequisites**  
     **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
     <!-- /generated:card -->
@@ -35,7 +35,6 @@ evidence: []
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

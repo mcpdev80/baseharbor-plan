@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w455-0428-361-1906evidenz
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Determine whether existing Hosted run 46321310200 contains direct, inspectable evidence that TestGuidedExecExit2Passthrough…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261130-diagnose-1906-test-evidence · 0428-361: locate exact test execution proof #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w455-0428-361-1906evidenz · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-361-test-evidence.md)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w455-0428-361-1906evidenz  
 **Priority:** high  
 **PRs:** [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 

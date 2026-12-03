@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261109-r31-cli-manpage-after-consolidation · CLI: provide a man page after the final command organization #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/docs #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md)  
     <!-- /generated:card -->
@@ -35,7 +35,6 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md)  
 **Required by:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

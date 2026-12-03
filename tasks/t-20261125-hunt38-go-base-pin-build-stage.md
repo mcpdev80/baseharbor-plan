@@ -26,7 +26,6 @@ kanban_followup_needed: "PR #1898 remains unsafe: the current head 3355ea80e is 
 
 - [ ] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1898](https://github.com/mcpdev80/baseharbor/pull/1898)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46306891178), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46310376414), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46310394900)  
     <!-- /generated:card -->
@@ -35,7 +34,6 @@ kanban_followup_needed: "PR #1898 remains unsafe: the current head 3355ea80e is 
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1898](https://github.com/mcpdev80/baseharbor/pull/1898)  
 **Source:** 

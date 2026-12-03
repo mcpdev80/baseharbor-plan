@@ -27,7 +27,6 @@ kanban_acceptance: ["Independent prework for 0428-190 only: inspect the current 
 
 - [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
     **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ kanban_acceptance: ["Independent prework for 0428-190 only: inspect the current 
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

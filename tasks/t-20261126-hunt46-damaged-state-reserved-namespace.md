@@ -27,7 +27,6 @@ kanban_followup_needed: "Owner-Entscheidung erforderlich: Die Karte verlangt lau
 
 - [ ] t-20261126-hunt46-damaged-state-reserved-namespace · 0428 hunt H-V46: DamagedDeploymentNamespace flags the reserved never-delivered namespace as damaged (low) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ kanban_followup_needed: "Owner-Entscheidung erforderlich: Die Karte verlangt lau
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-pr1918-podman-artifact-source-analysis](t-20261201-pr1918-podman-artifact-source-analysis.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1869](https://github.com/mcpdev80/baseharbor/pull/1869)  
 **Source:** 

@@ -27,7 +27,7 @@ kanban_scope: [.github/workflows/ci.yml, scripts/pr-candidate-gate-checks.json]
 
 - [ ] t-20261202-r28-ci-pr-integration-binding · CI: bind native PR checks to the candidate #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46829744505)  
     <!-- /generated:card -->
 
@@ -35,7 +35,6 @@ kanban_scope: [.github/workflows/ci.yml, scripts/pr-candidate-gate-checks.json]
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

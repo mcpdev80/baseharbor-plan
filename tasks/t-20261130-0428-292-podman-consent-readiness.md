@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (Maintainer disposition)
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
@@ -28,7 +28,7 @@ kanban_followup_needed: "Run 46912053011 on exact head d771b51674c43f65373d4797f
 
 - [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (Maintainer disposition) · **Priority:** critical  
+    **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46904885203), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46912053011)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ kanban_followup_needed: "Run 46912053011 on exact head d771b51674c43f65373d4797f
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (Maintainer disposition)  
 **Priority:** critical  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 

@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261017-release-0-4-28-qualify · v0.4.28 · Pre-release: complete required candidate checks #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-prepare](t-20261017-release-0-4-28-prepare.md)  
     <!-- /generated:card -->
@@ -35,7 +35,6 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-prepare](t-20261017-release-0-4-28-prepare.md)  
 **Required by:** [t-20261017-release-0-4-28-publish](t-20261017-release-0-4-28-publish.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

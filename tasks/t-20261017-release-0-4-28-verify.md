@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261017-release-0-4-28-verify · v0.4.28 · Release: verify publication, artifacts, Pages and closeout #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-publish](t-20261017-release-0-4-28-publish.md)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: []
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-publish](t-20261017-release-0-4-28-publish.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

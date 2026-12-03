@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Owner (transport decision)
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
@@ -26,7 +26,6 @@ kanban_followup_needed: "PR #1904 head 40f26c70 fails required PR Native gate pl
 
 - [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Owner (transport decision)  
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ kanban_followup_needed: "PR #1904 head 40f26c70 fails required PR Native gate pl
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
-**Owner:** Owner (transport decision)  
 **Priority:** not set  
 **PRs:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
 **Source:** 

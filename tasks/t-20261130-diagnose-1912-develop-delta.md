@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w458-0428-363-1912delta
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Assess the exact current develop delta for open PR #1912 at head c1433ca2d8639480bbbd8792d0e112df6c2016f2 and report whether the…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [ ] t-20261130-diagnose-1912-develop-delta · 0428-363: inspect develop delta for PR 1912 #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w458-0428-363-1912delta · **Priority:** normal  
+    **Priority:** normal  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-363-develop-delta.md)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w458-0428-363-1912delta  
 **Priority:** normal  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 

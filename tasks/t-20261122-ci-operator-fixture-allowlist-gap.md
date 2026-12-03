@@ -7,7 +7,7 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Owner (workflow scope)"
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: "Run the Demo config-matrix bootstrap from the exact isolated project root that the test-only operator fixture authorizes,…"
@@ -27,7 +27,7 @@ kanban_followup_needed: "Required exact-head Hosted Config Matrix check has not 
 
 - [ ] t-20261122-ci-operator-fixture-allowlist-gap · Run Demo config-matrix bootstrap from its test-only allowed project root #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** Owner (workflow scope) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/3ebfb90daaf472a1f98a7fe648589bd3e15fb1cd), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/170), [proof 3](https://github.com/mcpdev80/baseharbor-demo/blob/b086cf58bb2f7aafee30edf52ac4b8199daf7d0d/tests/config-matrix/run.sh), [proof 4](https://github.com/mcpdev80/baseharbor-demo/blob/develop/tests/config-matrix/run.sh), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45663390190)  
     <!-- /generated:card -->
@@ -36,7 +36,6 @@ kanban_followup_needed: "Required exact-head Hosted Config Matrix check has not 
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Owner (workflow scope)  
 **Priority:** high  
 **PRs:** [baseharbor-demo#186](https://github.com/mcpdev80/baseharbor-demo/pull/186)  
 **Source:** 

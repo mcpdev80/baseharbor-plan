@@ -29,7 +29,7 @@ blocked_by: [t-20261203-pre-release-static-matrix-expansion]
 
 - [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/blocked #view/blocked #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
     **Blocker:** The exact-head hosted qualification run 47066319793 selected atomic/static/ci-fast-check (static\_count=1), but the Static matrix job was skipped with zero execution steps. The gate cannot be qualified until the owner-held pre-release matri…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47066319793)  
@@ -40,7 +40,6 @@ blocked_by: [t-20261203-pre-release-static-matrix-expansion]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261203-pre-release-static-matrix-expansion](t-20261203-pre-release-static-matrix-expansion.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
 **Source:** 

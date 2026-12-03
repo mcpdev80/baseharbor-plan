@@ -33,7 +33,6 @@ kanban_followup_needed: ""
 
 - [ ] t-20261125-hunt45-cli-unknown-command-hardening · CLI: unknown-command exit-2 guarantee and suggestion construction under runnable parents #task #release/v0-4-28 #status/blocked #view/blocked #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
     **Blocker:** The terminal handoff for PR \#1912 head e67dbd43b7c7a92e4c236efd33c7157a844bbfcc confirms Docker and rootless-Podman data-capabilities did not execute (run 46996213303). Its source.cmd\_baha\_ux\_go row maps both runtime surfaces, but the exis…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46432854870), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-325-run-46514227784.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46996213303)  
@@ -44,7 +43,6 @@ kanban_followup_needed: ""
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261203-cli-unknown-native-gate-routing](t-20261203-cli-unknown-native-gate-routing.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1912](https://github.com/mcpdev80/baseharbor/pull/1912)  
 **Source:** 

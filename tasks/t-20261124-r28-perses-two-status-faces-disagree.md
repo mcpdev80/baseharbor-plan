@@ -27,7 +27,6 @@ kanban_acceptance: ["On current develop, trace both Perses status faces in one a
 
 - [ ] t-20261124-r28-perses-two-status-faces-disagree · perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
     **Waiting for prerequisites**  
     **Needs:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ kanban_acceptance: ["On current develop, trace both Perses status faces in one a
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

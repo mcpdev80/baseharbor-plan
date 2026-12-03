@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (CI blockers; w474 END verified)
+owner: ""
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
@@ -27,7 +27,7 @@ blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-ga
 
 - [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (CI blockers; w474 END verified) · **Priority:** low  
+    **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
     **Blocker:** Await the linked affected-Go runner setup and candidate gate routing follow-ups, then qualify the new exact head.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
@@ -38,7 +38,6 @@ blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-ga
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md), [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
-**Owner:** Luna (CI blockers; w474 END verified)  
 **Priority:** low  
 **PRs:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
 **Source:** 

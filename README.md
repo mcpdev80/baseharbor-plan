@@ -20,7 +20,7 @@ Everything is Markdown with relative links. Python 3.9+ (standard library only):
 
 ```bash
 python3 scripts/plan.py check            # validate the vault (CI runs this)
-python3 scripts/plan.py list --ready     # tasks whose dependencies are accepted
+python3 scripts/plan.py list --ready     # show product planning candidates
 python3 scripts/plan.py show core-912    # one task with derived state
 python3 scripts/plan.py render           # refresh generated links and views
 python3 -m unittest discover -s scripts/tests

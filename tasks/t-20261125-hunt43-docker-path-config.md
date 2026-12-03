@@ -7,7 +7,7 @@ areas: [ci,runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: "Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the…"
@@ -27,7 +27,7 @@ kanban_followup_needed: "Maintainer disposition required: original H-V43 source 
 
 - [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** normal  
+    **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,6 @@ kanban_followup_needed: "Maintainer disposition required: original H-V43 source 
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

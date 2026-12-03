@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w490-0428-371-orasboot
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Determine why the exact-head Podman data-capabilities job fails in Install verified ORAS for Core bootstrap, whether the cause…"
@@ -28,7 +28,7 @@ evidence:
 
 - [ ] t-20261201-diagnose-349-oras-bootstrap · CI: diagnose Podman ORAS bootstrap install failure #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w490-0428-371-orasboot · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md)  
     <!-- /generated:card -->
@@ -37,7 +37,6 @@ evidence:
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w490-0428-371-orasboot  
 **Priority:** high  
 **PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 

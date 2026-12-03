@@ -27,7 +27,6 @@ kanban_followup_needed: "Hosted run 46868731087 on exact PR #1882 head a0df946ad
 
 - [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1882), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46868731087), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ kanban_followup_needed: "Hosted run 46868731087 on exact PR #1882 head a0df946ad
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
 **Source:** 

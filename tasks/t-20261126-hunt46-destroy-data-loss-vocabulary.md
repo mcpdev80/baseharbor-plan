@@ -25,7 +25,6 @@ evidence: []
 
 - [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
@@ -35,7 +34,6 @@ evidence: []
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
 **Source:** 

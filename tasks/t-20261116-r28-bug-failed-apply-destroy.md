@@ -7,7 +7,7 @@ areas: [deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (CI disposition)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: A failed baha app apply may register a DEGRADED deployment without a materialized application runtime; baha app destroy --yes…
@@ -27,7 +27,7 @@ head_sha: f748037466ea0f98b0c60cafe085aacfc67f32f3
 
 - [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/review #view/review #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** Luna (CI disposition) · **Priority:** critical  
+    **Priority:** critical  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
     <!-- /generated:card -->
@@ -36,7 +36,6 @@ head_sha: f748037466ea0f98b0c60cafe085aacfc67f32f3
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (CI disposition)  
 **Priority:** critical  
 **PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 

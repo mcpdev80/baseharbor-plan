@@ -27,7 +27,7 @@ kanban_followup_needed: "Owner decision required: disposition the new .github/wo
 
 - [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/planned #area/demo #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/46299976455)  
     <!-- /generated:card -->
@@ -36,7 +36,6 @@ kanban_followup_needed: "Owner decision required: disposition the new .github/wo
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-demo#185](https://github.com/mcpdev80/baseharbor-demo/pull/185)  
 **Source:** 

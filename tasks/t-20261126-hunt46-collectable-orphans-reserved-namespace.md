@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (CI runner blocker)
+owner: ""
 kanban_status: blocked
 kanban_lane: blocked
 kanban_summary: "CollectableOrphans (internal/deployment/deploymentlist.go:185) enumerates each direct child directory of deployments/ as a…"
@@ -26,7 +26,6 @@ blocked_by: [t-20261202-affected-go-shells]
 
 - [ ] t-20261126-hunt46-collectable-orphans-reserved-namespace · 0428 hunt H-V46: CollectableOrphans lists the reserved never-delivered dir as a collectable orphan UUID (medium) #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (CI runner blocker)  
     **PR:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
     **Blocker:** Follow-up 0428-420 must provide zsh and fish in the affected Go job. Then requalify PR \#1890 on its exact new head and obtain independent review.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1890), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46285754600), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46533406090)  
@@ -38,7 +37,6 @@ blocked_by: [t-20261202-affected-go-shells]
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md)  
 **Required by:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md), [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md)  
-**Owner:** Luna (CI runner blocker)  
 **Priority:** not set  
 **PRs:** [baseharbor-plan#147](https://github.com/mcpdev80/baseharbor-plan/pull/147), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890)  
 **Source:** 

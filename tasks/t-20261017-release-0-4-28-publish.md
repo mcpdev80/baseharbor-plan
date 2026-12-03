@@ -25,7 +25,7 @@ evidence: []
 
 - [ ] t-20261017-release-0-4-28-publish · v0.4.28 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
     <!-- /generated:card -->
@@ -35,7 +35,6 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
 **Required by:** [t-20261017-release-0-4-28-verify](t-20261017-release-0-4-28-verify.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

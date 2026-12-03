@@ -7,7 +7,7 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO review)
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "Determine whether PR #1864 at the R3-approved exact head has complete, current acceptance evidence and can proceed to the…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.c
 
 - [ ] t-20261201-pr1864-acceptance-gate-audit · Security: audit PR 1864 acceptance gates #task #release/v0-4-28 #status/review #view/review #area/ci #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46629234705), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-379-pr1864-acceptance-gates.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-379-luna-ci-integration-witness.md)  
     <!-- /generated:card -->
@@ -34,7 +34,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.c
 **State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 

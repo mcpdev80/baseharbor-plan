@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w427-0428-300-jqghguards
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: "Make scripts/ci-workflow-policy.sh fail early with a clear prerequisite message when jq is unavailable, rather than exposing an…"
@@ -27,7 +27,6 @@ kanban_followup_needed: "Owner-scope CI defect: targeted-demo-acceptance compare
 
 - [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w427-0428-300-jqghguards  
     **PR:** [baseharbor#1909](https://github.com/mcpdev80/baseharbor/pull/1909)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46329517361), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46330936924), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ kanban_followup_needed: "Owner-scope CI defect: targeted-demo-acceptance compare
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w427-0428-300-jqghguards  
 **Priority:** not set  
 **PRs:** [baseharbor#1909](https://github.com/mcpdev80/baseharbor/pull/1909)  
 **Source:** 

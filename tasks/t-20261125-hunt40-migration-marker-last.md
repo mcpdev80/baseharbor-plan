@@ -26,7 +26,6 @@ kanban_followup_needed: "Hosted run 46870924425 on exact PR #1881 head 224ddfec1
 
 - [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425)  
     <!-- /generated:card -->
@@ -35,7 +34,6 @@ kanban_followup_needed: "Hosted run 46870924425 on exact PR #1881 head 224ddfec1
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
 **Source:** 

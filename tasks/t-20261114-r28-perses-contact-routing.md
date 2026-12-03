@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (Owner decision)
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: Implement opt-in alert notification routing. No route configured means no external notification leaves the system. First…
@@ -26,7 +26,7 @@ kanban_followup_needed: No compatible Alertmanager exists at develop `59205b274d
 
 - [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/planned #view/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (Owner decision) · **Priority:** normal  
+    **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-074-alertmanager-preflight.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,6 @@ kanban_followup_needed: No compatible Alertmanager exists at develop `59205b274d
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** Luna (Owner decision)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

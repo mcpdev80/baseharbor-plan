@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Luna (Owner decision)"
+owner: ""
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: Satisfy the explicit failing-before criterion for the three prompt-path tests named by 0428-213 by proving in Hosted CI that…
@@ -27,7 +27,7 @@ kanban_followup_needed: "Run 46546104957 failed before the cli-0 shard because c
 
 - [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (Owner decision) · **Priority:** high  
+    **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md)  
     <!-- /generated:card -->
@@ -36,7 +36,6 @@ kanban_followup_needed: "Run 46546104957 failed before the cli-0 shard because c
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (Owner decision)  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 

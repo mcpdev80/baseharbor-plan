@@ -27,7 +27,6 @@ blocked_by: [t-20261116-r28-bug-destroy-diagnostics]
 
 - [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
     **Blocker:** Owner-Entscheidung erforderlich: PR \#1908 fehlt Coverage-Zeilen fuer cmd/baha/dev\_hosts.go und internal/development/pinned\_git\_archive.go. scripts/pr-gate-coverage.json ist fuer die Owner-Katalogreservierung 0428-293 gebunden; Karte listet…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859)  
@@ -38,7 +37,6 @@ blocked_by: [t-20261116-r28-bug-destroy-diagnostics]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261116-r28-bug-destroy-diagnostics](t-20261116-r28-bug-destroy-diagnostics.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 

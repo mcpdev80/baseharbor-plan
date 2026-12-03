@@ -27,7 +27,6 @@ kanban_acceptance: ["Independent prework for 0428-192 only: inspect registry fil
 
 - [ ] t-20261120-r28-signalregistry-race · The signal registry has no cross-process guard, so two concurrent writers overwrite each other. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
     **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
@@ -36,7 +35,6 @@ kanban_acceptance: ["Independent prework for 0428-192 only: inspect registry fil
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
