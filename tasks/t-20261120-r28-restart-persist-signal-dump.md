@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-db4fe256
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-189 · restart drops signal state
 priority: ""
@@ -23,21 +23,20 @@ resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Independent prework for 0428-189 only: inspect the current signal registry dump/reload path and its tests on develop. Map the exact persisted fields and reconstruction order (id, target, class, scope), identify existing coverage and the narrow regression fixture needed for a fresh process state, and distinguish conclusions that depend on the 0428-078 schema change.", "Keep dependency on 0428-078 unchanged. Return an evidence-based implementation/test plan and any questions that must wait for the owner schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
-codeman_claim: ""
+codeman_claim: db4fe256-1cdf-43a6-ba5a-ed2e08ae2f35
 ---
 
-- [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
+    **Owner:** codeman-db4fe256  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** unassigned  
+**Owner:** codeman-db4fe256  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
