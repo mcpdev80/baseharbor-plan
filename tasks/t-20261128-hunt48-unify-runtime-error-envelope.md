@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Replace the runtime-resource API's private RFC-7807-style error object with BaseHarbor's canonical apierror.Error JSON envelope…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
@@ -21,10 +21,15 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
-codeman_claim: 36d2c164-1300-4a9d-8753-bc687fd154c2
+codeman_claim: ""
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Inspect exact open PR #1914 head 381f937f3305f314a414cc3df97ac8080c3cfd06 against card 0428-343. Review the error-envelope implementation and its tests/spec/docs against the card requirements; report concrete correctness, compatibility, or contract gaps to Planning, and identify any out-of-scope paths.", "Keep dependency on 0428-351 unchanged and distinguish product findings from the existing Trusted Plan/coverage failure. Read-only source/Plan/GitHub inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_followup_needed: ""
+active_pr: 1914
+head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
 ---
 
-- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
+- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
@@ -34,7 +39,7 @@ codeman_claim: 36d2c164-1300-4a9d-8753-bc687fd154c2
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
