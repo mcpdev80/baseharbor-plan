@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-247 · Add target.create authority
 priority: high
@@ -30,7 +30,7 @@ merge_heads: []
 progress_source: symphony
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/active #view/active #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/security #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
@@ -38,7 +38,7 @@ progress_source: symphony
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  

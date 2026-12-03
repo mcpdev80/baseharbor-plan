@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-284 · 1812 post-retry gate fail
 priority: high
@@ -33,15 +33,16 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md
 ---
 
-- [ ] t-20261125-0428-284-1812-postretry-gate-failure · #1812 post-retry gate failure #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
+- [ ] t-20261125-0428-284-1812-postretry-gate-failure · #1812 post-retry gate failure #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/173), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448531969), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448729972), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/174), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45455975242), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45456155783), [proof 8](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441), [proof 9](https://github.com/mcpdev80/baseharbor-demo/pull/183), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-compose-service-ids](t-20261116-r28-bug-compose-service-ids.md), [t-20261125-hunt45-exit-code-taxonomy-docs](t-20261125-hunt45-exit-code-taxonomy-docs.md)  

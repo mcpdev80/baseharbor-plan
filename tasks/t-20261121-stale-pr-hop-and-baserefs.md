@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Produce a current read-only evidence inventory of open BaseHarbor PRs associated with v0.4.28 cards so stale base refs and…
 kanban_title: 0428-216 · PR base audit
 priority: normal
@@ -28,14 +28,15 @@ active_pr: ""
 head_sha: ""
 ---
 
-- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/active #view/active #area/ci #area/coordination #kind/task
+- [ ] t-20261121-stale-pr-hop-and-baserefs · 0428-216 current PR-base audit for v0.4.28 cards #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/coordination #kind/task
     <!-- generated:card -->
     **Priority:** normal  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/197), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/198)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
