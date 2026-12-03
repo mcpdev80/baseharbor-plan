@@ -1,7 +1,7 @@
 ---
 id: t-20261120-r28-runtimetarget-failclosed
-card_number: "0428-190"
-card_short_title: "empty target accepted"
+card_number: 0428-190
+card_short_title: empty target accepted
 type: bug
 areas: []
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-190 · empty target accepted
 priority: ""
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Independent prework for 0428-190 only: inspect the current registry registration path and tests on develop. Map how a registering scope proves target ownership, identify the concrete empty-target and foreign-target rejection points and existing error conventions, and propose the smallest positive/negative regressions for the acceptance criteria.", "Keep dependency on 0428-078 unchanged; do not propose changing its target/state-root schema or the registry path. Return an evidence-based implementation/test plan and any questions that must wait for the owner schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Owner:** unassigned  
