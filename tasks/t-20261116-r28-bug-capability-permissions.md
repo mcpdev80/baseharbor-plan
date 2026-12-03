@@ -7,9 +7,9 @@ areas: [security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codeman-7461d97f
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -28,20 +28,21 @@ kanban_acceptance: ["Address exact-head REVISE: Independent code review found th
 quality_revise_head: 84c687ea2f192a45a355da0f47fd6a2c76b50d6d
 merge_heads: []
 codeman_claim: 7461d97f-cf2c-40ea-b305-abe5dc2a166f
+kanban_followup_needed: "Worker handoff requires coordinator follow-up. Claim: 7461d97f-cf2c-40ea-b305-abe5dc2a166f"
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/active #view/active #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/planned #view/planned #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-7461d97f · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codeman-7461d97f  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
