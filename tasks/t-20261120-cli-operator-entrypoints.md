@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-204 · CLI operator entry points
 priority: high
@@ -21,22 +21,21 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1726", "https://github.com/mcpdev80/baseharbor/actions/runs/44864365574", "https://github.com/mcpdev80/baseharbor/actions/runs/44885697655", "https://github.com/mcpdev80/baseharbor/actions/runs/44887314441", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md"]
-kanban_followup_needed: ""
+kanban_followup_needed: "PR #1726 closed without merge. Reconcile the card acceptance with merged PR #1615 and its exact evidence; keep acceptance open and preserve the existing dependency. Do not reimplement or repeat the completed read-only comparison."
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile the original claim for PR #1726 at head e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4 (closed without merge) against merged PR #1615 at exact head 864c2da7319b0db9f8973f94cc690c9b87921660 and merge commit 9bd76324ec6d1364f512d718cb82f1fffc9105a4. Compare the card requirements with the actual merged diff, relevant exact-head CI/review evidence, and the published evidence links. State which portions were delivered by #1615 and which acceptance evidence remains absent.", "Record the smallest factual follow-up for Planning, preserving existing dependencies and open acceptance. Use read-only Git/GitHub/Plan queries only. Do not edit branches, start tests or CI, accept, or merge."]
 codeman_claim: f0c542bf-18e4-4924-a3cc-8446bd0e8520
 ---
 
-- [ ] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/security #kind/bug
+- [ ] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/security #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1726), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44864365574), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44885697655), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-cli-shard-operator-env](t-20261120-r28-cli-shard-operator-env.md)  
 **Required by:** [t-20261120-other-domain-test-split](t-20261120-other-domain-test-split.md), [t-20261121-all-targets-config-loss](t-20261121-all-targets-config-loss.md), [t-20261121-app-edit-core-activation](t-20261121-app-edit-core-activation.md), [t-20261121-destroy-authority-stamp](t-20261121-destroy-authority-stamp.md), [t-20261121-mcp-operator-seam-uncovered](t-20261121-mcp-operator-seam-uncovered.md), [t-20261121-native-cell-operator-seam](t-20261121-native-cell-operator-seam.md), [t-20261121-secure-profile-export-interactive-auth](t-20261121-secure-profile-export-interactive-auth.md), [t-20261121-trust-uninstall-false-green](t-20261121-trust-uninstall-false-green.md)  
