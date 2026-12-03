@@ -7,9 +7,9 @@ areas: [security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codeman-513dd9af
-kanban_status: active
-kanban_lane: active
+owner: luna-quality
+kanban_status: review
+kanban_lane: review
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -31,18 +31,18 @@ codeman_claim: 513dd9af-70ab-449f-9476-a9fbf198417b
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/active #view/active #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/review #view/review #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-513dd9af · **Priority:** high  
+    **Owner:** luna-quality · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codeman-513dd9af  
+**Owner:** luna-quality  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
