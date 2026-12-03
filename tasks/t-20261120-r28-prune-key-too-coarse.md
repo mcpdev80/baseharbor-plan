@@ -7,9 +7,9 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codeman-58c03cb3
-kanban_status: active
-kanban_lane: active
+owner: ""
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-194 · prune key too coarse
 priority: ""
@@ -26,17 +26,18 @@ kanban_acceptance: ["Independent prework for 0428-194 only: inspect PruneOwnedPl
 codeman_claim: 58c03cb3-9eab-4d6c-a458-0c0545dcadb2
 ---
 
-- [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** codeman-58c03cb3  
+    **Owner:** unassigned  
+    **Waiting for prerequisites**  
     **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
-**Owner:** codeman-58c03cb3  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
