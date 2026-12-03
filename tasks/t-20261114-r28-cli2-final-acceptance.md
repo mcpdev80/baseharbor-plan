@@ -1,7 +1,7 @@
 ---
 id: t-20261114-r28-cli2-final-acceptance
-card_number: "0428-071"
-card_short_title: "Coordinate final review and"
+card_number: 0428-071
+card_short_title: Coordinate final review and
 type: task
 areas: [cli, architecture]
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Coordinate final review and acceptance. Follow the owner working brief, command mapping and code entry index; revalidate current…"
 kanban_title: 0428-071 · Coordinate final review and
 priority: high
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Build a read-only evidence map for the final 0.4.28 CLI acceptance against the published owner brief, command map, code entry index, and current dependent cards.", "Map the 154-command migration and safety matrix, local/remote/runtime evidence, documentation, and CI-routing criteria to existing sources and current evidence; mark what remains gated by each open prerequisite.", "Keep dependencies on 0431-008, 0428-058, 0428-070, and 0428-055 unchanged. No reviews, tests, CI, edits, acceptance, merges, or release actions."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md)  
 **Required by:** [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md), [t-20261114-r28-cli2-coordination](t-20261114-r28-cli2-coordination.md)  
