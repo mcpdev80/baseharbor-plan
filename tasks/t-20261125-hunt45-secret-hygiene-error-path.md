@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
@@ -21,10 +21,15 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911"]
-codeman_claim: f3093daf-5230-459d-a862-4d1cde85059d
+codeman_claim: ""
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["Inspect exact open PR #1911 head f2be7d04655465e4138250ee9988f95e62344e4e against card 0428-324. Assess the current diff and existing handoff for secret/error redaction behavior, including the safety of the scrubber and whether error paths can expose sensitive values. Report any concrete gaps or out-of-scope paths to Planning.", "Keep dependency on 0428-351 unchanged; identify which Trusted Plan/coverage failures belong to that dependency. Read-only source/Plan/GitHub inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_followup_needed: ""
+active_pr: 1911
+head_sha: f2be7d04655465e4138250ee9988f95e62344e4e
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
@@ -34,7 +39,7 @@ codeman_claim: f3093daf-5230-459d-a862-4d1cde85059d
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Owner:** unassigned  
