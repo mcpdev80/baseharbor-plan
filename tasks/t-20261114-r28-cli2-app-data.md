@@ -1,7 +1,7 @@
 ---
 id: t-20261114-r28-cli2-app-data
-card_number: "0428-064"
-card_short_title: "Unify app data and TLS"
+card_number: 0428-064
+card_short_title: Unify app data and TLS
 type: task
 areas: [cli, architecture]
 release: v0.4.28
@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Unify app data and TLS. Follow the owner working brief, command mapping and code entry index; revalidate current develop and the…"
 kanban_title: 0428-064 · Unify app data and TLS
 priority: high
@@ -21,9 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+kanban_scope: ["@read-only"]
+kanban_acceptance: ["On the current develop commit, map app-data and TLS source entry points and focused existing tests, including secret masking and TLS validation seams.", "Record exact file paths, test names, and the existing CI route/trigger; identify gaps without running CI or changing code.", "Return a concise read-only handoff. Preserve all prerequisites, including 0428-058, for implementation and acceptance."]
+codeman_claim: ""
 ---
 
-- [ ] t-20261114-r28-cli2-app-data · CLI redesign: Unify app data and TLS #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-app-data · CLI redesign: Unify app data and TLS #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
@@ -31,7 +34,7 @@ evidence: []
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-identity-secrets](t-20261114-r28-cli2-identity-secrets.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
