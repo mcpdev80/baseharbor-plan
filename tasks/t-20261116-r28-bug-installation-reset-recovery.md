@@ -7,9 +7,9 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: codeman-c32c010f
+kanban_status: active
+kanban_lane: active
 kanban_summary: "baha destroy --yes selects all owned resources, asks for two current-plan confirmations plus deletion consent, but aborts…"
 kanban_title: 0428-287 · Unblock full installation rese
 priority: critical
@@ -27,23 +27,22 @@ kanban_scope: [cmd/baha/application_destroy_authorization.go, cmd/baha/w287_dest
 kanban_acceptance: ["Address exact-head REVISE: Independent review found a routing correctness defect in cmd/baha/application_destroy_authorization.go:isStuckUnmaterializedApply: it treats every nonempty Observed.State with Ready=false as a failed apply and returns true when either Compose or env file is absent. It does not constrain the state to an unfinished apply or prove the runtime was never materialized. A stopped/partially cleaned deployment can therefore take the incomplete-inventory branch, which deliberately omits the provider retirement plan; add negative regressions for stopped/Ready=false and partially materialized runtime, alongside the applying/no-runtime positive case, and narrow the predicate. Separately, the card's explicit PO disposition authorized the additive scripts/pr-gate-coverage.json mapping to select the existing native rootless-Podman data-capabilities gate, coordinated with the shared #1928 catalog edit. This PR changes only three Go files; its exact-head run skipped Podman, so required evidence is absent. GitHub also reports BEHIND (8 commits). Coordinate the catalog change, sync current develop normally, and provide passing exact-head Docker and rootless-Podman evidence before review.", "Address exact-head REVISE: Independent review confirms the new predicate and plan-level regressions address the prior routing defect: only unfinished apply states qualify, both Compose and env must be absent, and stopped/partially materialized plans stay on the union-retirement route. Acceptance evidence is still incomplete under the card's hard gates. The only baseline test-only run, 46687180470 on 6893927fc416, was CANCELLED and proves no RED. Exact-head run 47000311981 is green but selected only Docker data-capabilities; rootless-Podman evidence is absent even though the current develop coverage catalog lists both Docker and Podman surfaces for this source. The PR is also BEHIND current develop by 8 commits (merge base 64a16557d2; current base 567b072639). Integrate current develop normally, reconcile the shared candidate-gate selection so the existing Podman acceptance actually runs, obtain a valid hosted baseline RED and exact-head Docker plus rootless-Podman PASS, then return for independent review. No new gate/workflow is authorized.", "Address exact-head REVISE: Independent review confirms the new predicate and plan-level regressions address the prior routing defect: only unfinished apply states qualify, both Compose and env must be absent, and stopped/partially materialized plans stay on the union-retirement route. Acceptance evidence is still incomplete under the card's hard gates. The only baseline test-only run, 46687180470 on 6893927fc416, was CANCELLED and proves no RED. Exact-head run 47000311981 is green but selected only Docker data-capabilities; rootless-Podman evidence is absent even though the current develop coverage catalog lists both Docker and Podman surfaces for this source. The PR is also BEHIND current develop by 8 commits (merge base 64a16557d2; current base 567b072639). Integrate current develop normally, reconcile the shared candidate-gate selection so the existing Podman acceptance actually runs, obtain a valid hosted baseline RED and exact-head Docker plus rootless-Podman PASS, then return for independent review. No new gate/workflow is authorized."]
 quality_revise_head: 82f4caca951ced089baeb68c7b624b85b113e9a4
 merge_heads: []
-codeman_claim: cd472b25-4e3a-43e6-9825-e73fffd46bf2
+codeman_claim: c32c010f-9623-45f3-8304-f7d253d57ff0
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/planned #view/ready #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** critical  
+    **Owner:** codeman-c32c010f · **Priority:** critical  
     **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** codeman-c32c010f  
 **Priority:** critical  
 **PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
 **Source:** 
