@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1812
-head_sha: c95cf16aa1b3ae800fd23ca0a8520232f5dffa1e
+head_sha: 635ef638a286ce3862b3d431053ed6fa942c3f81
 evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/45398943139
   - https://github.com/mcpdev80/baseharbor-demo/pull/173
@@ -296,3 +296,9 @@ The fresh regular #1812 run completed the actual [Podman Connectivity job 144913
 - The [selected Podman Full Destroy job](https://github.com/mcpdev80/baseharbor/actions/runs/47315716211/job/144982189682) passed on this exact head. The actual result reported `destroyed=true` with both `REMOVED` and `PRESERVED` entries. Application sources and data, and the operator-held recovery file, were preserved according to the existing scope.
 - The [Reconciliation job](https://github.com/mcpdev80/baseharbor/actions/runs/47315722634/job/144982202780) logged successful reconciliation and repair. Its eight-minute action limit expired as fixture cleanup completed, so GitHub marked the job failed. The [ordinary Podman Lifecycle job](https://github.com/mcpdev80/baseharbor/actions/runs/47315722390/job/144983268405) logged successful lifecycle acceptance and cleanup. The separate Doctor assertion then stopped at the operator authentication boundary in its fresh fixture. Both CI job failures remain open requirements for #1957 qualification.
 - The new #1957 head `73b79b65dc2bb06401c8ccd88ab08fe42376c205` preserves the previously tested product blobs. The existing Podman Reconciliation step allows twelve minutes for assertions and cleanup. The isolated lifecycle Doctor fixture uses the existing gate-scoped test operator and the canonical read-only JSON invocation. The targeted gate wiring regressions passed locally. Current official runs are [ordinary PR qualification](https://github.com/mcpdev80/baseharbor/actions/runs/47318176404), [Podman Full Destroy](https://github.com/mcpdev80/baseharbor/actions/runs/47318169320), and [Podman Reconciliation](https://github.com/mcpdev80/baseharbor/actions/runs/47318174477).
+
+## Protected OpenBao merge and archive-reload follow-up
+
+[Core #1957](https://github.com/mcpdev80/baseharbor/pull/1957) merged at `762517752166235accb56dfdba56a2501aa882ab`. The two targeted Podman runs and all fourteen selected standard Docker and Podman runtime jobs passed. The [required aggregate](https://github.com/mcpdev80/baseharbor/actions/runs/47318176404/job/144997740000) passed on exact head `73b79b65dc2bb06401c8ccd88ab08fe42376c205`. The public merge has the exact tested tree.
+
+[Core #1812](https://github.com/mcpdev80/baseharbor/pull/1812) now qualifies separately at `635ef638a286ce3862b3d431053ed6fa942c3f81` on that Develop base. Its effective diff remains the twenty-line archive-reload change. The [ordinary run 47320614579](https://github.com/mcpdev80/baseharbor/actions/runs/47320614579) is the evidence for that workflow change; this card stays active until its separate checks are verified.
