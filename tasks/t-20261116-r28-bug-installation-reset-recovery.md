@@ -15,12 +15,12 @@ kanban_title: 0428-287 · Unblock full installation rese
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1927", "mcpdev80/baseharbor#1952"]
+prs: ["mcpdev80/baseharbor#1927", "mcpdev80/baseharbor#1952", "mcpdev80/baseharbor#1954"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1952", "https://github.com/mcpdev80/baseharbor/commit/9805f259044f00843f787fea3874c2a1f0009d25", "https://github.com/mcpdev80/baseharbor/actions/runs/47276996814", "https://github.com/mcpdev80/baseharbor/actions/runs/47276996814/job/144865170962", "https://github.com/mcpdev80/baseharbor/actions/runs/47281802589", "https://github.com/mcpdev80/baseharbor/pull/1927"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1952", "https://github.com/mcpdev80/baseharbor/commit/9805f259044f00843f787fea3874c2a1f0009d25", "https://github.com/mcpdev80/baseharbor/actions/runs/47276996814", "https://github.com/mcpdev80/baseharbor/actions/runs/47276996814/job/144865170962", "https://github.com/mcpdev80/baseharbor/actions/runs/47281802589", "https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/pull/1954", "https://github.com/mcpdev80/baseharbor/actions/runs/47280214030", "https://github.com/mcpdev80/baseharbor/actions/runs/47280214030/job/144866597665", "https://github.com/mcpdev80/baseharbor/actions/runs/47280214030/job/144878842217"]
 active_pr: 1927
 head_sha: 05edbe74d6ab310818bc265600ab8e3c627d6c3b
 kanban_scope: [cmd/baha/application_destroy_authorization.go, cmd/baha/w287_destroy_after_failed_apply_test.go, cmd/baha/installation_reset_preservation_test.go, scripts/pr-gate-coverage.json]
@@ -32,8 +32,8 @@ merge_heads: []
 - [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
     <!-- generated:card -->
     **Priority:** critical  
-    **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927), [baseharbor#1952](https://github.com/mcpdev80/baseharbor/pull/1952)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1952), [proof 5](https://github.com/mcpdev80/baseharbor/commit/9805f259044f00843f787fea3874c2a1f0009d25), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814/job/144865170962), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589), [proof 9](https://github.com/mcpdev80/baseharbor/pull/1927)  
+    **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927), [baseharbor#1952](https://github.com/mcpdev80/baseharbor/pull/1952), [baseharbor#1954](https://github.com/mcpdev80/baseharbor/pull/1954)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1952), [proof 5](https://github.com/mcpdev80/baseharbor/commit/9805f259044f00843f787fea3874c2a1f0009d25), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814/job/144865170962), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589), [proof 9](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 10](https://github.com/mcpdev80/baseharbor/pull/1954), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47280214030), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47280214030/job/144866597665), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47280214030/job/144878842217)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -41,7 +41,7 @@ merge_heads: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** critical  
-**PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927), [baseharbor#1952](https://github.com/mcpdev80/baseharbor/pull/1952)  
+**PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927), [baseharbor#1952](https://github.com/mcpdev80/baseharbor/pull/1952), [baseharbor#1954](https://github.com/mcpdev80/baseharbor/pull/1954)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -102,4 +102,4 @@ Unabhängiger read-only Codex-Review auf exaktem Head `70324d8ea3d151a08d9f69fd6
 
 Core scheduler PR [#1952](https://github.com/mcpdev80/baseharbor/pull/1952) merged into develop as `9805f259044f00843f787fea3874c2a1f0009d25`. Exact run [47276996814](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814) passed `PR Selected Checks` job `144865170962` and Docker qualification. This supplies the scheduler integration prerequisite; it does not qualify #1927.
 
-Core #1927 is OPEN at exact head `05edbe74d6ab310818bc265600ab8e3c627d6c3b`, based on `9805f259044f00843f787fea3874c2a1f0009d25`. Its own exact-head run [47281802589](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589) is queued. Keep this card Active and unaccepted; preserve the requirement for exact-head Docker and rootless-Podman evidence and independent review. The accepted read-only diagnosis 0428-386 remains unchanged.
+Core #1927 is OPEN at exact head `05edbe74d6ab310818bc265600ab8e3c627d6c3b`, based on `9805f259044f00843f787fea3874c2a1f0009d25`. Its exact-head run [47281802589](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589) is still in progress. The `PR · Validation · pr-planner-tests` job [144872478952](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589/job/144872478952) failed on three fixture assertions: the fixtures expect no ownership route, while the trusted catalog contains the real Docker/Podman dual mapping. Docker data-capabilities job [144874455661](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589/job/144874455661) completed successfully; Podman job [144874455570](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589/job/144874455570) is still in progress. Shared fixture-only correction PR #1954 is OPEN at `fa0a281c433331f05b68f0534e65006c0616c584` and BEHIND base `5907f562962d59cdf82d5245a343f9629ab8e3a0`; exact run [47280214030](https://github.com/mcpdev80/baseharbor/actions/runs/47280214030) completed successfully, including Source format, planner tests, Docker data-capabilities and PR Selected Checks. It is not merged into #1927; exact #1927 qualification still requires incorporating the fixture correction and rerunning its required evidence. Keep #1927 Active and unaccepted until the fixture correction is incorporated/qualified, both exact-head engine results and independent review satisfy the existing contract. The accepted read-only diagnosis 0428-386 remains unchanged.

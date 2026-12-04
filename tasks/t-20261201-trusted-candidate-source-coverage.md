@@ -21,15 +21,15 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1953
-head_sha: 0cf455d25f2b629b2a736aaa50a24ab02caa9e61
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030"]
+head_sha: 350ba4d25fa76313aaed110082d62fcb167def16
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792"]
 ---
 
 - [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -85,4 +85,4 @@ Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-39
 
 ## Current active candidate — 2026-12-04
 
-Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) is open at exact head `0cf455d25f2b629b2a736aaa50a24ab02caa9e61`, based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`. The existing source-registration candidate has been replayed against the real #1860 projection and resolves with both existing Atomic data-capabilities routes plus package validation. This is projection evidence only, not a Hosted success. Exact PR run [47277798030](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030) has Source format and Trusted Plan pending; no product acceptance is claimed. Existing substantive prerequisites 0428-308 and 0428-351 remain recorded and are already accepted.
+Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) is open at exact public head `350ba4d25fa76313aaed110082d62fcb167def16`, based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`. The exact current-head run [47284310792](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792) is in progress; the earlier predecessor run [47277798030](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030) was successful but does not qualify this newer head. Follow the #1860 product-level qualification only after the actual source-registration change integrates; the prior local projection replay is not Hosted evidence or product acceptance. Preserve the existing fail-closed missing-volume regression as a separate review concern. Existing substantive prerequisites 0428-308 and 0428-351 remain recorded and accepted.
