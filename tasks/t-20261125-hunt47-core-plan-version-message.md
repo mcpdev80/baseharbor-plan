@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1891
-head_sha: dd92b9619d70038f86c416a67ac08ffe00cd0432
+head_sha: 040531af0c15d7b7265fae0232fd2b4ff6c3ee84
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md", "https://github.com/mcpdev80/baseharbor/pull/1891", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088423", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088599", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088655", "https://github.com/mcpdev80/baseharbor/pull/1954", "https://github.com/mcpdev80/baseharbor/commit/fa0a281c433331f05b68f0534e65006c0616c584", "https://github.com/mcpdev80/baseharbor/actions/runs/47280214030", "https://github.com/mcpdev80/baseharbor/commit/7f32c0cc472c6bdd1e188c55b20c9063735f7342", "https://github.com/mcpdev80/baseharbor/actions/runs/47287773752"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-gate-routing]
