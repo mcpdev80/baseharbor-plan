@@ -8,37 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before…"
 kanban_title: 0428-294 · hunt33-unguarded-git-sudo
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1908]
+prs: [mcpdev80/baseharbor#1908, mcpdev80/baseharbor#1947]
 sources: []
-blocker: "Owner-Entscheidung erforderlich: PR #1908 fehlt Coverage-Zeilen fuer cmd/baha/dev_hosts.go und internal/development/pinned_git_archive.go. scripts/pr-gate-coverage.json ist fuer die Owner-Katalogreservierung 0428-293 gebunden; Karte listet die Datei nicht als Owned Set."
+blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46328195859"]
-kanban_owner_hold: true
-blocked_by: [t-20261116-r28-bug-destroy-diagnostics]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46328195859", "https://github.com/mcpdev80/baseharbor/actions/runs/47254259089", "https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777560931", "https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561081", "https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561051", "https://github.com/mcpdev80/baseharbor/pull/1947"]
+kanban_owner_hold: false
+merge_heads: ["mcpdev80/baseharbor#1908@e31f76d53d53b0404384e1f6686d32dfbb8d3151"]
 ---
 
-- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/blocked #view/blocked #kind/task
+- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
-    **Blocker:** Owner-Entscheidung erforderlich: PR \#1908 fehlt Coverage-Zeilen fuer cmd/baha/dev\_hosts.go und internal/development/pinned\_git\_archive.go. scripts/pr-gate-coverage.json ist fuer die Owner-Katalogreservierung 0428-293 gebunden; Karte listet…  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859)  
+    **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908), [baseharbor#1947](https://github.com/mcpdev80/baseharbor/pull/1947)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777560931), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561081), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561051), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1947)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Blocker follow-ups:** [t-20261116-r28-bug-destroy-diagnostics](t-20261116-r28-bug-destroy-diagnostics.md)  
 **Priority:** not set  
-**PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
+**PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908), [baseharbor#1947](https://github.com/mcpdev80/baseharbor/pull/1947)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -103,3 +101,11 @@ Luna disposition h569, 2026-11-30: choose path (c) shared with 0428-323. Do not 
 Worker w426 later confirmed in V2 handoff 574 that local `go test` commands were run, including four focused commands and three `cmd/baha` full-suite attempts. Reported outcomes and exact command families are preserved at `evidence/handoff-2026-11-30/0428-294-local-tests.md`. These reports are not acceptance evidence and violate the Hosted-only test rule in AGENTS.md §4.5. No further local runs or reruns are authorized. The card remains waiting on the separate pre-existing coverage ownership blocker; exact-head Hosted run 46328195859 failed.
 
 2026-12-02 Flash-Triage 2937 verifiziert: aktueller PR #1908 Head a0c3608fb94f52c7d472bb962f62c5e1098ca27f, Fail-Run 46328195859 vom 2026-11-30 nach dem develop-Landing. Anders als bei #1869/#1874/#1877 sind die benoetigten zwei Coverage-Zeilen im PR-Kandidaten selbst nicht vorhanden. Die benoetigte Datei ist Owner-reserviert und nicht im Owned Set dieser Karte. Keine Worker-Aenderung bis zu einer Owner-Disposition.
+
+## Verified integration and outstanding regression
+
+Core #1908 merged to `develop` at `c84345c08f3077f2d9d574aaee8effecb3736e96` from independently reviewed head `e31f76d53d53b0404384e1f6686d32dfbb8d3151`. The diff stayed within the four authorized Go files and used the existing package and CLI routes. The former hold concerned the separate shared catalog. [Core #1908](https://github.com/mcpdev80/baseharbor/pull/1908)
+
+The affected Go packages job ran `internal/development` and its adapters. Package-wide discovery includes `TestEnsureGitAvailableFailsWithoutGitOnPath` and `TestStagePinnedGitTreeReportsGitMissingBeforeRunning`. CLI-0 recorded PASS for `TestWriteSystemHostsFailsBeforeRunWhenSudoMissing` and CLI-1 recorded PASS for `TestEnsureUnprivilegedSudoAvailableFailsWithoutSudo`. The required aggregate passed on the same head. [Affected Go packages](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777560931), [CLI-0](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561081), [CLI-1](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561020), [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144779290912)
+
+CLI-2 skipped the root-only case because it ran unprivileged. Core #1947 exercises the prerequisite branch with an explicit effective UID in the test while production takes its UID from the operating system. The card remains in Review pending the follow-up’s Hosted test results and verified integration. [CLI-2](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561051), [Core #1947](https://github.com/mcpdev80/baseharbor/pull/1947)
