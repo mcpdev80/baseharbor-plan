@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Candidate-only gates introduced by a PR run as real blocking checks on that same PR, in addition to every obligation from the…"
 kanban_title: 0428-357 · require candidate-only PR
 priority: "high"
@@ -23,15 +23,16 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46307028736"]
 ---
 
-- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
@@ -97,6 +98,10 @@ Read-only review is bound to Core Develop `67b33edca4d39848231b30fe68dcf632d52f5
 - #1894's final merge remains `5d7386ffed4531afe264a4195271cd19f9c5cb73` from exact tested head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`; GitHub has no review record. The older BLOCK review was for a different head and is not transferred here.
 
 Keep this card in `review`, with no acceptance. The remaining proof is a fixture-driven regression through the existing candidate-job result classifier for exact success, absent through timeout, skipped, failed, duplicate, wrong-head and missing/non-success step cases; only the exact successful result may pass. Keep the existing workflow route and required `PR Selected Checks`; no product scope or new pipeline is authorized.
+
+## Current disposition — 2026-12-04
+
+Return to Planned pending the result-classifier fixtures. #1940 run [47323251142](https://github.com/mcpdev80/baseharbor/actions/runs/47323251142) passed at its exact head; candidate gate job [145008148916](https://github.com/mcpdev80/baseharbor/actions/runs/47323251142/job/145008148916) executed 22 tests from `scripts/test_pr_candidate_advisory.py`. `test_candidate_workflow_finalizer_is_fail_closed_for_exact_head` checks workflow text structurally. `test_candidate_workflow_finalizer_retries_one_transient_fetch` exercises one 502 retry, persistent 502, 503, and malformed response, but each valid response contains only an exact-success job result. There are still no result fixtures for missing, skipped, failed, duplicate, wrong-head, or missing/non-success step outcomes. #1960 changed only `scripts/test_pr_gate_plan.py`; its [run 47349595125](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125) fixes planner test isolation and supplies no candidate-result classifier cases. Keep the existing workflow/final-check route; add the specific missing outcome fixtures before acceptance.
 
 ## PO disposition — 2026-11-30
 

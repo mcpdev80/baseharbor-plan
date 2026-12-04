@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "For the changed files in Draft PR #1894, select only the focused tests and required checks that cover the changed behavior and…"
 kanban_title: 0428-356 · execute focused PR gates
 priority: high
@@ -23,15 +23,16 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46307028736", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md"]
 ---
 
-- [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
@@ -113,6 +114,10 @@ Read-only review is bound to Core Develop `67b33edca4d39848231b30fe68dcf632d52f5
 The hard gap remains: arbitrary same-PR coverage for a newly unowned production Go source can still declare only a subset of its required Native surfaces. No trusted per-source minimum rejects that under-declaration. Also, the exact #1894 merged diff contains 50 paths and does not contain `scripts/pr-union-impact-map.py`; the complete required path → behavior → test → blocking check map is still absent. The three later PRs add neither that map nor a general production-source minimum.
 
 Keep this card in `review`, with no acceptance. The smallest focused resolution is a trusted minimum mapping for new production-source Native surfaces plus a regression that omits one required runtime and proves it stays required or fails closed, and the complete 50-path impact map bound to blocking Hosted results. Preserve focused-only selection; do not restore the superseded 58+15 fallback or change Owner-owned workflow/planner boundaries.
+
+## Current disposition — 2026-12-04
+
+Return to Planned pending new assigned work. The merged #1894 PR actually changes 52 files ([GitHub file list](https://github.com/mcpdev80/baseharbor/pull/1894)); it does not contain `scripts/pr-union-impact-map.py`, so the required complete path → behavior → test → blocking-check map is still absent. The map must cover all 52 paths, including Owner-owned paths as analysis only. A trusted minimum for Native surfaces of newly changed production Go sources and a regression proving an omitted required runtime remains selected or fails closed are also missing. #1940 supplies only its specifically declared runtime routes, and #1960 changes planner-fixture isolation; neither closes these 0428-356 requirements. Keep the existing Owner workflow boundary and focused-only policy.
 
 ## PO disposition — 2026-11-30
 
