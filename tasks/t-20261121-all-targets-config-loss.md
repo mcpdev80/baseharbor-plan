@@ -13,28 +13,27 @@ kanban_lane: closed
 kanban_summary: "TestAppListAllTargetsWorksAfterInstallationDestroy passes: after an installed-to-destroyed transition the all-targets inventory…"
 kanban_title: 0428-210 · 0428-210 all-targets config
 priority: normal
-depends_on: [t-20261120-cli-operator-entrypoints]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1739]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: accepted
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1739"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1739", "https://github.com/mcpdev80/baseharbor-plan/blob/8cce3c81b626060644f6ff32d647e56850638e9f/evidence/r28-welle4-2026-11-21/all-targets-config-loss/review-3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/8cce3c81b626060644f6ff32d647e56850638e9f/evidence/r28-welle4-2026-11-21/all-targets-config-loss/merge-1.md"]
 ---
 
 - [x] t-20261121-all-targets-config-loss · 0428-210 all-targets inventory depends on a deleted Target config #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** coordinator · **Priority:** normal  
     **PR:** [baseharbor#1739](https://github.com/mcpdev80/baseharbor/pull/1739)  
-    **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1739)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1739), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/8cce3c81b626060644f6ff32d647e56850638e9f/evidence/r28-welle4-2026-11-21/all-targets-config-loss/review-3.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/8cce3c81b626060644f6ff32d647e56850638e9f/evidence/r28-welle4-2026-11-21/all-targets-config-loss/merge-1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
+**Depends on:** none  
 **Required by:** [t-20261121-target-hotfix-inspection-config-missing](t-20261121-target-hotfix-inspection-config-missing.md)  
 **Owner:** coordinator  
 **Priority:** normal  
@@ -90,6 +89,12 @@ Owner rail, stop and report file:line.
 
 Branch, PR, exact head SHA, terminal hosted run id, evidence
 `evidence/r28-welle4-2026-11-21/all-targets-config-loss/round-1.md`.
+
+## Dependency reconciliation — 2026-12-04
+
+GitHub confirms that #1739 merged directly into Develop from reviewed head `bb98e22599ab1f77edc056de73c682fdfdedd88a` as `97b2ba5543f07b820b5c18a688058fd932c4516f`. The exact diff retains the Develop operator-authorization path and handles missing Target configuration after authorization. The earlier relationship to 0428-204 was a scheduling and stack proposal. The final candidate used Develop `77c1e60f51b91003ac3ddc391008c15e4a713a5c` and required no change from the closed, unmerged #1726.
+
+The [independent review](../evidence/r28-welle4-2026-11-21/all-targets-config-loss/review-3.md) and [merge record](../evidence/r28-welle4-2026-11-21/all-targets-config-loss/merge-1.md) record the exact-head success of run `44897396931`, including the CLI shards and required result. The historical Actions API now returns 404 for that run. Existing acceptance of 0428-210 is retained with the archived evidence and live merge ancestry. The separate operator-test work in 0428-204 keeps its own disposition.
 
 kommissioniert auf dem zweiten laptop-sitz als folge-lane der kette 0428-204: branch vom head 7db142852d22, base-ref des PRs auf den lane-branch der basis-lane. write-set cmd/baha/app_commands.go und cmd/baha/app_list_all_targets_test.go, konfliktfrei gegen 213/214/207. vorgeschaltete meldepflicht:  overlap mit #1615 (head 5466a87bffe1) in denselben dateien wird vor dem ersten schreiben geklaert, weil #1615s versuch 44854729670 44854729670 die cli-shards bereits gruen macht.
 
