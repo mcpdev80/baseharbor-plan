@@ -13,7 +13,7 @@ kanban_lane: closed
 kanban_summary: "Preserve existing logs/exec/PTY/metrics implementation; prove cursor expiry, at-least-once replay, stream limits/deadlines and…"
 kanban_status: closed
 kanban_title: "0427-041 · bound log replay and terminal"
-depends_on: [t-20261017-release-0-4-28-updates, t-20261018-r27-node-trust, t-20261022-r27-ci-runtime, t-20261105-r27-test-wire-helper]
+depends_on: [t-20261018-r27-node-trust, t-20261022-r27-ci-runtime, t-20261105-r27-test-wire-helper]
 repos: [mcpdev80/baseharbor-node-connector]
 prs: [mcpdev80/baseharbor-node-connector#22]
 sources: ["mcpdev80/baseharbor-node-connector#3"]
@@ -28,14 +28,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/pull/22"]
     <!-- generated:card -->
     **Owner:** coord-welle5 (Lane w215, freigegeben) · **Priority:** normal  
     **PR:** [baseharbor-node-connector#22](https://github.com/mcpdev80/baseharbor-node-connector/pull/22)  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-node-connector/pull/22)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261018-r27-node-trust](t-20261018-r27-node-trust.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md), [t-20261105-r27-test-wire-helper](t-20261105-r27-test-wire-helper.md)  
+**Depends on:** [t-20261018-r27-node-trust](t-20261018-r27-node-trust.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md), [t-20261105-r27-test-wire-helper](t-20261105-r27-test-wire-helper.md)  
 **Required by:** [nc-3](nc-3-core-enrollment-remote-runtime-acceptance.md)  
 **Owner:** coord-welle5 (Lane w215, freigegeben)  
 **Priority:** normal  
@@ -134,3 +133,7 @@ EOF bleibt dort), Case E beide richtungen, mutante echt rot + gegenprobe, race20
 
 ## Gemerged 2026-11-06 (CODEX-MERGE nach 22g ACCEPT): kopf 2e285a771ed, connector-main
 7fb235dd2f6. Kindfehler meldet jetzt fehler statt sauberem strom-end; EOF nur bei context-abbruch.
+
+## Historical dependency clarification — 2026-12-04
+
+This task was accepted as historical feature work; v0.4.28 release intake 0428-006 remains open but is not a prerequisite for this independently accepted scope. Removing that stale edge does not claim release readiness or accept 0428-006.
