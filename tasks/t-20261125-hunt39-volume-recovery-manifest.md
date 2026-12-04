@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-312 · assert recovery-manifest
 priority: ""
@@ -21,19 +21,18 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1860
-head_sha: c29f633c830e48a322228466e7bb0eb2576d7cfa
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609", "https://github.com/mcpdev80/baseharbor/actions/runs/47315154904"]
+head_sha: 4259498e3c7bc0860ea9dc9eec5aa9b0408e4242
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609", "https://github.com/mcpdev80/baseharbor/actions/runs/47315154904", "https://github.com/mcpdev80/baseharbor/actions/runs/47333116488"]
 ---
 
-- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
 **Priority:** not set  
@@ -96,10 +95,12 @@ The PR implementation and three tests are present, but Hosted run `45934371723` 
 
 Requalification of PR #1860 depends on 0428-388: same-PR source coverage must be safely admitted by Trusted Plan before #1860 can pass.
 
-## Live status — 2026-12-04
+## Hosted qualification history — 2026-12-04
 
-The [historical run 47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) passed real Docker and Podman Data Capabilities and failed in the planner fixture when the integration checkout already contained the recovery source and its catalog entry. Fixture-only [#1955](https://github.com/mcpdev80/baseharbor/pull/1955) has since merged at `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. PR [#1860](https://github.com/mcpdev80/baseharbor/pull/1860) now carries the same effective three paths at `e77b797634516f1237ce1e5b6657f011cf4357b3`, with [fresh hosted qualification 47313664609](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609) on that Develop base. 0428-388's integrated product proof and this card's acceptance remain pending.
+The [historical run 47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) passed real Docker and Podman Data Capabilities and failed in the planner fixture when the integration checkout already contained the recovery source and its catalog entry. Fixture-only [#1955](https://github.com/mcpdev80/baseharbor/pull/1955) then merged at `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. PR [#1860](https://github.com/mcpdev80/baseharbor/pull/1860) carried the same three product paths at `e77b797634516f1237ce1e5b6657f011cf4357b3` in [run 47313664609](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609) on that Develop base.
 
-The [next planner result](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609/job/144975225665) exposed a separate fixture flaw: its no-row control was still reading the enclosing candidate checkout's catalog as trusted input. Current head `c29f633c830e48a322228466e7bb0eb2576d7cfa` freezes the normalized trusted catalog outside the fixture candidate. It preserves the original product tests and all required assertions, including the no-row control. [Hosted run 47315154904](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904) is the verification for this head.
+The [next planner result](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609/job/144975225665) showed that the no-row control still read the enclosing candidate checkout's catalog as trusted input. Head `c29f633c830e48a322228466e7bb0eb2576d7cfa` froze the normalized trusted catalog outside the fixture candidate. It preserved the original product tests and all required assertions, including the no-row control.
 
-The [new hosted planner job](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904/job/144987886285) passed, including the corrected fixture. The previous run was cancelled after the new head superseded its failed planner result. The current two runtime jobs and required PR check determine whether this head qualifies.
+The [historical run 47315154904](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904) passed the corrected hosted planner fixture, genuine Docker and Podman Data Capabilities and the required PR check on `c29f633c830e48a322228466e7bb0eb2576d7cfa` against the earlier Develop base `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. The planner prerequisite 0428-388 is accepted.
+
+The same effective product and fixture diff is now requalifying in [run 47333116488](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488) at `4259498e3c7bc0860ea9dc9eec5aa9b0408e4242` on Develop `6d62f9fe25c3a9448cb0f55b2e527b8dadb630b4`. The exact plan selects both existing Docker and Podman Data Capabilities gates and the planner validation. This card remains open for its product qualification.

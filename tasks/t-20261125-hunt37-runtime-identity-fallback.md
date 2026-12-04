@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Remove the shared legacy app-token fallback for broker-consuming services that lack an explicit runtime permission. Each service…
 kanban_title: 0428-307 · runtime-identity fallback
 priority: ""
@@ -20,19 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1877
-head_sha: feaa68e597d0c4b2f6c4cdfa06d315f97a8ef093
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877", "https://github.com/mcpdev80/baseharbor/actions/runs/46867282075", "https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31", "https://github.com/mcpdev80/baseharbor/actions/runs/47326717648", "https://github.com/mcpdev80/baseharbor/actions/runs/47330133786"]
+merge_heads: ["mcpdev80/baseharbor#1877@feaa68e597d0c4b2f6c4cdfa06d315f97a8ef093"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877", "https://github.com/mcpdev80/baseharbor/actions/runs/46867282075", "https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31", "https://github.com/mcpdev80/baseharbor/actions/runs/47326717648", "https://github.com/mcpdev80/baseharbor/actions/runs/47330133786", "https://github.com/mcpdev80/baseharbor/commit/6d62f9fe25c3a9448cb0f55b2e527b8dadb630b4"]
 ---
 
-- [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46867282075), [proof 3](https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47326717648), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46867282075), [proof 3](https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47326717648), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786), [proof 6](https://github.com/mcpdev80/baseharbor/commit/6d62f9fe25c3a9448cb0f55b2e527b8dadb630b4)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -142,4 +141,8 @@ After independent review and exact file-blob comparison, [#1875](https://github.
 
 Existing [PR #1877](https://github.com/mcpdev80/baseharbor/pull/1877) passed [run 47326717648](https://github.com/mcpdev80/baseharbor/actions/runs/47326717648) at `f53a23c1de6ffdc0cfadad71d266ea588c38a70a` on Develop `09247746d7d78f7caff18541440e3451cdc0cc31`. The real Docker Data Capabilities job, the existing CLI package validation and the required aggregate passed. Independent review confirmed the missing-permission rejection and explicit-permission regression. This is the #1877 route proof for 0428-422.
 
-After #1879 merged, the same product diff advanced normally to `feaa68e597d0c4b2f6c4cdfa06d315f97a8ef093` on Develop `2559ee8126b0970a4b3624cc0f8941b568759ac3`. Its [current run 47330133786](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786) qualifies that candidate for a protected merge. Core #1876 remains a separate historical catalog candidate.
+After #1879 merged, the same product diff advanced normally to `feaa68e597d0c4b2f6c4cdfa06d315f97a8ef093` on Develop `2559ee8126b0970a4b3624cc0f8941b568759ac3`. [Run 47330133786](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786) passed the existing CLI checks, the [actual Docker Data Capabilities job](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786/job/145032468648) and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786/job/145040324802). #1877 merged to Develop at `6d62f9fe25c3a9448cb0f55b2e527b8dadb630b4` with the exact tested tree. This Review binds the verified product head for the merge witness.
+
+## Catalog duplicate closed — 2026-12-04
+
+[Core #1876](https://github.com/mcpdev80/baseharbor/pull/1876) was closed after independent review verified that its complete diff consisted of the same two source mappings already integrated through #1877. Current Develop contains both exact rows and both mapped files. The branch `lane-0428-307-ci-catalog`, its head `5abd13c5291b1c39cb8992b359668d908047cf87`, and the review evidence are preserved.
