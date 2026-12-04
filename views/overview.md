@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 10 |
-| review | 2 |
+| active | 9 |
+| review | 3 |
 | wait | 3 |
 | blocked | 3 |
 | ready | 7 |
@@ -27,7 +27,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261102-rcptlink-task](../tasks/t-20261102-rcptlink-task.md) | Receipt post-run writer: add single `Resolves #<issue>` link to merged PRs so tasklink auto-resolves green | active | not set | ornith (rcptlink) | — | [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267), [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268), [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269), [baseharbor#1270](https://github.com/mcpdev80/baseharbor/pull/1270), [baseharbor#1271](https://github.com/mcpdev80/baseharbor/pull/1271), [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274), [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275) |
 | [t-20261116-r28-bug-installation-reset-recovery](../tasks/t-20261116-r28-bug-installation-reset-recovery.md) | Unblock full installation reset | active | critical | — | — | [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927), [baseharbor#1952](https://github.com/mcpdev80/baseharbor/pull/1952), [baseharbor#1954](https://github.com/mcpdev80/baseharbor/pull/1954) |
 | [t-20261124-r28-broker-build-identity-commit](../tasks/t-20261124-r28-broker-build-identity-commit.md) | verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. | active | normal | — | [t-20261124-gate-catalog-baseline-1820](../tasks/t-20261124-gate-catalog-baseline-1820.md) | [baseharbor#1948](https://github.com/mcpdev80/baseharbor/pull/1948) |
-| [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | #1812 post-retry gate failure | active | high | — | — | [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183), [baseharbor-demo#179](https://github.com/mcpdev80/baseharbor-demo/pull/179), [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor-demo#193](https://github.com/mcpdev80/baseharbor-demo/pull/193), [baseharbor#1940](https://github.com/mcpdev80/baseharbor/pull/1940), [baseharbor-demo#194](https://github.com/mcpdev80/baseharbor-demo/pull/194), [baseharbor#1957](https://github.com/mcpdev80/baseharbor/pull/1957) |
 | [t-20261125-hunt33-jq-gh-guards](../tasks/t-20261125-hunt33-jq-gh-guards.md) | 0428 hunt H-V33: hunt33-jq-gh-guards | active | not set | — | — | [baseharbor#1909](https://github.com/mcpdev80/baseharbor/pull/1909) |
 | [t-20261125-hunt43-low-severity-pair](../tasks/t-20261125-hunt43-low-severity-pair.md) | Diagnose current PR #1862 candidate and its required checks | active | normal | — | — | [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862) |
 | [t-20261125-hunt47-core-plan-version-message](../tasks/t-20261125-hunt47-core-plan-version-message.md) | 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification | active | low | — | — | [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1954](https://github.com/mcpdev80/baseharbor/pull/1954) |
@@ -39,6 +38,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | #1812 post-retry gate failure | review | high | — | — | [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1957](https://github.com/mcpdev80/baseharbor/pull/1957) |
 | [t-20261129-candidate-only-pr-gates](../tasks/t-20261129-candidate-only-pr-gates.md) | CI: require candidate-only PR gates additively | review | high | — | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 | [t-20261129-pr-union-gate-execution](../tasks/t-20261129-pr-union-gate-execution.md) | 0428-356 CI: execute focused union gates on PRs | review | high | — | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 
