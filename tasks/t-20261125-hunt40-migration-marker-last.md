@@ -103,40 +103,6 @@ Migrate a legacy world-writable organization selection into the private canonica
 
 Cast from hunt H-V40 (akte evidence/w173/hunt-v40-upgrade-migration.md, plan 77f681922): internal/orgconfig/store.go migrateToCanonical:305-320 writes the once-only migration marker AFTER canonical file moves - crash in between re-runs or loses canonicalization. Make marker-first or transactional + regression for interrupted migration.
 
-## Same-PR coverage assessment — 2026-11-30
+## Earlier candidates (2026-11-30 to 2026-12-02)
 
-Independent read-only assessment against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`: merged #1894 permits additive candidate coverage for changed, previously unowned paths. The #1881 candidate already contains rows for its three changed orgconfig paths, so #1885 is not a blanket technical prerequisite for this candidate. The rows and selected gates still need substantive review for coverage completeness, current-base integration, exact-head checks and independent review. The old post-lift evidence above is historical; this note does not assert that #1881 is qualified or change its owner/status.
-
-## Read-only integration and selection estimate — 2026-11-30
-
-With #1881 at `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` and develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, a local read-only merge-tree calculation reported no conflicts and produced tree `21bd0956e171914ff88fc21cb4e1c751874e80fe`. The trusted planner run locally as a static estimate, with candidate coverage and a simulated repository/base context, reported resolved coverage, no broad fallback, package validation and one selected runtime gate `atomic/docker/data-capabilities`; it also selected CI and documentation validation groups. This is an estimate only, not an authenticated Hosted run, not native-matrix verification, and not proof that the declared surfaces are complete. The PR was not changed, no branch was published and no Hosted CI was triggered. Independent content and complete selected-gate review remain necessary.
-
-## Independent correction claim — 2026-11-30
-
-Owner-authorized Codex session takes this waiting card for an isolated correction. No w399 session appeared in the live Codeman session snapshot; the existing worker worktree and PR history remain untouched. Independent review of #1881 head `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` found that after final marker-directory fsync fails, a retry can accept the readable marker without retrying directory sync. Add a focused retry regression and correction. Also reconcile the unrelated EN/DE operator API documentation removals, and assess exact CI mapping without launching a broad runtime gate. The existing candidate remains unqualified and is not accepted.
-
-PO-Dispo Handoff 711 (2026-11-30): auf wait gesetzt, da claim-reconcile zurecht keine passende Live-Lane findet, die Owner-Beschraenkung #1881-Missions verbietet und der Vertrag noch unausfuellbare Platzhalter enthaelt. Keine Codex-Implementierung beauftragt; nur nach Vertragskonkretisierung und geltender Owner-Freigabe neu disponieren.
-
-## Isolated marker-durability correction — 2026-11-30
-
-After independent REQUEST-CHANGES, isolated worktree `/home/marcel/dev/codex-orgconfig-1881` normally merged develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` into #1881 head `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` and has local commit `01cbcfd550cdcc329006357c0e730d91dd7b7b24`. A completed-looking marker now has its directory sync confirmed on retry; direct loads, missing-canonical marker checks and saves propagate a failed confirmation instead of bypassing it. A focused regression covers the failure/retry paths; unrelated EN/DE metrics documentation deletions were removed from the candidate. `gofmt`, diff-check and `go build ./internal/orgconfig` passed; the first build attempt failed due to `/tmp` quota, and the successful retry used an isolated TMPDIR. Tests have not been executed: repository rules route suites to Hosted CI. The candidate is local, not pushed; existing mapping would select a large Data-Capabilities runtime gate and must be resolved without bypass before a qualifying push. Fresh independent review is pending; no acceptance or merge.
-
-## Codex-session clarification — 2026-11-30
-
-`codex-ci-backlog` is this user-authorized Codex desktop session, not a Codeman worker or Flash child; an absent Codeman lane is expected. The user explicitly assigned the open-PR backlog to this session and authorized taking the corresponding cards. The preceding PO wait was based on the missing Codeman lane and incomplete task text; the scope and acceptance above are now made explicit from the original task, PR and review. Codeman must not dispatch a duplicate #1881 mission. The local candidate remains unpublished and unqualified, and shared-catalog coordination and independent review are still required.
-
-## Marker-file sync follow-up — 2026-11-30
-
-Independent review of local `01cbcfd550cdcc329006357c0e730d91dd7b7b24` requested a further correction: a failed marker-file fsync can leave correct-looking bytes, so retry must confirm the file itself before syncing the directory. Local follow-up commit `6d308fe115528bf85728cc410a91367da4b243f6` adds that ordered file-then-directory confirmation to both complete-marker paths and a focused regression for failed file sync followed by retry. Formatting, diff-check and a targeted non-test package build passed. Test suites have not been executed; fresh independent review and focused Hosted qualification remain pending. Nothing was pushed to the product PR.
-
-Compile-only precheck on local head `6d308fe115528bf85728cc410a91367da4b243f6`: `go test -c` for `internal/orgconfig` succeeded with a task-specific temporary directory. This compiled the test binary but did not execute tests and is not Hosted qualification.
-
-## Independent review and handoff — 2026-11-30
-
-Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned APPROVE for the complete local candidate `6d308fe115528bf85728cc410a91367da4b243f6` against develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`. It confirmed file-then-directory sync and its new regression, and removal of the unrelated docs changes. `go test -c` compiled the package tests but ran none; Hosted qualification remains outstanding. Existing trusted catalog surfaces still select Data-Capabilities runtime, with no proven package-only substitute; do not bypass it or start that large gate under the current Owner constraint. The local worktree `/home/marcel/dev/codex-orgconfig-1881` and commits are preserved, no product push occurred, and this handoff releases the active Codex claim. Reconcile this candidate before dispatching duplicate implementation.
-
-## PO disposition — 2026-12-02
-
-Current GitHub state: PR #1881 OPEN/DIRTY at `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33`. Its diff includes the three scoped orgconfig paths, the shared coverage catalog, and unrelated deletions of both operator API documents. Keep the card planned and unclaimed; the explicit scope above requires restoring those docs. The only current Write-Set conflict is `scripts/pr-gate-coverage.json` with active 0428-306: Flash must check live ownership before dispatch and hold that catalog portion until 306 releases it. This disposition triggers no CI; all required Hosted checks remain mandatory before acceptance.
-
-2026-12-02 PO disposition: w622 released; PR head verified via GitHub. Normal develop merge was pushed; no catalog edits. Candidate-added checks failed and additional required jobs remain pending. Block pending owning CI-gate correction; preserve PR and branch.
+The review of `2e81d55fd019c54fecc79875f21b1ba5c6fdfc33` found that a retry could trust a readable marker even after its directory sync failed. Follow-up `01cbcfd550cdcc329006357c0e730d91dd7b7b24` added confirmation on retry. Commit `6d308fe115528bf85728cc410a91367da4b243f6` added marker-file sync before directory sync, with a regression for each failure path. The earlier candidate also carried two unrelated API documentation deletions and proposed data-capabilities coverage rows. The final patch restores both documents and uses the existing affected-package route for the three `internal/orgconfig` files, as recorded above.
