@@ -70,30 +70,11 @@ The three-state `perses.status` must be derived from exactly the one documented 
 - F8 (stale symbol name `metrics.PersesBackendAnswers` in docs, dossier's 0428-186 ref): verified real on develop 3ebfb90d; the complete fix list (three comment sites) and the card that owns it are in card 0428-267 acceptance item 2 — one comment-only sweep, not a second card.
 - F2 (same probe family, two faces disagreeing) is card [0428-264](t-20261124-r28-perses-two-status-faces-disagree.md), a sequel that depends on this card.
 
-## Handoff to Codeman (2026-11-29)
+## Historical handoffs — superseded by Stage A/B (2026-12-04)
 
-PR https://github.com/mcpdev80/baseharbor/pull/1887 is open at a2810924bf389a180a4714c620ec3aad263bb78f. BHR-6 states the candidate changes comments only; the required executable fail-closed/verified regression and CI binding are still missing. Resume the existing branch lane-0428-263-perses-probe after inspecting its workspace and current remote; then obtain an independent review. A green status alone is not acceptance.
+Earlier notes describe #1887 at incomplete, behind heads `a2810924bf389a180a4714c620ec3aad263bb78f` and `835b9106ca804dbdbfd2550d1da5f456b520ca7d`, with missing executable evidence or a failed runner. Those are historical candidate states, not the accepted delivery. Run [46670885564](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564) failed because the affected-package runner lacked zsh; that shared owner-scope prerequisite was resolved by accepted 0428-420: #1939 head `20e3e043cea1ba94333271eabdacb39cea485b3b` merged as `653b909a4141a8923caa966bf6ef3b8853330c03` (run 47231245530); successor affected-Go jobs 144700501909 and 144700574391 confirmed the shell-wrapper package, while #1891’s separate native-route failure remains under 0428-422. The superseded wait on 0428-327 and the withdrawn separate hosted-RED requirement do not add gates to this card. The later exact #1887 merge, tests, independent review, and successful selected gates are recorded in Stage A/B below.
 
-PO-Disposition 2026-12-01: current read-only evidence shows PR #1887 OPEN@a2810924, BEHIND develop 64a16557d2 (1 ahead/42 behind), with one successful exact-head Required run 46207953962 / PR Selected Checks 141180571464 (Integration 15368), but no independent review. Existing acceptance still requires the executable fail-closed/verified regression and its Hosted CI binding; the comment-only candidate is incomplete. Ready for fresh lane on the existing PR after verifying all existing worktrees and the exact remote branch: normal merge origin/develop, implement the existing task regression within the owned paths above, observe exact-head Hosted checks and independent review. No acceptance or merge.
-
-## Luna-PO-Entscheidung (2026-12-01)
-
-Run 46670885564 ist am exakten Head `835b9106ca804dbdbfd2550d1da5f456b520ca7d` terminal fehlgeschlagen: `PR · Affected Go packages` scheitert in `TestEndToEndInstalledZshAndFishWrappers`, weil zsh in der Runner-Zelle fehlt; `PR Selected Checks` ist dadurch rot. Die zwei neuen `internal/metrics`-Regressionen liefen grün, aber ein Hosted-RED-Lauf für sie fehlt. Daher keine Abnahme und noch kein Review-Auftrag. Die unabhängige Prüfung folgt erst nach Erfüllung der Red-/Green-Evidence und erfolgreicher Pflichtchecks am finalen exakten Head.
-
-Die Karte hängt für die Runner-Korrektur von 0428-327 ab, die denselben Owner-scope zsh/fish-Blocker enthält. Keine Änderung an `.github/**` in diesem Kartenscope. Die Lane wird nicht allein für ein ausstehendes Review belegt gehalten: Flash gleicht den widersprüchlichen Live-Status ab und sichert Handoff/Evidence; falls w521 noch aktiv die erforderliche Evidence nachliefert, bleibt dieselbe Lane dafür zuständig, andernfalls wird sie freigegeben und diese Karte wartet auf 0428-327.
-
-
-## PO correction and wait disposition (2026-12-01)
-
-The additional hosted RED requirement stated in the earlier PO note is withdrawn: it is not part of this card's acceptance contract, and w532's evidence establishes that both regression tests pass against the pre-existing develop semantics. The required regression tests, CI binding, final exact-head Hosted checks, independent review, and all merge gates remain mandatory. Card 0428-263 is now `wait` on its explicit dependency 0428-327; w532 is released. The current #1887 run is red due to the zsh E2E runner failure and `PR Selected Checks` failure, so no acceptance or merge.
-
-## Preserved dependency record
-
-Depends on blocked card 0428-327 for the Owner-scope zsh/fish runner correction. w532 forensic evidence confirms both added verifier tests run GREEN against the existing develop implementation; the card acceptance contract does not require a separate hosted RED. PR #1887 remains OPEN@835b9106ca804dbdbfd2550d1da5f456b520ca7d, BEHIND develop; run 46670885564 failed in Affected Go packages (zsh unavailable) and PR Selected Checks. After 0428-327 resolves: merge origin/develop normally, refresh exact head, obtain applicable Hosted checks including PR Selected Checks and independent review before acceptance.
-
-## Current CI dependency
-
-The [exact #1887 run](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564) failed in Affected Go packages because its runner lacked zsh. Track that prerequisite directly as [0428-420](t-20261202-affected-go-shells.md). The separate 0428-327 orphan-collection change shares this CI requirement and supplies no behavior used by the Perses probe. Keep the existing probe acceptance criteria and Owner workflow scope.
+Owner boundary remains unchanged: the verified-only predicate in `internal/capability/perses_selection.go` is closed to this work by accepted 0428-186; #1887 changed no authorization or status-classification boundary. Card 0428-264 remains the direct sequel and continues to depend on this card; #1887 acceptance does not accept 0428-264.
 
 ## Stage A — exact evidence bound for acceptance review
 
