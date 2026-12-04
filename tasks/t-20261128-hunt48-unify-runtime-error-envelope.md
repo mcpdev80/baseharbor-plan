@@ -31,8 +31,7 @@ head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
 - [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261204-runtime-openapi-trusted-route](t-20261204-runtime-openapi-trusted-route.md)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945)  
     <!-- /generated:card -->
 
