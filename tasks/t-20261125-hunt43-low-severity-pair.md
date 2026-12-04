@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Determine whether PR #1862 still implements the two low-severity H-V43 safeguards on its current head and what exact work…"
 kanban_title: "0428-318 · diagnose PR 1862"
 priority: normal
@@ -19,22 +19,23 @@ prs: [mcpdev80/baseharbor#1862]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: [mcpdev80/baseharbor#1862@1c7671d95fda80ffc5cbacafcc01eec8fefc75bd]
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.com/mcpdev80/baseharbor/actions/runs/45933999005", "https://github.com/mcpdev80/baseharbor/actions/runs/47263859572", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997", "https://github.com/mcpdev80/baseharbor/actions/runs/47279339384", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584", "https://github.com/mcpdev80/baseharbor/commit/7c0774ab63d329f7080c1bfc51924e3ff3564b4d", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145190857711", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145177928700", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178173139", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178173052", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178945101", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178945111"]
 ---
 
-- [ ] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/review #view/review #area/ci #area/security #kind/review
+- [x] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/security #kind/review
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47263859572), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47279339384), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584), [proof 12](https://github.com/mcpdev80/baseharbor/commit/7c0774ab63d329f7080c1bfc51924e3ff3564b4d), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145190857711), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145177928700), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178173139), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178173052), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178945101), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178945111)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
 **Source:** 
@@ -97,4 +98,8 @@ The two H-V43 safeguards match the product diff and focused tests:
 
 The exact-head pull-request run [47372161584](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584) completed successfully on `1c7671d…`. Required [PR Selected Checks job 145190857711](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145190857711) passed. [Affected Go packages job 145177928700](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145177928700) passed for `cmd/baha`, `internal/controlplaneruntime`, and `internal/runtimeexecutor`. Native Docker job [145178173139](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178173139) and Native Podman job [145178173052](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178173052) each completed the selected native gate successfully. Atomic Docker job [145178945101](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178945101) and Atomic Podman job [145178945111](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584/job/145178945111) each executed `Run runtime gate` successfully.
 
-The earlier fixture failure remains historical and is not presented as a behavioral red-first proof. No separate red-first acceptance criterion is added. An independent review and any further decision remain outstanding.
+The earlier fixture failure remains historical and is not presented as a behavioral red-first proof. No separate red-first acceptance criterion is added. At Stage A, independent review and any further decision remained outstanding.
+
+## Stage-B disposition — 2026-12-04
+
+Accepted as completion of this card's read-only diagnosis and verification. The original task scope and acceptance criteria remain unchanged; this disposition records the separately authorized product result and its exact successful hosted evidence, without retroactively granting implementation authority or accepting product work under this diagnosis card. PR #1862 is merged at `7c0774ab63d329f7080c1bfc51924e3ff3564b4d`, and the verified product changes and checks are recorded above. The prior fixture failure remains historical and is not behavioral red-first evidence; no separate red-first criterion is added. The independently accepted 0428-388 planner correction remains a separate work item. No additional product, CI, or planner scope is authorized here.
