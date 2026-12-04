@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 12 |
-| review | 3 |
+| active | 11 |
+| review | 4 |
 | wait | 3 |
 | blocked | 3 |
 | ready | 8 |
@@ -35,7 +35,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt47-deleted-deployment-dangling-binding](../tasks/t-20261125-hunt47-deleted-deployment-dangling-binding.md) | 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) | active | low | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903) |
 | [t-20261201-trusted-candidate-source-coverage](../tasks/t-20261201-trusted-candidate-source-coverage.md) | CI: admit same-PR source coverage without dropping trusted gates | active | high | — | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955) |
 | [t-20261202-r28-ci-pr-integration-binding](../tasks/t-20261202-r28-ci-pr-integration-binding.md) | CI: bind native PR checks to the candidate | active | high | — | — | [baseharbor#1940](https://github.com/mcpdev80/baseharbor/pull/1940) |
-| [t-20261204-runtime-openapi-trusted-route](../tasks/t-20261204-runtime-openapi-trusted-route.md) | CI: verify the Runtime API OpenAPI contract | active | normal | — | — | [baseharbor#1956](https://github.com/mcpdev80/baseharbor/pull/1956) |
 
 ## Ready for review
 
@@ -44,6 +43,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | review | normal | w410-0428-331-envleak | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892) |
 | [t-20261129-candidate-only-pr-gates](../tasks/t-20261129-candidate-only-pr-gates.md) | CI: require candidate-only PR gates additively | review | high | — | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 | [t-20261129-pr-union-gate-execution](../tasks/t-20261129-pr-union-gate-execution.md) | 0428-356 CI: execute focused union gates on PRs | review | high | — | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
+| [t-20261204-runtime-openapi-trusted-route](../tasks/t-20261204-runtime-openapi-trusted-route.md) | CI: verify the Runtime API OpenAPI contract | review | normal | — | — | [baseharbor#1956](https://github.com/mcpdev80/baseharbor/pull/1956) |
 
 ## Waiting for resources
 

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: The trusted PR planner can classify a change to the canonical Runtime API OpenAPI file and run the existing Public Contracts…
 kanban_title: 0428-426 · route Runtime API OpenAPI
 priority: normal
@@ -22,19 +22,20 @@ wait_reason: ""
 resolution: ""
 active_pr: 1956
 head_sha: da20ab55cf0a51beb99f66c8fb284ee26c270d0a
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1914", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py", "https://github.com/mcpdev80/baseharbor/pull/1956", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106"]
+merge_heads: ["mcpdev80/baseharbor#1956@da20ab55cf0a51beb99f66c8fb284ee26c270d0a"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1914", "https://github.com/mcpdev80/baseharbor/pull/1956", "https://github.com/mcpdev80/baseharbor/commit/0fc22adcc57444bee8c24cdf67cfcac5f0400ab2", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144941811126", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144942498496", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144952315593"]
 kanban_scope: [scripts/pr-gate-plan.py, scripts/test_pr_gate_plan.py]
 ---
 
-- [ ] t-20261204-runtime-openapi-trusted-route · CI: verify the Runtime API OpenAPI contract #task #release/v0-4-28 #status/active #view/active #area/ci #area/testing #kind/bug
+- [ ] t-20261204-runtime-openapi-trusted-route · CI: verify the Runtime API OpenAPI contract #task #release/v0-4-28 #status/review #view/review #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1956](https://github.com/mcpdev80/baseharbor/pull/1956)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1914), [proof 2](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py), [proof 3](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1956), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1914), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1956), [proof 3](https://github.com/mcpdev80/baseharbor/commit/0fc22adcc57444bee8c24cdf67cfcac5f0400ab2), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144941811126), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144942498496), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144952315593)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
@@ -72,4 +73,6 @@ The trusted PR planner can classify a change to the canonical Runtime API OpenAP
 
 ## Live status — 2026-12-04
 
-PR [#1956](https://github.com/mcpdev80/baseharbor/pull/1956) is the original implementation prerequisite for this route, open at exact head `da20ab55cf0a51beb99f66c8fb284ee26c270d0a` against Develop `e81f3da0f837efb440092f58750ca08a386765b6`. Hosted run [47303800106](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106) is still in progress (the selected Docker data-capabilities job is running). This card is active for that live work; no downstream #1914 qualification or acceptance is claimed.
+PR [#1956](https://github.com/mcpdev80/baseharbor/pull/1956) merged to Develop at `0fc22adcc57444bee8c24cdf67cfcac5f0400ab2` after independent review and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144952315593) passed on exact head `da20ab55cf0a51beb99f66c8fb284ee26c270d0a`. The real Docker Data Capabilities gate and the Hosted planner suite passed. The planner cases `test_exact_runtime_openapi_contract_selects_existing_public_contract_gate` and `test_neighboring_spec_path_remains_unresolved` bind the route and adjacent-path behavior.
+
+An independent exact-tree replay for [#1914](https://github.com/mcpdev80/baseharbor/pull/1914) selected Public Contracts and included the runtime error contract test in `./contracts/...`. Its separate full runtime-impact check still reports missing coverage for the two runtime-resource documentation paths and the OpenAPI file when the product's runtime gate is also selected. That remaining mixed-scope qualification belongs to 0428-343.

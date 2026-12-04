@@ -22,7 +22,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068", "https://github.com/mcpdev80/baseharbor/actions/runs/46859457777", "https://github.com/mcpdev80/baseharbor/actions/runs/47300577509"]
 blocker: ""
 active_pr: 1874
-head_sha: 83cee60489770f5e7b6833592a25a45fa8ac0226
+head_sha: aef4f417ec36b03d1e4e672477ef9717a2ad7843
 kanban_followup_needed: "PR #1874 remains open at exact head 83cee60489770f5e7b6833592a25a45fa8ac0226 on older base aba7d39c42822d1f66ab0711cbe6f446cbb742da. Exact run 47300577509 completed successfully, including Trusted Plan, Candidate-added checks, and both Docker and rootless Podman Atomic data-capabilities jobs. Keep unaccepted: the PR still needs current-Develop refresh/requalification and a separate review decision. Do not authorize additional catalog rows or 0428-307 scope."
 ---
 
@@ -101,5 +101,7 @@ Hosted qualification update for active lane w396-0428-306-goldenhelp: product PR
 Exact [Hosted run 47294965489](https://github.com/mcpdev80/baseharbor/actions/runs/47294965489) is still in progress at the latest observation. The ordinary trusted runtime matrix selected Docker only; Candidate-added checks job [144912264682](https://github.com/mcpdev80/baseharbor/actions/runs/47294965489/job/144912264682) has terminally failed with `selected candidate gates missing executable declarations: atomic/podman/data-capabilities`. This contradicts the local both-runtime replay. The trusted base classifies the existing CLI source as shared. The exact executable Podman route remains pending. No merge or acceptance is recorded.
 
 ## Live status — 2026-12-04
+
+The original branch has advanced normally to `aef4f417ec36b03d1e4e672477ef9717a2ad7843` with the latest Develop in its ancestry and the six existing #1874 catalog rows. Follow the [current ordinary PR run](https://github.com/mcpdev80/baseharbor/actions/runs/47305609843) for both applicable Data Capabilities runtime results and the required aggregate.
 
 PR [#1874](https://github.com/mcpdev80/baseharbor/pull/1874) remains open at head `83cee60489770f5e7b6833592a25a45fa8ac0226`, based on `aba7d39c42822d1f66ab0711cbe6f446cbb742da` (older than current Develop `e81f3da0f837efb440092f58750ca08a386765b6`). Exact run [47300577509](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509) is terminal success, including Trusted Plan, Candidate-added checks, affected Go packages, CLI shards, and both Docker and rootless Podman data-capabilities jobs. This corrects the stale “runtime jobs in progress” note; it does not establish current-base requalification or acceptance. Keep planned and unaccepted pending current-Develop refresh/requalification.
