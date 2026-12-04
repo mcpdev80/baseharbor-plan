@@ -187,7 +187,7 @@ At that time 0428-360 was assigned `cmd/baha/app_remote_lifecycle.go` and `cmd/b
 
 This dated correction removed an execution dependency while `codex-ci-backlog` and 0428-360 were then recorded as active. Later ownership evidence and the `b722b26b` Owner halt supersede that live-session and push-serialization instruction. It does not establish a current owner or authorize any further #1918 mutation.
 
-## Current ownership and no-push disposition — 2026-12-04
+## Ownership and no-push disposition before the reset — 2026-12-04
 
 The later read-only ownership analysis in 0428-373 found no live session, worktree or remote ref holding PR #1918; ownership for product edits remains UNKNOWN. The follow-up 0428-360 record is blocked and its worker owner is removed. Owner decision `b722b26b` remains binding: no further #1918 push, correction or CI rerun; preserve the PR, branch and worktree without acceptance. Earlier `codex-ci-backlog` and Codeman assignments above are historical snapshots, not active-agent claims. PR #1884 remains a separate open, unqualified candidate with its recorded Trusted Plan, route, coverage and review gaps; its original evidence and lineage are retained. This note assigns no worker, changes no scope or gate, and prescribes no workflow.
 

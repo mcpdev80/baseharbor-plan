@@ -106,4 +106,4 @@ The fixture now uses an explicit workflow-dispatch event for its isolated helper
 
 ## Live status — 2026-12-04
 
-PR [#1909](https://github.com/mcpdev80/baseharbor/pull/1909) is open at exact head `100965f8dd6fb55520e6d6cc644d78cff67a0cf3` on Develop `e81f3da0f837efb440092f58750ca08a386765b6`. Run [47303759201](https://github.com/mcpdev80/baseharbor/actions/runs/47303759201) is still in progress, with the selected Docker data-capabilities runtime job running; there is no terminal result. The earlier failed required-check run and branch-valued manual-dispatch failure remain historical evidence. Keep the card active and owner-held; no acceptance is recorded.
+PR [#1909](https://github.com/mcpdev80/baseharbor/pull/1909) remains open at `100965f8dd6fb55520e6d6cc644d78cff67a0cf3`. Its [required check](https://github.com/mcpdev80/baseharbor/actions/runs/47303759201/job/144952615390) and actual [Docker Data Capabilities](https://github.com/mcpdev80/baseharbor/actions/runs/47303759201/job/144942362175) passed on Develop `e81f3da0f837efb440092f58750ca08a386765b6`. Develop has advanced, so this is historical qualification. The existing Owner hold remains recorded.
