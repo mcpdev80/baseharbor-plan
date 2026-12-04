@@ -1157,8 +1157,9 @@ def render_views(vault):
 
     # Read-only inventory counters; native Kanban has no collapsible columns.
     dashboard = ["# BaseHarbor – Release-Kanban", "", GENERATED_NOTICE, "",
-        "Backlog, Planned und Closed werden hier als Zähler gezeigt. "
-        "Die interaktive Kanban-Ansicht enthält Ready, Active, Wait, Review und Blocked.", ""]
+        "Backlog, Planned und Closed werden hier als Zähler gezeigt; Ready, Active, Wait, Review und Blocked "
+        "als separate Filter-Zähler. Die eingebettete Obsidian-Base für v0.4.28 gruppiert nach den "
+        "öffentlichen Milestones Planned, In Progress, Review, Blocked und Done.", ""]
     for r in sorted_releases(vault):
         rid = r["id"]
         items = [t for t in vault.tasks.values() if t["release"] == rid]
