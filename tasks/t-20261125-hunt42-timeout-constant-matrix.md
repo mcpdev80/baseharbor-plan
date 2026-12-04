@@ -1,17 +1,17 @@
 ---
 id: t-20261125-hunt42-timeout-constant-matrix
 card_number: "0428-315"
-card_short_title: "unify/align timeout constant"
+card_short_title: "status timeout matrix"
 type: task
-areas: []
+areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
-kanban_summary: "One or two sentences: the observable outcome."
-kanban_title: 0428-315 · unify/align timeout constant
+kanban_status: review
+kanban_lane: review
+kanban_summary: Keep the CLI application-status timeout matrix explicit and stable while sharing constants only for operations with identical…
+kanban_title: 0428-315 · status timeout matrix
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -20,19 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46055569861", "https://github.com/mcpdev80/baseharbor/pull/1882", "https://github.com/mcpdev80/baseharbor/actions/runs/46868731087", "https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087"]
-kanban_owner_hold: true
-kanban_followup_needed: "Hosted run 46868731087 on exact PR #1882 head a0df946adf0208f740a1ee688b870e3ea78decd7 failed: PR · Native gate plan says trusted planner artifact is stale or unresolved; PR · Candidate-added checks reports unresolved coverage for the in-scope paths internal/application/timeouts.go and internal/application/timeouts_test.go; PR · Affected Go packages fails TestEndToEndInstalledZshAndFishWrappers because zsh is absent from PATH in the CI job. The earlier claims of internal/application package test failures and runtimePermissionRequiresAttribution are withdrawn; they do not occur in this run. Keep blocked pending trusted-base planner disposition, release of the shared coverage file by 0428-306, and a CI-cell fix for zsh; then qualify all applicable checks at a fresh exact head."
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1882", "https://github.com/mcpdev80/baseharbor/commit/7e15a7b830af64b530d64457ea9759968068bbea", "https://github.com/mcpdev80/baseharbor/commit/451db75f28fbf729016013025fddb2d473cf6138", "https://github.com/mcpdev80/baseharbor/actions/runs/47248648709", "https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144758434657", "https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144765504953", "https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144759008664"]
+kanban_owner_hold: false
+kanban_followup_needed: ""
+merge_heads: ["mcpdev80/baseharbor#1882@7e15a7b830af64b530d64457ea9759968068bbea"]
+active_pr: 1882
+head_sha: 7e15a7b830af64b530d64457ea9759968068bbea
 ---
 
-- [ ] t-20261125-hunt42-timeout-constant-matrix · 0428 hunt H-V42: unify/align timeout constant matrix (tempo 10s vs verify; reconcile/readiness values) #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261125-hunt42-timeout-constant-matrix · application status timeout matrix #task #release/v0-4-28 #status/review #view/review #area/cli #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1882](https://github.com/mcpdev80/baseharbor/pull/1882)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1882), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46868731087), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1882,https://github.com/mcpdev80/baseharbor/actions/runs/46868731087)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1882), [proof 2](https://github.com/mcpdev80/baseharbor/commit/7e15a7b830af64b530d64457ea9759968068bbea), [proof 3](https://github.com/mcpdev80/baseharbor/commit/451db75f28fbf729016013025fddb2d473cf6138), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144758434657), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144765504953), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144759008664)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -42,46 +45,41 @@ kanban_followup_needed: "Hosted run 46868731087 on exact PR #1882 head a0df946ad
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Keep the CLI application-status timeout matrix explicit and stable while sharing constants only for operations with identical semantics.
 
 ## Scope
 
-- In scope: `cmd/baha/app_observe.go`, `internal/application/timeouts.go`, `internal/application/timeouts_test.go`, `internal/metrics/perses_contract_test.go`, `internal/metrics/perses_tempo_datasource.go`, `internal/objectstorage/runtime_resources_test.go`, `internal/objectstorage/seaweedfs.go`, `scripts/pr-gate-coverage.json`.
-- Align only timeout values with identical semantics and document the resulting timeout matrix; preserve caller-specific budgets where the operations differ.
-- Out of scope: unrelated lifecycle behavior, global runner timeout changes, workflow files, broad refactors, and any gate bypass.
+- Product diff is limited to `cmd/baha/app_observe.go` and `cmd/baha/app_status_versions_test.go` at Core head `7e15a7b830af64b530d64457ea9759968068bbea`.
+- Preserve the existing values: whole status 120s; required secret 40s; OpenBao, RabbitMQ, and MongoDB 30s; PostgreSQL 15s; broker, Valkey, and logs 10s.
+- Do not align or change Tempo trace-query, provider reconciliation, SeaweedFS, readiness, or other operation-specific budgets. No planner, coverage catalog, workflow, or unrelated product changes.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Exact Core PR #1882 head `7e15a7b830af64b530d64457ea9759968068bbea` is independently reviewed and merged normally as `451db75f28fbf729016013025fddb2d473cf6138`.
+- The effective product diff contains only the two CLI paths above; aliases share timeout constants only where the operation semantics match, and all listed durations remain unchanged.
+- Named regression `cmd/baha::TestApplicationStatusTimeoutMatrixValues` checks all nine matrix values. Test binding is **normal auto-discovery** in `./cmd/baha`; the exact hosted CLI shard records this test as `pass`.
+- On the exact PR head, Hosted run 47248648709 completed successfully. Job 144758434657 (`PR · Go unit · cli-1`) executed the named test and recorded PASS; job 144765504953 (`PR Selected Checks`, GitHub Actions app 15368) passed; selected Docker data-capabilities job 144759008664 passed.
+- Stage A records the verified product head and merge head but leaves the card in Review. Close and accept only in Stage B after the generated GitHub witness matches PR #1882's exact head and merge SHA.
 
-## Required checks
+## Required checks and test binding
 
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
-
-
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Handoff must identify exact source SHA, test -> CI gate -> trigger -> actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
+- Existing `PR · Go unit · cli-1` shard, on `pull_request` for the exact Core head, uses the fail-closed discovered CLI test inventory. `TestApplicationStatusTimeoutMatrixValues` hashes to this shard and the run's per-test ledger records `pass`.
+- The relevant trigger is a change under `cmd/baha/`; the trusted planner selected the existing Docker data-capabilities runtime gate for this exact PR. Record its live job result without treating it as a substitute for the named unit test.
+- No new test registry, check, native gate, CI mapping, or workflow is introduced by this card.
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/app_observe.go`, `internal/application/timeouts.go`, `internal/application/timeouts_test.go`, `internal/metrics/perses_contract_test.go`, `internal/metrics/perses_tempo_datasource.go`, `internal/objectstorage/runtime_resources_test.go`, `internal/objectstorage/seaweedfs.go`.
-- Shared files: `scripts/pr-gate-coverage.json`; wait until active 0428-306 releases the shared catalog before editing it. Do not resume the historical w402 worktree; use a fresh isolated worktree after reservation.
+- Product scope: `cmd/baha/app_observe.go`, `cmd/baha/app_status_versions_test.go`.
+- The former shared `scripts/pr-gate-coverage.json` ownership hold applied to an earlier proposed patch and is historical; the merged exact patch does not touch that file.
 
 ## Handoff
 
-- Current state, branch, PR and evidence links. Newest first.
+- Stage A: exact merged product head, named test ledger, required check and Docker runtime result are recorded; card remains Review pending Stage B witness acceptance.
+- Stage B: use `scripts/witness.py write --head 7e15a7b830af64b530d64457ea9759968068bbea mcpdev80/baseharbor 1882`; verify the resulting record against the live PR; then close and accept without changing the product scope or reviewed PR/head set.
 
-## Task
+## Historical intake and scope narrowing
 
-Cast from hunt H-V42: timeout constants diverge (perses_tempo_datasource.go:66 10s vs perses_tempo_verify.go; objectstorage 120s/90s vs others). Produce single documented timeout matrix constant + align values where semantics identical; behavior-neutral.
+The 2026-11-25 H-V42 intake compared Tempo trace-query, provider reconciliation, and SeaweedFS timeout values and proposed a broad timeout-matrix alignment. The merged #1882 patch and exact-head review narrowed the accepted product work to the two CLI application-status files above. The other systems keep their distinct budgets and are not acceptance requirements for this card.
 
 ## PO disposition — 2026-12-02
 
@@ -92,3 +90,12 @@ PR #1882 is OPEN/BEHIND at `78ab390579afeb483fb1c181ad9eb11e0e317ea3`, and its c
 2026-12-02 PO disposition after w621 terminal evidence: lane released, candidate retained, no acceptance. In-scope evidence is preserved at coordinator/evidence/w621-0428-315-315observe.md. Work may resume after out-of-scope regression fixes land on develop and a new exact candidate is qualified.
 
 2026-12-02 correction after Flash event 3175 and direct inspection of terminal job logs 143417032613, 143417032781, 143417032813. Prior PO note misattributed the failures to #1379/0428-291; this is withdrawn. Actual failed wrapper test: cmd/baha/context_terminal_test.go:467, zsh executable missing. No acceptance or bypass.
+
+## Historical technical holds — 2026-12-02
+
+The then-current PR candidate was held: [run 46055569861](https://github.com/mcpdev80/baseharbor/actions/runs/46055569861) was red on stale head `78ab390579afeb483fb1c181ad9eb11e0e317ea3`, and [run 46868731087](https://github.com/mcpdev80/baseharbor/actions/runs/46868731087) reported stale/unresolved Trusted Plan coverage for `internal/application/timeouts.go` and `internal/application/timeouts_test.go`; its candidate-added check repeated that unresolved coverage; `PR · Affected Go packages` failed `TestEndToEndInstalledZshAndFishWrappers` because zsh was absent from PATH. The shared `scripts/pr-gate-coverage.json` hold for 0428-306 also applied to that earlier proposed catalog change. Those were real holds on that candidate, not on the final two-file CLI patch. The final patch moved the timeout aliases and their matrix test into `cmd/baha`, changed no shared coverage file, and was qualified on exact head `7e15a7b830af64b530d64457ea9759968068bbea`.
+
+
+## Current verified product disposition — 2026-12-04
+
+Core #1882 is merged: exact reviewed head `7e15a7b830af64b530d64457ea9759968068bbea`, merge `451db75f28fbf729016013025fddb2d473cf6138`, base `52608e969fa3f097c8824b059e29df0b98018a83`. Hosted run [47248648709](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709) completed successfully. Its [CLI-1 job](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144758434657) recorded `TestApplicationStatusTimeoutMatrixValues pass`; [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144765504953) passed; selected [Docker data-capabilities job](https://github.com/mcpdev80/baseharbor/actions/runs/47248648709/job/144759008664) passed. This Stage A is still open only for the separate migration witness and acceptance step.
