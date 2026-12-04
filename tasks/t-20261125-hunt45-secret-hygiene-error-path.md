@@ -10,29 +10,45 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the…"
+kanban_summary: "Secret hygiene on the CLI error path: scrub known secret values from external runtime stderr before it becomes a user-facing…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1907", "mcpdev80/baseharbor#1911"]
+prs: ["mcpdev80/baseharbor#1911"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911"]
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["Inspect exact open PR #1911 head f2be7d04655465e4138250ee9988f95e62344e4e against card 0428-324. Assess the current diff and existing handoff for secret/error redaction behavior, including the safety of the scrubber and whether error paths can expose sensitive values. Report any concrete gaps or out-of-scope paths to Planning.", "Keep dependency on 0428-351 unchanged; identify which Trusted Plan/coverage failures belong to that dependency. Read-only source/Plan/GitHub inspection only; do not edit files, run tests or CI, accept, or merge."]
+evidence:
+  - "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md"
+  - "https://github.com/mcpdev80/baseharbor/pull/1901"
+  - "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349"
+  - "https://github.com/mcpdev80/baseharbor/pull/1911"
+  - "https://github.com/mcpdev80/baseharbor/pull/1907"
+  - "https://github.com/mcpdev80/baseharbor/pull/1902"
+  - "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md"
+kanban_scope:
+  - cmd/baha/dev_access.go
+  - cmd/baha/dev_access_scrub_test.go
+  - internal/apierror/scrub.go
+  - internal/apierror/scrub_test.go
+  - internal/runtime/compose_command.go
+  - internal/runtime/compose_files.go
+  - internal/runtime/compose_scrub_test.go
+  - scripts/pr-gate-coverage.json
+kanban_acceptance: ["Continue only the existing PR #1911 with a normal forward merge onto current develop. Do not create a replacement PR or reuse the #1907/#1902 patches.", "For the explicit human reveal, render from one command-owned mutable []byte buffer and clear that exact buffer on every return path, including the JSON path. Preserve the existing human reveal; JSON must continue omitting the password. Make no claim that the source Go string or other heap copies are zeroed.", "Scrub the actual synthetic credential value received through the child process environment at all five existing Compose stderr capture sites. Preserve useful command/argument and non-secret diagnostic context; do not broaden the scrubber to arbitrary opaque values.", "Replace the helper-only credential tests with tests that exercise the real render path and assert buffer clearing, human reveal, and password-free JSON. Correct the existing fake-runtime tests so the poisoned value is set in the environment actually passed to the child and is present in its stderr output; retain the empty-secret positive control.", "Add exactly four production source rows to scripts/pr-gate-coverage.json: cmd/baha/dev_access.go, internal/apierror/scrub.go, internal/runtime/compose_command.go, and internal/runtime/compose_files.go. Each row may select only the existing Docker and Podman data-capabilities routes. Add no test-file rows and no new gates or broader surfaces.", "Verify standard Go package discovery executes the named tests in cmd/baha, internal/apierror, and internal/runtime; verify the exact candidate selects the existing Atomic and native Docker/Podman data-capabilities checks. Acceptance requires passing exact-head Hosted results and an independent review; this card update itself is not acceptance."]
 kanban_followup_needed: ""
 active_pr: 1911
 head_sha: f2be7d04655465e4138250ee9988f95e62344e4e
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and zero dev credential buffers #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and clear the owned reveal buffer #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **PR:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
+    **PR:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
     **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1911)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1911), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1907), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1902), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -40,53 +56,46 @@ head_sha: f2be7d04655465e4138250ee9988f95e62344e4e
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** not set  
-**PRs:** [baseharbor#1907](https://github.com/mcpdev80/baseharbor/pull/1907), [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
+**PRs:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
 **Source:** 
 <!-- /generated:links -->
 
 ## Goal
 
-Secret hygiene on the CLI error path: scrub external runtime stderr before it becomes a user-facing error message, and zero the dev credentials buffer after rendering, matching the export path's hygiene. Hunt H-V45 F5.
+Secret hygiene on the CLI error path: scrub known secret values from external runtime stderr before it becomes a user-facing error. For the explicit human reveal, clear only the command-owned mutable render buffer after use. This does not claim that Go strings or unrelated heap copies are zeroed. Hunt H-V45 F5.
 
 ## Scope
 
-- In scope: internal/runtime/compose_command.go (the three stderr-embed sites: lines ~20-24, ~60-66, ~90-96), cmd/baha/dev_access.go credentials handling (zero after render, JSON branch at :203), a shared scrub helper in internal/cli or internal/apierror, leak-detection test with a poisoned secret value on failing compose and the reveal path.
-- Out of scope: changing the deliberate reveal seams themselves (app connect PASSWORD/URI masking, dev credentials stdout reveal by design - F5 positive controls stay); .github/** triggers.
+- Work only on the seven owned product/test files listed in `kanban_scope` and the released four-row reservation in `scripts/pr-gate-coverage.json`. Continue the existing PR #1911; normally merge current `develop` forward before qualifying the new exact head.
+- In `cmd/baha/dev_access.go`, use one command-owned mutable `[]byte` buffer for the explicit human reveal and clear that exact buffer on every return path. Keep the current JSON contract, which omits the password. Keep the source `Credentials.Password` string reference release accurately described; do not claim its backing memory or other copies were erased.
+- In `internal/runtime/compose_command.go` and `internal/runtime/compose_files.go`, redact the known credential value actually passed in the child process environment at all five existing stderr capture sites. Preserve useful command/argument context and non-secret diagnostic details. Do not mask arbitrary opaque values.
+- Keep the existing explicit human reveal and other intentional secret-reveal behavior unchanged. `.github/**`, new CI frameworks, new gates, unrelated CLI/API behavior, and sibling-card scopes remain out of scope.
 
 ## Acceptance
 
-- Each criterion as a plain bullet.
-- A failing `docker/podman compose` invocation whose stderr contains a poisoned secret value renders without that value in the user-facing error (test asserts absence), while the command/args context is kept.
-- cmd/baha/dev_access.go zeroes the password buffer after rendering on all paths including --json (defer zeroBytes on the []byte form).
-- The scrub helper is used by every compose stderr-capture site (grep witness: no remaining raw `fmt.Errorf("compose %s: %s"` with unsanitized message).
+- A command-owned password `[]byte` is the buffer actually written by the explicit human reveal path and is cleared on success and error returns. JSON continues to omit the password and clears the same locally owned buffer on return. No claim is made about zeroing the source Go string or other heap copies.
+- Each of the five existing Compose stderr capture sites redacts a synthetic credential value that the test actually passes to the child process and that the child emits to stderr. Assertions retain command/argument context and useful non-secret diagnostics; an empty-secret positive control preserves the original message.
+- Tests exercise the render and runtime call paths rather than only a clearing helper. In `cmd/baha`, cover human reveal, JSON omission, and buffer clearing on both normal and error exits. In `internal/runtime`, cover `directOutput`, `outputProjectInput`, `outputProjectInputProgress`, `outputProjectFilesInputEnv`, and `outputProjectFilesEnvProgress` with the actual synthetic child-environment value. In `internal/apierror`, retain focused known-value and non-secret-context controls.
+- Add exactly four production source rows for `cmd/baha/dev_access.go`, `internal/apierror/scrub.go`, `internal/runtime/compose_command.go`, and `internal/runtime/compose_files.go`. Each selects only the existing Docker and Podman data-capabilities surfaces. Register these source IDs with the existing native Docker and Podman data-capabilities checks as required by the current planner. Do not add test-file rows, lifecycle/full-matrix routes, or new gates.
+- Verify normal Go package discovery covers `cmd/baha`, `internal/apierror`, and `internal/runtime`, and the exact candidate selects the existing Atomic and native Docker/Podman data-capabilities checks. Record test → package/check → PR trigger → exact-head Hosted result. This Plan change is not product acceptance; acceptance requires all applicable exact-head checks to pass and independent review.
 
 ## Required checks
 
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
-
-
-- **Test binding:** normal (auto-discovered) Go unit tests in internal/runtime and cmd/baha packages.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Handoff must identify exact source SHA, test -> CI gate -> trigger -> actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
-
-
-Hunt note: no container or compose project runs on the coordinator host; the leak-detection test uses a fake runtime command (or the named baha-docker/baha-podman hosts via existing native gates) and must be selected by the ordinary PR Go-unit path.
+- `cmd/baha/dev_access_scrub_test.go`: replace helper-only assertions with `TestDevAccessHumanRevealClearsOwnedRenderBuffer`, `TestDevAccessJSONOmitsPasswordAndClearsOwnedRenderBuffer`, and `TestDevAccessHumanRenderErrorClearsOwnedRenderBuffer`.
+- `internal/runtime/compose_scrub_test.go`: add or correct five named tests, each passing the exact synthetic secret in the actual child environment: `TestComposeDirectOutputScrubsActualChildEnvSecret`, `TestComposeOutputProjectInputScrubsActualChildEnvSecret`, `TestComposeOutputProjectInputProgressScrubsActualChildEnvSecret`, `TestComposeOutputProjectFilesInputEnvScrubsActualChildEnvSecret`, and `TestComposeOutputProjectFilesEnvProgressScrubsActualChildEnvSecret`. Keep `TestComposeScrubNoOpWhenSecretEmpty` as the positive control.
+- `internal/apierror/scrub_test.go`: retain `TestScrubSecretReplacesPoisonedValue` and `TestScrubSecretEmptyInputsAreNoOp` for the helper used by all five sites; keep non-secret diagnostic context in the Compose assertions.
+- Bind these ordinary auto-discovered Go tests to the existing `cmd/baha` CLI unit path and affected-Go package path for `internal/apierror` and `internal/runtime`. Bind the four production source rows to the existing Atomic and native Docker/Podman data-capabilities checks. No per-test registration list, workflow edit, new gate, or broad PR matrix.
+- Required evidence is an exact current PR #1911 head, positive and negative planner selection, and passing applicable Hosted checks on that exact head. A skipped, failed or stale check is not a pass. Do not rerun unaffected checks.
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/dev_access.go`, `cmd/baha/dev_access_scrub_test.go`, `internal/apierror/scrub.go`, `internal/apierror/scrub_test.go`, `internal/runtime/compose_command.go`, `internal/runtime/compose_files.go`, `internal/runtime/compose_scrub_test.go`. Shared `scripts/pr-gate-coverage.json` remains reserved to 0428-351 and is not owned by this card.
+- Owned files or areas: `cmd/baha/dev_access.go`, `cmd/baha/dev_access_scrub_test.go`, `internal/apierror/scrub.go`, `internal/apierror/scrub_test.go`, `internal/runtime/compose_command.go`, `internal/runtime/compose_files.go`, and `internal/runtime/compose_scrub_test.go`.
+- The 0428-351 reservation was released when #1901 was accepted and merged. The only permitted shared-file write is the four production source rows described above in `scripts/pr-gate-coverage.json`; no test rows or unrelated catalog changes.
 - Shared files: docs/reference/cli.md and docs/reference/errors.md are shared with the sibling H-V45 cards (0428-321/322/323) - coordinate to avoid overlapping rewrites.
 
-## Handoff
+## Intake handoff (historical)
 
-- Cast from bug hunt H-V45 (Funde->Karte-Pflicht), intake akte evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md, anchor develop 2a141387dbbaf24f52501a0f66f1abf61cf8fcda (verified live at intake). Unassigned; no branch or PR yet.
+- Original intake from bug hunt H-V45 (Funde->Karte-Pflicht), evidence `evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md`, anchor develop `2a141387dbbaf24f52501a0f66f1abf61cf8fcda`. The no-branch/no-PR note below describes intake only; #1911 is now the sole active candidate.
 
 ## Claim transfer — 2026-11-30
 
@@ -120,10 +129,26 @@ Flash has created a read-only handoff package under `coordinator/evidence/handof
 2026-12-02 PO disposition: Ghost-Owner w424 entfernt. #1907 bleibt historisch/contaminiert; kein Wiederverwenden. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
 
 
-## Queue disposition — 2026-12-02
+## Queue disposition (historical as of 2026-12-02)
 
 The clean replacement PR #1911 must wait for 0428-351 to release the shared scripts/pr-gate-coverage.json row reservation. Product and test paths are disjoint, but this card is explicitly held until the shared catalog can be integrated in the same PR. Keep existing #1911 and its worktree preserved; this is a dependency hold, not an acceptance or a new worker task.
 
-## Preserved dependency record
+## Preserved dependency record (historical)
 
 The clean replacement PR #1911 must wait for 0428-351 to release the shared scripts/pr-gate-coverage.json row reservation. Product and test paths are disjoint, but this card is explicitly held until the shared catalog can be integrated in the same PR.
+
+## Verified owner disposition and candidate lineage — 2026-12-04
+
+Owner h629 authorized the card's own coverage rows after #1901 landed. 0428-351 is accepted, and PR #1901 is integrated as `e2d6abec6ee343a7acb40c553b129eba4c58620b`; exact Hosted Validate run `47264268349` succeeded. The shared-file reservation is therefore released for the four exact production sources in this card, and only the data-capabilities routes described above. This receipt does not accept 0428-324.
+
+### Active candidate: #1911
+
+PR #1911 at head `f2be7d04655465e4138250ee9988f95e62344e4e` is the sole authoritative candidate. It remains open and unqualified. Its exact-head run `46377869340` failed Trusted Plan and PR Selected Checks; substantive package and runtime checks were skipped. The candidate must be forward-merged onto current Develop and requalified at its new exact head. Do not create another PR.
+
+### Historical PR #1907 — preserve, do not reuse
+
+PR #1907 at `8224ac20f1cf5aa1c96048591f9e8c8bb4e9536a` and branch `lane-0428-324-scrubfresh` remain unchanged as historical evidence. Owner h629 excludes this head because its history contains a foreign-author implementation commit and an unauthorized catalog-only commit. The catalog diff adds six component rows, including two test-file rows; the authorized follow-up permits only the four production source rows. None of the seven overlapping product/test blobs is identical to #1911. Do not qualify, rewrite, cherry-pick, reuse, merge, or close this historical candidate under this card.
+
+### Historical PR #1902 — separate disposition
+
+PR #1902 at `59318e2ea3d1aa4c6f9c893e01f3b91eb3dd0570` and branch `lane-0428-324-scrubstderr` remain a superseded historical record, not a candidate. Its catalog diff contains 4,403 insertions and 4,355 deletions, including broad reformatting, a different `internal/apierror/error.go` source, and Compose lifecycle mappings outside the allowed data-capabilities routes. Its `zeroBytes([]byte(credentials.Password))` clears only a new byte-slice copy. None of its five overlapping product/test blobs is identical to #1911. The final correction in the linked 0428-380 evidence rejects the earlier worker suggestion to close this PR; this card records no PR or branch mutation.
