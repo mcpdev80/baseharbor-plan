@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46102724251", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
-kanban_followup_needed: "Define command-scoped consent and its focused verification at the actual local and remote write boundaries for the replacement."
+kanban_followup_needed: "No active candidate is recorded. PR #1918 remains an unaccepted historical reference under Owner halt b722b26, which prohibits further pushes, corrections, or reruns on that PR. Preserve it and its branch; any change to #1918 requires an explicit superseding Owner/PO disposition. Preserve the existing consent requirements and qualify any replacement at the actual local and remote write boundaries."
 ---
 
 - [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug
@@ -53,7 +53,7 @@ Run `baha app apply` from repo on first candidate and accept initial prompt; ins
 - Preserve existing BaseHarbor safety, immutable candidate consent, source ownership and shared-provider isolation. Never bypass preflight or delete foreign resources.
 - Include positive/negative regressions and classify baseline-red vs candidate-green.
 
-- PR #1918 is a shared integration candidate for disjoint work. The parent scope and 0428-360 must both be completed and qualified on the same final exact PR head before this parent card is accepted or closed. Work on the remaining parent-owned paths may proceed in parallel with 0428-360; serialize pushes and never edit 0428-360's exclusive paths.
+- PR #1918 was the shared integration candidate for disjoint work. It remains open but is now an unaccepted historical reference under Owner halt `b722b26`; do not treat it as an active candidate or modify it without an explicit superseding Owner/PO disposition. The parent scope and 0428-360 must both be completed and qualified on the same final exact candidate head before this parent card is accepted or closed. Preserve the parent/0428-360 file split and existing consent requirements.
 
 ## Required checks and CI mapping
 
@@ -75,7 +75,7 @@ Run `baha app apply` from repo on first candidate and accept initial prompt; ins
 
 ## Handoff
 
-- Historical 2026-11-27 subagent handoff (“Lead Worker W03 … actively implementing”) is superseded and must not be treated as a current Codeman lane. Lead Coordinator annotation (2026-11-28): this coordinator chat owns cross-PR sequencing and independent review. “BaseHarbor Worker 01”, “BaseHarbor Worker 02” and “BaseHarbor Worker 03” are three separate Lead-owned, read-only audit/review chats; they do not claim this implementation branch or duplicate Codeman ownership. Keep product implementation ownership with the current card owner and follow the live status/holds. Current observed state: owner w405-0428-292-consentreader, status review, PR #1884 open. No merge or acceptance is claimed. Original source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
+- Historical 2026-11-27 subagent handoff (“Lead Worker W03 … actively implementing”) is superseded and must not be treated as a current Codeman lane. Lead Coordinator annotation (2026-11-28): this coordinator chat owns cross-PR sequencing and independent review. “BaseHarbor Worker 01”, “BaseHarbor Worker 02” and “BaseHarbor Worker 03” are three separate Lead-owned, read-only audit/review chats; they do not claim this implementation branch or duplicate Codeman ownership. The observation at that time was owner w405-0428-292-consentreader, status review, PR #1884 open; it is historical, not current ownership or PR state. PR #1884 later closed unmerged, and the current card has no active owner or candidate. Original source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
 ## Same-PR coverage assessment — 2026-11-30
 
@@ -189,10 +189,12 @@ This dated correction removed an execution dependency while `codex-ci-backlog` a
 
 ## Ownership and no-push disposition before the reset — 2026-12-04
 
-The later read-only ownership analysis in 0428-373 found no live session, worktree or remote ref holding PR #1918; ownership for product edits remains UNKNOWN. The follow-up 0428-360 record is blocked and its worker owner is removed. Owner decision `b722b26b` remains binding: no further #1918 push, correction or CI rerun; preserve the PR, branch and worktree without acceptance. Earlier `codex-ci-backlog` and Codeman assignments above are historical snapshots, not active-agent claims. PR #1884 remains a separate open, unqualified candidate with its recorded Trusted Plan, route, coverage and review gaps; its original evidence and lineage are retained. This note assigns no worker, changes no scope or gate, and prescribes no workflow.
+The later read-only ownership analysis in 0428-373 found no live session claim for PR #1918; this does not mean its GitHub PR branch is absent. Live GitHub confirms the PR is still open at `d771b51674c43f65373d4797fcce350b9d4e4443` on branch `codex/m2-consent-on-m1`; ownership for product edits remains UNKNOWN. The follow-up 0428-360 record is blocked and its worker owner is removed. Owner decision `b722b26b` remains binding: no further #1918 push, correction or CI rerun; preserve the PR, branch and worktree without acceptance. Earlier `codex-ci-backlog` and Codeman assignments above are historical snapshots, not active-agent claims. PR #1884 is no longer open: its historical head was closed unmerged, with its original branch and evidence retained. This note assigns no worker, changes no scope or gate, and prescribes no workflow.
 
 ## Development reset disposition
 
-[#1884](https://github.com/mcpdev80/baseharbor/pull/1884) was closed unmerged at `f6ebba6ecf610cccca884c2896ee69ed70b77ca6`. It coupled process-wide interactive consent state, Core and remote apply paths, and shared CI mappings. Its targeted coverage and full-route proof remained incomplete, and the named-versus-repository lookup acceptance was missing. The product card returns to Planned with no active candidate. Preserve exact candidate authorization, noninteractive refusal, and the name-resolution acceptance in a fresh implementation with proof at the actual write boundary.
+[#1884](https://github.com/mcpdev80/baseharbor/pull/1884) was closed unmerged on 2026-12-04 at `f6ebba6ecf610cccca884c2896ee69ed70b77ca6`; its remote branch `lane-0428-292-consent-ux` remains present. It coupled process-wide interactive consent state, Core and remote apply paths, and shared CI mappings. Its targeted coverage and full-route proof remained incomplete, and the named-versus-repository lookup acceptance was missing. The product card remains Planned with no active candidate. Preserve exact candidate authorization, noninteractive refusal, and the name-resolution acceptance in a future qualified implementation.
 
-[#1918](https://github.com/mcpdev80/baseharbor/pull/1918) remains an historical reference here. Its separate 0428-360 hold `b722b26b` still prohibits pushes, corrections, and reruns on that PR. The historical #1884 branch and evidence remain available.
+#1885 was also closed unmerged on 2026-12-04 at `af6cd4e3d2bd8a5e4a52e2a33bcfc613204b3da0`; its remote branch `lane-0428-310-1881heal-cataloglift` remains present. Its catalog-only proposal is not evidence that consent rows landed in develop. Card 0428-310 accepted only the #1881 migration; future 0428-292 work must prove its own exact source-to-check route.
+
+[#1918](https://github.com/mcpdev80/baseharbor/pull/1918) remains open at `d771b51674c43f65373d4797fcce350b9d4e4443` on `codex/m2-consent-on-m1`, but it is a held historical reference, not an active or accepted candidate. Owner halt `b722b26b`, recorded by 0428-360, prohibits further pushes, corrections, or reruns. Preserve its PR, branch, worktree, and evidence without acceptance. The card remains Planned, has no active owner/candidate, and retains its original requirement that both scopes pass on the same final exact candidate head.
