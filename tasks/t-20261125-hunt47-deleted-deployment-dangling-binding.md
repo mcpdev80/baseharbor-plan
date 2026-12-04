@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
-kanban_summary: "Removing a deployment removes its provider bindings and unreferenced managed instances, so provider-registry.json cannot…"
+kanban_status: closed
+kanban_lane: closed
+kanban_summary: Reconcile dangling provider bindings against the authoritative Target inventory so stale entries in provider-registry.json can…
 kanban_title: 0428-350 · clean bindings of deleted apps
 priority: low
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
@@ -19,22 +19,23 @@ prs: ["mcpdev80/baseharbor#1903"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#1903@4d31809de6017e8e62c55d0570a848c24c839cc1"]
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396", "https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9", "https://github.com/mcpdev80/baseharbor/actions/runs/47288549858", "https://github.com/mcpdev80/baseharbor/actions/runs/47337613075"]
 ---
 
-- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
+- [x] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1951), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396), [proof 8](https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47288549858), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
 **Source:** 
@@ -42,7 +43,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capabil
 
 ## Summary
 
-Removing a deployment removes its provider bindings and unreferenced managed instances, so `provider-registry.json` cannot accumulate state that only a hand edit can clean.
+Reconcile dangling provider bindings against the authoritative Target inventory so stale entries in `provider-registry.json` can be removed automatically. Preserve live bindings and shared instances.
 
 ## Scope
 
@@ -113,4 +114,8 @@ Core #1903 is now OPEN at exact head `d993e186c03e1acbdff42889e001478fd2f18fa9`;
 
 [#1903](https://github.com/mcpdev80/baseharbor/pull/1903) previously passed the affected Go packages and actual Docker Data Capabilities at `0f3f2f9915bc4b16810e23bae615c9e58567a730` in [run 47292413663](https://github.com/mcpdev80/baseharbor/actions/runs/47292413663). The fixture records both authoritative deployments before testing retention of the shared provider.
 
-The existing candidate passed [run 47337613075](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075) at `4d31809de6017e8e62c55d0570a848c24c839cc1` on Develop `da15c117ff39107e42cfaa08777f85fc95e15670`. The selected CLI and source validations, [actual Docker Data Capabilities](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075/job/145057889818) and [required aggregate](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075/job/145069747718) passed. Independent review confirmed the authoritative Target inventory checks and shared provider retention. #1903 merged to Develop at `5b4f727e36904f5048ed4d198b591cbc9d40f54e` with the exact tested tree. This Review binds the verified head for the merge witness.
+The existing candidate passed [run 47337613075](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075) at `4d31809de6017e8e62c55d0570a848c24c839cc1` on Develop `da15c117ff39107e42cfaa08777f85fc95e15670`. The selected CLI and source validations, [actual Docker Data Capabilities](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075/job/145057889818) and [required aggregate](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075/job/145069747718) passed. Independent review confirmed the authoritative Target inventory checks and shared provider retention. #1903 merged to Develop at `5b4f727e36904f5048ed4d198b591cbc9d40f54e` with the exact tested tree.
+
+## Accepted reconciliation correction — 2026-12-04
+
+The package regressions `TestDanglingGCEmptyInventoryRemovesBinding`, `TestDanglingGCUnavailableInventoryPreservesBinding`, `TestDanglingGCInventoryPresentKeepsBinding`, and `TestReconcileGarbageCollectsDanglingBindings` cover the required inventory and binding conditions. `TestDanglingGCNoncanonicalRootFailsClosed` and `TestReconcileUsesRegistryTargetForDeploymentInventory` check the Target boundary, and `TestCapabilityRemovalPreservesSharedProviderOwnerAndOtherApp` covers the CLI shared-owner case. The [published review validation](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47342100194) and live merge witness bind the accepted reconciliation correction to the reviewed #1903 head.
