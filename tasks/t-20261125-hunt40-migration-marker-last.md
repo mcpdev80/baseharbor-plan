@@ -21,7 +21,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: accepted
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881", "https://github.com/mcpdev80/baseharbor/actions/runs/47261299689", "https://github.com/mcpdev80/baseharbor/commit/71a5dce22a71cd4007b4f7c7bfef061743484d74"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881", "https://github.com/mcpdev80/baseharbor/actions/runs/47261299689", "https://github.com/mcpdev80/baseharbor/commit/71a5dce22a71cd4007b4f7c7bfef061743484d74", "https://github.com/mcpdev80/baseharbor/pull/1885"]
 kanban_followup_needed: ""
 ---
 
@@ -29,7 +29,7 @@ kanban_followup_needed: ""
     <!-- generated:card -->
     **Owner:** unassigned  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47261299689), [proof 3](https://github.com/mcpdev80/baseharbor/commit/71a5dce22a71cd4007b4f7c7bfef061743484d74)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47261299689), [proof 3](https://github.com/mcpdev80/baseharbor/commit/71a5dce22a71cd4007b4f7c7bfef061743484d74), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1885)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -98,6 +98,10 @@ Migrate a legacy world-writable organization selection into the private canonica
 - `scripts/witness.py write mcpdev80/baseharbor 1881 --head d533d078d6166d434cf87c961057b51de1f66cbf` read GitHub and verified #1881 merged at exact head `d533d078d6166d434cf87c961057b51de1f66cbf` as `71a5dce22a71cd4007b4f7c7bfef061743484d74` on `develop`, merged `2026-12-04T03:56:10Z`. The exact returned merge witness is registered at `migration/witness/records.json`.
 - Required PR check `144805752992` and the `PR · Affected Go packages` job `144801209206` passed in exact-head run `47261299689`; the latter executed `internal/orgconfig` successfully. The source and test route, exact regression names, synthetic merge checkout and trigger are recorded above. The package route was not skipped; no separate native runtime acceptance applies to this filesystem-only change.
 - The exact reviewed orgconfig blobs are unchanged in the merged PR tree. Only this 0428-310 card is closed. #1885 consent/storage catalog work remains separate under the open #1918 follow-up; neither sibling is claimed, modified, or closed here.
+
+## Development reset disposition
+
+[#1885](https://github.com/mcpdev80/baseharbor/pull/1885) was closed unmerged at `af6cd4e3d2bd8a5e4a52e2a33bcfc613204b3da0`. It proposed shared runtime catalog rows for both the orgconfig migration and the retired #1884 consent candidate. The accepted orgconfig migration used the existing affected-package route in #1881. Future consent work determines and proves its own focused routes under 0428-292.
 
 ## Task
 

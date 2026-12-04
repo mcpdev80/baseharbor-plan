@@ -15,20 +15,19 @@ kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1884, mcpdev80/baseharbor#1918]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46102724251", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 ---
 
 - [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
-    **PR:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
     **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1884), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46102724251), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
-**PRs:** [baseharbor#1884](https://github.com/mcpdev80/baseharbor/pull/1884), [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -194,4 +193,6 @@ The later read-only ownership analysis in 0428-373 found no live session, worktr
 
 ## Development reset disposition
 
-PR #1884 has a Trusted Plan failure and remains unqualified; PR #1918 has runtime and candidate-check failures and is frozen against further pushes/reruns by `b722b26b`. Neither candidate is accepted. Any #1918 change requires a new Owner disposition; this card does not assign an agent or prescribe a workflow.
+[#1884](https://github.com/mcpdev80/baseharbor/pull/1884) was closed unmerged at `f6ebba6ecf610cccca884c2896ee69ed70b77ca6`. It coupled process-wide interactive consent state, Core and remote apply paths, and shared CI mappings. Its targeted coverage and full-route proof remained incomplete, and the named-versus-repository lookup acceptance was missing. The product card returns to Planned with no active candidate. Preserve exact candidate authorization, noninteractive refusal, and the name-resolution acceptance in a fresh implementation with proof at the actual write boundary.
+
+[#1918](https://github.com/mcpdev80/baseharbor/pull/1918) remains an historical reference here. Its separate 0428-360 hold `b722b26b` still prohibits pushes, corrections, and reruns on that PR. The historical #1884 branch and evidence remain available.
