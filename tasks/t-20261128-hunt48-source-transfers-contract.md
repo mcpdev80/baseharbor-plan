@@ -9,8 +9,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Correct the source-transfer contract on existing PR #1879 in both English and German so its authentication statuses match the…"
 kanban_title: 0428-346 · source-transfer contract
 priority: normal
@@ -21,20 +21,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1879
-head_sha: 6e1bdff5680b8cb78d1bbfdec729d8fdc943148a
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.com/mcpdev80/baseharbor/actions/runs/46886067661", "https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31", "https://github.com/mcpdev80/baseharbor/actions/runs/47326193598"]
+merge_heads: ["mcpdev80/baseharbor#1879@6e1bdff5680b8cb78d1bbfdec729d8fdc943148a"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.com/mcpdev80/baseharbor/actions/runs/46886067661", "https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31", "https://github.com/mcpdev80/baseharbor/actions/runs/47326193598", "https://github.com/mcpdev80/baseharbor/commit/2559ee8126b0970a4b3624cc0f8941b568759ac3"]
 ---
 
-- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46886067661), [proof 3](https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47326193598)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46886067661), [proof 3](https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47326193598), [proof 5](https://github.com/mcpdev80/baseharbor/commit/2559ee8126b0970a4b3624cc0f8941b568759ac3)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** normal  
@@ -121,4 +120,4 @@ Decision: keep PR #1879 open and unaccepted. Clear the released worker owner and
 
 The 2026-12-02 wait for 0428-351/#1901 is historical and resolved. #1901 merged as `e2d6abec6ee343a7acb40c553b129eba4c58620b` and its Core and Plan runs passed. Earlier #1879 run `46886067661` passed documentation and affected Go packages and failed candidate and required checks before the routing work.
 
-Core #1940 and #1958 integrated the 0428-422 route. Existing [PR #1879](https://github.com/mcpdev80/baseharbor/pull/1879) is requalifying in [run 47326193598](https://github.com/mcpdev80/baseharbor/actions/runs/47326193598) at exact head `6e1bdff5680b8cb78d1bbfdec729d8fdc943148a` on Develop `09247746d7d78f7caff18541440e3451cdc0cc31`. Independent review confirmed the English and German contracts and the handler-level assertions for 426 transport, 401 identity and 403 policy denial. The exact plan selects trusted Docker and candidate Podman Data Capabilities. The hosted checks and actual execution are still required for acceptance.
+Core #1940 and #1958 integrated the 0428-422 route. [PR #1879](https://github.com/mcpdev80/baseharbor/pull/1879) merged to Develop at `2559ee8126b0970a4b3624cc0f8941b568759ac3` after [run 47326193598](https://github.com/mcpdev80/baseharbor/actions/runs/47326193598) passed on exact head `6e1bdff5680b8cb78d1bbfdec729d8fdc943148a`. Independent review confirmed the English and German contracts and the handler-level assertions for 426 transport, 401 identity and 403 policy denial. The affected `internal/machinehttp` package passed, including its source-transfer tests. Both the actual trusted Docker and actual candidate rootless Podman Data Capabilities jobs passed, as did the required aggregate. This Review records the exact product head for the merge witness.

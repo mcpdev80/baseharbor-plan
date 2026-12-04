@@ -21,14 +21,14 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1877
-head_sha: f53a23c1de6ffdc0cfadad71d266ea588c38a70a
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877", "https://github.com/mcpdev80/baseharbor/actions/runs/46867282075", "https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31", "https://github.com/mcpdev80/baseharbor/actions/runs/47326717648"]
+head_sha: feaa68e597d0c4b2f6c4cdfa06d315f97a8ef093
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877", "https://github.com/mcpdev80/baseharbor/actions/runs/46867282075", "https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31", "https://github.com/mcpdev80/baseharbor/actions/runs/47326717648", "https://github.com/mcpdev80/baseharbor/actions/runs/47330133786"]
 ---
 
 - [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46867282075), [proof 3](https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47326717648)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1877), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46867282075), [proof 3](https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47326717648), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -140,4 +140,6 @@ After independent review and exact file-blob comparison, [#1875](https://github.
 
 ## Current qualification — 2026-12-04
 
-Existing [PR #1877](https://github.com/mcpdev80/baseharbor/pull/1877) is requalifying in [run 47326717648](https://github.com/mcpdev80/baseharbor/actions/runs/47326717648) at `f53a23c1de6ffdc0cfadad71d266ea588c38a70a` on Develop `09247746d7d78f7caff18541440e3451cdc0cc31`. The exact plan selects trusted Docker Data Capabilities and the existing CLI package validation. Independent review confirmed the missing-permission rejection and explicit-permission regression. The separate 0428-422 workflow and manifest stages are integrated. Hosted execution remains due. Core #1876 remains a separate historical catalog candidate.
+Existing [PR #1877](https://github.com/mcpdev80/baseharbor/pull/1877) passed [run 47326717648](https://github.com/mcpdev80/baseharbor/actions/runs/47326717648) at `f53a23c1de6ffdc0cfadad71d266ea588c38a70a` on Develop `09247746d7d78f7caff18541440e3451cdc0cc31`. The real Docker Data Capabilities job, the existing CLI package validation and the required aggregate passed. Independent review confirmed the missing-permission rejection and explicit-permission regression. This is the #1877 route proof for 0428-422.
+
+After #1879 merged, the same product diff advanced normally to `feaa68e597d0c4b2f6c4cdfa06d315f97a8ef093` on Develop `2559ee8126b0970a4b3624cc0f8941b568759ac3`. Its [current run 47330133786](https://github.com/mcpdev80/baseharbor/actions/runs/47330133786) qualifies that candidate for a protected merge. Core #1876 remains a separate historical catalog candidate.
