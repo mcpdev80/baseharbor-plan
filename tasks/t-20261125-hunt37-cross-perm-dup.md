@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
 kanban_title: 0428-308 · reject cross-permission
 priority: ""
@@ -20,20 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297", "https://github.com/mcpdev80/baseharbor/actions/runs/46751458546", "https://github.com/mcpdev80/baseharbor/actions/runs/46763656231", "https://github.com/mcpdev80/baseharbor/pull/1943", "https://github.com/mcpdev80/baseharbor/actions/runs/47243749928", "https://github.com/mcpdev80/baseharbor/actions/runs/47245270265"]
-kanban_followup_needed: "Planner-only PR #1943 is now merged and supplies the narrow source-contract route. Product PR #1904 remains open. Run 47245270265 passed on its prior exact head; run 47249436399 is qualifying current head c56a22d8a719b8feecaa54176f942d5320a853f5 after a normal merge of the current develop."
-active_pr: 1904
-head_sha: 03d7e5e3ec83dc256be24dc89558cb8f29a37456
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297", "https://github.com/mcpdev80/baseharbor/actions/runs/46751458546", "https://github.com/mcpdev80/baseharbor/actions/runs/46763656231", "https://github.com/mcpdev80/baseharbor/pull/1943", "https://github.com/mcpdev80/baseharbor/actions/runs/47243749928", "https://github.com/mcpdev80/baseharbor/actions/runs/47245270265", "https://github.com/mcpdev80/baseharbor/pull/1904", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780023298", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780106509", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663126", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663132", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663181", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663202", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144790355473"]
+head_sha: 1bb06822180c9a22876acea9cfaf3fcab00f84cf
+merge_heads: [mcpdev80/baseharbor#1904@1bb06822180c9a22876acea9cfaf3fcab00f84cf]
 ---
 
-- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1943), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1943), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1904), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780023298), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780106509), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663126), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663132), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663181), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663202), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144790355473)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
@@ -117,4 +116,12 @@ PR #1904 remains OPEN at `40f26c702b7766fa28cfca40063a862a40c636d4`; required ru
 
 Core PR [#1943](https://github.com/mcpdev80/baseharbor/pull/1943), exact head `9c2763b159d3861059aebfc497d32345e0380fca`, merged at `5997ef17f45552b0787b9423ca2b0690c567a3f8`; Hosted run [47243749928](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928) completed successfully, including required job [144742254461](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928/job/144742254461). Its Planner grant covers only `internal/application/manifest_validation.go` and `internal/application/runtime_identity_workload_test.go` as source-contract validation; it does not accept or merge product PR #1904.
 
-For product PR #1904, [run 47245270265](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265) passed on exact head `03d7e5e3ec83dc256be24dc89558cb8f29a37456`, including Affected Go packages, all four selected Docker and Podman data-capabilities and lifecycle checks, and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265/job/144760614703). After a normal merge of the current `develop`, [run 47249436399](https://github.com/mcpdev80/baseharbor/actions/runs/47249436399) is qualifying current product head `c56a22d8a719b8feecaa54176f942d5320a853f5`. Product acceptance still requires its exact-head qualification and merge.
+For product PR #1904, [run 47245270265](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265) passed on exact head `03d7e5e3ec83dc256be24dc89558cb8f29a37456`, including Affected Go packages, all four selected Docker and Podman data-capabilities and lifecycle checks, and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265/job/144760614703). After a normal merge of the current `develop`, [run 47249436399](https://github.com/mcpdev80/baseharbor/actions/runs/47249436399) was qualifying current product head `c56a22d8a719b8feecaa54176f942d5320a853f5`. Product acceptance was still pending at that point.
+
+That paragraph records the then-current state and is superseded by the final qualification below.
+
+## Final exact-head qualification — 2026-12-04
+
+Product PR [#1904](https://github.com/mcpdev80/baseharbor/pull/1904) was merged normally at `b1bfc7d26ccab1462ff5ddedcf72be0fce7efb16` on 2026-12-04 03:19:34 UTC after exact PR head `1bb06822180c9a22876acea9cfaf3fcab00f84cf` passed [Hosted run 47255030070](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070), triggered by `pull_request`. `PR · Trusted Plan` job 144780023298, the unfiltered `PR · Affected Go packages` job 144780106509, `PR · Selected Checks` job 144790355473, and all four selected Docker/Podman data-capabilities and lifecycle jobs (144780663126, 144780663132, 144780663181, 144780663202) completed successfully.
+
+The affected package executed `TestRuntimeIdentityWorkloadOverrideRejectsCrossPermissionDuplicateService` and retained the positive `TestRuntimeIdentityWorkloadOverrideDistinctServicesRemainsValid`; `TestRuntimeIdentityWorkloadOverrideUsesServiceScopedTokenForExplicitPermission` remains in the same package path. The earlier red planner evidence and planner-only #1943 route remain preserved above; they are not being represented as the final product qualification.
