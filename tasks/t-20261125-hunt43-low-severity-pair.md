@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: closed
-kanban_lane: closed
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether PR #1862 still implements the two low-severity H-V43 safeguards on its current head and what exact work…"
 kanban_title: "0428-318 · diagnose PR 1862"
 priority: normal
@@ -19,22 +19,23 @@ prs: [mcpdev80/baseharbor#1862]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: accepted
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.com/mcpdev80/baseharbor/actions/runs/45933999005"]
+resolution: ""
+active_pr: 1862
+head_sha: bd98508f0393a41a6630f9445218d82b43d913f0
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.com/mcpdev80/baseharbor/actions/runs/45933999005", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997", "https://github.com/mcpdev80/baseharbor/actions/runs/47279339384", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534"]
 ---
 
-- [x] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/security #kind/review
+- [ ] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47279339384), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
 **Source:** 
@@ -78,3 +79,8 @@ Send the report path, exact evidence and bounded recommendation to Luna through 
 The read-only diagnosis is accepted as diagnosis only. At PR head `5c20c2e322c5a2bf465b101d843be2f358e7da5a`, both H-V43 low-severity safeguards and their tests are present, but Hosted run 45933999005 failed `PR · Trusted Plan` on the missing source mappings for `internal/runtimeexecutor/compose.go` and `compose_test.go`; downstream selected checks and runtime gates were skipped. Do not treat PR #1862 as qualified or accept its product change.
 
 Do not create a separate develop catalog-only PR or publish candidate source rows as trusted-base coverage. Keep the two source IDs and the Docker/Podman data-capabilities surfaces for same-PR forward registration through 0428-388 once its explicit planner dependencies are accepted. PR #1862 is stale against current develop; refresh it and requalify only after 0428-388 establishes that path. No rerun or close/reopen was authorized by this diagnosis.
+
+
+## Current active candidate — 2026-12-04
+
+The earlier read-only diagnosis was accepted as diagnosis only; that historical disposition does not accept the product change. Core PR #1862 is OPEN at exact head `bd98508f0393a41a6630f9445218d82b43d913f0` on current develop `5907f562962d59cdf82d5245a343f9629ab8e3a0`, carrying the same two-file patch. Earlier exact head `57e0e30b9fa0b364fb09009643ef62d6ae05931f` passed [run 47274060997](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997), including PR Selected Checks job `144859672526` and both Docker/Podman Atomic and Native data-capabilities routes. That is prior-head evidence only. Current exact-head run [47279339384](https://github.com/mcpdev80/baseharbor/actions/runs/47279339384) is active; no acceptance is claimed.
