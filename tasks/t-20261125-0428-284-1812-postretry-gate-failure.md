@@ -8,18 +8,20 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-284 · 1812 post-retry gate fail
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: [mcpdev80/baseharbor-demo#173, mcpdev80/baseharbor-demo#174, mcpdev80/baseharbor#1856, mcpdev80/baseharbor-demo#183, mcpdev80/baseharbor-demo#179]
+prs: [mcpdev80/baseharbor-demo#173, mcpdev80/baseharbor-demo#174, mcpdev80/baseharbor#1856, mcpdev80/baseharbor-demo#183, mcpdev80/baseharbor-demo#179, mcpdev80/baseharbor#1812]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
+active_pr: 1812
+head_sha: c59849f1291327dc902a2ebe834a1d5b7fe405f0
 evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/45398943139
   - https://github.com/mcpdev80/baseharbor-demo/pull/173
@@ -37,27 +39,36 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097
   - https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380
   - https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685
+  - https://github.com/mcpdev80/baseharbor-demo/pull/192
+  - https://github.com/mcpdev80/baseharbor-demo/actions/runs/47261583104
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47265472609
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47265472609/job/144828552243
   - https://github.com/mcpdev80/baseharbor/actions/runs/47239510691
   - https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097
 ---
 
-- [ ] t-20261125-0428-284-1812-postretry-gate-failure · #1812 post-retry gate failure #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
+- [ ] t-20261125-0428-284-1812-postretry-gate-failure · #1812 post-retry gate failure #task #release/v0-4-28 #status/active #view/active #area/ci #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183), [baseharbor-demo#179](https://github.com/mcpdev80/baseharbor-demo/pull/179)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/173), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448531969), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448729972), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/174), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45455975242), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45456155783), [proof 8](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441), [proof 9](https://github.com/mcpdev80/baseharbor-demo/pull/183), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md), [proof 11](https://github.com/mcpdev80/baseharbor-demo/pull/179), [proof 12](https://github.com/mcpdev80/baseharbor-demo/commit/2f84e0b6c1d2344e9a22e922e960b259020a96af), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097), [proof 15](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380), [proof 16](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097)  
+    **PR:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183), [baseharbor-demo#179](https://github.com/mcpdev80/baseharbor-demo/pull/179), [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/173), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448531969), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448729972), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/174), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45455975242), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45456155783), [proof 8](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441), [proof 9](https://github.com/mcpdev80/baseharbor-demo/pull/183), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md), [proof 11](https://github.com/mcpdev80/baseharbor-demo/pull/179), [proof 12](https://github.com/mcpdev80/baseharbor-demo/commit/2f84e0b6c1d2344e9a22e922e960b259020a96af), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097), [proof 15](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380), [proof 16](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685), [proof 17](https://github.com/mcpdev80/baseharbor-demo/pull/192), [proof 18](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47261583104), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/47265472609), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47265472609/job/144828552243), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-compose-service-ids](t-20261116-r28-bug-compose-service-ids.md), [t-20261125-hunt45-exit-code-taxonomy-docs](t-20261125-hunt45-exit-code-taxonomy-docs.md)  
 **Priority:** high  
-**PRs:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183), [baseharbor-demo#179](https://github.com/mcpdev80/baseharbor-demo/pull/179)  
+**PRs:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183), [baseharbor-demo#179](https://github.com/mcpdev80/baseharbor-demo/pull/179), [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812)  
 **Source:** 
 <!-- /generated:links -->
+
+## Current handoff — 2026-12-04
+
+Core PR [#1812](https://github.com/mcpdev80/baseharbor/pull/1812) is open at exact head `c59849f1291327dc902a2ebe834a1d5b7fe405f0` (base `f0c001b07e59e20cb7153671afbb792abc7b2ee3`). Hosted run [47265472609](https://github.com/mcpdev80/baseharbor/actions/runs/47265472609) is terminal failure; its [PR Selected Checks job](https://github.com/mcpdev80/baseharbor/actions/runs/47265472609/job/144828552243) also failed. The runtime evidence separates two current Demo fixture causes: (1) positive fixture operations that submit candidate source do not yet pass the exact digest required by Core's fail-closed `--confirm-candidate` contract (the `baha connect` assertion fails on this refusal); (2) the full-destroy fixture still expects deletion of its present recovery file, while this candidate-source run returns the file as `PRESERVED`, then the cleanup diagnostics report incomplete preparation. The destroy receipt itself says `destroyed=true` and records owned runtime removal; this mismatch does not prove a Core destroy regression. Docker/Podman failures are not green qualification and do not accept this card.
+
+Demo PR [#192](https://github.com/mcpdev80/baseharbor-demo/pull/192) is independently merged at `3bd8fbe6abd4e5f41dc5d59ce214d30ce27284a9`; exact standalone run [47261583104](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47261583104) passed on source head `3b88647ac04385d5d706745963dc89e637bd9cb5`. This is prior Demo validation only. A separate Demo fixture correction is actively being worked on for these two causes; it has no published PR or exact-head Hosted qualification yet. It adds the exact source-consent handling to the relevant positive operation and adjusts full-destroy expectations to the observed candidate-source preservation contract while retaining cleanup evidence. Keep this handoff active and unaccepted.
 
 ## Problem
 

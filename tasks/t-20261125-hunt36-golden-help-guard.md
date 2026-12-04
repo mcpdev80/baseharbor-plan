@@ -23,7 +23,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://gith
 blocker: ""
 active_pr: 1874
 head_sha: 9b50e3470ae2808a113764bdfe8069fe13987b12
-kanban_followup_needed: "The live trusted Stage2 base still lacks an executable Podman declaration for #1874. Local #422 Stage2 candidate 7539e7ba1832de03ba331e3c279119cefb6bbf77 contains the independently reviewed route, but Stage1 remains Root-owned and the route is not integrated. #1874 remains at head 9b50e347 on old base df7b974c; exact run 46859457777 failed Selected Checks and Candidate-added checks. Keep planned until authorized Stage1 qualification/integration, then sync to live develop e2d6abec and requalify."
+kanban_followup_needed: "Stage2 remains a separate exact prerequisite: the trusted Stage2 base still has no executable Podman declaration for #1874, and the reviewed local #422 Stage2 candidate is not integrated. The Stage1 authorization/integration is separate and remains outstanding. Keep #1874 planned and unaccepted; do not treat run 46859457777 or the local candidate as current acceptance. After the exact Stage2 prerequisite lands through its owner-authorized route, sync #1874 normally to current develop e2d6abec6ee343a7acb40c553b129eba4c58620b and requalify."
 ---
 
 - [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/planned #view/planned #kind/task

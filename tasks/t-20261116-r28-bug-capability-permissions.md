@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -20,31 +20,34 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/46574545161", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md", "https://github.com/mcpdev80/baseharbor/pull/1945", "https://github.com/mcpdev80/baseharbor/actions/runs/47247506225"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/46574545161", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md", "https://github.com/mcpdev80/baseharbor/pull/1945", "https://github.com/mcpdev80/baseharbor/actions/runs/47247506225", "https://github.com/mcpdev80/baseharbor/actions/runs/47269421217"]
 active_pr: 1864
-head_sha: 458bf77a5943848046312a7bb00bcbf5bd0928bf
+head_sha: 82096141867cb471cda7c5d14b6aea38f107cf5f
 kanban_scope: [cmd/baha/app_init_detection.go, cmd/baha/app_init_selection.go, cmd/baha/app_init_prompts.go, cmd/baha/app_init_runtime_permission_scope_test.go, cmd/baha/app_init_wizard.go]
 kanban_acceptance: ["Continue existing PR #1864 at the specified exact head. Normally integrate current origin/develop in the preserved branch/worktree, then verify the RabbitMQ preselection behavior and attribution-bound runtime.create guard remain intact. If integration conflicts or removes either behavior, stop and request Planning disposition.", "Keep changes within the five assigned app-init paths. Preserve existing history. On the resulting exact head, obtain the required Hosted checks including affected Docker and rootless-Podman data-capabilities gates; record terminal results before independent Quality review. No manual CI start, acceptance, or merge.", "Address exact-head REVISE: Independent code review found the RabbitMQ default behavior and attribution-bound runtime.create guard consistent with the card; the hosted red-first baseline and exact-head green run are documented. This candidate is not current enough for acceptance/integration: PR #1864 is based on merge base 64a16557d2a1493a15acbb8dffb464866c2471ee, while current develop is 567b072639f163c286646979d092f4fa5bd27777 (8 commits behind; GitHub mergeStateStatus BEHIND). The card requires a normal merge of current origin/develop and fresh Hosted checks on the resulting exact head. Update/reconcile the existing PR under the authorized five-file scope, preserve history, and provide terminal exact-head checks before independent review is reopened."]
 quality_revise_head: 84c687ea2f192a45a355da0f47fd6a2c76b50d6d
 merge_heads: []
-kanban_followup_needed: "PR #1864 remains at head 458bf77a5943848046312a7bb00bcbf5bd0928bf on base f0c001b, behind live develop e2d6abec. Run 47264331682 is now terminal success, including affected-Go, Native Docker/Podman and Selected Runtime Docker/Podman data-capabilities. Its success is on the old base; normal sync to e2d6abec and fresh exact-head Hosted qualification remain required before Quality review."
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/planned #view/planned #area/security #kind/bug
+- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/active #view/active #area/security #kind/bug
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1945), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47247506225)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1945), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47247506225), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47269421217)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
 <!-- /generated:links -->
+
+## Current live lane — 2026-12-04
+
+Maintainer work is active on PR #1864 at exact head `82096141867cb471cda7c5d14b6aea38f107cf5f`, based on current develop `e2d6abec6ee343a7acb40c553b129eba4c58620b`. Exact-head Hosted run [47269421217](https://github.com/mcpdev80/baseharbor/actions/runs/47269421217) is queued; no checks or acceptance are complete yet. Preserve the existing five-path scope and owner hold, and wait for terminal required gates before review.
 
 ## Current prerequisite note — 2026-12-04
 
