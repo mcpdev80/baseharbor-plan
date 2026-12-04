@@ -118,12 +118,8 @@ V2-Claim: Dauerhaftes CLAIM_READY von w410 (Handoff 37) bestätigt; Live-Session
 
 Review candidate at exact head 3943abdc60. Flash verified the two runs 46276187452 and 46278980349: 11 gates pass; Trusted Plan and PR Selected Checks remain blocked by the trusted-base catalog finding OQ-6, not by product test failures. Evidence is published in the linked akte. No acceptance or merge implied.
 
+## Exact qualification — 2026-12-04
 
-## Current exact candidate — 2026-12-04
+Core #1892 head `a3ba82992455f270cc5c867f932f90f802f5abc6` failed [run 47284034704](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704) because the CLI-2 regression still accepted a direct goroutine write in an inherited environment-restoration callback. The corrected sentinel passes to the callback only for a proven package key and is removed for the asynchronous write.
 
-Core #1892 is OPEN on exact head `a3ba82992455f270cc5c867f932f90f802f5abc6`, based on current develop `9805f259044f00843f787fea3874c2a1f0009d25`. The prior `ec711f8bf` candidate has terminal historical results and is superseded. Independent review of the current candidate is APPROVE; this is review disposition only, not product acceptance. Current exact-head Hosted run [47284034704](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704) is queued/in progress, with CLI shards, affected Go, build and Podman runtime jobs running. Keep the existing review status and do not claim qualification until this run reaches terminal status.
-
-
-## Fresh exact-head qualification — 2026-12-04
-
-Core #1892 remains OPEN at independently approved head `a3ba82992455f270cc5c867f932f90f802f5abc6` on current develop `9805f259044f00843f787fea3874c2a1f0009d25`. New exact-head run [47288120835](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835) is in progress. Affected Go packages and Demo Pin passed; Native Docker/Podman data-capabilities and guided plus Selected Runtime Docker/Podman guided and data-capabilities jobs are still running. Earlier `ec711f8bf` results are superseded. No product acceptance is claimed.
+The revised public head is `85a8e7906acc56e7965a4c8459363a621f547c33`, based on `05e6842d87dbf419bfaa9f518877c6b415c01dba` with independent review approval of the same effective patch. [Run 47288120835](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835) passed CLI-1, CLI-2 and both guided gates. At the 07:36 UTC readback the two data-capabilities jobs were still running. Develop advanced through #1929 during that run, so final qualification requires the current base.
