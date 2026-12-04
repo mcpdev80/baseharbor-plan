@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Priority:** normal  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
+    **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
