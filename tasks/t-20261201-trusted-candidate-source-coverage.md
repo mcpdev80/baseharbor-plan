@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Fix the trusted PR planner so a PR can register a precise gate mapping for a new or changed source in the same PR, without…"
 kanban_title: 0428-388 · same-PR source coverage
 priority: high
@@ -19,23 +19,24 @@ prs: [mcpdev80/baseharbor#1953, mcpdev80/baseharbor#1955]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#1953@908422024ddcfb86e491986be0a5b45181679d61", "mcpdev80/baseharbor#1955@bd7d6b0a2883d40fa97121c4f25bbbe67044e828"]
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792", "https://github.com/mcpdev80/baseharbor/actions/runs/47296553842", "https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/pull/1955", "https://github.com/mcpdev80/baseharbor/actions/runs/47308634418", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609", "https://github.com/mcpdev80/baseharbor/actions/runs/47315154904"]
 ---
 
-- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/maintenance
+- [x] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/maintenance
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1955), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47308634418), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955)  
 **Source:** 
@@ -59,7 +60,7 @@ Fix the trusted PR planner so a PR can register a precise gate mapping for a new
 - Add focused regression cases for positive same-PR source registration, trusted-gate preservation, and invalid or unrelated additions. Preserve existing fail-closed and security tests.
 - Keep the implementation and focused regression tests in the same PR. Use existing Hosted planner checks and `PR Selected Checks`; do not add a new gate or broaden unrelated runtime jobs.
 - On the exact candidate head containing both the new source file and its catalog row, prove forward-registration resolves only additively, trusted-base selected routes remain unchanged, and a true ghost row fails closed.
-- Provide exact test IDs, changed-path selection, candidate SHA, and terminal Hosted run evidence. No acceptance or merge is part of this card.
+- Provide exact test IDs, changed-path selection, candidate SHA, and terminal Hosted run evidence. Product acceptance and integration of #1860 remain governed by 0428-312.
 - Because #1904 and #1901 both edit `scripts/pr-gate-plan.py`, do not implement on a divergent competing candidate. Begin only after the linked planner owners' dependencies are accepted or Flash confirms a common-head integration reservation; validate the combined #1860 file-plus-row path on that common head.
 
 ## Required checks
@@ -75,11 +76,11 @@ Fix the trusted PR planner so a PR can register a precise gate mapping for a new
 
 - Current state, branch, PR, exact head, selected checks, Hosted run IDs, and review status. Newest first.
 
-Handoff 2400 confirms the same missing-base-SOURCE failure class for #1877 (`cmd/baha/app_workload.go`), reinforcing 0428-388 as the durable forward-registration fix. Keep waiting: required dependency 0428-308 correction and 0428-351/version-gate disposition are not accepted; validate #1876/#1877 only after the common planner/catalog candidate is qualified. Do not mark Ready or merge either PR yet.
+Handoff 2400 identified the same missing-base source failure for #1877 (`cmd/baha/app_workload.go`). At that point 0428-308 and 0428-351 still awaited acceptance, so #1876/#1877 qualification was held pending the common planner/catalog candidate.
 
-## Preserved dependency record
+## Historical dependency record
 
-Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms #1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies.
+The original order put the 0428-308 planner correction and 0428-351 version-gate disposition ahead of the common source-registration fix. 0428-391 recorded the uncataloged-source failure on #1877. Both prerequisites have since been accepted.
 
 ## Live status — 2026-12-04
 
@@ -94,4 +95,6 @@ Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) merged into `d
 
 ## Corrected fixture proof — 2026-12-04
 
-[Run 47315154904](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904) passed the hosted planner tests, both Data Capabilities runtime jobs and the required aggregate on #1860 head `c29f633c830e48a322228466e7bb0eb2576d7cfa`. The tested integration `4db547d17cb14662e337e1f14314cd125a760db3` joins that head with the #1955 fixture merge `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. The planner changes and their product proof are ready for review. #1860 itself remains open and needs separate qualification on current Develop before merging.
+[Run 47315154904](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904) passed the [hosted planner tests](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904/job/144987886285), both Data Capabilities runtime jobs and the required aggregate on #1860 head `c29f633c830e48a322228466e7bb0eb2576d7cfa`. The tested integration `4db547d17cb14662e337e1f14314cd125a760db3` joins that head with the #1955 fixture merge `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. The existing planner suite runs `test_1860_forward_registered_workload_recovery_test_keeps_trusted_routes`, which preserves the selected trusted routes and rejects both a catalog row without its new file and a row for an unchanged path.
+
+The [published review validation](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47327997114) passed. Independent review confirmed the integrated planner scope and the corrected fixture proof. The live merge witnesses record #1953 and #1955 at the reviewed heads. This accepts the planner work under 0428-388. #1860 remains open for its product qualification on current Develop under 0428-312.
