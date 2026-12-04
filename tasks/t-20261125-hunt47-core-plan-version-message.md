@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -20,14 +20,13 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1891
-head_sha: 2fec8faea96c3db9570ae2de90dbca8d9b644196
+kanban_followup_needed: "Core #1891 remains open at 2fec8faea96c3db9570ae2de90dbca8d9b644196. Its documented checks passed on an earlier Develop base. Refresh and requalify the existing candidate before acceptance."
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md", "https://github.com/mcpdev80/baseharbor/pull/1891", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088423", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088599", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088655", "https://github.com/mcpdev80/baseharbor/pull/1954", "https://github.com/mcpdev80/baseharbor/commit/fa0a281c433331f05b68f0534e65006c0616c584", "https://github.com/mcpdev80/baseharbor/actions/runs/47280214030", "https://github.com/mcpdev80/baseharbor/commit/7f32c0cc472c6bdd1e188c55b20c9063735f7342", "https://github.com/mcpdev80/baseharbor/actions/runs/47287773752"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-gate-routing]
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1954](https://github.com/mcpdev80/baseharbor/pull/1954)  
@@ -35,7 +34,7 @@ blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-ga
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md), [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Fix the trusted PR planner so a PR can register a precise gate mapping for a new or changed source in the same PR, without…"
 kanban_title: 0428-388 · same-PR source coverage
 priority: high
@@ -20,18 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792", "https://github.com/mcpdev80/baseharbor/actions/runs/47296553842", "https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/pull/1955", "https://github.com/mcpdev80/baseharbor/actions/runs/47308634418", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609"]
+merge_heads: ["mcpdev80/baseharbor#1953@908422024ddcfb86e491986be0a5b45181679d61", "mcpdev80/baseharbor#1955@bd7d6b0a2883d40fa97121c4f25bbbe67044e828"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792", "https://github.com/mcpdev80/baseharbor/actions/runs/47296553842", "https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/pull/1955", "https://github.com/mcpdev80/baseharbor/actions/runs/47308634418", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609", "https://github.com/mcpdev80/baseharbor/actions/runs/47315154904"]
 ---
 
-- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
+- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1955), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47308634418), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1955), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47308634418), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
@@ -90,3 +91,7 @@ Fixture-only [#1955](https://github.com/mcpdev80/baseharbor/pull/1955) merged at
 Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) merged into `develop` as `67b33edca4d39848231b30fe68dcf632d52f5367` after exact head `908422024ddcfb86e491986be0a5b45181679d61` passed the [Hosted planner checks](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842/job/144917859631), [Docker Data Capabilities](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842/job/144918579377) and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842/job/144927197464). The merged tree matches the tested integration tree and changes only the planner and its tests.
 
 [Core #1860](https://github.com/mcpdev80/baseharbor/pull/1860) carries its same-PR recovery manifest test and source row at `ac7f468407f2bdd5666cd1e6587675e61c77b6af`. [Run 47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) passed Trusted Plan and Candidate-added checks and both actual [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144930322658) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144930322663) Data Capabilities gates. [Planner validation](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144928871792) failed during fixture setup because the integration checkout already contained the recovery test and its catalog row. Requalify the product on the corrected planner fixture before closing this card. Existing substantive prerequisites 0428-308 and 0428-351 are accepted.
+
+## Corrected fixture proof — 2026-12-04
+
+[Run 47315154904](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904) passed the hosted planner tests, both Data Capabilities runtime jobs and the required aggregate on #1860 head `c29f633c830e48a322228466e7bb0eb2576d7cfa`. The tested integration `4db547d17cb14662e337e1f14314cd125a760db3` joins that head with the #1955 fixture merge `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. The planner changes and their product proof are ready for review. #1860 itself remains open and needs separate qualification on current Develop before merging.

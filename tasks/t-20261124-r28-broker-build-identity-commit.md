@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
@@ -20,8 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1948
-head_sha: 066798ce947b89c519b822535a6173ea8e104e85
+kanban_followup_needed: "Core #1948 remains open at 1dfc94209503c51ced2a959ae666ce8f829884e2. Refresh the existing candidate on Develop and obtain current Hosted qualification before acceptance."
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
   - https://github.com/mcpdev80/baseharbor/pull/1948
@@ -33,7 +32,7 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144868445772
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1948](https://github.com/mcpdev80/baseharbor/pull/1948)  
@@ -41,7 +40,7 @@ evidence:
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
 **Priority:** normal  
@@ -142,11 +141,15 @@ The existing local product work is retained for resumption, not acceptance: `64e
 The earlier wait on catalog card 0428-274 is resolved by the accepted #1822 baseline: its `cmd/baha/app_broker_compat_test.go` gate row is present with Docker and Podman data-capabilities surfaces. This satisfies coverage setup only; it does not qualify broker product behavior or restore the stale Ready state.
 
 
-## Current active candidate — 2026-12-04
+## Earlier candidate at 066798ce — 2026-12-04
 
 Core PR [#1948](https://github.com/mcpdev80/baseharbor/pull/1948) is open at head `066798ce947b89c519b822535a6173ea8e104e85`; current run [47275524125](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125) is queued, with source-format and Trusted Plan checks not yet complete. Earlier exact candidate run [47269180635](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635) passed at its own head `30420350d2cfde949163fc806eefefebb0cb0efc`; it is prior evidence and does not qualify the new head. The live PR base is `e2d6abec6ee343a7acb40c553b129eba4c58620b`. Keep this card active and unaccepted pending the current exact-head qualification; do not treat unrelated #1820 Perses content as broker delivery.
 
 
-## Current PR position — 2026-12-04
+## Exact qualification at 066798ce — 2026-12-04
 
 Core #1948 is OPEN at exact head `066798ce947b89c519b822535a6173ea8e104e85`, still based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`; GitHub reports BEHIND current develop after #1952. Exact run [47275524125](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125) is fully SUCCESS: Affected Go packages, CLI-0..3, build/vet/gofmt, both Atomic data-capabilities jobs `144853372599`/`144853372643`, and PR Selected Checks `144868445772` all pass. This qualifies only that exact older head; do not merge it as current. Keep the local candidate preparation separate and require a normal current-base update plus fresh exact-head checks before any integration. No product acceptance or merge is claimed.
+
+## Current handoff — 2026-12-04
+
+[Core #1948](https://github.com/mcpdev80/baseharbor/pull/1948) is now open at `1dfc94209503c51ced2a959ae666ce8f829884e2`. It stays Planned while the existing candidate awaits a current-Develop refresh and exact Hosted qualification.
