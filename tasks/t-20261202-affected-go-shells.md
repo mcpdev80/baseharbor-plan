@@ -25,7 +25,7 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46534740754/job/142257720813
   - https://github.com/mcpdev80/baseharbor/actions/runs/46850830228
 merge_heads: ["mcpdev80/baseharbor#1939@20e3e043cea1ba94333271eabdacb39cea485b3b"]
-kanban_followup_needed: "Verify the affected-Go and required checks on the exact successors for #1890 and #1891 against the integrated shell setup."
+kanban_followup_needed: "Review the exact affected-Go success on both successor PRs and the independently failing native gate route on #1891."
 ---
 
 - [ ] t-20261202-affected-go-shells · Install wrapper shells in PR affected Go test cell #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/task
@@ -80,3 +80,10 @@ The Owner released this workflow change. The exact current-base candidate `20e3e
 ## PO-Disposition nach Korrektur des #1935-Joblogs — 2026-12-02
 
 Der konkrete Hosted-Fehler in PR #1935 Run 46850830228 ist `TestEndToEndInstalledZshAndFishWrappers`: `exec: "zsh": executable file not found in $PATH`. Die `engine inventory unavailable`-/`permission denied`-Zeilen sind erwartete fail-closed Negativtests. Das bestätigt denselben Owner-only `.github/workflows/ci.yml`-Scope wie diese Karte und erzeugt keinen unabhängigen zweiten Auftrag. Karte bleibt `blocked`; keine Worker-Änderung, kein CI-Rerun und keine Scope-Erweiterung.
+
+## Exact successor results
+
+Both updated PRs included Core `develop` `653b909a4141a8923caa966bf6ef3b8853330c03`. The affected-Go job installed `zsh` and `fish` on each runner and completed the unfiltered `cmd/baha` package successfully with `-count=1`. The existing wrapper regression fails if either shell is missing.
+
+- #1890 head `0a92f68b5de2ddd693b70c923b286a2e0599d0e0` passed the affected-Go job and PR Selected Checks. [Run 47231766053](https://github.com/mcpdev80/baseharbor/actions/runs/47231766053), [affected-Go job](https://github.com/mcpdev80/baseharbor/actions/runs/47231766053/job/144700501909).
+- #1891 head `29001caa4367d7a14e6a23ab9385766100101a0d` passed the affected-Go job. PR Selected Checks failed because Candidate-added checks found no executable declaration for `atomic/docker/data-capabilities`. The separate routing correction remains under 0428-422. [Run 47231776794](https://github.com/mcpdev80/baseharbor/actions/runs/47231776794), [affected-Go job](https://github.com/mcpdev80/baseharbor/actions/runs/47231776794/job/144700574391).
