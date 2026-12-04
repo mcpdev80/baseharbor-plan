@@ -153,3 +153,7 @@ Shared test-only correction PR [#1954](https://github.com/mcpdev80/baseharbor/pu
 ## Latest shared fixture-fix and product qualification — 2026-12-04
 
 Core #1954 is OPEN at exact test-only head `7f32c0cc472c6bdd1e188c55b20c9063735f7342`; run [47287773752](https://github.com/mcpdev80/baseharbor/actions/runs/47287773752) is in progress on the then-current develop base. Demo Pin and planner tests passed, while selected Docker data-capabilities is still running. This does not yet qualify the test-only correction or change #1891 product status. #1891 remains at `dd92b9619d70038f86c416a67ac08ffe00cd0432`; its prior run 47275470543 had the two fixture assertions red and both Atomic jobs green, but its latest exact-head qualification is still outstanding.
+
+## Current exact qualification — 2026-12-04
+
+[#1954](https://github.com/mcpdev80/baseharbor/pull/1954) isolates the historical Planner fixtures that blocked #1891. It passed [run 47291338555](https://github.com/mcpdev80/baseharbor/actions/runs/47291338555) and is in develop at `aba7d39c42822d1f66ab0711cbe6f446cbb742da`. [#1891](https://github.com/mcpdev80/baseharbor/pull/1891) is now at `040531af0c15d7b7265fae0232fd2b4ff6c3ee84` on that base, with the three reviewed product/test blobs and three existing same-PR runtime-specific rows. Both Docker and Podman Data-Capabilities are selected, and the affected Go job includes zsh and fish setup. [Run 47295441180](https://github.com/mcpdev80/baseharbor/actions/runs/47295441180) must qualify this head.
