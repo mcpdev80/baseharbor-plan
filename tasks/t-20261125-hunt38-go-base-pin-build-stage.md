@@ -23,8 +23,6 @@ resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#1944@e21f97279cadff0ab2133e815971ed6a5e556606"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46306891178", "https://github.com/mcpdev80/baseharbor/actions/runs/46310376414", "https://github.com/mcpdev80/baseharbor/actions/runs/46310394900", "https://github.com/mcpdev80/baseharbor/pull/1942", "https://github.com/mcpdev80/baseharbor/actions/runs/47242359970", "https://github.com/mcpdev80/baseharbor/pull/1944", "https://github.com/mcpdev80/baseharbor/actions/runs/47245126889", "https://github.com/mcpdev80/baseharbor/commit/28a00b7cb72a001a5f9c38f265869d75e1c36a3e"]
 kanban_followup_needed: ""
-active_pr: 1944
-head_sha: e21f97279cadff0ab2133e815971ed6a5e556606
 ---
 
 - [x] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task

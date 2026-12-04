@@ -23,8 +23,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/299", "https://gith
 created: "2026-11-21T09:35:37Z"
 updated: "2026-12-02T19:04:27Z"
 resolution: accepted
-active_pr: 299
-head_sha: df40090cbc302f804a44d7eae56ac5cf06264820
 kanban_scope: [scripts/plan.py, scripts/tests/test_plan.py, scripts/witness.py, migration/witness/records.json, evidence/handoff-2026-12-02/w618/guard-scope-decision-3076.md]
 kanban_acceptance: [Require a verified merge of the previously reviewed PR head for new acceptance., Report base ancestry for current open PRs., "Cover missing, unmerged, mismatched and valid witnesses with focused regressions."]
 kanban_repository: mcpdev80/baseharbor-plan

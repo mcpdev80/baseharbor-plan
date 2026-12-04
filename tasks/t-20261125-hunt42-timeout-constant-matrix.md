@@ -24,8 +24,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1882", "https://github.c
 kanban_owner_hold: false
 kanban_followup_needed: ""
 merge_heads: ["mcpdev80/baseharbor#1882@7e15a7b830af64b530d64457ea9759968068bbea"]
-active_pr: 1882
-head_sha: 7e15a7b830af64b530d64457ea9759968068bbea
 ---
 
 - [x] t-20261125-hunt42-timeout-constant-matrix · application status timeout matrix #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/task

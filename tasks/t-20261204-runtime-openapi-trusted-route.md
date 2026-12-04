@@ -20,8 +20,6 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: accepted
-active_pr: 1956
-head_sha: da20ab55cf0a51beb99f66c8fb284ee26c270d0a
 merge_heads: ["mcpdev80/baseharbor#1956@da20ab55cf0a51beb99f66c8fb284ee26c270d0a"]
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1914", "https://github.com/mcpdev80/baseharbor/pull/1956", "https://github.com/mcpdev80/baseharbor/commit/0fc22adcc57444bee8c24cdf67cfcac5f0400ab2", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144941811126", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144942498496", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106/job/144952315593"]
 kanban_scope: [scripts/pr-gate-plan.py, scripts/test_pr_gate_plan.py]

@@ -20,8 +20,6 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: accepted
-active_pr: 1812
-head_sha: 635ef638a286ce3862b3d431053ed6fa942c3f81
 merge_heads: ["mcpdev80/baseharbor#1812@635ef638a286ce3862b3d431053ed6fa942c3f81", "mcpdev80/baseharbor#1957@73b79b65dc2bb06401c8ccd88ab08fe42376c205"]
 evidence:
   - https://github.com/mcpdev80/baseharbor/pull/1856

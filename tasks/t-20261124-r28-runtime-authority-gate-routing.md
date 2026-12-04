@@ -21,8 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1936", "https://github.com/mcpdev80/baseharbor/commit/567b072639f163c286646979d092f4fa5bd27777"]
-active_pr: 1936
-head_sha: 2b8b0ac9850118490eb92841d8cea4dd8a8a5064
 kanban_scope: [scripts/test_pr_gate_plan.py]
 kanban_acceptance: [Correct test_same_basename_outside_operatorauth_is_not_the_seam in scripts/test_pr_gate_plan.py to assert an empty intersection with the Docker and Podman lifecycle gate IDs., "Retain the resolved metrics-only negative case, positive operatorauth lifecycle pair and ordinary Go fallback assertions.", "Continue only PR #1936 from the published exact head. Recheck the live head before editing and before updating the existing branch. If it moved, report the exact new head and stop for reassignment.", Use the existing affected planner test route and await ordinary selected PR checks after a forward-only candidate update. Manual dispatch and wide gate runs are outside this task. Independent exact-head review is required before integration.]
 merge_heads: ["mcpdev80/baseharbor#1936@2b8b0ac9850118490eb92841d8cea4dd8a8a5064"]
