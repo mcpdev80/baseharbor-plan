@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1903
-head_sha: 6f1110875f70d36b412aa02e610d519675121fc3
+head_sha: 0f3f2f9915bc4b16810e23bae615c9e58567a730
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396", "https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9", "https://github.com/mcpdev80/baseharbor/actions/runs/47288549858"]
 ---
 
@@ -109,3 +109,7 @@ Core #1903 remains active at head `6f1110875f70d36b412aa02e610d519675121fc3`. Ru
 ## Fresh hosted qualification — 2026-12-04
 
 Core #1903 is now OPEN at exact head `d993e186c03e1acbdff42889e001478fd2f18fa9`; exact-head run [47288549858](https://github.com/mcpdev80/baseharbor/actions/runs/47288549858) is queued. The prior run's failing `TestCapabilityRemovalPreservesSharedProviderOwnerAndOtherApp` and passing Atomic Docker result remain historical evidence on the previous head. Do not treat either as current-head qualification; the fixture-versus-product cause remains undetermined pending the new run and review.
+
+## Current PR readback
+
+[#1903](https://github.com/mcpdev80/baseharbor/pull/1903) is open at `0f3f2f9915bc4b16810e23bae615c9e58567a730`. [Hosted run 47292413663](https://github.com/mcpdev80/baseharbor/actions/runs/47292413663) passed the affected Go packages and actual Docker Data Capabilities on its previous Develop base. The updated fixture records both authoritative deployments before testing retention of the shared provider. The current Develop base still needs exact qualification before integration.

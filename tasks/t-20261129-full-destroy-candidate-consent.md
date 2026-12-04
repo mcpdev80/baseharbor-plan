@@ -20,16 +20,16 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/pull/189", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523"]
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/pull/189", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384"]
 kanban_owner_hold: true
-kanban_followup_needed: "Core Owner must select the merged Demo pin and qualify the affected Docker full-destroy and Podman observability gates on that exact integration."
+kanban_followup_needed: "The Core development pin contains the merged Demo fix. Verify Docker Full Destroy and Podman Observability on the approved Core integration with the same exact Demo pin."
 ---
 
 - [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/planned #area/demo #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -89,3 +89,5 @@ Flash END verified: #185 OPEN, target main, mergeability CONFLICTING, head f8e66
 ## Development reset disposition
 
 The isolated fixture fix from [Demo #185](https://github.com/mcpdev80/baseharbor-demo/pull/185) was integrated into Demo develop through [#189](https://github.com/mcpdev80/baseharbor-demo/pull/189), merge `7b6e5a0de6e59b0c7a0b693f87e9e83114bcddd3`. The [required Demo run](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523) passed the Guided regression and selected Config Matrix acceptance. The old main candidate was closed. Core pin selection and exact Docker full-destroy and Podman observability evidence remain required under the existing Owner scope.
+
+The current Core development variable `BASEHARBOR_PR_DEMO_SOURCE_SHA` resolves to Demo `1424693feab626a2f9ad813a90054e5014558bbd`. That commit contains the #189 merge. The [Demo Pin job](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551) confirmed this exact SHA in #1812 and its [Docker Full Destroy job](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384) passed. This is a Docker witness on the historical Core candidate. Podman Observability still needs proof on the approved common integration. The existing Owner hold remains recorded.
