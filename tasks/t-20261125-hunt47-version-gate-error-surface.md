@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Every exact-equality state version gate says which way the mismatch goes (state older than this binary / written by a newer…
 kanban_title: 0428-351 · version gate recovery text
 priority: high
@@ -19,26 +19,27 @@ prs: [mcpdev80/baseharbor#1901]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844", "https://github.com/mcpdev80/baseharbor/actions/runs/46493412225", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46829744505", "https://github.com/mcpdev80/baseharbor/commit/645f220d1cb13192409869c7aa0d7d58e34832a0", "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/actions/runs/46391594581", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416", "https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250", "https://github.com/mcpdev80/baseharbor/actions/runs/46422139472", "https://github.com/mcpdev80/baseharbor/actions/runs/46445987751", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826327", "https://github.com/mcpdev80/baseharbor/actions/runs/46473826844", "https://github.com/mcpdev80/baseharbor/actions/runs/46493412225", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46829744505", "https://github.com/mcpdev80/baseharbor/commit/645f220d1cb13192409869c7aa0d7d58e34832a0", "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349", "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go
   - https://github.com/mcpdev80/baseharbor/actions/runs/46308153337
 blocked_by: []
 merge_heads: ["mcpdev80/baseharbor#1901@645f220d1cb13192409869c7aa0d7d58e34832a0"]
 ---
 
-- [ ] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
+- [x] t-20261125-hunt47-version-gate-error-surface · 0428 hunt H-V47: all state version gates emit directionless 'unsupported version' errors with no next-action; too-new config breaks unrelated surfaces #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46493412225), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/46829744505), [proof 14](https://github.com/mcpdev80/baseharbor/commit/645f220d1cb13192409869c7aa0d7d58e34832a0), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 16](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46391594581), [proof 4](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/.github/workflows/ci.yml#L414-L416), [proof 5](https://github.com/mcpdev80/baseharbor/blob/00093abcedbbf7bb5992256bccfe9732d9ecf83f/scripts/ci-runtime-reset.sh#L238-L250), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46422139472), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46445987751), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46473826327), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46473826844), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46493412225), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-351-run-46508881423.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-351-gate1901-refresh.md), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/46829744505), [proof 14](https://github.com/mcpdev80/baseharbor/commit/645f220d1cb13192409869c7aa0d7d58e34832a0), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 16](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 17](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/target.go), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/46308153337)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Required by:** [t-20261125-hunt45-error-surface-consistency](t-20261125-hunt45-error-surface-consistency.md), [t-20261125-hunt45-secret-hygiene-error-path](t-20261125-hunt45-secret-hygiene-error-path.md), [t-20261125-hunt47-deleted-deployment-dangling-binding](t-20261125-hunt47-deleted-deployment-dangling-binding.md), [t-20261125-hunt47-write-stamp-json-version](t-20261125-hunt47-write-stamp-json-version.md), [t-20261128-hunt48-source-transfers-contract](t-20261128-hunt48-source-transfers-contract.md), [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md), [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901)  
 **Source:** 
@@ -49,6 +50,13 @@ merge_heads: ["mcpdev80/baseharbor#1901@645f220d1cb13192409869c7aa0d7d58e34832a0
 - Existing PR #1901 exact head `645f220d1cb13192409869c7aa0d7d58e34832a0` was based on `f0c001b07e59e20cb7153671afbb792abc7b2ee3`. Its exact Hosted run [47264268349](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349) is terminal success, including Required PR Selected Checks / App 15368, Affected Go packages, planner validation, and all six actual `pr_runtime_selected` Docker/Podman data-capabilities, lifecycle and observability executions.
 - The blocker edge to 0428-422 is obsolete for #1901 specifically: merged #1946 supplies the trusted route consumed by these six existing gates. 0428-422 remains separate for #1877/#1879; no change to that card or its other work is implied.
 - This stage records qualification and removes the stale #1901 blocker only. Acceptance awaits the final merge-witness record and independent review below.
+
+## Accepted verification — 2026-12-04
+
+- **Independent code review:** final PR head `645f220d1cb13192409869c7aa0d7d58e34832a0` was independently reviewed against 0428-351. Its 21 changed product/source/test paths are byte-identical to the independently approved candidate `689b623e9dfe885f6806461742589a8f4bd33a2c`. The final candidate also removes the exact out-of-scope 11-line `internal/runtimeresourceapi/handler.go` catalog row; it remains fail-closed. No workflow or broad routing change entered the PR diff.
+- **Exact hosted verification:** run [47264268349](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349) is terminal success on head `645f220d1cb13192409869c7aa0d7d58e34832a0`, with zero failed/cancelled/timed-out jobs. Required `PR Selected Checks` / App 15368 (job `144822527508`), Affected Go packages (`144811036055`), planner tests (`144811036320`), and the six real Docker/Podman data-capabilities, lifecycle and observability executions (`144811563881`, `144811563928`, `144811563941`, `144811563942`, `144811563964`, `144811563973`) all succeeded.
+- **Merge witness:** PR #1901 merged at [`e2d6abec6ee343a7acb40c553b129eba4c58620b`](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b). The live merge has exactly the verified base `f0c001b07e59e20cb7153671afbb792abc7b2ee3` and reviewed head `645f220d1cb13192409869c7aa0d7d58e34832a0` as its two parents; its tree `77f3e2400b428c8e0190092f77eb9d6eff7ef7dd` equals the PR-head tree. The merge witness and hosted result satisfy the prior no-acceptance handoff boundary, now historical.
+- 0428-422 remains open and separate for #1877/#1879; this card removes it only as a #1901 prerequisite. No changes were made to 0428-324, 0428-350 or 0428-388. Their separate requirements and PRs remain outstanding.
 
 ## Summary
 
@@ -61,7 +69,7 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 - In a fresh isolated worktree on the existing PR branch, verify lane Git identity and clean state, fetch origin, then integrate with ordinary `git merge origin/develop` and a normal push. Preserve all prior changes. On any merge conflict or foreign-head mismatch, stop and report; no force push, cherry-pick, or history rewrite.
 - The ordinary PR update must trigger the existing Hosted workflow. The assigned worker observes the resulting required checks on the exact new head through terminal status and records run ID, head SHA, failing job/log lines, and Docker/Podman execution or skip status. No local test run and no manual broad CI dispatch.
 - Do not repeat the already completed read-only diagnosis by w483. If exact post-merge required checks pass, hand off the qualified candidate for independent review. If they fail, make only the narrow, forward-only correction already authorized by this card and directly supported by those exact logs. Existing authorization covers the specified source/test path mappings and planner regressions, plus test-only isolation at the identified `cmd/baha/app_perses_cli_test.go` cases. No broad fallback, package wildcard, unrelated catalog rows, `.github/**`, workflow change, or new runtime gate. If evidence points outside those paths or a conflicting writer exists, stop and return the exact evidence to Luna before editing.
-- No acceptance or merge in this task round. A fresh independent Codex review of the final exact SHA and all required green Hosted checks remain mandatory.
+- Historical boundary of the 2026-12-02 handoff: no acceptance or merge in that round; a fresh independent review and all required green Hosted checks remained mandatory. Those conditions are fulfilled by the final exact-head review and merge record below.
 
 ## Acceptance — post-merge qualification
 
@@ -69,7 +77,7 @@ Every exact-equality state version gate says which way the mismatch goes (state 
 - Exact-head Hosted evidence establishes whether the 0428-367 trusted-base correction resolves the prior `PR · Native gate plan` / `PR · Candidate-added checks` failures. All required checks reach terminal success; no skipped required gate is counted as passing.
 - If a same-card correction is required, it stays within the approved paths, includes its regression and exact mapping in this same PR, and is requalified on the resulting exact SHA.
 - Version-gate messages still identify mismatch direction and next action, fail closed, and preserve the existing version gate behavior.
-- The final exact SHA is ready for independent Codex review; this handoff does not accept or merge it.
+- Historical handoff requirement (2026-12-02): the final exact SHA had to receive independent Codex review; that handoff itself did not accept or merge. The completion record below documents fulfillment after review, terminal checks and verified merge.
 
 ## Required checks
 
