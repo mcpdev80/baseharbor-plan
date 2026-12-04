@@ -7,29 +7,27 @@ areas: [test-isolation, lifecycle]
 release: v0.4.27
 version: ""
 parent: ""
-owner: w410-0428-331-envleak
-kanban_status: review
-kanban_lane: review
+owner: ""
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: "Every raw os.Setenv call in a test.go file carries a paired restore (t.Setenv, defer os.Setenv, or os.Unsetenv), so no ambient…"
 kanban_title: 0428-331 · Ambient os.Setenv leaks
 priority: normal
 depends_on: [t-20261017-release-0-4-27-updates]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1892]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1892
-head_sha: a3ba82992455f270cc5c867f932f90f802f5abc6
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/47284034704", "https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/47288120835"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/47284034704", "https://github.com/mcpdev80/baseharbor/actions/runs/47288120835", "https://github.com/mcpdev80/baseharbor/actions/runs/47292137473"]
 ---
 
-- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/review #view/review #area/lifecycle #area/test-isolation #kind/task
+- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/planned #view/ready #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
-    **Owner:** w410-0428-331-envleak · **Priority:** normal  
-    **PR:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835)  
+    **Owner:** unassigned · **Priority:** normal  
+    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47292137473)  
     <!-- /generated:card -->
 
 <!-- generated:card -->
@@ -38,12 +36,12 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.c
 <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** ready  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** w410-0428-331-envleak  
+**Owner:** unassigned  
 **Priority:** normal  
-**PRs:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -123,3 +121,7 @@ Review candidate at exact head 3943abdc60. Flash verified the two runs 462761874
 Core #1892 head `a3ba82992455f270cc5c867f932f90f802f5abc6` failed [run 47284034704](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704) because the CLI-2 regression still accepted a direct goroutine write in an inherited environment-restoration callback. The corrected sentinel passes to the callback only for a proven package key and is removed for the asynchronous write.
 
 The revised public head is `85a8e7906acc56e7965a4c8459363a621f547c33`, based on `05e6842d87dbf419bfaa9f518877c6b415c01dba` with independent review approval of the same effective patch. [Run 47288120835](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835) passed CLI-1, CLI-2 and both guided gates. At the 07:36 UTC readback the two data-capabilities jobs were still running. Develop advanced through #1929 during that run, so final qualification requires the current base.
+
+## Development reset disposition
+
+[#1892](https://github.com/mcpdev80/baseharbor/pull/1892) was closed unmerged at `e67f86d6270962be6f035a19cf587bf380f20f95`. Six test files included an almost 2,000-line AST audit. [Exact run 47292137473](https://github.com/mcpdev80/baseharbor/actions/runs/47292137473) failed the aggregate, both Core-less lifecycle jobs and the Native OTLP handoff. The repeat-destroy fixture expected retired wording and the OTLP failure has no proven connection to the environment-isolation change. The card returns to Planned without an owner or candidate. Keep the environment restoration and asynchronous-write regressions as the basis of a focused replacement.

@@ -13,31 +13,29 @@ kanban_lane: planned
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
-depends_on: [t-20261201-trusted-base-candidate-gate-routing, t-20261126-hunt46-collectable-orphans-reserved-namespace]
+depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1893"]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
+kanban_followup_needed: "Define how a legacy empty UID can be resolved using authoritative installation identity, and prove read and mutation parity from independent original config inputs."
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go"]
 ---
 
-- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
-    **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md), [t-20261126-hunt46-collectable-orphans-reserved-namespace](t-20261126-hunt46-collectable-orphans-reserved-namespace.md)  
+**Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** low  
-**PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -106,6 +104,10 @@ Luna recovered the uncommitted w408 handoff akte as historical evidence on 2026-
 
 Flash verified w486 END and released the lane. PR #1893 remains OPEN at 6164f3e6ac0aed904d66113fdafeae50f15828f6. Run 46557545604 failed: affected Go packages due missing zsh, Podman data-capabilities due Install verified ORAS for Core bootstrap exit 22, and PR Selected Checks from integration 15368 failed. No accept/merge or unchanged rerun.
 
-## Preserved dependency record
+## Historical runner and planner dependencies
 
-Await the 0428-367 trusted-base planner correction and resolution of the 0428-327 missing-zsh/fish runner failure. The Podman ORAS exit 22 is diagnosed as a transient GitHub release-CDN HTTP 618 on valid ORAS v1.3.6 asset (see 0428-371 evidence); do not rerun old head 6164f3e6ac. After prerequisites, refresh develop and candidate, then run required exact-head Hosted qualification.
+The historical Podman ORAS exit 22 was diagnosed as a transient GitHub release-CDN HTTP 618 on a valid ORAS v1.3.6 asset. 0428-367 provided the trusted planner correction. The missing-shell prerequisite was resolved by 0428-420. The dropped [0428-327](t-20261126-hunt46-collectable-orphans-reserved-namespace.md) item concerned an orphan namespace and was removed as a dependency for UID migration.
+
+## Development reset disposition
+
+[#1893](https://github.com/mcpdev80/baseharbor/pull/1893) was closed unmerged at `6164f3e6ac0aed904d66113fdafeae50f15828f6`. The collision test supplied duplicate explicit UIDs instead of two legacy empty UIDs, and the parity test read input after the normal path had already persisted the migration. The card returns to Planned with no active candidate. The replacement needs an authoritative legacy installation identity and independent untouched inputs for both entry points. Tests should also preserve the raw owner bytes outside the existing write transaction.
