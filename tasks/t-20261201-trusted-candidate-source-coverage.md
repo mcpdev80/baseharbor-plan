@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
     <!-- generated:card -->
     **Priority:** high  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+    **Needs:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
 

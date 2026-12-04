@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Reject a workload manifest that assigns the same service to more than one runtime permission, so a service has one unambiguous…"
 kanban_title: 0428-308 · reject cross-permission
 priority: ""
@@ -19,20 +19,21 @@ prs: [mcpdev80/baseharbor#1904]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297", "https://github.com/mcpdev80/baseharbor/actions/runs/46751458546", "https://github.com/mcpdev80/baseharbor/actions/runs/46763656231", "https://github.com/mcpdev80/baseharbor/pull/1943", "https://github.com/mcpdev80/baseharbor/actions/runs/47243749928", "https://github.com/mcpdev80/baseharbor/actions/runs/47245270265", "https://github.com/mcpdev80/baseharbor/pull/1904", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780023298", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780106509", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663126", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663132", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663181", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663202", "https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144790355473"]
 head_sha: 1bb06822180c9a22876acea9cfaf3fcab00f84cf
 merge_heads: [mcpdev80/baseharbor#1904@1bb06822180c9a22876acea9cfaf3fcab00f84cf]
+progress_source: symphony
 ---
 
-- [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1943), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1904), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780023298), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780106509), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663126), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663132), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663181), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144780663202), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070/job/144790355473)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
@@ -125,3 +126,7 @@ That paragraph records the then-current state and is superseded by the final qua
 Product PR [#1904](https://github.com/mcpdev80/baseharbor/pull/1904) was merged normally at `b1bfc7d26ccab1462ff5ddedcf72be0fce7efb16` on 2026-12-04 03:19:34 UTC after exact PR head `1bb06822180c9a22876acea9cfaf3fcab00f84cf` passed [Hosted run 47255030070](https://github.com/mcpdev80/baseharbor/actions/runs/47255030070), triggered by `pull_request`. `PR · Trusted Plan` job 144780023298, the unfiltered `PR · Affected Go packages` job 144780106509, `PR · Selected Checks` job 144790355473, and all four selected Docker/Podman data-capabilities and lifecycle jobs (144780663126, 144780663132, 144780663181, 144780663202) completed successfully.
 
 The affected package executed `TestRuntimeIdentityWorkloadOverrideRejectsCrossPermissionDuplicateService` and retained the positive `TestRuntimeIdentityWorkloadOverrideDistinctServicesRemainsValid`; `TestRuntimeIdentityWorkloadOverrideUsesServiceScopedTokenForExplicitPermission` remains in the same package path. The earlier red planner evidence and planner-only #1943 route remain preserved above; they are not being represented as the final product qualification.
+
+## Acceptance — 2026-12-04
+
+The exact reviewed PR head is recorded in the Plan merge witness and matches the normally merged PR head. The merge witness names merge commit `b1bfc7d26ccab1462ff5ddedcf72be0fce7efb16`. The exact-head Hosted run and all required package, strict-selection and four selected native jobs are successful as listed above. The acceptance criteria are satisfied without a release-qualification claim.
