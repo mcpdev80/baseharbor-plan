@@ -8,41 +8,40 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "baha destroy --yes selects all owned resources, asks for two current-plan confirmations plus deletion consent, but aborts…"
 kanban_title: 0428-287 · Unblock full installation rese
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1927"]
+prs: ["mcpdev80/baseharbor#1927", "mcpdev80/baseharbor#1952"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1927", "https://github.com/mcpdev80/baseharbor/actions/runs/46689498605", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1952", "https://github.com/mcpdev80/baseharbor/commit/9805f259044f00843f787fea3874c2a1f0009d25", "https://github.com/mcpdev80/baseharbor/actions/runs/47276996814", "https://github.com/mcpdev80/baseharbor/actions/runs/47276996814/job/144865170962", "https://github.com/mcpdev80/baseharbor/actions/runs/47281802589", "https://github.com/mcpdev80/baseharbor/pull/1927"]
 active_pr: 1927
-head_sha: 82f4caca951ced089baeb68c7b624b85b113e9a4
+head_sha: 05edbe74d6ab310818bc265600ab8e3c627d6c3b
 kanban_scope: [cmd/baha/application_destroy_authorization.go, cmd/baha/w287_destroy_after_failed_apply_test.go, cmd/baha/installation_reset_preservation_test.go, scripts/pr-gate-coverage.json]
 kanban_acceptance: ["Address exact-head REVISE: Independent review found a routing correctness defect in cmd/baha/application_destroy_authorization.go:isStuckUnmaterializedApply: it treats every nonempty Observed.State with Ready=false as a failed apply and returns true when either Compose or env file is absent. It does not constrain the state to an unfinished apply or prove the runtime was never materialized. A stopped/partially cleaned deployment can therefore take the incomplete-inventory branch, which deliberately omits the provider retirement plan; add negative regressions for stopped/Ready=false and partially materialized runtime, alongside the applying/no-runtime positive case, and narrow the predicate. Separately, the card's explicit PO disposition authorized the additive scripts/pr-gate-coverage.json mapping to select the existing native rootless-Podman data-capabilities gate, coordinated with the shared #1928 catalog edit. This PR changes only three Go files; its exact-head run skipped Podman, so required evidence is absent. GitHub also reports BEHIND (8 commits). Coordinate the catalog change, sync current develop normally, and provide passing exact-head Docker and rootless-Podman evidence before review.", "Address exact-head REVISE: Independent review confirms the new predicate and plan-level regressions address the prior routing defect: only unfinished apply states qualify, both Compose and env must be absent, and stopped/partially materialized plans stay on the union-retirement route. Acceptance evidence is still incomplete under the card's hard gates. Run 46687180470 was cancelled overall, but exact CLI-2 job 142784493986 was terminal FAILURE on pure test-only head 6893927fc4165f10ecc1914c274d91f705288f10; its log names both expected regression failures, so baseline RED is proven. Exact-head run 47000311981 is green but selected only Docker data-capabilities; rootless-Podman evidence is absent even though the current develop coverage catalog lists both Docker and Podman surfaces for this source. Historical base snapshot was 567b072639; live #1927 remains based on 64a16557d2 while current Core develop is e2d6abec6ee343a7acb40c553b129eba4c58620b. A fresh normal sync is still required. Integrate current develop normally, reconcile the shared candidate-gate selection so the existing Podman acceptance actually runs, obtain a valid hosted baseline RED and exact-head Docker plus rootless-Podman PASS, then return for independent review. No new gate/workflow is authorized.", "Address exact-head REVISE: Independent review confirms the new predicate and plan-level regressions address the prior routing defect: only unfinished apply states qualify, both Compose and env must be absent, and stopped/partially materialized plans stay on the union-retirement route. Acceptance evidence is still incomplete under the card's hard gates. Run 46687180470 was cancelled overall, but exact CLI-2 job 142784493986 was terminal FAILURE on pure test-only head 6893927fc4165f10ecc1914c274d91f705288f10; its log names both expected regression failures, so baseline RED is proven. Exact-head run 47000311981 is green but selected only Docker data-capabilities; rootless-Podman evidence is absent even though the current develop coverage catalog lists both Docker and Podman surfaces for this source. Historical base snapshot was 567b072639; live #1927 remains based on 64a16557d2 while current Core develop is e2d6abec6ee343a7acb40c553b129eba4c58620b. A fresh normal sync is still required. Integrate current develop normally, reconcile the shared candidate-gate selection so the existing Podman acceptance actually runs, obtain a valid hosted baseline RED and exact-head Docker plus rootless-Podman PASS, then return for independent review. No new gate/workflow is authorized."]
 quality_revise_head: 82f4caca951ced089baeb68c7b624b85b113e9a4
 merge_heads: []
-kanban_followup_needed: "Baseline RED is proven: run 46687180470 / exact CLI-2 job 142784493986 failed on pure test-only head 6893927fc4165f10ecc1914c274d91f705288f10 and logged both expected regressions. The local 0833aaa runtime_specific mapping is an experiment, not an authorized publication route. The card and 0428-386 disposition bind the additive existing Podman data-capabilities catalog row to the authorized correction in product PR #1927 itself; normal-sync that PR first, make no duplicate catalog PR, then require the selected Docker and rootless-Podman evidence. Keep planned and unaccepted until the trusted route exists and both exact-head gates pass."
 ---
 
-- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/planned #view/planned #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-installation-reset-recovery · Unblock full installation reset #task #release/v0-4-28 #status/active #view/active #area/lifecycle #kind/bug
     <!-- generated:card -->
     **Priority:** critical  
-    **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md)  
+    **PR:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927), [baseharbor#1952](https://github.com/mcpdev80/baseharbor/pull/1952)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1927), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46689498605), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1952), [proof 5](https://github.com/mcpdev80/baseharbor/commit/9805f259044f00843f787fea3874c2a1f0009d25), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814/job/144865170962), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589), [proof 9](https://github.com/mcpdev80/baseharbor/pull/1927)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** critical  
-**PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927)  
+**PRs:** [baseharbor#1927](https://github.com/mcpdev80/baseharbor/pull/1927), [baseharbor#1952](https://github.com/mcpdev80/baseharbor/pull/1952)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -97,3 +96,10 @@ Unabhängiger read-only Codex-Review auf exaktem Head `70324d8ea3d151a08d9f69fd6
 0428-386 is accepted as a completed read-only diagnosis; its report is published at `../evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md`. It confirms run 46687180470 was cancelled and produced no usable RED, and exact-head run 46689498605 skipped the Podman path. Authorize a narrow same-PR correction on #1927: add the existing `source.gate.atomic.podman.data.capabilities` mapping for `source.cmd.baha.application_destroy_authorization_go` in `scripts/pr-gate-coverage.json`, so the trusted selector runs the existing Podman gate. No new gate, workflow, or unrelated mapping changes. This file is shared with the #1928 follow-up; Flash must verify live ownership/write-set and coordinate one common PR/catalog edit before dispatch. Until the exact candidate has selected and passed the required Podman evidence and independent review, #1927 remains in review and unaccepted.
 
 0428-386 verified; Luna authorizes only additive row source.cmd.baha.application_destroy_authorization_go -> source.gate.atomic.podman.data.capabilities in scripts/pr-gate-coverage.json on #1927; coordinate shared catalog with #1928. No CI/workflow changes or acceptance until selected Podman gate passes and review completes.
+
+
+## Current published integration — 2026-12-04
+
+Core scheduler PR [#1952](https://github.com/mcpdev80/baseharbor/pull/1952) merged into develop as `9805f259044f00843f787fea3874c2a1f0009d25`. Exact run [47276996814](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814) passed `PR Selected Checks` job `144865170962` and Docker qualification. This supplies the scheduler integration prerequisite; it does not qualify #1927.
+
+Core #1927 is OPEN at exact head `05edbe74d6ab310818bc265600ab8e3c627d6c3b`, based on `9805f259044f00843f787fea3874c2a1f0009d25`. Its own exact-head run [47281802589](https://github.com/mcpdev80/baseharbor/actions/runs/47281802589) is queued. Keep this card Active and unaccepted; preserve the requirement for exact-head Docker and rootless-Podman evidence and independent review. The accepted read-only diagnosis 0428-386 remains unchanged.
