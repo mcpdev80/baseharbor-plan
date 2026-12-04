@@ -13,7 +13,7 @@ kanban_lane: closed
 kanban_summary: internal/targetaccess exposes one small test-only helper package (or exported constructor) that yields a handshake-bearing mTLS…
 kanban_title: "0427-113 · export a minimal"
 priority: high
-depends_on: [t-20261017-release-0-4-28-updates, t-20261018-r27-node-trust]
+depends_on: [t-20261018-r27-node-trust]
 repos: [mcpdev80/baseharbor-node-connector]
 prs: [mcpdev80/baseharbor-node-connector#21]
 sources: []
@@ -26,14 +26,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/pull/21", "htt
     <!-- generated:card -->
     **Owner:** coord-welle4 (Lane w155) · **Priority:** high  
     **PR:** [baseharbor-node-connector#21](https://github.com/mcpdev80/baseharbor-node-connector/pull/21)  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-node-connector/pull/21), [proof 2](https://github.com/mcpdev80/baseharbor-node-connector/commit/0643d51cc8e934f174fdf6ba875624c112f69235), [proof 3](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41938178236), [proof 4](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41934807383), [proof 5](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41934807440), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/node-streams/review-21a.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261018-r27-node-trust](t-20261018-r27-node-trust.md)  
+**Depends on:** [t-20261018-r27-node-trust](t-20261018-r27-node-trust.md)  
 **Required by:** [t-20261018-r27-node-streams](t-20261018-r27-node-streams.md)  
 **Owner:** coord-welle4 (Lane w155)  
 **Priority:** high  
@@ -89,3 +88,7 @@ Squash-merged from PR [#21](https://github.com/mcpdev80/baseharbor-node-connecto
 Reviewed head: `e3afb49a8f28c3d970b12bca4745a0a500cb0f0f`. The squash tree is identical to the reviewed
 candidate. [Post-merge CI run 41938178236](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41938178236)
 completed successfully. Review and red-first evidence: [review-21a](../evidence/r27-welle4-2026-11-04/node-streams/review-21a.md).
+
+## Historical dependency clarification — 2026-12-04
+
+This task was accepted as historical feature work; v0.4.28 release intake 0428-006 remains open but is not a prerequisite for this independently accepted scope. Removing that stale edge does not claim release readiness or accept 0428-006.

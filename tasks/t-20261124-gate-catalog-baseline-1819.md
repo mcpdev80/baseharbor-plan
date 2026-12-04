@@ -33,6 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45320885286", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Required by:** [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  

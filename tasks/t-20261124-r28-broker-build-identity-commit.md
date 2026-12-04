@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
@@ -22,20 +22,19 @@ wait_reason: ""
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
+kanban_followup_needed: "Resume only from a selected exact current-develop broker candidate with its source/test diff and required qualification. Preserved local commits 64ee2b59c58e9661fed710e21f206004ad17046a, b52cf13cb4060c9bcae4941e4c15bd87b6a0602c, and 0bc954ab29ef9a7b8f582d498998eb28e04928eb are unqualified and none is an ancestor of live develop c84345c08f3077f2d9d574aaee8effecb3736e96. Live #1820's title says broker, but its four-file diff is Perses consumer content identical to closed-unmerged #1819; do not treat it as the broker fix."
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
-**Required by:** [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -94,7 +93,7 @@ PO Handoff 755: the prior owner-authorized desktop claim is preserved as assignm
 
 ## Local broker candidate under review — 2026-11-30
 
-The authorized desktop chat prepared clean local commit `64ee2b59c58e9661fed710e21f206004ad17046a` on develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, in `/home/marcel/dev/codex-worktrees/baseharbor-0428-271`. It changes the broker identity function and regression test; gofmt and diff-check passed, but no tests, build, push or CI ran. Independent initial review found that existing code explicitly permits same-version patch/docs-only builds with differing provenance. The candidate currently rejects all differing concrete release commits, so its effect on that documented compatibility and on the user's non-blocking-development requirement requires further review against acceptance 1 before publication. Its current catalog also selects Docker and Podman data-capabilities gates, which need cost and relevance review under the no-large-CI boundary. No product PR or acceptance is implied.
+The authorized desktop chat prepared clean local commit `64ee2b59c58e9661fed710e21f206004ad17046a` on develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f`, in `its isolated local worktree`. It changes the broker identity function and regression test; gofmt and diff-check passed, but no tests, build, push or CI ran. Independent initial review found that existing code explicitly permits same-version patch/docs-only builds with differing provenance. The candidate currently rejects all differing concrete release commits, so its effect on that documented compatibility and on the user's non-blocking-development requirement requires further review against acceptance 1 before publication. Its current catalog also selects Docker and Podman data-capabilities gates, which need cost and relevance review under the no-large-CI boundary. No product PR or acceptance is implied.
 
 Independent follow-up found that current `/readyz` reports version and commit but has no compatibility marker to distinguish a legitimate same-version CLI rebuild from incompatible source. Candidate `64ee2b59c58e9661fed710e21f206004ad17046a` would reject both and silently accepts a missing reported commit. Additionally, the current Podman path returns on container health without the Docker mTLS identity probe. The desktop owner is revising the local candidate to expose named divergence/unverified states without blocking documented compatible rebuilds, and to handle the Podman observation honestly. This is not acceptance; the revised candidate requires review and exact required checks.
 
@@ -104,7 +103,7 @@ The user-authorized desktop chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` is curre
 
 ## Revised local broker candidate — 2026-11-30
 
-The desktop owner prepared `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` in `/home/marcel/dev/codex-worktrees/baseharbor-0428-271`, on top of `64ee2b59c58e9661fed710e21f206004ad17046a`. It replaces strict commit mismatch rejection with named non-blocking identity states, preserves version incompatibility errors and explicitly marks the Podman health-only path unverified. The author reports gofmt, diff-check and compilation without test execution passed. Independent read-only cross-review of the complete candidate and actual CI impact is underway in desktop chat `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42`; this has not been pushed, run in CI, accepted or merged.
+The desktop owner prepared `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` in `its isolated local worktree`, on top of `64ee2b59c58e9661fed710e21f206004ad17046a`. It replaces strict commit mismatch rejection with named non-blocking identity states, preserves version incompatibility errors and explicitly marks the Podman health-only path unverified. The author reports gofmt, diff-check and compilation without test execution passed. Independent read-only cross-review of the complete candidate and actual CI impact is underway in desktop chat `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42`; this has not been pushed, run in CI, accepted or merged.
 
 ## Independent review — 2026-11-30
 
@@ -112,7 +111,7 @@ Independent review of exact local `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` req
 
 ## Review follow-up prepared — 2026-11-30
 
-The independent reviewer prepared unpushed local `0bc954ab29ef9a7b8f582d498998eb28e04928eb` on `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c`, in `/home/marcel/dev/codex-worktrees/baseharbor-0428-271-review-fixes`. It adds visible warning adapters and focused surface tests, plus additive exact coverage rows. Author reports coverage validation, diff-check and compile-only passed; no tests, CI or push. The static PR planner is resolved but still selects both existing broad Docker and Podman data-capabilities gates, and a separate native resolver picks Docker as its representative. Review the complete candidate and the genuine minimal required coverage; do not publish into a large run or weaken required checks. No acceptance or merge.
+The independent reviewer prepared unpushed local `0bc954ab29ef9a7b8f582d498998eb28e04928eb` on `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c`, in `a separate isolated local worktree`. It adds visible warning adapters and focused surface tests, plus additive exact coverage rows. Author reports coverage validation, diff-check and compile-only passed; no tests, CI or push. The static PR planner is resolved but still selects both existing broad Docker and Podman data-capabilities gates, and a separate native resolver picks Docker as its representative. Review the complete candidate and the genuine minimal required coverage; do not publish into a large run or weaken required checks. No acceptance or merge.
 
 ## Independent static review — 2026-11-30
 
@@ -125,3 +124,10 @@ Read-only analysis of the full `00093abcedbbf7bb5992256bccfe9732d9ecf83f..0bc954
 ## Development reset disposition
 
 Qualify broker build identity on an attributable candidate before reopening review. The previous PR #1820 link referred to a different requirement.
+
+## Preserved unqualified broker work — 2026-12-04
+
+
+The existing local product work is retained for resumption, not acceptance: `64ee2b59c58e9661fed710e21f206004ad17046a` adds strict commit-mismatch rejection; `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` changes this to a named build-identity state; `0bc954ab29ef9a7b8f582d498998eb28e04928eb` adds CLI-visible warning coverage. The commits form the recorded progression from `64ee` to `b52` to `0bc`; `b52cf13` is preserved on `codex/0428-271-broker-build-identity` and `0bc954a` on `codex/0428-271-review-fixes`. These branches are local and unqualified. None of the three commits is an ancestor of live Core `develop` `c84345c08f3077f2d9d574aaee8effecb3736e96`; no exact-current-head Hosted qualification or merge witness exists. Reconcile one candidate to current `develop`, address its documented review/coverage gaps, and verify before returning this card to Ready. No local paths or product completion are asserted.
+
+The earlier wait on catalog card 0428-274 is resolved by the accepted #1822 baseline: its `cmd/baha/app_broker_compat_test.go` gate row is present with Docker and Podman data-capabilities surfaces. This satisfies coverage setup only; it does not qualify broker product behavior or restore the stale Ready state.
