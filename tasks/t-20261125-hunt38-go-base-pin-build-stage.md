@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Pin the sole unpinned Go build-stage image in deploy/control-plane/Dockerfile to an explicit version and digest without changing…
 kanban_title: 0428-309 · pin unpinned Go base image in
 priority: ""
@@ -19,24 +19,26 @@ prs: [mcpdev80/baseharbor#1944]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#1944@e21f97279cadff0ab2133e815971ed6a5e556606"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46306891178", "https://github.com/mcpdev80/baseharbor/actions/runs/46310376414", "https://github.com/mcpdev80/baseharbor/actions/runs/46310394900", "https://github.com/mcpdev80/baseharbor/pull/1942", "https://github.com/mcpdev80/baseharbor/actions/runs/47242359970", "https://github.com/mcpdev80/baseharbor/pull/1944", "https://github.com/mcpdev80/baseharbor/actions/runs/47245126889", "https://github.com/mcpdev80/baseharbor/commit/28a00b7cb72a001a5f9c38f265869d75e1c36a3e"]
-kanban_followup_needed: "Product PR #1944 is merged and its exact head, hosted checks, and Dockerfile build proof are recorded. #1898 is historical and closed unmerged; the authoritative PR association is #1944. The record is ready for the separate acceptance step with its merge witness."
+kanban_followup_needed: ""
 active_pr: 1944
 head_sha: e21f97279cadff0ab2133e815971ed6a5e556606
 ---
 
-- [ ] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [x] t-20261125-hunt38-go-base-pin-build-stage · 0428 hunt H-V38: pin unpinned Go base image in build-stage Dockerfile #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1944](https://github.com/mcpdev80/baseharbor/pull/1944)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46306891178), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46310376414), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46310394900), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1942), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47242359970), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1944), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47245126889), [proof 8](https://github.com/mcpdev80/baseharbor/commit/28a00b7cb72a001a5f9c38f265869d75e1c36a3e)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1944](https://github.com/mcpdev80/baseharbor/pull/1944)  
 **Source:** 
