@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
 kanban_title: 0428-323 · centralize error
 priority: ""
@@ -20,18 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586", "https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1905"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586", "https://github.com/mcpdev80/baseharbor/pull/1901", "https://github.com/mcpdev80/baseharbor/pull/1905", "https://github.com/mcpdev80/baseharbor/actions/runs/47408155404"]
+active_pr: 1905
+head_sha: c509eb9863dba16cc6165245842d3ffa077d1eab
 ---
 
-- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1901,https://github.com/mcpdev80/baseharbor/pull/1905)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1905), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** not set  
@@ -101,3 +102,7 @@ The 2026-12-02 notes below recorded that PR #1905 was open at `3ac151a818a40d73e
 ## Current disposition — 2026-12-04
 
 PR #1905 remains open and unmerged. Preserve its recorded correction scope: remove the lane helper from the product candidate, limit any mapping to the authorized exact paths, and refresh the exact PR head and required Hosted checks. The old head `3ac151a…` and failed runs remain historical evidence; they do not establish current qualification. No acceptance or merge is claimed.
+
+## In-Progress milestone — 2026-12-04
+
+Core PR [#1905](https://github.com/mcpdev80/baseharbor/pull/1905) is open at exact head `c509eb9863dba16cc6165245842d3ffa077d1eab`. This normal update incorporates live Develop `0a2b59af8e65226556ca8a120799508af3f51af4`; the head commit parents are the preceding PR candidate `affa78b70328b3d42ac2fa819bd7ad3e0dc2cffb` and that exact Develop commit. Official pull-request run [47408155404](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404) was created for this exact head and was in progress at the latest check. No terminal outcome or test result is asserted. Earlier successful run `47277017976` is on old head `585162089bdda0bff6430ebff4d64151252007f4` and does not qualify this candidate. This milestone records only the existing 0428-323 scope and current PR/run identity; no product or CI work is authorized by it.
