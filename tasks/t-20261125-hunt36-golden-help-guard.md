@@ -19,17 +19,17 @@ prs: ["mcpdev80/baseharbor#1874"]
 sources: []
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068", "https://github.com/mcpdev80/baseharbor/actions/runs/46859457777"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068", "https://github.com/mcpdev80/baseharbor/actions/runs/46859457777", "https://github.com/mcpdev80/baseharbor/actions/runs/47300577509"]
 blocker: ""
 active_pr: 1874
-head_sha: 4a9485596c537d08b4b6e7e62eb4cd5b508f1b71
-kanban_followup_needed: "The prior local replay is contradicted by exact Hosted evidence and does not establish that Stage2 is unnecessary. PR #1874 is open at head 4a9485596c537d08b4b6e7e62eb4cd5b508f1b71 on develop aba7d39c42822d1f66ab0711cbe6f446cbb742da. Run 47294965489 remains in progress: its Trusted Plan selected only atomic/docker/data-capabilities for the ordinary runtime matrix; Candidate-added checks job 144912264682 is terminal failure because atomic/podman/data-capabilities lacks an executable declaration. The trusted base still classifies internal/cli/cli.go as a shared source. Verify whether the same-PR test coverage path or the existing Stage2 executor can run the exact Podman gate. Keep planned and unaccepted. Do not authorize additional catalog rows or 0428-307 scope."
+head_sha: 83cee60489770f5e7b6833592a25a45fa8ac0226
+kanban_followup_needed: "The earlier Hosted negative on head 4a9485596c537d08b4b6e7e62eb4cd5b508f1b71/run 47294965489 remains historical and is not overwritten. Current PR #1874 is open at exact head 83cee60489770f5e7b6833592a25a45fa8ac0226 on base aba7d39c42822d1f66ab0711cbe6f446cbb742da. Run 47300577509 has Trusted Plan job 144930811405 and Candidate-added checks job 144930920487 successful; the existing Docker and rootless Podman Atomic data-capabilities jobs 144931571388 and 144931571402 are both still in progress. This proves route selection, not runtime success or acceptance. Keep planned and unaccepted pending both terminal gate results. Do not authorize additional catalog rows or 0428-307 scope."
 ---
 
 - [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
