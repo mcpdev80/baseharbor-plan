@@ -153,3 +153,9 @@ Core #1948 is OPEN at exact head `066798ce947b89c519b822535a6173ea8e104e85`, sti
 ## Current handoff — 2026-12-04
 
 [Core #1948](https://github.com/mcpdev80/baseharbor/pull/1948) is now open at `1dfc94209503c51ced2a959ae666ce8f829884e2`. It stays Planned while the existing candidate awaits a current-Develop refresh and exact Hosted qualification.
+
+## Historical commit-divergence RED witness — 2026-12-04
+
+The required different-commit regression was executed in the normal CLI-1 unit shard. Run [47260035116](https://github.com/mcpdev80/baseharbor/actions/runs/47260035116), job [144797036373](https://github.com/mcpdev80/baseharbor/actions/runs/47260035116/job/144797036373), is the historical `pull_request` RED witness. The job log checked out merge commit `e4b5c1a`, merging PR head `52a8cafcd7008a4d910de1aefc3879df01e9e49d` with the then-current Develop base `06e3d41513251cbb8614a4f57c678c0fe047c65e`; the test-only commit `38088b07fcf4a73adab0af50c7ab79eb3bbd160f` is in that PR head's ancestry. `TestVerifyRuntimeBrokerBuildIdentityReportsDifferentConcreteCommits` failed at its behavioral assertion, `same-version broker commit divergence was silently accepted`, rather than at compilation or fixture setup.
+
+The same named test later passed in CLI-1 job [144902037271](https://github.com/mcpdev80/baseharbor/actions/runs/47291860569/job/144902037271) on PR head `1dfc94209503c51ced2a959ae666ce8f829884e2`. These historical RED/GREEN runs establish the regression's execution path and behavior. They do not qualify the current refreshed candidate: PR #1948 remains open, and the card remains Planned until the current-Develop refresh and exact-head Hosted qualification.
