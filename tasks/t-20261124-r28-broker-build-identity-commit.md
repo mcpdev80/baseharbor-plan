@@ -27,13 +27,17 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/pull/1948
   - https://github.com/mcpdev80/baseharbor/actions/runs/47269180635
   - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144852430386
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372599
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372643
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144868445772
 ---
 
 - [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1948](https://github.com/mcpdev80/baseharbor/pull/1948)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1948), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1948), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144852430386), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372599), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372643), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144868445772)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -141,3 +145,8 @@ The earlier wait on catalog card 0428-274 is resolved by the accepted #1822 base
 ## Current active candidate — 2026-12-04
 
 Core PR [#1948](https://github.com/mcpdev80/baseharbor/pull/1948) is open at head `066798ce947b89c519b822535a6173ea8e104e85`; current run [47275524125](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125) is queued, with source-format and Trusted Plan checks not yet complete. Earlier exact candidate run [47269180635](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635) passed at its own head `30420350d2cfde949163fc806eefefebb0cb0efc`; it is prior evidence and does not qualify the new head. The live PR base is `e2d6abec6ee343a7acb40c553b129eba4c58620b`. Keep this card active and unaccepted pending the current exact-head qualification; do not treat unrelated #1820 Perses content as broker delivery.
+
+
+## Current PR position — 2026-12-04
+
+Core #1948 is OPEN at exact head `066798ce947b89c519b822535a6173ea8e104e85`, still based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`; GitHub reports BEHIND current develop after #1952. Exact run [47275524125](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125) is fully SUCCESS: Affected Go packages, CLI-0..3, build/vet/gofmt, both Atomic data-capabilities jobs `144853372599`/`144853372643`, and PR Selected Checks `144868445772` all pass. This qualifies only that exact older head; do not merge it as current. Keep the local candidate preparation separate and require a normal current-base update plus fresh exact-head checks before any integration. No product acceptance or merge is claimed.

@@ -15,7 +15,7 @@ kanban_title: 0428-348 · provider version message
 priority: low
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1891]
+prs: [mcpdev80/baseharbor#1891, mcpdev80/baseharbor#1954]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -30,7 +30,7 @@ blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-ga
 - [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** low  
-    **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+    **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1954](https://github.com/mcpdev80/baseharbor/pull/1954)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1891), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47275470543), [proof 10](https://github.com/mcpdev80/baseharbor/pull/1951), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088423), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088599), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47275470543/job/144852088655), [proof 14](https://github.com/mcpdev80/baseharbor/pull/1954), [proof 15](https://github.com/mcpdev80/baseharbor/commit/fa0a281c433331f05b68f0534e65006c0616c584), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47280214030), [proof 17](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
@@ -40,7 +40,7 @@ blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-ga
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md), [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** low  
-**PRs:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
+**PRs:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1954](https://github.com/mcpdev80/baseharbor/pull/1954)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -141,3 +141,10 @@ Core #1891 remains OPEN at `dd92b9619d70038f86c416a67ac08ffe00cd0432` on base `5
 ## Test-fixture-only follow-up — 2026-12-04
 
 Shared test-fix PR [#1954](https://github.com/mcpdev80/baseharbor/pull/1954) is OPEN at exact head `fa0a281c433331f05b68f0534e65006c0616c584` on base `5907f562962d59cdf82d5245a343f9629ab8e3a0`; its diff is limited to `scripts/test_pr_ci_fallback.py` and `scripts/test_pr_gate_plan.py`. The separately reviewed reproduction reports the prior fixture-only three failures corrected and 243 Python tests passing; no product catalog, planner, or workflow change is included. Exact Hosted run [47280214030](https://github.com/mcpdev80/baseharbor/actions/runs/47280214030) is queued, so qualification is pending. This does not alter #1891 product acceptance or make its still-running Atomic runtime jobs green.
+
+
+## Current exact candidate and fixture follow-up — 2026-12-04
+
+Core #1891 remains OPEN at exact head `dd92b9619d70038f86c416a67ac08ffe00cd0432` on base `5907f562962d59cdf82d5245a343f9629ab8e3a0`. Run [47275470543](https://github.com/mcpdev80/baseharbor/actions/runs/47275470543) is terminal FAILURE: Affected Go packages passed (`144852088423`); only the two known fixture assertions failed (`ci-executor-tests` `144852088599`, `pr-planner-tests` `144852088655`); both selected Atomic data-capabilities runtime jobs passed (`144854609306`, `144854609321`). This is not product acceptance.
+
+Shared test-only correction PR [#1954](https://github.com/mcpdev80/baseharbor/pull/1954) is OPEN at `fa0a281c433331f05b68f0534e65006c0616c584`, based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`; GitHub currently marks it BEHIND. Exact run [47280214030](https://github.com/mcpdev80/baseharbor/actions/runs/47280214030) is still IN_PROGRESS. Source format and Native gate plan have passed; remaining checks are not terminal. Its test-only scope does not change the #1891 product catalog or establish product acceptance.
