@@ -70,7 +70,7 @@ Implement the Owner-approved [target-preset decision](../decisions/2026-11-09-r2
 
 - [PR #1514](https://github.com/mcpdev80/baseharbor/pull/1514) merged as bounded **foundation** into `develop` at `96ee6a9520e9a32c7193e09d113db67945bf81c9`, after [exact-head PR CI #42707150233](https://github.com/mcpdev80/baseharbor/actions/runs/42707150233) passed at `58963750f5976abbb9e50ac62ffa6a90e238892e`.
 - Presets, CLI/Wizard overrides, local protected Target policy edit and fail-closed evaluator are integrated. **Do not equate code merge with complete feature acceptance**: Core-authoritative construction of trusted candidate source provenance, remote operator edit and fully functional protected remote apply are not established by this PR. The evaluator currently refuses restrictive policies when verified evidence is unavailable.
-- Card **0427-186 stays active** until the remaining Core-side source-proof and remote policy pathways are implemented and verified; keep 0427-187 planned separately. No release/tag.
+- Historical state recorded 2026-11-09 (superseded by the later Owner disposition dated 2026-11-21 and recorded in commit [`3178a7c301a0897cafee584779dc25cb9417efa0`](https://github.com/mcpdev80/baseharbor-plan/commit/3178a7c301a0897cafee584779dc25cb9417efa0)): Card **0427-186 stayed active** until the remaining Core-side source-proof and remote policy pathways were implemented and verified; 0427-187 was then planned separately. No release/tag.
 
 ## Owner closure — 2026-11-13
 
@@ -78,7 +78,7 @@ Owner closure: accepted 2026-11-13. The merged preset foundation and its CI are 
 
 ## Reopened after full v0.4.27 audit — 2026-11-13
 
-Merged PR #1514 is documented as a foundation only. Core-verified source provenance and remote editing of existing Target policy are still missing from the accepted task notes and are part of the Maintainer-selected v0.4.27 release scope. Keep open pending implementation/acceptance or a separate explicit scope decision.
+Historical state recorded 2026-11-13 (superseded by the later Owner disposition dated 2026-11-21 and recorded in commit [`3178a7c301a0897cafee584779dc25cb9417efa0`](https://github.com/mcpdev80/baseharbor-plan/commit/3178a7c301a0897cafee584779dc25cb9417efa0)): merged PR #1514 was documented as a foundation only. Core-verified source provenance and remote editing of existing Target policy were still missing from the accepted task notes and were then part of the Maintainer-selected v0.4.27 release scope. The recorded disposition below later deferred this remaining scope; it did not upgrade the #1514 foundation into full feature acceptance.
 
 ## Explicit scope transfer to v0.4.28 — 2026-11-13
 
@@ -89,10 +89,14 @@ Preserve original card ID/number, prior PR and test history. This is a release-s
 
 ## Review findings — 2026-11-21
 
-The exact run is green, but the current candidate is not accepted. Its provenance helper asserts branch, clean-tree, commit, remote and approval facts without verifying them, does not bind the current candidate at the final mutation boundary, and treats a non-empty OCI digest as verified. See [security review evidence](../evidence/closeouts/0427-186-security-review-r1.md). The card is active for a fail-closed correction; do not merge the current head.
+Historical review and lane state before the later Owner disposition (dated 2026-11-21 20:58:18Z, recorded in commit [`3178a7c301a0897cafee584779dc25cb9417efa0`](https://github.com/mcpdev80/baseharbor-plan/commit/3178a7c301a0897cafee584779dc25cb9417efa0) on 2026-11-22; superseded below): the exact run was green, but the current candidate was not accepted. Its provenance helper asserted branch, clean-tree, commit, remote and approval facts without verifying them, did not bind the current candidate at the final mutation boundary, and treated a non-empty OCI digest as verified. See [security review evidence](../evidence/closeouts/0427-186-security-review-r1.md). The card was active for a fail-closed correction; the current head was not to be merged.
 
-active -> blocked: dead owner lane + cross-world security blocker, decision needed
+Historical lane status before that Owner disposition: active -> blocked due to dead owner lane and cross-world security blocker; assignment to Owner in a dedicated worktree was requested, with no lane or second worker.
 
-blocked bleibt: zuweisung an den owner (eigene worktree), keine lane, kein zweiter worker
+Historical closure note before that Owner disposition: after the Owner's merge-free PR close, the card was recorded as blocked (not closed, not accepted), with no worker assigned and no Codeman seat used.
 
-closure disposition recorded after the Owner's own merge-free close; card stays blocked (not closed, not accepted), no worker assigned, no Codeman seat used.
+## Superseding Owner disposition — 2026-11-21 (recorded 2026-11-22)
+
+The later Owner decision deferred 0427-186 from v0.4.28 and closed PR #1588 without merge at preserved head `28842990d8fe86cc9090b1867c6b503b57adccdc`. The four recorded security/design blockers above were not repaired in that seven-file candidate; the Owner deferred the remaining source-ingress and artifact-verification design to separate future scope. Nothing in 0427-186 was accepted as delivered. The canonical Plan disposition is `resolution: dropped` and status `closed`; this records the Owner's scope decision, not a claim that the outstanding feature was implemented.
+
+The already-merged PR #1514 remains only the bounded preset foundation described above. Its CI and foundation are retained; Core-authoritative provenance verification, remote editing and protected remote apply are not claimed complete. The Owner's 2026-11-14 acceptance of 0427-187 remains an independent historical acceptance, issued while 0427-186 was still open; that acceptance does not upgrade 0427-186 or the #1514 foundation.
