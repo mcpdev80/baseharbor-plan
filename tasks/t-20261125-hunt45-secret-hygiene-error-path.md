@@ -25,6 +25,7 @@ evidence:
   - "https://github.com/mcpdev80/baseharbor/pull/1901"
   - "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349"
+  - "https://github.com/mcpdev80/baseharbor-plan/actions/runs/47270710943"
   - "https://github.com/mcpdev80/baseharbor/pull/1911"
   - "https://github.com/mcpdev80/baseharbor/pull/1907"
   - "https://github.com/mcpdev80/baseharbor/pull/1902"
@@ -48,7 +49,7 @@ head_sha: f2be7d04655465e4138250ee9988f95e62344e4e
     <!-- generated:card -->
     **PR:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
     **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1911), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1907), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1902), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 5](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47270710943), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1911), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1907), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1902), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -81,9 +82,7 @@ Secret hygiene on the CLI error path: scrub known secret values from external ru
 
 ## Required checks
 
-- `cmd/baha/dev_access_scrub_test.go`: replace helper-only assertions with `TestDevAccessHumanRevealClearsOwnedRenderBuffer`, `TestDevAccessJSONOmitsPasswordAndClearsOwnedRenderBuffer`, and `TestDevAccessHumanRenderErrorClearsOwnedRenderBuffer`.
-- `internal/runtime/compose_scrub_test.go`: add or correct five named tests, each passing the exact synthetic secret in the actual child environment: `TestComposeDirectOutputScrubsActualChildEnvSecret`, `TestComposeOutputProjectInputScrubsActualChildEnvSecret`, `TestComposeOutputProjectInputProgressScrubsActualChildEnvSecret`, `TestComposeOutputProjectFilesInputEnvScrubsActualChildEnvSecret`, and `TestComposeOutputProjectFilesEnvProgressScrubsActualChildEnvSecret`. Keep `TestComposeScrubNoOpWhenSecretEmpty` as the positive control.
-- `internal/apierror/scrub_test.go`: retain `TestScrubSecretReplacesPoisonedValue` and `TestScrubSecretEmptyInputsAreNoOp` for the helper used by all five sites; keep non-secret diagnostic context in the Compose assertions.
+- In the three existing test files, cover the render-buffer, JSON, error-exit, all five child-process stderr paths, and empty-secret behavior described above. Record the test names used by the final candidate.
 - Bind these ordinary auto-discovered Go tests to the existing `cmd/baha` CLI unit path and affected-Go package path for `internal/apierror` and `internal/runtime`. Bind the four production source rows to the existing Atomic and native Docker/Podman data-capabilities checks. No per-test registration list, workflow edit, new gate, or broad PR matrix.
 - Required evidence is an exact current PR #1911 head, positive and negative planner selection, and passing applicable Hosted checks on that exact head. A skipped, failed or stale check is not a pass. Do not rerun unaffected checks.
 
@@ -139,7 +138,7 @@ The clean replacement PR #1911 must wait for 0428-351 to release the shared scri
 
 ## Verified owner disposition and candidate lineage — 2026-12-04
 
-Owner h629 authorized the card's own coverage rows after #1901 landed. 0428-351 is accepted, and PR #1901 is integrated as `e2d6abec6ee343a7acb40c553b129eba4c58620b`; exact Hosted Validate run `47264268349` succeeded. The shared-file reservation is therefore released for the four exact production sources in this card, and only the data-capabilities routes described above. This receipt does not accept 0428-324.
+Owner h629 authorized the card's own coverage rows after #1901 landed. 0428-351 is accepted, and PR #1901 is integrated as `e2d6abec6ee343a7acb40c553b129eba4c58620b`; its exact Core run `47264268349` and the public Plan acceptance run `47270710943` succeeded. The shared-file reservation is therefore released for the four exact production sources in this card, and only the data-capabilities routes described above. This receipt does not accept 0428-324.
 
 ### Active candidate: #1911
 
