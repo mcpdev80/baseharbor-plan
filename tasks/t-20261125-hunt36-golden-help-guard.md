@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-306 · add golden --help snapshot CI
 priority: ""
@@ -23,16 +23,17 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://gith
 blocker: ""
 active_pr: 1874
 head_sha: 9b50e3470ae2808a113764bdfe8069fe13987b12
+kanban_followup_needed: "The live trusted Stage2 base still lacks an executable Podman declaration for #1874. Local #422 Stage2 candidate 7539e7ba1832de03ba331e3c279119cefb6bbf77 contains the independently reviewed route, but Stage1 remains Root-owned and the route is not integrated. #1874 remains at head 9b50e347 on old base df7b974c; exact run 46859457777 failed Selected Checks and Candidate-added checks. Keep planned until authorized Stage1 qualification/integration, then sync to live develop e2d6abec and requalify."
 ---
 
-- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
