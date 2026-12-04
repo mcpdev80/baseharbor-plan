@@ -9,8 +9,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Correct the source-transfer contract on existing PR #1879 in both English and German so its authentication statuses match the…"
 kanban_title: 0428-346 · source-transfer contract
 priority: normal
@@ -21,19 +21,20 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.com/mcpdev80/baseharbor/actions/runs/46886067661"]
-kanban_followup_needed: "Product preparation may proceed independently. Hosted qualification waits for the 0428-422 route to be available on Core develop; then verify the exact #1879 head through that route."
+active_pr: 1879
+head_sha: 6e1bdff5680b8cb78d1bbfdec729d8fdc943148a
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.com/mcpdev80/baseharbor/actions/runs/46886067661", "https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31", "https://github.com/mcpdev80/baseharbor/actions/runs/47326193598"]
 ---
 
-- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46886067661)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46886067661), [proof 3](https://github.com/mcpdev80/baseharbor/commit/09247746d7d78f7caff18541440e3451cdc0cc31), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47326193598)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** normal  
@@ -118,4 +119,6 @@ Decision: keep PR #1879 open and unaccepted. Clear the released worker owner and
 
 ## Resolved catalog hold; remaining qualification — 2026-12-04
 
-The 2026-12-02 wait for 0428-351/#1901 is historical and resolved: 0428-351 is accepted, #1901 merged as `e2d6abec6ee343a7acb40c553b129eba4c58620b`, and the recorded exact Core and Plan runs succeeded. This releases only that shared-catalog reservation; it does not accept or qualify #1879. The existing card records the #1879 exact-head run `46886067661` with Candidate-added checks and PR Selected Checks failing, while documentation audit and affected Go packages passed. Preserve the two-path product scope and existing branch. The separate 0428-422 trusted route for #1877/#1879 remains the relevant outstanding prerequisite; recheck #1879's current exact head and required focused result through that route before any acceptance. No duplicate PR or broader catalog edit is implied.
+The 2026-12-02 wait for 0428-351/#1901 is historical and resolved. #1901 merged as `e2d6abec6ee343a7acb40c553b129eba4c58620b` and its Core and Plan runs passed. Earlier #1879 run `46886067661` passed documentation and affected Go packages and failed candidate and required checks before the routing work.
+
+Core #1940 and #1958 integrated the 0428-422 route. Existing [PR #1879](https://github.com/mcpdev80/baseharbor/pull/1879) is requalifying in [run 47326193598](https://github.com/mcpdev80/baseharbor/actions/runs/47326193598) at exact head `6e1bdff5680b8cb78d1bbfdec729d8fdc943148a` on Develop `09247746d7d78f7caff18541440e3451cdc0cc31`. Independent review confirmed the English and German contracts and the handler-level assertions for 426 transport, 401 identity and 403 policy denial. The exact plan selects trusted Docker and candidate Podman Data Capabilities. The hosted checks and actual execution are still required for acceptance.

@@ -23,7 +23,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://gith
 blocker: ""
 active_pr: 1874
 head_sha: aef4f417ec36b03d1e4e672477ef9717a2ad7843
-kanban_followup_needed: "PR #1874 remains open at exact head 83cee60489770f5e7b6833592a25a45fa8ac0226 on older base aba7d39c42822d1f66ab0711cbe6f446cbb742da. Exact run 47300577509 completed successfully, including Trusted Plan, Candidate-added checks, and both Docker and rootless Podman Atomic data-capabilities jobs. Keep unaccepted: the PR still needs current-Develop refresh/requalification and a separate review decision. Do not authorize additional catalog rows or 0428-307 scope."
+kanban_followup_needed: "Core #1874 is open at aef4f417ec36b03d1e4e672477ef9717a2ad7843. The tested integration in run 47305609843 used Develop e81f3da0f837efb440092f58750ca08a386765b6 and passed both runtime checks and the required aggregate. Requalify on current Develop and complete independent review before acceptance."
 ---
 
 - [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/planned #view/planned #kind/task
@@ -102,6 +102,6 @@ Exact [Hosted run 47294965489](https://github.com/mcpdev80/baseharbor/actions/ru
 
 ## Live status — 2026-12-04
 
-The original branch has advanced normally to `aef4f417ec36b03d1e4e672477ef9717a2ad7843` with the latest Develop in its ancestry and the six existing #1874 catalog rows. Follow the [current ordinary PR run](https://github.com/mcpdev80/baseharbor/actions/runs/47305609843) for both applicable Data Capabilities runtime results and the required aggregate.
+The original branch advanced normally to `aef4f417ec36b03d1e4e672477ef9717a2ad7843` with the six existing #1874 catalog rows. In [run 47305609843](https://github.com/mcpdev80/baseharbor/actions/runs/47305609843), the actual tested integration `4e862399e26bf3e45e4881f42aa9d1c0b6954f95` joins Develop `e81f3da0f837efb440092f58750ca08a386765b6` and the exact PR head. Docker and rootless Podman Data Capabilities and [the required aggregate](https://github.com/mcpdev80/baseharbor/actions/runs/47305609843/job/144964490378) passed. This is historical qualification because Develop has advanced.
 
-PR [#1874](https://github.com/mcpdev80/baseharbor/pull/1874) remains open at head `83cee60489770f5e7b6833592a25a45fa8ac0226`, based on `aba7d39c42822d1f66ab0711cbe6f446cbb742da` (older than current Develop `e81f3da0f837efb440092f58750ca08a386765b6`). Exact run [47300577509](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509) is terminal success, including Trusted Plan, Candidate-added checks, affected Go packages, CLI shards, and both Docker and rootless Podman data-capabilities jobs. This corrects the stale “runtime jobs in progress” note; it does not establish current-base requalification or acceptance. Keep planned and unaccepted pending current-Develop refresh/requalification.
+The earlier `83cee60489770f5e7b6833592a25a45fa8ac0226` qualification on `aba7d39c42822d1f66ab0711cbe6f446cbb742da` also passed in [run 47300577509](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509). Keep the card Planned pending a new qualification and review of [#1874](https://github.com/mcpdev80/baseharbor/pull/1874) on current Develop.
