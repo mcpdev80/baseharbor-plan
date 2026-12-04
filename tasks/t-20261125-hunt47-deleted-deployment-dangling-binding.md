@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Removing a deployment removes its provider bindings and unreferenced managed instances, so provider-registry.json cannot…"
 kanban_title: 0428-350 · clean bindings of deleted apps
 priority: low
@@ -20,19 +20,20 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966"]
+active_pr: 1903
+head_sha: 6f1110875f70d36b412aa02e610d519675121fc3
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792", "https://github.com/mcpdev80/baseharbor/pull/1951"]
 ---
 
-- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
     **PR:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1951)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** low  
@@ -94,3 +95,7 @@ Run 46314426508 on #1903 also found two separate blocking failures: `PR · Affec
 ## Preserved dependency record
 
 PR #1903 bleibt OPEN auf 5c24d7e3. Run 46826292966 auf diesem Head ist terminal failure bei Trusted Plan und PR Selected Checks; provider_registry.go ist noch nicht klassifiziert, Native data-capabilities wurde übersprungen. Die gemeinsame Catalog-Zeile ist für 0428-351/#1901 reserviert. Nach Abschluss und Freigabe von #351 dieselbe Zeile im bestehenden #1903 ergänzen, current develop normal mergen und exakten Head qualifizieren; den alten Head nicht erneut laufen lassen.
+
+## Current qualification — 2026-12-04
+
+After #1901 was accepted under 0428-351 and the focused Planner route from [#1951](https://github.com/mcpdev80/baseharbor/pull/1951) merged, the existing [#1903](https://github.com/mcpdev80/baseharbor/pull/1903) branch was updated normally to `6f1110875f70d36b412aa02e610d519675121fc3` on `develop` `5907f562962d59cdf82d5245a343f9629ab8e3a0`. The patch distinguishes a successful empty Target inventory from an unavailable inventory, preserves old bindings without an environment when the same application still has a deployment on that Target, and keeps the required named regression. Independent source review and exact local plan resolution passed. The [exact Hosted run](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792) is pending; the card remains active.
