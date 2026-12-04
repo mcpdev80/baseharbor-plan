@@ -20,15 +20,15 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586", "https://github.com/mcpdev80/baseharbor/pull/1901", "https://github.com/mcpdev80/baseharbor/pull/1905", "https://github.com/mcpdev80/baseharbor/actions/runs/47408155404"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46323060446", "https://github.com/mcpdev80/baseharbor/actions/runs/46326951586", "https://github.com/mcpdev80/baseharbor/pull/1901", "https://github.com/mcpdev80/baseharbor/pull/1905", "https://github.com/mcpdev80/baseharbor/actions/runs/47408155404", "https://github.com/mcpdev80/baseharbor/actions/runs/47410309623"]
 active_pr: 1905
-head_sha: c509eb9863dba16cc6165245842d3ffa077d1eab
+head_sha: bef895e4d254fb36c1d4ccb3440e58156a5a1632
 ---
 
 - [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1905), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46326951586), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1905), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -106,3 +106,7 @@ PR #1905 remains open and unmerged. Preserve its recorded correction scope: remo
 ## In-Progress milestone — 2026-12-04
 
 Core PR [#1905](https://github.com/mcpdev80/baseharbor/pull/1905) is open at exact head `c509eb9863dba16cc6165245842d3ffa077d1eab`. This normal update incorporates live Develop `0a2b59af8e65226556ca8a120799508af3f51af4`; the head commit parents are the preceding PR candidate `affa78b70328b3d42ac2fa819bd7ad3e0dc2cffb` and that exact Develop commit. Official pull-request run [47408155404](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404) was created for this exact head and was in progress at the latest check. No terminal outcome or test result is asserted. Earlier successful run `47277017976` is on old head `585162089bdda0bff6430ebff4d64151252007f4` and does not qualify this candidate. This milestone records only the existing 0428-323 scope and current PR/run identity; no product or CI work is authorized by it.
+
+## Candidate update — 2026-12-04
+
+The previous candidate `c509eb9863dba16cc6165245842d3ffa077d1eab` has a terminal RED result in official run [47408155404](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404): targeted CLI-2 job `145304255538` failed because the Registry default used `provider_unavailable`/retryable instead of the expected non-retryable policy denial. That result is retained as historical evidence. The independently reviewed narrow correction is now live in PR #1905 at exact head `bef895e4d254fb36c1d4ccb3440e58156a5a1632`, on unchanged Develop `0a2b59af8e65226556ca8a120799508af3f51af4`. Official pull-request run [47410309623](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623) is in progress with no terminal outcome observed; no success or test result is claimed. The card remains Active and keeps the existing scope.
