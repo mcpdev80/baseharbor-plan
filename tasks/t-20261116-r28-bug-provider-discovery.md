@@ -20,16 +20,16 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46011641329"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46011641329", "https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json", "https://github.com/mcpdev80/baseharbor/pull/1880", "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b", "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349"]
 kanban_owner_hold: true
-kanban_followup_needed: "PR #1880 remains OPEN at 8c7f54b679bc75a258040b5d38c6e84533add7f2 and is BEHIND. Required PR Selected Checks failed in run 46011641329 because the CI migration controller is pinned to 85965486154284d4ae7974573f504002335d4523, whose pr-gate-coverage.json lacks the repositoryinspect mapping; the workflow selects tests from this pinned content, not the candidate catalog. The exact catalog write set is also reserved by 0428-351. Trigger: Owner fixes the controller pin/selection on develop and 0428-351 releases the shared catalog; then resume same PR with normal develop merge and exact-head Hosted qualification. The tmp-cov-fix branch b280787c is one commit ahead but 616 behind develop and modifies only the shared catalog; do not merge it."
+kanban_followup_needed: "PR #1880 remains open at 8c7f54b679bc75a258040b5d38c6e84533add7f2 with the existing Owner hold. The earlier catalog reservation ended with 0428-351 and #1901. A local replay on Develop 357443fc5247e55429b0573f63aa488b64aafbe0 used the effective base controller and still left the three repositoryinspect source files and the regression test unresolved. The existing candidate rows cover Atomic Docker and Podman data-capabilities. Qualification requires the exact trusted source bindings and both intended Native selections, a normal update to current Develop, and the required Hosted regression evidence."
 ---
 
 - [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/planned #view/planned #area/wizard #kind/bug
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329), [proof 2](https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0), [proof 3](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830), [proof 4](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1880), [proof 6](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -73,15 +73,19 @@ Run `baha app init` in original J-Commerce repository and compare Compose images
 
 - Owned files or areas: `internal/repositoryinspect/capability_detection_runtime.go`, `internal/repositoryinspect/compose_analysis.go`, `internal/repositoryinspect/compose_detection.go`, `internal/repositoryinspect/w399_provider_discovery_repro_test.go`.
 - In scope: continue product and deterministic regression work in the existing PR #1880 candidate; finish the documented red-first and provider-detection acceptance evidence on the exact candidate head. Inspect its current hosted `PR · Trusted Plan` failure and verify the existing test selection.
-- Out of scope: `scripts/pr-gate-coverage.json` while 0428-351 owns that shared file, `.github/**`, consent/auth/authorization changes, unrelated provider or wizard refactors, and bypassing Trusted Plan or required CI. Record any exact gate-map delta for integration into the existing PR #1880 after 0428-351 releases the file; if a workflow-owned change is required, report its exact delta without editing it. Continue only the four product/test paths listed above; preserve any existing candidate delta in the shared file without editing it.
+- Out of scope: `.github/**`, consent/auth/authorization changes, unrelated provider or wizard refactors, and bypassing Trusted Plan or required CI. Historical reservation: 0428-351 owned the shared coverage catalog while its correction was active; that caveat ended when #1901 was accepted and integrated as `e2d6abec6ee343a7acb40c553b129eba4c58620b` (run 47264268349). Do not treat that completed reservation as the current blocker. Any exact gate-map delta still needed belongs only in this existing PR after checking current ownership and selection requirements; preserve any existing candidate delta.
 
 ## Dependencies and file ownership
 
-- PR #1880 is the existing candidate; there is no product-code dependency. 0428-351 exclusively owns the shared gate-map file during its active correction; the required mapping contribution is integrated into this same PR after that file is released. Live claim/session reconciliation found no active owner for the stale w399 claim; the current live owner is w605.
+- PR #1880 is the existing candidate; there is no product-code dependency. Historical: 0428-351 temporarily owned the shared gate-map file; #1901 is now accepted and integrated, so that reservation is released. Keep the existing Owner hold unchanged until a normal current-base restack is conflict-free and the exact trusted-plan/test-selector route is demonstrated. Do not infer a new owner or workflow-edit authorization from the released reservation.
 - Coordinate any discovered shared CLI, wizard, lifecycle or provider-file overlap before touching files outside the exact owned list above.
 
 ## Handoff
 
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
-2026-12-02 PO disposition from Flash 2854/2859/2860: w605 is END_DONE and released; product/test files are persisted. Root cause is the Owner-controlled MIGRATION_CONTROLLER pin, not a missing product test. The lane-created tmp-cov-fix branch is not an Owner-authored correction; preserve it but do not merge/integrate it. PR #1880 awaits the Owner controller fix and 0428-351 catalog release.
+2026-12-02 PO disposition from Flash 2854/2859/2860: w605 is END_DONE and released; product/test files are persisted. At that snapshot the card awaited an Owner-controlled MIGRATION_CONTROLLER correction and 0428-351 catalog release. The lane-created tmp-cov-fix branch is not an Owner-authored correction; preserve it but do not merge/integrate it. The controller-pin finding is superseded by the current-base ancestry/selector evidence below; the 0428-351 release is recorded below as completed.
+
+## Live hold refresh — 2026-12-04
+
+0428-351 is accepted and #1901 is integrated as `e2d6abec6ee343a7acb40c553b129eba4c58620b` after successful run [47264268349](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349). In the local replay on Core Develop `357443fc5247e55429b0573f63aa488b64aafbe0`, pinned controller `85965486154284d4ae7974573f504002335d4523` was an ancestor of the effective base. The existing workflow selected the effective base controller. The catalog on that base covers four other repositoryinspect paths. The trusted planner left `capability_detection_runtime.go`, `compose_analysis.go`, `compose_detection.go`, and `w399_provider_discovery_repro_test.go` unresolved. The existing candidate rows select Atomic Docker and Podman data-capabilities and lack the bindings for both intended Native gates. The reviewed four-file product candidate has a conflict-free local projection; the public PR still needs a normal update and a resolved tested integration tree. The Owner hold and the original Hosted and Red-first requirements remain in effect.
