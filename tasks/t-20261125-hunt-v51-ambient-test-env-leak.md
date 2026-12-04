@@ -20,14 +20,16 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md"]
+active_pr: 1892
+head_sha: a3ba82992455f270cc5c867f932f90f802f5abc6
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/47284034704", "https://github.com/mcpdev80/baseharbor/pull/1892"]
 ---
 
 - [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/review #view/review #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
     **Owner:** w410-0428-331-envleak · **Priority:** normal  
     **PR:** [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1892)  
     <!-- /generated:card -->
 
 <!-- generated:card -->
@@ -115,3 +117,8 @@ V2 pool refill: prior owner lane-0428-192-hunt-v51-testenv has no live session, 
 V2-Claim: Dauerhaftes CLAIM_READY von w410 (Handoff 37) bestätigt; Live-Session verifiziert. Produktänderungen erst nach Flash-GO und unabhängiger Prüfung von Owner und Status. .github/** bleibt außerhalb des Scopes.
 
 Review candidate at exact head 3943abdc60. Flash verified the two runs 46276187452 and 46278980349: 11 gates pass; Trusted Plan and PR Selected Checks remain blocked by the trusted-base catalog finding OQ-6, not by product test failures. Evidence is published in the linked akte. No acceptance or merge implied.
+
+
+## Current exact candidate — 2026-12-04
+
+Core #1892 is OPEN on exact head `a3ba82992455f270cc5c867f932f90f802f5abc6`, based on current develop `9805f259044f00843f787fea3874c2a1f0009d25`. The prior `ec711f8bf` candidate has terminal historical results and is superseded. Independent review of the current candidate is APPROVE; this is review disposition only, not product acceptance. Current exact-head Hosted run [47284034704](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704) is queued/in progress, with CLI shards, affected Go, build and Podman runtime jobs running. Keep the existing review status and do not claim qualification until this run reaches terminal status.
