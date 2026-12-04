@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 2 |
-| review | 0 |
+| active | 1 |
+| review | 1 |
 | wait | 3 |
 | blocked | 3 |
 | ready | 9 |
@@ -25,11 +25,12 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261102-rcptlink-task](../tasks/t-20261102-rcptlink-task.md) | Receipt post-run writer: add single `Resolves #<issue>` link to merged PRs so tasklink auto-resolves green | active | not set | ornith (rcptlink) | — | [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267), [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268), [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269), [baseharbor#1270](https://github.com/mcpdev80/baseharbor/pull/1270), [baseharbor#1271](https://github.com/mcpdev80/baseharbor/pull/1271), [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274), [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275) |
-| [t-20261204-pr1914-planner-fixture](../tasks/t-20261204-pr1914-planner-fixture.md) | 0428-427 · isolate PR 1914 fixture | active | not set | — | — | [baseharbor#1960](https://github.com/mcpdev80/baseharbor/pull/1960) |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261204-pr1914-planner-fixture](../tasks/t-20261204-pr1914-planner-fixture.md) | 0428-427 · isolate PR 1914 fixture | review | not set | — | — | [baseharbor#1960](https://github.com/mcpdev80/baseharbor/pull/1960) |
 
 ## Waiting for resources
 

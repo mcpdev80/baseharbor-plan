@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Keep the existing fail-closed planner regression meaningful when the integrated Core catalog legitimately registers the runtime…
 kanban_title: "0428-427 · isolate PR 1914 fixture"
 priority: ""
@@ -20,20 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1960
-head_sha: cbc73551c21f41a952098171edd72f91ce08ef56
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1960", "https://github.com/mcpdev80/baseharbor/actions/runs/47349595125", "https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145093307297"]
+merge_heads: [mcpdev80/baseharbor#1960@cbc73551c21f41a952098171edd72f91ce08ef56]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1960", "https://github.com/mcpdev80/baseharbor/actions/runs/47349595125", "https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145098436338", "https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145099196074", "https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145110328110", "https://github.com/mcpdev80/baseharbor/commit/14bb6b983bec8e9ed8422e1daa4e1e7490eb5c81", "https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145093307297"]
 kanban_scope: [scripts/test_pr_gate_plan.py]
 ---
 
-- [ ] t-20261204-pr1914-planner-fixture · 0428-427 · isolate PR 1914 fixture #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
+- [ ] t-20261204-pr1914-planner-fixture · 0428-427 · isolate PR 1914 fixture #task #release/v0-4-28 #status/review #view/review #area/ci #kind/maintenance
     <!-- generated:card -->
     **PR:** [baseharbor#1960](https://github.com/mcpdev80/baseharbor/pull/1960)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1960), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145093307297)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1960), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145098436338), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145099196074), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145110328110), [proof 6](https://github.com/mcpdev80/baseharbor/commit/14bb6b983bec8e9ed8422e1daa4e1e7490eb5c81), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145093307297)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
@@ -70,4 +69,4 @@ Keep the existing fail-closed planner regression meaningful when the integrated 
 ## Public status history and evidence
 
 - Core #1914 head `36f82571f31b0dec292f6978f55dcbd2ce342a3f` on Develop `95f57dcf7f18d90bf786bb86de717755f548e85e` ended run `47348150455` in failure solely because `test_new_cmd_entrypoint_and_sensitive_runtime_api_stay_fail_closed` failed in [planner job 145093307297](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145093307297); the dependent [Required aggregate 145103665968](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145103665968) failed too. The actual [Docker Data Capabilities job 145094301321](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145094301321) passed, as did affected Go packages, Public Contracts and documentation checks. The integrated tree contains the legitimate handler catalog row, so the negative test must use an isolated unregistered fixture.
-- Core #1960 contains only the fixture correction at exact head `cbc73551c21f41a952098171edd72f91ce08ef56` on `95f57dcf7f18d90bf786bb86de717755f548e85e`. In run `47349595125`, Trusted Plan and [planner tests 145098436338](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145098436338), CI Policy, Executor, Receipt, Candidate and Demo Pin checks passed; the existing [Docker Data Capabilities job 145099196074](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145099196074) remains in progress. No acceptance is recorded before the full selected run and required aggregate finish.
+- Core #1960 contains only the fixture correction at exact head `cbc73551c21f41a952098171edd72f91ce08ef56` on `95f57dcf7f18d90bf786bb86de717755f548e85e`. Its complete Hosted run [47349595125](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125) passed: the existing planner regression [145098436338](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145098436338), selected Docker Data Capabilities gate [145099196074](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145099196074) (actual runtime execution, 14:04:01–14:21:27 UTC), and Required aggregate [145110328110](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125/job/145110328110) (App 15368) all succeeded. The protected merge [14bb6b983bec8e9ed8422e1daa4e1e7490eb5c81](https://github.com/mcpdev80/baseharbor/commit/14bb6b983bec8e9ed8422e1daa4e1e7490eb5c81) has exact parents `95f57dcf7f18d90bf786bb86de717755f548e85e` and the reviewed #1960 head; the merge tree is identical to that tested head. This card is moved to Review for independent acceptance only; it is not accepted here. 0428-343 remains waiting on this card, and #1914 has not been requalified.
