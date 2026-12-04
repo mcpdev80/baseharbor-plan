@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 3 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 9 |
+| ready | 10 |
 | queued | 25 |
 | waiting | 187 |
 | backlog | 7 |
@@ -72,13 +72,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt45-secret-hygiene-error-path](../tasks/t-20261125-hunt45-secret-hygiene-error-path.md) | CLI: scrub external runtime stderr and clear the owned reveal buffer | ready | not set | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911) |
 | [t-20261125-hunt47-write-stamp-json-version](../tasks/t-20261125-hunt47-write-stamp-json-version.md) | 0428 hunt H-V47: versioned state does not identify the release that wrote it | ready | low | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | — |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | normal | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
-| [t-20261128-hunt48-unify-runtime-error-envelope](../tasks/t-20261128-hunt48-unify-runtime-error-envelope.md) | 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses | ready | not set | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914) |
+| [t-20261128-hunt48-unify-runtime-error-envelope](../tasks/t-20261128-hunt48-unify-runtime-error-envelope.md) | 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses | ready | not set | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md), [t-20261204-runtime-openapi-trusted-route](../tasks/t-20261204-runtime-openapi-trusted-route.md) (open) | [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914) |
+| [t-20261204-runtime-openapi-trusted-route](../tasks/t-20261204-runtime-openapi-trusted-route.md) | CI: verify the Runtime API OpenAPI contract | ready | normal | — | — | — |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 79 open, 351 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 80 open, 351 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

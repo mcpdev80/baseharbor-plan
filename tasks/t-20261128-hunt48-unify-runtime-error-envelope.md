@@ -13,7 +13,7 @@ kanban_lane: ready
 kanban_summary: "For synchronous runtime-resource HTTP endpoint error responses, replace the private RFC-7807-style envelope with BaseHarbor's…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
-depends_on: [t-20261125-hunt47-version-gate-error-surface]
+depends_on: [t-20261125-hunt47-version-gate-error-surface, t-20261204-runtime-openapi-trusted-route]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1914"]
 sources: []
@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
-kanban_scope: [internal/runtimeresourceapi/handler.go, internal/runtimeresourceapi/handler_test.go, internal/apierror/error.go, spec/runtime-api/v1/openapi.yaml, docs/reference/runtime-resource-api.md, docs/de/reference/runtime-resource-api.md, scripts/pr-gate-coverage.json]
+kanban_scope: [internal/runtimeresourceapi/handler.go, internal/runtimeresourceapi/handler_test.go, internal/apierror/error.go, spec/runtime-api/v1/openapi.yaml, docs/reference/runtime-resource-api.md, docs/de/reference/runtime-resource-api.md, scripts/pr-gate-coverage.json, contracts/runtime_resource_openapi_contract_test.go]
 kanban_acceptance: ["For the existing #1914 PR, canonicalize synchronous runtime-resource endpoint HTTP errors across the two handler package files and three OpenAPI/EN/DE contract files in this card, with only the separately specified shared 422 taxonomy addition in apierror/error.go; preserve current HTTP statuses, public meanings and security boundaries.", "Keep the nested asynchronous Operation.error Problem payload and its OpenAPI schema unchanged; retain existing focused endpoint error coverage including the HTTP 422 unprocessable case, and cover a controlled, safe internal-failure HTTP 500 response.", "Add exactly one same-PR source coverage component for internal/runtimeresourceapi/handler.go on the existing integration/static/public-contracts surface, coordinated with the shared coverage owner; preserve the trusted internal/apierror/error.go catalog row and every gate it selects when that file is in the final diff. Do not add a separate apierror coverage row or native/runtime surface.", "Use the existing PR · Affected Go packages and PR · Public Contracts checks on the exact candidate head. For the verified handler+apierror source projection the current trusted planner selects atomic/docker/data-capabilities plus integration/static/public-contracts, with no native binding; calculate the actual final plan and retain precisely its selected checks. Do not suppress a selected check or add an unselected native route. No workflow/gate additions, acceptance or merge."]
 kanban_followup_needed: ""
 active_pr: 1914
@@ -31,14 +31,15 @@ head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
 - [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
-    **Prerequisites accepted**  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261204-runtime-openapi-trusted-route](t-20261204-runtime-openapi-trusted-route.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261204-runtime-openapi-trusted-route](t-20261204-runtime-openapi-trusted-route.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
 **Priority:** not set  
 **PRs:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
@@ -61,7 +62,7 @@ For synchronous runtime-resource HTTP endpoint error responses, replace the priv
 
 - Product code and focused package tests: `internal/runtimeresourceapi/handler.go` and `internal/runtimeresourceapi/handler_test.go`.
 - The only permitted shared-taxonomy exception is `internal/apierror/error.go`: add the existing HTTP-422 class as `CodeUnprocessableEntity` with wire value `unprocessable`, `defaultStatus` 422, and `defaultMessage` `unprocessable request`. Use this shared code in both existing unsupported-operation response paths; do not add a handler-local code or change any other `apierror` behavior.
-- Contract: only `spec/runtime-api/v1/openapi.yaml`, `docs/reference/runtime-resource-api.md`, and `docs/de/reference/runtime-resource-api.md`. Model synchronous endpoint errors with the canonical envelope while retaining the existing nested `Operation.error` Problem schema and payload.
+- Contract: `spec/runtime-api/v1/openapi.yaml`, `docs/reference/runtime-resource-api.md`, and `docs/de/reference/runtime-resource-api.md`. Model synchronous endpoint errors with the canonical envelope while retaining the existing nested `Operation.error` Problem schema and payload. Add one focused Go contract test in `contracts/runtime_resource_openapi_contract_test.go` against the embedded specification.
 - Update every synchronous runtime-resource handler error currently emitted through `writeProblem`; remove that helper if no longer used. Do not migrate persisted operation-error serialization.
 - Coverage addition: exactly one source component for `internal/runtimeresourceapi/handler.go` with surface `source.gate.integration.static.public.contracts`, added to the same #1914 candidate and coordinated with the shared coverage owner. No native-check entries or runtime surfaces.
 - Out of scope: any change to the trusted base catalog row for `internal/apierror/error.go` or its gate surfaces; application-runtime and application-secret API handlers, pagination, auth/authorization changes, `.github/**`, candidate manifests, workflow changes, other catalog/planner changes, and #1879/0428-346 source-transfer work.
@@ -77,12 +78,12 @@ For synchronous runtime-resource HTTP endpoint error responses, replace the priv
 ## Required checks
 
 - Hosted Go unit checks for `internal/runtimeresourceapi` and any changed `internal/apierror` package, exact test IDs recorded in the handoff.
-- Existing Hosted OpenAPI and English/German documentation checks for the changed contract paths.
+- After [0428-426](t-20261204-runtime-openapi-trusted-route.md), the existing `PR · Public Contracts` check and its `./contracts/...` suite must execute the named OpenAPI contract test on the exact candidate. Verify the synchronous error response schema and the existing asynchronous `Operation.error` Problem reference. Run the existing documentation checks for the English and German changes.
 - No Docker/Podman runtime gate is needed for this HTTP serialization-only change unless current trusted path selection requires it; do not suppress a trusted required check.
 
 ## Dependencies and file ownership
 
-- Owned write set: the two code/test package paths and three contract/documentation paths listed above.
+- Owned write set: the listed handler and taxonomy paths, contract document and test, English/German docs and the single authorized handler coverage row. The prerequisite owns the two planner files separately.
 - `spec/runtime-api/v1/openapi.yaml` and `docs/reference/runtime-resource-api.md` are shared with 0428-344; 0428-344 depends on this card and must not dispatch until this contract lands.
 - No overlap with 0428-324's `internal/apierror/scrub.go` and scrub tests.
 

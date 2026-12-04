@@ -1,0 +1,69 @@
+---
+id: t-20261204-runtime-openapi-trusted-route
+card_number: "0428-426"
+card_short_title: "route Runtime API OpenAPI"
+type: bug
+areas: [ci, testing]
+release: v0.4.28
+version: ""
+parent: v0.4.28
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: The trusted PR planner can classify a change to the canonical Runtime API OpenAPI file and run the existing Public Contracts…
+kanban_title: 0428-426 · route Runtime API OpenAPI
+priority: normal
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1914", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py"]
+kanban_scope: [scripts/pr-gate-plan.py, scripts/test_pr_gate_plan.py]
+---
+
+- [ ] t-20261204-runtime-openapi-trusted-route · CI: verify the Runtime API OpenAPI contract #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
+    <!-- generated:card -->
+    **Priority:** normal  
+    **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1914), [proof 2](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py), [proof 3](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Required by:** [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
+**Priority:** normal  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+The trusted PR planner can classify a change to the canonical Runtime API OpenAPI file and run the existing Public Contracts checks. On `67b33edca4d39848231b30fe68dcf632d52f5367`, that path is reported as unknown impact for the existing runtime-resource error correction in [0428-343](t-20261128-hunt48-unify-runtime-error-envelope.md).
+
+## Scope
+
+- Classify only `spec/runtime-api/v1/openapi.yaml` in `scripts/pr-gate-plan.py`. Use the existing `integration/static/public-contracts` gate and its existing source-contract validation.
+- Add focused cases to `scripts/test_pr_gate_plan.py`. Preserve every other trusted route, unknown-impact decision, and required check. The OpenAPI document, handler, catalog, workflows and gate definitions stay in their existing scopes.
+
+## Acceptance
+
+- The exact OpenAPI path resolves with the existing Public Contracts and source-contract checks. An unrelated neighboring specification remains unresolved, and the change does not add a runtime gate.
+- Independent review and exact-head Hosted planner and required checks pass for the route patch. After integration, the exact #1914 PR selects Public Contracts using the updated trusted base. The actual error-envelope schema and behavior are verified under 0428-343.
+
+## Required checks
+
+- Test binding is normal discovery in the existing Python planner test suite. Record both test names, the exact route PR head and Hosted results.
+- Use the existing `PR · Validation · pr-planner-tests` and `PR Selected Checks`. Link the trusted plan and eventual Public Contracts result for #1914 separately from the route patch's own checks.
+
+## Dependencies and scope
+
+- This is a technical prerequisite for 0428-343. Coordinate its two shared planner files with other active planner fixes.
+
+## Public status history and evidence
+
+- The affected Core product PR is [#1914](https://github.com/mcpdev80/baseharbor/pull/1914). Its runtime-resource contract and implementation remain in that PR.
