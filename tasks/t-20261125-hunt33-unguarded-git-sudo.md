@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Guard the remaining direct host-side Git and sudo executions so missing prerequisites produce clear, actionable errors before…"
 kanban_title: 0428-294 · hunt33-unguarded-git-sudo
 priority: ""
@@ -19,7 +19,7 @@ prs: [mcpdev80/baseharbor#1908, mcpdev80/baseharbor#1947]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/46328195859
   - https://github.com/mcpdev80/baseharbor/actions/runs/47254259089
@@ -39,16 +39,18 @@ kanban_owner_hold: false
 merge_heads: ["mcpdev80/baseharbor#1908@e31f76d53d53b0404384e1f6686d32dfbb8d3151", "mcpdev80/baseharbor#1947@e83a185324c672ce450aec5f5ff2aa3666d33892"]
 ---
 
-- [ ] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261125-hunt33-unguarded-git-sudo · 0428 hunt H-V33: hunt33-unguarded-git-sudo #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908), [baseharbor#1947](https://github.com/mcpdev80/baseharbor/pull/1947)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46328195859), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777560931), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561081), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561020), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144777561051), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47254259089/job/144779290912), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1947), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144793420084), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144793420109), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144793420115), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144793420116), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144795142310)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908), [baseharbor#1947](https://github.com/mcpdev80/baseharbor/pull/1947)  
 **Source:** 
@@ -131,4 +133,11 @@ The delivery chain is bound to the exact reviewed heads: Core #1908 `e31f76d53d5
 
 Follow-up Core #1947 was reviewed at exact head `e83a185324c672ce450aec5f5ff2aa3666d33892`, based on `15258fe30889ce92cbc3d174dfeb30a24cdf8b2c`, and merged to `develop` as `06e3d41513251cbb8614a4f57c678c0fe047c65e`. Hosted run [47258951385](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385) succeeded. Its exact named regressions passed: `TestEnsureUnprivilegedSudoAvailableAllowsRootWithoutSudo` in [CLI-3 job 144793420116](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144793420116), `TestEnsureUnprivilegedSudoAvailableFailsWithoutSudo` in [CLI-1 job 144793420109](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144793420109), and `TestWriteSystemHostsFailsBeforeRunWhenSudoMissing` in [CLI-0 job 144793420115](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144793420115). The [strict required-check job 144795142310](https://github.com/mcpdev80/baseharbor/actions/runs/47258951385/job/144795142310) passed. The root branch is tested deterministically with effective UID 0 while the production runner remains unprivileged; no actual root host write is claimed. The no-sudo production-path refusal remains independently exercised.
 
-Canonical PR references and `merge_heads` now contain exactly #1908 at its reviewed head and #1947 at its reviewed head. Stage A leaves the card in Review with an empty resolution pending generated merge witnesses.
+Canonical PR references and `merge_heads` now contain exactly #1908 at its reviewed head and #1947 at its reviewed head. Stage A left the card in Review with an empty resolution pending generated merge witnesses; Stage B below records their verification and acceptance.
+
+
+## Stage B — witnessed acceptance
+
+The generated merge witnesses confirm the exact reviewed heads and integrations: #1908 head `e31f76d53d53b0404384e1f6686d32dfbb8d3151` merged as `c84345c08f3077f2d9d574aaee8effecb3736e96`; #1947 head `e83a185324c672ce450aec5f5ff2aa3666d33892` merged as `06e3d41513251cbb8614a4f57c678c0fe047c65e`. The latter witness also matches the supplied merge receipt.
+
+The exact-head Hosted evidence recorded above satisfies the remaining root-branch regression: the deterministic effective-UID root test passed, while the independent unprivileged missing-`sudo` rejection and production-path write refusal also passed. The earlier #1908 CLI-2 skip remains recorded as a skip and is not counted as a pass. No actual root host write is claimed. With both exact merge witnesses and required checks verified, this card is accepted and closed.
