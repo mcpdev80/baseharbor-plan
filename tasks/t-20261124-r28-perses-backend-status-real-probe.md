@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "One definition of the \"real HTTP probe\" behind the Perses three-state status. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-263 · status probe not the verifier
 priority: high
@@ -19,24 +19,24 @@ prs: ["mcpdev80/baseharbor#1887"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46670885564", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46670885564", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1887", "https://github.com/mcpdev80/baseharbor/actions/runs/47251365694", "https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144767739793", "https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144768410372", "https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144768410405", "https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144768410479", "https://github.com/mcpdev80/baseharbor/actions/runs/47231766053/job/144700501909", "https://github.com/mcpdev80/baseharbor/actions/runs/47231776794/job/144700574391"]
+merge_heads: ["mcpdev80/baseharbor#1887@43c5c792b66cf80b79df3de327eb621599817419"]
 ---
 
-- [ ] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/metrics #area/observability #kind/bug
+- [x] t-20261124-r28-perses-backend-status-real-probe · PersesBackendAnswersStatusNow runs the dashboard build while the app-status comment names VerifyPersesInfraDashboard as the real probe. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-381-followup-qualification-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1887), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47251365694), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144767739793), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144768410372), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144768410405), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47251365694/job/144768410479), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47231766053/job/144700501909), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47231776794/job/144700574391)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md)  
 **Required by:** [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md), [t-20261124-r28-perses-two-status-faces-disagree](t-20261124-r28-perses-two-status-faces-disagree.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1887](https://github.com/mcpdev80/baseharbor/pull/1887)  
 **Source:** 
@@ -94,3 +94,11 @@ Depends on blocked card 0428-327 for the Owner-scope zsh/fish runner correction.
 ## Current CI dependency
 
 The [exact #1887 run](https://github.com/mcpdev80/baseharbor/actions/runs/46670885564) failed in Affected Go packages because its runner lacked zsh. Track that prerequisite directly as [0428-420](t-20261202-affected-go-shells.md). The separate 0428-327 orphan-collection change shares this CI requirement and supplies no behavior used by the Perses probe. Keep the existing probe acceptance criteria and Owner workflow scope.
+
+## Stage A — exact evidence bound for acceptance review
+
+The sole delivery PR is #1887 at head `43c5c792b66cf80b79df3de327eb621599817419`, based on `451db75f28fbf729016013025fddb2d473cf6138` and merged as `f47240869dbb4dd86ba36768429454ea320cbf5d`. The independent exact-head code review approved this revision. On the exact PR run 47251365694, `PR · Affected Go packages` job 144767739793 completed successfully; its unfiltered affected-package command passed `cmd/baha` and `internal/metrics`, which contains `TestPersesBackendAnswersStatusVerifierFailsClosedOnDeniedPerSeriesQuery` (TLS test server returns HTTP 401) and `TestPersesBackendAnswersStatusVerifierVerifiedOverPerSeriesProbe` (answering positive case with all four exact panel queries). The same run completed the selected `atomic/docker/data-capabilities` gate (job 144768410372), Docker observability gate (144768410405), and Podman observability gate (144768410479) with `RESULT PASS`. Run 47251365694 is terminal success. The separate #1890/#1891 runs recorded on 0428-420 prove the runner prerequisite; #1891's unrelated native route issue remains with 0428-422.
+
+## Stage B — acceptance
+
+Accepted after exact merge witness #1887 head `43c5c792b66cf80b79df3de327eb621599817419` → merge `f47240869dbb4dd86ba36768429454ea320cbf5d`, successful exact-head Affected Go run, independent code approval, and successful selected Docker data-capabilities, Docker observability, and Podman observability gates. Prerequisites 0428-186 and 0428-420 are accepted. No verified-only predicate, status classification, or authorization boundary was changed by this PR.
