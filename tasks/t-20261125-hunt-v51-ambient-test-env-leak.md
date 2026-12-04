@@ -23,7 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/47284034704", "https://github.com/mcpdev80/baseharbor/actions/runs/47288120835", "https://github.com/mcpdev80/baseharbor/actions/runs/47292137473"]
 ---
 
-- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/planned #view/ready #area/lifecycle #area/test-isolation #kind/task
+- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/planned #view/ready #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  

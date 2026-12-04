@@ -20,8 +20,6 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1866
-head_sha: d4609d35f2d654e2c14abef27cf718996b73c28c
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f", "https://github.com/mcpdev80/baseharbor-demo/pull/193", "https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006", "https://github.com/mcpdev80/baseharbor/pull/1866", "https://github.com/mcpdev80/baseharbor/actions/runs/47278842171"]
 ---
 
@@ -108,6 +106,6 @@ Qualification remains open for real, separate reasons. #1866 is still OPEN and c
 The shared Demo runtime fixture source is Demo PR [#193](https://github.com/mcpdev80/baseharbor-demo/pull/193), which passed exact-head run [47274591554](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47274591554) at `ab4bf491a1af8cd8da84690f8133fc763e70ef17` and merged into Demo `develop` as `dae6f80de75dea0daeec98fe53e9488cfce70464` (tree `83640256c18aacc1d82ac11fc9745e3d43f97f91`; parents are prior Demo develop `3bd8fbe6abd4e5f41dc5d59ce214d30ce27284a9` and the exact PR head). The Demo shared fixture qualification is now complete. This does not resolve #1866’s failed selected Atomic runtime checks and does not qualify its Core candidate; keep both Atomic and both Native routes plus required exact-head checks in place. It is not a formal product dependency on Core #1812.
 
 
-## Current active candidate — 2026-12-04
+## Historical candidate snapshot — 2026-12-04
 
-Core #1866 is OPEN at exact head `d4609d35f2d654e2c14abef27cf718996b73c28c`, based on current `develop` `5907f562962d59cdf82d5245a343f9629ab8e3a0`. Exact-head Hosted run [47278842171](https://github.com/mcpdev80/baseharbor/actions/runs/47278842171) is still in progress. This current candidate supersedes the older `5974c2d…` / `46185490062` snapshot; the historical Atomic failures and Native passes remain historical evidence only. Keep both Atomic and both Native routes and all required checks; no acceptance is claimed.
+Core #1866 advanced beyond exact head `d4609d35f2d654e2c14abef27cf718996b73c28c`; its recorded Hosted run [47278842171](https://github.com/mcpdev80/baseharbor/actions/runs/47278842171) is now completed. There is no active Hosted PR run represented by this card. Keep the existing PR and historical evidence linked above; this snapshot is not a current candidate or acceptance claim. The card remains Planned until fresh exact-current-Develop qualification and required checks are recorded.
