@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: "Replace the runtime-resource API's private RFC-7807-style error object with BaseHarbor's canonical apierror.Error JSON envelope…"
+kanban_summary: "For synchronous runtime-resource HTTP endpoint error responses, replace the private RFC-7807-style envelope with BaseHarbor's…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["Inspect exact open PR #1914 head 381f937f3305f314a414cc3df97ac8080c3cfd06 against card 0428-343. Review the error-envelope implementation and its tests/spec/docs against the card requirements; report concrete correctness, compatibility, or contract gaps to Planning, and identify any out-of-scope paths.", "Keep dependency on 0428-351 unchanged and distinguish product findings from the existing Trusted Plan/coverage failure. Read-only source/Plan/GitHub inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_scope: [internal/runtimeresourceapi/handler.go, internal/runtimeresourceapi/handler_test.go, spec/runtime-api/v1/openapi.yaml, docs/reference/runtime-resource-api.md, docs/de/reference/runtime-resource-api.md, scripts/pr-gate-coverage.json]
+kanban_acceptance: ["For the existing #1914 PR, canonicalize synchronous runtime-resource endpoint HTTP errors across the exact two package files and three OpenAPI/EN/DE contract files in this card; preserve current HTTP statuses, public meanings and security boundaries.", "Keep the nested asynchronous Operation.error Problem payload and its OpenAPI schema unchanged; add or retain focused coverage for endpoint error classes and a controlled, safe internal-failure HTTP 500 response.", "Add exactly one same-PR source coverage component for internal/runtimeresourceapi/handler.go on the existing integration/static/public-contracts surface, coordinated with the shared coverage owner; do not add native/runtime surfaces or change trusted internal/apierror/error.go coverage.", "Use the existing PR · Affected Go packages and PR · Public Contracts checks on the exact candidate head; retain all trusted checks required by the unchanged internal/apierror/error.go row. No workflow/gate additions, acceptance or merge."]
 kanban_followup_needed: ""
 active_pr: 1914
 head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
@@ -45,9 +45,9 @@ head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
 **Source:** 
 <!-- /generated:links -->
 
-## PO disposition — wait for shared source coverage (Handoff 699, 2026-11-30)
+## Completed read-only review round — Handoff 699 (2026-11-30)
 
-PR [#1914](https://github.com/mcpdev80/baseharbor/pull/1914) is open at `381f937f3305f314a414cc3df97ac8080c3cfd06`. Exact Hosted run [46386762945](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945) fails Trusted Plan and PR Selected Checks because its changed `internal/apierror/error.go` and `internal/runtimeresourceapi/handler.go` sources lack catalog rows. It does not fail because of the separate unregistered `develop` files `cmd/baha/dev_hosts.go` or `internal/development/pinned_git_archive.go`; those were not named in the run diagnostic. Wait for the exact two path-specific rows to land through the shared catalog owner PR #1901; then rebase/merge current develop normally, rerun affected Hosted gates on the exact candidate, and obtain independent review before acceptance. No package wildcard, merge, or acceptance.
+The completed read-only round inspected PR [#1914](https://github.com/mcpdev80/baseharbor/pull/1914) at head `381f937f3305f314a414cc3df97ac8080c3cfd06`. Exact Hosted run [46386762945](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945) failed Trusted Plan and PR Selected Checks because `internal/apierror/error.go` and `internal/runtimeresourceapi/handler.go` lacked source rows. The separate unregistered `develop` files `cmd/baha/dev_hosts.go` and `internal/development/pinned_git_archive.go` were not named in that diagnostic. That review round is complete and retained here; its proposed runtime surfaces are not carried forward. The follow-up below uses the existing Static Public Contracts surface for the handler and the existing affected-package check for Go behavior.
 
 ## Owner decision — 2026-11-25
 
@@ -55,22 +55,23 @@ Before v1.0, BaseHarbor may make breaking API-contract changes; no migration or 
 
 ## Goal
 
-Replace the runtime-resource API's private RFC-7807-style error object with BaseHarbor's canonical `apierror.Error` JSON envelope (`code`, `message`) before v1.0. Preserve the current status codes and security boundaries.
+For synchronous runtime-resource HTTP endpoint error responses, replace the private RFC-7807-style envelope with BaseHarbor's canonical `apierror.Error` JSON envelope (`code`, `message`) before v1.0. Preserve current HTTP status codes, public meanings and security boundaries. The nested asynchronous `Operation.error` value is a separate persisted Problem contract and remains unchanged.
 
 ## Scope
 
-- Product code: `internal/runtimeresourceapi/handler.go` and its focused package tests. Add a narrowly scoped `apierror` code only if the existing taxonomy cannot represent a response correctly; do not alter unrelated API handlers.
-- Contract: `spec/runtime-api/v1/openapi.yaml`, `docs/reference/runtime-resource-api.md`, and `docs/de/reference/runtime-resource-api.md`.
-- Update every runtime-resource handler error currently emitted through `writeProblem`; remove that helper if no longer used.
-- Out of scope: application-runtime and application-secret API handlers, pagination, auth/authorization changes, `.github/**`, and unrelated CI workflow or catalog changes. Exact coverage rows required for this PR may be included in the same PR, coordinated with the shared-catalog owner and reviewed against the touched paths.
+- Product code and focused package tests: only `internal/runtimeresourceapi/handler.go` and `internal/runtimeresourceapi/handler_test.go`.
+- Contract: only `spec/runtime-api/v1/openapi.yaml`, `docs/reference/runtime-resource-api.md`, and `docs/de/reference/runtime-resource-api.md`. Model synchronous endpoint errors with the canonical envelope while retaining the existing nested `Operation.error` Problem schema and payload.
+- Update every synchronous runtime-resource handler error currently emitted through `writeProblem`; remove that helper if no longer used. Do not migrate persisted operation-error serialization.
+- Coverage addition: exactly one source component for `internal/runtimeresourceapi/handler.go` with surface `source.gate.integration.static.public.contracts`, added to the same #1914 candidate and coordinated with the shared coverage owner. No native-check entries or runtime surfaces.
+- Out of scope: `internal/apierror/error.go` (retain its trusted base row and all selected Docker/Podman data-capabilities checks), application-runtime and application-secret API handlers, pagination, auth/authorization changes, `.github/**`, candidate manifests, workflow changes, other catalog/planner changes, and #1879/0428-346 source-transfer work.
 
 ## Acceptance
 
-- Every runtime-resource error response uses the canonical `{ "code": "...", "message": "..." }` shape; retain its existing HTTP status and intended public meaning.
-- Error codes are stable and selected consistently by class. Messages are safe for clients; internal causes, credentials, and implementation details remain unexposed.
-- Focused tests cover each distinct error class/status, including malformed requests, missing idempotency key, forbidden, not-found, unsupported operation, and internal failure. Tests assert both HTTP status and JSON envelope and prove `Cause`/`Status` are not serialized.
-- OpenAPI and English/German docs describe the same envelope, code semantics, and status behavior; no RFC-7807 response remains documented for this API.
-- Existing package tests are selected by Hosted CI for these Go paths; documentation/OpenAPI validation runs through existing Hosted jobs. No local test execution, workflow changes, or unrelated gate expansion.
+- Every synchronous runtime-resource endpoint error uses `{ "code": "...", "message": "..." }` and preserves its current HTTP status and public meaning. The nested asynchronous `Operation.error` Problem value, schema, and serialization remain unchanged.
+- Error codes are stable and selected consistently by class. Messages are safe; internal causes, credentials, and implementation details remain unexposed.
+- Focused package tests cover existing endpoint error classes/statuses, including malformed requests, missing idempotency key, forbidden, not-found, and unsupported operation. A controlled storage/persistence failure proves HTTP 500 uses the canonical internal envelope without leaking the underlying cause or path. Tests assert status and JSON shape and prove `Cause`/`Status` are not serialized.
+- OpenAPI and English/German docs describe synchronous endpoint envelopes, stable codes and statuses, while preserving the separately modeled nested `Operation.error` Problem contract.
+- The single handler coverage row adds only the existing `integration/static/public-contracts` check. The existing `PR · Affected Go packages` check discovers and tests the changed Go packages. The unchanged trusted `internal/apierror/error.go` row continues selecting all its existing Docker/Podman data-capabilities checks. No local test execution, workflow/gate changes, or unrelated gate expansion.
 
 ## Required checks
 
@@ -86,7 +87,7 @@ Replace the runtime-resource API's private RFC-7807-style error object with Base
 
 ## Handoff
 
-Record exact candidate SHA, the changed paths, error/status-to-test mapping, Hosted run URLs/outcomes, and independent review result. Keep the PR open until all required evidence passes.
+Record exact candidate SHA, the changed paths, error/status-to-test mapping, Hosted run URLs/outcomes, and independent review result. Keep the PR open until all required evidence passes. Do not accept or merge as part of this follow-up authorization.
 
 ## Source evidence
 
@@ -102,4 +103,10 @@ Since the earlier `028c299` observation, #1901 advanced to `89b9c755a6d2b04553d7
 
 ## Preserved dependency record
 
-PR #1914 needs two coverage rows, a reviewed focused selection and exact-head checks. #1901 now carries proposed rows but they are not merged; coordinate without unnecessary serialization.
+Keep the dependency on 0428-351 unchanged. On the current trusted develop snapshot, the merged `internal/apierror/error.go` row remains authoritative with its existing Docker/Podman data-capabilities surfaces; `internal/runtimeresourceapi/handler.go` has no trusted row. This follow-up adds only its exact same-PR Static Public Contracts row, coordinated with the shared coverage owner; do not restore the former handler lifecycle/data-capabilities proposal.
+
+## Follow-up disposition — 2026-12-04
+
+The completed read-only review is preserved above as its own round. The authorized follow-up is limited to the exact existing #1914 product and contract paths listed in `kanban_scope`, plus one same-PR coverage component for `internal/runtimeresourceapi/handler.go` mapped only to `source.gate.integration.static.public.contracts`. The mapping is additive and must be coordinated with the shared coverage owner. The ordinary `PR · Affected Go packages` check supplies Go-package execution; `PR · Public Contracts` supplies existing OpenAPI and EN/DE validation. The trusted `internal/apierror/error.go` component and its existing Docker/Podman data-capabilities requirements remain unchanged.
+
+The endpoint-level HTTP envelope change does not alter the nested asynchronous `Operation.error` Problem shape or schema. Add or retain the controlled internal-failure HTTP 500 regression within the existing runtime-resource package tests; name it from the actual implementation rather than preassigning a test identifier. Keep #1879/0428-346 separate. This disposition grants no acceptance, merge, workflow, runtime, or release action.
