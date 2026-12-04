@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46822765160", "https://github.com/mcpdev80/baseharbor/actions/runs/46832131657", "https://github.com/mcpdev80/baseharbor/actions/runs/46855632560"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46822765160", "https://github.com/mcpdev80/baseharbor/actions/runs/46832131657", "https://github.com/mcpdev80/baseharbor/actions/runs/46855632560", "https://github.com/mcpdev80/baseharbor/commit/07fb6c7ff2662c46b3df25b053eff75452f13bca"]
 kanban_owner_hold: true
 kanban_followup_needed: "PR #1928 remains OPEN at exact head 551aa7a4e937cb4f95f9f4c618c537fd96d446d0; run 46832131657 is terminal FAILURE. PR · Candidate workflow results and PR Selected Checks failed because required candidate child jobs were skipped: workflow matrix names were not expanded (literal PR · Native · ${{ matrix.id }}) and integration_matrix resolved not-required although runtime_required=true. This is the OQ-6 Owner-scope workflow/dispatcher defect; workers may not edit .github/**. Trigger: Owner fix lands on develop; then resume the same PR with a normal merge of current develop, exact-head Hosted qualification, and independent review. Preserve candidate/worktree; no acceptance or merge."
 ---
@@ -29,7 +29,7 @@ kanban_followup_needed: "PR #1928 remains OPEN at exact head 551aa7a4e937cb4f95f
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46822765160), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46832131657), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46855632560)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46822765160), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46832131657), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46855632560), [proof 9](https://github.com/mcpdev80/baseharbor/commit/07fb6c7ff2662c46b3df25b053eff75452f13bca)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -127,3 +127,8 @@ Live-Abgleich nach Flash-Handoff 2662: PR #1928 steht auf red-first head 70794fb
 2026-12-02 PO disposition from Flash handoff 2837: w600 lane released; product and cause.Next evidence are present, but required workflow aggregator is red on exact head. Move to blocked with Owner trigger, no duplicate product dispatch. PR is BEHIND, so after Owner fix the fresh lane must merge current develop normally before qualifying.
 
 2026-12-02 Prozess-/Identitaetsbefund nach Flash 2956: PR #1928 wechselte ohne live beauftragte Lane mehrfach; aktueller Head f8d5890aff000b137a3897cdab1021f7b26bcabc stammt von w424-0428-324-scrubfresh und ist ein leerer Commit (keine geaenderten Dateien, Parent 2442a7084a8b3ff63d9d538811a2e6daf9c4aa34). Hosted Run 46855632560 laeuft noch; keine Acceptance, kein Review und kein Merge. Task bleibt am bestehenden Owner-Workflow-Blocker; Branch-/Worktree bleibt unberuehrt.
+
+
+## Reservation status after Core #1929 merge — 2026-12-04
+
+Core #1929 merged as `07fb6c7ff2662c46b3df25b053eff75452f13bca`; its diff includes `scripts/pr-gate-coverage.json`. Core PR #1928 nevertheless remains OPEN at head `7d606790405b5e3c4414eeaf35cf0bc70a5b19ff`, base `b4263688ac53e352e795251c77e1f1f146df4f1d`, with GitHub reporting `DIRTY`. The #1929 merge does not implement #1928's distinct `source.cmd_baha_runtime_destroy_cause` diagnostics mapping and does not release that existing reservation or imply acceptance/dependency changes for 0428-293. Keep its recorded Owner hold and scope intact.
