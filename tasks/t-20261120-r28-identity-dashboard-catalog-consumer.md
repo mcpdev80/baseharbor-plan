@@ -15,17 +15,18 @@ kanban_title: 0428-181 · identity catalog consumer
 priority: ""
 depends_on: [t-20261114-r28-perses-datasources, t-20261124-gate-catalog-baseline-1819]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1820"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "No valid current consumer PR is attributable: #1819 is closed unmerged; open #1820 has the same four Perses file blobs as #1819 and no accepted product delivery. Preserve both as historical only; resume after an exact current-develop consumer candidate is selected and its required source/runtime checks are qualified."
+kanban_followup_needed: "Active consumer candidate: Core #1820 is OPEN at exact head a03ad1c5d09163e781b46c07186f233f82550a6f, based on current develop f0c001b07e59e20cb7153671afbb792abc7b2ee3; exact hosted run 47265075518 is still queued/running. At last check, PR · Affected Go packages, Selected Runtime docker/data-capabilities, Selected Runtime podman/data-capabilities, Selected Runtime docker/observability, Native native/docker/data-capabilities, Native native/podman/data-capabilities, and Native native/docker/perses-runtime-smoke were not terminal-success (respectively in progress, queued, in progress, in progress, in progress, in progress, in progress). Recheck this exact run and required gates before acceptance; no merge or product acceptance is established. #1819 and the earlier #1820 history remain historical; broker work #1948 / 0428-271 stays separate. Preserve the existing 0428-083 and 0428-273 edges; 0428-078 Keycloak-PromQL acceptance remains independent."
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1819", "https://github.com/mcpdev80/baseharbor/pull/1820", "https://github.com/mcpdev80/baseharbor/actions/runs/46183163003"]
 ---
 
 - [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/planned #kind/bug
     <!-- generated:card -->
+    **PR:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1819), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1820), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003)  
     <!-- /generated:card -->
 
@@ -35,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-gate-catalog-baseline-1819](t-20261124-gate-catalog-baseline-1819.md)  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
 **Source:** 
 <!-- /generated:links -->
 
