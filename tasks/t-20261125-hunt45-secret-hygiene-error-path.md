@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Secret hygiene on the CLI error path: scrub known secret values from external runtime stderr before it becomes a user-facing…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
@@ -30,6 +30,20 @@ evidence:
   - "https://github.com/mcpdev80/baseharbor/pull/1907"
   - "https://github.com/mcpdev80/baseharbor/pull/1902"
   - "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md"
+  - "https://github.com/mcpdev80/baseharbor/commit/fedf1fec3bcbe75e8497b51330676a2c73b4dc71"
+  - "https://github.com/mcpdev80/baseharbor/commit/fb246180c1a794c0fe97f95f62d2842e4f54dbde"
+  - "https://github.com/mcpdev80/baseharbor/commit/e81f3da0f837efb440092f58750ca08a386765b6"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861627"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861961"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861979"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928862040"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861996"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937000"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937192"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540284"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540997"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144939467644"
 kanban_scope:
   - cmd/baha/dev_access.go
   - cmd/baha/dev_access_scrub_test.go
@@ -42,18 +56,18 @@ kanban_scope:
 kanban_acceptance: ["Continue only the existing PR #1911 with a normal forward merge onto current develop. Do not create a replacement PR or reuse the #1907/#1902 patches.", "For the explicit human reveal, render from one command-owned mutable []byte buffer and clear that exact buffer on every return path, including the JSON path. Preserve the existing human reveal; JSON must continue omitting the password. Make no claim that the source Go string or other heap copies are zeroed.", "Scrub the actual synthetic credential value received through the child process environment at all five existing Compose stderr capture sites. Preserve useful command/argument and non-secret diagnostic context; do not broaden the scrubber to arbitrary opaque values.", "Replace the helper-only credential tests with tests that exercise the real render path and assert buffer clearing, human reveal, and password-free JSON. Correct the existing fake-runtime tests so the poisoned value is set in the environment actually passed to the child and is present in its stderr output; retain the empty-secret positive control.", "Add exactly four production source rows to scripts/pr-gate-coverage.json: cmd/baha/dev_access.go, internal/apierror/scrub.go, internal/runtime/compose_command.go, and internal/runtime/compose_files.go. Each row may select only the existing Docker and Podman data-capabilities routes. Add no test-file rows and no new gates or broader surfaces.", "Verify standard Go package discovery executes the named tests in cmd/baha, internal/apierror, and internal/runtime; verify the exact candidate selects the existing Atomic and native Docker/Podman data-capabilities checks. Acceptance requires passing exact-head Hosted results and an independent review; this card update itself is not acceptance."]
 kanban_followup_needed: ""
 active_pr: 1911
-head_sha: f2be7d04655465e4138250ee9988f95e62344e4e
+head_sha: fb246180c1a794c0fe97f95f62d2842e4f54dbde
+merge_heads: ["mcpdev80/baseharbor#1911@fb246180c1a794c0fe97f95f62d2842e4f54dbde"]
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and clear the owned reveal buffer #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and clear the owned reveal buffer #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 5](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47270710943), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1911), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1907), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1902), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 5](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47270710943), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1911), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1907), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1902), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md), [proof 10](https://github.com/mcpdev80/baseharbor/commit/fedf1fec3bcbe75e8497b51330676a2c73b4dc71), [proof 11](https://github.com/mcpdev80/baseharbor/commit/fb246180c1a794c0fe97f95f62d2842e4f54dbde), [proof 12](https://github.com/mcpdev80/baseharbor/commit/e81f3da0f837efb440092f58750ca08a386765b6), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861627), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861961), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861979), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928862040), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861996), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937000), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937192), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540284), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540997), [proof 23](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144939467644)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** not set  
@@ -140,9 +154,9 @@ The clean replacement PR #1911 must wait for 0428-351 to release the shared scri
 
 Owner h629 authorized the card's own coverage rows after #1901 landed. 0428-351 is accepted, and PR #1901 is integrated as `e2d6abec6ee343a7acb40c553b129eba4c58620b`; its exact Core run `47264268349` and the public Plan acceptance run `47270710943` succeeded. The shared-file reservation is therefore released for the four exact production sources in this card, and only the data-capabilities routes described above. This receipt does not accept 0428-324.
 
-### Active candidate: #1911
+### Historical pre-merge candidate snapshot: #1911
 
-PR #1911 at head `f2be7d04655465e4138250ee9988f95e62344e4e` is the sole authoritative candidate. It remains open and unqualified. Its exact-head run `46377869340` failed Trusted Plan and PR Selected Checks; substantive package and runtime checks were skipped. The candidate must be forward-merged onto current Develop and requalified at its new exact head. Do not create another PR.
+At this earlier snapshot, PR #1911 was open at head `f2be7d04655465e4138250ee9988f95e62344e4e`; run `46377869340` failed Trusted Plan and PR Selected Checks. That pre-merge state is historical and is superseded by Stage A below. PR #1911 remains the sole authoritative candidate; no replacement PR was created.
 
 ### Historical PR #1907 — preserve, do not reuse
 
@@ -151,3 +165,17 @@ PR #1907 at `8224ac20f1cf5aa1c96048591f9e8c8bb4e9536a` and branch `lane-0428-324
 ### Historical PR #1902 — separate disposition
 
 PR #1902 at `59318e2ea3d1aa4c6f9c893e01f3b91eb3dd0570` and branch `lane-0428-324-scrubstderr` remain a superseded historical record, not a candidate. Its catalog diff contains 4,403 insertions and 4,355 deletions, including broad reformatting, a different `internal/apierror/error.go` source, and Compose lifecycle mappings outside the allowed data-capabilities routes. Its `zeroBytes([]byte(credentials.Password))` clears only a new byte-slice copy. None of its five overlapping product/test blobs is identical to #1911. The final correction in the linked 0428-380 evidence rejects the earlier worker suggestion to close this PR; this card records no PR or branch mutation.
+
+## Stage A — Review, nicht Annahme — 2026-12-04
+
+Core PR [#1911](https://github.com/mcpdev80/baseharbor/pull/1911) ist gemergt. Der exakte geprüfte PR-Head `fb246180c1a794c0fe97f95f62d2842e4f54dbde` basierte auf `67b33edca4d39848231b30fe68dcf632d52f5367` und wurde mit Merge-Commit [`e81f3da0f837efb440092f58750ca08a386765b6`](https://github.com/mcpdev80/baseharbor/commit/e81f3da0f837efb440092f58750ca08a386765b6) integriert. Die GitHub-Merge-API bestätigt die geordnete Parentfolge (Base, PR-Head) und den Merge-Tree `db95ce23e682070f6bf414945e061d8739ca715f`.
+
+Die unabhängige Quellenreview genehmigte den Vorgänger `fedf1fec3bcbe75e8497b51330676a2c73b4dc71`. Vergleich der effektiven Diffs auf den jeweiligen Basen `07fb6c7f` und `67b33edc` bestätigt dieselben acht geänderten Pfade und identische Blob-SHAs für alle acht Dateien an genehmigtem und aktuellem Head. Die GitHub-PR-Review-API enthält keine formale Review-Einreichung; diese Stage-A-Notiz behauptet keine solche GitHub-Freigabe.
+
+Der exakte normale PR-Lauf [47299964699](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699) lief auf `fb246180…`; [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144939467644) ist erfolgreich. Die betroffenen Unit-Routen sind ebenfalls erfolgreich: [Affected Go packages](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861627) deckt `internal/apierror` und `internal/runtime` ab. Die vier CLI-Shard-Jobs `144928861961`, `144928861979`, `144928862040` und `144928861996` sind erfolgreich.
+
+Die genauen Regressionstests im CLI-Shard-Log sind `TestDevAccessHumanRevealClearsOwnedRenderBuffer`, `TestDevAccessJSONOmitsPasswordAndClearsOwnedRenderBuffer`, `TestDevAccessJSONWriterErrorClearsOwnedRenderBuffer` und `TestDevAccessHumanRenderErrorClearsOwnedRenderBuffer`. Die vorhandenen Package-Tests der beiden betroffenen Packages heißen `TestScrubSecretReplacesPoisonedValue`, `TestScrubSecretEmptyInputsAreNoOp`, `TestScrubSecretTrimsWhitespace`, `TestScrubSecretsRedactsKnownValuesAndPreservesContext`, `TestComposeDirectOutputScrubsActualChildEnvSecret`, `TestComposeOutputProjectInputScrubsActualChildEnvSecret`, `TestComposeOutputProjectInputProgressScrubsActualChildEnvSecret`, `TestComposeOutputProjectFilesInputEnvScrubsActualChildEnvSecret`, `TestComposeOutputProjectFilesEnvProgressScrubsActualChildEnvSecret` und `TestComposeScrubNoOpWhenSecretEmpty`; der Package-Job meldet `internal/apierror` und `internal/runtime` erfolgreich.
+
+Alle vier echten Runtime-Gates sind erfolgreich: [Atomic Docker](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540284), [Atomic rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540997), [Native Docker](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937000) und [Native rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937192).
+
+Stage A setzt diese Karte auf Review und bindet `merge_heads` an genau `mcpdev80/baseharbor#1911@fb246180c1a794c0fe97f95f62d2842e4f54dbde`. #1902 und #1907 bleiben als getrennte historische Referenzen unverändert. Diese Stufe schließt oder akzeptiert die Karte nicht; Stage B folgt erst nach öffentlichem Stage A mit separat verifiziertem Merge-Witness.
