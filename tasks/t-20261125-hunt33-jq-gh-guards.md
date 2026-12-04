@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Make scripts/ci-workflow-policy.sh fail early with a clear prerequisite message when jq is unavailable, rather than exposing an…"
 kanban_title: 0428-300 · hunt33-jq-gh-guards
 priority: ""
@@ -20,19 +20,20 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46329517361", "https://github.com/mcpdev80/baseharbor/actions/runs/46330936924", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md"]
+active_pr: 1909
+head_sha: 3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46329517361", "https://github.com/mcpdev80/baseharbor/actions/runs/46330936924", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md", "https://github.com/mcpdev80/baseharbor/pull/1909", "https://github.com/mcpdev80/baseharbor/commit/3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144169", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144182", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144266", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144348", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144886344462", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144893159345"]
 kanban_owner_hold: true
-kanban_followup_needed: "Owner-scope CI defect: targeted-demo-acceptance compares the resolved checkout SHA to branch-name DEMO_REF work/v0.4.24-ecosystem-release; required workflow/runner fix is outside this card. Reopen on Owner fix and fresh exact-head Hosted qualification."
 ---
 
-- [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1909](https://github.com/mcpdev80/baseharbor/pull/1909)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46329517361), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46330936924), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46329517361), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46330936924), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1909), [proof 5](https://github.com/mcpdev80/baseharbor/commit/3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144169), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144182), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144266), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144348), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144886344462), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144893159345)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -96,3 +97,8 @@ Flash reported CLAIM_READY 514 had been prepared in the Luna Plan checkout inste
 PO disposition 2026-11-30: review records the existing exact-head candidate and terminal evidence only. Required selected_gate docker/lifecycle run 46329517361 failed; follow-up workflow_dispatch 46330936924 also failed validate and is not a replacement. No acceptance or merge. Obtain a fresh correction claim and changed exact-head Hosted qualification after triaging the test failures.
 
 2026-11-30 PO disposition (Handoffs 660/661): keep PR #1909 open, unaccepted and unmerged. Runs 46329517361 (job 141555896182) and 46330936924 fail in CI infrastructure, not the card diff. The configured demo ref is a branch name, so comparing git rev-parse HEAD to DEMO_REF cannot succeed. Workflow and runner provisioning are Owner scope; no worker product correction is authorized. Trigger: Owner resolves DEMO_REF to an immutable SHA and confirms runner setup; then resume exact-head required Hosted checks and independent review.
+
+
+## Normal develop candidate and current hold — 2026-12-04
+
+Core PR [#1909](https://github.com/mcpdev80/baseharbor/pull/1909) is OPEN at exact head `3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a` on current develop `05e6842d87dbf419bfaa9f518877c6b415c01dba`; it was normally retargeted from `main` to `develop`. Its write-set remains the card's two owned files: `scripts/ci-workflow-policy.sh` and `scripts/test_pr_gate_plan.py`. Exact Hosted run [47286710265](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265) is in progress. `PR · Exact Candidate` [144885144169](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144169), `PR · Demo Pin` [144885144182](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144182), and `PR · Runner Interface` [144885144266](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144266) passed; `PR · Validation · pr-planner-tests` [144885144348](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144348) failed, and selected Docker data-capabilities [144886344462](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144886344462) has passed. The aggregate `PR Selected Checks` job [144893159345](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144893159345) is queued; planner-test failure remains unresolved. The existing immutable-SHA resolver plus normal exact Demo Pin/candidate artifact route is available; no additional manual proof path is introduced. Keep this card Active and its Owner hold in place until the exact live evidence is complete and the card reaches Review. No acceptance or merge is claimed.

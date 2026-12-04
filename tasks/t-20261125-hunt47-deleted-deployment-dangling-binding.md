@@ -22,14 +22,14 @@ wait_reason: ""
 resolution: ""
 active_pr: 1903
 head_sha: 6f1110875f70d36b412aa02e610d519675121fc3
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396"]
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396", "https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9", "https://github.com/mcpdev80/baseharbor/actions/runs/47288549858"]
 ---
 
 - [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
     **PR:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1951), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1951), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396), [proof 8](https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47288549858)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -104,3 +104,8 @@ After #1901 was accepted under 0428-351 and the focused Planner route from [#195
 ## Exact failure detail — 2026-12-04
 
 Core #1903 remains active at head `6f1110875f70d36b412aa02e610d519675121fc3`. Run [47276470792](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792) is terminal FAILURE. Affected Go job [144852234098](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098) actually fails `TestCapabilityRemovalPreservesSharedProviderOwnerAndOtherApp` (`app_core_requirement_test.go:108`): the assertion reports `shared ownership/consumer lost`, with the shared instance present but `Bindings: []`. The separate Atomic Docker data-capabilities job [144862083396](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396) passed. This proves the test assertion failed on this candidate; current evidence does not establish whether the underlying cause is product behavior or fixture/setup. Do not infer either classification until the test path and fixture are examined. No product acceptance.
+
+
+## Fresh hosted qualification — 2026-12-04
+
+Core #1903 is now OPEN at exact head `d993e186c03e1acbdff42889e001478fd2f18fa9`; exact-head run [47288549858](https://github.com/mcpdev80/baseharbor/actions/runs/47288549858) is queued. The prior run's failing `TestCapabilityRemovalPreservesSharedProviderOwnerAndOtherApp` and passing Atomic Docker result remain historical evidence on the previous head. Do not treat either as current-head qualification; the fixture-versus-product cause remains undetermined pending the new run and review.
