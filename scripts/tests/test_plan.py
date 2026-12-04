@@ -548,6 +548,19 @@ class PlanTests(unittest.TestCase):
         self.assertIn('owner: ""', content)
         self.assertIn("#status/wait", content)
 
+    def test_dashboard_describes_public_milestones_and_filter_counters(self):
+        f = self._witness_fixture()
+        f.add_task("core-1", task_note("core-1", "Dashboard fixture", release="v0.4.28"))
+        f.finish()
+        code, out = f.run("render")
+        self.assertEqual(code, 0, out)
+        content = (f.dir / "views/kanban-dashboard.md").read_text()
+        self.assertIn("Das Dashboard zeigt die Zähler Backlog, Planned und Closed sowie separate Filter-Zähler für "
+                      "Ready, Active, Wait, Review und Blocked.", content)
+        self.assertIn("Die eingebettete Obsidian-Base für v0.4.28 gruppiert die Karten nach den fünf öffentlichen "
+                      "Milestones Planned, In Progress, Review, Blocked und Done.", content)
+        self.assertNotIn("interaktive Kanban-Ansicht enthält Ready, Active, Wait, Review und Blocked", content)
+
     def test_v0428_native_base_groups_the_five_public_milestones(self):
         content = (REPO / "BaseHarbor.base").read_text()
         release = content.split("    name: v0.4.28\n", 1)[1].split("  - type: kanban", 1)[0]
