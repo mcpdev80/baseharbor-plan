@@ -50,7 +50,6 @@ Consistent, actionable machine error surface: every machine ErrorCode has one ca
 
 ## Acceptance
 
-- Each criterion as a plain bullet.
 - One canonical Next string per authentication-denial site for the same error class, naming `baha login` with its Target/environment argument; the akte F2 variant list is resolved to it.
 - All nine F7 machine.Error literals (plus CauseCode at cmd/baha/node_disconnect_client.go:216) carry a concrete Next.
 - A test asserts every exported internal sentinel reachable from the CLI JSON surface classifies to a non-internal_error code, or a central registration table maps it (F4).
@@ -65,7 +64,7 @@ Consistent, actionable machine error surface: every machine ErrorCode has one ca
 - **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
 
 
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
+- **Test binding:** ☑ normal (auto-discovered) — the existing selected Go unit shards run `cmd/baha` tests, and `PR · Affected Go packages` runs the affected `internal/machine` package. The focused `cmd/baha` regressions include `TestErrorSurfaceRegistryDefaultRemainsNonRetryablePolicyDenial` on `cli-2`, `TestErrorSurfaceClassifiesEveryMachineSurfaceSentinel`, `TestErrorSurfaceMachineSurfaceSentinelMapMatchesRegistry`, `TestErrorSurfaceAuthenticationSitesShareOneCanonicalVocabulary`, `TestErrorSurfaceCanonicalizesMCPAuthenticationAtBoundary`, `TestErrorSurfacePartialCompletionSitesCarryConcreteNext`, `TestErrorSurfaceRemediationVocabularyIsRestrictedToTheEnum`, `TestErrorSurfaceMachineJSONEnvelopeUnchanged`, and `TestErrorSurfaceUnauthorizedAPIErrorKeepsCanonicalNext`. The changed `internal/machine/contract_test.go` cases are `TestClassifyExpectedMachinePreconditions` and `TestClassifyKeepsConfigMessage`. No `REQUIRED_CLIENT_TESTS` contract registration or new check is needed. The seven added source-catalog rows reference the Atomic Docker and Podman data-capabilities surfaces. Verify the actual runtime job selection from the trusted plan for the exact integration candidate. The Go test binding uses the existing package and shard checks above.
 - Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
 - Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
 - If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
