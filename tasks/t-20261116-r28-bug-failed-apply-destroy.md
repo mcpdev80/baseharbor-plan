@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: A failed baha app apply may register a DEGRADED deployment without a materialized application runtime; baha app destroy --yes…
 kanban_title: 0428-286 · Recover failed apply destroy
 priority: critical
@@ -19,24 +19,25 @@ prs: ["mcpdev80/baseharbor#1929"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1929", "https://github.com/mcpdev80/baseharbor/actions/runs/46697287939", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md", https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456, "https://github.com/mcpdev80/baseharbor/pull/1941", "https://github.com/mcpdev80/baseharbor/actions/runs/47245168291", "https://github.com/mcpdev80/baseharbor/actions/runs/47277129759", "https://github.com/mcpdev80/baseharbor/commit/93f5b1eaeed1127533112ebdca5bc46df6114946", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884533357", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603351", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603357", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064554", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064641", "https://github.com/mcpdev80/baseharbor/commit/07fb6c7ff2662c46b3df25b053eff75452f13bca", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144894448460", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884533402", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603270", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603352", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064380", "https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064539"]
 active_pr: 1929
 head_sha: 93f5b1eaeed1127533112ebdca5bc46df6114946
 merge_heads: ["mcpdev80/baseharbor#1929@93f5b1eaeed1127533112ebdca5bc46df6114946"]
 ---
 
-- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/review #view/review #area/deployment #kind/bug
+- [x] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/deployment #kind/bug
     <!-- generated:card -->
-    **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1929), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456), [proof 16](https://github.com/mcpdev80/baseharbor/pull/1941), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47245168291), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47277129759), [proof 19](https://github.com/mcpdev80/baseharbor/commit/93f5b1eaeed1127533112ebdca5bc46df6114946), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884533357), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603351), [proof 23](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603357), [proof 24](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064554), [proof 25](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064641), [proof 26](https://github.com/mcpdev80/baseharbor/commit/07fb6c7ff2662c46b3df25b053eff75452f13bca), [proof 27](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144894448460), [proof 28](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884533402), [proof 29](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603270), [proof 30](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884603352), [proof 31](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064380), [proof 32](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144885064539)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
 **Source:** 
@@ -119,4 +120,11 @@ Core #1929 merged at `2026-12-04T07:30:09Z` as `07fb6c7ff2662c46b3df25b053eff754
 
 Exact Hosted run [47286533046](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046) completed successfully on that head; required [PR Selected Checks job 144894448460](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144894448460) passed. CLI-1 [144884533402](https://github.com/mcpdev80/baseharbor/actions/runs/47286533046/job/144884533402) passed and its log records `TestNoRecordDestroyRetryExcludesFreshSameRepositoryRegistration`, `TestW128DestroyAfterInterruptedFirstApplyReconcilesRetainedOwners`, and `TestW138DestroyAfterRefusedApplyReturnsZero` as PASS. All four existing Atomic Docker/Podman guided and data-capabilities jobs and all four Native Docker/Podman guided and data-capabilities jobs passed at the exact head; their individual run links are listed above.
 
-This is Stage A only: the card is in Review, with its exact PR/head pair preserved. No acceptance or witness is recorded here. Stage B can run only after this Stage A commit is published and rechecked with `--acceptance-base`. Core PR #1929's merged diff included `scripts/pr-gate-coverage.json`; this does not change the separate open/dirty #1928 candidate or release 0428-293's reserved diagnostics mapping, and creates no dependency or scope authorization for that work.
+At Stage A, the card remained in Review with its exact PR/head pair preserved, and no acceptance or witness had been recorded. Stage B followed only after Stage A was published and rechecked with `--acceptance-base`. Core PR #1929's merged diff included `scripts/pr-gate-coverage.json`; this does not change the separate open/dirty #1928 candidate or release 0428-293's reserved diagnostics mapping, and creates no dependency or scope authorization for that work.
+
+
+## Stage B — verified merge witness and acceptance — 2026-12-04
+
+The existing `scripts/witness.py write --head 93f5b1eaeed1127533112ebdca5bc46df6114946 mcpdev80/baseharbor 1929` command queried GitHub and returned PR #1929 `closed`/`merged`, exact head `93f5b1eaeed1127533112ebdca5bc46df6114946`, base ref `develop`, merge `07fb6c7ff2662c46b3df25b053eff75452f13bca`, merged at `2026-12-04T07:30:09Z`. The corresponding record in `migration/witness/records.json` is the only new witness entry.
+
+Stage A `4a2a7652b76c074499a54a4d5e0fc368002b3e17` bound the same exact PR/head pair and left the card in Review. No product scope, acceptance criteria, PR/head binding, or dependency changed in Stage B. With the verified merge witness and the exact-head Required Check, named CLI regressions, and all four Atomic plus four Native Docker/Podman gates recorded in Stage A, 0428-286 is accepted and closed. This acceptance applies only to 0428-286; 0428-293's separate reservation and Owner hold remain unchanged.
