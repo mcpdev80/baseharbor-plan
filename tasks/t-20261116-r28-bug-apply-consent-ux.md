@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
@@ -21,17 +21,17 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46102724251", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
+kanban_followup_needed: "Define command-scoped consent and its focused verification at the actual local and remote write boundaries for the replacement."
 ---
 
-- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1884), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46102724251), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
