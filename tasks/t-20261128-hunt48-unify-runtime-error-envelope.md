@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: "For synchronous runtime-resource HTTP endpoint error responses, replace the private RFC-7807-style envelope with BaseHarbor's…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
@@ -23,20 +23,17 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945"]
 kanban_scope: [internal/runtimeresourceapi/handler.go, internal/runtimeresourceapi/handler_test.go, internal/apierror/error.go, spec/runtime-api/v1/openapi.yaml, docs/reference/runtime-resource-api.md, docs/de/reference/runtime-resource-api.md, scripts/pr-gate-coverage.json, contracts/runtime_resource_openapi_contract_test.go]
 kanban_acceptance: ["For the existing #1914 PR, canonicalize synchronous runtime-resource endpoint HTTP errors across the two handler package files and three OpenAPI/EN/DE contract files in this card, with only the separately specified shared 422 taxonomy addition in apierror/error.go; preserve current HTTP statuses, public meanings and security boundaries.", "Keep the nested asynchronous Operation.error Problem payload and its OpenAPI schema unchanged; retain existing focused endpoint error coverage including the HTTP 422 unprocessable case, and cover a controlled, safe internal-failure HTTP 500 response.", "Add exactly one same-PR source coverage component for internal/runtimeresourceapi/handler.go on the existing integration/static/public-contracts surface, coordinated with the shared coverage owner; preserve the trusted internal/apierror/error.go catalog row and every gate it selects when that file is in the final diff. Do not add a separate apierror coverage row or native/runtime surface.", "Use the existing PR · Affected Go packages and PR · Public Contracts checks on the exact candidate head. For the verified handler+apierror source projection the current trusted planner selects atomic/docker/data-capabilities plus integration/static/public-contracts, with no native binding; calculate the actual final plan and retain precisely its selected checks. Do not suppress a selected check or add an unselected native route. No workflow/gate additions, acceptance or merge."]
-kanban_followup_needed: ""
-active_pr: 1914
-head_sha: 381f937f3305f314a414cc3df97ac8080c3cfd06
+kanban_followup_needed: "Core #1914 stays open. Hosted qualification waits for the trusted planner to recognize the two existing Runtime API reference files and OpenAPI through their own required checks in the mixed product diff."
 ---
 
-- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261204-runtime-openapi-trusted-route](t-20261204-runtime-openapi-trusted-route.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
@@ -111,3 +108,9 @@ Keep the dependency on 0428-351 unchanged. On the current trusted develop snapsh
 The completed read-only review is preserved above as its own round. The authorized follow-up is limited to the exact existing #1914 product and contract paths listed in `kanban_scope`, plus one same-PR coverage component for `internal/runtimeresourceapi/handler.go` mapped only to `source.gate.integration.static.public.contracts`. The mapping is additive and must be coordinated with the shared coverage owner. The ordinary `PR · Affected Go packages` check supplies Go-package execution; `PR · Public Contracts` supplies existing OpenAPI and EN/DE validation. The trusted `internal/apierror/error.go` component and its existing Docker/Podman data-capabilities requirements remain unchanged.
 
 The endpoint-level HTTP envelope change does not alter the nested asynchronous `Operation.error` Problem shape or schema. The one `apierror/error.go` exception exists because exact Core develop `aba7d39c42822d1f66ab0711cbe6f446cbb742da` lacks the already-used `unprocessable` code, while the existing #1914 unsupported-operation responses, package test case, and OpenAPI contract use HTTP 422. Add the common constant with `defaultStatus` 422 and safe `defaultMessage` `unprocessable request`; keep both handler paths on that shared code. Do not alter the shared base catalog row: it declares Docker and Podman data-capabilities surfaces with `runtime_specific: false`. Exact current planner replay for the two changed source files selects `atomic/docker/data-capabilities` only, alongside `integration/static/public-contracts`; its Native bindings are empty. Use the actual final candidate plan to determine any additional selected checks and never suppress those. Preserve existing 422 test/spec behavior; add/retain the controlled internal-failure HTTP 500 regression without inventing a test identifier. Keep #1879/0428-346 separate. This disposition grants no acceptance, merge, workflow, runtime, or release action.
+
+## Remaining qualification — 2026-12-04
+
+The exact full #1914 product projection on Develop `da15c117ff39107e42cfaa08777f85fc95e15670` keeps trusted Docker Data Capabilities and Static Public Contracts. The planner still flags the English and German runtime-resource API reference files and `spec/runtime-api/v1/openapi.yaml` in its legacy runtime-impact check. The two references already select the four documentation checks, and the OpenAPI contract already selects Public Contracts and `source-contracts` in this mixed candidate.
+
+A separate planner follow-up must retain precisely those existing checks and the trusted Docker gate. The existing [product PR #1914](https://github.com/mcpdev80/baseharbor/pull/1914) stays Planned while the trusted route is absent. Continue its existing eight-path scope when the route is available and record the actual exact-head Hosted result.
