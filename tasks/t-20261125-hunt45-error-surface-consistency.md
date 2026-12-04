@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Consistent, actionable machine error surface: every machine ErrorCode has one canonical remediation vocabulary (starting with…"
 kanban_title: 0428-323 · centralize error
 priority: ""
@@ -19,7 +19,7 @@ prs: ["mcpdev80/baseharbor#1905"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/pull/1905
   - https://github.com/mcpdev80/baseharbor/commit/fcb7299141d943df4ba0b0266049147ce526ba2e
@@ -50,16 +50,18 @@ evidence:
 merge_heads: ["mcpdev80/baseharbor#1905@bef895e4d254fb36c1d4ccb3440e58156a5a1632"]
 ---
 
-- [ ] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [x] t-20261125-hunt45-error-surface-consistency · CLI: centralize error classification, canonical auth hints and Next/Remediation discipline #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1905), [proof 2](https://github.com/mcpdev80/baseharbor/commit/fcb7299141d943df4ba0b0266049147ce526ba2e), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145322849567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337141), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312336907), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337035), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337029), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312336947), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337329), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337375), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337353), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337406), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337440), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337604), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337343), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337380), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337237), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145313591696), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145313591831), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312336895), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312336911), [proof 23](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312452611), [proof 24](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312452708), [proof 25](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404), [proof 26](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404/job/145304255538)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1905](https://github.com/mcpdev80/baseharbor/pull/1905)  
 **Source:** 
@@ -128,13 +130,13 @@ The 2026-12-02 notes below recorded that PR #1905 was open at `3ac151a818a40d73e
 
 PR #1905 remains open and unmerged. Preserve its recorded correction scope: remove the lane helper from the product candidate, limit any mapping to the authorized exact paths, and refresh the exact PR head and required Hosted checks. The old head `3ac151a…` and failed runs remain historical evidence; they do not establish current qualification. No acceptance or merge is claimed.
 
-## In-Progress milestone — 2026-12-04
+## Historical in-progress milestone snapshot — 2026-12-04
 
-Core PR [#1905](https://github.com/mcpdev80/baseharbor/pull/1905) is open at exact head `c509eb9863dba16cc6165245842d3ffa077d1eab`. This normal update incorporates live Develop `0a2b59af8e65226556ca8a120799508af3f51af4`; the head commit parents are the preceding PR candidate `affa78b70328b3d42ac2fa819bd7ad3e0dc2cffb` and that exact Develop commit. Official pull-request run [47408155404](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404) was created for this exact head and was in progress at the latest check. No terminal outcome or test result is asserted. Earlier successful run `47277017976` is on old head `585162089bdda0bff6430ebff4d64151252007f4` and does not qualify this candidate. This milestone records only the existing 0428-323 scope and current PR/run identity; no product or CI work is authorized by it.
+At that observation, Core PR [#1905](https://github.com/mcpdev80/baseharbor/pull/1905) was open at exact head `c509eb9863dba16cc6165245842d3ffa077d1eab`. This normal update incorporated live Develop `0a2b59af8e65226556ca8a120799508af3f51af4`; the head commit parents were the preceding PR candidate `affa78b70328b3d42ac2fa819bd7ad3e0dc2cffb` and that exact Develop commit. Official pull-request run [47408155404](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404) was then in progress. After this candidate was superseded, the overall run was automatically cancelled; its targeted CLI-2 job's terminal failure is retained in the historical candidate section below. Earlier successful run `47277017976` is on older head `585162089bdda0bff6430ebff4d64151252007f4` and does not qualify any later candidate. This snapshot records only the existing 0428-323 scope and then-current PR/run state; no product or CI work was authorized by it.
 
 ## Historical candidate update — 2026-12-04
 
-The previous candidate `c509eb9863dba16cc6165245842d3ffa077d1eab` has a terminal RED result in official run [47408155404](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404): targeted CLI-2 job `145304255538` failed because the Registry default used `provider_unavailable`/retryable instead of the expected non-retryable policy denial. That result is retained as historical evidence. The independently reviewed narrow correction is now live in PR #1905 at exact head `bef895e4d254fb36c1d4ccb3440e58156a5a1632`, on unchanged Develop `0a2b59af8e65226556ca8a120799508af3f51af4`. Official pull-request run [47410309623](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623) is in progress with no terminal outcome observed; no success or test result is claimed. The card remains Active and keeps the existing scope.
+The previous candidate `c509eb9863dba16cc6165245842d3ffa077d1eab` was superseded. Overall run [47408155404](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404) was automatically cancelled; its targeted CLI-2 job [145304255538](https://github.com/mcpdev80/baseharbor/actions/runs/47408155404/job/145304255538) had already failed because the Registry default used `provider_unavailable`/retryable instead of the expected non-retryable policy denial. Preserve that job-level RED as historical evidence, distinct from the cancelled overall run. The independently reviewed narrow correction was published in PR #1905 at exact head `bef895e4d254fb36c1d4ccb3440e58156a5a1632`, on unchanged Develop `0a2b59af8e65226556ca8a120799508af3f51af4`. Official run [47410309623](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623) later completed successfully on that head and the PR merged, as recorded below. This historical update did not change the existing card scope.
 
 ## Stage-A review — 2026-12-04
 
@@ -149,3 +151,9 @@ Exact pull-request run [47410309623](https://github.com/mcpdev80/baseharbor/acti
 Affected Go packages job [145312336947](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312336947), authority-package tests [145312337329](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337329), deployment-package tests [145312337375](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337375), and source-contracts [145312337353](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337353) passed. Documentation audit [145312337406](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337406), strict German MkDocs [145312337440](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337440) and strict English MkDocs [145312337604](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337604) passed; CLI build [145312337343](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337343), vet [145312337380](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337380), and gofmt [145312337237](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312337237) also passed. Six selected runtime jobs actually executed and passed: Native Keycloak/Core Podman [145312336895](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312336895), Native Keycloak/Core Docker [145312336911](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312336911), Native data-capabilities Docker [145312452611](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312452611), Native data-capabilities Podman [145312452708](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145312452708), selected lifecycle Docker [145313591696](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145313591696), and selected lifecycle Podman [145313591831](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145313591831). Required aggregate PR Selected Checks job [145322849567](https://github.com/mcpdev80/baseharbor/actions/runs/47410309623/job/145322849567) passed.
 
 The review binds `merge_heads` to exactly `mcpdev80/baseharbor#1905@bef895e4d254fb36c1d4ccb3440e58156a5a1632`. Its live merge witness is recorded in `migration/witness/records.json`. Stage A records verified result and scope only; Stage B/acceptance remains separate.
+
+## Stage-B disposition — 2026-12-04
+
+The live merge witness in `migration/witness/records.json` confirms PR #1905 merged at exact reviewed head `bef895e4d254fb36c1d4ccb3440e58156a5a1632`, with merge commit `fcb7299141d943df4ba0b0266049147ce526ba2e` and merge time `2026-12-04T19:58:12Z`. The published Stage-A Review is the acceptance parent; its exact validation [47415056728](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47415056728) completed successfully on `b5fc6ee38f06419215df4094d239ed6234a1c138`.
+
+0428-323 is accepted and closed for the existing error-surface scope. The historical c509 CLI-2 failure remains preserved separately from the overall run's automatic cancellation after supersession. The exact merged head, successful replacement run and existing package, documentation and runtime evidence are recorded in Stage A. No additional product, test, CI, or card scope is added by Stage B.
