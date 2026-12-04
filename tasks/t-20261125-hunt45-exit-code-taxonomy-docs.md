@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Document the baha process exit-code taxonomy at the user-facing surface: 0 success, 1 runtime failure, 2 usage error, 130…"
 kanban_title: 0428-321 · document baha exit-code
 priority: ""
@@ -20,18 +20,17 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f", "https://github.com/mcpdev80/baseharbor-demo/pull/193", "https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006", "https://github.com/mcpdev80/baseharbor/pull/1866", "https://github.com/mcpdev80/baseharbor/actions/runs/47278842171"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f", "https://github.com/mcpdev80/baseharbor-demo/pull/193", "https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006", "https://github.com/mcpdev80/baseharbor/pull/1866", "https://github.com/mcpdev80/baseharbor/actions/runs/47278842171", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111", "https://github.com/mcpdev80/baseharbor/commit/60657c674e561ae4796b5552383d3861d0873bf3"]
 ---
 
-- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/277), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/193), [proof 6](https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006), [proof 11](https://github.com/mcpdev80/baseharbor/pull/1866), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47278842171)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/277), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/193), [proof 6](https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006), [proof 11](https://github.com/mcpdev80/baseharbor/pull/1866), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47278842171), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111), [proof 14](https://github.com/mcpdev80/baseharbor/commit/60657c674e561ae4796b5552383d3861d0873bf3)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -92,12 +91,12 @@ Independent Codex is reconciling existing Plan PR [#277](https://github.com/mcpd
 
 Plan [PR #277](https://github.com/mcpdev80/baseharbor-plan/pull/277) was independently reviewed, passed [Plan validation 46381630857](https://github.com/mcpdev80/baseharbor-plan/actions/runs/46381630857), and merged as [`c505dc62ae89d4329f8f578331e13342d37db76f`](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f). The evidence file preserves the historical #1866 failure and marks the incorrect Plan PR number, incomplete CI census and unverified cancellation count explicitly. This closes only the planning evidence PR. Product PR #1866 and the card remain waiting for the dependency and correction/requalification; historical failed evidence is not a passing result.
 
-## Preserved dependency record
+## Historical preserved dependency record — 2026-12-04
 
 PR #1866 has failing runtime checks; correction and requalification remain.
 
 
-## Dependency disposition — 2026-12-04
+## Historical dependency disposition — 2026-12-04 (superseded by the current exact-candidate status below)
 
 The former `depends_on` edge to 0428-284/#1812 is removed. The verified #1866 change documents CLI exit codes and tests/documentation coverage; it has no direct product dependency on #1812. The earlier serial wait remains historical, as do the older owner `REVIEW — HOLD` comments tied to heads `cdb6e4d…` and `03354deb…`; no hold was found on current PR head `5974c2d80df8396c6434ec511dcb719d18ba73e1`. No acceptance or check waiver follows from removing the planning edge.
 
@@ -109,3 +108,8 @@ The shared Demo runtime fixture source is Demo PR [#193](https://github.com/mcpd
 ## Historical candidate snapshot — 2026-12-04
 
 Core #1866 advanced beyond exact head `d4609d35f2d654e2c14abef27cf718996b73c28c`; its recorded Hosted run [47278842171](https://github.com/mcpdev80/baseharbor/actions/runs/47278842171) is now completed. There is no active Hosted PR run represented by this card. Keep the existing PR and historical evidence linked above; this snapshot is not a current candidate or acceptance claim. The card remains Planned until fresh exact-current-Develop qualification and required checks are recorded.
+
+
+## Current exact candidate — 2026-12-04
+
+Core #1866 is an open, non-draft pull request at exact head `685c47dcb136f4ad528e661d4781743448c09988`. Official `pull_request` run [47376900111](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111) is in progress. Its trusted `pr-plan.json` artifact binds `head_sha` to `685c47dcb136f4ad528e661d4781743448c09988`, `integration_sha` to [60657c674e561ae4796b5552383d3861d0873bf3](https://github.com/mcpdev80/baseharbor/commit/60657c674e561ae4796b5552383d3861d0873bf3), and both `merge_base_sha` and `target_base_sha` to `7c0774ab63d329f7080c1bfc51924e3ff3564b4d`. The live `refs/pull/1866/merge` currently resolves to that synthetic commit; its ordered parents are exactly the target base then the PR head, with tree `2b33a90f2d2518e18d7aa2dc916583bf7f25c660`. The PR metadata `baseRefOid` still reports the older `07fb6c7f` snapshot; the trusted run artifact and synthetic merge establish the actual tested base. This records the current candidate/run binding only; no terminal run outcome or acceptance is claimed. Card status is In Progress, with its documented scope and 0428-322 separation unchanged.
