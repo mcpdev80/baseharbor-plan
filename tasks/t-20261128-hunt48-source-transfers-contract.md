@@ -110,12 +110,12 @@ Correct the source-transfer contract on existing PR #1879 so its authentication 
 - Existing PR #1879 is OPEN at head `7d3ca40a485cdc1162c41dd98736aa33a448777b`, base `ea5218d72e263f21e79853b679af50074dab8c25`. Work only in the two listed paths, preserve the existing branch and catalog row, and report exact diff plus focused Hosted result when eligible.
 
 
-## PO disposition — V2 3233/3236 (2026-12-02)
+## Historical PO disposition — V2 3233/3236 (2026-12-02; catalog hold superseded)
 
 The German mirror correction is complete on PR #1879 head `ad4db5cd6b090a408f79f90195cfb6eeaed8e286`. Terminal run `46886067661` confirms `documentation-audit` SUCCESS and `PR · Affected Go packages` SUCCESS; `PR · Candidate-added checks` and `PR Selected Checks` fail only because trusted-base declarations for `atomic/docker/data-capabilities` remain unresolved under 0428-351/#1901. Worker evidence and END_BLOCKED record are preserved at `coordinator/evidence/handoff-2026-12-02/w626-346-source-transfer-de-mirror.md` and `w626-346-endblocked-record.md`; w626 is released.
 
 Decision: keep PR #1879 open and unaccepted. Clear the released worker owner and set 0428-346 to `wait` with dependency on 0428-351. Once 0428-351 is accepted and the trusted-base declaration is present, the existing dependency will promote 0428-346 back to Ready; rerun the focused package gate against the then-current exact head. Do not edit the shared catalog row from this card.
 
-## Preserved dependency record
+## Resolved catalog hold; remaining qualification — 2026-12-04
 
-Required trusted-base executable declaration for atomic/docker/data-capabilities is blocked by 0428-351/#1901. Resume after 0428-351 is accepted and the declaration is available from the trusted base; then run the focused Go package gate on the exact new PR #1879 head.
+The 2026-12-02 wait for 0428-351/#1901 is historical and resolved: 0428-351 is accepted, #1901 merged as `e2d6abec6ee343a7acb40c553b129eba4c58620b`, and the recorded exact Core and Plan runs succeeded. This releases only that shared-catalog reservation; it does not accept or qualify #1879. The existing card records the #1879 exact-head run `46886067661` with Candidate-added checks and PR Selected Checks failing, while documentation audit and affected Go packages passed. Preserve the two-path product scope and existing branch. The separate 0428-422 trusted route for #1877/#1879 remains the relevant outstanding prerequisite; recheck #1879's current exact head and required focused result through that route before any acceptance. No duplicate PR or broader catalog edit is implied.

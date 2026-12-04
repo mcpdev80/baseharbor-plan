@@ -95,15 +95,10 @@ The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership 
 
 2026-11-30 Luna disposition h554: choose wait path (c), preserving the no-self-edit coverage ownership rule. Verified #1905 exact head and failed Hosted run 46326951586; no acceptance. w428 remains read-only; no GO until blocker resolution.
 
-2026-12-02 PO-Abgleich: w428 ist keine Live-Session; Ghost-Owner entfernt. #1901 ist weiterhin OPEN und 0428-351 blockiert. #1905 steht aktuell offen auf 3ac151a818a40d73e82a7641cdcd899d69b56902. Kein neuer Claim, bis die gemeinsame Datei freigegeben ist; danach Scope, bestehende Hilfsdateien und exakten Head frisch prüfen.
+## Historical catalog hold — 2026-12-02 (superseded)
 
-2026-12-02 PO disposition: Ghost-Owner w428 entfernt. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt; danach exakten PR-Head, prior failed run, vorhandene Dateien und Schreibumfang frisch prüfen.
+The 2026-12-02 notes below recorded that PR #1905 was open at `3ac151a818a40d73e82a7641cdcd899d69b56902`, with a shared `scripts/pr-gate-coverage.json` edit reserved to 0428-351, and required a fresh scope/head review after that reservation. This hold is superseded: 0428-351 is accepted and #1901 merged as `e2d6abec6ee343a7acb40c553b129eba4c58620b`. That resolves only the reservation; it does not approve any #1905 catalog content or satisfy its failed required checks.
 
+## Current disposition — 2026-12-04
 
-## Queue disposition — 2026-12-02
-
-PR #1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head. Keep existing #1905 and its worktree preserved; this is a dependency hold, not an acceptance or a new worker task.
-
-## Preserved dependency record
-
-PR #1905 still owns a shared scripts/pr-gate-coverage.json change reserved to 0428-351. The PO record says no new lane until 0428-351 releases the shared catalog; resume after that card lands and refreshes the exact PR head.
+PR #1905 remains open and unmerged. Preserve its recorded correction scope: remove the lane helper from the product candidate, limit any mapping to the authorized exact paths, and refresh the exact PR head and required Hosted checks. The old head `3ac151a…` and failed runs remain historical evidence; they do not establish current qualification. No acceptance or merge is claimed.
