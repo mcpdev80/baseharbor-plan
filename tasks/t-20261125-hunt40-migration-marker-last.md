@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
@@ -20,21 +20,23 @@ merge_heads: [mcpdev80/baseharbor#1881@d533d078d6166d434cf87c961057b51de1f66cbf]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881", "https://github.com/mcpdev80/baseharbor/actions/runs/47261299689"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881", "https://github.com/mcpdev80/baseharbor/actions/runs/47261299689", "https://github.com/mcpdev80/baseharbor/commit/71a5dce22a71cd4007b4f7c7bfef061743484d74"]
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47261299689)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47261299689), [proof 3](https://github.com/mcpdev80/baseharbor/commit/71a5dce22a71cd4007b4f7c7bfef061743484d74)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
 **Source:** 
@@ -90,6 +92,12 @@ Migrate a legacy world-writable organization selection into the private canonica
 - Test binding is normal Go package auto-discovery: changed files `internal/orgconfig/migration.go`, `store.go`, and `migration_marker_test.go` trigger the unfiltered affected-package job independent of `unit_scope`; the job checked out synthetic merge `1d158cbd928149e3e20b201d353e0723eab7b8a2`, which merges the exact PR head with exact base. The package run includes the migration-marker regressions `TestSyncDirFailureRecoversByRetainingCanonicalSelection`, `TestFinalMarkerDirectorySyncFailureIsRetriedBeforeTrust`, `TestMarkerFileSyncFailureIsRetriedBeforeTrust`, `TestSaveRepairsMissingMarkerBeforeReplacingExistingCanonical`, and `TestMissingCanonicalMarkerSyncFailureDoesNotReadoptLegacy`.
 - This change is private filesystem-state durability and error/retry behavior; it does not change Docker/Podman provider or runtime behavior, so no native runtime gate is applicable. The normal package route ran rather than relying on a skipped unit shard.
 - Stage B records the exact merge witness and closes only 0428-310. Consent/storage catalog work associated with #1885 remains separate under its open #1918 follow-up; this card does not claim or close either.
+
+## Accepted — Stage B (2026-12-04)
+
+- `scripts/witness.py write mcpdev80/baseharbor 1881 --head d533d078d6166d434cf87c961057b51de1f66cbf` read GitHub and verified #1881 merged at exact head `d533d078d6166d434cf87c961057b51de1f66cbf` as `71a5dce22a71cd4007b4f7c7bfef061743484d74` on `develop`, merged `2026-12-04T03:56:10Z`. The exact returned merge witness is registered at `migration/witness/records.json`.
+- Required PR check `144805752992` and the `PR · Affected Go packages` job `144801209206` passed in exact-head run `47261299689`; the latter executed `internal/orgconfig` successfully. The source and test route, exact regression names, synthetic merge checkout and trigger are recorded above. The package route was not skipped; no separate native runtime acceptance applies to this filesystem-only change.
+- The exact reviewed orgconfig blobs are unchanged in the merged PR tree. Only this 0428-310 card is closed. #1885 consent/storage catalog work remains separate under the open #1918 follow-up; neither sibling is claimed, modified, or closed here.
 
 ## Task
 
