@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
@@ -20,7 +20,6 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Core #1948 remains open at 1dfc94209503c51ced2a959ae666ce8f829884e2. Refresh the existing candidate on Develop and obtain current Hosted qualification before acceptance."
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
   - https://github.com/mcpdev80/baseharbor/pull/1948
@@ -30,17 +29,21 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372599
   - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372643
   - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144868445772
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47260035116
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47260035116/job/144797036373
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47403085925
+  - https://github.com/mcpdev80/baseharbor/commit/23186f07e227360cb82a544a11e1232e0e746e6d
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1948](https://github.com/mcpdev80/baseharbor/pull/1948)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1948), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144852430386), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372599), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372643), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144868445772)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1948), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144852430386), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372599), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144853372643), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125/job/144868445772), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47260035116), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47260035116/job/144797036373), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47403085925), [proof 12](https://github.com/mcpdev80/baseharbor/commit/23186f07e227360cb82a544a11e1232e0e746e6d)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
 **Priority:** normal  
@@ -150,9 +153,15 @@ Core PR [#1948](https://github.com/mcpdev80/baseharbor/pull/1948) is open at hea
 
 Core #1948 is OPEN at exact head `066798ce947b89c519b822535a6173ea8e104e85`, still based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`; GitHub reports BEHIND current develop after #1952. Exact run [47275524125](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125) is fully SUCCESS: Affected Go packages, CLI-0..3, build/vet/gofmt, both Atomic data-capabilities jobs `144853372599`/`144853372643`, and PR Selected Checks `144868445772` all pass. This qualifies only that exact older head; do not merge it as current. Keep the local candidate preparation separate and require a normal current-base update plus fresh exact-head checks before any integration. No product acceptance or merge is claimed.
 
-## Current handoff — 2026-12-04
+## Historical handoff before current-Develop refresh — 2026-12-04
 
 [Core #1948](https://github.com/mcpdev80/baseharbor/pull/1948) is now open at `1dfc94209503c51ced2a959ae666ce8f829884e2`. It stays Planned while the existing candidate awaits a current-Develop refresh and exact Hosted qualification.
+
+## Current exact candidate — Hosted qualification in progress — 2026-12-04
+
+Core #1948 is OPEN and non-draft at exact head `85e0e82b9eee6fabfa5a5446aae0b3286429a9be`, updated on current `develop` `e1632ea882c7de97bfc30dbb1d29d500b558a1fc`. Official `pull_request` run [47403085925](https://github.com/mcpdev80/baseharbor/actions/runs/47403085925) started at `2026-12-04T18:56:50Z` on that head. Its current synthetic integration snapshot is [23186f07e227360cb82a544a11e1232e0e746e6d](https://github.com/mcpdev80/baseharbor/commit/23186f07e227360cb82a544a11e1232e0e746e6d), with ordered parents current `develop` `e1632ea882c7de97bfc30dbb1d29d500b558a1fc` and PR head `85e0e82b9eee6fabfa5a5446aae0b3286429a9be`, tree `0ed118b96a86b4adb26dd3008316fbfdab80cb7c`. The official run is still in progress; this entry records only the start and exact source/base binding, with no check outcome or acceptance claim.
+
+The earlier hard-RED remains historical evidence: run [47260035116](https://github.com/mcpdev80/baseharbor/actions/runs/47260035116), CLI-1 job [144797036373](https://github.com/mcpdev80/baseharbor/actions/runs/47260035116/job/144797036373), failed the named `TestVerifyRuntimeBrokerBuildIdentityReportsDifferentConcreteCommits` because same-version broker commit divergence was silently accepted. It documents the prior behavior; it is not a result for the new head. The existing card scope and acceptance criteria remain unchanged, and 0428-271 is Active only while current qualification runs.
 
 ## Historical commit-divergence RED witness — 2026-12-04
 
