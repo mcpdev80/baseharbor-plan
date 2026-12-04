@@ -13,14 +13,14 @@ kanban_lane: closed
 kanban_summary: "controlplanesinglenativecitest.go stops failing with prepare BaseHarbor integration trust plane: because the native-cell test…"
 kanban_title: 0428-209 · 0428-209 native cell seam
 priority: high
-depends_on: [t-20261120-cli-operator-entrypoints]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1740, mcpdev80/baseharbor#1765, mcpdev80/baseharbor#1766]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: accepted
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1740", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor/pull/1765", "https://github.com/mcpdev80/baseharbor/actions/runs/45021008989", "https://github.com/mcpdev80/baseharbor/commit/b9e69b14a7c8c7e1ccf9176b0762bacecdecee5e", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/testctx-0428-223/review-merge-1765-c8bbb0f52.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1740", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor/pull/1765", "https://github.com/mcpdev80/baseharbor/actions/runs/45021008989", "https://github.com/mcpdev80/baseharbor/actions/runs/45087109688", "https://github.com/mcpdev80/baseharbor/commit/b9e69b14a7c8c7e1ccf9176b0762bacecdecee5e", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/testctx-0428-223/review-merge-1765-c8bbb0f52.md"]
   - "https://github.com/mcpdev80/baseharbor/pull/1740"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/44868911131"
 ---
@@ -29,14 +29,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1740", "https://github.c
     <!-- generated:card -->
     **Owner:** Coordinator (owner-verifizierter merge) / 1450c201 review · **Priority:** high  
     **PR:** [baseharbor#1740](https://github.com/mcpdev80/baseharbor/pull/1740), [baseharbor#1765](https://github.com/mcpdev80/baseharbor/pull/1765), [baseharbor#1766](https://github.com/mcpdev80/baseharbor/pull/1766)  
-    **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1740), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1765), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45021008989), [proof 5](https://github.com/mcpdev80/baseharbor/commit/b9e69b14a7c8c7e1ccf9176b0762bacecdecee5e), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/testctx-0428-223/review-merge-1765-c8bbb0f52.md), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1740), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/44868911131)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1740), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1765), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45021008989), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/45087109688), [proof 6](https://github.com/mcpdev80/baseharbor/commit/b9e69b14a7c8c7e1ccf9176b0762bacecdecee5e), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/testctx-0428-223/review-merge-1765-c8bbb0f52.md), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1740), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/44868911131)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
+**Depends on:** none  
 **Owner:** Coordinator (owner-verifizierter merge) / 1450c201 review  
 **Priority:** high  
 **PRs:** [baseharbor#1740](https://github.com/mcpdev80/baseharbor/pull/1740), [baseharbor#1765](https://github.com/mcpdev80/baseharbor/pull/1765), [baseharbor#1766](https://github.com/mcpdev80/baseharbor/pull/1766)  
@@ -126,3 +125,6 @@ stand: components-eintrag formgleich platziert (+9, nur eigene zeilen), TP denno
 EXAKT-GRUEN: head c8bbb0f52, run 45087109688 SUCCESS (required: TP+selected+native+Go), mergeState CLEAN, dedup-hop korrekt (katalog byteidentisch develop, base-row aus #1790). Uebergeben an CODEX 1450c201 (REVIEW->MERGE, owner-anweisung 02:0x).
 
 0428-209 CLOSED: #1765 GEMERGT als b9e69b14 (current develop), exact-head run 45087109688 SUCCESS (head c8bbb0f52, required alle gruen), CODEX review-merge akte review-merge-1765-c8bbb0f52.md. Dedup-regel bestaetigt: base-row aus #1790 + byteidentischer katalog im PR. develop-tipp bewegt KETTE: #1725/#1723/#1789 gruen-aber-BEHIND -> je EIN final-hop auf b9e69 + new exact CI + fresh review (kein prior-base-run gilt als merge-zeugnis).
+
+
+**Dependency reconciliation (2026-12-04):** #1765 passed the required native checks at exact head `c8bbb0f5232b9725d750a1eca9efac238a9e221a` in [run 45087109688](https://github.com/mcpdev80/baseharbor/actions/runs/45087109688) and merged as [b9e69b14](https://github.com/mcpdev80/baseharbor/commit/b9e69b14a7c8c7e1ccf9176b0762bacecdecee5e). Its test helper `runWithIOAsTestOperator` was already present in the PR base through #1615 (verified ancestor `80961866f9be5e03e94f82b6efafab17001f724f` of `c6a7138ce2bf7de88f45f2a68e5168c835601a16`). The specific helper dependency was therefore available before this PR; 0428-209 does not wait on the remaining direct-entrypoint work in 0428-204.

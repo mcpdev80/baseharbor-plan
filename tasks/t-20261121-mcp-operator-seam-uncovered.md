@@ -13,7 +13,7 @@ kanban_lane: closed
 kanban_summary: Every MCP mutation path whose test expects the verbatim gate message Managed-environment machine operations require an…
 kanban_title: 0428-218 · 0428-218 mcp operator seam
 priority: normal
-depends_on: [t-20261120-cli-operator-entrypoints]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1741, mcpdev80/baseharbor#1738, mcpdev80/baseharbor#1769]
 sources: []
@@ -22,7 +22,7 @@ wait_reason: ""
 resolution: accepted
 created: "2026-11-21T05:55:00Z"
 updated: "2026-11-21T05:55:00Z"
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor/commit/cdca12b6"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45025980720", "https://github.com/mcpdev80/baseharbor/commit/cdca12b6e87940d50dc1652ee47d01cd0b85c7e1"]
 
 ---
 
@@ -30,14 +30,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
     <!-- generated:card -->
     **Owner:** fecbada9 (review+merge) / owner (hop) / coord · **Priority:** normal  
     **PR:** [baseharbor#1741](https://github.com/mcpdev80/baseharbor/pull/1741), [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1769](https://github.com/mcpdev80/baseharbor/pull/1769)  
-    **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/cdca12b6)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45025980720), [proof 3](https://github.com/mcpdev80/baseharbor/commit/cdca12b6e87940d50dc1652ee47d01cd0b85c7e1)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
+**Depends on:** none  
 **Owner:** fecbada9 (review+merge) / owner (hop) / coord  
 **Priority:** normal  
 **PRs:** [baseharbor#1741](https://github.com/mcpdev80/baseharbor/pull/1741), [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1769](https://github.com/mcpdev80/baseharbor/pull/1769)  
@@ -141,3 +140,6 @@ EXAKTER head 1e9b51fb (owner additiv gehoppt auf develop 62784eff), CI run 45025
 EXAKTER head 1e9b51fb (owner hop auf 62784eff), run 45025980720 completed SUCCESS, mergeState CLEAN. diff NUR cmd/baha/mcp_operator_seam_test.go, self-contained operatorauth.WithEnforcement. fecbada9 fuehrt CODEX-MERGE aus (additiv, kein force); danach #1741 replacement-only schliessen. 1450c201 entlastet.
 
 GEMERGED als develop cdca12b6 (exact run 45025980720 SUCCESS, mergeState CLEAN). Stale #1741 als superseded geschlossen (gleiche MCP-test-datei, aber fixture-helper die auf develop fehlen; #1769 ist das getestete current-base-equivalent). Recut-Route 0428-218 erfuellt.
+
+
+**Dependency reconciliation (2026-12-04):** #1769 independently tests the production MCP transport with the same `target.create` mutation on an operator-stamped and an anonymous context; the latter must return `authentication_failed`. Exact successful run [45025980720](https://github.com/mcpdev80/baseharbor/actions/runs/45025980720) and merge [cdca12b6](https://github.com/mcpdev80/baseharbor/commit/cdca12b6e87940d50dc1652ee47d01cd0b85c7e1) complete this card without relying on 0428-204 test helpers. This closes only the 0428-218 dependency; it does not claim coverage of every MCP handler.

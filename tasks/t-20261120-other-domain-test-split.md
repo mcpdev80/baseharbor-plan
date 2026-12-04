@@ -13,7 +13,7 @@ kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-206 · Other-domain test split
 priority: high
-depends_on: [t-20261120-cli-operator-entrypoints]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -26,14 +26,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 - [x] t-20261120-other-domain-test-split · Cause split for cmd/baha failures after neutral-path recount #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** coordinator · **Priority:** high  
-    **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/other-domain-test-split/round-2.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/other-domain-test-split/codex-review-r3.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
+**Depends on:** none  
 **Owner:** coordinator  
 **Priority:** high  
 **PRs:** none  
@@ -43,6 +42,8 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 ## Accepted scope correction and review
 
 The original 89-case cohort was not reproducible from its source evidence. The neutral hosted CLI path supplies the auditable cohort: 117 distinct first-level failures. Round 2 lists every case exactly once, assigns its rubric and witness, and explicitly preserves the three rows whose hosted artifacts contain no failure block as evidence gaps. It reconciles why the former 89 count cannot be used as the acceptance denominator. Independent review is recorded in `codex-review-r3.md`.
+
+**Dependency reconciliation (2026-12-04):** This evidence-only classification is complete on its own and makes no product-delivery claim. It does not need the CLI-entrypoint implementation to complete; retain the three explicit log-evidence gaps above. See [round 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/other-domain-test-split/round-2.md) and [review r3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/other-domain-test-split/codex-review-r3.md).
 
 ## Prior review state
 

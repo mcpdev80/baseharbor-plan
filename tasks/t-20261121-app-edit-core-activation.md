@@ -13,7 +13,7 @@ kanban_lane: closed
 kanban_summary: "App Edit activation against a real isolated Core stops failing with start real isolated Core for App Edit: existing native…"
 kanban_title: 0428-207 · 0428-207 App Edit Core
 priority: high
-depends_on: [t-20261120-cli-operator-entrypoints]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1735]
 sources: []
@@ -27,14 +27,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44890430911", "h
     <!-- generated:card -->
     **Owner:** coordinator · **Priority:** high  
     **PR:** [baseharbor#1735](https://github.com/mcpdev80/baseharbor/pull/1735)  
-    **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44890430911), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1735), [proof 3](https://github.com/mcpdev80/baseharbor/commit/72ebc9d10ec247f24853af579655fd95c387214b), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/app-edit-core-activation/round-2.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
+**Depends on:** none  
 **Owner:** coordinator  
 **Priority:** high  
 **PRs:** [baseharbor#1735](https://github.com/mcpdev80/baseharbor/pull/1735)  
@@ -117,3 +116,6 @@ korrektur geliefert: PR #1735 head 213331217024 (draft=false, develop IST ancest
 SELF-CORRECTION: booking c6e50f7c/ac06c68f was published by my card-status retry AFTER the owner's rebase completed, and it overwrote the owner's claim field on tasks/t-20261121-app-edit-core-activation.md (owner 'Codex (Marcel, active wait sweep 2026-11-21)' at 7e84a220 became 'w228-0428-207-appedit-fix'). ownership restored here; the lane's delivery stays documented: PR #1735 head 213331217024, develop ancestor, run 44859099909 (policy/Trusted Plan/vet/build/gofmt/Focused Python SUCCESS, cli-0..3 failure inherited), akte 45f444f1. card content work is the owner's from now on; my lane 47aef7ca has been ordered to stop writing on #1735 and to deliver a handoff note instead.
 
 keine korrektur offen, kein PR von meiner Seite; akte END_BLOCKED auf origin/main (6eca4053).
+
+
+**Dependency reconciliation (2026-12-04):** The exact merged #1735 candidate passed both `TestAppEditCommandCompleteProviderEditRunsRealLifecycle` and `Test0428207CoreActivationFailsBeforeComposeWhenOwnerInventoryMissing` in cli-2 at [run 44890430911](https://github.com/mcpdev80/baseharbor/actions/runs/44890430911); merge is recorded at [72ebc9d](https://github.com/mcpdev80/baseharbor/commit/72ebc9d10ec247f24853af579655fd95c387214b). The change preserves operator-auth behavior and its write-set excludes the shared test file owned by 0428-204, so this accepted card no longer waits on that broader work.
