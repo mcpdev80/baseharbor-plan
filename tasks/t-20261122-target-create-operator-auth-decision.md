@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-247 · Add target.create authority
 priority: high
@@ -19,24 +19,25 @@ prs: ["mcpdev80/baseharbor#1934"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46839979224", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md"]
 kanban_scope: [cmd/baha/main.go, cmd/baha/main_test.go, cmd/baha/target_create_authorization_test.go]
 kanban_acceptance: ["Use the registered managed-operator authorization boundary for target.create.", "The signed editor session can create and persist a target. Unauthenticated callers and verified callers without membership fail before writing.", "Run the command regressions through the existing affected Go and CLI checks on the exact candidate."]
 merge_heads: ["mcpdev80/baseharbor#1934@9d78bd035cd607158b80af58dbea1e2c66fb91cf"]
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/task
+- [x] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46839979224), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
 **Source:** 
@@ -90,3 +91,7 @@ PR #1934 requires correction and fresh qualification after its rootless Podman f
 ## Current exact integration
 
 Core #1934 merged into `develop` as `0fd32ec0828fd44c0e5936cafae2fa0e87a6b8eb` from exact head `9d78bd035cd607158b80af58dbea1e2c66fb91cf`. The independent review confirmed the bounded fixture correction. Exact CI recorded separate passing tests for a signed authorized editor session, an unauthenticated caller, and a verified caller without membership. The four CLI shards, affected Go packages, both selected Docker and Podman Keycloak/Core checks, and PR Selected Checks passed. [Core #1934](https://github.com/mcpdev80/baseharbor/pull/1934), [run 47232594877](https://github.com/mcpdev80/baseharbor/actions/runs/47232594877).
+
+## Acceptance record
+
+Independent review verified that the required named CLI tests ran on the integrated candidate. The signed, authorized editor creates and persists a target. A caller without a session and a verified caller without membership are refused before a target is persisted. The selected native Keycloak/Core checks passed in both runtimes. [Run 47232594877](https://github.com/mcpdev80/baseharbor/actions/runs/47232594877).

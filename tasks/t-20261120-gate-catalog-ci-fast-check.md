@@ -15,7 +15,7 @@ kanban_title: "0428-205 · Gate catalog: ci-fast-check"
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1746", "mcpdev80/baseharbor#1761", "mcpdev80/baseharbor#1771", "mcpdev80/baseharbor#1774"]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
@@ -30,7 +30,6 @@ blocked_by: [t-20261203-pre-release-static-matrix-expansion]
 - [ ] t-20261120-gate-catalog-ci-fast-check · 0428-205 · Wire ci-fast-check into the release gate catalog #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
-    **PR:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
     **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44943804395), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44944570763), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1746), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47066319793)  
     <!-- /generated:card -->
@@ -41,7 +40,7 @@ blocked_by: [t-20261203-pre-release-static-matrix-expansion]
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261203-pre-release-static-matrix-expansion](t-20261203-pre-release-static-matrix-expansion.md)  
 **Priority:** normal  
-**PRs:** [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -118,3 +117,7 @@ The Owner reactivated this card and re-scoped it to requalify the gate already p
 - Hosted exact-head run [47066319793](https://github.com/mcpdev80/baseharbor/actions/runs/47066319793) executed Source Plan/Qualified and all runtime gates successfully, but skipped `Static · ${{ matrix.gate }}` with zero steps while `static_count=1`.
 - The remaining matrix expansion defect is outside this card's evidence-only scope. No product/workflow files were edited and no CI was started as part of this Planning disposition.
 - Follow-up: [0428-425](t-20261203-pre-release-static-matrix-expansion.md) owns the exact pre-release workflow defect. Its workflow write scope remains Owner-held pending explicit release of that scope.
+
+## Current qualification evidence
+
+This follow-up verifies the already-landed static route through GitHub Actions. Its scoped deliverable is the test evidence. PR #1746 was closed without merge. Earlier PRs #1761, #1771 and #1774 are historical references for the surrounding CI and operator work. [Qualification record](../evidence/r28-welle8-2026-12-02/ci-fast-check-requalification.md), [targeted run 47233000997](https://github.com/mcpdev80/baseharbor/actions/runs/47233000997).
