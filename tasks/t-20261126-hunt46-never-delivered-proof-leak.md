@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
+kanban_status: closed
 blocker: ""
-kanban_lane: review
+kanban_lane: closed
 kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption and consumed by…"
 kanban_title: 0428-326 · consume never-delivered proof
 priority: normal
@@ -19,7 +19,7 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1868"]
 sources: []
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45884782982", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46271217587", "https://github.com/mcpdev80/baseharbor/actions/runs/46286862417", "https://github.com/mcpdev80/baseharbor/actions/runs/46286910972", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md", "https://github.com/mcpdev80/baseharbor/commit/67b33edca4d39848231b30fe68dcf632d52f5367", "https://github.com/mcpdev80/baseharbor/pull/1868", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120726", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120745", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120757", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120830", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140237369", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140237458", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140237475", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140237479", "https://github.com/mcpdev80/baseharbor/commit/6321dd9a79895f8b9472827b9f88c1f6f9f07441", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145141139645", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145141139735", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145141139761", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145141139845", "https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145155711322"]
 merge_heads: [mcpdev80/baseharbor#1868@a6b0a0afe5795333e9e8ac29dfbbb049fcd9d6aa]
 kanban_scope: [cmd/baha/app_lifecycle.go, cmd/baha/w341_never_delivered_retire_proof_test.go, cmd/baha/w138_destroy_never_delivered_test.go, scripts/pr-gate-coverage.json]
@@ -27,7 +27,7 @@ kanban_acceptance: ["Continue only existing PR #1868 and its published remote br
 progress_source: symphony
 ---
 
-- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
@@ -35,7 +35,7 @@ progress_source: symphony
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** normal  
@@ -169,3 +169,8 @@ At 15:25 UTC, Hosted run [47361494492](https://github.com/mcpdev80/baseharbor/ac
 ## Stage-A review — 2026-12-04
 
 Core #1868 was protected-merged as [6321dd9a79895f8b9472827b9f88c1f6f9f07441](https://github.com/mcpdev80/baseharbor/commit/6321dd9a79895f8b9472827b9f88c1f6f9f07441), with exact parents `95a563d473a4f06237c6f890f716ebe22771f982` and reviewed head `a6b0a0afe5795333e9e8ac29dfbbb049fcd9d6aa`, tree `c33d45980ae7e60b39cc719c0ae7b26495eedac9`. Hosted run [47361494492](https://github.com/mcpdev80/baseharbor/actions/runs/47361494492) completed SUCCESS on that head/base; all eight existing runtime jobs and Required App 15368 job [145155711322](https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145155711322) passed. The exact `shard-test-out` records passed: `TestW341NeverDeliveredStopThenFullReset` (CLI-0 [145140120726](https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120726)); `TestW341NeverDeliveredRetireFailsClosedOnMismatchedProof` (CLI-2 [145140120757](https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120757)); `TestW138NeverDeliveredCleanupFailureRetainsProof`, `TestW138NeverDeliveredForeignProofIsUnchanged` and `TestW138DestroyAfterRefusedApplyReturnsZero` (CLI-1 [145140120745](https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120745)); `TestW138NeverDeliveredAuditFailureRetainsProof` (CLI-3 [145140120830](https://github.com/mcpdev80/baseharbor/actions/runs/47361494492/job/145140120830)). The exact #1868 head is bound through `merge_heads`; 0428-326 moves to Review for independent acceptance. No acceptance or broader product scope is claimed here; the four existing product/test paths and authorized coverage row remain unchanged.
+
+
+## Stage B — live merge witness and acceptance — 2026-12-04
+
+The live witness records Core #1868 as merged to `develop`: reviewed head `a6b0a0afe5795333e9e8ac29dfbbb049fcd9d6aa`, protected merge `6321dd9a79895f8b9472827b9f88c1f6f9f07441`, merged at `2026-12-04T15:35:31Z`. The exact-head Hosted qualification and required/runtime/test evidence are recorded above. This Stage-B disposition follows the explicit acceptance instruction after the protected merge and successful required checks; it closes this card's existing four-path scope and does not add product or catalog scope.
