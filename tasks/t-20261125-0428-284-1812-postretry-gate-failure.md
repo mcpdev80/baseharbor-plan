@@ -15,7 +15,7 @@ kanban_title: 0428-284 · 1812 post-retry gate fail
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: [mcpdev80/baseharbor-demo#173, mcpdev80/baseharbor-demo#174, mcpdev80/baseharbor#1856, mcpdev80/baseharbor-demo#183]
+prs: [mcpdev80/baseharbor-demo#173, mcpdev80/baseharbor-demo#174, mcpdev80/baseharbor#1856, mcpdev80/baseharbor-demo#183, mcpdev80/baseharbor-demo#179]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -31,14 +31,19 @@ evidence:
   - https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441
   - https://github.com/mcpdev80/baseharbor-demo/pull/183
   - https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md
+  - https://github.com/mcpdev80/baseharbor-demo/pull/179
+  - https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380
+  - https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47239510691
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097
 ---
 
 - [ ] t-20261125-0428-284-1812-postretry-gate-failure · #1812 post-retry gate failure #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183)  
+    **PR:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183), [baseharbor-demo#179](https://github.com/mcpdev80/baseharbor-demo/pull/179)  
     **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/173), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448531969), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448729972), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/174), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45455975242), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45456155783), [proof 8](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441), [proof 9](https://github.com/mcpdev80/baseharbor-demo/pull/183), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/173), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448531969), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45448729972), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/174), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45455975242), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45456155783), [proof 8](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441), [proof 9](https://github.com/mcpdev80/baseharbor-demo/pull/183), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/88b4b63a8241db855e49ec722dcb54485c89b41a/evidence/2026-11-27/0428-284/round-8-50eeafac4.md), [proof 11](https://github.com/mcpdev80/baseharbor-demo/pull/179), [proof 12](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380), [proof 13](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -47,7 +52,7 @@ evidence:
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-compose-service-ids](t-20261116-r28-bug-compose-service-ids.md), [t-20261125-hunt45-exit-code-taxonomy-docs](t-20261125-hunt45-exit-code-taxonomy-docs.md)  
 **Priority:** high  
-**PRs:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183)  
+**PRs:** [baseharbor-demo#173](https://github.com/mcpdev80/baseharbor-demo/pull/173), [baseharbor-demo#174](https://github.com/mcpdev80/baseharbor-demo/pull/174), [baseharbor#1856](https://github.com/mcpdev80/baseharbor/pull/1856), [baseharbor-demo#183](https://github.com/mcpdev80/baseharbor-demo/pull/183), [baseharbor-demo#179](https://github.com/mcpdev80/baseharbor-demo/pull/179)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -131,3 +136,15 @@ Independent workflow inspection confirms the `develop` pull-request filter inclu
 ## Development reset disposition
 
 Demo [#183](https://github.com/mcpdev80/baseharbor-demo/pull/183) was closed unmerged at `e3ae7008b938ea58f0f4285da68f121ba60a22c9`. On Demo develop both PTY read paths write and capture the same chunks, and existing tests cover immediate exit, the exact retry, and rejection of missing digests and foreign errors. The candidate does not demonstrate a log-only tail from the real read path. Retain the PR and local work as diagnosis. The Core Light-gate qualification remains open.
+
+
+## Verified Demo fixture successor / current #1812 snapshot — 2026-12-04
+
+Demo #179 is MERGED: head `deb7f4ed20dfc8733d4a29c1bb33db2646d52353`, merge commit `2f84e0b6c1d2344e9a22e922e960b259020a96af`. Exact [run 47236135380](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380) and [Demo PR Selected Checks job 144715649685](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685) completed successfully. The live Core repository variable `BASEHARBOR_PR_DEMO_SOURCE_SHA` now equals the Demo merge `2f84e0b6c1d2344e9a22e922e960b259020a96af`. Core's v0.4.28 Demo pin remains `5ca92a7cd2f746934890cfd7096a48068bdf218e`; this fixture merge does not itself qualify the pinned Core/Demo candidate.
+
+Core #1812 is OPEN at exact head `20db7610bc3cc5f97d1a223ff110c0a3c24193fe` against develop `b4263688ac53e352e795251c77e1f1f146df4f1d`; its new qualification is pending. This fixture result is separate supporting evidence, not a Core product PASS. The card's existing blocker and lifecycle status remain unchanged pending the actual #1812 gates and acceptance.
+
+
+## Core #1812 Demo-pin job — 2026-12-04
+
+Core run [47239510691](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691) is for PR #1812's exact head `20db7610bc3cc5f97d1a223ff110c0a3c24193fe`; the overall run remains `in_progress` at the last API check. [PR · Demo Pin job 144727321097](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097) completed successfully and used Demo SHA `2f84e0b6c1d2344e9a22e922e960b259020a96af`, matching merged Demo #179 and the live `BASEHARBOR_PR_DEMO_SOURCE_SHA` value. This is one successful job only; it does not qualify or accept #1812. The release pin and card status remain unchanged.

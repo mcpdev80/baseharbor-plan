@@ -88,3 +88,8 @@ Supersedes the previous recommendation to continue PR #1861. Flash and local Git
 ## Luna-Entscheidung — Refresh-Handoff 1777, 2026-12-01
 
 Der Basisvergleich widerlegt die frühere Vermutung eines transienten Runner-Rennens: Run `46632962916` scheitert reproduzierbar am fehlenden Trusted-Plan-Katalogeintrag für `internal/runtime/repository_volume_inventory.go`; nachgelagerte Checks wurden übersprungen. Kandidat #1926 bleibt in `review`, nicht angenommen. Die gemeldete vierte Testdatei weicht außerdem vom engen Write-Set ab. Kein Rerun, Katalog-Edit, PR-Kommentar oder Merge, bis 0428-378 die gemeinsame Katalog-Ownership und den minimalen Integrationspfad geklärt hat.
+
+
+## Trusted Plan coverage condition from 0428-378
+
+The #1926 Trusted Plan failure in run [46632962916](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916) reported the missing coverage row for `internal/runtime/repository_volume_inventory.go`, a source surface needed for this card's Docker/Podman data-capabilities acceptance. Any correction must bind that exact source row and the relevant same-PR test/source change. The proposed #1869 rows were rejected with its false-path patch and create no remaining dependency on #1918. Any #1926 row needed for this card must still be serialized against verified active shared-catalog work, including #1918/#1891 where their current diffs overlap; 0428-378 assigns no current lane owner and authorizes no catalog edit. This is a CI-coverage requirement, not evidence that the volume-destruction behavior has passed. See [0428-378 coordination evidence](../evidence/2026-12-01/0428-378-pr1926-catalog-ownership.md).

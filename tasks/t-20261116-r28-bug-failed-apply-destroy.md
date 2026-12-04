@@ -20,9 +20,9 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46697287939"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1929", "https://github.com/mcpdev80/baseharbor/actions/runs/46697287939", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md", https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456]
 active_pr: 1929
-head_sha: f748037466ea0f98b0c60cafe085aacfc67f32f3
+head_sha: e5e7a3987202d2749309f46898c20ab93e9994e0
 ---
 
 - [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/planned #view/ready #area/deployment #kind/bug
@@ -30,7 +30,7 @@ head_sha: f748037466ea0f98b0c60cafe085aacfc67f32f3
     **Priority:** critical  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
     **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1929), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -89,8 +89,18 @@ Run `baha app init` in J-Commerce, select SQL/cache/queue/metrics, confirm candi
 
 2026-12-01 Luna-PO-Korrektur: Der historische Handoff-Verweis auf #1835 ist überholt. #1834 bleibt CLOSED_UNMERGED; weder Alt-PR noch Alt-Branch werden fortgeführt. w528 implementiert auf dem frischen Branch aus der Mission.
 
-Flash verifizierte w528 END_DONE und Branch lane-0428-286-recovery-w528. PR #1929 ist OPEN am exakten Head f748037466ea0f98b0c60cafe085aacfc67f32f3; Hosted Run 46697287939 ist FAILURE. Die separate read-only Diagnose 0428-383 auf demselben Head ordnet den Native-gate-plan/Selected-Checks-Fehler als inherited ein und lässt CI-Host-Artefakte UNKNOWN. Keine Acceptance/Merge; Kandidat bleibt review, Requalifikation nach Klärung des CI-Host-Blockers.
+Historical worker handoff for PR #1929 at `f748037466ea0f98b0c60cafe085aacfc67f32f3` and run 46697287939 is retained as prior evidence only. The 0428-383 native-gate diagnosis also applied to that old head; it does not explain the current CLI-shard failures.
 
-## Current candidate review
+## Historical review at prior head
 
-Core [#1929](https://github.com/mcpdev80/baseharbor/pull/1929) at `f748037466ea0f98b0c60cafe085aacfc67f32f3` still treats some inventory errors and missing proof as evidence of absence. Preserve provider ownership when the inventory is uncertain before rerunning the required focused checks.
+The prior review of head `f748037466ea0f98b0c60cafe085aacfc67f32f3` raised uncertain-inventory and missing-proof concerns. That head is superseded; use the current exact-head evidence below for qualification decisions.
+
+
+## Current exact-head evidence — 2026-12-04
+
+GitHub PR API reports #1929 OPEN at head `e5e7a3987202d2749309f46898c20ab93e9994e0` and base `b4263688ac53e352e795251c77e1f1f146df4f1d`. Run [47237230718](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718), attempt 1, completed `failure` at 2026-12-04T01:07:05Z on that exact head. Its CLI shards completed separately and both failed:
+
+- [CLI-1, job 144719533344](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344): `TestW128DestroyAfterInterruptedFirstApplyReconcilesRetainedOwners` fails its second-destroy idempotency assertion with `cannot establish never-delivered state` after first-destroy cleanup.
+- [CLI-0, job 144719533522](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522): `TestAppDestroyRequiresNeverDeliveredProofForRetainedRepositoryIdentity` fails its fail-closed assertion; it expected missing proof to refuse, but received `Application already absent`.
+
+These are distinct current-candidate negative results. The first is not a pass for idempotent retry; the second fails the existing fail-closed contract. The exact run also completed all four Selected Runtime jobs successfully: Docker guided (144720329519), Docker data-capabilities (144720329617), Podman guided (144720329584), and Podman data-capabilities (144720329501). All four Native jobs also passed: Docker guided (144720799411), Docker data-capabilities (144720799456), Podman guided (144720799437), and Podman data-capabilities (144720799414). `PR Selected Checks` job 144729899534 failed. Thus runtime coverage is positive, while the candidate remains unqualified because both CLI shards and the aggregate required check failed. This update does not change `kanban_status`, `kanban_lane`, or acceptance criteria. Full check links and API results are preserved in [current CLI/qualification evidence](../evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md).
