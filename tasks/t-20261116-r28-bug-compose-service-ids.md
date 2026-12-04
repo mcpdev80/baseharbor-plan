@@ -82,11 +82,11 @@ Use J-Commerce docker-compose.yaml including `vector_db`, and run `baha app init
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 - DECISION: YES — PR #1833 may add exactly the three source-classification rows under `scripts/pr-gate-coverage.json` `components`, using only the existing row keys `{id, path, surfaces}`. This is an existing-mechanism data correction: the component array begins at `scripts/pr-gate-coverage.json:138`, source paths resolve through component surfaces in `scripts/validate-pr-gate-coverage.py:21-55`, and the validator checks component `id`/`path`/`surfaces` at `scripts/validate-pr-gate-coverage.py:145-170`. The three rows may classify only `internal/application/manifest_validation.go`, `internal/application/workload.go`, and `internal/application/workload_test.go` to the existing `source.gate.atomic.{docker,podman}.data.capabilities` surfaces. No scripts code, gate-behavior, or `.github` change is authorized by this decision. Expires when PR #1833 is merged or closed; it grants no reusable authorization.
 
-## W15 qualification requirement
+## Historical W15 qualification requirement
 
 Before 0428-288 can qualify, hop PR #1833 onto current develop and obtain two distinct fresh `pull_request` runs on that exact same head, both attempt 1. Run 45513816046 is attempt 2 and is void as pair evidence. The sequencing dependency now points to successor card 0428-284 / PR #1856 rather than closed #1842.
 status_note: "#1870 MERGED into develop dff8c9e3 (w267 REVIEW+MERGE ACCEPT 7204947747, witness 7204956795). #1833 consumer: runtime_specific rows now on develop; runtime execution qualification still owed (fresh consumer exact-head CI dispatch when a seat frees)"
 
-## Preserved dependency record
+## Current qualification handoff — 2026-12-04
 
-W15 required next proof: hop PR #1833 onto current develop, then obtain two distinct fresh pull_request runs on the exact same head (attempt 1 each); run 45513816046 on a7b0a48048c11d20234160eede941532ddc33156 is attempt 2 and void as pair evidence. Wait for successor card 0428-284 / PR #1856, not closed #1842.
+The 0428-284 prerequisite is accepted. Product PR [#1833](https://github.com/mcpdev80/baseharbor/pull/1833) merged to Develop at `ea5218d72e263f21e79853b679af50074dab8c25` from `12c3531c90d88b7e5f19d023d00f851885517386`. Catalog follow-up [#1870](https://github.com/mcpdev80/baseharbor/pull/1870) merged to Develop at `dff8c9e3cbc64d97125a3748666fee4d137de34d` from `40cc04e548bafb4f40cc7338e4a9da60a5fe7365`. Review the integrated product and the exact native coverage against the requirements above before accepting this card. Preserve the earlier W15 attempt-1 evidence requirement; run 45513816046 was attempt 2 and remains invalid for that pair.
