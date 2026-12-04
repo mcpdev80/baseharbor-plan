@@ -85,11 +85,11 @@ Candidate-only gates introduced by a PR run as real blocking checks on that same
 
 
 
-## Current Review-lane check — 2026-12-04
+## Earlier Review-lane check — 2026-12-04
 
-The same merged #1894 head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` passed run [46307028736](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736), including `PR · Candidate-added checks`, `PR · Candidate workflow results`, `Candidate gate · candidate_same_pr_gate_contract`, and `PR Selected Checks`. 0428-367 is independently accepted for trusted-base/candidate-only separation. The live #1894 API reports no reviews; keep this card in `review` pending independent review of its exact merged implementation and Maintainer disposition. Preserve the additive candidate-only requirement; do not revive the rejected 58+15 full-union fallback.
+The same merged #1894 head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` passed run [46307028736](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736), including `PR · Candidate-added checks`, `PR · Candidate workflow results`, `Candidate gate · candidate_same_pr_gate_contract`, and `PR Selected Checks`. 0428-367 is independently accepted for trusted-base/candidate-only separation. GitHub reported no #1894 reviews. At that checkpoint, this card remained in Review pending independent review of its exact merged implementation and Maintainer disposition. Preserve the additive candidate-only requirement and focused check selection.
 
-## Current Develop follow-up — 2026-12-04
+## Earlier Develop follow-up — 2026-12-04
 
 Read-only review is bound to Core Develop `67b33edca4d39848231b30fe68dcf632d52f5367` and published Plan main `2e572721e1223dd1ffd25f63477eceba835a3ea0`. The exact #1894 positive Hosted evidence remains valid. The existing finalizer is fail-closed in code: it requires one completed candidate job on the expected head, successful conclusion and exactly one successful `Run candidate gate` step; missing jobs remain pending through the polling limit and then fail, while skipped, failed, duplicate or wrong-head results fail. `PR Selected Checks` requires both the candidate evaluation and its workflow-result job when a workflow job is declared.
 
@@ -97,7 +97,7 @@ Read-only review is bound to Core Develop `67b33edca4d39848231b30fe68dcf632d52f5
 - #1952 exact run [47276996814](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814) and #1953 exact run [47296553842](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842) passed, but both skipped all candidate workflow jobs because those changes declared none. They add no negative outcome regression.
 - #1894's final merge remains `5d7386ffed4531afe264a4195271cd19f9c5cb73` from exact tested head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`; GitHub has no review record. The older BLOCK review was for a different head and is not transferred here.
 
-Keep this card in `review`, with no acceptance. The remaining proof is a fixture-driven regression through the existing candidate-job result classifier for exact success, absent through timeout, skipped, failed, duplicate, wrong-head and missing/non-success step cases; only the exact successful result may pass. Keep the existing workflow route and required `PR Selected Checks`; no product scope or new pipeline is authorized.
+The card remained in Review at this checkpoint. The remaining proof was a fixture-driven regression through the existing candidate-job result classifier for exact success, absent through timeout, skipped, failed, duplicate, wrong-head and missing/non-success step cases. Only the exact successful result may pass. Keep the existing workflow route and required `PR Selected Checks`.
 
 ## Current disposition — 2026-12-04
 

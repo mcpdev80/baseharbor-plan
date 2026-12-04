@@ -99,11 +99,11 @@ Zusatzbeleg von Flash: w411s Stand 5f6a47e350 ist kein Vorfahr von #1894 auf d1f
 
 
 
-## Current Review-lane check — 2026-12-04
+## Earlier Review-lane check — 2026-12-04
 
-PR #1894 is merged from exact head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` at merge `5d7386ffed4531afe264a4195271cd19f9c5cb73`; run [46307028736](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736) succeeded at that exact head, including PR Selected Checks, Native gate plan, Focused Python, planner/executor tests and candidate workflow results. Live GitHub reports no PR reviews. Keep `review` for the still-missing independent exact-head review and Maintainer disposition. The rejected 58+15 global union is not a current requirement; keep selection focused on checks justified by changed behavior. 0428-422’s owner-owned bindings apply only to its named candidates and are not a blanket replacement for this card.
+PR #1894 is merged from exact head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` at merge `5d7386ffed4531afe264a4195271cd19f9c5cb73`; run [46307028736](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736) succeeded at that exact head, including PR Selected Checks, Native gate plan, Focused Python, planner/executor tests and candidate workflow results. GitHub reported no PR reviews. At that checkpoint, the card remained in Review pending independent exact-head review and Maintainer disposition. Keep selection focused on checks justified by changed behavior. 0428-422’s owner-owned bindings apply to its named candidates.
 
-## Current Develop follow-up — 2026-12-04
+## Earlier Develop follow-up — 2026-12-04
 
 Read-only review is bound to Core Develop `67b33edca4d39848231b30fe68dcf632d52f5367` and published Plan main `2e572721e1223dd1ffd25f63477eceba835a3ea0`. The #1894 positive Hosted witness above remains exact and valid, but does not close either source-completeness requirement below.
 
@@ -111,9 +111,9 @@ Read-only review is bound to Core Develop `67b33edca4d39848231b30fe68dcf632d52f5
 - #1952 merged as `9805f259044f00843f787fea3874c2a1f0009d25` from head `6aa6e3d24f148bceee9700c6d9dd7ebec6a76cc0`; exact run [47276996814](https://github.com/mcpdev80/baseharbor/actions/runs/47276996814) passed. It adds a fixed two-surface route only for `cmd/baha/application_destroy_authorization.go`.
 - #1953 merged as current Develop from head `908422024ddcfb86e491986be0a5b45181679d61`; exact run [47296553842](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842) passed. It admits exact added/modified ordinary Go `_test.go` mappings after same-PR path and candidate-tree checks; it does not define a minimum for production Go sources.
 
-The hard gap remains: arbitrary same-PR coverage for a newly unowned production Go source can still declare only a subset of its required Native surfaces. No trusted per-source minimum rejects that under-declaration. Also, the exact #1894 merged diff contains 50 paths and does not contain `scripts/pr-union-impact-map.py`; the complete required path → behavior → test → blocking check map is still absent. The three later PRs add neither that map nor a general production-source minimum.
+Same-PR coverage for a newly unowned production Go source can still declare only a subset of its required Native surfaces. A trusted per-source minimum is missing. The #1894 merge also lacks `scripts/pr-union-impact-map.py` and the complete required path → behavior → test → blocking check map. The current disposition below gives the verified file count.
 
-Keep this card in `review`, with no acceptance. The smallest focused resolution is a trusted minimum mapping for new production-source Native surfaces plus a regression that omits one required runtime and proves it stays required or fails closed, and the complete 50-path impact map bound to blocking Hosted results. Preserve focused-only selection; do not restore the superseded 58+15 fallback or change Owner-owned workflow/planner boundaries.
+The card remained in Review at this checkpoint. The missing evidence was a trusted minimum mapping for new production-source Native surfaces, a regression that proves an omitted required runtime stays required or fails closed, and the complete impact map bound to blocking Hosted results. Preserve focused-only selection and Owner-owned workflow/planner boundaries.
 
 ## Current disposition — 2026-12-04
 
