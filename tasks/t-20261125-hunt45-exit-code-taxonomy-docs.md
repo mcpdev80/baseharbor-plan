@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Document the baha process exit-code taxonomy at the user-facing surface: 0 success, 1 runtime failure, 2 usage error, 130…"
 kanban_title: 0428-321 · document baha exit-code
 priority: ""
@@ -19,21 +19,23 @@ prs: ["mcpdev80/baseharbor#1866"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#1866@685c47dcb136f4ad528e661d4781743448c09988"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f", "https://github.com/mcpdev80/baseharbor-demo/pull/193", "https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006", "https://github.com/mcpdev80/baseharbor/pull/1866", "https://github.com/mcpdev80/baseharbor/actions/runs/47278842171", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111", "https://github.com/mcpdev80/baseharbor/commit/60657c674e561ae4796b5552383d3861d0873bf3", "https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194293987", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426861", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426554", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426972", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194427108", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194427067", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194547027", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194547340", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145195492625", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145195492634", "https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145212642757"]
 ---
 
-- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [x] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/277), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/193), [proof 6](https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006), [proof 11](https://github.com/mcpdev80/baseharbor/pull/1866), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47278842171), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111), [proof 14](https://github.com/mcpdev80/baseharbor/commit/60657c674e561ae4796b5552383d3861d0873bf3), [proof 15](https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194293987), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426861), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426554), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426972), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194427108), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194427067), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194547027), [proof 23](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194547340), [proof 24](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145195492625), [proof 25](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145195492634), [proof 26](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145212642757)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
 **Source:** 
@@ -122,3 +124,9 @@ Core #1866 was protected-merged to `develop` as [357443fc5247e55429b0573f63aa488
 The named CLI-1 record `TestFirstSIGTERMUsesCancellationExit130` passed in job [145194426861](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426861). The uncached affected-Go job [145194426554](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426554) ran with `BASE_SHA=7c0774ab63d329f7080c1bfc51924e3ff3564b4d`, `UNIT_SCOPE=cli`, and passed `internal/cli`; this package implements the documented 130/143 helper mapping. This evidence does not claim a real 143 subprocess test. Strict German and English MkDocs jobs [145194426972](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194426972) and [145194427108](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194427108), plus documentation audit [145194427067](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194427067), passed.
 
 All four existing runtime routes passed independently: Native Docker [145194547027](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194547027), Native Podman [145194547340](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145194547340), Atomic Docker [145195492634](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145195492634), and Atomic Podman [145195492625](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145195492625). Required App 15368 job [145212642757](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111/job/145212642757) also passed. This Stage A records the exact merged work for independent review only; it does not accept the card. 0428-322 remains a separate card, and no real 143 subprocess result is asserted.
+
+## Stage B — acceptance — 2026-12-04
+
+The live GitHub witness confirms Core #1866 is closed as merged to `develop`, at exact reviewed head `685c47dcb136f4ad528e661d4781743448c09988`, with merge commit `357443fc5247e55429b0573f63aa488b64aafbe0` and merge time `2026-12-04T17:02:55Z`. The ordered parents and tree match the tested integration snapshot recorded in Stage A. The exact-head Hosted run [47376900111](https://github.com/mcpdev80/baseharbor/actions/runs/47376900111) is successful, including the named SIGTERM-130 subprocess regression, affected `internal/cli` package mapping coverage, strict English/German documentation and audit jobs, all four existing Native/Atomic Docker/Podman runtime routes, and Required App 15368.
+
+The acceptance scope is the existing documentation and machine-coverage requirement for exit codes 0, 1, 2, 130, 143, and `baha app exec` child-status passthrough. Evidence supports a real SIGTERM-130 subprocess pass and 143 helper mapping; it does not claim a 143 subprocess test. The exact merged change and all recorded criteria are satisfied. This accepts only 0428-321; 0428-322 remains separate.
