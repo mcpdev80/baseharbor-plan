@@ -9,32 +9,31 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Document the baha process exit-code taxonomy at the user-facing surface: 0 success, 1 runtime failure, 2 usage error, 130…"
 kanban_title: 0428-321 · document baha exit-code
 priority: ""
-depends_on: [t-20261125-0428-284-1812-postretry-gate-failure]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1866"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/45916731635", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062", "https://github.com/mcpdev80/baseharbor-plan/pull/277", "https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f", "https://github.com/mcpdev80/baseharbor-demo/pull/193", "https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984", "https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006"]
 ---
 
-- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261125-hunt45-exit-code-taxonomy-docs · CLI: document baha exit-code taxonomy and machine coverage check #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/277), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f)  
+    **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45916731635), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/277), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/c505dc62ae89d4329f8f578331e13342d37db76f), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/193), [proof 6](https://github.com/mcpdev80/baseharbor-demo/commit/ab4bf491a1af8cd8da84690f8133fc763e70ef17), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
+**Depends on:** none  
 **Priority:** not set  
 **PRs:** [baseharbor#1866](https://github.com/mcpdev80/baseharbor/pull/1866)  
 **Source:** 
@@ -96,3 +95,12 @@ Plan [PR #277](https://github.com/mcpdev80/baseharbor-plan/pull/277) was indepen
 ## Preserved dependency record
 
 PR #1866 has failing runtime checks; correction and requalification remain.
+
+
+## Dependency disposition — 2026-12-04
+
+The former `depends_on` edge to 0428-284/#1812 is removed. The verified #1866 change documents CLI exit codes and tests/documentation coverage; it has no direct product dependency on #1812. The earlier serial wait remains historical, as do the older owner `REVIEW — HOLD` comments tied to heads `cdb6e4d…` and `03354deb…`; no hold was found on current PR head `5974c2d80df8396c6434ec511dcb719d18ba73e1`. No acceptance or check waiver follows from removing the planning edge.
+
+Qualification remains open for real, separate reasons. #1866 is still OPEN and currently `DIRTY` on base `6944e8761af6f07b801f55e39bb9a5409226c10b`; the recorded exact run [46185490062](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062) failed both selected Atomic runtime jobs ([Docker 141104781166](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781166), [rootless Podman 141104781022](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104781022)). Its separate Native Docker [141104371984](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104371984) and Native Podman [141104372006](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062/job/141104372006) jobs passed on that historical head, but do not replace fresh exact-head checks. Reconcile #1866 normally with current `develop`, resolve the live conflicts, then obtain fresh exact-head Hosted qualification with both Atomic and both Native runtime checks and the required selected checks.
+
+The shared Demo runtime fixture source is Demo PR [#193](https://github.com/mcpdev80/baseharbor-demo/pull/193), open at `ab4bf491a1af8cd8da84690f8133fc763e70ef17` on Demo `develop` `3bd8fbe6abd4e5f41dc5d59ce214d30ce27284a9`. Its candidate deltas were reviewed, but exact-head Hosted qualification remains open. Keep that cross-repo qualification visible as an outstanding acceptance input; it is not a formal product dependency on Core #1812.

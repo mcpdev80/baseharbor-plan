@@ -8,35 +8,37 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Fix the trusted PR planner so a PR can register a precise gate mapping for a new or changed source in the same PR, without…"
 kanban_title: 0428-388 · same-PR source coverage
 priority: high
 depends_on: [t-20261125-hunt37-cross-perm-dup, t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1953]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md"]
+active_pr: 1953
+head_sha: 0cf455d25f2b629b2a736aaa50a24ab02caa9e61
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030"]
 ---
 
-- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
+- [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
+    **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -79,3 +81,8 @@ Handoff 2400 confirms the same missing-base-SOURCE failure class for #1877 (`cmd
 ## Preserved dependency record
 
 Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms #1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies.
+
+
+## Current active candidate — 2026-12-04
+
+Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) is open at exact head `0cf455d25f2b629b2a736aaa50a24ab02caa9e61`, based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`. The existing source-registration candidate has been replayed against the real #1860 projection and resolves with both existing Atomic data-capabilities routes plus package validation. This is projection evidence only, not a Hosted success. Exact PR run [47277798030](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030) has Source format and Trusted Plan pending; no product acceptance is claimed. Existing substantive prerequisites 0428-308 and 0428-351 remain recorded and are already accepted.
