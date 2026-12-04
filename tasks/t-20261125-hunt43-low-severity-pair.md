@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Determine whether PR #1862 still implements the two low-severity H-V43 safeguards on its current head and what exact work…"
 kanban_title: "0428-318 · diagnose PR 1862"
 priority: normal
@@ -20,19 +20,20 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Core #1862 remains open at bd98508f0393a41a6630f9445218d82b43d913f0. Refresh and requalify the existing safeguard candidate on current Develop before acceptance."
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.com/mcpdev80/baseharbor/actions/runs/45933999005", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997", "https://github.com/mcpdev80/baseharbor/actions/runs/47279339384", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534"]
+active_pr: 1862
+head_sha: 1c7671d95fda80ffc5cbacafcc01eec8fefc75bd
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.com/mcpdev80/baseharbor/actions/runs/45933999005", "https://github.com/mcpdev80/baseharbor/actions/runs/47263859572", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997", "https://github.com/mcpdev80/baseharbor/actions/runs/47279339384", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558", "https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534", "https://github.com/mcpdev80/baseharbor/actions/runs/47372161584"]
 ---
 
-- [ ] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/security #kind/review
+- [ ] t-20261125-hunt43-low-severity-pair · Diagnose current PR #1862 candidate and its required checks #task #release/v0-4-28 #status/active #view/active #area/ci #area/security #kind/review
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47279339384), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47263859572), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47279339384), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144859672526), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253327), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144848253359), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509558), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997/job/144846509534), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
@@ -82,4 +83,8 @@ Do not create a separate develop catalog-only PR or publish candidate source row
 
 ## Current active candidate — 2026-12-04
 
-The earlier read-only diagnosis was accepted as diagnosis only; that historical disposition does not accept the product change. Core PR #1862 is OPEN at exact head `bd98508f0393a41a6630f9445218d82b43d913f0` on current develop `5907f562962d59cdf82d5245a343f9629ab8e3a0`, carrying the same two-file patch. Earlier exact head `57e0e30b9fa0b364fb09009643ef62d6ae05931f` passed [run 47274060997](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997), including PR Selected Checks job `144859672526` and both Docker/Podman Atomic and Native data-capabilities routes. That is prior-head evidence only. Current exact-head run [47279339384](https://github.com/mcpdev80/baseharbor/actions/runs/47279339384) is active; no acceptance is claimed.
+The earlier read-only diagnoses were accepted as diagnoses only; neither accepts the product change. The previously documented Trusted Plan failure was on an older head; the necessary source route was later established through accepted 0428-388 and is present in Develop. Historical candidate evidence remains distinct from this qualification: head `57e0e30b9fa0b364fb09009643ef62d6ae05931f` passed [run 47274060997](https://github.com/mcpdev80/baseharbor/actions/runs/47274060997), including PR Selected Checks job `144859672526` and both Docker/Podman Atomic and Native data-capabilities routes; old head `bd98508f0393a41a6630f9445218d82b43d913f0` passed [run 47279339384](https://github.com/mcpdev80/baseharbor/actions/runs/47279339384). These are prior-head results only. The earlier red fixture result is also retained: [run 47263859572](https://github.com/mcpdev80/baseharbor/actions/runs/47263859572) on head `161069f48a6e353ac1249e3adbeb997d667e7a4a` failed `TestEnsureFilesProjectsExecutorPrivateKeyForNonRootRuntime` because its synthetic S3 admin credentials were invalid; the later 47279339384 success includes the affected Go package after the fixture correction. This fixture failure was not a product-behavior red-first proof.
+
+## Current qualification — 2026-12-04
+
+Core PR #1862 is OPEN at exact head `1c7671d95fda80ffc5cbacafcc01eec8fefc75bd`, based on current Develop `b560e2b12d39dbc75a352495cbebc6e0e5911383`. The effective PR diff remains exactly `internal/runtimeexecutor/compose.go` and `internal/runtimeexecutor/compose_test.go`. Official `pull_request` run [47372161584](https://github.com/mcpdev80/baseharbor/actions/runs/47372161584) started at 2026-12-04 16:06:06 UTC for this exact head and is currently `in_progress`; no result is claimed yet. This is the active candidate qualification, not acceptance or merge.
