@@ -8,30 +8,31 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: Migrate a legacy world-writable organization selection into the private canonical location without losing the selection or…
 kanban_title: 0428-310 · orgconfig migrateToCanonical
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1881]
+merge_heads: [mcpdev80/baseharbor#1881@d533d078d6166d434cf87c961057b51de1f66cbf]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425"]
-kanban_followup_needed: "Hosted run 46870924425 on exact PR #1881 head 224ddfec1b7b11b70f5246b3b55c108ad2121459: required PR · Candidate-added checks failed (143424673172); PR remains open and mergeStateStatus BLOCKED. Other required jobs are pending. No acceptance or review commissioning until gate failure is resolved by its owner."
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1881", "https://github.com/mcpdev80/baseharbor/actions/runs/47261299689"]
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261125-hunt40-migration-marker-last · 0428 hunt H-V40: orgconfig migrateToCanonical writes marker LAST (crash-window) #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1881](https://github.com/mcpdev80/baseharbor/pull/1881)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881,https://github.com/mcpdev80/baseharbor/actions/runs/46870924425)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1881), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47261299689)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -81,6 +82,14 @@ Migrate a legacy world-writable organization selection into the private canonica
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
+
+## Current acceptance — Stage A (2026-12-04)
+
+- Independent code review: APPROVE for `df74c94921c424cc317b156e75e328bb61cf8300` on Core develop `c84345c08f3077f2d9d574aaee8effecb3736e96`. The final PR head `d533d078d6166d434cf87c961057b51de1f66cbf` has byte-identical `internal/orgconfig/{migration.go,migration_marker_test.go,store.go}` blobs to that reviewed candidate. Its net diff against its exact base `1e83cc8b8d9b4cfac500ac2eb806fafb22842fdd` is exactly those three paths; unrelated API documentation changes are absent.
+- Exact PR evidence: #1881 head `d533d078d6166d434cf87c961057b51de1f66cbf`, merged as `71a5dce22a71cd4007b4f7c7bfef061743484d74`; exact-host run [47261299689](https://github.com/mcpdev80/baseharbor/actions/runs/47261299689). Required job `144805752992` succeeded. The triggered `PR · Affected Go packages` job `144801209206` passed and its log shows `internal/orgconfig` successful.
+- Test binding is normal Go package auto-discovery: changed files `internal/orgconfig/migration.go`, `store.go`, and `migration_marker_test.go` trigger the unfiltered affected-package job independent of `unit_scope`; the job checked out synthetic merge `1d158cbd928149e3e20b201d353e0723eab7b8a2`, which merges the exact PR head with exact base. The package run includes the migration-marker regressions `TestSyncDirFailureRecoversByRetainingCanonicalSelection`, `TestFinalMarkerDirectorySyncFailureIsRetriedBeforeTrust`, `TestMarkerFileSyncFailureIsRetriedBeforeTrust`, `TestSaveRepairsMissingMarkerBeforeReplacingExistingCanonical`, and `TestMissingCanonicalMarkerSyncFailureDoesNotReadoptLegacy`.
+- This change is private filesystem-state durability and error/retry behavior; it does not change Docker/Podman provider or runtime behavior, so no native runtime gate is applicable. The normal package route ran rather than relying on a skipped unit shard.
+- Stage B records the exact merge witness and closes only 0428-310. Consent/storage catalog work associated with #1885 remains separate under its open #1918 follow-up; this card does not claim or close either.
 
 ## Task
 
