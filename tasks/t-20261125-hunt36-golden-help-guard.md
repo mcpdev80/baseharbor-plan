@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Keep the public CLI help surface versioned and reviewable: the golden snapshot inventories every executable command and matches…"
 kanban_title: 0428-306 · add golden --help snapshot CI
 priority: ""
@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1874"]
 sources: []
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/pull/220
   - https://github.com/mcpdev80/baseharbor-plan/pull/224
@@ -50,16 +50,18 @@ blocker: ""
 merge_heads: ["mcpdev80/baseharbor#1874@058964307c3d0f58b0c19c74a7075c4178a33e10"]
 ---
 
-- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/224), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/228), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139), [proof 9](https://github.com/mcpdev80/baseharbor/commit/e1632ea882c7de97bfc30dbb1d29d500b558a1fc), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145269904850), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270078765), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270078838), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270078864), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270078917), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270078857), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270078947), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270079013), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270079037), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270079080), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270079115), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270079157), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270079158), [proof 23](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145270079211), [proof 24](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145271086457), [proof 25](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145271086540), [proof 26](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139/job/145284637240)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
 **Source:** 
@@ -158,4 +160,10 @@ Both selected Atomic runtime gates actually executed and passed: Docker [1452710
 
 Plan PRs #220, #224, and #228 are preserved as historical planning/evidence records. Plan PR [#230](https://github.com/mcpdev80/baseharbor-plan/pull/230) is unrelated: its merged description concerns independent review of Demo PR #183, so it is not used as 0428-306 qualification evidence.
 
-Stage A sets 0428-306 to Review and binds `merge_heads` to exactly `mcpdev80/baseharbor#1874@058964307c3d0f58b0c19c74a7075c4178a33e10`. The original Help and Documentation scope stays in place. The Goal and Acceptance sections replace the earlier placeholders with criteria drawn from the existing PR tests and verified runs. This stage records verified facts only; it does not close or accept the card. Stage B requires the published Stage-A state and a separately verified merge witness.
+Stage A set 0428-306 to Review and bound `merge_heads` to exactly `mcpdev80/baseharbor#1874@058964307c3d0f58b0c19c74a7075c4178a33e10`. The original Help and Documentation scope stays in place. The Goal and Acceptance sections replace the earlier placeholders with criteria drawn from the existing PR tests and verified runs. Stage A recorded verified facts only; it did not close or accept the card. The local Stage-B candidate below is prepared for publication only after Stage A is public and independently reviewed.
+
+## Stage-B disposition — 2026-12-04
+
+`python3 scripts/witness.py write mcpdev80/baseharbor 1874 --head 058964307c3d0f58b0c19c74a7075c4178a33e10` queried the live GitHub API and confirmed PR #1874 as merged at exact reviewed head `058964307c3d0f58b0c19c74a7075c4178a33e10`. The merge witness records merge commit `e1632ea882c7de97bfc30dbb1d29d500b558a1fc`, base ref `develop`, and merge time `2026-12-04T18:54:51Z` in `migration/witness/records.json`.
+
+0428-306 is accepted and closed for the existing golden-help and Help/Documentation scope. The four named help tests, existing `required_test_names` bindings, affected `internal/cli` package, documentation audit and EN/DE builds, both selected Atomic data-capabilities gates, and Required PR Selected Checks are the exact-head evidence recorded in Stage A. No Native runtime gate was selected. No product, CI, or card scope is added by Stage B.
