@@ -8,35 +8,40 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: The apply/verify readiness probe either proves the runtime broker is the exact candidate commit or surfaces the commit…
 kanban_title: 0428-271 · broker identity version-only
 priority: normal
 depends_on: [t-20261124-gate-catalog-baseline-1820]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1948]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
+active_pr: 1948
+head_sha: 066798ce947b89c519b822535a6173ea8e104e85
 evidence:
   - https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md
-kanban_followup_needed: "Resume only from a selected exact current-develop broker candidate with its source/test diff and required qualification. Preserved local commits 64ee2b59c58e9661fed710e21f206004ad17046a, b52cf13cb4060c9bcae4941e4c15bd87b6a0602c, and 0bc954ab29ef9a7b8f582d498998eb28e04928eb are unqualified and none is an ancestor of live develop c84345c08f3077f2d9d574aaee8effecb3736e96. Live #1820's title says broker, but its four-file diff is Perses consumer content identical to closed-unmerged #1819; do not treat it as the broker fix."
+  - https://github.com/mcpdev80/baseharbor/pull/1948
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47269180635
+  - https://github.com/mcpdev80/baseharbor/actions/runs/47275524125
 ---
 
-- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/lifecycle #area/runtime #kind/bug
+- [ ] t-20261124-r28-broker-build-identity-commit · verifyRuntimeBrokerBuildIdentity discards both commit SHAs, so a runtime broker at the wrong commit passes readiness whenever the semver matches. #task #release/v0-4-28 #status/active #view/active #area/cli #area/lifecycle #area/runtime #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md)  
+    **PR:** [baseharbor#1948](https://github.com/mcpdev80/baseharbor/pull/1948)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/broker-build-identity-w60/evidence.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1948), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-gate-catalog-baseline-1820](t-20261124-gate-catalog-baseline-1820.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1948](https://github.com/mcpdev80/baseharbor/pull/1948)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -131,3 +136,8 @@ Qualify broker build identity on an attributable candidate before reopening revi
 The existing local product work is retained for resumption, not acceptance: `64ee2b59c58e9661fed710e21f206004ad17046a` adds strict commit-mismatch rejection; `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` changes this to a named build-identity state; `0bc954ab29ef9a7b8f582d498998eb28e04928eb` adds CLI-visible warning coverage. The commits form the recorded progression from `64ee` to `b52` to `0bc`; `b52cf13` is preserved on `codex/0428-271-broker-build-identity` and `0bc954a` on `codex/0428-271-review-fixes`. These branches are local and unqualified. None of the three commits is an ancestor of live Core `develop` `c84345c08f3077f2d9d574aaee8effecb3736e96`; no exact-current-head Hosted qualification or merge witness exists. Reconcile one candidate to current `develop`, address its documented review/coverage gaps, and verify before returning this card to Ready. No local paths or product completion are asserted.
 
 The earlier wait on catalog card 0428-274 is resolved by the accepted #1822 baseline: its `cmd/baha/app_broker_compat_test.go` gate row is present with Docker and Podman data-capabilities surfaces. This satisfies coverage setup only; it does not qualify broker product behavior or restore the stale Ready state.
+
+
+## Current active candidate — 2026-12-04
+
+Core PR [#1948](https://github.com/mcpdev80/baseharbor/pull/1948) is open at head `066798ce947b89c519b822535a6173ea8e104e85`; current run [47275524125](https://github.com/mcpdev80/baseharbor/actions/runs/47275524125) is queued, with source-format and Trusted Plan checks not yet complete. Earlier exact candidate run [47269180635](https://github.com/mcpdev80/baseharbor/actions/runs/47269180635) passed at its own head `30420350d2cfde949163fc806eefefebb0cb0efc`; it is prior evidence and does not qualify the new head. The live PR base is `e2d6abec6ee343a7acb40c553b129eba4c58620b`. Keep this card active and unaccepted pending the current exact-head qualification; do not treat unrelated #1820 Perses content as broker delivery.

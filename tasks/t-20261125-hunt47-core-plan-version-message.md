@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "The Core update plan tells the truth about why a provider transition is unsupported: unknown ≠ downgrade, and a suffix that…"
 kanban_title: 0428-348 · provider version message
 priority: low
@@ -20,21 +20,22 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md"]
+active_pr: 1891
+head_sha: dd92b9619d70038f86c416a67ac08ffe00cd0432
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46274039224", "https://github.com/mcpdev80/baseharbor/actions/runs/46287158224", "https://github.com/mcpdev80/baseharbor/actions/runs/46289553446", "https://github.com/mcpdev80/baseharbor/actions/runs/46534740754", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md", "https://github.com/mcpdev80/baseharbor/pull/1891", "https://github.com/mcpdev80/baseharbor/actions/runs/47275470543", "https://github.com/mcpdev80/baseharbor/pull/1951"]
   - https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go
 blocked_by: [t-20261202-affected-go-shells, t-20261201-trusted-base-candidate-gate-routing]
 ---
 
-- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [ ] t-20261125-hunt47-core-plan-version-message · 0428 hunt H-V47: uncomparable prerelease suffix + downgrade-mislabeling in coreupdate version classification #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** low  
     **PR:** [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-348/akte.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46274039224), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46287158224), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46289553446), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46534740754), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-348-sync.md), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1891), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47275470543), [proof 10](https://github.com/mcpdev80/baseharbor/pull/1951), [proof 11](https://github.com/mcpdev80/baseharbor/blob/develop/internal/coreupdate/plan.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Blocker follow-ups:** [t-20261202-affected-go-shells](t-20261202-affected-go-shells.md), [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
@@ -125,3 +126,8 @@ Flash-Nachtrag nach Handoff 1271: PR #1891 Run 46534740754 ist terminal fehlgesc
 ## Luna-Disposition nach Handoff 1279 — 2026-12-01
 
 Flash verifizierte w474 END und das Remote-Branch-Ziel `lane-0428-348-versionmsg` auf Merge-Head `6ec80beeb521cc568ee1319021e7d68145a0ccfc`; die Lane ist freigegeben. Run 46534740754 ist terminal fehlgeschlagen: Job 142257720813 wegen fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers`, Job 142257720839 wegen fehlender `atomic/docker/data-capabilities`-Deklaration. `PR Selected Checks` leitet den Go-Fehler weiter. Karte bleibt `blocked`, bis Owner-Runnerkorrektur und 0428-367 gelandet sind; danach frische Exakt-Head-Checks. Kein unveränderter Rerun, keine Annahme oder Merge. Akte: [0428-348 Sync-Handoff](../evidence/2026-12-01/0428-348-sync.md).
+
+
+## Current active candidate — 2026-12-04
+
+Core PR [#1891](https://github.com/mcpdev80/baseharbor/pull/1891) is open at exact head `dd92b9619d70038f86c416a67ac08ffe00cd0432`, now based on the merge of Owner CI PR [#1951](https://github.com/mcpdev80/baseharbor/pull/1951) at `5907f562962d59cdf82d5245a343f9629ab8e3a0`. Exact-head run [47275470543](https://github.com/mcpdev80/baseharbor/actions/runs/47275470543) is queued; Trusted Plan and Source format remain pending. The former blocker snapshot on the older candidate is historical; this run has not yet established whether the runner and candidate-gate routing issues are resolved. Keep the card active and unaccepted until the current run is terminal and all card-required criteria pass.
