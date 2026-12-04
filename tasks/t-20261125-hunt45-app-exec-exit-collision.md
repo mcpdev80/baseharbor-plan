@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Decide and enforce the baha app exec exit-status passthrough contract so a child process exit code is not confusable with baha's…"
 kanban_title: 0428-322 · decide app exec exit-status
 priority: high
@@ -19,24 +19,25 @@ prs: ["mcpdev80/baseharbor#1906"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46310802994", "https://github.com/mcpdev80/baseharbor/actions/runs/46321310200", "https://github.com/mcpdev80/baseharbor/actions/runs/46512207915", "https://github.com/mcpdev80/baseharbor/actions/runs/46520770770", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46751579236", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46832869549", "https://github.com/mcpdev80/baseharbor/actions/runs/46832989294", "https://github.com/mcpdev80/baseharbor/actions/runs/46843408302"]
 kanban_scope: [cmd/baha/app_exec.go, cmd/baha/app_interact_test.go, docs/cli/applications.md, docs/de/cli/applications.md, docs/reference/cli.md, docs/de/reference/cli.md, scripts/pr-go-unit-shard.py, scripts/test_pr_go_unit_shard.py]
 kanban_acceptance: ["Preserve the child exit status, including 1 and 2, and distinguish command invocation failures through their diagnostics.", "Keep the English and German command contract aligned, including the distinction between an invocation error and a child failure.", "Prove TestGuidedExecExit2Passthrough through the existing CLI shard and record all required checks on the exact integrated head."]
 merge_heads: ["mcpdev80/baseharbor#1906@0726a40cae8b6a7dfeb14c46fff81781b3244d28"]
 ---
 
-- [ ] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [x] t-20261125-hunt45-app-exec-exit-collision · CLI: decide app exec exit-status passthrough collision with reserved codes #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46310802994), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46321310200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46512207915), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46520770770), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-run-46512207915.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-322-codex-verdict-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-322-codex-final/luna-evidence-output-disposition.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46751579236), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-322-review-1930-r1.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46832869549), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/46832989294), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/46843408302)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1906](https://github.com/mcpdev80/baseharbor/pull/1906)  
 **Source:** 
@@ -210,3 +211,7 @@ Die frühere direkte Named-Test-Evidence-Lücke aus 0428-361 ist für den späte
 ## Current exact integration
 
 The Owner approved the consolidated #1906 route. Core merged head `0726a40cae8b6a7dfeb14c46fff81781b3244d28` to `develop` as `5f2bd235c01be22556397719bd94d45b0d336a11` after an independent source review. The exact pull-request run passed all four CLI shards, Docker and rootless Podman data-capabilities, and PR Selected Checks. The `cli-2` log records `TestGuidedExecExit2Passthrough` as passed. An independent file-by-file comparison confirmed the necessary documentation and regression contributions are integrated. The German navigation links resolve on `develop`, and the unused signal-code and Exec-hook claims were excluded from this contract. The three superseded PRs were closed and their source branches retained. [Core #1933](https://github.com/mcpdev80/baseharbor/pull/1933), [Core #1922](https://github.com/mcpdev80/baseharbor/pull/1922), [Core #1900](https://github.com/mcpdev80/baseharbor/pull/1900). [Core #1906](https://github.com/mcpdev80/baseharbor/pull/1906), [run 47227290386](https://github.com/mcpdev80/baseharbor/actions/runs/47227290386), [cli-2 job 144684951606](https://github.com/mcpdev80/baseharbor/actions/runs/47227290386/job/144684951606).
+
+## Acceptance record
+
+Independent review approved the integrated exit-status contract and the precise regression result. The remaining duplicate PRs are closed, and their source branches retain the reviewed heads. [Core #1906](https://github.com/mcpdev80/baseharbor/pull/1906), [required PR run](https://github.com/mcpdev80/baseharbor/actions/runs/47227290386).

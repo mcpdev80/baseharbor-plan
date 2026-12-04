@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-247 · Add target.create authority
 priority: high
@@ -21,16 +21,12 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46839979224", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-worker-handoff-w608.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-247-luna-run-reconcile.md"]
-active_pr: 1934
-head_sha: 0f06fd416ebb9a3aa97123f69a3c1850a67bcea3
 kanban_scope: [cmd/baha/main.go, cmd/baha/main_test.go, cmd/baha/target_create_authorization_test.go]
-kanban_acceptance: ["Address exact-head REVISE: Independent review found the target.create route ineffective: cliLocalWorkloadOperation returns target.create, but localWorkloadScope clears it because operatorauth.LocalWorkloadOperation excludes target.create. verifiedLocalWorkloadAuthorityWithRuntime therefore cannot issue the local-runtime grant, so the existing managed-operator authorization denial remains for the #1746 invocation. The positive test calls authorizeTargetCreation directly with a synthetic operator context and never performs target creation; the negative entrypoint test would deny before this change as well. Please implement the card's approved authorization route in-scope, prove an authorized operator completes actual target creation, and keep unauthenticated/unauthorized callers denied without persistence. Existing checks are green but do not validate this behavior.", "Address exact-head REVISE: Independent review found the target.create route ineffective: cliLocalWorkloadOperation returns target.create, but localWorkloadScope clears it because operatorauth.LocalWorkloadOperation excludes target.create. verifiedLocalWorkloadAuthorityWithRuntime therefore cannot issue the local-runtime grant, so the existing managed-operator authorization denial remains for the #1746 invocation. The positive test calls authorizeTargetCreation directly with a synthetic operator context and never performs target creation; the negative entrypoint test would deny before this change as well. Please implement the card's approved authorization route in-scope, prove an authorized operator completes actual target creation, and keep unauthenticated/unauthorized callers denied without persistence. Existing checks are green but do not validate this behavior."]
-quality_revise_head: f4a906e556cb88d9be1a2c557f8a2e5de43d41c1
-merge_heads: []
-progress_source: symphony
+kanban_acceptance: ["Use the registered managed-operator authorization boundary for target.create.", "The signed editor session can create and persist a target. Unauthenticated callers and verified callers without membership fail before writing.", "Run the command regressions through the existing affected Go and CLI checks on the exact candidate."]
+merge_heads: ["mcpdev80/baseharbor#1934@9d78bd035cd607158b80af58dbea1e2c66fb91cf"]
 ---
 
-- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/security #kind/task
+- [ ] t-20261122-target-create-operator-auth-decision · Implement the approved target.create operator authorization route #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1934](https://github.com/mcpdev80/baseharbor/pull/1934)  
@@ -38,7 +34,7 @@ progress_source: symphony
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
@@ -90,3 +86,7 @@ No implementation, PR, merge or acceptance claimed. Ready for assignment under t
 ## Development reset disposition
 
 PR #1934 requires correction and fresh qualification after its rootless Podman failure. The unpublished test work was preserved for the next candidate.
+
+## Current exact integration
+
+Core #1934 merged into `develop` as `0fd32ec0828fd44c0e5936cafae2fa0e87a6b8eb` from exact head `9d78bd035cd607158b80af58dbea1e2c66fb91cf`. The independent review confirmed the bounded fixture correction. Exact CI recorded separate passing tests for a signed authorized editor session, an unauthenticated caller, and a verified caller without membership. The four CLI shards, affected Go packages, both selected Docker and Podman Keycloak/Core checks, and PR Selected Checks passed. [Core #1934](https://github.com/mcpdev80/baseharbor/pull/1934), [run 47232594877](https://github.com/mcpdev80/baseharbor/actions/runs/47232594877).
