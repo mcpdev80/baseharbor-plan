@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 10 |
-| review | 4 |
+| review | 3 |
 | wait | 3 |
 | blocked | 3 |
 | ready | 9 |
 | queued | 25 |
 | waiting | 187 |
 | backlog | 7 |
-| closed | 582 |
+| closed | 583 |
 
 ## Active
 
@@ -39,7 +39,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261116-r28-bug-capability-permissions](../tasks/t-20261116-r28-bug-capability-permissions.md) | Scope inferred provider grants | review | high | — | — | [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864) |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-192 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | review | normal | w410-0428-331-envleak | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892) |
 | [t-20261129-candidate-only-pr-gates](../tasks/t-20261129-candidate-only-pr-gates.md) | CI: require candidate-only PR gates additively | review | high | — | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
 | [t-20261129-pr-union-gate-execution](../tasks/t-20261129-pr-union-gate-execution.md) | 0428-356 CI: execute focused union gates on PRs | review | high | — | — | [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894) |
@@ -78,7 +77,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 81 open, 349 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 80 open, 350 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

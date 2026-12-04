@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: RabbitMQ is listed as replaceable Compose infrastructure yet Messaging Queue was not preselected; baha app init proposed…
 kanban_title: 0428-291 · Scope inferred provider grants
 priority: high
@@ -19,27 +19,27 @@ prs: ["mcpdev80/baseharbor#1864"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1864", "https://github.com/mcpdev80/baseharbor/pull/1865", "https://github.com/mcpdev80/baseharbor/actions/runs/46574545161", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md", "https://github.com/mcpdev80/baseharbor/pull/1945", "https://github.com/mcpdev80/baseharbor/actions/runs/47247506225", "https://github.com/mcpdev80/baseharbor/actions/runs/47269421217", "https://github.com/mcpdev80/baseharbor/actions/runs/47276530709", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925", "https://github.com/mcpdev80/baseharbor/commit/1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db", "https://github.com/mcpdev80/baseharbor/commit/05e6842d87dbf419bfaa9f518877c6b415c01dba", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144883489503", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498650", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498852", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498690", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498682", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498765", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144873916381", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144873916490", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144874529071", "https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144874529082"]
 active_pr: 1864
 head_sha: 1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db
 kanban_scope: [cmd/baha/app_init_detection.go, cmd/baha/app_init_selection.go, cmd/baha/app_init_prompts.go, cmd/baha/app_init_runtime_permission_scope_test.go, cmd/baha/app_init_wizard.go]
-kanban_acceptance: ["Preserve RabbitMQ preselection behavior and the attribution-bound runtime.create guard; changes remain limited to the five assigned app-init paths.", "Qualify the exact current-base candidate with the required Hosted CLI, affected-package, Docker and rootless-Podman checks. Do not start CI manually. Record exact head, merge witness, and terminal results.", "The former stale-base REVISE is resolved: #1864 merged exact head 1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db into 9805f259044f00843f787fea3874c2a1f0009d25; exact run 47282630925 passed required, CLI, affected-Go, Native and Atomic checks. Formal closeout uses Review with the exact merge head, followed by the live GitHub witness and accepted closure."]
-quality_revise_head: 84c687ea2f192a45a355da0f47fd6a2c76b50d6d
+kanban_acceptance: ["Preserve RabbitMQ preselection behavior and the attribution-bound runtime.create guard; changes remain limited to the five assigned app-init paths.", "Qualify the exact current-base candidate with the required Hosted CLI, affected-package, Docker and rootless-Podman checks. Do not start CI manually. Record exact head, merge witness, and terminal results.", "Fulfilled in two stages: Stage A recorded Review with exact merge head 1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db; Stage B recorded the live GitHub witness for merge 05e6842d87dbf419bfaa9f518877c6b415c01dba and accepted this card."]
 merge_heads: ["mcpdev80/baseharbor#1864@1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db"]
 ---
 
-- [ ] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/review #view/review #area/security #kind/bug
+- [x] t-20261116-r28-bug-capability-permissions · Scope inferred provider grants #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/security #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1864), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1865), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46574545161), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w492-requalification.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r1.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-codex-review-r2.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-291-w507-r3-handoff.md), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1945), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47247506225), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47269421217), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47276530709), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925), [proof 13](https://github.com/mcpdev80/baseharbor/commit/1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db), [proof 14](https://github.com/mcpdev80/baseharbor/commit/05e6842d87dbf419bfaa9f518877c6b415c01dba), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144883489503), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498650), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498852), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498690), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498682), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144872498765), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144873916381), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144873916490), [proof 23](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144874529071), [proof 24](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925/job/144874529082)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1864](https://github.com/mcpdev80/baseharbor/pull/1864)  
 **Source:** 
@@ -160,4 +160,11 @@ Exact PR run [47282630925](https://github.com/mcpdev80/baseharbor/actions/runs/4
 
 Independent product review approved the same four product-file blobs in the final PR head; the final test-file adjustment is the independently approved fixture-only change `15524fba6bc668d0a54e6a1260bba238c4fa4522`, whose test blob matches this head exactly. It removes an ambiguous synthetic third Compose service and tightens the intended two-workload assertions. The older 0428-379 gate-diagnosis card remains historical and is not treated as product acceptance evidence.
 
-Stage A records Review only, with `merge_heads` bound to the full PR head above. Stage B must obtain `scripts/witness.py write` from the live API, retain this exact reviewed head, and then mark this card accepted/closed.
+Stage A recorded Review only, with `merge_heads` bound to the full PR head above. Stage B then wrote the live GitHub witness and completed the scoped acceptance below.
+
+
+## Stage B — live merge witness and acceptance — 2026-12-04
+
+`scripts/witness.py write mcpdev80/baseharbor 1864 --head 1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db` queried the live GitHub API and recorded PR #1864 as `closed`/`merged`, exact head `1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db`, merge `05e6842d87dbf419bfaa9f518877c6b415c01dba`, base ref `develop`, merged at `2026-12-04T07:05:09Z`. This matches the verified merge parents/tree and exact successful Hosted run recorded above. The witness is in `migration/witness/records.json`; `merge_heads` remains bound to the exact reviewed PR head.
+
+0428-291 is accepted and closed. This closes only the scoped #1864 product card; the older 0428-379 diagnosis remains a separate historical task.
