@@ -53,12 +53,12 @@ The trusted PR planner can classify a change to the canonical Runtime API OpenAP
 ## Acceptance
 
 - The exact OpenAPI path resolves with the existing Public Contracts and source-contract checks. An unrelated neighboring specification remains unresolved, and the change does not add a runtime gate.
-- Independent review and exact-head Hosted planner and required checks pass for the route patch. An exact-tree planner replay of #1914 against this policy confirms that Public Contracts is selected. Verify the actual error-envelope schema and behavior during #1914's Hosted qualification under 0428-343.
+- Independent review and exact-head Hosted planner and required checks pass for the route patch. An exact-tree planner replay of #1914 against this policy confirms that Public Contracts is selected.
 
 ## Required checks
 
 - Test binding is normal discovery in the existing Python planner test suite. Record both test names, the exact route PR head and Hosted results.
-- Use the existing `PR · Validation · pr-planner-tests` and `PR Selected Checks`. Link the trusted plan and eventual Public Contracts result for #1914 separately from the route patch's own checks.
+- Use the existing `PR · Validation · pr-planner-tests` and `PR Selected Checks`. The downstream Public Contracts run and actual error-envelope behavior belong to the acceptance of 0428-343.
 
 ## Dependencies and scope
 

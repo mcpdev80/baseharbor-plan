@@ -15,20 +15,20 @@ kanban_title: 0428-388 · same-PR source coverage
 priority: high
 depends_on: [t-20261125-hunt37-cross-perm-dup, t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1953]
+prs: [mcpdev80/baseharbor#1953, mcpdev80/baseharbor#1955]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1953
-head_sha: 908422024ddcfb86e491986be0a5b45181679d61
+active_pr: 1955
+head_sha: 44793587f7e8029b3d6c9c3b0a04b0bbb35f7f08
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792", "https://github.com/mcpdev80/baseharbor/actions/runs/47296553842", "https://github.com/mcpdev80/baseharbor/actions/runs/47299965950"]
 ---
 
 - [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953)  
+    **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950)  
     <!-- /generated:card -->
 
@@ -38,7 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Depends on:** [t-20261125-hunt37-cross-perm-dup](t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Required by:** [t-20261125-hunt39-volume-recovery-manifest](t-20261125-hunt39-volume-recovery-manifest.md)  
 **Priority:** high  
-**PRs:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953)  
+**PRs:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -89,4 +89,4 @@ Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) merged into `d
 
 [Core #1860](https://github.com/mcpdev80/baseharbor/pull/1860) now carries its same-PR recovery manifest test and exact source row on the integrated planner, at head `ac7f468407f2bdd5666cd1e6587675e61c77b6af`. The [ordinary PR run](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) has passed Trusted Plan and Candidate-added checks. Complete the applicable product checks on that exact head before closing this card. Existing substantive prerequisites 0428-308 and 0428-351 are accepted.
 
-Current qualification detail for #1860: run [47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) is still in progress on exact head `ac7f468407f2bdd5666cd1e6587675e61c77b6af`. Trusted Plan job [144928761360](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144928761360) and Candidate-added checks [144928871362](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144928871362) passed, and both Docker and rootless Podman Atomic data-capabilities gates were selected. Planner validation job [144928871792](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144928871792) failed in its test fixture; the two runtime jobs [144930322658](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144930322658) and [144930322663](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144930322663) remain in progress. A fixture correction is prepared for review; this is not planner acceptance or product qualification. Keep 0428-388 active and unaccepted until the fixture issue is resolved and the applicable exact-head checks finish.
+Run [47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) on exact #1860 head `ac7f468407f2bdd5666cd1e6587675e61c77b6af` passed [Trusted Plan](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144928761360) and [Candidate-added checks](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144928871362). The existing Docker and rootless Podman Atomic Data Capabilities gates started. [Planner validation](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950/job/144928871792) failed during fixture setup because the integration checkout already contained the recovery test and its catalog row. Fixture-only [#1955](https://github.com/mcpdev80/baseharbor/pull/1955) uses the trusted base and reconstructs the historical fixture only in a temporary repository. Its [Hosted qualification](https://github.com/mcpdev80/baseharbor/actions/runs/47302311373) is in progress. Keep 0428-388 active until the fixture and the applicable exact-head checks pass.
