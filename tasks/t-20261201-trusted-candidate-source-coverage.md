@@ -21,15 +21,15 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1953
-head_sha: 350ba4d25fa76313aaed110082d62fcb167def16
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792"]
+head_sha: 908422024ddcfb86e491986be0a5b45181679d61
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792", "https://github.com/mcpdev80/baseharbor/actions/runs/47296553842", "https://github.com/mcpdev80/baseharbor/actions/runs/47299965950"]
 ---
 
 - [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -83,6 +83,8 @@ Handoff 2400 confirms the same missing-base-SOURCE failure class for #1877 (`cmd
 Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms #1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies.
 
 
-## Current active candidate — 2026-12-04
+## Integrated planner and current product proof — 2026-12-04
 
-Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) is open at exact public head `350ba4d25fa76313aaed110082d62fcb167def16`, based on `5907f562962d59cdf82d5245a343f9629ab8e3a0`. The exact current-head run [47284310792](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792) is in progress; the earlier predecessor run [47277798030](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030) was successful but does not qualify this newer head. Follow the #1860 product-level qualification only after the actual source-registration change integrates; the prior local projection replay is not Hosted evidence or product acceptance. Preserve the existing fail-closed missing-volume regression as a separate review concern. Existing substantive prerequisites 0428-308 and 0428-351 remain recorded and accepted.
+Core PR [#1953](https://github.com/mcpdev80/baseharbor/pull/1953) merged into `develop` as `67b33edca4d39848231b30fe68dcf632d52f5367` after exact head `908422024ddcfb86e491986be0a5b45181679d61` passed the [Hosted planner checks](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842/job/144917859631), [Docker Data Capabilities](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842/job/144918579377) and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842/job/144927197464). The merged tree matches the tested integration tree and changes only the planner and its tests.
+
+[Core #1860](https://github.com/mcpdev80/baseharbor/pull/1860) now carries its same-PR recovery manifest test and exact source row on the integrated planner, at head `ac7f468407f2bdd5666cd1e6587675e61c77b6af`. The [ordinary PR run](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) has passed Trusted Plan and Candidate-added checks. Complete the applicable product checks on that exact head before closing this card. Existing substantive prerequisites 0428-308 and 0428-351 are accepted.
