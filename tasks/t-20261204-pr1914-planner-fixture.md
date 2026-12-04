@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "" # public product decision/acceptance owner only; never an internal claim
+owner: ""
 kanban_status: active
 kanban_lane: active
 kanban_summary: Keep the existing fail-closed planner regression meaningful when the integrated Core catalog legitimately registers the runtime…
