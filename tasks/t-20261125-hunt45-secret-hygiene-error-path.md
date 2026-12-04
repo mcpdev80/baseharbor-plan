@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Secret hygiene on the CLI error path: scrub known secret values from external runtime stderr before it becomes a user-facing…"
 kanban_title: 0428-324 · scrub external runtime stderr
 priority: ""
@@ -19,7 +19,7 @@ prs: ["mcpdev80/baseharbor#1911"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md"
   - "https://github.com/mcpdev80/baseharbor/pull/1901"
@@ -60,16 +60,18 @@ head_sha: fb246180c1a794c0fe97f95f62d2842e4f54dbde
 merge_heads: ["mcpdev80/baseharbor#1911@fb246180c1a794c0fe97f95f62d2842e4f54dbde"]
 ---
 
-- [ ] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and clear the owned reveal buffer #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [x] t-20261125-hunt45-secret-hygiene-error-path · CLI: scrub external runtime stderr and clear the owned reveal buffer #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1901), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 5](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47270710943), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1911), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1907), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1902), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-380-scrubfresh-family-lane-diagnosis.md), [proof 10](https://github.com/mcpdev80/baseharbor/commit/fedf1fec3bcbe75e8497b51330676a2c73b4dc71), [proof 11](https://github.com/mcpdev80/baseharbor/commit/fb246180c1a794c0fe97f95f62d2842e4f54dbde), [proof 12](https://github.com/mcpdev80/baseharbor/commit/e81f3da0f837efb440092f58750ca08a386765b6), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861627), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861961), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861979), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928862040), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928861996), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937000), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937192), [proof 21](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540284), [proof 22](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540997), [proof 23](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144939467644)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1911](https://github.com/mcpdev80/baseharbor/pull/1911)  
 **Source:** 
@@ -179,3 +181,10 @@ Die genauen Regressionstests im CLI-Shard-Log sind `TestDevAccessHumanRevealClea
 Alle vier echten Runtime-Gates sind erfolgreich: [Atomic Docker](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540284), [Atomic rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144929540997), [Native Docker](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937000) und [Native rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/47299964699/job/144928937192).
 
 Stage A setzt diese Karte auf Review und bindet `merge_heads` an genau `mcpdev80/baseharbor#1911@fb246180c1a794c0fe97f95f62d2842e4f54dbde`. #1902 und #1907 bleiben als getrennte historische Referenzen unverändert. Diese Stufe schließt oder akzeptiert die Karte nicht; Stage B folgt erst nach öffentlichem Stage A mit separat verifiziertem Merge-Witness.
+
+
+## Stage B — Live-Merge-Witness und Annahme — 2026-12-04
+
+`python3 scripts/witness.py write mcpdev80/baseharbor 1911 --head fb246180c1a794c0fe97f95f62d2842e4f54dbde` hat die Live-GitHub-API abgefragt und PR #1911 als `closed`/`merged` mit exakt diesem Head bestätigt. Der Witness zeichnet Merge-Commit `e81f3da0f837efb440092f58750ca08a386765b6`, Base-Ref `develop` und Merge-Zeit `2026-12-04T09:07:01Z` in `migration/witness/records.json` auf; `merge_heads` bleibt an den geprüften Head gebunden.
+
+0428-324 ist angenommen und geschlossen. Diese Annahme betrifft ausschließlich den hier belegten #1911-Scope. #1902 und #1907 bleiben getrennte historische Referenzen ohne Änderung ihrer Disposition.
