@@ -20,14 +20,14 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: accepted
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1863", "https://github.com/mcpdev80/baseharbor/actions/runs/45935170048"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1863", "https://github.com/mcpdev80/baseharbor/actions/runs/45935170048", "https://github.com/mcpdev80/baseharbor/commit/985a58302f71b37d6a3de1b9480b39f9ee7d8f3e", "https://github.com/mcpdev80/baseharbor/actions/runs/47238727696"]
 ---
 
 - [x] t-20261125-hunt33-go-runtime-prereq · 0428 hunt H-V33: hunt33-go-runtime-prereq #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/review
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1863](https://github.com/mcpdev80/baseharbor/pull/1863)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1863), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45935170048)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1863), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45935170048), [proof 3](https://github.com/mcpdev80/baseharbor/commit/985a58302f71b37d6a3de1b9480b39f9ee7d8f3e), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47238727696)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -92,3 +92,8 @@ Plan evidence PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) a
 ## Luna PO-Disposition — Handoff 2463
 
 The read-only diagnosis is accepted as a diagnosis only. It records PR #1863 head `0eafa9f5a42dc068f653b565f9f5c8c91bed4c5f`, develop `64a16557d2a1493a15acbb8dffb464866c2471ee`, and failing run 45935170048 with Trusted Plan failure and downstream Selected Checks/gates skipped. Classification: trusted-base source-catalog gap, not a product defect; a further hop alone is insufficient. Product #1863 remains open and unaccepted. The w559 lane is released.
+
+
+## Product integration status — 2026-12-04
+
+This card's accepted resolution is the read-only diagnosis only; it is not the product acceptance record. Product PR [#1863](https://github.com/mcpdev80/baseharbor/pull/1863) was subsequently merged from exact head `29907601665e43f49a3eb0f6948693b8f587b2be` as merge commit `985a58302f71b37d6a3de1b9480b39f9ee7d8f3e`. Exact Hosted run [47238727696](https://github.com/mcpdev80/baseharbor/actions/runs/47238727696) completed SUCCESS on that head; its required `PR Selected Checks` job [144732468527](https://github.com/mcpdev80/baseharbor/actions/runs/47238727696/job/144732468527) also completed SUCCESS. The older statement above that #1863 remained open is historical and was true at that time; it does not describe the current product status.

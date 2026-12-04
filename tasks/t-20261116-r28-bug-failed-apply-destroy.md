@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: A failed baha app apply may register a DEGRADED deployment without a materialized application runtime; baha app destroy --yes…
 kanban_title: 0428-286 · Recover failed apply destroy
 priority: critical
@@ -20,21 +20,21 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1929", "https://github.com/mcpdev80/baseharbor/actions/runs/46697287939", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md", https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1929", "https://github.com/mcpdev80/baseharbor/actions/runs/46697287939", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344", "https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md", https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414, https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456, "https://github.com/mcpdev80/baseharbor/pull/1941", "https://github.com/mcpdev80/baseharbor/actions/runs/47245168291"]
 active_pr: 1929
-head_sha: e5e7a3987202d2749309f46898c20ab93e9994e0
+head_sha: 6f7e9da8c68435a5f6babf8de8b18a7d236a6c64
+kanban_followup_needed: "Planner route PR #1941 is merged at b4263688 and adds only the exact 0428-286 CLI lifecycle sources. Product PR #1929 remains OPEN at 6f7e9da8c68435a5f6babf8de8b18a7d236a6c64. Exact-head run 47245168291 passed all eight Docker/Podman runtime jobs and failed the aggregate because the second destroy still failed in CLI and app_destroy_lifecycle.go exceeded the source line limit. Keep this card open until the required Hosted checks finish successfully and the product PR is merged."
 ---
 
-- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/planned #view/ready #area/deployment #kind/bug
+- [ ] t-20261116-r28-bug-failed-apply-destroy · Recover failed apply destroy #task #release/v0-4-28 #status/planned #view/planned #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** critical  
     **PR:** [baseharbor#1929](https://github.com/mcpdev80/baseharbor/pull/1929)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1929), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1929), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46697287939), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533344), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144729899534), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329584), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329501), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329519), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720329617), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799437), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799411), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799414), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144720799456), [proof 16](https://github.com/mcpdev80/baseharbor/pull/1941), [proof 17](https://github.com/mcpdev80/baseharbor/actions/runs/47245168291)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** critical  
@@ -96,7 +96,7 @@ Historical worker handoff for PR #1929 at `f748037466ea0f98b0c60cafe085aacfc67f3
 The prior review of head `f748037466ea0f98b0c60cafe085aacfc67f32f3` raised uncertain-inventory and missing-proof concerns. That head is superseded; use the current exact-head evidence below for qualification decisions.
 
 
-## Current exact-head evidence — 2026-12-04
+## Prior exact-head evidence — 2026-12-04
 
 GitHub PR API reports #1929 OPEN at head `e5e7a3987202d2749309f46898c20ab93e9994e0` and base `b4263688ac53e352e795251c77e1f1f146df4f1d`. Run [47237230718](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718), attempt 1, completed `failure` at 2026-12-04T01:07:05Z on that exact head. Its CLI shards completed separately and both failed:
 
@@ -104,3 +104,10 @@ GitHub PR API reports #1929 OPEN at head `e5e7a3987202d2749309f46898c20ab93e9994
 - [CLI-0, job 144719533522](https://github.com/mcpdev80/baseharbor/actions/runs/47237230718/job/144719533522): `TestAppDestroyRequiresNeverDeliveredProofForRetainedRepositoryIdentity` fails its fail-closed assertion; it expected missing proof to refuse, but received `Application already absent`.
 
 These are distinct current-candidate negative results. The first is not a pass for idempotent retry; the second fails the existing fail-closed contract. The exact run also completed all four Selected Runtime jobs successfully: Docker guided (144720329519), Docker data-capabilities (144720329617), Podman guided (144720329584), and Podman data-capabilities (144720329501). All four Native jobs also passed: Docker guided (144720799411), Docker data-capabilities (144720799456), Podman guided (144720799437), and Podman data-capabilities (144720799414). `PR Selected Checks` job 144729899534 failed. Thus runtime coverage is positive, while the candidate remains unqualified because both CLI shards and the aggregate required check failed. This update does not change `kanban_status`, `kanban_lane`, or acceptance criteria. Full check links and API results are preserved in [current CLI/qualification evidence](../evidence/2026-12-04/0428-383-pr1929-current-cli-negative.md).
+
+
+## Planner route and current qualification — 2026-12-04
+
+Core PR [#1941](https://github.com/mcpdev80/baseharbor/pull/1941), exact head `29fad9dcbbe83fba803a093d2b05c93132845efb`, merged at `b4263688ac53e352e795251c77e1f1f146df4f1d`. It adds narrow Planner classification for the three exact CLI lifecycle sources and the paired pending-owner reconciliation source; this enables the existing checks and does not complete the destroy product card.
+
+The live PR is now #1929 head `6f7e9da8c68435a5f6babf8de8b18a7d236a6c64`. Exact Hosted run [47245168291](https://github.com/mcpdev80/baseharbor/actions/runs/47245168291) passed all four Selected and four Native Docker/Podman guided and data-capabilities jobs. Its [required check](https://github.com/mcpdev80/baseharbor/actions/runs/47245168291/job/144758746779) failed. [CLI shard 1](https://github.com/mcpdev80/baseharbor/actions/runs/47245168291/job/144746633749) still rejected the second destroy after the never-delivered file had been consumed, and [Source format](https://github.com/mcpdev80/baseharbor/actions/runs/47245168291/job/144746495041) reported 911 lines against the 800-line limit in `app_destroy_lifecycle.go`. The retry and file-size corrections are under review. Keep 0428-286 open pending all required exact-head checks and merge.

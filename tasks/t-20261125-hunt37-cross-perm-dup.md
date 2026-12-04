@@ -20,14 +20,16 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297", "https://github.com/mcpdev80/baseharbor/actions/runs/46751458546", "https://github.com/mcpdev80/baseharbor/actions/runs/46763656231"]
-kanban_followup_needed: "PR #1904 head 40f26c70 fails required PR Native gate plan and PR Selected Checks (run 46784075647); only reported remedies require prohibited history rewrite/force or prohibited required-gate exception."
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46317245423", "https://github.com/mcpdev80/baseharbor/actions/runs/46756186297", "https://github.com/mcpdev80/baseharbor/actions/runs/46751458546", "https://github.com/mcpdev80/baseharbor/actions/runs/46763656231", "https://github.com/mcpdev80/baseharbor/pull/1943", "https://github.com/mcpdev80/baseharbor/actions/runs/47243749928", "https://github.com/mcpdev80/baseharbor/actions/runs/47245270265"]
+kanban_followup_needed: "Planner-only PR #1943 is now merged and supplies the narrow source-contract route. Product PR #1904 remains open. Run 47245270265 passed on its prior exact head; run 47249436399 is qualifying current head c56a22d8a719b8feecaa54176f942d5320a853f5 after a normal merge of the current develop."
+active_pr: 1904
+head_sha: 03d7e5e3ec83dc256be24dc89558cb8f29a37456
 ---
 
 - [ ] t-20261125-hunt37-cross-perm-dup · 0428 hunt H-V37: reject cross-permission service duplication #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46317245423), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46756186297), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46751458546), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46763656231), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1943), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -109,3 +111,10 @@ Luna-disposition 2026-12-02 after lane w543 release: PR #1904 remains OPEN at ex
 ## Luna-Disposition — required-gate / transport blocker — 2026-12-02
 
 PR #1904 remains OPEN at `40f26c702b7766fa28cfca40063a862a40c636d4`; required run `46784075647` failed both `PR · Native gate plan` and `PR Selected Checks`. No gate exception is authorized: required CI cannot be bypassed. A rebase that removes the existing merge commit from branch ancestry would rewrite the published history and require force transport, also prohibited. Keep the PR and retained w554 worktree unchanged, do not accept/merge, and preserve the failed run as evidence. The card is blocked until an authorized forward-only ancestry solution or alternative compliant integration path is established. Owner decision required because current reported remedies conflict with binding no-force and required-CI gates.
+
+
+## Planner route and current product candidate — 2026-12-04
+
+Core PR [#1943](https://github.com/mcpdev80/baseharbor/pull/1943), exact head `9c2763b159d3861059aebfc497d32345e0380fca`, merged at `5997ef17f45552b0787b9423ca2b0690c567a3f8`; Hosted run [47243749928](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928) completed successfully, including required job [144742254461](https://github.com/mcpdev80/baseharbor/actions/runs/47243749928/job/144742254461). Its Planner grant covers only `internal/application/manifest_validation.go` and `internal/application/runtime_identity_workload_test.go` as source-contract validation; it does not accept or merge product PR #1904.
+
+For product PR #1904, [run 47245270265](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265) passed on exact head `03d7e5e3ec83dc256be24dc89558cb8f29a37456`, including Affected Go packages, all four selected Docker and Podman data-capabilities and lifecycle checks, and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/47245270265/job/144760614703). After a normal merge of the current `develop`, [run 47249436399](https://github.com/mcpdev80/baseharbor/actions/runs/47249436399) is qualifying current product head `c56a22d8a719b8feecaa54176f942d5320a853f5`. Product acceptance still requires its exact-head qualification and merge.
