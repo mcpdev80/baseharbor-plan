@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1877", "https://github.com/mcpdev80/baseharbor/actions/runs/46867282075"]
-kanban_followup_needed: "Hosted Run 46867282075 am exakten Head 1d06bd10d56eb7b1ea31540b0274fd8eedde5940 ist fehlgeschlagen: PR · Candidate-added checks meldet fehlende ausführbare Deklaration für atomic/docker/data-capabilities (Job 143411980303). Ursache und zuständige Korrektur liegen außerhalb des aktuellen Write-Sets. Vor erneutem Hosted Run zuständige Lane/Karte bestimmen; kein CI-Rerun und keine Änderung an .github/** durch diese Karte."
+kanban_followup_needed: "Hosted Run 46867282075 am exakten Head 1d06bd10d56eb7b1ea31540b0274fd8eedde5940 ist fehlgeschlagen: PR · Candidate-added checks meldet fehlende ausführbare Deklaration für atomic/docker/data-capabilities (Job 143411980303). 0428-422 korrigiert die Route für #1877. Produktarbeit kann separat vorbereitet werden; Hosted erst nach Verfügbarkeit der Route auf Core develop am exakten #1877-Head. Keine Änderung an .github/** durch diese Karte."
 ---
 
 - [ ] t-20261125-hunt37-runtime-identity-fallback · 0428 hunt H-V37: runtime-identity fallback silently downgrades to shared legacy app token (medium) #task #release/v0-4-28 #status/planned #view/planned #kind/task

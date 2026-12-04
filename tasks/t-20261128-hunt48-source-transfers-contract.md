@@ -10,7 +10,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: "Correct the source-transfer contract on existing PR #1879 in both English and German so its authentication statuses match the…"
 kanban_title: 0428-346 · source-transfer contract
 priority: normal
@@ -22,18 +22,18 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1879", "https://github.com/mcpdev80/baseharbor/actions/runs/46886067661"]
+kanban_followup_needed: "Product preparation may proceed independently. Hosted qualification waits for the 0428-422 route to be available on Core develop; then verify the exact #1879 head through that route."
 ---
 
-- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261128-hunt48-source-transfers-contract · 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1879), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46886067661)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** normal  
