@@ -15,19 +15,19 @@ kanban_title: 0428-330 · unify destroy data-loss words
 priority: ""
 depends_on: [t-20261129-trusted-plan-additive-coverage]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1888"]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1888", "https://github.com/mcpdev80/baseharbor/actions/runs/47265456883"]
 ---
 
 - [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
-    **PR:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1888), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47265456883)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +35,7 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
 **Priority:** not set  
-**PRs:** [baseharbor#1888](https://github.com/mcpdev80/baseharbor/pull/1888)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -88,3 +88,7 @@ Active claim published in parallel with the verified Flash dispatch on 2026-12-0
 ## Preserved dependency record
 
 Abhaengigkeit t-20261129-trusted-plan-additive-coverage (0428-355) ist unaccepted. Live-Pool enthaelt w515 nicht; PR #1888 steht auf 91b56c86b22016f84f3f0f4db1dd79ea0a4a8e2a, base develop 64a16557d2a1493a15acbb8dffb464866c2471ee, mergeState BLOCKED. Erst nach bestaetigter 355-Akzeptanz aktuelle PR-Basis, Write-Set und Pflichtchecks neu pruefen; Arbeitsstaende erhalten.
+
+## Development reset disposition
+
+[#1888](https://github.com/mcpdev80/baseharbor/pull/1888) was closed unmerged at `804c4f25ed184d820ee682b24d1fefaf3c9d9bf5`. The stale candidate failed [its exact hosted run](https://github.com/mcpdev80/baseharbor/actions/runs/47265456883). The existing Docker fixture expected the removal of operator-held recovery material, which the destroy scope preserves. The Podman check stopped before deletion. The card returns to Planned without an active candidate. The remaining work is to express the same data-loss warning in both destroy previews, with tests for the existing ownership and recovery boundaries.

@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1860
-head_sha: e77b797634516f1237ce1e5b6657f011cf4357b3
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609"]
+head_sha: c29f633c830e48a322228466e7bb0eb2576d7cfa
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609", "https://github.com/mcpdev80/baseharbor/actions/runs/47315154904"]
 ---
 
 - [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
@@ -30,7 +30,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "h
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -100,3 +100,5 @@ Requalification of PR #1860 depends on 0428-388: same-PR source coverage must be
 ## Live status — 2026-12-04
 
 The [historical run 47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) passed real Docker and Podman Data Capabilities and failed in the planner fixture when the integration checkout already contained the recovery source and its catalog entry. Fixture-only [#1955](https://github.com/mcpdev80/baseharbor/pull/1955) has since merged at `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. PR [#1860](https://github.com/mcpdev80/baseharbor/pull/1860) now carries the same effective three paths at `e77b797634516f1237ce1e5b6657f011cf4357b3`, with [fresh hosted qualification 47313664609](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609) on that Develop base. 0428-388's integrated product proof and this card's acceptance remain pending.
+
+The [next planner result](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609/job/144975225665) exposed a separate fixture flaw: its no-row control was still reading the enclosing candidate checkout's catalog as trusted input. Current head `c29f633c830e48a322228466e7bb0eb2576d7cfa` freezes the normalized trusted catalog outside the fixture candidate. It preserves the original product tests and all required assertions, including the no-row control. [Hosted run 47315154904](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904) is the verification for this head.
