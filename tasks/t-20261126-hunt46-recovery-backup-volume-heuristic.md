@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "destroy --all removes every volume in the selected installation's destruction scope, including volumes labeled for recovery or…"
 kanban_title: 0428-329 · tighten recovery/backup match
 priority: ""
@@ -20,17 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
+kanban_followup_needed: "Current route disposition is REVISE (core-1926-current-route-disposition.result.md). PR #1926 remains OPEN at 158e1279be10967c8f50eaf7f0be8deba4691d4b on old base 64a16557d2a1493a15acbb8dffb464866c2471ee; run 46632962916 is failed and does not qualify current develop. The changed repository inventory source is not bound to the existing native data-capabilities checks, and 0428-422’s reserved wrapper allowlist does not include this inventory probe. Keep product ownership/foreign-volume regressions, but return to review only after normal current-base sync and an authorized trusted exact probe route selects Docker and Podman; no new gate or catalog row from this card."
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md"]
 ---
 
-- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -93,3 +94,8 @@ Der Basisvergleich widerlegt die frühere Vermutung eines transienten Runner-Ren
 ## Trusted Plan coverage condition from 0428-378
 
 The #1926 Trusted Plan failure in run [46632962916](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916) reported the missing coverage row for `internal/runtime/repository_volume_inventory.go`, a source surface needed for this card's Docker/Podman data-capabilities acceptance. Any correction must bind that exact source row and the relevant same-PR test/source change. The proposed #1869 rows were rejected with its false-path patch and create no remaining dependency on #1918. Any #1926 row needed for this card must still be serialized against verified active shared-catalog work, including #1918/#1891 where their current diffs overlap; 0428-378 assigns no current lane owner and authorizes no catalog edit. This is a CI-coverage requirement, not evidence that the volume-destruction behavior has passed. See [0428-378 coordination evidence](../evidence/2026-12-01/0428-378-pr1926-catalog-ownership.md).
+
+
+## Current reclassification — 2026-12-04
+
+The current route disposition confirms that the product correction and its runtime proof are separate: the local 0428-329 probe demonstrates the owned-volume-delete/foreign-volume-preserve contract, but no trusted existing route runs that exact probe on Docker and Podman, and #1926 is behind develop. The former Review lane is premature. Keep the product requirement and move to planned until the existing owner-controlled path can execute the exact probe on a fresh integrated candidate.

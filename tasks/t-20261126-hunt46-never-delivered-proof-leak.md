@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
+kanban_status: planned
 blocker: ""
-kanban_lane: review
+kanban_lane: planned
 kanban_summary: "The never-delivered proof at never-delivered/<applicationID>/<environment>.json is created by guided adoption…"
 kanban_title: 0428-326 · consume never-delivered proof
 priority: normal
@@ -20,6 +20,7 @@ prs: ["mcpdev80/baseharbor#1868"]
 sources: []
 wait_reason: ""
 resolution: ""
+kanban_followup_needed: "The distinct one-shot cleanup contract remains owned here after #1929: consume the never-delivered proof only after successful cleanup/audit, retain it on failure, and preserve the authored application manifest. Do not count #1929 alone as closing this behavior or add a #1929 dependency. Existing #1868 is still OPEN at 4ea555ea092674002308257813a7e995212a364d on old base df7b974c; exact run 46944994966 failed Candidate-added checks because the two selected Docker/Podman data-capabilities IDs lack executable declarations. The local 4ef2d2d candidate is based on b4263688, not current develop e2d6abec. Normal-sync the existing PR and resolve its authorized executable route before returning to review; no broad gate/workflow change from this card."
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/actions/runs/45884782982", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-326-1868/heal-round-1.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46271217587", "https://github.com/mcpdev80/baseharbor/actions/runs/46286862417", "https://github.com/mcpdev80/baseharbor/actions/runs/46286910972", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md"]
 active_pr: 1868
 head_sha: 4ea555ea092674002308257813a7e995212a364d
@@ -28,7 +29,7 @@ kanban_acceptance: ["Continue only existing PR #1868 and its published remote br
 progress_source: symphony
 ---
 
-- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [ ] t-20261126-hunt46-never-delivered-proof-leak · 0428 hunt H-V46: the never-delivered destroy/retire path verifies but never consumes the one-shot proof (medium) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
@@ -36,7 +37,7 @@ progress_source: symphony
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** normal  
@@ -141,3 +142,8 @@ The previous Owner-only workflow blocker is superseded by exact read-only eviden
 ## vNext worker handoff
 
 The worker advanced the existing #1868 branch to `4ea555ea092674002308257813a7e995212a364d` with a normal develop merge. Focused build, vet, Go tests and coverage validation passed locally. The worker handed off and released its seat. Status is Review. This round is limited to qualification under the existing card hold.
+
+
+## Current reclassification — 2026-12-04
+
+The previous Review lane implied a reviewable, current qualified candidate. That is not true: #1868 is still on an old base and the exact hosted run fails candidate gate declaration. The implementation’s one-shot cleanup behavior is a distinct product contract after #1929; retain its existing regression and scope without turning #1929 into a dependency. The next state is planned pending current-base sync and an authorized executable path for the already-selected native IDs.

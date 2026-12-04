@@ -96,6 +96,12 @@ w411 hat die Arbeit auf Stand 5f6a47e350 mit Zuordnung aller 21 geänderten Pfad
 
 Zusatzbeleg von Flash: w411s Stand 5f6a47e350 ist kein Vorfahr von #1894 auf d1f3c3233. Die Pfadzuordnung ist daher noch nicht im Kandidaten; Owner-Integration bleibt Voraussetzung. Run 46292609924 übersprang PR Selected Checks und Trusted Plan. Keine Abnahme.
 
+
+
+## Current Review-lane check — 2026-12-04
+
+PR #1894 is merged from exact head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` at merge `5d7386ffed4531afe264a4195271cd19f9c5cb73`; run [46307028736](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736) succeeded at that exact head, including PR Selected Checks, Native gate plan, Focused Python, planner/executor tests and candidate workflow results. Live GitHub reports no PR reviews. Keep `review` for the still-missing independent exact-head review and Maintainer disposition. The rejected 58+15 global union is not a current requirement; keep selection focused on checks justified by changed behavior. 0428-422’s owner-owned bindings apply only to its named candidates and are not a blanket replacement for this card.
+
 ## PO disposition — 2026-11-30
 
 Owner integration and exact-head Hosted checks are complete: PR #1894 merged from head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` as `5d7386ffed4531afe264a4195271cd19f9c5cb73`; `PR Selected Checks`, candidate-only checks, focused Python, planner tests, and candidate workflow results were successful on that head. The older written independent review is blocked/request-changes on head `1662f4a3e70d236dba1994f054bae90d2c571844`; I found no inspectable final-head review record, and the live PR API reports no reviews. Do not accept from merge/green CI alone. Await Maintainer disposition after an independent exact-final-candidate review record is available.

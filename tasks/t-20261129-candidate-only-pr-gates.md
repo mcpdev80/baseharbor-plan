@@ -82,6 +82,12 @@ Candidate-only gates introduced by a PR run as real blocking checks on that same
 
 - Current state, branch, PR and evidence links. Newest first.
 
+
+
+## Current Review-lane check — 2026-12-04
+
+The same merged #1894 head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` passed run [46307028736](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736), including `PR · Candidate-added checks`, `PR · Candidate workflow results`, `Candidate gate · candidate_same_pr_gate_contract`, and `PR Selected Checks`. 0428-367 is independently accepted for trusted-base/candidate-only separation. The live #1894 API reports no reviews; keep this card in `review` pending independent review of its exact merged implementation and Maintainer disposition. Preserve the additive candidate-only requirement; do not revive the rejected 58+15 full-union fallback.
+
 ## PO disposition — 2026-11-30
 
 Owner integration and exact-head Hosted checks are complete: PR #1894 merged from head `93c7d15625639fbdc7e52d056b4efb4cbad2368c` as `5d7386ffed4531afe264a4195271cd19f9c5cb73`; `PR Selected Checks`, candidate-only checks, focused Python, planner tests, and candidate workflow results were successful on that head. The older written independent review is blocked/request-changes on head `1662f4a3e70d236dba1994f054bae90d2c571844`; I found no inspectable final-head review record, and the live PR API reports no reviews. Do not accept from merge/green CI alone. Await Maintainer disposition after an independent exact-final-candidate review record is available.

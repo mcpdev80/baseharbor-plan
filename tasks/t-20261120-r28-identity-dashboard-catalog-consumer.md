@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
@@ -20,18 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Core #1820 is the active Perses consumer candidate. In hosted run 47265075518 on head a03ad1c5d09163e781b46c07186f233f82550a6f, the existing Perses startup test passed and the dashboard import test failed because the fixture's retained Prometheus inputs differed from its runtime owner. Correct the fixture and qualify the updated head through the existing import and required checks. Card 0428-078 covers the live Keycloak PromQL query."
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1819", "https://github.com/mcpdev80/baseharbor/pull/1820", "https://github.com/mcpdev80/baseharbor/actions/runs/46183163003"]
+active_pr: 1820
+head_sha: 3f0c09d3e2af650b8a77717e7dec50e9ccf39e3e
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47271640153", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1819", "https://github.com/mcpdev80/baseharbor/pull/1820", "https://github.com/mcpdev80/baseharbor/actions/runs/46183163003"]
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/planned #kind/bug
+- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1819), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1820), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1819), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1820), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-gate-catalog-baseline-1819](t-20261124-gate-catalog-baseline-1819.md)  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
@@ -110,3 +111,8 @@ This Ready entry is stale for worker dispatch. Preserve all existing PRs, branch
 ## Live PR fidelity correction — 2026-12-04
 
 The current Core `develop` head is `c84345c08f3077f2d9d574aaee8effecb3736e96`. GitHub reports #1819 closed with `merged=false` at head `b3c5055ad2566b639c2b0d4f4c2848b045221ebf`; #1820 remains open at `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97`. Although #1820's title/body identify Broker Build Identity, the live PR file API shows the same four paths and identical resulting blob SHAs in both PRs: `.github/workflows/pre-release-runtime-suite.yml` (`05115bb15ea54f10bf438883132f02b634335147`), `internal/application/runtime_postgres.go` (`c6128bc343c502b0e6124c39e90f1ee7799380f0`), `internal/metrics/perses_dashboard_provision.go` (`8a532f5154b440c0964465aa6ea95619382c3133`), and `internal/metrics/perses_dashboard_provision_test.go` (`5813ce3a8c42453d2b1b3ec4589b5dd6d604e9cf`). #1820's file list contains no `cmd/baha/app_broker_compat_test.go`; run [46183163003](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003) failed on this exact head. Neither PR is accepted product delivery. Their links remain in evidence for traceability, not as active PR assignments. The actual dependency is datasource readiness plus accepted catalog coverage in 0428-273; Broker Identity 0428-271 is independent. Wait for a newly selected, exact current-develop consumer candidate and qualify it before resuming this card.
+
+
+## Current active candidate — 2026-12-04
+
+Core #1820 is open at exact head `3f0c09d3e2af650b8a77717e7dec50e9ccf39e3e` on current `develop` `e2d6abec6ee343a7acb40c553b129eba4c58620b`. Hosted run [47271640153](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153) remains in progress. `PR · Native · native/docker/perses-runtime-smoke` job [144836587009](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009) has failed; affected Go, native Docker/Podman data-capabilities, selected Docker/Podman data-capabilities, and Docker observability were still running. No cause is inferred from unavailable job output, and no acceptance or product completion is claimed. The candidate contains the two native fixture corrections and Perses gateway import change. 0428-078 retains the separate live Keycloak PromQL proof.

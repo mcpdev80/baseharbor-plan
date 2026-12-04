@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Make the changed Perses and environment source paths in Core #1816, #1810 and #1809 discoverable to the existing Docker and…"
 kanban_title: 0428-261 · Perses Trusted Plan baseline
 priority: ""
@@ -20,17 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md", "https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f", "https://github.com/mcpdev80/baseharbor/pull/1816"]
+kanban_followup_needed: "#1817 and consuming #1816/#1810/#1809 are merged, but no hosted run is recorded on final PR head d76aea570adafb670af2e4a620bb1f1bd30e8ce1 or merge 6df6807e7651b38fc142559ea9780238264b6d8f. Run 45290693530 is on earlier draft head 3bae61a71a66913e50f92b94e486a15a3253d74f. Recover exact integration qualification and verify consuming PR check selection before review/acceptance."
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md", "https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f", "https://github.com/mcpdev80/baseharbor/pull/1816", "https://github.com/mcpdev80/baseharbor/actions/runs/45290693530"]
 ---
 
-- [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/review #view/review #area/ci #area/observability #kind/task
+- [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/observability #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1816)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1816), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45290693530)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -71,3 +72,8 @@ NOT owner-ready yet: head a54df7cf has 6 rows but MISSING source.cmd_baha_enviro
 
 - PR #1817 is `MERGED` to `develop` from head `d76aea570adafb670af2e4a620bb1f1bd30e8ce1`, merge commit `6df6807e7651b38fc142559ea9780238264b6d8f`. It carries seven rows, including the three for #1816 and rows for #1810/#1809. Those three consuming PRs are also merged to `develop` (#1816 merge `cd2fcda7e6704781ee59a9b4c25a38afbd09560e`, #1810 merge `951014e98b2fcdbbb870ed4355c6fca7106654c4`, #1809 merge `840c4a6b6f012a2c698a3b0ee5863c7b82753200`).
 - The stored run 45290693530 is on earlier draft head `3bae61a71a66913e50f92b94e486a15a3253d74f`, not the final merged head. The live PR API exposes no reviews and no checks for #1817's branch. Keep Review pending independent review and exact final-head check evidence; catalog integration alone does not establish acceptance.
+
+
+## Current reclassification — 2026-12-04
+
+PR #1817 is merged at `6df6807e7651b38fc142559ea9780238264b6d8f` from exact final PR head `d76aea570adafb670af2e4a620bb1f1bd30e8ce1`; the seven catalog rows are integrated, and consumer PRs #1816, #1810, and #1809 are also merged. The only recorded hosted run, [45290693530](https://github.com/mcpdev80/baseharbor/actions/runs/45290693530), is on older draft head `3bae61a71a66913e50f92b94e486a15a3253d74f`; no run is associated with final head `d76aea570…` or merge commit `6df6807e…`. The review lane is therefore stale: remain planned until an exact final-head qualification or recoverable integration receipt and the consuming-check selection are verified. No consumer product acceptance is implied.

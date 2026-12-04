@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: Permit a product PR to add exact ownership rows for its new changed source paths while the Trusted Plan still protects trusted…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -20,12 +20,13 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
+kanban_followup_needed: "The historical 58 Area + 15 Native union proposal in this card is superseded by the Owner’s focused-only direction and must not be reintroduced. Preserve the actual product-facing requirement: exact changed-source ownership and complete path-to-test-to-focused-gate evidence, while all trusted base obligations remain additive and fail-closed. 0428-388 is the existing same-PR source-coverage implementation path; accepted 0428-367 supplies trusted-base/candidate-only separation; 0428-422 supplies owner-controlled same-PR native binding for its specifically assigned PRs. These do not prove this card’s source-completeness obligation, so leave it planned pending a focused-only re-scope/review of the merged #1894 implementation; do not add dependencies or claim acceptance."
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/pull/1915", "https://github.com/mcpdev80/baseharbor/actions/runs/46416613010"]
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/planned #view/planned #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
@@ -33,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.c
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md), [t-20261126-hunt46-destroy-data-loss-vocabulary](t-20261126-hunt46-destroy-data-loss-vocabulary.md)  
@@ -71,7 +72,10 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 - Codex review finding 1 is blocking: `scripts/pr-gate-plan.py:1897-1918` consumes candidate-declared surfaces; catalog validation verifies syntax, not completeness (`scripts/validate-pr-gate-coverage.py:213-239`, `:53-59`). Review evidence is recorded at `evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md`.
 - Independent Codex review of exact head `1662f4a3e70d236dba1994f054bae90d2c571844` passes before any acceptance/merge decision. Product cards 0428-326/327/331/348/349 may integrate the landed planner fix using normal `git merge origin/develop`, then run their own exact-head gates.
 
-## Owner correction selected after independent review
+## Historical Owner proposal — superseded 2026-12-04
+
+The following 58 focused Area + 15 Native union proposal was later rejected by the Owner as a global fallback. It is retained only as history and is not a current acceptance criterion or permission to launch/require a broad union.
+
 
 - Owner selected the trusted PR union for unknown new `cmd/` and `internal/` sources: derive unknown status from trusted base before applying candidate coverage; require 58 PR-focused Area IDs and all 15 trusted focused Native IDs. Five release-only Area IDs stay outside PR execution: `atomic/static/mcp` and `atomic/static/shell-ux` (historically mislabeled focused), plus `atomic/static/ci-fast-check`, `journey/docker`, and `journey/podman` (already selection_scope release-only). `integration/static/public-contracts` remains in the 58 and must use its blocking PR executor. Candidate additions may add trusted IDs, never subtract union members.
 - The Owner owns trusted planner/validator/native/final-verifier and `.github/**` changes. Worker card 0428-356 owns disjoint PR executor mapping, stage-boundary handling, the real focused PR runner, focused tests, and exact source rows for the separately identified active requirements.
@@ -174,3 +178,8 @@ The active isolated CI worktree no longer contains the proposed deletion of the 
 ## Development reset disposition
 
 Core PRs [#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [#1910](https://github.com/mcpdev80/baseharbor/pull/1910), and [#1915](https://github.com/mcpdev80/baseharbor/pull/1915) are integrated into develop. Reconcile their exact qualification and current behavior with this card before recording acceptance.
+
+
+## Current focused-only disposition — 2026-12-04
+
+The former full union acceptance procedure is superseded by the Owner’s focused-only policy. The 0428-355 product requirement remains: candidate source coverage must be exact and complete for the changed path, with the trusted base plan preserved and no candidate-controlled omission. Use the existing 0428-388 same-PR source-coverage work for the concrete registration path, 0428-367 (accepted) for candidate-only dispatch semantics, and 0428-422 only for its named owner-controlled check bindings. None is a blanket substitute for a path-specific completeness proof. PRs #1894, #1910 and #1915 are merged, but #1894’s final head has no inspectable independent review record; this card is no longer ready for review of the rejected broad-union proposal. It remains planned until the focused-only contract is reconciled against the merged exact implementation and reviewed. No requirement was deleted, no dependency added, and no acceptance is claimed.
