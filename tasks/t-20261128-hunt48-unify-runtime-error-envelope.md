@@ -13,29 +13,30 @@ kanban_lane: planned
 kanban_summary: "For synchronous runtime-resource HTTP endpoint error responses, replace the private RFC-7807-style envelope with BaseHarbor's…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
-depends_on: [t-20261125-hunt47-version-gate-error-surface, t-20261204-runtime-openapi-trusted-route]
+depends_on: [t-20261125-hunt47-version-gate-error-surface, t-20261204-runtime-openapi-trusted-route, t-20261204-pr1914-planner-fixture]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1914"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945", "https://github.com/mcpdev80/baseharbor/pull/1959", "https://github.com/mcpdev80/baseharbor/actions/runs/47341702150"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945", "https://github.com/mcpdev80/baseharbor/pull/1959", "https://github.com/mcpdev80/baseharbor/actions/runs/47341702150", "https://github.com/mcpdev80/baseharbor/commit/95f57dcf7f18d90bf786bb86de717755f548e85e", "https://github.com/mcpdev80/baseharbor/actions/runs/47348150455", "https://github.com/mcpdev80/baseharbor/pull/1960", "https://github.com/mcpdev80/baseharbor/actions/runs/47349595125"]
 kanban_scope: [internal/runtimeresourceapi/handler.go, internal/runtimeresourceapi/handler_test.go, internal/apierror/error.go, spec/runtime-api/v1/openapi.yaml, docs/reference/runtime-resource-api.md, docs/de/reference/runtime-resource-api.md, scripts/pr-gate-coverage.json, contracts/runtime_resource_openapi_contract_test.go]
 kanban_acceptance: ["For the existing #1914 PR, canonicalize synchronous runtime-resource endpoint HTTP errors across the two handler package files and three OpenAPI/EN/DE contract files in this card, with only the separately specified shared 422 taxonomy addition in apierror/error.go; preserve current HTTP statuses, public meanings and security boundaries.", "Keep the nested asynchronous Operation.error Problem payload and its OpenAPI schema unchanged; retain existing focused endpoint error coverage including the HTTP 422 unprocessable case, and cover a controlled, safe internal-failure HTTP 500 response.", "Add exactly one same-PR source coverage component for internal/runtimeresourceapi/handler.go on the existing integration/static/public-contracts surface, coordinated with the shared coverage owner; preserve the trusted internal/apierror/error.go catalog row and every gate it selects when that file is in the final diff. Do not add a separate apierror coverage row or native/runtime surface.", "Use the existing PR · Affected Go packages and PR · Public Contracts checks on the exact candidate head. For the verified handler+apierror source projection the current trusted planner selects atomic/docker/data-capabilities plus integration/static/public-contracts, with no native binding; calculate the actual final plan and retain precisely its selected checks. Do not suppress a selected check or add an unselected native route. No workflow/gate additions, acceptance or merge."]
-kanban_followup_needed: "Core #1914 stays open. Hosted qualification waits for the trusted planner to recognize the two existing Runtime API reference files and OpenAPI through their own required checks in the mixed product diff."
 ---
 
-- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1959), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47341702150)  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261204-pr1914-planner-fixture](t-20261204-pr1914-planner-fixture.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1959), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47341702150), [proof 4](https://github.com/mcpdev80/baseharbor/commit/95f57dcf7f18d90bf786bb86de717755f548e85e), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1960), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261204-runtime-openapi-trusted-route](t-20261204-runtime-openapi-trusted-route.md)  
+**Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261204-runtime-openapi-trusted-route](t-20261204-runtime-openapi-trusted-route.md), [t-20261204-pr1914-planner-fixture](t-20261204-pr1914-planner-fixture.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
 **Priority:** not set  
 **PRs:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
@@ -111,6 +112,6 @@ The endpoint-level HTTP envelope change does not alter the nested asynchronous `
 
 ## Remaining qualification — 2026-12-04
 
-The exact full #1914 product projection on Develop `da15c117ff39107e42cfaa08777f85fc95e15670` keeps trusted Docker Data Capabilities and Static Public Contracts. The planner still flags the English and German runtime-resource API reference files and `spec/runtime-api/v1/openapi.yaml` in its legacy runtime-impact check. The two references already select the four documentation checks, and the OpenAPI contract already selects Public Contracts and `source-contracts` in this mixed candidate.
+The separate planner correction [#1959](https://github.com/mcpdev80/baseharbor/pull/1959) is integrated at `95f57dcf7f18d90bf786bb86de717755f548e85e`. On that Develop base, #1914 head `36f82571f31b0dec292f6978f55dcbd2ce342a3f` failed only `test_new_cmd_entrypoint_and_sensitive_runtime_api_stay_fail_closed` in [planner job 145093307297](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455/job/145093307297): the integrated catalog correctly contains the handler mapping, while the regression's negative fixture reads that integrated catalog and therefore no longer represents an unregistered source. The existing [care PR #1960](https://github.com/mcpdev80/baseharbor/pull/1960) isolates this test fixture only; it does not change the planner, catalog, workflows or #1914 product scope. Its [run 47349595125](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125) is still in progress at exact head `cbc73551c21f41a952098171edd72f91ce08ef56`.
 
-Separate [planner PR #1959](https://github.com/mcpdev80/baseharbor/pull/1959) is undergoing [run 47341702150](https://github.com/mcpdev80/baseharbor/actions/runs/47341702150) at `3a67fb75bd6ed86cc32c10fe3dbc86f3f18a6e1b` on Develop `5b4f727e36904f5048ed4d198b591cbc9d40f54e`. Its local projection retains precisely the existing checks and trusted Docker gate. The existing [product PR #1914](https://github.com/mcpdev80/baseharbor/pull/1914) stays Planned while the trusted route is absent. Continue its existing eight-path scope when the route is available and record the actual exact-head Hosted result.
+0428-343 now depends on [0428-427](t-20261204-pr1914-planner-fixture.md). Because the product card was still Planned in the current public Plan before implementation resumes, the unresolved dependency renders it as waiting; do not treat that wait as product acceptance. After 0428-427 is accepted and integrated, requalify #1914 on the then-current Develop with every selected existing check before review, acceptance or merge.
