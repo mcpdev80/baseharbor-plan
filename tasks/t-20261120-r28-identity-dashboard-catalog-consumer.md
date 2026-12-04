@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
@@ -20,19 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1820
-head_sha: 3f0c09d3e2af650b8a77717e7dec50e9ccf39e3e
+kanban_followup_needed: "Reconcile the existing Perses consumer candidate with the accepted datasource owner and demonstrate target-scoped dashboard projection from the normal startup path."
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47271640153", "https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144835865785", "https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1819", "https://github.com/mcpdev80/baseharbor/pull/1820", "https://github.com/mcpdev80/baseharbor/actions/runs/46183163003"]
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/planned #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144835865785), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1819), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1820), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-gate-catalog-baseline-1819](t-20261124-gate-catalog-baseline-1819.md)  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
@@ -123,3 +122,7 @@ Core #1820 is open at exact head `3f0c09d3e2af650b8a77717e7dec50e9ccf39e3e` with
 On the same Core #1820 head `3f0c09d3e2af650b8a77717e7dec50e9ccf39e3e`, run [47271640153](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153) has two confirmed failures so far. The [Affected Go packages job 144835865785](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144835865785) fails `TestPersesDashboardProvisionWritesEligibleDashboard` because the expected dashboard projection is missing. The [Docker Perses runtime smoke job 144836587009](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009) independently reports the same missing `keycloak-identity.json` in the namespaced provisioning/dashboard root after normal `EnsureRuntime`; its preceding runtime smoke test passes. `PR Selected Checks` remains queued, so the aggregate is not terminal. The candidate remains active and unaccepted.
 
 The [required check](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144849515501) ended in failure. In this candidate, the metrics package registers the dashboard callback in a separate pointer from the one read by application startup. The verification code also looks up Prometheus in the default namespace instead of the deployment namespace. Both paths remain under correction in #1820.
+
+## Development reset disposition
+
+[#1820](https://github.com/mcpdev80/baseharbor/pull/1820) still points to `3f0c09d3e2af650b8a77717e7dec50e9ccf39e3e` with a failed required check. The card returns to Planned while the existing PR remains open under the overlap hold. The accepted 0428-083 datasource and 0428-273 catalog work are available. The next consumer candidate still has to exercise the target-scoped projection from normal startup. 0428-078 remains downstream of this consumer.
