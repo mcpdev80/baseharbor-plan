@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "For synchronous runtime-resource HTTP endpoint error responses, replace the private RFC-7807-style envelope with BaseHarbor's…"
 kanban_title: 0428-343 · unify runtime error envelope
 priority: ""
@@ -19,24 +19,26 @@ prs: ["mcpdev80/baseharbor#1914"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: [mcpdev80/baseharbor#1914@1c7f1d7c0476a2e208ead18eeedeb7e3b36ab0cc]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46386762945", "https://github.com/mcpdev80/baseharbor/pull/1959", "https://github.com/mcpdev80/baseharbor/actions/runs/47341702150", "https://github.com/mcpdev80/baseharbor/commit/95f57dcf7f18d90bf786bb86de717755f548e85e", "https://github.com/mcpdev80/baseharbor/actions/runs/47348150455", "https://github.com/mcpdev80/baseharbor/pull/1960", "https://github.com/mcpdev80/baseharbor/actions/runs/47349595125", "https://github.com/mcpdev80/baseharbor/actions/runs/47353467666", "https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145111869641", "https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145112145382", "https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145111869397", "https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145112891731", "https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145122062614", "https://github.com/mcpdev80/baseharbor/commit/459770def8953f087bd995980016d498013a00b6"]
 kanban_scope: [internal/runtimeresourceapi/handler.go, internal/runtimeresourceapi/handler_test.go, internal/apierror/error.go, spec/runtime-api/v1/openapi.yaml, docs/reference/runtime-resource-api.md, docs/de/reference/runtime-resource-api.md, scripts/pr-gate-coverage.json, contracts/runtime_resource_openapi_contract_test.go]
 kanban_acceptance: ["For the existing #1914 PR, canonicalize synchronous runtime-resource endpoint HTTP errors across the two handler package files and three OpenAPI/EN/DE contract files in this card, with only the separately specified shared 422 taxonomy addition in apierror/error.go; preserve current HTTP statuses, public meanings and security boundaries.", "Keep the nested asynchronous Operation.error Problem payload and its OpenAPI schema unchanged; retain existing focused endpoint error coverage including the HTTP 422 unprocessable case, and cover a controlled, safe internal-failure HTTP 500 response.", "Add exactly one same-PR source coverage component for internal/runtimeresourceapi/handler.go on the existing integration/static/public-contracts surface, coordinated with the shared coverage owner; preserve the trusted internal/apierror/error.go catalog row and every gate it selects when that file is in the final diff. Do not add a separate apierror coverage row or native/runtime surface.", "Use the existing PR · Affected Go packages and PR · Public Contracts checks on the exact candidate head. For the verified handler+apierror source projection the current trusted planner selects atomic/docker/data-capabilities plus integration/static/public-contracts, with no native binding; calculate the actual final plan and retain precisely its selected checks. Do not suppress a selected check or add an unselected native route. No workflow/gate additions, acceptance or merge."]
 ---
 
-- [ ] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261128-hunt48-unify-runtime-error-envelope · 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46386762945), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1959), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47341702150), [proof 4](https://github.com/mcpdev80/baseharbor/commit/95f57dcf7f18d90bf786bb86de717755f548e85e), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47348150455), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1960), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47349595125), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145111869641), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145112145382), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145111869397), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145112891731), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145122062614), [proof 14](https://github.com/mcpdev80/baseharbor/commit/459770def8953f087bd995980016d498013a00b6)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261204-runtime-openapi-trusted-route](t-20261204-runtime-openapi-trusted-route.md), [t-20261204-pr1914-planner-fixture](t-20261204-pr1914-planner-fixture.md)  
 **Required by:** [t-20261128-hunt48-runtime-pagination-contract](t-20261128-hunt48-runtime-pagination-contract.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914)  
 **Source:** 
@@ -119,3 +121,8 @@ The separate planner correction [#1959](https://github.com/mcpdev80/baseharbor/p
 ## Review evidence — 2026-12-04
 
 The previous prerequisite [0428-427](t-20261204-pr1914-planner-fixture.md) is accepted and integrated. Core #1914 was protected-merged as `459770def8953f087bd995980016d498013a00b6`, with exact parents `14bb6b983bec8e9ed8422e1daa4e1e7490eb5c81` and reviewed head `1c7f1d7c0476a2e208ead18eeedeb7e3b36ab0cc`, tree `4ebbcd4d1753b95016cf400e6868916f4cf5430e`. Hosted run [47353467666](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666) passed on that exact head/base: planner [145111869641](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145111869641), Public Contracts [145112145382](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145112145382) with `Action: pass` for `TestRuntimeResourceOpenAPIErrorContract` and its subtests, Affected Go [145111869397](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145111869397), actual Docker Data Capabilities [145112891731](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145112891731), and Required App 15368 [145122062614](https://github.com/mcpdev80/baseharbor/actions/runs/47353467666/job/145122062614). The Go job ran unfiltered `go test -p 1 ... -count=1` for `internal/apierror` and `internal/runtimeresourceapi`; the six changed test functions did not skip: `TestRuntimeResourceErrorEnvelopePerClass`, `TestUnprocessableEntityDefaultTaxonomy`, `TestRuntimeResourceUnsupportedCapabilityDoesNotLeakCause`, `TestCanonicalEnvelopeBodyShape`, `TestCreateStorageFailureUsesCanonicalInternalEnvelope`, and `TestFailedOperationKeepsNestedProblemEnvelope`. The log reports package success, not per-test names. The card moves to Review for independent acceptance only. Its eight-path scope, endpoint-level HTTP semantics, 422/500 coverage and unchanged nested `Operation.error` contract remain as specified; this update does not claim product acceptance.
+
+## Acceptance evidence — 2026-12-04
+
+- Independent review confirmed the eight-path scope and the existing status and safe-message contracts, including the shared HTTP 422 taxonomy and controlled HTTP 500 response. Synchronous Runtime Resource API errors use the canonical `code` and `message` fields. The nested asynchronous `Operation.error` retains its existing `Problem` payload and schema.
+- The exact PR run passed the four existing documentation checks for the English and German references and the checks listed above. The published review on `0b482085cd9bb9319575a2828108dac8e9c62479` passed [Validate planning](https://github.com/mcpdev80/baseharbor-plan/actions/runs/47358917473). The merge witness binds the reviewed head to the protected Develop merge.
