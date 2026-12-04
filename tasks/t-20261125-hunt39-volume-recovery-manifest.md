@@ -20,7 +20,9 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+active_pr: 1860
+head_sha: ac7f468407f2bdd5666cd1e6587675e61c77b6af
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950"]
 ---
 
 - [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
@@ -28,6 +30,7 @@ evidence: []
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -93,3 +96,7 @@ The PR implementation and three tests are present, but Hosted run `45934371723` 
 ## Preserved dependency record
 
 Requalification of PR #1860 depends on 0428-388: same-PR source coverage must be safely admitted by Trusted Plan before #1860 can pass.
+
+## Live status — 2026-12-04
+
+PR [#1860](https://github.com/mcpdev80/baseharbor/pull/1860) is open at exact head `ac7f468407f2bdd5666cd1e6587675e61c77b6af` on older base `67b33edca4d39848231b30fe68dcf632d52f5367`. Exact run [47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) is terminal failure: Docker and Podman data-capabilities both passed, but `PR · Validation · pr-planner-tests` failed in `test_1860_forward_registered_workload_recovery_test_keeps_trusted_routes`. The assertion failed because the integration checkout already contained the recovery source/catalog pair used by the fixture as its assumed pre-registration baseline. Follow-up #1955 changes only that fixture and is still pending; 0428-388 remains a prerequisite. No acceptance is claimed.
