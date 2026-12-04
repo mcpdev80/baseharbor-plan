@@ -21,15 +21,15 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 active_pr: 1955
-head_sha: 44793587f7e8029b3d6c9c3b0a04b0bbb35f7f08
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792", "https://github.com/mcpdev80/baseharbor/actions/runs/47296553842", "https://github.com/mcpdev80/baseharbor/actions/runs/47299965950"]
+head_sha: 7bb7254003198b74c1cc25cee815c9a7d2d666a4
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md", "https://github.com/mcpdev80/baseharbor/pull/1953", "https://github.com/mcpdev80/baseharbor/actions/runs/47277798030", "https://github.com/mcpdev80/baseharbor/actions/runs/47284310792", "https://github.com/mcpdev80/baseharbor/actions/runs/47296553842", "https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/pull/1955", "https://github.com/mcpdev80/baseharbor/actions/runs/47303739471"]
 ---
 
 - [ ] t-20261201-trusted-candidate-source-coverage · CI: admit same-PR source coverage without dropping trusted gates #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1953), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47277798030), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47284310792), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47296553842), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1955), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47303739471)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -81,6 +81,10 @@ Handoff 2400 confirms the same missing-base-SOURCE failure class for #1877 (`cmd
 ## Preserved dependency record
 
 Await 0428-308 planner correction and 0428-351/version-gate disposition; 0428-391 confirms #1877 is uncataloged-source failure. Keep shared-head/source-registration fix serial with dependencies.
+
+## Live status — 2026-12-04
+
+Follow-up PR [#1955](https://github.com/mcpdev80/baseharbor/pull/1955) is open at head `7bb7254003198b74c1cc25cee815c9a7d2d666a4` against Develop `e81f3da0f837efb440092f58750ca08a386765b6`. At the latest observation, run [47303739471](https://github.com/mcpdev80/baseharbor/actions/runs/47303739471) was queued overall: Source format, Workflow policy and Trusted Plan had passed; Demo Pin and Exact Candidate were still running; later selected jobs had not completed. There is no full qualification yet. The concrete #1860 failure in [run 47299965950](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950) was fixture setup: the planner test used the integration checkout as its historical baseline, where the recovery test and its catalog row already existed, so the “baseline has no row” assertion failed before forward-registration was exercised. #1955 changes only that planner fixture: prefer trusted `BASE_SHA` when its object is present in the temporary clone, otherwise use the checked-out CI `HEAD`, then reconstruct the pre-registration source/catalog pair only inside that disposable repository. Keep 0428-388 active; do not treat the partial run as proof or accept the route.
 
 
 ## Integrated planner and current product proof — 2026-12-04

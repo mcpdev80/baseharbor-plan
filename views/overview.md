@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
+| active | 12 |
 | review | 3 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 10 |
+| ready | 9 |
 | queued | 25 |
 | waiting | 187 |
 | backlog | 7 |
@@ -35,6 +35,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt47-deleted-deployment-dangling-binding](../tasks/t-20261125-hunt47-deleted-deployment-dangling-binding.md) | 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) | active | low | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903) |
 | [t-20261201-trusted-candidate-source-coverage](../tasks/t-20261201-trusted-candidate-source-coverage.md) | CI: admit same-PR source coverage without dropping trusted gates | active | high | — | [t-20261125-hunt37-cross-perm-dup](../tasks/t-20261125-hunt37-cross-perm-dup.md), [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1953](https://github.com/mcpdev80/baseharbor/pull/1953), [baseharbor#1955](https://github.com/mcpdev80/baseharbor/pull/1955) |
 | [t-20261202-r28-ci-pr-integration-binding](../tasks/t-20261202-r28-ci-pr-integration-binding.md) | CI: bind native PR checks to the candidate | active | high | — | — | [baseharbor#1940](https://github.com/mcpdev80/baseharbor/pull/1940) |
+| [t-20261204-runtime-openapi-trusted-route](../tasks/t-20261204-runtime-openapi-trusted-route.md) | CI: verify the Runtime API OpenAPI contract | active | normal | — | — | [baseharbor#1956](https://github.com/mcpdev80/baseharbor/pull/1956) |
 
 ## Ready for review
 
@@ -73,7 +74,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt47-write-stamp-json-version](../tasks/t-20261125-hunt47-write-stamp-json-version.md) | 0428 hunt H-V47: versioned state does not identify the release that wrote it | ready | low | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | — |
 | [t-20261128-hunt48-source-transfers-contract](../tasks/t-20261128-hunt48-source-transfers-contract.md) | 0428 hunt H-V48: machine source-transfers routes registered but absent from machine-http-v1 contract | ready | normal | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | [baseharbor#1879](https://github.com/mcpdev80/baseharbor/pull/1879) |
 | [t-20261128-hunt48-unify-runtime-error-envelope](../tasks/t-20261128-hunt48-unify-runtime-error-envelope.md) | 0428 hunt H-V48: canonicalize runtime-resource HTTP error responses | ready | not set | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md), [t-20261204-runtime-openapi-trusted-route](../tasks/t-20261204-runtime-openapi-trusted-route.md) (open) | [baseharbor#1914](https://github.com/mcpdev80/baseharbor/pull/1914) |
-| [t-20261204-runtime-openapi-trusted-route](../tasks/t-20261204-runtime-openapi-trusted-route.md) | CI: verify the Runtime API OpenAPI contract | ready | normal | — | — | — |
 
 ## By release
 

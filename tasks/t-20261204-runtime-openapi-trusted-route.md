@@ -8,36 +8,38 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: The trusted PR planner can classify a change to the canonical Runtime API OpenAPI file and run the existing Public Contracts…
 kanban_title: 0428-426 · route Runtime API OpenAPI
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1956]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1914", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py"]
+active_pr: 1956
+head_sha: da20ab55cf0a51beb99f66c8fb284ee26c270d0a
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1914", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py", "https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py", "https://github.com/mcpdev80/baseharbor/pull/1956", "https://github.com/mcpdev80/baseharbor/actions/runs/47303800106"]
 kanban_scope: [scripts/pr-gate-plan.py, scripts/test_pr_gate_plan.py]
 ---
 
-- [ ] t-20261204-runtime-openapi-trusted-route · CI: verify the Runtime API OpenAPI contract #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
+- [ ] t-20261204-runtime-openapi-trusted-route · CI: verify the Runtime API OpenAPI contract #task #release/v0-4-28 #status/active #view/active #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1914), [proof 2](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py), [proof 3](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py)  
+    **PR:** [baseharbor#1956](https://github.com/mcpdev80/baseharbor/pull/1956)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1914), [proof 2](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pr-gate-plan.py), [proof 3](https://github.com/mcpdev80/baseharbor/blob/67b33edca4d39848231b30fe68dcf632d52f5367/scripts/pre-release-integration.py), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1956), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1956](https://github.com/mcpdev80/baseharbor/pull/1956)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -67,3 +69,7 @@ The trusted PR planner can classify a change to the canonical Runtime API OpenAP
 ## Public status history and evidence
 
 - The affected Core product PR is [#1914](https://github.com/mcpdev80/baseharbor/pull/1914). Its runtime-resource contract and implementation remain in that PR.
+
+## Live status — 2026-12-04
+
+PR [#1956](https://github.com/mcpdev80/baseharbor/pull/1956) is the original implementation prerequisite for this route, open at exact head `da20ab55cf0a51beb99f66c8fb284ee26c270d0a` against Develop `e81f3da0f837efb440092f58750ca08a386765b6`. Hosted run [47303800106](https://github.com/mcpdev80/baseharbor/actions/runs/47303800106) is still in progress (the selected Docker data-capabilities job is running). This card is active for that live work; no downstream #1914 qualification or acceptance is claimed.
