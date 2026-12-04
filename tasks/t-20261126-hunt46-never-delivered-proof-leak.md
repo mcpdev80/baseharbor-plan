@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 active_pr: 1868
 head_sha: 4ea555ea092674002308257813a7e995212a364d
 kanban_scope: [cmd/baha/app_runtime_retirement.go, cmd/baha/app_lifecycle.go, cmd/baha/w341_never_delivered_retire_proof_test.go, cmd/baha/w138_destroy_never_delivered_test.go, scripts/pr-gate-coverage.json]
-kanban_acceptance: ["Continue only existing PR #1868 and its published remote branch; preserve the historical preference for that PR. Recheck its current base, head and dependency before product work; integrate normally and stop on semantic conflict.", "Keep never-delivered proof on app down/stop and on any cleanup or audit failure. Mismatched, foreign, corrupt or stale proof remains fail-closed and unchanged.", "Consume only the exact verified proof after a confirmed full-reset has completed cleanup and recorded its successful audit. Remove only the now-empty proof directory. Preserve #1929 retry-receipt semantics and leave destroy --all behavior unchanged.", "Use the existing focused same-PR regression file to cover stop retention, successful full-reset consumption, failure retention and foreign/stale refusal. Preserve only the previously authorized coverage rows; add no gate, catalog row, workflow or planner authorization.", "No acceptance or merge into develop. Record current exact candidate and qualification facts in the existing PR handoff; push only under the existing product-task authorization after required checks pass."]
+kanban_acceptance: ["Continue only existing PR #1868 and its published remote branch; preserve the historical preference for that PR. Recheck its current base, head and dependency before product work; integrate normally and stop on semantic conflict.", "Keep never-delivered proof on app down/stop and on any cleanup or audit failure. Mismatched, foreign, corrupt or stale proof remains fail-closed and unchanged.", "Consume only the exact verified proof after a confirmed full-reset has completed cleanup and recorded its successful audit. Remove only the now-empty proof directory. Preserve #1929 retry-receipt semantics and leave destroy --all behavior unchanged.", "Use the existing focused same-PR regression file to cover stop retention, successful full-reset consumption, failure retention and foreign/stale refusal. Preserve only the previously authorized coverage rows; add no gate, catalog row, workflow or planner authorization.", "No acceptance or merge into develop. Publish the focused candidate through the existing PR to run its selected Hosted checks, then record the exact head and results in the handoff."]
 progress_source: symphony
 ---
 
@@ -59,7 +59,7 @@ The never-delivered proof at `never-delivered/<applicationID>/<environment>.json
   - Keep `scripts/pr-gate-coverage.json` limited to the exact previously authorized #1868 rows; the existing `app_lifecycle.go` mapping is reused. No new gate/catalog row is authorized by this scope update.
 - Out of scope:
   - Any change to #1929's no-record retry receipts or acceptance of the initial never-delivered audit as a retry receipt.
-  - The `destroy --all` full-destroy gate: no separate behavior change (see Dependencies, derivative card 0428-329).
+  - The `destroy --all` full-destroy behavior and the separate recovery/backup volume ownership in 0428-329.
   - The reserved-namespace structural guards (0428-327, 0428-328) — different seams.
 
 ## Ready requalification round — 2026-12-02
@@ -84,13 +84,13 @@ PR #1924 / task 0428-367 is merged to develop, so the recorded candidate-only di
 - Cleanup or audit failure preserves the proof. `VerifyNeverDeliveredProof` still fails closed on missing runtime ownership evidence and foreign, mismatched, corrupt or stale proof; the refusal path does not modify that proof.
 - The existing focused `runWithIO` regressions cover stop retention, full-reset consumption after successful audit, failure retention and foreign/stale refusal.
 - The initial never-delivered audit remains excluded from completed-destroy retry receipts. No `destroy --all` behavior or receipt contract changes.
-- Every required test is reachable by a real CI check in the same PR; test registered and mapped in the same PR (Gate Rule). Docker/Podman: n/a (no containers; pure state-file seam).
+- The focused state-file regressions run through existing Go package checks. Preserve all runtime checks already selected by the trusted planner for the final candidate.
 - Exact source SHA -> test ID -> mapped CI gate -> trigger -> actual run recorded in handoff.
 
 ## Dependencies and file ownership
 
 - Owned files or areas: `cmd/baha/app_runtime_retirement.go`, `cmd/baha/app_lifecycle.go`, and the existing focused `cmd/baha/w341_never_delivered_retire_proof_test.go` / `cmd/baha/w138_destroy_never_delivered_test.go` regressions. The existing #1868 coverage rows remain unchanged; ordinary Go test discovery covers the existing package tests, and no new catalog authorization is implied.
-- Derivative card 0428-329 (BF-46-5) shares this root cause; the `destroy --all` gate is clean by reuse once 0428-326 lands — do not double-fix.
+- 0428-329 owns the separate recovery/backup volume ownership heuristic.
 - Shared files: n/a (single-repo seam).
 
 ## Handoff
