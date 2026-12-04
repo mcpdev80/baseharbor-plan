@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Removing a deployment removes its provider bindings and unreferenced managed instances, so provider-registry.json cannot…"
 kanban_title: 0428-350 · clean bindings of deleted apps
 priority: low
@@ -20,19 +20,20 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Core #1903 remains open at 0f3f2f9915bc4b16810e23bae615c9e58567a730. Refresh and requalify the existing provider-registry candidate on current Develop before acceptance."
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396", "https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9", "https://github.com/mcpdev80/baseharbor/actions/runs/47288549858"]
+active_pr: 1903
+head_sha: 4d31809de6017e8e62c55d0570a848c24c839cc1
+evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go", "https://github.com/mcpdev80/baseharbor/actions/runs/46318082327", "https://github.com/mcpdev80/baseharbor/actions/runs/46826292966", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792", "https://github.com/mcpdev80/baseharbor/pull/1951", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098", "https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396", "https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9", "https://github.com/mcpdev80/baseharbor/actions/runs/47288549858", "https://github.com/mcpdev80/baseharbor/actions/runs/47337613075"]
 ---
 
-- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-deleted-deployment-dangling-binding · 0428 hunt H-V47: provider-registry bindings of deleted deployments are never collected (Validate-perpetuating garbage) #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
     **PR:** [baseharbor#1903](https://github.com/mcpdev80/baseharbor/pull/1903)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1951), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396), [proof 8](https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47288549858)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/capability/registry.go), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46318082327), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46826292966), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1951), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144852234098), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47276470792/job/144862083396), [proof 8](https://github.com/mcpdev80/baseharbor/commit/d993e186c03e1acbdff42889e001478fd2f18fa9), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47288549858), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** low  
@@ -109,6 +110,8 @@ Core #1903 remains active at head `6f1110875f70d36b412aa02e610d519675121fc3`. Ru
 
 Core #1903 is now OPEN at exact head `d993e186c03e1acbdff42889e001478fd2f18fa9`; exact-head run [47288549858](https://github.com/mcpdev80/baseharbor/actions/runs/47288549858) is queued. The prior run's failing `TestCapabilityRemovalPreservesSharedProviderOwnerAndOtherApp` and passing Atomic Docker result remain historical evidence on the previous head. Do not treat either as current-head qualification; the fixture-versus-product cause remains undetermined pending the new run and review.
 
-## Current PR readback
+## Earlier qualification and current run
 
-[#1903](https://github.com/mcpdev80/baseharbor/pull/1903) is open at `0f3f2f9915bc4b16810e23bae615c9e58567a730`. [Hosted run 47292413663](https://github.com/mcpdev80/baseharbor/actions/runs/47292413663) passed the affected Go packages and actual Docker Data Capabilities on its previous Develop base. The updated fixture records both authoritative deployments before testing retention of the shared provider. The current Develop base still needs exact qualification before integration.
+[#1903](https://github.com/mcpdev80/baseharbor/pull/1903) previously passed the affected Go packages and actual Docker Data Capabilities at `0f3f2f9915bc4b16810e23bae615c9e58567a730` in [run 47292413663](https://github.com/mcpdev80/baseharbor/actions/runs/47292413663). The fixture records both authoritative deployments before testing retention of the shared provider.
+
+The existing candidate is requalifying in [run 47337613075](https://github.com/mcpdev80/baseharbor/actions/runs/47337613075) at `4d31809de6017e8e62c55d0570a848c24c839cc1` on Develop `da15c117ff39107e42cfaa08777f85fc95e15670`. The exact plan selects trusted Docker Data Capabilities and the existing CLI and source validations. Integration requires this run's product and required-check results.

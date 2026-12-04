@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-312 · assert recovery-manifest
 priority: ""
@@ -20,19 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-active_pr: 1860
-head_sha: 4259498e3c7bc0860ea9dc9eec5aa9b0408e4242
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609", "https://github.com/mcpdev80/baseharbor/actions/runs/47315154904", "https://github.com/mcpdev80/baseharbor/actions/runs/47333116488"]
+merge_heads: ["mcpdev80/baseharbor#1860@4259498e3c7bc0860ea9dc9eec5aa9b0408e4242"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47299965950", "https://github.com/mcpdev80/baseharbor/actions/runs/47313664609", "https://github.com/mcpdev80/baseharbor/actions/runs/47315154904", "https://github.com/mcpdev80/baseharbor/actions/runs/47333116488", "https://github.com/mcpdev80/baseharbor/commit/da15c117ff39107e42cfaa08777f85fc95e15670"]
 ---
 
-- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt39-volume-recovery-manifest · 0428 hunt H-V39: assert recovery-manifest coverage for workload volumes #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47299965950), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47313664609), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488), [proof 5](https://github.com/mcpdev80/baseharbor/commit/da15c117ff39107e42cfaa08777f85fc95e15670)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-candidate-source-coverage](t-20261201-trusted-candidate-source-coverage.md)  
 **Priority:** not set  
@@ -103,4 +102,4 @@ The [next planner result](https://github.com/mcpdev80/baseharbor/actions/runs/47
 
 The [historical run 47315154904](https://github.com/mcpdev80/baseharbor/actions/runs/47315154904) passed the corrected hosted planner fixture, genuine Docker and Podman Data Capabilities and the required PR check on `c29f633c830e48a322228466e7bb0eb2576d7cfa` against the earlier Develop base `5fbb67f2c518c2b708aacc32416c1c57dd8bf2f1`. The planner prerequisite 0428-388 is accepted.
 
-The same effective product and fixture diff is now requalifying in [run 47333116488](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488) at `4259498e3c7bc0860ea9dc9eec5aa9b0408e4242` on Develop `6d62f9fe25c3a9448cb0f55b2e527b8dadb630b4`. The exact plan selects both existing Docker and Podman Data Capabilities gates and the planner validation. This card remains open for its product qualification.
+The same effective product and fixture diff passed [run 47333116488](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488) at `4259498e3c7bc0860ea9dc9eec5aa9b0408e4242` on Develop `6d62f9fe25c3a9448cb0f55b2e527b8dadb630b4`. The [planner fixture](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488/job/145041699420), [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488/job/145042679685), [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488/job/145042679739) and [required aggregate](https://github.com/mcpdev80/baseharbor/actions/runs/47333116488/job/145055972957) passed. Independent review confirmed the owned workload volumes and the external-volume boundary. #1860 merged to Develop at `da15c117ff39107e42cfaa08777f85fc95e15670` with the exact tested tree; this Review records its exact head for the merge witness.
