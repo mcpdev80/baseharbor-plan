@@ -13,31 +13,29 @@ kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
-depends_on: [t-20261114-r28-perses-datasources, t-20261124-r28-broker-build-identity-commit]
+depends_on: [t-20261114-r28-perses-datasources, t-20261124-gate-catalog-baseline-1819]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1819", "mcpdev80/baseharbor#1820"]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md"]
+kanban_followup_needed: "No valid current consumer PR is attributable: #1819 is closed unmerged; open #1820 has the same four Perses file blobs as #1819 and no accepted product delivery. Preserve both as historical only; resume after an exact current-develop consumer candidate is selected and its required source/runtime checks are qualified."
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1819", "https://github.com/mcpdev80/baseharbor/pull/1820", "https://github.com/mcpdev80/baseharbor/actions/runs/46183163003"]
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/planned #view/planned #kind/bug
     <!-- generated:card -->
-    **PR:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1819), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1820), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-r28-broker-build-identity-commit](t-20261124-r28-broker-build-identity-commit.md)  
+**Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-gate-catalog-baseline-1819](t-20261124-gate-catalog-baseline-1819.md)  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Priority:** not set  
-**PRs:** [baseharbor#1819](https://github.com/mcpdev80/baseharbor/pull/1819), [baseharbor#1820](https://github.com/mcpdev80/baseharbor/pull/1820)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
@@ -107,3 +105,7 @@ This Ready entry is stale for worker dispatch. Preserve all existing PRs, branch
 ## Preserved dependency record
 
 [Core #1820](https://github.com/mcpdev80/baseharbor/pull/1820) is the existing successor for this requirement. Its exact head `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97` changes the Perses dashboard provisioner and test, the Postgres Apply path, and the Owner-scoped runtime workflow. Broker build identity is tracked by 0428-271 with its own separate candidate. The [exact hosted run](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003) failed the Docker and Podman connectivity, full-destroy, policy and reconciliation checks. Synchronize #1820 normally to current develop, preserve the Owner workflow scope, and requalify the affected checks before independent acceptance.
+
+## Live PR fidelity correction — 2026-12-04
+
+The current Core `develop` head is `c84345c08f3077f2d9d574aaee8effecb3736e96`. GitHub reports #1819 closed with `merged=false` at head `b3c5055ad2566b639c2b0d4f4c2848b045221ebf`; #1820 remains open at `abfbfcb5b9deebac26a04a9e9efcdbbabe3aed97`. Although #1820's title/body identify Broker Build Identity, the live PR file API shows the same four paths and identical resulting blob SHAs in both PRs: `.github/workflows/pre-release-runtime-suite.yml` (`05115bb15ea54f10bf438883132f02b634335147`), `internal/application/runtime_postgres.go` (`c6128bc343c502b0e6124c39e90f1ee7799380f0`), `internal/metrics/perses_dashboard_provision.go` (`8a532f5154b440c0964465aa6ea95619382c3133`), and `internal/metrics/perses_dashboard_provision_test.go` (`5813ce3a8c42453d2b1b3ec4589b5dd6d604e9cf`). #1820's file list contains no `cmd/baha/app_broker_compat_test.go`; run [46183163003](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003) failed on this exact head. Neither PR is accepted product delivery. Their links remain in evidence for traceability, not as active PR assignments. The actual dependency is datasource readiness plus accepted catalog coverage in 0428-273; Broker Identity 0428-271 is independent. Wait for a newly selected, exact current-develop consumer candidate and qualify it before resuming this card.
