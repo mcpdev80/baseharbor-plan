@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-306 · add golden --help snapshot CI
 priority: ""
@@ -19,21 +19,20 @@ prs: ["mcpdev80/baseharbor#1874"]
 sources: []
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068", "https://github.com/mcpdev80/baseharbor/actions/runs/46859457777", "https://github.com/mcpdev80/baseharbor/actions/runs/47300577509"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/220", "https://github.com/mcpdev80/baseharbor/actions/runs/45993109149", "https://github.com/mcpdev80/baseharbor/actions/runs/45994654068", "https://github.com/mcpdev80/baseharbor/actions/runs/46859457777", "https://github.com/mcpdev80/baseharbor/actions/runs/47300577509", "https://github.com/mcpdev80/baseharbor/actions/runs/47398383139"]
 blocker: ""
 active_pr: 1874
-head_sha: aef4f417ec36b03d1e4e672477ef9717a2ad7843
-kanban_followup_needed: "Core #1874 is open at aef4f417ec36b03d1e4e672477ef9717a2ad7843. The tested integration in run 47305609843 used Develop e81f3da0f837efb440092f58750ca08a386765b6 and passed both runtime checks and the required aggregate. Requalify on current Develop and complete independent review before acceptance."
+head_sha: 058964307c3d0f58b0c19c74a7075c4178a33e10
 ---
 
-- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261125-hunt36-golden-help-guard · 0428 hunt H-V36: add golden --help snapshot CI guard for config/flag surface #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1874](https://github.com/mcpdev80/baseharbor/pull/1874)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45993109149), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45994654068), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46859457777), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -100,8 +99,12 @@ Hosted qualification update for active lane w396-0428-306-goldenhelp: product PR
 
 Exact [Hosted run 47294965489](https://github.com/mcpdev80/baseharbor/actions/runs/47294965489) is still in progress at the latest observation. The ordinary trusted runtime matrix selected Docker only; Candidate-added checks job [144912264682](https://github.com/mcpdev80/baseharbor/actions/runs/47294965489/job/144912264682) has terminally failed with `selected candidate gates missing executable declarations: atomic/podman/data-capabilities`. This contradicts the local both-runtime replay. The trusted base classifies the existing CLI source as shared. The exact executable Podman route remains pending. No merge or acceptance is recorded.
 
-## Live status — 2026-12-04
+## Historical qualification — 2026-12-04
 
 The original branch advanced normally to `aef4f417ec36b03d1e4e672477ef9717a2ad7843` with the six existing #1874 catalog rows. In [run 47305609843](https://github.com/mcpdev80/baseharbor/actions/runs/47305609843), the actual tested integration `4e862399e26bf3e45e4881f42aa9d1c0b6954f95` joins Develop `e81f3da0f837efb440092f58750ca08a386765b6` and the exact PR head. Docker and rootless Podman Data Capabilities and [the required aggregate](https://github.com/mcpdev80/baseharbor/actions/runs/47305609843/job/144964490378) passed. This is historical qualification because Develop has advanced.
 
-The earlier `83cee60489770f5e7b6833592a25a45fa8ac0226` qualification on `aba7d39c42822d1f66ab0711cbe6f446cbb742da` also passed in [run 47300577509](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509). Keep the card Planned pending a new qualification and review of [#1874](https://github.com/mcpdev80/baseharbor/pull/1874) on current Develop.
+The earlier `83cee60489770f5e7b6833592a25a45fa8ac0226` qualification on `aba7d39c42822d1f66ab0711cbe6f446cbb742da` also passed in [run 47300577509](https://github.com/mcpdev80/baseharbor/actions/runs/47300577509). It remains historical and does not qualify the current candidate.
+
+## In-Progress milestone — 2026-12-04
+
+PR #1874 is open at exact head `058964307c3d0f58b0c19c74a7075c4178a33e10`. Its merge commit has live Develop `357443fc5247e55429b0573f63aa488b64aafbe0` as its first parent. Official pull-request run [47398383139](https://github.com/mcpdev80/baseharbor/actions/runs/47398383139) was observed in progress on that exact head. This records only the current qualification attempt; no terminal outcome or acceptance is asserted. The existing Help and Documentation scope and all acceptance criteria remain unchanged.
