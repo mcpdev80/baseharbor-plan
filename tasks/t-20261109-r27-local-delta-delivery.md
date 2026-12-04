@@ -13,7 +13,7 @@ kanban_lane: closed
 kanban_summary: "Implement the approved local delta delivery, as scoped by issue #1513. Existing snapshot/candidate-ingress and OCI-native…"
 kanban_title: 0427-187 · Dirty + OCI delta delivery
 priority: high
-depends_on: [t-20261017-release-0-4-27-updates, t-20261017-release-0-4-28-updates, t-20261018-r27-connection-client, t-20261109-r27-target-policy-presets]
+depends_on: [t-20261017-release-0-4-27-updates, t-20261018-r27-connection-client]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -27,14 +27,13 @@ early: true
 - [x] t-20261109-r27-local-delta-delivery · Remote: dirty source snapshot and OCI delta delivery #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/delivery #area/remote #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261109-r27-target-policy-presets](t-20261109-r27-target-policy-presets.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/decisions/2026-11-14-owner-close-inherited-work.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md), [t-20261109-r27-target-policy-presets](t-20261109-r27-target-policy-presets.md)  
+**Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
@@ -67,3 +66,8 @@ The archived public Node Connector is outside release scope; this Core task must
 ## Owner-directed closure — 2026-11-14
 
 The Owner stated that this work was already performed and explicitly directed acceptance. See the [Owner decision](../decisions/2026-11-14-owner-close-inherited-work.md). This closure does not claim independently reproduced tests or newly verified CI evidence.
+
+## Historical dependency clarification — 2026-12-04
+
+This task was accepted as historical feature work; v0.4.28 release intake 0428-006 remains open but is not a prerequisite for this independently accepted scope. Removing that stale edge does not claim release readiness or accept 0428-006.
+The Owner decision of 2026-11-14 explicitly accepted 0427-187 while directing that 0427-186 remain open. The later Owner disposition dated 2026-11-21, recorded in Plan commit [`3178a7c301a0897cafee584779dc25cb9417efa0`](https://github.com/mcpdev80/baseharbor-plan/commit/3178a7c301a0897cafee584779dc25cb9417efa0), deferred 0427-186; PR #1588 closed without merge and 0427-186 is now dropped. Removing the old edge records this chronology. It does not erase or narrow 0427-187’s original policy-related acceptance criteria. It also does not use 0427-187 to mark any of 0427-186’s deferred source-provenance, remote-policy-edit, or protected-remote-apply requirements as delivered; #1514 remains only the bounded foundation recorded in 0427-186.

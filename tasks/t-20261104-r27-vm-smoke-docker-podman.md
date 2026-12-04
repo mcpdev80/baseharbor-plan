@@ -13,7 +13,7 @@ kanban_summary: "A workstation enrolls once against a real BaseHarbor installati
 kanban_status: closed
 kanban_title: "0427-109 · real-VM smoke test of"
 priority: high
-depends_on: [t-20261017-release-0-4-28-updates, t-20261018-r27-device-enrollment, t-20261018-r27-node-service]
+depends_on: [t-20261018-r27-device-enrollment, t-20261018-r27-node-service]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-node-connector]
 prs: []
 sources: []
@@ -26,14 +26,13 @@ blocker: ""
 - [x] t-20261104-r27-vm-smoke-docker-podman · Operations: real-VM smoke test of enrollment and node service on Docker and Podman hosts #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
     **Owner:** coord-welle5 (Lane w227) · **Priority:** high  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-2026-11-06/vm-smoke/round-3.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261018-r27-device-enrollment](t-20261018-r27-device-enrollment.md), [t-20261018-r27-node-service](t-20261018-r27-node-service.md)  
+**Depends on:** [t-20261018-r27-device-enrollment](t-20261018-r27-device-enrollment.md), [t-20261018-r27-node-service](t-20261018-r27-node-service.md)  
 **Owner:** coord-welle5 (Lane w227)  
 **Priority:** high  
 **PRs:** none  
@@ -79,3 +78,7 @@ A workstation enrolls once against a real BaseHarbor installation and the node s
 ## Trigger teilerfuellt 2026-11-06 (owner-neustart, coord-nachmessung: BEIDE hosts alive, podman
 up 4min). Offen: daemon-aufstellung baha-docker (rootful-Frage, compose-befund) + restauflung der
 Altstaapel (waere owner-freiraeumen). Naechster schritt: vm-smoke-lane beim ersten freien sitz.
+
+## Historical dependency clarification — 2026-12-04
+
+This task was accepted as historical feature work; v0.4.28 release intake 0428-006 remains open but is not a prerequisite for this independently accepted scope. Removing that stale edge does not claim release readiness or accept 0428-006.

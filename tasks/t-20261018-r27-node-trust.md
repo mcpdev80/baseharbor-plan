@@ -13,7 +13,7 @@ kanban_lane: closed
 kanban_summary: "Reconcile existing implementation, then close actual token/mTLS/CA overlap/revocation/reconnect gaps against immutable Core…"
 kanban_status: closed
 kanban_title: "0427-042 · qualify rotation revocation"
-depends_on: [t-20261017-release-0-4-28-updates, t-20261018-r27-node-service, t-20261022-r27-ci-runtime]
+depends_on: [t-20261018-r27-node-service, t-20261022-r27-ci-runtime]
 repos: [mcpdev80/baseharbor-node-connector]
 prs: [mcpdev80/baseharbor-node-connector#20]
 sources: ["mcpdev80/baseharbor-node-connector#3"]
@@ -28,14 +28,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/commit/346e5ae
     <!-- generated:card -->
     **Owner:** ChatGPT (externe Übernahme 2026-11-04, Owner-Direktive) · **Priority:** normal  
     **PR:** [baseharbor-node-connector#20](https://github.com/mcpdev80/baseharbor-node-connector/pull/20)  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-node-connector/commit/346e5ae77ffa929e771ecf1b1322b78fb65bc165), [proof 2](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41924876155), [proof 3](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41924886585)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261018-r27-node-service](t-20261018-r27-node-service.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
+**Depends on:** [t-20261018-r27-node-service](t-20261018-r27-node-service.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
 **Required by:** [nc-3](nc-3-core-enrollment-remote-runtime-acceptance.md), [t-20261018-r27-node-cli](t-20261018-r27-node-cli.md), [t-20261018-r27-node-streams](t-20261018-r27-node-streams.md), [t-20261105-r27-test-wire-helper](t-20261105-r27-test-wire-helper.md)  
 **Owner:** ChatGPT (externe Übernahme 2026-11-04, Owner-Direktive)  
 **Priority:** normal  
@@ -107,3 +106,7 @@ release-0-4-27-updates) bleiben auf dieser Seite gesperrt bis bestätigter Merge
 - [Current-Core native enrollment run 41924886585](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41924886585): source, managed native enrollment/rotation Docker, managed native enrollment/rotation Podman all SUCCESS.
 - Both native suites used built Connector code at its merged main content plus the exact Core develop SHA; all required selected runtime gates executed (other mutually exclusive matrix selections are legitimately skipped). No release-wide application journey claimed.
 - Acceptance scoped to node-trust task; follow-on node CLI, streams and rollout remain separate tasks. This record is not a CI approval receipt or additional authority chain.
+
+## Historical dependency clarification — 2026-12-04
+
+This task was accepted as historical feature work; v0.4.28 release intake 0428-006 remains open but is not a prerequisite for this independently accepted scope. Removing that stale edge does not claim release readiness or accept 0428-006.
