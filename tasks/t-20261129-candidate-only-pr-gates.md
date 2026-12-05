@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Candidate-only gates introduced by a PR run as real blocking checks on that same PR, in addition to every obligation from the…"
 kanban_title: 0428-357 · require candidate-only PR
 priority: "high"
@@ -20,21 +20,22 @@ merge_heads: ["mcpdev80/baseharbor#1894@93c7d15625639fbdc7e52d056b4efb4cbad2368c
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: "accepted"
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46307028736"]
 ---
 
-- [ ] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [x] t-20261129-candidate-only-pr-gates · CI: require candidate-only PR gates additively #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1962](https://github.com/mcpdev80/baseharbor/pull/1962)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1962](https://github.com/mcpdev80/baseharbor/pull/1962)  
 **Source:** 
