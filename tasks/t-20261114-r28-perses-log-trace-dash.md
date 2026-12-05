@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Provide native Perses log/trace dashboards using validated Loki/Tempo plugin versions and actual telemetry.
 kanban_title: 0428-085 · Perses log and trace views
 priority: normal
@@ -20,24 +20,25 @@ merge_heads: ["mcpdev80/baseharbor#1935@4f76216e93f1550b52189ca677e74fa8c6f8e1c3
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1619", "https://github.com/mcpdev80/baseharbor/pull/1616", "https://github.com/mcpdev80/baseharbor/pull/1645", "https://github.com/mcpdev80/baseharbor/actions/runs/46850830228"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1619", "https://github.com/mcpdev80/baseharbor/pull/1616", "https://github.com/mcpdev80/baseharbor/pull/1645", "https://github.com/mcpdev80/baseharbor/actions/runs/46850830228", "https://github.com/mcpdev80/baseharbor/pull/1935", "https://github.com/mcpdev80/baseharbor/actions/runs/47548610881", "https://github.com/mcpdev80/baseharbor/commit/4f76216e93f1550b52189ca677e74fa8c6f8e1c3", "https://github.com/mcpdev80/baseharbor/commit/0f563289bac0e82da5587e964547b09927ca13cb"]
 kanban_owner_hold: false
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/review #view/review #area/observability #kind/task
+- [x] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1619), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1616), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1645), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1619), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1616), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1645), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46850830228), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1935), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47548610881), [proof 7](https://github.com/mcpdev80/baseharbor/commit/4f76216e93f1550b52189ca677e74fa8c6f8e1c3), [proof 8](https://github.com/mcpdev80/baseharbor/commit/0f563289bac0e82da5587e964547b09927ca13cb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
 **Source:** 
@@ -78,3 +79,5 @@ Supersedes [t-20261113-r28-grafana-log-trace-dash](t-20261113-r28-grafana-log-tr
 BOARD-KORREKTUR: #1619 is closed without merge (head `fbffb965f72585b160d4fee7bcc6050287c10fc2`) and is not a current candidate. Dependencies are now satisfied: #1616 and #1645 are merged. Current product `develop` is `df7b974c0a3c4dc67d7595465f27bc710509acb8`; the new lane must start there and use the exact bounded file list above.
 
 2026-12-02 Flash-Handoff 2973: PR #1935 steht OPEN auf 7bf1eabc51379b4e44161eac40823a78af50e2ed mit exakt vier Kartendateien und einem sauberen Commit. Run 46850830228 ist terminal FAILURE: (1) TestEndToEndInstalledZshAndFishWrappers in cmd/baha konnte wegen engine inventory unavailable / permission denied nicht fertigstellen (OQ-10 Runner-Health, ausserhalb Owned Set); (2) PR Selected Checks/Go unit wurden wegen fehlender trusted catalog rows fuer die vier PR-Quellen und die bereits existierende internal/logs/loki_datasource.go skipped, scripts/pr-gate-coverage.json ist Owner-reserviert (OQ-11). w610 wurde nach END_DONE freigegeben; Worktree/Evidence bleiben erhalten. Kein weiterer Push, keine Katalogaenderung durch diese Karte und kein CI bis Owner-/CI-Owner-Gaps geloest sind.
+
+2026-12-05 acceptance: The owner hold was released by an explicit CEO integration decision on the verified evidence. PR #1935 merged to develop as merge commit `0f563289bac0e82da5587e964547b09927ca13cb` from reviewed head `4f76216e93f1550b52189ca677e74fa8c6f8e1c3`; the merge was verified against the remote develop branch. Required Hosted CI run 47548610881 (attempt 1) succeeded at the exact reviewed head after the authorized rebase onto develop and the four additive `scripts/pr-gate-coverage.json` catalog rows, and an independent exact-head review approved the candidate. The catalog gap in `internal/logs/loki_datasource.go` remains tracked in its existing follow-up path; this acceptance neither declares it resolved nor waives it. The decision does not extend to the native Perses overall proof, other cards, full pre-release validation, tags, product publication, Pages, or deployment.

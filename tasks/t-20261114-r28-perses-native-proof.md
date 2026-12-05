@@ -29,7 +29,7 @@ kanban_acceptance: ["At one current develop SHA, inventory existing observabilit
     <!-- generated:card -->
     **Priority:** normal  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-perses-contact-routing](t-20261114-r28-perses-contact-routing.md), [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261114-r28-perses-log-trace-dash](t-20261114-r28-perses-log-trace-dash.md)  
+    **Needs:** [t-20261114-r28-perses-contact-routing](t-20261114-r28-perses-contact-routing.md), [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
