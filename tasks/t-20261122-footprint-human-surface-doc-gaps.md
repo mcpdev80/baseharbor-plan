@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-246 · footprint human doc gaps
 priority: normal
@@ -20,21 +20,22 @@ sources: []
 merge_heads: ["mcpdev80/baseharbor#1773@e5a82c2e43b0b611059becd43db9d597d5fb2ecd", "mcpdev80/baseharbor#1783@62f4ab0d673757c0fc258f35dfb85d87e1fa467a", "mcpdev80/baseharbor#1961@300260fbf6307f8a049a7133664c73ace307ab9a"]
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5", "https://github.com/mcpdev80/baseharbor/pull/1961", "https://github.com/mcpdev80/baseharbor/actions/runs/47472825980", "https://github.com/mcpdev80/baseharbor/commit/7042efbd04549027228a123f22b7a55352be3147"]
 ---
 
-- [ ] t-20261122-footprint-human-surface-doc-gaps · Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract #task #release/v0-4-28 #status/review #view/review #area/cli #area/documentation #kind/maintenance
+- [x] t-20261122-footprint-human-surface-doc-gaps · Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/documentation #kind/maintenance
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783), [baseharbor#1961](https://github.com/mcpdev80/baseharbor/pull/1961)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1961), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47472825980), [proof 4](https://github.com/mcpdev80/baseharbor/commit/7042efbd04549027228a123f22b7a55352be3147)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783), [baseharbor#1961](https://github.com/mcpdev80/baseharbor/pull/1961)  
 **Source:** 
