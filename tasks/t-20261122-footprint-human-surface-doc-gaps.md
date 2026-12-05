@@ -8,35 +8,35 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-246 · footprint human doc gaps
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1773, mcpdev80/baseharbor#1783]
+prs: [mcpdev80/baseharbor#1773, mcpdev80/baseharbor#1783, mcpdev80/baseharbor#1961]
 sources: []
+merge_heads: ["mcpdev80/baseharbor#1961@300260fbf6307f8a049a7133664c73ace307ab9a"]
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5"]
 ---
 
-- [ ] t-20261122-footprint-human-surface-doc-gaps · Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/documentation #kind/maintenance
+- [ ] t-20261122-footprint-human-surface-doc-gaps · Document that the human footprint surface is a curated subset and explain the two divergences vs the JSON/MCP contract #task #release/v0-4-28 #status/review #view/review #area/cli #area/documentation #kind/maintenance
     <!-- generated:card -->
     **Priority:** normal  
-    **PR:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783), [baseharbor#1961](https://github.com/mcpdev80/baseharbor/pull/1961)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/b3df96348a9c56de00d67a060c9a5f0ddf6593d5)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
-**PRs:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
+**PRs:** [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783), [baseharbor#1961](https://github.com/mcpdev80/baseharbor/pull/1961)  
 **Source:** 
 <!-- /generated:links -->
 
