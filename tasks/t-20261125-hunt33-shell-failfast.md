@@ -21,8 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md", "https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-301-shell-failfast.md"]
-kanban_owner_hold: true
-kanban_followup_needed: "Maintainer disposition required: current develop/main lack the cited wrapper fail-fast test and shell setup; the read-only report corrects the prior disposition. Any test restoration and .github runner change require an explicit scoped task. Next trigger: Maintainer decision on whether to restore the test and authorize runner provisioning."
+kanban_followup_needed: "Current develop and main lack the cited wrapper fail-fast test and shell setup. Identify the exact test restoration and runner provisioning scope with its validation before implementing either change."
 ---
 
 - [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/planned #view/planned #area/ci #kind/task

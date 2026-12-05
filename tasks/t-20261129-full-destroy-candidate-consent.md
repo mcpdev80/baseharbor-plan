@@ -21,7 +21,6 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/pull/189", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384"]
-kanban_owner_hold: true
 kanban_followup_needed: "The Core development pin contains the merged Demo fix. Verify Docker Full Destroy and Podman Observability on the approved Core integration with the same exact Demo pin."
 ---
 

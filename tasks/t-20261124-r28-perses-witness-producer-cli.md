@@ -21,8 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_owner_hold: true
-kanban_followup_needed: "Owner-CI-mapping dependency: scripts/pr-gate-coverage.json:147 requires an Owner-owned source coverage row for internal/metrics/perses_dashboards_hosts.go before Trusted Plan can select checks; cmd/baha status sources also remain unresolved at scripts/pr-gate-plan.py:1420-1424."
+kanban_followup_needed: "Trusted Plan cannot select checks before scripts/pr-gate-coverage.json binds internal/metrics/perses_dashboards_hosts.go to its trusted source coverage row. The cmd/baha status sources at scripts/pr-gate-plan.py:1420-1424 also remain unresolved."
 ---
 
 - [ ] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/metrics #area/observability #kind/bug

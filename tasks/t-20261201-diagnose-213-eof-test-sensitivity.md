@@ -21,8 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
-kanban_owner_hold: true
-kanban_followup_needed: "Run 46546104957 failed before the cli-0 shard because cmd/baha/trust.go is uncatalogued; job 142297214575 was skipped and no target tests ran. Required hosted fail-before evidence remains absent. Owner decision needed on the source-catalog/trigger route or an explicit acceptance change; no waiver or merge."
+kanban_followup_needed: "Run 46546104957 failed before the cli-0 shard because cmd/baha/trust.go is uncatalogued. Job 142297214575 was skipped and no target tests ran. Establish the matching trusted catalog and trigger route, then obtain the required Hosted failing-before evidence."
 ---
 
 - [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/task

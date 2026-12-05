@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627"]
-kanban_followup_needed: "Owner disposition is required: register the v0.4.28 Docker and rootless-Podman coreless-lifecycle gates, obtain passing exact-candidate runs, and resolve the keeper #2 runtime/test mismatch. Preserve PR #1627; do not reimplement the consent change."
+kanban_followup_needed: "Register the v0.4.28 Docker and rootless-Podman coreless-lifecycle gates, obtain passing exact-candidate runs, and resolve the keeper #2 runtime/test mismatch. Preserve PR #1627 and the existing consent implementation."
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile exact PR #1627 head fe4027f7986502a825b2c701fb53725f39434435 and merge commit acc343239681feb235a33cf00c8ea754c537291f against 0428-226 acceptance. Inspect the published evidence and actual Docker/rootless-Podman coreless-lifecycle jobs for TestEnvironmentDestroyNativeLifecycle, including whether the test executed or skipped and whether the stale-impact-consent finding was resolved at the exact candidate.", "Return the smallest factual follow-up for Planning, preserving the original acceptance and open status. Read-only Plan/Git/GitHub queries only; do not edit branches, start tests or CI, accept, or merge."]
 ---

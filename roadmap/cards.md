@@ -12,14 +12,14 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 - [ ] v0.4.27 · Remote development and onboarding #roadmap #roadmap-state/current
     **Release:** active  
     **Accepted tasks:** 163/170 · **Blocked:** 1 · **Waiting:** 0  
-    **Blocker:** [t-20261017-release-0-4-27-prepare](../tasks/t-20261017-release-0-4-27-prepare.md) — Historical Prepare remains incomplete; explicit Owner disposition is required.  
+    **Blocker:** [t-20261017-release-0-4-27-prepare](../tasks/t-20261017-release-0-4-27-prepare.md) — The historical Prepare stage is incomplete. Its required evidence is still missing.  
     [Scope](../releases/v0.4.27.md) · [Tasks](../views/releases/v0.4.27.md)
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
     **Accepted tasks:** 309/432 · **Blocked:** 2 · **Waiting:** 26  
     **Blocker:** [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) — Await Core follow-up 0428-423 for the missing explicit cross-checkout application-attachment path; then continue this card's bounded Demo fixture and Docker/ro…  
-    **Blocker:** [t-20261121-trust-uninstall-false-green](../tasks/t-20261121-trust-uninstall-false-green.md) — Acceptance criterion 3 requires exact-candidate hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the sh…  
+    **Blocker:** [t-20261121-trust-uninstall-false-green](../tasks/t-20261121-trust-uninstall-false-green.md) — Acceptance criterion 3 requires exact-candidate Hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the sh…  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next

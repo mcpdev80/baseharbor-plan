@@ -21,8 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md"]
-kanban_owner_hold: true
-kanban_followup_needed: "Maintainer disposition required: original H-V43 source record and referenced evidence directory are unavailable; current develop evidence shows no concrete reproducible defect. Next trigger: Maintainer decides whether to restore provenance or reconcile historical references."
+kanban_followup_needed: "The original H-V43 source record and the referenced evidence directory are unavailable. Current develop evidence shows no reproducible defect. Restore the source provenance or reconcile the historical references before assigning implementation."
 ---
 
 - [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/runtime #kind/task

@@ -21,8 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-295-runtime-prerequisites.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-295-runtime-pin-guards.md"]
-kanban_owner_hold: true
-kanban_followup_needed: "Owner disposition required: Docker Compose has no explicit prerequisite guard and image-derived runner prerequisites are undocumented. The card authorizes read-only diagnosis only; no .github/** or CI change. Next trigger: Owner decides whether to authorize the narrow workflow/helper correction."
+kanban_followup_needed: "Docker Compose lacks an explicit prerequisite guard and image-derived runner prerequisites are undocumented. The current card scope covers diagnosis. Capture the precise workflow or helper change and its required tests before implementing it."
 ---
 
 - [ ] t-20261125-hunt33-runtime-pin-guards · 0428 hunt H-V33: hunt33-runtime-pin-guards #task #release/v0-4-28 #status/planned #view/planned #area/ci #kind/task

@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46102724251", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
-kanban_followup_needed: "No active candidate is recorded. PR #1918 remains an unaccepted historical reference under Owner halt b722b26, which prohibits further pushes, corrections, or reruns on that PR. Preserve it and its branch; any change to #1918 requires an explicit superseding Owner/PO disposition. Preserve the existing consent requirements and qualify any replacement at the actual local and remote write boundaries."
+kanban_followup_needed: "No active candidate is recorded. PR #1918 remains an unaccepted historical reference. Preserve its evidence, keep the existing consent requirements, and qualify any replacement at the actual local and remote write boundaries."
 ---
 
 - [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug

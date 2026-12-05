@@ -22,8 +22,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46904885203", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46912053011"]
-kanban_owner_hold: true
-kanban_followup_needed: "Run 46912053011 on exact head d771b51674c43f65373d4797fcce350b9d4e4443 is terminal FAILURE; readiness cause remains unproven and quadlet residue remains. Owner halt b722b26 prohibits further PR pushes/reruns. Worker lane released; next trigger: new PO disposition from existing source evidence or an explicit superseding Owner instruction."
+kanban_followup_needed: "Run 46912053011 on exact head d771b51674c43f65373d4797fcce350b9d4e4443 failed. The readiness cause and remaining Quadlet residue are unresolved. Diagnose from the source evidence, then qualify the bounded correction on its exact candidate."
 ---
 
 - [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug
