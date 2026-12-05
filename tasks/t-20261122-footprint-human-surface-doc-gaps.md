@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1773, mcpdev80/baseharbor#1783, mcpdev80/baseharbor#1961]
 sources: []
-merge_heads: ["mcpdev80/baseharbor#1961@300260fbf6307f8a049a7133664c73ace307ab9a"]
+merge_heads: ["mcpdev80/baseharbor#1773@e5a82c2e43b0b611059becd43db9d597d5fb2ecd", "mcpdev80/baseharbor#1783@62f4ab0d673757c0fc258f35dfb85d87e1fa467a", "mcpdev80/baseharbor#1961@300260fbf6307f8a049a7133664c73ace307ab9a"]
 blocker: ""
 wait_reason: ""
 resolution: ""
