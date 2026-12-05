@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Make scripts/ci-workflow-policy.sh fail early with a clear prerequisite message when jq is unavailable, rather than exposing an…"
 kanban_title: 0428-300 · hunt33-jq-gh-guards
 priority: ""
@@ -20,20 +20,22 @@ merge_heads: ["mcpdev80/baseharbor#1909@47d4f259fed56d6c9411b5bd35c0848e5c16ce33
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46329517361", "https://github.com/mcpdev80/baseharbor/actions/runs/46330936924", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md", "https://github.com/mcpdev80/baseharbor/pull/1909", "https://github.com/mcpdev80/baseharbor/commit/3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144169", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144182", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144266", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144348", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144886344462", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144893159345", "https://github.com/mcpdev80/baseharbor/actions/runs/47303759201", "https://github.com/mcpdev80/baseharbor/actions/runs/47560528166", "https://github.com/mcpdev80/baseharbor/commit/47d4f259fed56d6c9411b5bd35c0848e5c16ce33", "https://github.com/mcpdev80/baseharbor/commit/a8761188a4ce557be8ec9c8794c9cd91aab6415d"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46329517361", "https://github.com/mcpdev80/baseharbor/actions/runs/46330936924", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md", "https://github.com/mcpdev80/baseharbor/pull/1909", "https://github.com/mcpdev80/baseharbor/commit/3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144169", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144182", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144266", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144348", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144886344462", "https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144893159345", "https://github.com/mcpdev80/baseharbor/actions/runs/47303759201", "https://github.com/mcpdev80/baseharbor/actions/runs/47560528166", "https://github.com/mcpdev80/baseharbor/commit/47d4f259fed56d6c9411b5bd35c0848e5c16ce33", "https://github.com/mcpdev80/baseharbor/commit/a8761188a4ce557be8ec9c8794c9cd91aab6415d", "https://github.com/mcpdev80/baseharbor/commit/0f563289bac0e82da5587e964547b09927ca13cb"]
 ---
 
-- [ ] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261125-hunt33-jq-gh-guards · 0428 hunt H-V33: hunt33-jq-gh-guards #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1909](https://github.com/mcpdev80/baseharbor/pull/1909)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46329517361), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46330936924), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1909), [proof 5](https://github.com/mcpdev80/baseharbor/commit/3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144169), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144182), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144266), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144348), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144886344462), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144893159345), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47303759201), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47560528166), [proof 15](https://github.com/mcpdev80/baseharbor/commit/47d4f259fed56d6c9411b5bd35c0848e5c16ce33), [proof 16](https://github.com/mcpdev80/baseharbor/commit/a8761188a4ce557be8ec9c8794c9cd91aab6415d)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46329517361), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46330936924), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/handoff-2026-11-29/0428-300-run-46330936924-terminal.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1909), [proof 5](https://github.com/mcpdev80/baseharbor/commit/3ff8a3e2236dc4c7d7ec1191b979e71e20cb0a6a), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144169), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144182), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144266), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144885144348), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144886344462), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/47286710265/job/144893159345), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47303759201), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47560528166), [proof 15](https://github.com/mcpdev80/baseharbor/commit/47d4f259fed56d6c9411b5bd35c0848e5c16ce33), [proof 16](https://github.com/mcpdev80/baseharbor/commit/a8761188a4ce557be8ec9c8794c9cd91aab6415d), [proof 17](https://github.com/mcpdev80/baseharbor/commit/0f563289bac0e82da5587e964547b09927ca13cb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1909](https://github.com/mcpdev80/baseharbor/pull/1909)  
 **Source:** 
