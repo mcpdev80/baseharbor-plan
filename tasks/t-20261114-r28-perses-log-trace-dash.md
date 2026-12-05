@@ -8,24 +8,25 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: Provide native Perses log/trace dashboards using validated Loki/Tempo plugin versions and actual telemetry.
 kanban_title: 0428-085 · Perses log and trace views
 priority: normal
 depends_on: [t-20261114-r28-perses-loki-source, t-20261114-r28-perses-tempo-source]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1935]
+merge_heads: ["mcpdev80/baseharbor#1935@4f76216e93f1550b52189ca677e74fa8c6f8e1c3"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1619", "https://github.com/mcpdev80/baseharbor/pull/1616", "https://github.com/mcpdev80/baseharbor/pull/1645", "https://github.com/mcpdev80/baseharbor/actions/runs/46850830228"]
-kanban_owner_hold: true
-kanban_followup_needed: "Owner-/CI-Entscheidung erforderlich: Hosted Run 46850830228 scheiterte ausserhalb des Owned Sets an Owner-reservierten scripts/pr-gate-coverage.json-Zeilen und OQ-10 Runner-/Engine-Fehlern. Keine sichere Requalifikation bis beide Gaps aufgeloest sind."
+kanban_owner_hold: false
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/planned #view/planned #area/observability #kind/task
+- [ ] t-20261114-r28-perses-log-trace-dash · Perses log and trace views #task #release/v0-4-28 #status/review #view/review #area/observability #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1935](https://github.com/mcpdev80/baseharbor/pull/1935)  
@@ -33,7 +34,7 @@ kanban_followup_needed: "Owner-/CI-Entscheidung erforderlich: Hosted Run 4685083
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
