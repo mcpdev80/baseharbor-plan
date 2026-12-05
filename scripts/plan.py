@@ -668,7 +668,7 @@ class Vault:
                 visit(tid, [tid])
 
     def markdown_files(self):
-        skip = ("migration/source-snapshot", "scripts/tests/fixtures", ".obsidian", ".git", "node_modules")
+        skip = ("migration/source-snapshot", "scripts/tests/fixtures", ".obsidian", ".git", "node_modules", ".paperclip-repositories")
         for path in sorted(self.root.rglob("*.md")):
             rel = self.rel(path)
             if rel.startswith(skip):
