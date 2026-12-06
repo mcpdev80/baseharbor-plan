@@ -24,7 +24,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261116-r28-bug-compose-service-ids](../tasks/t-20261116-r28-bug-compose-service-ids.md) | Preserve Compose service IDs | active | high | — | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963) |
+| [t-20261116-r28-bug-compose-service-ids](../tasks/t-20261116-r28-bug-compose-service-ids.md) | Preserve Compose service IDs | active | high | — | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966) |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | active | not set | — | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
 
 ## Ready for review
