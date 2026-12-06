@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -17,24 +17,26 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1928]
 sources: []
+merge_heads: ["mcpdev80/baseharbor#1928@62b85006642e77c20a1cb8e8706b4121e21245fc"]
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/46695403323", "https://github.com/mcpdev80/baseharbor/actions/runs/46794483848", "https://github.com/mcpdev80/baseharbor/actions/runs/46800480087", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46822765160", "https://github.com/mcpdev80/baseharbor/actions/runs/46832131657", "https://github.com/mcpdev80/baseharbor/actions/runs/46855632560", "https://github.com/mcpdev80/baseharbor/commit/07fb6c7ff2662c46b3df25b053eff75452f13bca", "https://github.com/mcpdev80/baseharbor/actions/runs/47240928158"]
-kanban_followup_needed: "Historical run 46832131657 failed at former PR #1928 head 551aa7a4e937cb4f95f9f4c618c537fd96d446d0 because required candidate child jobs were skipped. Matrix names were not expanded and integration_matrix resolved not-required despite runtime_required=true. PR #1928 remains open. Run 47240928158 on 7d606790405b5e3c4414eeaf35cf0bc70a5b19ff selected the CLI shard but failed PR Go unit cli-1: TestRetainedOwnershipPreflightErrorKeepsEveryProviderCauseVisible reported a CLI machine error contract mismatch (job 144732283750). Verify the current workflow routing and candidate, resolve the CLI regression within the owned scope, update to current Develop, then obtain exact-head Hosted qualification and independent review."
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/47640103576", "https://github.com/mcpdev80/baseharbor/commit/62b85006642e77c20a1cb8e8706b4121e21245fc", "https://github.com/mcpdev80/baseharbor/commit/5e792d18ff8740057a1c92dca169177f593799ed"]
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/planned #view/planned #area/lifecycle #kind/bug
+- [x] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46695403323), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46794483848), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46800480087), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-293-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46822765160), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46832131657), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46855632560), [proof 9](https://github.com/mcpdev80/baseharbor/commit/07fb6c7ff2662c46b3df25b053eff75452f13bca), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/47240928158)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47640103576), [proof 3](https://github.com/mcpdev80/baseharbor/commit/62b85006642e77c20a1cb8e8706b4121e21245fc), [proof 4](https://github.com/mcpdev80/baseharbor/commit/5e792d18ff8740057a1c92dca169177f593799ed)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
@@ -131,3 +133,15 @@ Live-Abgleich nach Flash-Handoff 2662: PR #1928 steht auf red-first head 70794fb
 ## Reservation status after Core #1929 merge — 2026-12-04
 
 Core #1929 merged as `07fb6c7ff2662c46b3df25b053eff75452f13bca`; its diff includes `scripts/pr-gate-coverage.json`. Core PR #1928 nevertheless remains OPEN at head `7d606790405b5e3c4414eeaf35cf0bc70a5b19ff`, base `b4263688ac53e352e795251c77e1f1f146df4f1d`, with GitHub reporting `DIRTY`. The #1929 merge leaves #1928's distinct `source.cmd_baha_runtime_destroy_cause` diagnostics mapping unresolved. The [December 5 disposition](https://github.com/mcpdev80/baseharbor-plan/commit/c3ca7d0) removed the administrative Owner hold. Continue the existing PR within its recorded scope and verify shared catalog changes against current Develop. The CLI regression, current-candidate Hosted checks and independent review remain required.
+
+## Merge witness — 2026-12-06
+
+PR #1928 merged into `develop` at `2026-12-06T15:00:57Z`.
+
+- **Reviewed head:** `62b85006642e77c20a1cb8e8706b4121e21245fc`
+- **Merge commit:** `5e792d18ff8740057a1c92dca169177f593799ed`
+- **Develop tip after merge:** `5e792d18ff8740057a1c92dca169177f593799ed`
+- **CI run:** [47640103576](https://github.com/mcpdev80/baseharbor/actions/runs/47640103576) — completed success on exact head `62b85006`
+- **Independent review:** MCP-205 completed (APPROVE)
+
+Multi-provider ownership diagnostics implemented: `reconcileRetainedApplicationProviderOwnership` aggregates all unverified providers into a typed aggregate instead of aborting at the first; `checkRetainedProviderOwnershipWithCause` logs a redacted cause per failing provider. Regression test `TestRetainedOwnershipSeamExplainsMultipleFailingProviders` covers the production path with two failing provider instances.
