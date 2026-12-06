@@ -20,7 +20,8 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor/actions/runs/46793991990"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor/actions/runs/46793991990", "https://github.com/mcpdev80/baseharbor/actions/runs/47577085763", "https://github.com/mcpdev80/baseharbor/commit/36738cb61b4dd7557b91c0d3bca962b1357e3209"]
+merge_heads: ["mcpdev80/baseharbor#1883@36738cb61b4dd7557b91c0d3bca962b1357e3209"]
 active_pr: 1883
 head_sha: 9bba29c6c6428152ce7183f978fb0d40f798c80e
 progress_source: symphony
@@ -29,7 +30,7 @@ progress_source: symphony
 - [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46793991990)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46793991990), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47577085763), [proof 4](https://github.com/mcpdev80/baseharbor/commit/36738cb61b4dd7557b91c0d3bca962b1357e3209)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
