@@ -15,19 +15,19 @@ kanban_title: 0428-329 · tighten recovery/backup match
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1861", "mcpdev80/baseharbor#1926"]
+prs: ["mcpdev80/baseharbor#1861", "mcpdev80/baseharbor#1926", "mcpdev80/baseharbor#1970"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "PR #1926 closed without merge on 2026-12-04 at head 158e1279be10967c8f50eaf7f0be8deba4691d4b; its remote branch is retained. Its four-file diff included internal/runtime/manual_repro_0428_329_test.go beyond the approved three-file scope, and run 46632962916 failed Trusted Plan before Docker/Podman qualification. Preserve the product requirement and approved scope; keep 0428-329 Planned for a later correctly scoped implementation."
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md", "https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b"]
+kanban_followup_needed: "PR #1970 created from current develop at 6ae517ac with corrected heuristic and regression tests. CI blocked by Trusted Plan validation expecting pr-native-source-minima.json entry (added in branch but CI reads from controller SHA). Requires coordination on Trusted Plan configuration resolution."
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md", "https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b", "https://github.com/mcpdev80/baseharbor/pull/1970", "https://github.com/mcpdev80/baseharbor/actions/runs/47702833149"]
 ---
 
 - [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
-    **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md), [proof 6](https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b)  
+    **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1970](https://github.com/mcpdev80/baseharbor/pull/1970)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md), [proof 6](https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1970), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47702833149)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.c
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
-**PRs:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
+**PRs:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926), [baseharbor#1970](https://github.com/mcpdev80/baseharbor/pull/1970)  
 **Source:** 
 <!-- /generated:links -->
 
