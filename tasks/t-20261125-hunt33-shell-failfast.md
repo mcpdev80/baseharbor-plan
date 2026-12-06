@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Trace the current zsh/fish validation-matrix path and determine the exact result when a required shell binary is unavailable.
 kanban_title: 0428-301 · hunt33-shell-failfast
 priority: "normal"
@@ -19,21 +19,22 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md", "https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12", "https://github.com/mcpdev80/baseharbor/actions/runs/46514227784", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-301-shell-failfast.md"]
-kanban_followup_needed: "Current develop and main lack the cited wrapper fail-fast test and shell setup. Identify the exact test restoration and runner provisioning scope with its validation before implementing either change."
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-06/0428-301-shell-failfast-measured.md"]
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [x] t-20261125-hunt33-shell-failfast · 0428 hunt H-V33: hunt33-shell-failfast #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-301-shell-failfast.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e445a14fa56f801a6a80ad9f80bc548035a3b12), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46514227784), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-301-shell-failfast.md)  
+    **Owner:** unassigned · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-06/0428-301-shell-failfast-measured.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -71,6 +72,20 @@ Read-only zsh/fish validation-cell diagnosis. No local/Hosted tests, workflow ed
 ## Task
 
 Hunt H-V33 fund: zsh/fish validation-matrix cells do not hard-fail when the shell binary is absent (silent skip risk). Test-only fixture guard in scope.
+
+## Resolution — 2026-12-06
+
+Read-only diagnosis measured on develop (SHA `3d690fdd`). A missing required
+shell binary (zsh or fish) **FAILS**, not skips and is proven-fail via a
+fail-closed Go unit shard (cli-3) plus an `exec.LookPath`/`t.Fatalf`
+fail-fast branch (`cmd/baha/context_terminal_test.go:460-467`). The owning CI
+cell installs both shells (`.github/workflows/ci.yml` cli-3 cell / `validate`
+cell). Fail-fast intent is correctly fail-closed; no code change is needed.
+CI shell provisioning robustness is a separately authorized Owner-side
+`.github/**` change and is left outside this read-only mandate.
+
+Deliverable is this read-only report: `evidence/2026-12-06/0428-301-shell-failfast-measured.md`.
+No PR, no code, no CI, no `.github/**` edit was performed.
 
 ## PO disposition — 2026-11-30
 
