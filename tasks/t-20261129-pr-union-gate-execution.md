@@ -8,33 +8,34 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "For the changed files in Draft PR #1894, select only the focused tests and required checks that cover the changed behavior and…"
 kanban_title: 0428-356 · execute focused PR gates
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894]
-merge_heads: ["mcpdev80/baseharbor#1894@93c7d15625639fbdc7e52d056b4efb4cbad2368c", "mcpdev80/baseharbor#1964@b1284ed06625c3b3b79daf88238b222867c51e27"]
 sources: []
+merge_heads: ["mcpdev80/baseharbor#1894@93c7d15625639fbdc7e52d056b4efb4cbad2368c", "mcpdev80/baseharbor#1964@b1284ed06625c3b3b79daf88238b222867c51e27"]
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46307028736", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1964", "https://github.com/mcpdev80/baseharbor/actions/runs/47682156234", "https://github.com/mcpdev80/baseharbor/commit/b1284ed06625c3b3b79daf88238b222867c51e27", "https://github.com/mcpdev80/baseharbor/commit/e2da6d91bf57b4706901f3a40e578d83de14973e"]
 ---
 
-- [ ] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [x] t-20261129-pr-union-gate-execution · 0428-356 CI: execute focused union gates on PRs #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46307028736), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/1894-merge-review-reconcile.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1964), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47682156234), [proof 7](https://github.com/mcpdev80/baseharbor/commit/b1284ed06625c3b3b79daf88238b222867c51e27), [proof 8](https://github.com/mcpdev80/baseharbor/commit/e2da6d91bf57b4706901f3a40e578d83de14973e)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894)  
 **Source:** 
@@ -125,10 +126,32 @@ Owner integration and exact-head Hosted checks are complete: PR #1894 merged fro
 
 ## PR/Review stand — 2026-12-06 (0428-356 review publication)
 
-The REVISE correction against merged PR #1894 is implemented in corrective PR [#1964](https://github.com/mcpdev80/baseharbor/pull/1964) and the card moves to Review; acceptance remains a separate validated publication.
+The REVISE correction against merged PR #1894 is implemented in corrective PR [#1964](https://github.com/mcpdev80/baseharbor/pull/1964) and the card moved to Review; acceptance is a separate validated publication.
 
 - Corrective PR #1964 merged into `develop` at `2026-12-06T19:15:53Z`; merge commit `e2da6d91bf57b4706901f3a40e578d83de14973e`; exact reviewed head `b1284ed06625c3b3b79daf88238b222867c51e27` (rebased onto `develop 5e792d18`, patch byte-identical to prior head `65b32ea7`).
 - Mandatory checks: run [47682156234](https://github.com/mcpdev80/baseharbor/actions/runs/47682156234) — completed success on exact head `b1284ed0` (trusted plan `coverage_status=resolved`, focused gate selection `atomic/docker/data-capabilities`, no fallback).
 - Independent review completed with approve on exact head `b1284ed0`.
 - Result: `scripts/pr-union-impact-map.py` maps all 52 paths of the #1894 diff (behavior grouping, affected test IDs, blocking checks, trusted requirement source, trigger, rationale; Owner-owned paths analyzed only). `scripts/pr-native-source-minima.json` plus fail-closed enforcement in the additive-coverage path establish the trusted per-source Native minimum that candidates cannot shrink. `scripts/test_pr_gate_coverage.py::TrustedNativeMinimumTests` (including the review repro) proves an omitted required Native surface or binding fails closed. Focused-only policy preserved; existing `scripts/pr-gate-coverage.json` rows and `.github/**` untouched.
-- #1894 remains the corrected historical target with unchanged captured witness; #1964 is the reviewed and merged corrective PR. Both reviewed heads are published in `merge_heads` so the later acceptance commit validates against this published review state without changing the reviewed PR set.
+- #1894 remains the corrected historical target with unchanged captured witness; #1964 is the reviewed and merged corrective PR. Both reviewed heads are published in `merge_heads` so the acceptance commit validates against this published review state without changing the reviewed PR set.
+
+## Acceptance record — 2026-12-06 (0428-356 closure)
+
+The 2026-12-04 disposition's open items are closed by PR #1964 at exact head `b1284ed06625c3b3b79daf88238b222867c51e27`:
+
+- `scripts/pr-union-impact-map.py` exists and maps all 52 paths of the #1894 diff to behavior groups, affected test IDs, blocking checks, trusted requirement source, trigger and rationale; Owner-owned paths are analyzed only. Self-checks (`--diff-file`, `--verify-git`, `--verify-head-tests`) pass.
+- `scripts/pr-native-source-minima.json` plus fail-closed enforcement in `validate-pr-gate-coverage.py:additive_candidate_coverage` establish the trusted per-source Native minimum; candidate data cannot shrink it.
+- `scripts/test_pr_gate_coverage.py::TrustedNativeMinimumTests` (12 methods, including the review repro) proves an omitted required Native surface or binding fails closed.
+- Focused-only policy preserved; existing `scripts/pr-gate-coverage.json` rows untouched; `.github/**` unchanged.
+
+Independent review completed on the exact head `b1284ed0` with approve; merge into `develop` and public closure are authorized by the owner direction of 2026-12-06. PR #1964 is the reviewed and merged corrective PR; #1894 remains the corrected historical target and its captured witness record is unchanged.
+
+## Merge witness — 2026-12-06
+
+PR #1964 merged into `develop` at `2026-12-06T19:15:53Z`, closing all three REVISE findings against merged PR #1894.
+
+- **Reviewed head:** `b1284ed06625c3b3b79daf88238b222867c51e27` (rebased onto `develop 5e792d18`; patch byte-identical to prior head `65b32ea7`)
+- **Merge commit:** `e2da6d91bf57b4706901f3a40e578d83de14973e`
+- **CI run:** [47682156234](https://github.com/mcpdev80/baseharbor/actions/runs/47682156234) — completed success on exact head `b1284ed0` (trusted plan `coverage_status=resolved`, focused gate selection `atomic/docker/data-capabilities`, no fallback)
+- **Independent review:** completed on exact head `b1284ed0` (approve); this closure is authorized by the owner direction of 2026-12-06.
+
+Acceptance result: `scripts/pr-union-impact-map.py` covers all 52 paths of the #1894 diff with behavior grouping, affected test IDs, blocking checks, trusted requirement source, trigger and rationale; the trusted per-source Native minimum (`scripts/pr-native-source-minima.json`) is enforced fail-closed in the additive-coverage path and candidates cannot shrink it; the omission regression suite fails closed. Focused-only policy and the Owner workflow boundary were preserved.
