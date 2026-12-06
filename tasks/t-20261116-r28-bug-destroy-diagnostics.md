@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: closed
-kanban_lane: closed
+kanban_status: review
+kanban_lane: review
 kanban_summary: baha app destroy --yes --verbose printed the same generic retained provider ownership error as nonverbose; neither affected…
 kanban_title: 0428-293 · Explain destroy owner failures
 priority: normal
@@ -20,23 +20,22 @@ sources: []
 merge_heads: ["mcpdev80/baseharbor#1928@62b85006642e77c20a1cb8e8706b4121e21245fc"]
 blocker: ""
 wait_reason: ""
-resolution: accepted
+resolution:
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1928", "https://github.com/mcpdev80/baseharbor/actions/runs/47640103576", "https://github.com/mcpdev80/baseharbor/commit/62b85006642e77c20a1cb8e8706b4121e21245fc", "https://github.com/mcpdev80/baseharbor/commit/5e792d18ff8740057a1c92dca169177f593799ed"]
 kanban_followup_needed: ""
 ---
 
-- [x] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/lifecycle #kind/bug
+- [ ] t-20261116-r28-bug-destroy-diagnostics · Explain destroy owner failures #task #release/v0-4-28 #status/review #view/review #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **PR:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1928), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47640103576), [proof 3](https://github.com/mcpdev80/baseharbor/commit/62b85006642e77c20a1cb8e8706b4121e21245fc), [proof 4](https://github.com/mcpdev80/baseharbor/commit/5e792d18ff8740057a1c92dca169177f593799ed)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1928](https://github.com/mcpdev80/baseharbor/pull/1928)  
 **Source:** 
