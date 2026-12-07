@@ -7,35 +7,36 @@ areas: [wizard]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: active
-kanban_lane: active
+owner: "codex"
+kanban_status: review
+kanban_lane: review
 kanban_summary: "docker compose config --services yields vectordb, but baha app init persisted vector-db in workload.components and Runtime API…"
 kanban_title: 0428-288 · Preserve Compose service IDs
 priority: high
 depends_on: [t-20261125-0428-284-1812-postretry-gate-failure]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1870", "mcpdev80/baseharbor#1833", "mcpdev80/baseharbor#1965", "mcpdev80/baseharbor#1963", "mcpdev80/baseharbor#1966"]
+prs: ["mcpdev80/baseharbor#1870", "mcpdev80/baseharbor#1833", "mcpdev80/baseharbor#1965", "mcpdev80/baseharbor#1966"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47627612498"]
+merge_heads: ["mcpdev80/baseharbor#1870@40cc04e548bafb4f40cc7338e4a9da60a5fe7365", "mcpdev80/baseharbor#1833@12c3531c90d88b7e5f19d023d00f851885517386", "mcpdev80/baseharbor#1965@113becd4b22de52756235a7505c686e865448650", "mcpdev80/baseharbor#1966@61e2af48f95e6c08c8fb269525c720a6362059d8"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47627612498", "https://github.com/mcpdev80/baseharbor/pull/1963", "https://github.com/mcpdev80/baseharbor/actions/runs/47536306316", "https://github.com/mcpdev80/baseharbor/actions/runs/47537924541", "https://github.com/mcpdev80/baseharbor/actions/runs/47799823762", "https://github.com/mcpdev80/baseharbor/actions/runs/47799715357", "https://github.com/mcpdev80/baseharbor/actions/runs/47799432005"]
 ---
 
-- [ ] t-20261116-r28-bug-compose-service-ids · Preserve Compose service IDs #task #release/v0-4-28 #status/active #view/active #area/wizard #kind/bug
+- [ ] t-20261116-r28-bug-compose-service-ids · Preserve Compose service IDs #task #release/v0-4-28 #status/review #view/review #area/wizard #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47627612498)  
+    **PR:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47627612498), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1963), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47536306316), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47537924541), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47799823762), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47799715357), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47799432005)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
 **Priority:** high  
-**PRs:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
+**PRs:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -90,3 +91,7 @@ status_note: "#1870 MERGED into develop dff8c9e3 (w267 REVIEW+MERGE ACCEPT 72049
 ## Current qualification handoff — 2026-12-04
 
 The 0428-284 prerequisite is accepted. Product PR [#1833](https://github.com/mcpdev80/baseharbor/pull/1833) merged to Develop at `ea5218d72e263f21e79853b679af50074dab8c25` from `12c3531c90d88b7e5f19d023d00f851885517386`. Catalog follow-up [#1870](https://github.com/mcpdev80/baseharbor/pull/1870) merged to Develop at `dff8c9e3cbc64d97125a3748666fee4d137de34d` from `40cc04e548bafb4f40cc7338e4a9da60a5fe7365`. Review the integrated product and the exact native coverage against the requirements above before accepting this card. Preserve the earlier W15 attempt-1 evidence requirement; run 45513816046 was attempt 2 and remains invalid for that pair.
+
+## Review evidence — 2026-12-07
+
+The W15 qualification pair consists of pull-request runs 47536306316 and 47537924541, each successful on attempt 1 at the same #1963 qualification head `57f0f3f0265549620f84cfe669ddec274be0215f`, with executed Docker and rootless Podman native checks. PR #1963 is retained as a qualification evidence link; it is not an authorized product merge. The separate vector_db journey in #1965 was independently reviewed at head `113becd4b22de52756235a7505c686e865448650`, after its required PR checks and actual Docker/Podman Compose tests passed. Podman attempt 1 failed a separate application-readiness assertion; attempt 2 passed, and the initial failure is retained in the linked run. The readiness discrepancy is not claimed to be fixed.

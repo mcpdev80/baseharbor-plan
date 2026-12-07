@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-07T09:55:49.802099+00:00",
-  "count": 55,
+  "captured_at": "2026-12-07T10:24:47.354416+00:00",
+  "count": 58,
   "records": {
     "mcpdev80/baseharbor#1773": {
       "base_ref": "develop",
@@ -28,6 +28,16 @@
       "merge_commit": "050379070fe8bebccbad4a3528e2b2e7078a7742",
       "merged_at": "2026-12-04T11:08:44Z",
       "number": 1812,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#1833": {
+      "base_ref": "develop",
+      "head_sha": "12c3531c90d88b7e5f19d023d00f851885517386",
+      "merge_commit": "ea5218d72e263f21e79853b679af50074dab8c25",
+      "merged_at": "2026-11-27T02:11:57Z",
+      "number": 1833,
       "repo": "mcpdev80/baseharbor",
       "state": "closed",
       "verdict": "merged"
@@ -78,6 +88,16 @@
       "merge_commit": "6321dd9a79895f8b9472827b9f88c1f6f9f07441",
       "merged_at": "2026-12-04T15:35:31Z",
       "number": 1868,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#1870": {
+      "base_ref": "develop",
+      "head_sha": "40cc04e548bafb4f40cc7338e4a9da60a5fe7365",
+      "merge_commit": "dff8c9e3cbc64d97125a3748666fee4d137de34d",
+      "merged_at": "2026-11-26T22:44:59Z",
+      "number": 1870,
       "repo": "mcpdev80/baseharbor",
       "state": "closed",
       "verdict": "merged"
@@ -498,6 +518,16 @@
       "merge_commit": "e2da6d91bf57b4706901f3a40e578d83de14973e",
       "merged_at": "2026-12-06T19:15:53Z",
       "number": 1964,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#1966": {
+      "base_ref": "develop",
+      "head_sha": "61e2af48f95e6c08c8fb269525c720a6362059d8",
+      "merge_commit": "c33b7b388bee680b40701a225c04ec4f4bd5b4dd",
+      "merged_at": "2026-12-07T10:21:56Z",
+      "number": 1966,
       "repo": "mcpdev80/baseharbor",
       "state": "closed",
       "verdict": "merged"
