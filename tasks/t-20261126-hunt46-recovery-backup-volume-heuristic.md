@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: "destroy --all removes every volume in the selected installation's destruction scope, including volumes labeled for recovery or…"
 kanban_title: 0428-329 · tighten recovery/backup match
 priority: ""
-depends_on: []
+depends_on: [t-20261206-trusted-volume-inventory-ci-catalog]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1861", "mcpdev80/baseharbor#1926"]
 sources: []
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.c
 <!-- generated:links -->
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261206-trusted-volume-inventory-ci-catalog](t-20261206-trusted-volume-inventory-ci-catalog.md)  
 **Priority:** not set  
 **PRs:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
 **Source:** 
@@ -53,8 +53,9 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.c
 
 ## Dependencies and file ownership
 
+- Required trusted-catalog prerequisite: [0428-428 · CI: trust volume inventory for both capability gates](t-20261206-trusted-volume-inventory-ci-catalog.md) must be integrated before a fresh product candidate is prepared.
 - Owned files or areas: `cmd/baha/app_destroy_volumes_recovery_backup_test.go`, `internal/runtime/repository_volume_inventory.go`, `internal/runtime/repository_volume_inventory_test.go`.
-- Shared files: none identified. Do not expand beyond these files without a new PO disposition.
+- Shared code files: none identified. The catalog files are tracked only by the separate prerequisite above; do not include them in this product task or expand its three-file write set without a new PO disposition.
 
 ## Handoff
 
@@ -103,3 +104,7 @@ At that point, the product correction and its runtime proof were separate: the l
 ## #1926 closed without merge — 2026-12-04
 
 Core #1926 closed unmerged with head `158e1279be10967c8f50eaf7f0be8deba4691d4b`; its remote branch remains at that head. The four changed public files were `cmd/baha/app_destroy_volumes_test.go`, `internal/runtime/manual_repro_0428_329_test.go`, `internal/runtime/repository_volume_inventory.go`, and `internal/runtime/repository_volume_inventory_test.go`. The manual reproduction file exceeded the previously approved three-file scope. Run [46632962916](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916) failed Trusted Plan, and Docker/Podman qualification jobs were skipped. This is not product acceptance or trusted runtime proof. Preserve the accepted product requirement for a later implementation within its three-file scope.
+
+## Separate trusted catalog prerequisite — 2026-12-06
+
+The missing trusted minimum for `internal/runtime/repository_volume_inventory.go` is tracked separately in [0428-428](t-20261206-trusted-volume-inventory-ci-catalog.md). That task owns exactly `scripts/pr-gate-coverage.json` and `scripts/pr-native-source-minima.json`. Keep those files out of this product task and integrate their reviewed catalog-only candidate into `develop` before preparing the product candidate. The existing mixed product/catalog PR #1970 receives no exact-tree exception.
