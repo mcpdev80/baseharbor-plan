@@ -8,34 +8,34 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Make the changed Perses and environment source paths in Core #1816, #1810 and #1809 discoverable to the existing Docker and…"
 kanban_title: 0428-261 · Perses Trusted Plan baseline
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1817]
+prs: [mcpdev80/baseharbor#1817, mcpdev80/baseharbor#1980]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "#1817 and consuming #1816/#1810/#1809 are merged, but no hosted run is recorded on final PR head d76aea570adafb670af2e4a620bb1f1bd30e8ce1 or merge 6df6807e7651b38fc142559ea9780238264b6d8f. Run 45290693530 is on earlier draft head 3bae61a71a66913e50f92b94e486a15a3253d74f. Recover exact integration qualification and verify consuming PR check selection before review/acceptance."
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md", "https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f", "https://github.com/mcpdev80/baseharbor/pull/1816", "https://github.com/mcpdev80/baseharbor/actions/runs/45290693530"]
+kanban_followup_needed: ""
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md", "https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f", "https://github.com/mcpdev80/baseharbor/pull/1816", "https://github.com/mcpdev80/baseharbor/actions/runs/45290693530", "https://github.com/mcpdev80/baseharbor/pull/1980", "https://github.com/mcpdev80/baseharbor/actions/runs/47892793085", "https://github.com/mcpdev80/baseharbor/actions/runs/47894463537"]
 ---
 
-- [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/observability #kind/task
+- [ ] t-20261124-gate-catalog-baseline-1816 · CI/catalog: add 3 Trusted Plan rows to develop pr-gate-coverage.json #task #release/v0-4-28 #status/active #view/active #area/ci #area/observability #kind/task
     <!-- generated:card -->
-    **PR:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1816), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45290693530)  
+    **PR:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817), [baseharbor#1980](https://github.com/mcpdev80/baseharbor/pull/1980)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-261-gate-catalog-baseline-1816/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/6df6807e7651b38fc142559ea9780238264b6d8f), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1816), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45290693530), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1980), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47892793085), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47894463537)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
-**PRs:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817)  
+**PRs:** [baseharbor#1817](https://github.com/mcpdev80/baseharbor/pull/1817), [baseharbor#1980](https://github.com/mcpdev80/baseharbor/pull/1980)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -50,8 +50,11 @@ Core #1817 adds the seven source records in `scripts/pr-gate-coverage.json`. It 
 ## Acceptance
 
 - Verify the catalog on the final #1817 head and verify that the integrated seven records reference the intended source files and existing gates.
-- Record exact-head hosted qualification for #1817 or recover the corresponding exact integration receipt. Evidence from draft head `3bae61a7` covers that draft only.
+- Record exact-head hosted qualification for #1817 or recover the corresponding exact integration receipt if one exists. If it cannot be recovered, preserve that historical gap and qualify a corrected candidate without claiming a retroactive PASS. Evidence from draft head `3bae61a7` covers that draft only.
 - Verify how the consuming PRs select their required checks. Keep individual Perses and environment product acceptance on the consuming cards.
+- For a corrected candidate, record test → check or native gate → source or integration trigger → exact SHA → terminal result. Require successful Docker and rootless Podman execution, a verified merge witness on `develop`, and independent acceptance. The corrected candidate does not retroactively qualify #1817.
+
+- **Test binding (select exactly one):** ☒ normal (auto-discovered in the existing `PR · Validation · pr-planner-tests` check for `scripts/test_pr_gate_plan.py`). Native runtime acceptance uses the existing Docker and rootless Podman Data Capabilities gates.
 
 ## Handoff
 
@@ -66,6 +69,24 @@ Expanded: #1817 now carries 6 develop-baseline rows — 3 for #1816 (cmd/baha ap
 NOT owner-ready yet: head a54df7cf has 6 rows but MISSING source.cmd_baha_environment_operations_go (required by #1809 exact Trusted Plan run 45292500773, docker+podman data.capabilities). w51 re-nudged to push a 7-row head. OWNER: do NOT advance/merge #1817 until all 7 rows present + exact-head CI green. Draft CI now: 5 success/27 skipped/1 active. scripts file only; no lane merge; no Codex.
 
 7 rows now present at head d76aea570 (env_operations 7th landed): 3 for #1816, 3 for #1810, 1 for #1809, all docker+podman data.capabilities, scripts file only, draft to develop d4fa8c589. Owner advance+merge once exact-head Hosted draft/ready checks green -> rebase #1816+#1810+#1809. No lane merge (frost); no Codex.
+
+## CQO qualification — 2026-12-06
+
+- **Disposition: not accepted; exact qualification remains incomplete.** Option C is rejected because the missing execution evidence cannot be accepted as business risk by Quality.
+- GitHub API recheck found zero workflow runs for #1817 final head `d76aea570adafb670af2e4a620bb1f1bd30e8ce1`, merge `6df6807e7651b38fc142559ea9780238264b6d8f`, and each consuming PR's final head and merge commit. The sole recorded run `45290693530` is for the earlier draft head only.
+- Independently checked out Core merge `6df6807e7651b38fc142559ea9780238264b6d8f`, reconstructed the exact consumer diffs from their PR base/head commits, and executed the trusted-base `scripts/pr-native-gate-plan.py` with the base commit's catalog and requirements. Results: #1816 → `include: []`; #1810 → `native/docker/perses-runtime-smoke` only; #1809 → `include: []`.
+- The seven catalog rows declare Docker and Podman data-capabilities surfaces, but `scripts/validate-pr-gate-coverage.py::resolve_native_checks` selects native gates by component ID membership in each native check's `source_components`. The new rows are absent from those lists. The declared surfaces alone therefore do not select Docker/Podman data-capabilities for the affected consumer paths.
+- The separate `scripts/pr-gate-plan.py` output for all three exact consumer diffs also reported `coverage_status: unresolved`; this is not a passing Hosted result. No runtime tests were run in this planning workspace.
+- **Required next step:** correct the native gate catalog bindings in the Core routing follow-up, then run the native Docker and Podman gates on the accepted candidate and capture the exact candidate SHA and terminal Hosted results. Independent CQO recheck follows. Individual Perses/environment product acceptance stays on the consumer cards.
+
+- Evidence detail: [CQO exact-head and selector qualification](../evidence/2026-12-06/0428-261-trusted-plan-cqo-qualification.md).
+
+## Corrected candidate qualification — 2026-12-07
+
+- [Core #1980](https://github.com/mcpdev80/baseharbor/pull/1980) is open at head `ccc3b694f6acf969789ae57a00d2a26f594caa23` against base `e89cefe2ada6b28327bf8ce2d49f35025b50b31c`. Its write-set is limited to `scripts/pr-gate-coverage.json`, `scripts/pr-gate-plan.py`, and `scripts/test_pr_gate_plan.py`.
+- Exact changed-file replays for #1816, #1810, and #1809 resolve coverage and select both existing Data Capabilities gates. The regression test `test_exact_perses_consumer_pr_diffs_resolve_with_existing_gates` ran in [PR Planner Tests](https://github.com/mcpdev80/baseharbor/actions/runs/47892793085/job/146887441701) at the candidate head: 75 tests, `OK`. The same PR-triggered run's [Focused Python job](https://github.com/mcpdev80/baseharbor/actions/runs/47892793085/job/146887441692) completed 362 tests, `OK (skipped=2)`; the unrelated skips are not counted as native gate evidence.
+- The targeted [native runtime run](https://github.com/mcpdev80/baseharbor/actions/runs/47894463537) used that exact candidate head and the pinned Demo SHA. Its [Docker Data Capabilities job](https://github.com/mcpdev80/baseharbor/actions/runs/47894463537/job/146895098534) and [rootless Podman Data Capabilities job](https://github.com/mcpdev80/baseharbor/actions/runs/47894463537/job/146895098630) each executed the runtime gate and ended `PASS` with an evidence manifest.
+- Independent quality review classifies the candidate routing as qualified but the product card as **not accepted**: #1980 is not merged and there is no integrated `develop` witness. The historical #1817 final head and merge remain without an original hosted CI pass. Verify the reviewed head, merge commit, integrated write-set and required checks before independent acceptance. No release or promotion is implied.
 
 
 ## Live reconciliation (2026-12-03)
