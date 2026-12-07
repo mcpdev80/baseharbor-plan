@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
-kanban_summary: Implement opt-in alert notification routing. No route configured means no external notification leaves the system. First…
+kanban_status: closed
+kanban_lane: closed
+kanban_summary: ""
 kanban_title: 0428-074 · Define alert notification
 priority: normal
 depends_on: [t-20261114-r28-perses-alerts, t-20261114-r28-perses-secure-access]
@@ -19,28 +19,31 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: dropped
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-074-alertmanager-preflight.md"]
-kanban_followup_needed: No compatible Alertmanager exists at develop `59205b274d`; the current approved contract forbids a custom router or new infrastructure, so opt-in notification routing has no authorized implementation path.
 ---
 
-- [ ] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/planned #view/planned #area/observability #kind/task
+- [x] t-20261114-r28-perses-contact-routing · Define alert notification routing #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-074-alertmanager-preflight.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md)  
-**Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
-## Goal
+## Scope disposition — 2026-12-07
+
+This v0.4.28 notification-routing scope is deliberately **dropped**, not implemented or technically accepted. The [Phase 1 compatibility evidence](../evidence/2026-11-30/0428-074-alertmanager-preflight.md) found no compatible Alertmanager or other notification route. The prior opt-in [Owner decision](#owner-decision--queue-124-2026-11-20) did not authorize a custom router or new infrastructure, and Phase 2 was never approved. The accepted Prometheus rule evaluation remains in scope without external notification delivery. See the [subsequent scope decision](../decisions/2026-12-07-perses-notification-scope-v0428.md). Any future notification feature requires a separate evidenced architecture and product decision.
+
+## Historical goal — not delivered
 
 Implement opt-in alert notification routing. No route configured means no external notification leaves the system. First evaluate whether the existing Alertmanager integration is compatible; do not assume Alertmanager is present or add infrastructure by default. Use existing Service-Access and TLS contracts. Credentials must follow the Identity-Secrets contract; never put credentials in names or environment variables.
 
@@ -48,7 +51,7 @@ Implement opt-in alert notification routing. No route configured means no extern
 
 Phase 1 is a read-only compatibility inspection of current Core/Prometheus alert routing. It establishes whether a compatible Alertmanager exists and proposes an exact implementation write set. No source changes during this phase.
 
-Phase 2 may begin only after Luna publishes the exact `Owned files or areas` below from a verified CLAIM_READY and Flash issues GO. Only those individually named files may change; add required tests in the same PR and preserve unrelated work. Use existing provider/capability, ownership, TLS and lifecycle contracts. Coordinate shared registry, CLI, CI and generated docs with their owners.
+Phase 2 was conditional on the original ownership review and was never authorized. The original implementation constraints remain recorded here; they grant no current implementation authority. Any separately approved future scope must define its own file ownership, tests and review path.
 
 - Owned files or areas: none authorized yet; Phase 2 file list is pending Luna’s review of CLAIM_READY. Do not select or edit files independently.
 
