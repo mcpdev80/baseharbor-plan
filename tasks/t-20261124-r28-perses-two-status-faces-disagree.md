@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: done
+kanban_lane: done
 kanban_summary: "Self-consistency of the two Perses faces in the same baha app status --json render. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-264 · two status faces disagree
 priority: ""
 depends_on: [t-20261124-r28-perses-backend-status-real-probe]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [https://github.com/mcpdev80/baseharbor/pull/1971]
 sources: []
 blocker: ""
 wait_reason: ""
