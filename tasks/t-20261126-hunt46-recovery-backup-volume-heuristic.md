@@ -27,8 +27,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.c
 - [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/planned #view/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261206-trusted-volume-inventory-ci-catalog](t-20261206-trusted-volume-inventory-ci-catalog.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md), [proof 6](https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b)  
     <!-- /generated:card -->
 
