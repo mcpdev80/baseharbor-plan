@@ -7,35 +7,37 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "codex"
+kanban_status: review
+kanban_lane: review
 kanban_summary: Make the trusted PR catalog resolve changes to internal/runtime/repositoryvolumeinventory.go to the existing Docker and Podman…
 kanban_title: 0428-428 · inventory gate mapping
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#1974, mcpdev80/baseharbor#1979]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+merge_heads: ["mcpdev80/baseharbor#1974@5763fc54a42bd96c4c16b27d5b2dcde9b3940b77", "mcpdev80/baseharbor#1979@3c24ab12e6e87d415b4c3bc5973bbcdd61428dca"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1974", "https://github.com/mcpdev80/baseharbor/pull/1979", "https://github.com/mcpdev80/baseharbor/actions/runs/47763602760", "https://github.com/mcpdev80/baseharbor/actions/runs/47791318301", "https://github.com/mcpdev80/baseharbor/actions/runs/47791508629"]
 ---
 
-- [ ] t-20261206-trusted-volume-inventory-ci-catalog · CI: trust volume inventory for both capability gates #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
+- [ ] t-20261206-trusted-volume-inventory-ci-catalog · CI: trust volume inventory for both capability gates #task #release/v0-4-28 #status/review #view/review #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#1974](https://github.com/mcpdev80/baseharbor/pull/1974), [baseharbor#1979](https://github.com/mcpdev80/baseharbor/pull/1979)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1974), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1979), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47763602760), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47791318301), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47791508629)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261126-hunt46-recovery-backup-volume-heuristic](t-20261126-hunt46-recovery-backup-volume-heuristic.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1974](https://github.com/mcpdev80/baseharbor/pull/1974), [baseharbor#1979](https://github.com/mcpdev80/baseharbor/pull/1979)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -77,3 +79,4 @@ The missing trusted minimum was reported by [PR #1970](https://github.com/mcpdev
 ## Public status history and evidence
 
 - 2026-12-06: Created as the separate catalog prerequisite for 0428-329. Implementation, exact-tree review, required checks, and integration remain outstanding.
+- 2026-12-07: The original two-file catalog change was integrated in PR #1974. The selector still excluded the Podman sibling until the one-file follow-up in PR #1979. The union of the changes introduced by these two PRs is limited to the two catalog files listed in this task; the incremental follow-up diff contains only `scripts/pr-gate-coverage.json`. An unrelated product change was also integrated to `develop` between the two PRs. Review and acceptance must consider the exact heads and checks of both PRs.
