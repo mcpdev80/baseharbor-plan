@@ -34,3 +34,5 @@ All six passed. The existing hosted evidence above pertains to the historical ca
 ### Hosted integration verification — 2026-12-09
 
 At effective develop `10316ad45a36380a66033ef40bf7c9c8b9b6636c`, PR #1920 candidate `e66799ef668db3c0c3d7a4660d3cacca1801d9b5` changes only the two EOF test files; it retains the already integrated entry-point fixes. All four CLI shards and the aggregate passed in [run 48187043792](https://github.com/mcpdev80/baseharbor/actions/runs/48187043792). The five named entry-point tests other than `TestSharedSecretsRuntimeFixtureUsesActualSourceOnlyInitialization` appear as `shard-test-out … pass` in [cli-0](https://github.com/mcpdev80/baseharbor/actions/runs/48187043792/job/147904851296); that remaining test appears as pass in [cli-2](https://github.com/mcpdev80/baseharbor/actions/runs/48187043792/job/147904851300). These are current execution records for inherited work, not a claim that #1726 merged.
+
+The Maintainer explicitly accepted 0428-204 on the recorded integration and current Hosted regression evidence on 2026-12-09. #1750 is the reconciled integration reference; #1726 stays historical and was not merged.
