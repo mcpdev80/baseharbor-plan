@@ -125,3 +125,7 @@ The Maintainer explicitly accepted the synthetic negative controls as the replac
 ## Verification after the develop refresh — 2026-12-09
 
 [Run 48187043792](https://github.com/mcpdev80/baseharbor/actions/runs/48187043792) passed on exact #1920 candidate `e66799ef668db3c0c3d7a4660d3cacca1801d9b5`, base `10316ad45a36380a66033ef40bf7c9c8b9b6636c`. The three interactive EOF tests passed on `cli-0`, and the separate JSON-mode test passed on `cli-2`. A fresh independent exact-head review returned APPROVE with no findings. The product PR was still open at verification time. The historical skipped shard remains unverified.
+
+## Integration confirmed — 2026-12-09
+
+The normal reviewer service merged [PR #1920](https://github.com/mcpdev80/baseharbor/pull/1920) into develop as `4c78c9711c3d9aec8427741bc5b6a4aad3e12261`, after the approved exact Head `e66799ef668db3c0c3d7a4660d3cacca1801d9b5` passed the Hosted check above and recorded independent review. This closes the product card 0428-213; 0428-366 remains its supporting evidence, not a second PR.
