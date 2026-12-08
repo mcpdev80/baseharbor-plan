@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1871", "https://github.com/mcpdev80/baseharbor/pull/1872"]
-kanban_scope: []
+kanban_scope: ["spec/runtime-api/v1/openapi.yaml", "docs/reference/runtime-resource-api.md", "EN/DE API reference and focused pagination contract checks"]
 kanban_acceptance: ["Finish the existing bounded pagination contract for GET /runtime/v1/capabilities. Check the current develop handler, tests and docs/spec/runtime-list-pagination-v1.md first; do not reimplement runtime behavior that already exists.", "Align the OpenAPI and EN/DE runtime-resource API reference with the observed page and page_size parameters and pagination response object. Add or adjust focused contract coverage as needed. Do not edit unrelated endpoints or CI policy.", "Keep 0428-343 as the prerequisite. Its accepted #1914 precedes this implementation. Use one PR for this card after checking that no current implementation PR owns it; independent review and required CI remain mandatory."]
 ---
 
