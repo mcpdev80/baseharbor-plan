@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Verify that the interactive CLI EOF regression tests associated with 0428-213 cover the intended behavior. Continue CI follow-up…
 kanban_title: 0428-366 · prove trust EOF test
 priority: "high"
@@ -19,23 +19,24 @@ prs: [mcpdev80/baseharbor#1920]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: superseded
+superseded_by: t-20261121-trust-uninstall-false-green
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/task
+- [x] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 
@@ -59,3 +60,6 @@ Verify that the interactive CLI EOF regression tests associated with [0428-213](
 ## Historical outcome
 
 Run 46546104957 did not execute the targeted CLI shard and produced no fail-before evidence. The separate evidence-branch procedure and the earlier disposition are historical, not instructions to retry and not an active owner hold. See the existing evidence link above.
+
+
+The accepted replacement evidence is carried by 0428-213 in the same #1920. This evidence task ends as superseded, not as a second product merge or independent acceptance.

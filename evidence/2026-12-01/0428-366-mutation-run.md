@@ -121,3 +121,7 @@ The Maintainer explicitly accepted the synthetic negative controls as the replac
 - [Product PR #1920](https://github.com/mcpdev80/baseharbor/pull/1920), candidate `1da230bde40f3e4ae212272261301d9ef65fc365`, reviewed against `d229f6b17277c08ade207bb8bb833b4050a73d4d`. Independent exact-head review: APPROVE, no findings.
 - [Hosted CI run 48178024964](https://github.com/mcpdev80/baseharbor/actions/runs/48178024964) passed at that candidate. The existing `cli-0` shard executed `TestTrustUninstallPromptEOFRejects`, `TestTrustUninstallPromptUnterminatedAffirmativeEOFRejects`, and `TestTrustUninstallPromptEOFAbortsCleanly`. The JSON-mode test `TestTrustStatusUninstallJSONModeEOFRequiresApproval` passed separately in `cli-2`; it is not interactive-prompt evidence.
 - The in-PR negative controls verify that the shared assertion rejects an unrelated error, a missing prompt, a missing abort notice, and altered trust state. This is a regression proof of the assertion, not a historical test run with a changed production guard.
+
+## Verification after the develop refresh — 2026-12-09
+
+[Run 48187043792](https://github.com/mcpdev80/baseharbor/actions/runs/48187043792) passed on exact #1920 candidate `e66799ef668db3c0c3d7a4660d3cacca1801d9b5`, base `10316ad45a36380a66033ef40bf7c9c8b9b6636c`. The three interactive EOF tests passed on `cli-0`, and the separate JSON-mode test passed on `cli-2`. A fresh independent exact-head review returned APPROVE with no findings. The product PR was still open at verification time. The historical skipped shard remains unverified.
