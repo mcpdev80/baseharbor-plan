@@ -8,38 +8,39 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-204 · CLI operator entry points
 priority: high
 depends_on: [t-20261120-r28-cli-shard-operator-env]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1726"]
+prs: ["mcpdev80/baseharbor#1750"]
+merge_heads: ["mcpdev80/baseharbor#1750@f6d3fc5c23e4a3097d4d36130303338b0ff180bd"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1726", "https://github.com/mcpdev80/baseharbor/actions/runs/44864365574", "https://github.com/mcpdev80/baseharbor/actions/runs/44885697655", "https://github.com/mcpdev80/baseharbor/actions/runs/44887314441", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md"]
-kanban_followup_needed: "PR #1726 closed without merge. Reconcile the card acceptance with merged PR #1615 and its exact evidence; keep acceptance open and preserve the existing dependency. Do not reimplement or repeat the completed read-only comparison."
+kanban_followup_needed: ""
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Reconcile the original claim for PR #1726 at head e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4 (closed without merge) against merged PR #1615 at exact head 864c2da7319b0db9f8973f94cc690c9b87921660 and merge commit 9bd76324ec6d1364f512d718cb82f1fffc9105a4. Compare the card requirements with the actual merged diff, relevant exact-head CI/review evidence, and the published evidence links. State which portions were delivered by #1615 and which acceptance evidence remains absent.", "Record the smallest factual follow-up for Planning, preserving existing dependencies and open acceptance. Use read-only Git/GitHub/Plan queries only. Do not edit branches, start tests or CI, accept, or merge."]
 ---
 
-- [ ] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/security #kind/bug
+- [ ] t-20261120-cli-operator-entrypoints · 0428-204 · CLI operator seam: MCP handlers and direct Run entry points #task #release/v0-4-28 #status/review #view/review #area/cli #area/security #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
+    **PR:** [baseharbor#1750](https://github.com/mcpdev80/baseharbor/pull/1750)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1726), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44864365574), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44885697655), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-operator-entrypoints/round-1.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-cli-shard-operator-env](t-20261120-r28-cli-shard-operator-env.md)  
 **Required by:** [t-20261121-destroy-authority-stamp](t-20261121-destroy-authority-stamp.md), [t-20261121-secure-profile-export-interactive-auth](t-20261121-secure-profile-export-interactive-auth.md), [t-20261121-trust-uninstall-false-green](t-20261121-trust-uninstall-false-green.md)  
 **Priority:** high  
-**PRs:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
+**PRs:** [baseharbor#1750](https://github.com/mcpdev80/baseharbor/pull/1750)  
 **Source:** 
 <!-- /generated:links -->
 
