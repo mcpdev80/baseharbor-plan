@@ -15,3 +15,18 @@ go test ./cmd/baha -run '^(TestMCPGenericClientDiscoversCompleteSemanticSurfaceA
 | Repository apply fixture | `TestGuidedRepositoryRuntimeFixtureRegressionSuite` failed on direct fixture context | `repository_runtime_fixture_test.go:624` supplies helper at the shared apply-call boundary; test hashes to cli-0 | Run `44887314441`, cli-0 job `136795363539` PASS |
 
 Exact hosted run [44887314441](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441) at `f0f25e49753ad6b06b490072739437eeec42de8a` is terminal SUCCESS; all four CLI shards, build and aggregate `PR Selected Checks` passed. The complete set of entry-point regressions also passed in the local focused command at the source baseline above.
+
+## Integration reconciliation — 2026-12-09
+
+PR [#1726](https://github.com/mcpdev80/baseharbor/pull/1726) is closed without merge and is not integration evidence. The two alternate merges [#1615](https://github.com/mcpdev80/baseharbor/pull/1615) and [#1750](https://github.com/mcpdev80/baseharbor/pull/1750) are in the ancestry of exact develop `d229f6b17277c08ade207bb8bb833b4050a73d4d` (merge SHAs `9bd76324ec6d1364f512d718cb82f1fffc9105a4` and `c463edf87ee6f12c9da2ae2ee02ea6fe7c7ef0f9`). The test-scoped helper is present on that develop commit.
+
+A clean checkout of that exact develop commit executed the following six tests locally, in 0.501 seconds for the package:
+
+- `TestAppCreateListShowPlan`
+- `TestSharedSecretsRuntimeFixtureUsesActualSourceOnlyInitialization`
+- `TestMCPGenericClientDiscoversCompleteSemanticSurfaceAndExercisesReadOnlyTools`
+- `TestPersesLifecycleTransportActionMatrix`
+- `TestRestoreBindsOriginalExternalIdentityAndProtectedDestination`
+- `TestGuidedRepositoryRuntimeFixtureRegressionSuite`
+
+All six passed. The existing hosted evidence above pertains to the historical candidate, not this develop SHA. This record supplies source integration and current targeted execution evidence without claiming current hosted four-shard evidence or product acceptance.
