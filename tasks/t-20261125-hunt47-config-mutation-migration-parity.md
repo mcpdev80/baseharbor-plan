@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
@@ -20,18 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Define how a legacy empty UID can be resolved using authoritative installation identity, and prove read and mutation parity from independent original config inputs."
+kanban_followup_needed: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go"]
 ---
 
-- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** low  
@@ -111,3 +112,7 @@ The historical Podman ORAS exit 22 was diagnosed as a transient GitHub release-C
 ## Development reset disposition
 
 [#1893](https://github.com/mcpdev80/baseharbor/pull/1893) was closed unmerged at `6164f3e6ac0aed904d66113fdafeae50f15828f6`. The collision test supplied duplicate explicit UIDs instead of two legacy empty UIDs, and the parity test read input after the normal path had already persisted the migration. The card returns to Planned with no active candidate. The replacement needs an authoritative legacy installation identity and independent untouched inputs for both entry points. Tests should also preserve the raw owner bytes outside the existing write transaction.
+
+## Ready scope
+
+The prerequisite 0428-367 is accepted. Historical #1893 remains closed and unmerged. Start with the existing migration helper and independently unchanged legacy inputs. Keep the original owner bytes for the existing compare-and-swap write, and fail closed if installation identity cannot be established. Initial scope: the mutation loader and its focused tests; do not modify `internal/deployment/target.go` while the writer-release PR #1985 overlaps that path. If parity cannot be reached without that file, record the overlap and stop before editing it. Existing test and CI acceptance requirements are unchanged.

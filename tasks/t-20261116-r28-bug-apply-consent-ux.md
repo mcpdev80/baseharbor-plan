@@ -9,33 +9,35 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1984"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46102724251", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
-kanban_followup_needed: "No active candidate is recorded. PR #1918 remains an unaccepted historical reference. Preserve its evidence, keep the existing consent requirements, and qualify any replacement at the actual local and remote write boundaries."
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug
+- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
+    **PR:** [baseharbor#1984](https://github.com/mcpdev80/baseharbor/pull/1984)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1884), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46102724251), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1984](https://github.com/mcpdev80/baseharbor/pull/1984)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -198,3 +200,7 @@ The later read-only ownership analysis in 0428-373 found no live session claim f
 #1885 was also closed unmerged on 2026-12-04 at `af6cd4e3d2bd8a5e4a52e2a33bcfc613204b3da0`; its remote branch `lane-0428-310-1881heal-cataloglift` remains present. Its catalog-only proposal is not evidence that consent rows landed in develop. Card 0428-310 accepted only the #1881 migration; future 0428-292 work must prove its own exact source-to-check route.
 
 [#1918](https://github.com/mcpdev80/baseharbor/pull/1918) remains open at `d771b51674c43f65373d4797fcce350b9d4e4443` on `codex/m2-consent-on-m1`, but it is a held historical reference, not an active or accepted candidate. Owner halt `b722b26b`, recorded by 0428-360, prohibits further pushes, corrections, or reruns. Preserve its PR, branch, worktree, and evidence without acceptance. The card remains Planned, has no active owner/candidate, and retains its original requirement that both scopes pass on the same final exact candidate head.
+
+## Current candidate
+
+[Core #1984](https://github.com/mcpdev80/baseharbor/pull/1984) is the existing candidate for the J-Commerce CLI fix. Continue on that PR. Keep deployment guidance specific to apply; show, plan, and preflight must not recommend deploying after a lookup miss. Preserve the selected environment in diagnostics. Verify the apply mismatch and read-only miss. A skipped remote-consent job is not acceptance: keep the existing requirement for local and remote proof on the same final head. The hold on historical PR #1918 remains unchanged.
