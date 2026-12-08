@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1871", "https://github.com/mcpdev80/baseharbor/pull/1872"]
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["Independent prework for 0428-344 only: inspect current runtime list endpoints, response types and tests for pagination behavior. Inventory which endpoints return complete collections versus implicit limits, identify a bounded pagination shape and the exact code/spec/doc/test paths that 0428-344 would need after prerequisite 0428-343 lands.", "Keep dependency on 0428-343 unchanged. Treat shared OpenAPI and EN/DE runtime-resource API docs as reserved until 0428-343 lands; make no edits or proposed parallel write. Read-only inspection only; do not run tests or CI, accept, or merge."]
+kanban_scope: []
+kanban_acceptance: ["Finish the existing bounded pagination contract for GET /runtime/v1/capabilities. Check the current develop handler, tests and docs/spec/runtime-list-pagination-v1.md first; do not reimplement runtime behavior that already exists.", "Align the OpenAPI and EN/DE runtime-resource API reference with the observed page and page_size parameters and pagination response object. Add or adjust focused contract coverage as needed. Do not edit unrelated endpoints or CI policy.", "Keep 0428-343 as the prerequisite. Its accepted #1914 precedes this implementation. Use one PR for this card after checking that no current implementation PR owns it; independent review and required CI remain mandatory."]
 ---
 
 - [ ] t-20261128-hunt48-runtime-pagination-contract · 0428 hunt H-V48: runtime API list endpoints have no pagination contract #task #release/v0-4-28 #status/planned #view/ready #kind/task
@@ -60,3 +60,7 @@ Historical Plan #156 catalog investigation is preserved at [w347 evidence](../ev
 ## Superseded Plan PR disposition — 2026-11-30
 
 Plan PR [#156](https://github.com/mcpdev80/baseharbor-plan/pull/156) was closed after independent review: its original report is preserved on main, and its later catalog work and runs are documented in the w343/w355 reports. The PR head `607e98e8aebd72b6f1d3cce8b19b2cdc51d3769d` and branch history remain available. This was historical catalog work and does not complete this pagination card; its dependency and planned status are unchanged.
+
+## Implementation follow-up
+
+The read-only restriction above was for the prework while 0428-343 owned the shared contract files. 0428-343 is now accepted and [#1914](https://github.com/mcpdev80/baseharbor/pull/1914) is merged. Implement only the remaining pagination contract under the acceptance criteria above.
