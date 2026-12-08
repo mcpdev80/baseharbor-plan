@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-344 · runtime list pagination
 priority: ""
@@ -19,24 +19,25 @@ prs: ["mcpdev80/baseharbor#1986"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor/pull/1871", "https://github.com/mcpdev80/baseharbor/pull/1872"]
 kanban_scope: ["spec/runtime-api/v1/openapi.yaml", "docs/reference/runtime-resource-api.md", "EN/DE API reference and focused pagination contract checks"]
 kanban_acceptance: ["Finish the existing bounded pagination contract for GET /runtime/v1/capabilities. Check the current develop handler, tests and docs/spec/runtime-list-pagination-v1.md first; do not reimplement runtime behavior that already exists.", "Align the OpenAPI and EN/DE runtime-resource API reference with the observed page and page_size parameters and pagination response object. Add or adjust focused contract coverage as needed. Do not edit unrelated endpoints or CI policy.", "Keep 0428-343 as the prerequisite. Its accepted #1914 precedes this implementation. Use one PR for this card after checking that no current implementation PR owns it; independent review and required CI remain mandatory."]
 merge_heads: [mcpdev80/baseharbor#1986@75b193cf395bc6810125c4e6bb439b0d0bc5aa0f]
 ---
 
-- [ ] t-20261128-hunt48-runtime-pagination-contract · 0428 hunt H-V48: runtime API list endpoints have no pagination contract #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [x] t-20261128-hunt48-runtime-pagination-contract · 0428 hunt H-V48: runtime API list endpoints have no pagination contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1986](https://github.com/mcpdev80/baseharbor/pull/1986)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1871), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1872)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261128-hunt48-unify-runtime-error-envelope](t-20261128-hunt48-unify-runtime-error-envelope.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1986](https://github.com/mcpdev80/baseharbor/pull/1986)  
 **Source:** 
@@ -66,3 +67,9 @@ Plan PR [#156](https://github.com/mcpdev80/baseharbor-plan/pull/156) was closed 
 ## Implementation follow-up
 
 The read-only restriction above was for the prework while 0428-343 owned the shared contract files. 0428-343 is now accepted and [#1914](https://github.com/mcpdev80/baseharbor/pull/1914) is merged. Implement only the remaining pagination contract under the acceptance criteria above.
+
+## Completion evidence
+
+- [PR #1986](https://github.com/mcpdev80/baseharbor/pull/1986) reviewed and accepted at `75b193cf395bc6810125c4e6bb439b0d0bc5aa0f`.
+- [Required CI](https://github.com/mcpdev80/baseharbor/actions/runs/48047796974) passed on the reviewed candidate.
+- Verified squash merge into develop: [`33d607fd`](https://github.com/mcpdev80/baseharbor/commit/33d607fdb6791f4dc245acd2f55943685508e589).
