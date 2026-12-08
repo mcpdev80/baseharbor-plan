@@ -64,6 +64,13 @@ Read and mutation flows observe the same post-migration config, so a legacy file
 - Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
 - Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
 
+## Coordinator decision: trusted base for target UID
+
+- Track this CI prerequisite on **0428-349**. No separate planning card. Product implementation and the three assigned catalog rows remain on [PR #1893](https://github.com/mcpdev80/baseharbor/pull/1893).
+- Narrow exception to the protected-file boundary above: the Coordinator may arrange exactly one additive path entry for `internal/deployment/target_id.go` in `scripts/pr-native-source-minima.json`, with the existing Docker and Podman data-capabilities surfaces. All other planner files, workflows, required checks and existing rows remain unchanged.
+- The protected planner reads that minimum from its trusted target base, not from PR #1893. Land the additive prerequisite on `develop` under normal review and CI before synchronizing #1893 and rerunning exact-head Trusted Plan and PR Selected Checks. One card may track both the prerequisite and the existing product PR; a candidate-side entry is not a substitute.
+- The Coordinator resolves routine scope corrections and dispatches the next step from verified evidence. Escalate only if it would alter a protected rule, exceed the specifically approved file scope, or conflict with an explicit hold.
+
 ## Acceptance
 
 - The same-PR correction includes exactly the listed catalog row IDs, with both Docker and Podman capability surfaces and `runtime_specific: true`; no separate catalog PR or Owner-owned planner/workflow edits.
