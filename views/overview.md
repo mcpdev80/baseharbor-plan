@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 1 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 4 |
+| ready | 5 |
 | queued | 25 |
 | waiting | 183 |
 | backlog | 7 |
@@ -57,6 +57,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | ready | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | — |
 | [t-20261125-hunt47-config-mutation-migration-parity](../tasks/t-20261125-hunt47-config-mutation-migration-parity.md) | 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) | ready | low | — | [t-20261201-trusted-base-candidate-gate-routing](../tasks/t-20261201-trusted-base-candidate-gate-routing.md) | — |
 | [t-20261125-hunt47-write-stamp-json-version](../tasks/t-20261125-hunt47-write-stamp-json-version.md) | 0428 hunt H-V47: versioned state does not identify the release that wrote it | ready | low | — | [t-20261125-hunt47-version-gate-error-surface](../tasks/t-20261125-hunt47-version-gate-error-surface.md) | — |
+| [t-20261201-diagnose-213-eof-test-sensitivity](../tasks/t-20261201-diagnose-213-eof-test-sensitivity.md) | CLI: prove trust EOF test sensitivity | ready | high | — | — | [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920) |
 
 ## By release
 

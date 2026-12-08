@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Verify that the interactive CLI EOF regression tests associated with 0428-213 cover the intended behavior. Continue CI follow-up…
 kanban_title: 0428-366 · prove trust EOF test
 priority: "high"
@@ -21,18 +21,19 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
-kanban_followup_needed: "Continue the existing PR #1920 with the smallest trusted CLI routing correction. The required hosted fail-before evidence has not been produced; report it as missing, not as passed. No separate evidence branch or PR."
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/task
+- [ ] t-20261201-diagnose-213-eof-test-sensitivity · CLI: prove trust EOF test sensitivity #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
@@ -53,7 +54,7 @@ Verify that the interactive CLI EOF regression tests associated with [0428-213](
 
 - Confirm the three prompt-path tests select the narrow existing CLI shard. Record the JSON-mode test separately; it is not evidence for the interactive prompt path.
 - Record the exact candidate SHA, executed tests, check name, and run link. A green check that did not execute those tests is not evidence.
-- The required hosted fail-before evidence remains missing. Record that explicitly if it cannot be verified without going outside this scope. Do not mark the card accepted on the strength of a routing preview or a green unrelated check.
+- Maintainer decision (2026-12-08): accept the in-PR synthetic negative controls, together with the executed Hosted CLI tests on the exact candidate, in lieu of a historical Hosted fail-before run. The historical witness remains unverified. No separate evidence PR or mutation of production code is required. See the linked evidence for exact head, CI, and review.
 
 ## Historical outcome
 
