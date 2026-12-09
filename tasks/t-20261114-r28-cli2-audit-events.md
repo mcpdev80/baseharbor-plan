@@ -117,6 +117,6 @@ GitHub confirms PR #1809 merged at 2026-11-24T01:17:06Z; merge commit `840c4a6b6
 
 ## Prüfbefund
 
-- PR #1809 merged 2026-11-24 (head 0f9f45e0, merge 840c4a6b, records.json witness). Zero CI check-runs at merge head; only evidence at old branch head 2dfb66b3. No independent APPROVE found. Card prs list does not include #1809. Closeout requires exact-head CI and independent review.
+- Unabhängiger Review (privater Review-Dienst, exakter Head 0f9f45e0) erteilt REVISE: ApplicationID/Name-Vertauschung in reveal-Audit, Actor-Felder fehlen in recordEnvDestroyAudit, inkonsistente Outcome-Strings, keine End-to-End-Tests der Operations-Wrapper. Keine CI-Runs am exakten Head oder Merge-Commit (0 check-runs, 0 workflow-runs); kleinste offene Entscheidung: ob alte Head-Evidenz (2dfb66b3, run 45278870978 green) genügt oder frische Head-Qualifikation nötig ist.
 
 <!-- public-finding:end -->
