@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-313 · restore-identity regression
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1992"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,16 +26,17 @@ kanban_scope: ["Bestehenden Restore-Regressionstest um Logout-Pfade, Scopes, Cla
 kanban_acceptance: ["Der Pakettest weist nach, dass diese Werte den Backup-Restore-Roundtrip unverändert überstehen."]
 ---
 
-- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
+    **PR:** [baseharbor#1992](https://github.com/mcpdev80/baseharbor/pull/1992)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1992](https://github.com/mcpdev80/baseharbor/pull/1992)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -85,8 +86,6 @@ Cast from hunt H-V39: F6 - no regression test proving identity survives a restor
 
 ## Aktueller Stand
 
-- Identitätsdaten müssen nach der Wiederherstellung unverändert bleiben.
-- Bestehenden Restore-Regressionstest um Logout-Pfade, Scopes, Claims und passwortlose Anmeldung ergänzen.
-- Der Pakettest weist nach, dass diese Werte den Backup-Restore-Roundtrip unverändert überstehen.
+- Der Restore-Identitäts-Regressionstest prüft jetzt die exakte Erhaltung aller Identity-Attribute (Logout-Pfade, Scopes inkl. Default-Scopes, Claims, Passwordless) über den Backup-Restore-Roundtrip; die CI des PR ist grün.
 
 <!-- public-workflow:end -->
