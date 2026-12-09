@@ -135,3 +135,11 @@ PR #1883 remains unaccepted. At head `9bba29c6c6428152ce7183f978fb0d40f798c80e`,
 ## Development reset disposition
 
 PR #1883 needs a corrected Trusted Plan route and fresh qualification before acceptance review.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- Commit 29398c088 already closed card with merge witness 36738cb61b4dd7557b91c0d3bca962b1357e3209 in develop; no further action required
+
+<!-- public-finding:end -->
