@@ -124,3 +124,11 @@ The earlier continuation claim was disproven by this actual Hosted CI result. Im
 - Witness-Produzent abgeleitet aus materialisierte Backend-Quellen (Fail-closed); alle 3 CLI-Stellen + HostContainersDashboards gespeist; Unit+CLI-Grenztests; CI (Selected Runtime/data-capabilities+observability docker+podman) gruene; PR #1993.
 
 <!-- public-workflow:end -->
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- PR #1993 open at fec79a7d; review in progress, no merge witness needed yet
+
+<!-- public-finding:end -->
