@@ -74,6 +74,6 @@ The merged PR reference alone does not establish acceptance. Record the reviewed
 
 ## Prüfbefund
 
-- PR #1971 merged 2026-12-07 (head d8e196508f0a, merge e89cefe2, records.json witness). CI green at exact head (43 checks). No independent APPROVE found on GitHub or in plan repo. No Orca review evidence for this head. Closeout requires independent review APPROVE first.
+- Closeout blocked: no independent APPROVE found for PR #1971 head d8e196508f0a; review queue does not dispatch reviews for merged PRs; independent reviewer role must be commissioned explicitly before plan close.
 
 <!-- public-finding:end -->
