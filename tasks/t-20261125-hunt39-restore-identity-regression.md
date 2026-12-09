@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-313 · restore-identity regression
 priority: ""
@@ -26,13 +26,12 @@ kanban_scope: ["Bestehenden Restore-Regressionstest um Logout-Pfade, Scopes, Cla
 kanban_acceptance: ["Der Pakettest weist nach, dass diese Werte den Backup-Restore-Roundtrip unverändert überstehen."]
 ---
 
-- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
