@@ -140,6 +140,6 @@ PR #1883 needs a corrected Trusted Plan route and fresh qualification before acc
 
 ## Prüfbefund
 
-- APPROVE comment 7455320618 by mcpdev80 (OWNER) at exact head 76b289445d8d found on GitHub. Review confirms FUND-A Podman fix and FUND-B Docker compose fix with guards. CI green at head (44 checks). Podman lifecycle gate skipped (external blocker). Docker FUND-B implemented per review. Closeout path available.
+- Closeout blocked: APPROVE by mcpdev80 (same author as PR) at head 76b289445d8d is not independent; reviewer role must be commissioned for independent review evidence before plan close.
 
 <!-- public-finding:end -->
