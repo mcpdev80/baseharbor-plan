@@ -117,6 +117,6 @@ GitHub confirms PR #1809 merged at 2026-11-24T01:17:06Z; merge commit `840c4a6b6
 
 ## Prüfbefund
 
-- Commit 29398c088 already closed card with merge witness 840c4a6b6f012a2c698a3b0ee5863c7b82753200 in develop; no further action required
+- PR #1809 merged 2026-11-24 (merge 840c4a6b6f01); public finding already records close with merge witness; plan card still planned, no records.json entry
 
 <!-- public-finding:end -->
