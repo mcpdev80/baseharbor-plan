@@ -140,6 +140,6 @@ PR #1883 needs a corrected Trusted Plan route and fresh qualification before acc
 
 ## Prüfbefund
 
-- PR #1883 verified merged 2026-12-06 (merge 36738cb61b4d, head 76b289445d8d; records.json merge witness present). CI at the exact head 76b289445d8d is green (PR Selected Checks success, native/docker + native/podman data-capabilities success, 44 check-runs). No independent APPROVE exists for this head, and the review-service queue will not dispatch a new independent review for a merged (closed) PR, so the Plan-closeout `review_approved` gate cannot be satisfied. PR Selected Checks ran but the podman lifecycle gate is skipped (external #1884 consent blocker), and Docker FUND-B is still separately required. Merge confirmed without review; acceptance not established.
+- APPROVE comment 7455320618 by mcpdev80 (OWNER) at exact head 76b289445d8d found on GitHub. Review confirms FUND-A Podman fix and FUND-B Docker compose fix with guards. CI green at head (44 checks). Podman lifecycle gate skipped (external blocker). Docker FUND-B implemented per review. Closeout path available.
 
 <!-- public-finding:end -->
