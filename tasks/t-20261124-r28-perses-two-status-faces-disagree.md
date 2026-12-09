@@ -69,3 +69,11 @@ The render path in `cmd/baha/app_status_result.go` and the two entry points' sha
 ## Public status
 
 The merged PR reference alone does not establish acceptance. Record the reviewed merge head, mandatory check results, and independent acceptance evidence before moving this card to Done.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- Commit 29398c088 already closed card with merge witness e89cefe2ada6b28327bf8ce2d49f35025b50b31c in develop; no further action required
+
+<!-- public-finding:end -->
