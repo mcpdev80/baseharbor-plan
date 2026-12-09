@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-09T10:45:06.177601+00:00",
-  "count": 66,
+  "captured_at": "2026-12-09T12:20:48.560250+00:00",
+  "count": 72,
   "records": {
     "mcpdev80/baseharbor#1750": {
       "base_ref": "develop",
@@ -28,6 +28,16 @@
       "merge_commit": "62f4ab0d673757c0fc258f35dfb85d87e1fa467a",
       "merged_at": "2026-11-22T21:00:24Z",
       "number": 1783,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#1809": {
+      "base_ref": "develop",
+      "head_sha": "0f9f45e0719370a2a417ae7e520d141dd9420ad7",
+      "merge_commit": "840c4a6b6f012a2c698a3b0ee5863c7b82753200",
+      "merged_at": "2026-11-24T01:17:06Z",
+      "number": 1809,
       "repo": "mcpdev80/baseharbor",
       "state": "closed",
       "verdict": "merged"
@@ -172,6 +182,16 @@
       "state": "closed",
       "verdict": "merged"
     },
+    "mcpdev80/baseharbor#1883": {
+      "base_ref": "develop",
+      "head_sha": "76b289445d8d7184f6b308bcd7723827c8f51c75",
+      "merge_commit": "36738cb61b4dd7557b91c0d3bca962b1357e3209",
+      "merged_at": "2026-12-06T09:43:28Z",
+      "number": 1883,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
     "mcpdev80/baseharbor#1887": {
       "base_ref": "develop",
       "head_sha": "43c5c792b66cf80b79df3de327eb621599817419",
@@ -188,6 +208,16 @@
       "merge_commit": "b560e2b12d39dbc75a352495cbebc6e0e5911383",
       "merged_at": "2026-12-04T16:02:02Z",
       "number": 1891,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#1893": {
+      "base_ref": "develop",
+      "head_sha": "be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2",
+      "merge_commit": "36ddaed42d42ed1454538a57d19ae1f621c6a028",
+      "merged_at": "2026-12-08T15:45:21Z",
+      "number": 1893,
       "repo": "mcpdev80/baseharbor",
       "state": "closed",
       "verdict": "merged"
@@ -572,6 +602,16 @@
       "state": "closed",
       "verdict": "merged"
     },
+    "mcpdev80/baseharbor#1971": {
+      "base_ref": "develop",
+      "head_sha": "d8e196508f0a40673cd8234feef5a088f428a8d8",
+      "merge_commit": "e89cefe2ada6b28327bf8ce2d49f35025b50b31c",
+      "merged_at": "2026-12-07T15:29:47Z",
+      "number": 1971,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
     "mcpdev80/baseharbor#1974": {
       "base_ref": "develop",
       "head_sha": "5763fc54a42bd96c4c16b27d5b2dcde9b3940b77",
@@ -598,6 +638,26 @@
       "merge_commit": "4ea3e2820bdc3af149f4551aa06c4fd19002672b",
       "merged_at": "2026-12-07T19:47:39Z",
       "number": 1980,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#1984": {
+      "base_ref": "develop",
+      "head_sha": "1cf4af32ecaf79c7b1fcf6237f6fc8ff16d657df",
+      "merge_commit": "6e7da9307532097ef3a6660a1de53e28c858c63b",
+      "merged_at": "2026-12-08T13:50:26Z",
+      "number": 1984,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#1985": {
+      "base_ref": "develop",
+      "head_sha": "c1a9561f57bd3ca283f287d786a420cb52381cb7",
+      "merge_commit": "1ed1beac58ba90858d12406f5ef16197b84db27b",
+      "merged_at": "2026-12-08T17:55:23Z",
+      "number": 1985,
       "repo": "mcpdev80/baseharbor",
       "state": "closed",
       "verdict": "merged"

@@ -117,6 +117,6 @@ GitHub confirms PR #1809 merged at 2026-11-24T01:17:06Z; merge commit `840c4a6b6
 
 ## Prüfbefund
 
-- PR #1809 merged 2026-11-24 (merge 840c4a6b6f01); public finding already records close with merge witness; plan card still planned, no records.json entry
+- PR #1809 verified merged 2026-11-24 (merge 840c4a6b6f012a2c698a3b0ee5863c7b82753200, head 0f9f45e0719370a2a417ae7e520d141dd9420ad7; records.json merge witness present). No independent APPROVE and no CI checks at the exact head: the merge head `0f9f45e0` has 0 check-runs on GitHub (HEAD is develop `c9ee9710`, the same base), so the Plan-closeout gate `required CI not green on merged PR head` cannot be satisfied. Merge confirmed; acceptance not established.
 
 <!-- public-finding:end -->

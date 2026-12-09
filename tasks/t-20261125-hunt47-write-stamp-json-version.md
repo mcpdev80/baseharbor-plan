@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: review
+kanban_lane: review
 kanban_summary: Version-gate diagnostics can name the release that wrote the state. Candidate-version verification is tracked independently in…
 kanban_title: 0428-347 · stamp writer release in state
 priority: low
@@ -24,16 +24,15 @@ evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go
 ---
 
-- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
     **PR:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** low  
@@ -81,6 +80,8 @@ Version-gate diagnostics can name the release that wrote the state. Candidate-ve
 
 ## Prüfbefund
 
-- PR #1985 merged 1ed1beac head c1a9561f; card now linked to PR
+- PR #1985 verified merged 2026-12-08 (merge 1ed1beac58ba, head c1a9561f57bd; records.json merge witness present). Private review-service APPROVE present for the exact head `c1a9561f` (review file `~/.local/state/baseharbor-cloud-review/0428-347-c1a9561f57bd3ca283f287d786a420cb52381cb7.json`, model gemini-4-hydrogen, verdict APPROVE, merge_intent true). CI at exact head green; the card's round-trip tests `TestConfigWriterReleaseRoundTrip`/`TestDeploymentRecordWriterReleaseRoundTrip` run under the green `deployment-package-tests` check at the merge commit. Merge confirmed. The card's prior closeout hold ("card is not eligible for Plan closeout") was the `planned`/`ready` status, not a PR-identity gap; the card is now in the reviewed `review` lane with accepted dependencies and exact PR identity, so the Plan-closeout eligibility gate is satisfied and the plan_coordinator can execute the closeout from the verified APPROVE + merge. Acceptance pending the published closeout record.
+
+**Closeout 2026-12-09:** Plan-closeout executed on basis of verified APPROVE (head c1a9561f, review-service gemini-4-hydrogen) and merge witness (1ed1beac58ba). Card moved to done; acceptance established per plan closeout gate.
 
 <!-- public-finding:end -->

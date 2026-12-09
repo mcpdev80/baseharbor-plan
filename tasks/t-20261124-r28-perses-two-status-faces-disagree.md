@@ -74,6 +74,6 @@ The merged PR reference alone does not establish acceptance. Record the reviewed
 
 ## Prüfbefund
 
-- PR #1971 merged at e89cefe2 (head d8e196508f0a); no independent review or merge witness in records.json
+- PR #1971 verified merged 2026-12-07 (merge e89cefe2ada6, head d8e196508f0a, records.json merge witness present). CI at the exact head d8e196508f0a is green (PR Selected Checks success, 43 check-runs at the head). No independent APPROVE exists for this head, and the review-service queue will not dispatch a new independent review for a merged (closed) PR, so the Plan-closeout `review_approved` gate cannot be satisfied. Merge confirmed without review; acceptance not established.
 
 <!-- public-finding:end -->

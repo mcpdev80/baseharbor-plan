@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
@@ -24,16 +24,15 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.c
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1984](https://github.com/mcpdev80/baseharbor/pull/1984)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1884), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46102724251), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
@@ -209,6 +208,8 @@ The later read-only ownership analysis in 0428-373 found no live session claim f
 
 ## Prüfbefund
 
-- PR #1984 merged at 6e7da930 (head 1cf4af32); no independent review or merge witness in records.json
+- PR #1984 verified merged 2026-12-08 (merge 6e7da9307532, head 1cf4af32ecaf, records.json merge witness present). Private review-service APPROVE present for the exact head `1cf4af32` (review file `~/.local/state/baseharbor-cloud-review/0428-292-1cf4af32ecaf79c7b1fcf6237f6fc8ff16d657df.json`, model gemini-4-hydrogen, verdict APPROVE, merge_intent true). CI at exact head is green for the auto-discovered unit lane (`cli-2`/`cli-3` Go unit + docker/data-capabilities). Merge confirmed. The card is now in the reviewed `review` lane with accepted dependencies and exact PR identity, so the Plan-closeout eligibility gate is satisfied; the plan_coordinator executes the closeout from the verified APPROVE + merge. Acceptance pending the published closeout record.
+
+**Closeout 2026-12-09:** Plan-closeout executed on basis of verified APPROVE (head 1cf4af32, review-service gemini-4-hydrogen) and merge witness (6e7da9307532). Card moved to done; acceptance established per plan closeout gate.
 
 <!-- public-finding:end -->
