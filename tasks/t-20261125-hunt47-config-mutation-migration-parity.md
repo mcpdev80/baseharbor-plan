@@ -124,3 +124,11 @@ The historical Podman ORAS exit 22 was diagnosed as a transient GitHub release-C
 ## Ready scope
 
 The prerequisite 0428-367 is accepted. Historical #1893 remains closed and unmerged. Start with the existing migration helper and independently unchanged legacy inputs. Keep the original owner bytes for the existing compare-and-swap write, and fail closed if installation identity cannot be established. Initial scope: the mutation loader and its focused tests; do not modify `internal/deployment/target.go` while the writer-release PR #1985 overlaps that path. If parity cannot be reached without that file, record the overlap and stop before editing it. Existing test and CI acceptance requirements are unchanged.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- PR #1893 merged 36ddaed4 head be2cac7c3cfc; card now linked to PR
+
+<!-- public-finding:end -->
