@@ -9,33 +9,36 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "destroy --all removes every volume in the selected installation's destruction scope, including volumes labeled for recovery or…"
 kanban_title: 0428-329 · tighten recovery/backup match
 priority: ""
 depends_on: [t-20261206-trusted-volume-inventory-ci-catalog]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1861", "mcpdev80/baseharbor#1926"]
+prs: ["mcpdev80/baseharbor#1970"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "PR #1926 closed without merge on 2026-12-04 at head 158e1279be10967c8f50eaf7f0be8deba4691d4b; its remote branch is retained. Its four-file diff included internal/runtime/manual_repro_0428_329_test.go beyond the approved three-file scope, and run 46632962916 failed Trusted Plan before Docker/Podman qualification. Preserve the product requirement and approved scope; keep 0428-329 Planned for a later correctly scoped implementation."
+kanban_followup_needed: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md", "https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b"]
+kanban_scope: [Exakten Vergleich der Recovery- und Backup-Label-Schlüssel beibehalten.]
+kanban_acceptance: [Volume-Auswahl mit den betroffenen Pakettests nachweisen.]
 ---
 
-- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **PR:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
+    **PR:** [baseharbor#1970](https://github.com/mcpdev80/baseharbor/pull/1970)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md), [proof 6](https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261206-trusted-volume-inventory-ci-catalog](t-20261206-trusted-volume-inventory-ci-catalog.md)  
 **Priority:** not set  
-**PRs:** [baseharbor#1861](https://github.com/mcpdev80/baseharbor/pull/1861), [baseharbor#1926](https://github.com/mcpdev80/baseharbor/pull/1926)  
+**PRs:** [baseharbor#1970](https://github.com/mcpdev80/baseharbor/pull/1970)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -108,3 +111,13 @@ Core #1926 closed unmerged with head `158e1279be10967c8f50eaf7f0be8deba4691d4b`;
 ## Separate trusted catalog prerequisite — 2026-12-06
 
 The missing trusted minimum for `internal/runtime/repository_volume_inventory.go` is tracked separately in [0428-428](t-20261206-trusted-volume-inventory-ci-catalog.md). That task owns exactly `scripts/pr-gate-coverage.json` and `scripts/pr-native-source-minima.json`. Keep those files out of this product task and integrate their reviewed catalog-only candidate into `develop` before preparing the product candidate. The existing mixed product/catalog PR #1970 receives no exact-tree exception.
+
+<!-- public-workflow:begin -->
+
+## Aktueller Stand
+
+- Bestehenden PR konfliktfrei mit develop zusammenführen.
+- Exakten Vergleich der Recovery- und Backup-Label-Schlüssel beibehalten.
+- Volume-Auswahl mit den betroffenen Pakettests nachweisen.
+
+<!-- public-workflow:end -->
