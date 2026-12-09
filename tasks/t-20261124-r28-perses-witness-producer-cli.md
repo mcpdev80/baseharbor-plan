@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Make the configured verdict of PersesBackendWitness reachable through real observation instead of a hard-coded empty witness.…
 kanban_title: 0428-265 · backend witness never proven
 priority: ""
@@ -21,15 +21,18 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_followup_needed: "Trusted Plan cannot select checks before scripts/pr-gate-coverage.json binds internal/metrics/perses_dashboards_hosts.go to its trusted source coverage row. The cmd/baha status sources at scripts/pr-gate-plan.py:1420-1424 also remain unresolved."
+kanban_followup_needed: ""
+kanban_scope: ["Einstieg: Witness-Produzent in internal/metrics (neben PersesBackendSignalWitness), CLI-Anbindung in cmd/baha/app_status_result.go und cmd/baha/perses_lifecycle.go."]
+kanban_acceptance: ["Abnahme: Unit-Tests belegen Positivfall (materialisierte Quelle =&gt; konfiguriert) und Negativfall (fehlend/verweigert =&gt; unerreichbar); alle bestehenden Witness-/Dashboard-Regressionen bleiben grün."]
 ---
 
-- [ ] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261119-r28-perses-status-backend-witness](t-20261119-r28-perses-status-backend-witness.md)  
 **Required by:** [t-20261124-r28-app-status-unauthorized-live-probe](t-20261124-r28-app-status-unauthorized-live-probe.md), [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md)  
@@ -113,3 +116,13 @@ The earlier continuation claim was disproven by this actual Hosted CI result. Im
 +            require(CLI_PACKAGE_CHECKS + CODE_CHECKS + CLI_CHECKS + WIZARD_BASE_CHECKS)
 +        elif path.startswith('cmd/baha/') and path.endswith('.go'):
 ```
+
+<!-- public-workflow:begin -->
+
+## Aktueller Stand
+
+- Ziel: Der dreistufige Backend-Zeuge (konfiguriert/nicht konfiguriert/unerreichbar) im Perses-Status spiegelt den echten Zustand: pro Backend zählt nur die eigene, materialisierte Quelle, alles andere bleibt fail-closed.
+- Einstieg: Witness-Produzent in internal/metrics (neben PersesBackendSignalWitness), CLI-Anbindung in cmd/baha/app_status_result.go und cmd/baha/perses_lifecycle.go.
+- Abnahme: Unit-Tests belegen Positivfall (materialisierte Quelle =&gt; konfiguriert) und Negativfall (fehlend/verweigert =&gt; unerreichbar); alle bestehenden Witness-/Dashboard-Regressionen bleiben grün.
+
+<!-- public-workflow:end -->
