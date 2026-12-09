@@ -74,6 +74,6 @@ The merged PR reference alone does not establish acceptance. Record the reviewed
 
 ## Prüfbefund
 
-- Closeout blocked: no independent APPROVE found for PR #1971 head d8e196508f0a; review queue does not dispatch reviews for merged PRs; independent reviewer role must be commissioned explicitly before plan close.
+- Unabhängiger Review (privater Review-Dienst, exakter Head d8e19650) erteilt REVISE: cmd/baha-Test nutzt Co-Fill-Helfer statt gescripteter Partial-Gap-Probe (Anforderung 1), metrics-Test ruft derivePersesStatusFaces direkt statt PersesStatusFaces (Einzel-Probe-Nachweis fehlt); Doku-Kommentar widerspricht Code. CI am Head grün (43 Checks).
 
 <!-- public-finding:end -->
