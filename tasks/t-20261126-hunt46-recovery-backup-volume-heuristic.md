@@ -24,6 +24,7 @@ kanban_followup_needed: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1861", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor/pull/1926", "https://github.com/mcpdev80/baseharbor/actions/runs/46632962916", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md", "https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b"]
 kanban_scope: [Exakten Vergleich der Recovery- und Backup-Label-Schlüssel beibehalten.]
 kanban_acceptance: [Volume-Auswahl mit den betroffenen Pakettests nachweisen.]
+merge_heads: ["mcpdev80/baseharbor#1970@e748d83c01b033f126423b7365b974f72a7ba6c6"]
 ---
 
 - [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
@@ -115,6 +116,6 @@ The missing trusted minimum for `internal/runtime/repository_volume_inventory.go
 
 ## Aktueller Stand
 
-- PR mit aktuellem develop zusammengeführt; CI am neuen Head vollständig grün, inklusive Docker-/Podman-Daten-Capabilities. Übergabe an den Reviewer.
+- PR #1970: unabhängige Prüfung und Pflicht-CI am exakten Stand bestätigt.
 
 <!-- public-workflow:end -->
