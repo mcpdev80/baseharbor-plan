@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 4 |
-| review | 1 |
+| active | 3 |
+| review | 2 |
 | wait | 3 |
 | blocked | 2 |
 | ready | 6 |
@@ -27,13 +27,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261124-r28-perses-state-spelling-drift](../tasks/t-20261124-r28-perses-state-spelling-drift.md) | The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. | active | normal | — | [t-20261124-r28-perses-witness-producer-cli](../tasks/t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](../tasks/t-20261124-r28-perses-backend-status-real-probe.md) | — |
 | [t-20261124-r28-perses-two-status-faces-disagree](../tasks/t-20261124-r28-perses-two-status-faces-disagree.md) | perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. | active | not set | — | [t-20261124-r28-perses-backend-status-real-probe](../tasks/t-20261124-r28-perses-backend-status-real-probe.md) | [baseharbor#1971](https://github.com/mcpdev80/baseharbor/pull/1971) |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | 0428 hunt H-V43: hunt43-env-leak-disk | active | not set | — | — | [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883) |
-| [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | active | not set | — | [t-20261206-trusted-volume-inventory-ci-catalog](../tasks/t-20261206-trusted-volume-inventory-ci-catalog.md) | [baseharbor#1970](https://github.com/mcpdev80/baseharbor/pull/1970) |
 
 ## Ready for review
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261116-r28-bug-compose-service-ids](../tasks/t-20261116-r28-bug-compose-service-ids.md) | Preserve Compose service IDs | review | high | codex | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966) |
+| [t-20261126-hunt46-recovery-backup-volume-heuristic](../tasks/t-20261126-hunt46-recovery-backup-volume-heuristic.md) | 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) | review | not set | — | [t-20261206-trusted-volume-inventory-ci-catalog](../tasks/t-20261206-trusted-volume-inventory-ci-catalog.md) | [baseharbor#1970](https://github.com/mcpdev80/baseharbor/pull/1970) |
 
 ## Waiting for resources
 

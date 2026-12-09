@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "destroy --all removes every volume in the selected installation's destruction scope, including volumes labeled for recovery or…"
 kanban_title: 0428-329 · tighten recovery/backup match
 priority: ""
@@ -26,14 +26,14 @@ kanban_scope: [Exakten Vergleich der Recovery- und Backup-Label-Schlüssel beibe
 kanban_acceptance: [Volume-Auswahl mit den betroffenen Pakettests nachweisen.]
 ---
 
-- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/active #view/active #kind/task
+- [ ] t-20261126-hunt46-recovery-backup-volume-heuristic · 0428 hunt H-V46: recovery/backup volume preservation uses a case-insensitive substring search (medium) #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1970](https://github.com/mcpdev80/baseharbor/pull/1970)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1861), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1926), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-329-w508-r3-handoff.md), [proof 6](https://github.com/mcpdev80/baseharbor/commit/158e1279be10967c8f50eaf7f0be8deba4691d4b)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261206-trusted-volume-inventory-ci-catalog](t-20261206-trusted-volume-inventory-ci-catalog.md)  
 **Priority:** not set  
@@ -115,8 +115,6 @@ The missing trusted minimum for `internal/runtime/repository_volume_inventory.go
 
 ## Aktueller Stand
 
-- Bestehenden PR konfliktfrei mit develop zusammenführen.
-- Exakten Vergleich der Recovery- und Backup-Label-Schlüssel beibehalten.
-- Volume-Auswahl mit den betroffenen Pakettests nachweisen.
+- PR mit aktuellem develop zusammengeführt; CI am neuen Head vollständig grün, inklusive Docker-/Podman-Daten-Capabilities. Übergabe an den Reviewer.
 
 <!-- public-workflow:end -->
