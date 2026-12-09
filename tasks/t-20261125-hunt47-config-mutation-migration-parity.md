@@ -8,35 +8,37 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1893"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: "accepted"
 kanban_followup_needed: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/commit/36ddaed42d42ed1454538a57d19ae1f621c6a028"]
+merge_heads: ["mcpdev80/baseharbor#1893@36ddaed42d42ed1454538a57d19ae1f621c6a028"]
 ---
 
-- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
+- [x] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Priority:** low  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
+    **Owner:** unassigned · **Priority:** low  
+    **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 2](https://github.com/mcpdev80/baseharbor/commit/36ddaed42d42ed1454538a57d19ae1f621c6a028)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
+**Owner:** unassigned  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 
 <!-- /generated:links -->
 

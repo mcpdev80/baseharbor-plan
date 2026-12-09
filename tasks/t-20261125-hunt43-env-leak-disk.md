@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Prevent secret-bearing ambient process environment values from being expanded into Podman Quadlet service .env files or passed…
 kanban_title: 0428-316 · hunt43-env-leak-disk
 priority: ""
@@ -19,22 +19,22 @@ prs: ["mcpdev80/baseharbor#1883"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor/actions/runs/46793991990", "https://github.com/mcpdev80/baseharbor/actions/runs/47577085763", "https://github.com/mcpdev80/baseharbor/commit/36738cb61b4dd7557b91c0d3bca962b1357e3209"]
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.com/mcpdev80/baseharbor/commit/36738cb61b4dd7557b91c0d3bca962b1357e3209"]
 merge_heads: ["mcpdev80/baseharbor#1883@36738cb61b4dd7557b91c0d3bca962b1357e3209"]
 active_pr: 1883
-head_sha: 9bba29c6c6428152ce7183f978fb0d40f798c80e
+head_sha: 36738cb61b4dd7557b91c0d3bca962b1357e3209
 progress_source: symphony
 ---
 
-- [ ] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/active #view/active #kind/task
+- [x] t-20261125-hunt43-env-leak-disk · 0428 hunt H-V43: hunt43-env-leak-disk #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46793991990), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47577085763), [proof 4](https://github.com/mcpdev80/baseharbor/commit/36738cb61b4dd7557b91c0d3bca962b1357e3209)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor/commit/36738cb61b4dd7557b91c0d3bca962b1357e3209)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  

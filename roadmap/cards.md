@@ -17,7 +17,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 321/433 · **Blocked:** 1 · **Waiting:** 25  
+    **Accepted tasks:** 326/432 · **Blocked:** 1 · **Waiting:** 23  
     **Blocker:** [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) — Await Core follow-up 0428-423 for the missing explicit cross-checkout application-attachment path; then continue this card's bounded Demo fixture and Docker/ro…  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 

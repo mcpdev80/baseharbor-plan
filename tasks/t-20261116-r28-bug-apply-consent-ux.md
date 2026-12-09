@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Interactive baha app apply accepted [y/N] y but then required re-execution with --confirm-candidate; baha app apply j-commerce…"
 kanban_title: 0428-292 · Clarify apply candidate consen
 priority: normal
@@ -19,23 +19,24 @@ prs: ["mcpdev80/baseharbor#1984"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46102724251", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1984", "https://github.com/mcpdev80/baseharbor/commit/6e7da9307532097ef3a6660a1de53e28c858c63b"]
+merge_heads: ["mcpdev80/baseharbor#1984@6e7da9307532097ef3a6660a1de53e28c858c63b"]
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [x] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1984](https://github.com/mcpdev80/baseharbor/pull/1984)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1884), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46102724251), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1984), [proof 2](https://github.com/mcpdev80/baseharbor/commit/6e7da9307532097ef3a6660a1de53e28c858c63b)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1984](https://github.com/mcpdev80/baseharbor/pull/1984)  
 **Source:** 
