@@ -24,6 +24,7 @@ evidence: []
 kanban_followup_needed: ""
 kanban_scope: ["Bestehenden Restore-Regressionstest um Logout-Pfade, Scopes, Claims und passwortlose Anmeldung ergänzen."]
 kanban_acceptance: ["Der Pakettest weist nach, dass diese Werte den Backup-Restore-Roundtrip unverändert überstehen."]
+merge_heads: ["mcpdev80/baseharbor#1992@955584d5777f46064a9ceefad7ef85c0bc5e5236"]
 ---
 
 - [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/review #view/review #kind/task
@@ -86,7 +87,7 @@ Cast from hunt H-V39: F6 - no regression test proving identity survives a restor
 
 ## Aktueller Stand
 
-- Der Restore-Identitäts-Regressionstest prüft jetzt die exakte Erhaltung aller Identity-Attribute (Logout-Pfade, Scopes inkl. Default-Scopes, Claims, Passwordless) über den Backup-Restore-Roundtrip; die CI des PR ist grün.
+- PR #1992: unabhängige Prüfung und Pflicht-CI am exakten Stand bestätigt.
 
 <!-- public-workflow:end -->
 
