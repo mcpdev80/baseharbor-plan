@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "One canonical spelling per state across every Perses status field. Witnessed on develop 3ebfb90d, all in the same JSON output…"
 kanban_title: 0428-267 · three spellings one state
 priority: normal
 depends_on: [t-20261124-r28-perses-witness-producer-cli, t-20261124-r28-perses-backend-status-real-probe]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1995"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,17 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/active #view/active #area/cli #area/docs #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/review #view/review #area/cli #area/docs #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
     **Priority:** normal  
+    **PR:** [baseharbor#1995](https://github.com/mcpdev80/baseharbor/pull/1995)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1995](https://github.com/mcpdev80/baseharbor/pull/1995)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -73,6 +74,6 @@ On the current develop commit, enumerate the actual producer and consumer fields
 
 ## Aktueller Stand
 
-- Bearbeitung begonnen.
+- Alle drei Perses-Statusfelder emittieren jetzt das kanonische Vokabular not_configured/configured_unverified/verified; neue Regression prüft beide Status-FLächen; PR #1995 mit grüner CI (alle 26 aktiven Checks).
 
 <!-- public-workflow:end -->
