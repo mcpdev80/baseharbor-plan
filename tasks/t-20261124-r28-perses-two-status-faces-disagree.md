@@ -74,6 +74,6 @@ The merged PR reference alone does not establish acceptance. Record the reviewed
 
 ## Prüfbefund
 
-- Commit 29398c088 already closed card with merge witness e89cefe2ada6b28327bf8ce2d49f35025b50b31c in develop; no further action required
+- PR #1971 merged at e89cefe2; no independent review or merge witness in records.json
 
 <!-- public-finding:end -->
