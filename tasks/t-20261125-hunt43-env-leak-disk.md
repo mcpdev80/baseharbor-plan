@@ -140,6 +140,6 @@ PR #1883 needs a corrected Trusted Plan route and fresh qualification before acc
 
 ## Prüfbefund
 
-- Commit 29398c088 already closed card with merge witness 36738cb61b4dd7557b91c0d3bca962b1357e3209 in develop; no further action required
+- PR #1883 has independent owner review at 76b289445; merge witness missing from records.json
 
 <!-- public-finding:end -->
