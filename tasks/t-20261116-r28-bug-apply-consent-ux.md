@@ -209,6 +209,6 @@ The later read-only ownership analysis in 0428-373 found no live session claim f
 
 ## Prüfbefund
 
-- PR #1984 merged at 6e7da930; no independent review or merge witness in records.json
+- PR #1984 merged at 6e7da930 (head 1cf4af32); no independent review or merge witness in records.json
 
 <!-- public-finding:end -->
