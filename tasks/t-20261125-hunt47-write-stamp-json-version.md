@@ -76,3 +76,11 @@ Version-gate diagnostics can name the release that wrote the state. Candidate-ve
 
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-8 LIVE at intake with the corrected premise note: the two human formats ALREADY differ (main.go:139 vs commands.go:205) and `verifyCandidateVersion` matches the commands.go form — today consistent; the brittleness and the missing writer stamp are the defect. All file:line cites re-verified at 99d9ddebc.
 - Current state, branch, PR and evidence links. Newest first.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- PR #1985 merged 1ed1beac head c1a9561f; card now linked to PR
+
+<!-- public-finding:end -->
