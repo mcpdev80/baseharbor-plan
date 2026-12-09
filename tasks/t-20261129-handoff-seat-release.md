@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
 kanban_title: 0428-354 · safe handoff-based lane
 priority: "high"
@@ -26,15 +26,14 @@ kanban_scope: [Einstiegspunkt für die Formatreparatur ist scripts/receipt_write
 kanban_acceptance: ["Abnahme erfolgt über grüne fokussierte Receipt-Tests, fehlerfreie go vet- und go build-Läufe sowie parallele Dokumentationsbeispiele, die den Zwei-Felder-Datensatz unverändert widerspiegeln."]
 ---
 
-- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
+- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/active #view/active #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-bound-id-real-codeman-proof.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-candidate-review-boundary.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-automation-runtime-disposition.md), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-seat-release-automation-correction.md), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-shared-codeman-state-risk.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-state-reconcile-and-preliminary-triage.md), [proof 13](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-flash-writer-cause-confirmed.md), [proof 14](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-installed-cli-and-prfree-review.md), [proof 15](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-review-verification-2252.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
