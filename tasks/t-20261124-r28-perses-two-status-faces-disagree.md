@@ -74,6 +74,6 @@ The merged PR reference alone does not establish acceptance. Record the reviewed
 
 ## Prüfbefund
 
-- PR #1971 merged at e89cefe2; no independent review or merge witness in records.json
+- PR #1971 merged at e89cefe2 (head d8e196508f0a); no independent review or merge witness in records.json
 
 <!-- public-finding:end -->
