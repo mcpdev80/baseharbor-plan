@@ -89,3 +89,11 @@ Cast from hunt H-V39: F6 - no regression test proving identity survives a restor
 - Der Restore-Identitäts-Regressionstest prüft jetzt die exakte Erhaltung aller Identity-Attribute (Logout-Pfade, Scopes inkl. Default-Scopes, Claims, Passwordless) über den Backup-Restore-Roundtrip; die CI des PR ist grün.
 
 <!-- public-workflow:end -->
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- PR #1992 merged at 8c235f8a; independent review and merge witness missing from records.json
+
+<!-- public-finding:end -->
