@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Make the configured verdict of PersesBackendWitness reachable through real observation instead of a hard-coded empty witness.…
 kanban_title: 0428-265 · backend witness never proven
 priority: ""
 depends_on: [t-20261119-r28-perses-status-backend-witness]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1993"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,17 +26,18 @@ kanban_scope: ["Einstieg: Witness-Produzent in internal/metrics (neben PersesBac
 kanban_acceptance: ["Abnahme: Unit-Tests belegen Positivfall (materialisierte Quelle =&gt; konfiguriert) und Negativfall (fehlend/verweigert =&gt; unerreichbar); alle bestehenden Witness-/Dashboard-Regressionen bleiben grün."]
 ---
 
-- [ ] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/active #view/active #area/cli #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/review #view/review #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
+    **PR:** [baseharbor#1993](https://github.com/mcpdev80/baseharbor/pull/1993)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261119-r28-perses-status-backend-witness](t-20261119-r28-perses-status-backend-witness.md)  
 **Required by:** [t-20261124-r28-app-status-unauthorized-live-probe](t-20261124-r28-app-status-unauthorized-live-probe.md), [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md)  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1993](https://github.com/mcpdev80/baseharbor/pull/1993)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -120,8 +121,6 @@ The earlier continuation claim was disproven by this actual Hosted CI result. Im
 
 ## Aktueller Stand
 
-- Ziel: Der dreistufige Backend-Zeuge (konfiguriert/nicht konfiguriert/unerreichbar) im Perses-Status spiegelt den echten Zustand: pro Backend zählt nur die eigene, materialisierte Quelle, alles andere bleibt fail-closed.
-- Einstieg: Witness-Produzent in internal/metrics (neben PersesBackendSignalWitness), CLI-Anbindung in cmd/baha/app_status_result.go und cmd/baha/perses_lifecycle.go.
-- Abnahme: Unit-Tests belegen Positivfall (materialisierte Quelle =&gt; konfiguriert) und Negativfall (fehlend/verweigert =&gt; unerreichbar); alle bestehenden Witness-/Dashboard-Regressionen bleiben grün.
+- Witness-Produzent abgeleitet aus materialisierte Backend-Quellen (Fail-closed); alle 3 CLI-Stellen + HostContainersDashboards gespeist; Unit+CLI-Grenztests; CI (Selected Runtime/data-capabilities+observability docker+podman) gruene; PR #1993.
 
 <!-- public-workflow:end -->
