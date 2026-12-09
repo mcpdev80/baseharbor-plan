@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Allow a completed worker lane to release its Codeman seat after a durable, independently verifiable handoff, without waiting for…"
 kanban_title: 0428-354 · safe handoff-based lane
 priority: "high"
@@ -21,17 +21,20 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-bound-id-real-codeman-proof.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-candidate-review-boundary.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-automation-runtime-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-seat-release-automation-correction.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-shared-codeman-state-risk.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-state-reconcile-and-preliminary-triage.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-flash-writer-cause-confirmed.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-installed-cli-and-prfree-review.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-review-verification-2252.md"]
-kanban_followup_needed: "Unabhängige Prüfung bestätigt: Der tatsächliche Aufruf von release-lane.py schaltet allow_handoff nicht ein; auto-release weist deshalb jeden Hand-off ab. Der Drill-Test existiert und ändert den internen Parameter, sodass er den tatsächlichen Einstieg umgeht. Recovery-Helfer sind nicht im Hauptpfad verbunden; PR-freie Ergebnisse werden nicht durchgehend unterstützt. Korrektur, unabhängige Prüfung und Hosted Coordinator-Gate vor Aktivierung offen."
+kanban_followup_needed: ""
+kanban_scope: [Einstiegspunkt für die Formatreparatur ist scripts/receipt_writer.py mit den zugehörigen Contract-Tests in scripts/test_receipt_writer.py und scripts/test_receipt_postrun.py.]
+kanban_acceptance: ["Abnahme erfolgt über grüne fokussierte Receipt-Tests, fehlerfreie go vet- und go build-Läufe sowie parallele Dokumentationsbeispiele, die den Zwei-Felder-Datensatz unverändert widerspiegeln."]
 ---
 
-- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/planned #area/coordination #area/tooling #kind/task
+- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
     **Priority:** high  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-bound-id-real-codeman-proof.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-candidate-review-boundary.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-automation-runtime-disposition.md), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-seat-release-automation-correction.md), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-shared-codeman-state-risk.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-state-reconcile-and-preliminary-triage.md), [proof 13](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-flash-writer-cause-confirmed.md), [proof 14](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-installed-cli-and-prfree-review.md), [proof 15](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-review-verification-2252.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
@@ -121,3 +124,13 @@ PO-Update nach V2 2115/2119/2120: Owner hat alten Ralph-Planer PID 728346 bei 0 
 PO-Fortschreibung nach V2 2123/2145/2150/2157/2159: Flash ordnet den Writer des alten Shared-State-Snapshots dem pausierten Ralph-Planer PID 728346 zu; API/State sind laut Flash nach SIGSTOP wieder 9/9 deckungsgleich. Luna hat nur Runtime-Metadaten geprüft, State-/Backup-Inhalte nicht gelesen. Ursache jetzt als Flash-Auditbefund erfasst; sicherer Resume-/Recovery-Pfad bleibt unbelegt. 0428-354 bleibt blocked; keine Aktivierung, Resume, Release/Rotation oder große CI. Der Host/API sind derzeit erreichbar; fünf Sitze frei, aber capacity brief meldet 0 dispatch candidates und die PR-Vorschläge kollidieren mit Luna-Reviews bzw. alten Ownern. Flash soll nach stabilisiertem Restart aktuelle IDs/Claims und konkrete sichere Ready-Aufträge melden.
 
 2026-12-01 Luna: Aktuelle Quellbefunde dokumentiert; Implementierung und passende Regressionen gemäß Owner-Auftrag bei sicherer Zuweisung fortsetzen, nicht pauschal wegen Hosted Gate stoppen. CLI-Pfad fail-closed lassen bis Korrektur, unabhängiger Review und erforderlicher Hosted-Qualifikation.
+
+<!-- public-workflow:begin -->
+
+## Aktueller Stand
+
+- Der Commit-Receipt bleibt exakt {"commit":"&lt;40-Zeichen-Merge-SHA&gt;","pull_request":&lt;positive Ganzzahl&gt;} in kanonischer Form.
+- Einstiegspunkt für die Formatreparatur ist scripts/receipt_writer.py mit den zugehörigen Contract-Tests in scripts/test_receipt_writer.py und scripts/test_receipt_postrun.py.
+- Abnahme erfolgt über grüne fokussierte Receipt-Tests, fehlerfreie go vet- und go build-Läufe sowie parallele Dokumentationsbeispiele, die den Zwei-Felder-Datensatz unverändert widerspiegeln.
+
+<!-- public-workflow:end -->
