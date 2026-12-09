@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Align the baha app status --json Perses probe with the operator-context contract. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-266 · status probes without operator
 priority: high
@@ -19,21 +19,23 @@ prs: ["mcpdev80/baseharbor#1994"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1994"]
 merge_heads: ["mcpdev80/baseharbor#1994@e727f6f47f6e5fe1fcfdcb83fca1f3e6aac2cd1a"]
 ---
 
-- [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/review #view/review #area/cli #area/observability #kind/bug
+- [x] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/observability #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1994](https://github.com/mcpdev80/baseharbor/pull/1994)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1994)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1994](https://github.com/mcpdev80/baseharbor/pull/1994)  
 **Source:** 
@@ -77,6 +79,6 @@ On the current develop commit, trace the live Perses HTTP call from both `app st
 
 ## Aktueller Stand
 
-- PR #1994: unabhängige Prüfung und Pflicht-CI am exakten Stand bestätigt.
+- PR #1994 nach unabhängiger Prüfung und grüner Pflicht-CI in develop integriert.
 
 <!-- public-workflow:end -->
