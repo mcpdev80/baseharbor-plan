@@ -27,6 +27,7 @@ evidence:
 - [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
+    **PR:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
     **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go)  
     <!-- /generated:card -->
@@ -36,7 +37,7 @@ evidence:
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
 **Source:** 
 <!-- /generated:links -->
 

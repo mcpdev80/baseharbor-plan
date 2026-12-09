@@ -27,6 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 - [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
+    **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
     **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
@@ -36,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deploym
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 
 <!-- /generated:links -->
 
