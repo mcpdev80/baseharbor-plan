@@ -140,6 +140,6 @@ PR #1883 needs a corrected Trusted Plan route and fresh qualification before acc
 
 ## Prüfbefund
 
-- PR #1883 merged at 76b28944 → merge commit 36738cb6; independent review and merge witness missing from records.json
+- PR #1883 merged at 36738cb6 (head 76b28944); independent review and merge witness missing from records.json
 
 <!-- public-finding:end -->
