@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Align the baha app status --json Perses probe with the operator-context contract. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-266 · status probes without operator
 priority: high
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/observability #kind/bug
+- [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/observability #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
 **Priority:** high  

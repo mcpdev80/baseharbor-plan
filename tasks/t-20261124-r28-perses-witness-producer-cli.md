@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Make the configured verdict of PersesBackendWitness reachable through real observation instead of a hard-coded empty witness.…
 kanban_title: 0428-265 · backend witness never proven
 priority: ""
@@ -19,24 +19,27 @@ prs: ["mcpdev80/baseharbor#1993"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1993"]
 kanban_followup_needed: ""
 kanban_scope: ["Einstieg: Witness-Produzent in internal/metrics (neben PersesBackendSignalWitness), CLI-Anbindung in cmd/baha/app_status_result.go und cmd/baha/perses_lifecycle.go."]
 kanban_acceptance: ["Abnahme: Unit-Tests belegen Positivfall (materialisierte Quelle =&gt; konfiguriert) und Negativfall (fehlend/verweigert =&gt; unerreichbar); alle bestehenden Witness-/Dashboard-Regressionen bleiben grün."]
 merge_heads: ["mcpdev80/baseharbor#1993@fec79a7d95ceeadccd8ac3ef8d7fe95420d42d0e"]
 ---
 
-- [ ] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/review #view/review #area/cli #area/metrics #area/observability #kind/bug
+- [x] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1993](https://github.com/mcpdev80/baseharbor/pull/1993)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1993)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261119-r28-perses-status-backend-witness](t-20261119-r28-perses-status-backend-witness.md)  
 **Required by:** [t-20261124-r28-app-status-unauthorized-live-probe](t-20261124-r28-app-status-unauthorized-live-probe.md), [t-20261124-r28-perses-state-spelling-drift](t-20261124-r28-perses-state-spelling-drift.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1993](https://github.com/mcpdev80/baseharbor/pull/1993)  
 **Source:** 
@@ -122,7 +125,7 @@ The earlier continuation claim was disproven by this actual Hosted CI result. Im
 
 ## Aktueller Stand
 
-- PR #1993: unabhängige Prüfung und Pflicht-CI am exakten Stand bestätigt.
+- PR #1993 nach unabhängiger Prüfung und grüner Pflicht-CI in develop integriert.
 
 <!-- public-workflow:end -->
 
