@@ -112,3 +112,11 @@ status_note: "linked PR #1809 MERGED on develop - close-disposition (resolution+
 ## Stale Ready disposition (2026-12-02)
 
 GitHub confirms PR #1809 merged at 2026-11-24T01:17:06Z; merge commit `840c4a6b6f012a2c698a3b0ee5863c7b82753200`, PR head `0f9f45e0719370a2a417ae7e520d141dd9420ad7`. This card is no longer worker work and has been removed from Ready. Merge alone does not establish acceptance: PR body states implementation and gate not yet collected; current GitHub review is PENDING and merge-commit status has no checks. No accepted/closed status is asserted.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- Commit 29398c088 already closed card with merge witness 840c4a6b6f012a2c698a3b0ee5863c7b82753200 in develop; no further action required
+
+<!-- public-finding:end -->
