@@ -209,6 +209,6 @@ The later read-only ownership analysis in 0428-373 found no live session claim f
 
 ## Prüfbefund
 
-- Commit 29398c088 already closed card with merge witness 6e7da9307532097ef3a6660a1de53e28c858c63b in develop; no further action required
+- PR #1984 merged at 6e7da930; no independent review or merge witness in records.json
 
 <!-- public-finding:end -->
