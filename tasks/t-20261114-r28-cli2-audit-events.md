@@ -117,6 +117,6 @@ GitHub confirms PR #1809 merged at 2026-11-24T01:17:06Z; merge commit `840c4a6b6
 
 ## Prüfbefund
 
-- PR #1809 merged 2026-11-24 (merge 840c4a6b6f01); public finding already records close with merge witness; plan card still planned, no records.json entry
+- PR #1809 im merged Head 0f9f45e hat 0 CI-Check-Runs; der einzige Nachweis (Run 45278870978) läuft am alten PR-Branch-Head 2dfb66b3, nicht am Merge-Head — exact-head CI am gemergten Stand fehlt.
 
 <!-- public-finding:end -->
