@@ -21,6 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+merge_heads: ["mcpdev80/baseharbor#1995@cf572b3bad429ed65463d2a72251bfa23e43445c"]
 ---
 
 - [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/review #view/review #area/cli #area/docs #area/metrics #area/observability #kind/bug
@@ -74,6 +75,6 @@ On the current develop commit, enumerate the actual producer and consumer fields
 
 ## Aktueller Stand
 
-- Alle drei Perses-Statusfelder emittieren jetzt das kanonische Vokabular not_configured/configured_unverified/verified; neue Regression prüft beide Status-FLächen; PR #1995 mit grüner CI (alle 26 aktiven Checks).
+- PR #1995: unabhängige Prüfung und Pflicht-CI am exakten Stand bestätigt.
 
 <!-- public-workflow:end -->
