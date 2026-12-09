@@ -204,3 +204,11 @@ The later read-only ownership analysis in 0428-373 found no live session claim f
 ## Current candidate
 
 [Core #1984](https://github.com/mcpdev80/baseharbor/pull/1984) is the existing candidate for the J-Commerce CLI fix. Continue on that PR. Keep deployment guidance specific to apply; show, plan, and preflight must not recommend deploying after a lookup miss. Preserve the selected environment in diagnostics. Verify the apply mismatch and read-only miss. A skipped remote-consent job is not acceptance: keep the existing requirement for local and remote proof on the same final head. The hold on historical PR #1918 remains unchanged.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- Commit 29398c088 already closed card with merge witness 6e7da9307532097ef3a6660a1de53e28c858c63b in develop; no further action required
+
+<!-- public-finding:end -->
