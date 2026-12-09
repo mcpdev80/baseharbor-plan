@@ -140,6 +140,6 @@ PR #1883 needs a corrected Trusted Plan route and fresh qualification before acc
 
 ## Prüfbefund
 
-- Unabhängiger Review (privater Review-Dienst, exakter Head 76b28944) erteilt REVISE: 2x HIGH in composeChildEnvironment (Override wird verworfen; Engine-Binding fehlt bei leerer environment-Map), 2x MEDIUM im Podman-Pfad (Wert-Kollision leakt Klartext; Environment=KEY statt referenzierter Ambient-Variable). CI am Head grün (44 Checks). Docker FUND-B bleibt offenes Separate-Feature.
+- Korrektur: Die gemergte PR #1883 enthält den Docker-Compose-Sink-Fix (composeRuntimeCommandEnv, composeChildEnvironment) auf dem Podman-FUND-A-Fix aufgesetzt; der frühere Stand "PR enthält nur Podman-FUND-A" ist überholt. Docker FUND-B bleibt offenes Separate-Feature mit eigenem Kandidaten (w563-0428-316-dockerfundb, 0c4f1ada6, null CI).
 
 <!-- public-finding:end -->
