@@ -21,6 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+merge_heads: ["mcpdev80/baseharbor#1994@e727f6f47f6e5fe1fcfdcb83fca1f3e6aac2cd1a"]
 ---
 
 - [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/review #view/review #area/cli #area/observability #kind/bug
@@ -76,6 +77,6 @@ On the current develop commit, trace the live Perses HTTP call from both `app st
 
 ## Aktueller Stand
 
-- 0428-266 done: the app status --json Perses probe is gated behind the operator-auth seam (fail-closed configured_unverified, no live HTTP for unauthorized callers). cmd/baha + metrics regression added; the availability face fails closed with the full four-panel inventory (card 0428-142). CI Go unit (cli-0..3) + all validations pass; no container tests needed. PR #1994 (0bef58672).
+- PR #1994: unabhängige Prüfung und Pflicht-CI am exakten Stand bestätigt.
 
 <!-- public-workflow:end -->
