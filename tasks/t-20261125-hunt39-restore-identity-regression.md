@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-313 · restore-identity regression
 priority: ""
@@ -21,15 +21,18 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_followup_needed: "The current task scope and acceptance are placeholders. Establish concrete product scope and acceptance evidence before assigning implementation."
+kanban_followup_needed: ""
+kanban_scope: ["Bestehenden Restore-Regressionstest um Logout-Pfade, Scopes, Claims und passwortlose Anmeldung ergänzen."]
+kanban_acceptance: ["Der Pakettest weist nach, dass diese Werte den Backup-Restore-Roundtrip unverändert überstehen."]
 ---
 
-- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
@@ -78,3 +81,13 @@ One or two sentences: the observable outcome.
 ## Task
 
 Cast from hunt H-V39: F6 - no regression test proving identity survives a restore cycle; add test (create->backup->restore->identity check) on existing test scaffolding.
+
+<!-- public-workflow:begin -->
+
+## Aktueller Stand
+
+- Identitätsdaten müssen nach der Wiederherstellung unverändert bleiben.
+- Bestehenden Restore-Regressionstest um Logout-Pfade, Scopes, Claims und passwortlose Anmeldung ergänzen.
+- Der Pakettest weist nach, dass diese Werte den Backup-Restore-Roundtrip unverändert überstehen.
+
+<!-- public-workflow:end -->
