@@ -126,3 +126,13 @@ The [required check](https://github.com/mcpdev80/baseharbor/actions/runs/4727164
 ## Development reset disposition
 
 [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) still points to `3f0c09d3e2af650b8a77717e7dec50e9ccf39e3e` with a failed required check. The card returns to Planned while the existing PR remains open under the overlap hold. The accepted 0428-083 datasource and 0428-273 catalog work are available. The next consumer candidate still has to exercise the target-scoped projection from normal startup. 0428-078 remains downstream of this consumer.
+
+<!-- public-workflow:begin -->
+
+## Aktueller Stand
+
+- Perses beim regulären Start mit Dashboard-Provisioning versorgen.
+- serviceaccess darf dafür im bestehenden PR angepasst werden. Authentifizierung und Verschlüsselung bleiben erhalten.
+- Abnahme: Das Dashboard ist nach regulärem Start über den vorgesehenen autorisierten Zugriff erreichbar.
+
+<!-- public-workflow:end -->
