@@ -15,7 +15,7 @@ kanban_title: 0428-347 · stamp writer release in state
 priority: low
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1985"]
 sources: []
 blocker: ""
 wait_reason: ""

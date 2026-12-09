@@ -15,7 +15,7 @@ kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1893"]
 sources: []
 blocker: ""
 wait_reason: ""
