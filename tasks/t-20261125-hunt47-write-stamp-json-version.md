@@ -8,38 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: closed
-kanban_lane: closed
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Version-gate diagnostics can name the release that wrote the state. Candidate-version verification is tracked independently in…
 kanban_title: 0428-347 · stamp writer release in state
 priority: low
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1985"]
+prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: "accepted"
+resolution: ""
 evidence:
-  - https://github.com/mcpdev80/baseharbor/pull/1985
-  - https://github.com/mcpdev80/baseharbor/commit/1ed1beac58ba90858d12406f5ef16197b84db27b
-merge_heads: ["mcpdev80/baseharbor#1985@1ed1beac58ba90858d12406f5ef16197b84db27b"]
+  - https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go
 ---
 
-- [x] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **PR:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1985), [proof 2](https://github.com/mcpdev80/baseharbor/commit/1ed1beac58ba90858d12406f5ef16197b84db27b)  
+    **Priority:** low  
+    **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
-**Owner:** unassigned  
 **Priority:** low  
-**PRs:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
