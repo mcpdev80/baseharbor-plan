@@ -140,6 +140,6 @@ PR #1883 needs a corrected Trusted Plan route and fresh qualification before acc
 
 ## Prüfbefund
 
-- Closeout blocked: APPROVE by mcpdev80 (same author as PR) at head 76b289445d8d is not independent; reviewer role must be commissioned for independent review evidence before plan close.
+- Unabhängiger Review (privater Review-Dienst, exakter Head 76b28944) erteilt REVISE: 2x HIGH in composeChildEnvironment (Override wird verworfen; Engine-Binding fehlt bei leerer environment-Map), 2x MEDIUM im Podman-Pfad (Wert-Kollision leakt Klartext; Environment=KEY statt referenzierter Ambient-Variable). CI am Head grün (44 Checks). Docker FUND-B bleibt offenes Separate-Feature.
 
 <!-- public-finding:end -->
