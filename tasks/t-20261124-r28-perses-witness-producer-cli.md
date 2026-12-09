@@ -24,6 +24,7 @@ evidence: []
 kanban_followup_needed: ""
 kanban_scope: ["Einstieg: Witness-Produzent in internal/metrics (neben PersesBackendSignalWitness), CLI-Anbindung in cmd/baha/app_status_result.go und cmd/baha/perses_lifecycle.go."]
 kanban_acceptance: ["Abnahme: Unit-Tests belegen Positivfall (materialisierte Quelle =&gt; konfiguriert) und Negativfall (fehlend/verweigert =&gt; unerreichbar); alle bestehenden Witness-/Dashboard-Regressionen bleiben grün."]
+merge_heads: ["mcpdev80/baseharbor#1993@fec79a7d95ceeadccd8ac3ef8d7fe95420d42d0e"]
 ---
 
 - [ ] t-20261124-r28-perses-witness-producer-cli · PersesBackendSignalWitness is passed as a zero-value literal at every CLI call site, so the configured verdict is unreachable on every status surface. #task #release/v0-4-28 #status/review #view/review #area/cli #area/metrics #area/observability #kind/bug
@@ -121,7 +122,7 @@ The earlier continuation claim was disproven by this actual Hosted CI result. Im
 
 ## Aktueller Stand
 
-- Witness-Produzent abgeleitet aus materialisierte Backend-Quellen (Fail-closed); alle 3 CLI-Stellen + HostContainersDashboards gespeist; Unit+CLI-Grenztests; CI (Selected Runtime/data-capabilities+observability docker+podman) gruene; PR #1993.
+- PR #1993: unabhängige Prüfung und Pflicht-CI am exakten Stand bestätigt.
 
 <!-- public-workflow:end -->
 
