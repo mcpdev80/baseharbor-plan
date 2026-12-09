@@ -22,8 +22,8 @@ wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-hosted-gate-blocker-decision.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-override.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-w517-end-and-po-audit.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-263-v2-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-review.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-codex-rereview.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-bound-id-real-codeman-proof.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-candidate-review-boundary.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-automation-runtime-disposition.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-seat-release-automation-correction.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-shared-codeman-state-risk.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-owner-state-reconcile-and-preliminary-triage.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-flash-writer-cause-confirmed.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-installed-cli-and-prfree-review.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-354-review-verification-2252.md"]
 kanban_followup_needed: ""
-kanban_scope: [Einstiegspunkt für die Formatreparatur ist scripts/receipt_writer.py mit den zugehörigen Contract-Tests in scripts/test_receipt_writer.py und scripts/test_receipt_postrun.py.]
-kanban_acceptance: ["Abnahme erfolgt über grüne fokussierte Receipt-Tests, fehlerfreie go vet- und go build-Läufe sowie parallele Dokumentationsbeispiele, die den Zwei-Felder-Datensatz unverändert widerspiegeln."]
+kanban_scope: ["Sichere Lane-Freigabe nach dauerhaftem, verifizierbarem Handoff."]
+kanban_acceptance: ["Echten Handoff-Einstieg und Wiederaufnahme prüfen. Ein unbestätigter Handoff gibt keine Lane frei."]
 ---
 
 - [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/active #view/active #area/coordination #area/tooling #kind/task
@@ -128,8 +128,7 @@ PO-Fortschreibung nach V2 2123/2145/2150/2157/2159: Flash ordnet den Writer des 
 
 ## Aktueller Stand
 
-- Der Commit-Receipt bleibt exakt {"commit":"&lt;40-Zeichen-Merge-SHA&gt;","pull_request":&lt;positive Ganzzahl&gt;} in kanonischer Form.
-- Einstiegspunkt für die Formatreparatur ist scripts/receipt_writer.py mit den zugehörigen Contract-Tests in scripts/test_receipt_writer.py und scripts/test_receipt_postrun.py.
-- Abnahme erfolgt über grüne fokussierte Receipt-Tests, fehlerfreie go vet- und go build-Läufe sowie parallele Dokumentationsbeispiele, die den Zwei-Felder-Datensatz unverändert widerspiegeln.
+- Lane erst nach bestätigter Übergabe freigeben.
+- Echten Einstieg und Wiederaufnahme in der aktuellen Laufzeit prüfen.
 
 <!-- public-workflow:end -->
