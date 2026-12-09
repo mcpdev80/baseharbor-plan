@@ -129,6 +129,6 @@ The earlier continuation claim was disproven by this actual Hosted CI result. Im
 
 ## Prüfbefund
 
-- PR #1993 open at fec79a7d; review in progress, no merge witness needed yet
+- PR #1993 merged at fec79a7d → merge commit a7e521ee; no independent review evidence in records.json
 
 <!-- public-finding:end -->
