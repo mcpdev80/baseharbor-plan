@@ -16,6 +16,7 @@ priority: low
 depends_on: [t-20261125-hunt47-version-gate-error-surface]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1985"]
+merge_heads: ["mcpdev80/baseharbor#1985@c1a9561f57bd3ca283f287d786a420cb52381cb7"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -80,8 +81,7 @@ Version-gate diagnostics can name the release that wrote the state. Candidate-ve
 
 ## Prüfbefund
 
-- PR #1985 verified merged 2026-12-08 (merge 1ed1beac58ba, head c1a9561f57bd; records.json merge witness present). Private review-service APPROVE present for the exact head `c1a9561f` (review file `~/.local/state/baseharbor-cloud-review/0428-347-c1a9561f57bd3ca283f287d786a420cb52381cb7.json`, model gemini-4-hydrogen, verdict APPROVE, merge_intent true). CI at exact head green; the card's round-trip tests `TestConfigWriterReleaseRoundTrip`/`TestDeploymentRecordWriterReleaseRoundTrip` run under the green `deployment-package-tests` check at the merge commit. Merge confirmed. The card's prior closeout hold ("card is not eligible for Plan closeout") was the `planned`/`ready` status, not a PR-identity gap; the card is now in the reviewed `review` lane with accepted dependencies and exact PR identity, so the Plan-closeout eligibility gate is satisfied and the plan_coordinator can execute the closeout from the verified APPROVE + merge. Acceptance pending the published closeout record.
-
-**Closeout 2026-12-09:** Plan-closeout executed on basis of verified APPROVE (head c1a9561f, review-service gemini-4-hydrogen) and merge witness (1ed1beac58ba). Card moved to done; acceptance established per plan closeout gate.
+- PR #1985 is merged at commit `1ed1beac58ba90858d12406f5ef16197b84db27b`; the recorded PR head is `c1a9561f57bd3ca283f287d786a420cb52381cb7`. The exact-head private review is APPROVE and required `deployment-package-tests` are green.
+- **Abgleich vorbereitet 2026-12-10:** Die bestehende Karte bleibt in `Review`; `merge_heads` bindet den verifizierten PR-Head für den späteren Done-Übergang.
 
 <!-- public-finding:end -->
