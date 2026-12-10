@@ -16,6 +16,7 @@ priority: low
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1893"]
+merge_heads: ["mcpdev80/baseharbor#1893@be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -130,6 +131,6 @@ The prerequisite 0428-367 is accepted. Historical #1893 remains closed and unmer
 
 - PR #1893 verified merged 2026-12-08 (merge 36ddaed42d42, head be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2; records.json merge witness present). Private review-service APPROVE present for the exact head `be2cac7c` (review file `~/.local/state/baseharbor-cloud-review/0428-349-be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2.json`, model gemini-4-hydrogen, verdict APPROVE, merge_intent true). CI at exact head green (docker/podman data-capabilities + deployment-package-tests). Merge confirmed. PR identity is exactly PR #1893 on this head; the prior closeout hold ("Plan card has different PR identity") was the `planned`/`ready` status, not a wrong PR reference. The card is now in the reviewed `review` lane with accepted dependencies and exact PR identity, so the Plan-closeout eligibility gate is satisfied and the plan_coordinator can execute the closeout from the verified APPROVE + merge. Acceptance pending the published closeout record.
 
-**Closeout 2026-12-09:** Plan-closeout executed on basis of verified APPROVE (head be2cac7c, review-service gemini-4-hydrogen) and merge witness (36ddaed42d42). Card moved to done; acceptance established per plan closeout gate.
+**Abgleich 2026-12-10:** PR #1893 is merged at `36ddaed42d42ed1454538a57d19ae1f621c6a028`; the recorded PR head is `be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2`. Exact-head private review is APPROVE and required Docker, Podman data-capabilities, and deployment-package-tests are green. The card remains in Review until this merge binding is published; its Done closeout is a separate subsequent update.
 
 <!-- public-finding:end -->
