@@ -15,17 +15,20 @@ kanban_title: 0428-266 · status probes without operator
 priority: high
 depends_on: [t-20261120-r28-perses-status-never-verified, t-20261124-r28-perses-witness-producer-cli]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1994"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1994"]
+merge_heads: ["mcpdev80/baseharbor#1994@e727f6f47f6e5fe1fcfdcb83fca1f3e6aac2cd1a"]
 ---
 
 - [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/active #view/active #area/cli #area/observability #kind/bug
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#1994](https://github.com/mcpdev80/baseharbor/pull/1994)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1994)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -33,7 +36,7 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1994](https://github.com/mcpdev80/baseharbor/pull/1994)  
 **Source:** 
 <!-- /generated:links -->
 
