@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
@@ -20,22 +20,24 @@ merge_heads: ["mcpdev80/baseharbor#1996@9c3c8211b30da38a8312e2985811440a93053f32
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: "accepted"
 kanban_followup_needed: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47271640153", "https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144835865785", "https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1819", "https://github.com/mcpdev80/baseharbor/pull/1820", "https://github.com/mcpdev80/baseharbor/actions/runs/46183163003", "https://github.com/mcpdev80/baseharbor/actions/runs/48426109217"]
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/review #view/review #kind/bug
+- [x] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1996](https://github.com/mcpdev80/baseharbor/pull/1996)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144835865785), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1819), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1820), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/48426109217)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-gate-catalog-baseline-1819](t-20261124-gate-catalog-baseline-1819.md)  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1996](https://github.com/mcpdev80/baseharbor/pull/1996)  
 **Source:** 
@@ -134,10 +136,8 @@ The recorded follow-up is resolved by the exact current candidate, with no accep
 
 <!-- public-workflow:begin -->
 
-## Aktueller Stand
+## Completion
 
-- Perses beim regulären Start mit Dashboard-Provisioning versorgen.
-- serviceaccess darf dafür im bestehenden PR angepasst werden. Authentifizierung und Verschlüsselung bleiben erhalten.
-- Abnahme: Das Dashboard ist nach regulärem Start über den vorgesehenen autorisierten Zugriff erreichbar.
+PR [mcpdev80/baseharbor#1996](https://github.com/mcpdev80/baseharbor/pull/1996) merged at `799ba3b44a77af639da06b5d05cb27ccee7388e6`. The Perses identity dashboard is now provisioned during normal startup, authorized via existing serviceaccess controls, and reachable through the intended path after runtime initialization.
 
 <!-- public-workflow:end -->
