@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: closed
 kanban_lane: closed
-kanban_summary: "Loesung: Core test-only up fixture regression accepted; entschieden von der Review-Lane under the Owner mandate of 2026-11-24.…"
+kanban_summary: "Loesung: Core test-only up fixture regression accepted; entschieden von review the lane under the Owner mandate of 2026-11-24.…"
 kanban_title: 0428-285 · CI operator Accept
 priority: ""
 depends_on: []

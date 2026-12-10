@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1789"]
 - [x] t-20261123-planner-deleted-source-advisory · CI: candidate planner mishandles deleted source rows (advisory job red) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting:** lane released; awaiting Codex/Owner content disposition under the 2026-11-27 sweep resume (per-card holds apply); ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence;…  
+    **Waiting:** lane released; awaiting review/Owner content disposition under the 2026-11-27 sweep resume (per-card holds apply); ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1789)  
     <!-- /generated:card -->
 
