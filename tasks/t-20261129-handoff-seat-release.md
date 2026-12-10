@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Der konkrete Umfang und die Abnahmekriterien sind noch zu klären."
+kanban_followup_needed: "Umsetzung ist dem Coordinator-Tooling-Repo mcpdev80/codeman-coordinator-tooling zugeordnet (Entscheidung 2026-12-10, siehe Scope). Der Owner muss dort einen überprüfbaren Coordinator-Quellstand samt Gate-Integration bereitstellen; danach benennt die Karte Repository, tatsächlichen Einstieg, Schreibset und Testbindung korrekt und ein unabhängiger Reviewer prüft den exakten PR einschließlich Base- und Head-SHA. Karte bleibt planned: kein Implementierungsdispatch, keine Aktivierung von --handoff/auto-release, keine Selbstfreigabe durch den betroffenen Worker."
 evidence: []
 ---
 
@@ -41,6 +41,14 @@ evidence: []
 ## Goal
 
 Safely hand over completed work and release its execution slot while review and CI continue independently.
+
+## Scope
+
+- Decision 2026-12-10: the implementation is assigned to the Coordinator-Tooling repository `mcpdev80/codeman-coordinator-tooling`. The `repos` field stays `mcpdev80/baseharbor` because the plan schema only accepts the known product repositories; the assignment is authoritative here in the task note.
+- That repository must prove: the real lane-release entry with `allow_handoff` wired at the actual call site, cleanup, auto-release and recovery on the main path, the hosted gate that actually triggers for those scripts and tests, and negative end-to-end handoff tests.
+- Read-only verified 2026-12-10: `main` holds only `README.md` and `.gitignore`; open PR #3 (head `6bf5a26db`) lacks the lane-release scripts; `.github/workflows/ci.yml` with job `python-tests` exists but does not qualify this card.
+- The Owner must provide a verifiable Coordinator source state with its gate integration; afterwards this card must name repository, real entry, write set and test binding correctly, and an independent reviewer must check the exact PR including base and head SHA.
+- The affected worker grants no protected CI approval; no bypass, no product PR and no activation of `--handoff`/auto-release. Ready is checked only once `allow_handoff` at the real entry, a matching drill, main-path recovery and PR-free results are unambiguously assigned; until then the card stays planned with no implementation dispatch.
 
 ## Acceptance
 
