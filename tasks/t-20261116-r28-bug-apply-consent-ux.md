@@ -16,12 +16,12 @@ priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1984"]
+merge_heads: ["mcpdev80/baseharbor#1984@1cf4af32ecaf79c7b1fcf6237f6fc8ff16d657df"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1884", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46102724251", "https://github.com/mcpdev80/baseharbor/actions/runs/46492820308"]
-kanban_followup_needed: ""
 ---
 
 - [ ] t-20261116-r28-bug-apply-consent-ux · Clarify apply candidate consent #task #release/v0-4-28 #status/review #view/review #area/cli #kind/bug
