@@ -7,7 +7,7 @@ areas: [runtime, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Determine from the already-created artifact whether the missing bh-remote-remote-consent-…-dev-api systemd/Quadlet journal…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.c
 
 - [x] t-20261201-pr1918-artifact-journal-extraction · CI: extract the Podman journal from the existing #1918 artifact #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-376-pr1918-artifact-journal.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -55,7 +55,7 @@ Determine from the already-created artifact whether the missing `bh-remote-remot
 - Record refreshed exact PR head, develop SHA, run and artifact metadata/availability.
 - Extract only the relevant service-unit journal or state explicitly that the artifact does not contain it / cannot be safely retrieved.
 - Distinguish the two hypotheses only when the extracted witness supports it; otherwise preserve UNKNOWN and recommend the smallest next evidence step.
-- Save a redacted report at `evidence/2026-12-01/0428-376-pr1918-artifact-journal.md` and hand it to Luna through V2. No CI, code, tests, runtime, or PR actions.
+- Save a redacted report at `evidence/2026-12-01/0428-376-pr1918-artifact-journal.md` and hand it to Coordinator through V2. No CI, code, tests, runtime, or PR actions.
 
 ## Required checks
 

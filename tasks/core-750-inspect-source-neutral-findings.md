@@ -7,7 +7,7 @@ type: bug
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: "t1236-ha-native (Ornith; owner-directive 2026-10-31, prior=marcel)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "baha app inspect projects ports, health, workload/infrastructure classes and capability findings from normalized evidence for…"
 kanban_status: closed
@@ -18,16 +18,16 @@ prs: ["mcpdev80/baseharbor#1222"]
 sources: ["mcpdev80/baseharbor#750"]
 source_updated: "2026-10-15T16:51:33Z"
 labels: [kind/bug, area/dx, area/compatibility]
-blocker: "Zwei Teil-Ursachen (t-runner2 Ground-Truth, evidence/board-2026-10-31/t-runner2/): Q1 DOCKER=Owner-Entscheidung (baha-runner-docker-2 faehrt ROOTFUL docker; rootless setuptool verweigert; Linger已从 coordinator enabled, aber Service-Modell rootful-vs-rootless --force = Host-Sicherheitsentscheidung, RUNBOOK 6.2). Q2 PODMAN=worker product fix (openbao-postgres scram/mTLS 28P01, Lane t-openbao-pgauth). sudo/env Codefix gelandet (8155a1dc). sudo-Fix + prep laufen; HA-Jobs failen an Q1/Q2."
+blocker: "Two sub-causes: Q1 DOCKER = Owner decision (the coordinator host runs rootful Docker; the rootless setuptool refuses; the rootful-vs-rootless service model is a host security decision, RUNBOOK 6.2). Q2 PODMAN = product fix (openbao-postgres scram/mTLS 28P01). The sudo/env code fix landed (8155a1dc); the HA jobs fail on Q1/Q2."
 resolution: "accepted"
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/8bc490ea"]
 ---
 
 - [x] core-750 · Inspect: present complete source-neutral findings #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/inspect #kind/bug
     <!-- generated:card -->
-    **Owner:** t1236-ha-native (Ornith; owner-directive 2026-10-31, prior=marcel)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1222](https://github.com/mcpdev80/baseharbor/pull/1222)  
-    **Blocker:** Zwei Teil-Ursachen (t-runner2 Ground-Truth, evidence/board-2026-10-31/t-runner2/): Q1 DOCKER=Owner-Entscheidung (baha-runner-docker-2 faehrt ROOTFUL docker; rootless setuptool verweigert; Linger已从 coordinator enabled, aber Service-Modell r…  
+    **Blocker:** Two sub-causes: Q1 DOCKER = Owner decision (the coordinator host runs rootful Docker; the rootless setuptool refuses; the rootful-vs-rootless service model is a host security decision, RUNBOOK 6.2). Q2 PODMAN = product fix (openbao-postgre…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8bc490ea)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/8bc490ea"]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [core-893](core-893-ci-enforce-selected-pr-checks.md), [core-895](core-895-reviews-require-maintainer-approval.md), [core-896](core-896-runners-isolate-parallel-pr-checks.md), [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** t1236-ha-native (Ornith; owner-directive 2026-10-31, prior=marcel)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1222](https://github.com/mcpdev80/baseharbor/pull/1222)  
 **Source:** [baseharbor#750](https://github.com/mcpdev80/baseharbor/issues/750)

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-0427-179-impl
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/13fca4f91"]
 
 - [x] t-20261109-0427-179-flock-not-enforced · 0427-179 · Lifecycle flock is not cross-process enforced on runtime filesystems #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-0427-179-impl  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1515](https://github.com/mcpdev80/baseharbor/pull/1515)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/13fca4f91)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/13fca4f91"]
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261109-0427-180-dangling-app-lock](t-20261109-0427-180-dangling-app-lock.md)  
-**Owner:** lane-0427-179-impl  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1515](https://github.com/mcpdev80/baseharbor/pull/1515)  
 **Source:** 

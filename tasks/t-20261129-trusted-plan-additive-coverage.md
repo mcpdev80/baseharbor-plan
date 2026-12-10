@@ -69,8 +69,8 @@ Permit a product PR to add exact ownership rows for its new changed source paths
 - A PR without `--candidate-coverage` remains backward compatible; invalid schema/release, missing or duplicate rows, unrelated paths, unknown surfaces, and any missing gate fail closed.
 - A candidate cannot determine the complete Area or Native gate set solely by self-declaring `surfaces`. Unknown-source coverage is the trusted union of every focused Area gate and every focused Native check; candidate coverage may add trusted gates but never remove a union member.
 - Regression tests must model unknown sources with omitted or narrow candidate surfaces and prove the actual planner, matrix, and final checks preserve every trusted focused ID. A successful Go floor or Boolean `required` flag alone is insufficient.
-- Codex review finding 1 is blocking: `scripts/pr-gate-plan.py:1897-1918` consumes candidate-declared surfaces; catalog validation verifies syntax, not completeness (`scripts/validate-pr-gate-coverage.py:213-239`, `:53-59`). Review evidence is recorded at `evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md`.
-- Independent Codex review of exact head `1662f4a3e70d236dba1994f054bae90d2c571844` passes before any acceptance/merge decision. Product cards 0428-326/327/331/348/349 may integrate the landed planner fix using normal `git merge origin/develop`, then run their own exact-head gates.
+- Independent review finding 1 is blocking: `scripts/pr-gate-plan.py:1897-1918` consumes candidate-declared surfaces; catalog validation verifies syntax, not completeness (`scripts/validate-pr-gate-coverage.py:213-239`, `:53-59`). Review evidence is recorded at `evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md`.
+- Independent review of exact head `1662f4a3e70d236dba1994f054bae90d2c571844` passes before any acceptance/merge decision. Product cards 0428-326/327/331/348/349 may integrate the landed planner fix using normal `git merge origin/develop`, then run their own exact-head gates.
 
 ## Historical Owner proposal — superseded 2026-12-04
 
@@ -92,7 +92,7 @@ The following 58 focused Area + 15 Native union proposal was later rejected by t
 
 - Owned files in this candidate: `.github/workflows/ci.yml`, `scripts/pr-gate-plan.py`, `scripts/test_pr_ci_fallback.py` (Owner-authored PR #1894).
 - Product catalog rows remain in their own existing PRs and are explicitly disjoint from this write-set.
-- Integration owner for PR #1894: Owner; Plan tracking/disposition: Luna. Flash may not dispatch a conflicting worker to these files.
+- Integration owner for PR #1894: Owner; Plan tracking/disposition: Coordinator. Coordinator may not dispatch a conflicting worker to these files.
 
 ## Handoff
 
@@ -100,17 +100,17 @@ The following 58 focused Area + 15 Native union proposal was later rejected by t
 - Run 46287786419 completed success on that head, but `PR Selected Checks`, `PR · Focused Python`, `PR · Trusted Plan`, `PR · Native gate plan`, and `PR · Public Contracts` are skipped, so no current acceptance evidence exists. Earlier failures and successes belong to prior heads.
 - State: wait for 0428-356 executor coverage, Owner workflow/final-verifier integration, exact-head Hosted CI, and independent re-review. No acceptance, merge, bypass, or release implied.
 
-Owner implementation candidate at exact head 1662f4a3e70d236dba1994f054bae90d2c571844; run 46282620242 is terminal success on that head. Earlier failure 46282409206 is for superseded head af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631. Independent Codex review remains required; no acceptance or merge.
+Owner implementation candidate at exact head 1662f4a3e70d236dba1994f054bae90d2c571844; run 46282620242 is terminal success on that head. Earlier failure 46282409206 is for superseded head af4f7d1fea8a08b06eac3ac01dcdb21de3d9b631. Independent review remains required; no acceptance or merge.
 
-Independent Codex review BLOCKED merge at exact head 1662f4a3e70d236dba1994f054bae90d2c571844. Finding: PR-controlled surfaces can omit required native gates; green aggregate checks do not prove complete source coverage. Owner-scope planner fix and negative regression test are required. Preserve current PR and CI evidence; no parallel CI-file edits, no acceptance, no merge.
+Independent review BLOCKED merge at exact head 1662f4a3e70d236dba1994f054bae90d2c571844. Finding: PR-controlled surfaces can omit required native gates; green aggregate checks do not prove complete source coverage. Owner-scope planner fix and negative regression test are required. Preserve current PR and CI evidence; no parallel CI-file edits, no acceptance, no merge.
 
-Owner later selected the trusted focused Area+Native union. Independent review found 19 focused Area gates without PR executor coverage and three active integration requirements without coverage; see `coordinator/evidence/reviews/review-1894-gate-selection.md` §HA-Adoption-Integration. Card 0428-356 tracks the disjoint executor work in this same draft. At latest verification for the new card, #1894 is Draft at `260c72283565c1725f5356170071922119f0dafa`; run 46285500435 is in progress on that SHA, and PR Selected Checks are currently skipped. No acceptance or merge.
+Owner later selected the trusted focused Area+Native union. Independent review found 19 focused Area gates without PR executor coverage and three active integration requirements without coverage; see the review record, section HA-Adoption-Integration. Card 0428-356 tracks the disjoint executor work in this same draft. At latest verification for the new card, #1894 is Draft at `260c72283565c1725f5356170071922119f0dafa`; run 46285500435 is in progress on that SHA, and PR Selected Checks are currently skipped. No acceptance or merge.
 
 ## Follow-up evidence — 2026-11-29\n\nPR #1894 is now merged at `5d7386ffed4531afe264a4195271cd19f9c5cb73`. PR #1901 run [46311565846](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846) reproduces a red failure in `PR · Validation · ci-executor-tests`: `ConservativeFallbackTests.test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` fails because `ValueError` was not raised at `scripts/test_pr_ci_fallback.py:230`. This is outside PR #1901’s version-gate change; keep #1901 unaccepted until the Owner-owned planner test/regression has its own disposition and the required gate is green. Existing wait for 0428-356, final exact-head Hosted validation, and independent review remains.
 
 ## CI executor regression follow-up — 2026-11-30
 
-PR #1894 merged at develop `5d7386ff`. PR #1901 run [46311565846](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846) failed `ci-executor-tests` at `ConservativeFallbackTests.test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` (expected `ValueError`, none raised). Codex is investigating this focused test independently; w417 retains ownership of PR #1901 and its planner/catalog work. Prior 0428-356 integration and acceptance evidence remain subject to review; this claim does not accept the card.
+PR #1894 merged at develop `5d7386ff`. PR #1901 run [46311565846](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846) failed `ci-executor-tests` at `ConservativeFallbackTests.test_deleted_source_with_base_cataloged_sibling_resolves_planner_green` (expected `ValueError`, none raised). review worker is investigating this focused test independently; Lane retains ownership of PR #1901 and its planner/catalog work. Prior 0428-356 integration and acceptance evidence remain subject to review; this claim does not accept the card.
 
 ## Executor regression candidate — 2026-11-30
 
@@ -122,16 +122,16 @@ Closed [#1896](https://github.com/mcpdev80/baseharbor/pull/1896) and [#1897](htt
 
 ## Assignment clarification — 2026-11-30
 
-`codex-ci-backlog` is the Owner-authorized independent Codex desktop session, not a Codeman worker or Flash child. This session owns only the focused executor test follow-up in PR #1910; w417 retains its existing #1901 assignment. An absent Codeman worker session for this owner is expected. Draft run [46377421198](https://github.com/mcpdev80/baseharbor/actions/runs/46377421198) passed its single draft job; ready-PR required checks and review remain outstanding. Two targeted local tests passed; hosted acceptance remains outstanding.
+The owner-authorized independent desktop session owns only the focused executor test follow-up in PR #1910; another lane retains its existing #1901 assignment. An absent worker session for this owner is expected. Draft run [46377421198](https://github.com/mcpdev80/baseharbor/actions/runs/46377421198) passed its single draft job; ready-PR required checks and review remain outstanding. Two targeted local tests passed; hosted acceptance remains outstanding.
 
 ## Handoff while qualification is pending — 2026-11-30
 
-The independent Codex session is switching to another non-overlapping open PR while #1910 remains draft. No product acceptance or CI bypass: resume this card when a focused qualification path is available, then complete required checks, independent review and merge before closure.
+The independent review session is switching to another non-overlapping open PR while #1910 remains draft. No product acceptance or CI bypass: resume this card when a focused qualification path is available, then complete required checks, independent review and merge before closure.
 
 
-## PO disposition — Owner/Codex work paused — 2026-11-30
+## PO disposition — Owner/review worker work paused — 2026-11-30
 
-The independent Codex session is switching to another non-overlapping PR while draft #1910 remains open. Keep this card in `wait` until that session resumes it or a focused qualification path is ready. Run 46377421198 has only the draft source/routing job passing; `PR Selected Checks` and substantive checks are skipped. Do not dispatch a duplicate local worker. The PR remains unqualified; existing 0428-356 integration, exact-head Hosted checks, independent review and merge are still required before closure.
+The independent review session is switching to another non-overlapping PR while draft #1910 remains open. Keep this card in `wait` until that session resumes it or a focused qualification path is ready. Run 46377421198 has only the draft source/routing job passing; `PR Selected Checks` and substantive checks are skipped. Do not dispatch a duplicate local worker. The PR remains unqualified; existing 0428-356 integration, exact-head Hosted checks, independent review and merge are still required before closure.
 
 ## Reason for qualification scope — 2026-11-30
 
@@ -147,11 +147,11 @@ PR [#1910](https://github.com/mcpdev80/baseharbor/pull/1910) now has head `ec87a
 
 ## Bounded ready qualification — 2026-11-30
 
-An independent read-only Codex review session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` assessed PR #1910 head `ec87a40e3d81628cdf4374f148362faac6aab278` against develop `939dc6a9c3e49a0530309facbd9360aff9e22ea1`. It found the changed assertion consistent with the planner contract and found that unknown product and native tests remain fail-loud; it also identified redundant broad CI-suite grouping, which should be optimized separately without bypassing the trusted required checks. The reviewer was asked for an explicit final review verdict. PR #1910 is now ready: [run 46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070) is in progress on the exact head. Static planning selected four CI validation checks, no runtime gates and no full matrix. No acceptance or merge until required checks and independent review succeed.
+An independent read-only review session assessed PR #1910 head `ec87a40e3d81628cdf4374f148362faac6aab278` against develop `939dc6a9c3e49a0530309facbd9360aff9e22ea1`. It found the changed assertion consistent with the planner contract and found that unknown product and native tests remain fail-loud; it also identified redundant broad CI-suite grouping, which should be optimized separately without bypassing the trusted required checks. The reviewer was asked for an explicit final review verdict. PR #1910 is now ready: [run 46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070) is in progress on the exact head. Static planning selected four CI validation checks, no runtime gates and no full matrix. No acceptance or merge until required checks and independent review succeed.
 
 ## Independent code review — 2026-11-30
 
-Separate Codex session `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` returned **APPROVE** for the complete #1910 diff at head `ec87a40e3d81628cdf4374f148362faac6aab278`, base `939dc6a9c3e49a0530309facbd9360aff9e22ea1`. It confirmed ordinary Go-test deletion remains covered by package validation and the existing sibling gates, while uncatalogued product/native sources remain fail-closed. It found no code-review blocker and separately identified redundant executor/planner suite selection. Its review explicitly does not treat the successful draft job as the pending ready-PR CI result. Run [46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070) remains the current required Hosted qualification.
+A separate review session returned **APPROVE** for the complete #1910 diff at head `ec87a40e3d81628cdf4374f148362faac6aab278`, base `939dc6a9c3e49a0530309facbd9360aff9e22ea1`. It confirmed ordinary Go-test deletion remains covered by package validation and the existing sibling gates, while uncatalogued product/native sources remain fail-closed. It found no code-review blocker and separately identified redundant executor/planner suite selection. Its review explicitly does not treat the successful draft job as the pending ready-PR CI result. Run [46382657070](https://github.com/mcpdev80/baseharbor/actions/runs/46382657070) remains the current required Hosted qualification.
 
 ## Merged executor regression and remaining scope — 2026-11-30
 
@@ -163,7 +163,7 @@ Independent read-only assessment of #1881/#1884 after #1894: candidate coverage 
 
 ## Focused trusted CI follow-up — 2026-11-30
 
-The user-authorized visible desktop chat `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42` takes this previously waiting card as `codex-ci-foundation` to prepare a narrowly scoped trusted CI improvement in an isolated worktree. Current #1901 owner w441 has a separate, explicit `cmd/baha` fixture-isolation write-set; preserve that worker and PR. Current trusted base merges candidate coverage additively but cannot replace existing broad mappings with a newly declared focused candidate gate; the #1884 local CI plan is unresolved and #0428-271 unnecessarily selects broad data-capabilities. Design fixed, reviewable focused executor/selection for the actual changed contracts and prove no unrelated required coverage is silently removed. Any reclassification must be technically justified on all affected paths, not merely suppress gates. Maintain same-PR test/CI additions, fail-closed behavior, and parallel work. No product push, CI run, duplicate dispatch, acceptance or merge is implied by this claim.
+The user-authorized visible desktop chat takes this previously waiting card to prepare a narrowly scoped trusted CI improvement in an isolated worktree. Current #1901 owner Lane has a separate, explicit `cmd/baha` fixture-isolation write-set; preserve that worker and PR. Current trusted base merges candidate coverage additively but cannot replace existing broad mappings with a newly declared focused candidate gate; the #1884 local CI plan is unresolved and #0428-271 unnecessarily selects broad data-capabilities. Design fixed, reviewable focused executor/selection for the actual changed contracts and prove no unrelated required coverage is silently removed. Any reclassification must be technically justified on all affected paths, not merely suppress gates. Maintain same-PR test/CI additions, fail-closed behavior, and parallel work. No product push, CI run, duplicate dispatch, acceptance or merge is implied by this claim.
 
 ## Candidate-dispatch invariant — 2026-11-30
 

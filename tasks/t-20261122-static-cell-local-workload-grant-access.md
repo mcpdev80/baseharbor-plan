@@ -7,7 +7,7 @@ areas: [testing, identity]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w243-0428-243-static-cell-grant-access
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/recov
 
 - [x] t-20261122-static-cell-local-workload-grant-access · Static cells: --access local-docker rejected at local_workload_authority.go:62 #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/identity #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** w243-0428-243-static-cell-grant-access · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/recovery-2026-11-23/0428-243/round-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/recov
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w243-0428-243-static-cell-grant-access  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

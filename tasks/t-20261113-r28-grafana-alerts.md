@@ -61,10 +61,10 @@ One threshold crosses firing/resolved; no-data/error fail safely; native evaluat
 - Small positive/negative tests for the listed acceptance; bind exact tests to existing selected CI triggers, native tests only for covered runtime behavior.
 - Worker supplies exact PR HEAD, affected files, commands/checks, results and cleanup; no skipped test counted as passing.
 
-## Coordinator / Codex handoff
+## Coordinator / handoff
 
 - Worker claims one task, opens one small PR to the normal product development branch and hands off exact verified results.
-- Codex independently reviews and merges only after relevant real checks pass. No worker or Coordinator merges or publishes.
+- review worker independently reviews and merges only after relevant real checks pass. No worker or Coordinator merges or publishes.
 - Coordinator updates planning state after acceptance and dispatches newly unblocked tasks.
 
 ## Handoff

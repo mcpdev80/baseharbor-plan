@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-0427-165-refresh
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Deleting a target either refuses while apps/records exist (naming them) or prunes its records under the existing destroy…
@@ -25,7 +25,7 @@ superseded_by: ""
 ---
 - [x] t-20261108-bughunt-target-delete-orphan-records · Bug Hunt v0.4.27: Delete leaves orphans #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-0427-165-refresh · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1500](https://github.com/mcpdev80/baseharbor/pull/1500)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/d2e225f20), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/vm-bughunt/hx3.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/bughunt-target-delete-orphan-records/round-2.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ superseded_by: ""
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** lane-0427-165-refresh  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1500](https://github.com/mcpdev80/baseharbor/pull/1500)  
 **Source:** 

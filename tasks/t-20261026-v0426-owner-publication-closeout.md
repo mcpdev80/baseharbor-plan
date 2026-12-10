@@ -6,7 +6,7 @@ release: v0.4.26
 version: ""
 parent: v0.4.26
 priority: high
-owner: "Codex (Owner-authorized release closeout)"
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.26, https://
 
 - [x] t-20261026-v0426-owner-publication-closeout · Close v0.4.26 Owner-directed publication #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/acceptance #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** Codex (Owner-authorized release closeout) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.26), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/40355992335)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.26, https://
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Codex (Owner-authorized release closeout)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
 **Source:** 

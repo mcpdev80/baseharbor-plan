@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Bind podman-doctor CLI paths to lifecycle gates so that podman-target doctor checks are enforced through the existing gate-map…
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1268/merge@dbced1af"]
 
 - [x] t-20261102-ci-podman-doctor-gates · ci(gate-map): bind podman-doctor CLI paths to lifecycle gates #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1268/merge@dbced1af)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1268/merge@dbced1af"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268)  
 **Source:** 

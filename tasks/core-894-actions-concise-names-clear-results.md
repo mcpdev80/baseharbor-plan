@@ -5,7 +5,7 @@ type: task
 release: v0.4.26
 version: ""
 parent: core-888
-owner: "ChatGPT (core-894 implementation correction)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Titles and summaries explain trigger, result and next action within seconds."
 kanban_status: closed
@@ -23,7 +23,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/982#pullrequestreview-55
 
 - [x] core-894 · Actions: use concise names and clear results #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** ChatGPT (core-894 implementation correction)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#982](https://github.com/mcpdev80/baseharbor/pull/982)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/982#pullrequestreview-5562672005), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/39121621795), [proof 3](https://github.com/mcpdev80/baseharbor/commit/85dfcfa3f5cbef62042be33542e3ce36eda9e9b5)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/982#pullrequestreview-55
 **Parent:** [core-888](../epics/core-888-development-and-ci.md)  
 **Depends on:** [core-893](core-893-ci-enforce-selected-pr-checks.md), [t-20261016-wizard-task-ci-readiness](t-20261016-wizard-task-ci-readiness.md)  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** ChatGPT (core-894 implementation correction)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#982](https://github.com/mcpdev80/baseharbor/pull/982)  
 **Source:** [baseharbor#894](https://github.com/mcpdev80/baseharbor/issues/894)

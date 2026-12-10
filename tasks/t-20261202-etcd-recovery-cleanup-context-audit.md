@@ -7,7 +7,7 @@ areas: [runtime, deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether the Etcd recovery bootstrap's 30-second Background-derived cleanup context reliably stops the isolated…"
@@ -31,7 +31,7 @@ Determine whether the Etcd recovery bootstrap's 30-second Background-derived cle
 
 - [x] t-20261202-etcd-recovery-cleanup-context-audit · 0428 runtime: assess Etcd recovery cleanup bound #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/deployment #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-417-etcd-recovery-cleanup-context-audit.md), [proof 2](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/update_etcd_recovery_boot.go#L110-L145)  
     <!-- /generated:card -->
 
@@ -39,7 +39,7 @@ Determine whether the Etcd recovery bootstrap's 30-second Background-derived cle
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

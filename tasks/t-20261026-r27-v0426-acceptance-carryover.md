@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: high
-owner: coord-welle3 (lane w34)
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261026-r27-v0426-acceptance-carryover · Reconcile genuinely outstanding v0.4.26 acceptance in v0.4.27 #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/acceptance #area/release #kind/review
     <!-- generated:card -->
-    **Owner:** coord-welle3 (lane w34) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle3-2026-11-03/carryover/ledger.md)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-welle3 (lane w34)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
 **Source:** 

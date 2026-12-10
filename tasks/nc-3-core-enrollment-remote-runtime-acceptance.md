@@ -82,20 +82,20 @@ The Node Connector integrates with real Core enrollment and sessions, and real r
 ## Handoff
 
 - 2026-10-06: draft PR [baseharbor-node-connector#4](https://github.com/mcpdev80/baseharbor-node-connector/pull/4) includes `46e9d269a59716c99a0379d553a399864f479c61` (strict enrollment identity installation and negative tests); source checks only, no remote runtime evidence. 2026-10-07: public-repo hygiene (LICENSE, SECURITY.md, public CI) done. Current README documents manual startup; the seamless guided lifecycle is not proven. The draft PR was last updated 2026-10-08; Maintainer to decide continue/close.
-> Pre-research evidence retained (o64/o66/o68, console-2 PR #8, nc-3 PR pending): v0.4.26 ist noch nicht geschlossen (D2/W1/verify pending) => Release-27-Arbeit formal zurueck auf waiting, Outcome-Referenzen bleiben verlinkt.
+> Pre-research evidence retained (three prior research lanes, console-2 PR #8, nc-3 PR pending): v0.4.26 ist noch nicht geschlossen (D2/W1/verify pending) => Release-27-Arbeit formal zurueck auf waiting, Outcome-Referenzen bleiben verlinkt.
 > 27-PAUSE (Owner 2026-10-23): Arbeit ruht bis 26 geschlossen; laufende Research-Ergebnisse/PRs bleiben als Artefakte dokumentiert, keine weiteren Runden.
 
-## 2026-11-07 Core-Connector E2E dependency (ChatGPT)
+## 2026-11-07 Core-Connector E2E dependency (CI support)
 
 Core PR [#1438](https://github.com/mcpdev80/baseharbor/pull/1438), exact source head `7c9abb622acd431e450ca2252b58aa8fdd0f3702`, implements the Core-side enrollment, owner/tenant binding, remote CLI route and Docker/Podman CI contract tests. The updated Core native PR checks are **not** a full cross-repo native E2E claim. This card remains the existing **sole owner of final live Core -> separate Connector -> Docker/Podman acceptance** after the Core prerequisite is integrated, not a new parallel implementation lane. Reuse `internal/openbao/service_csr_native_connector_test.go` and `service_csr_native_connector_application_test.go` as the existing true live outbound-Connector/native-project proof; they explicitly do not qualify the actual `baha app up` CLI or the full protected API service lifecycle. Final acceptance must add those missing assertions with exact Core+Connector SHA, real native runtime, PASS-not-SKIP, authoritative status/doctor, negative OIDC, replay, resource preservation and cleanup. Current Core run [42423252917](https://github.com/mcpdev80/baseharbor/actions/runs/42423252917) still pending at time of note. Do not mark this card accepted from PR-only Core checks.
 
-## 2026-11-08 – Core-Integration nach develop gemergt (ChatGPT)
+## 2026-11-08 – Core-Integration nach develop gemergt (CI support)
 
 - **PR:** [mcpdev80/baseharbor#1438](https://github.com/mcpdev80/baseharbor/pull/1438), gepruefter Head `7c9abb622acd431e450ca2252b58aa8fdd0f3702`, **Merge nach develop erfolgreich:** `0fe53052d00a8d440b499c66a6a65c0d54bae5a0`.
 - **CI:** [Lauf #42423252917](https://github.com/mcpdev80/baseharbor/actions/runs/42423252917) auf exakt diesem Head terminal `success`, 20 erfolgreiche Jobs, 0 Fehler; native Docker/Podman Core-, OIDC-/Enrollment-, CLI-Vertragstests und Go-Pruefungen erfolgreich.
 - **Abgrenzung:** Dies ist die integrierte Core-Grundlage, **nicht** der Beleg fuer automatisch verwalteten geschuetzten Operator-API-Dienst und realen `baha node connect` -> separaten Connector -> remote `baha app up/status/doctor` ueber Docker und Podman. Diese Release-Abnahme bleibt offen, insbesondere auf [0427-004](nc-3-core-enrollment-remote-runtime-acceptance.md). v0.4.27 ist **nicht** freigegeben.
 
-### 2026-11-08 Docker2 E2E fehlender First-Owner-Pfad (ChatGPT)
+### 2026-11-08 Docker2 E2E fehlender First-Owner-Pfad (CI support)
 
 - [Native Docker2 Evidence](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/e2e-abnahme/docker2.md) auf Core `0fe53052`: Bootstrap `baha up --control-plane-only` READY, aber erstes Operator-OIDC-Login `baha login -e dev --init-tenant` wurde nicht ausgefuehrt; folglich fehlten verifizierter Operator-User, Authority-Profil, echtes Node-Enrollment und erfolgreicher Remote-Up. `node add` und Wizard scheiterten korrekt fail-closed. Report-Labels `CELL 1 PASS`/`CELL 3 PASS` pruefen nur Teilgrenzen, **nicht** den E2E-Erfolg. Die bestehende Karte bleibt die Freigabe-Abnahme fuer echten First-Owner-OIDC (vorher Managed-Realm/Client, danach verifizierter First Owner), Connector und Remote-Deployment. Keine privilegierte Testidentitaet ohne Login im Produkt seeden.
 

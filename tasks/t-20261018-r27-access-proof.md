@@ -69,7 +69,7 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 The extended external corporate OIDC + managed identity cross-provider acceptance is beyond the single-Core workstation onboarding path of v0.4.27. Basic secure authenticated workstation-to-Core acceptance stays in v0.4.27. No release claim of fully qualified external corporate OIDC until this task passes.
 
-No implementation/acceptance is inferred; original stable card_number remains unchanged. Complete this through the normal v0.4.28 Coordinator/Worker/Codex merge process and current native tests.
+No implementation/acceptance is inferred; original stable card_number remains unchanged. Complete this through the normal v0.4.28 Coordinator/Worker/review worker merge process and current native tests.
 
 ## Owner-directed closure — 2026-11-14
 

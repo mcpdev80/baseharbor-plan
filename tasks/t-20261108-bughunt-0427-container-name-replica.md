@@ -7,7 +7,7 @@ areas: [dx, lifecycle]
 release: v0.4.27
 version: ""
 parent: ""
-owner: lane-w128-contname-r6
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "baha app backup succeeds for repository workloads that use Compose containername (linkding, JoySafety/AgenticX/Tier0 patterns);…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261108-bughunt-0427-container-name-replica · Bug Hunt v0.4.27: backup stop fails on container_name (unplanned service replica) #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/dx #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-w128-contname-r6 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1452](https://github.com/mcpdev80/baseharbor/pull/1452)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/bughunt-container-name-replica/round-6.md), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/runtime_destroy_all.go)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** lane-w128-contname-r6  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1452](https://github.com/mcpdev80/baseharbor/pull/1452)  
 **Source:** 
@@ -73,7 +73,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 ## Handoff
 
-- Current state: bug found on develop 0fe53052d (binary 0.4.11, Phase 0a stamped) at 2026-11-08 on the dedicated rootless test server 192.168.6.178.
+- Current state: bug found on develop 0fe53052d (binary 0.4.11, Phase 0a stamped) at 2026-11-08 on the dedicated rootless test server.
 - Branch: `bughunt/0427-128-container-name-replica` (PR pending; develop 0fe53052d, commit `4f7011a1...` in candidate fingerprint).
 - Report: ~/dev/Tests/Baha-Bug-01-backup-container-name-replica.md
 - Evidence: backups under ~/dev/Tests/backups (linkding.bhbackup = letzter Erfolg vor cnref-Test), stdout/logs under ~/tests/2026-11-08-cnrepro/

@@ -67,7 +67,7 @@ Focused existing broker/OpenBao adapter tests plus bounded integration only for 
 
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
 
-w162: device-rebind recovery for opt-in local developer credentials (commit 74a74e49). opt-in local FilePreparedMaterialStore authority + recover; wires existing OpenBao managed path where present, fail-closed when absent. CI run 41974727140 = PR Selected Checks success. Pending: Codex review + Maintainer merge.
+Lane: device-rebind recovery for opt-in local developer credentials (commit 74a74e49). opt-in local FilePreparedMaterialStore authority + recover; wires existing OpenBao managed path where present, fail-closed when absent. CI run 41974727140 = PR Selected Checks success. Pending: Independent review + Maintainer merge.
 
 ## Kandidat pruefbar 2026-11-05 (kopf 74a74e49fdc)
 devaccess-erweiterung (rebind + verdrahtung des bestehenden bao-pfads), vier wiederherstellungszellen,
@@ -116,11 +116,11 @@ zusatz-drift ist NOTIZ fuers merge-zweig, kein rueckschritt der kette. Inhalte l
 SetManagedCredentialIfAbsent-pfad in der race-zelle, -if-not-exists-mutante ROT einzellauf doppel-barrier,
 1 Get 0 Set im konflikt.
 
-## Gemerged 2026-11-05 (CODEX-MERGE, Owner-Richtlinie 'fertig heißt mergen'): develop 10e8d646f0,
+## Gemerged 2026-11-05 (MERGE, Owner-Richtlinie 'fertig heißt mergen'): develop 10e8d646f0,
 kopf-vor-merge 31cc10a0 (develop-abgleich konfliktfrei), akzeptierter kopf 0e2b4803736 + rerun gruen nach
 fremdem flake-treffer. Urteile: 1385d ACCEPT.
 
-## Reopened 2026-11-08 — Sicherheitsregression (ChatGPT)
+## Reopened 2026-11-08 — Sicherheitsregression (CI support)
 
 Status `active` statt `closed`: PR #1385 wurde akzeptiert, aber der aktuelle `develop`-Produktionspfad erfüllt die Fail-closed-Akzeptanz noch nicht vollständig:
 

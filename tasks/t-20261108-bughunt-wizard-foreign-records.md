@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-w144-foreignrec
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Provider resolution tolerates foreign records cleanly or reports the concrete conflict actionably; regression with two apps on…
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 ---
 - [x] t-20261108-bughunt-wizard-foreign-records · Bug Hunt v0.4.27: Foreign records stall wizard #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-w144-foreignrec · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1501](https://github.com/mcpdev80/baseharbor/pull/1501), [baseharbor#1504](https://github.com/mcpdev80/baseharbor/pull/1504)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/vm-bughunt/hp1.md)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** lane-w144-foreignrec  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1501](https://github.com/mcpdev80/baseharbor/pull/1501), [baseharbor#1504](https://github.com/mcpdev80/baseharbor/pull/1504)  
 **Source:** 

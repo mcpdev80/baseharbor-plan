@@ -12,7 +12,7 @@ parent: ""
 depends_on: []
 blocked_by: []
 superseded_by: []
-owner: w172-pr0428-172-imageskew
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -26,7 +26,7 @@ wait_reason: ""
 
 - [x] t-20261120-r28-bughunt-image-pin-skew · audit image pins and version skew #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** w172-pr0428-172-imageskew  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/bughunt-image-pin-skew/round-1.md)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ wait_reason: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w172-pr0428-172-imageskew  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

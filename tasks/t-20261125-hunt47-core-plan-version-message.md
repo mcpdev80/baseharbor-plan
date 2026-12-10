@@ -64,7 +64,7 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 - `source.internal_coreupdate_plan_go` (`internal/coreupdate/plan.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
 - `source.internal_coreupdate_plan_test_go` (`internal/coreupdate/plan_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
 - Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
-- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Coordinator coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
 - Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
 
 ## Acceptance
@@ -95,13 +95,13 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-6 LIVE with two intake corrections: (1) the message conflation is confirmed by direct `Build` probe (installed `17.9-aarch64`, target `18.1` → Unsupported "Core provider downgrade or unverifiable version" — an actually-newer target reported as a downgrade); (2) the akte's cross-parser example is wrong — `26.8.0-rc1` vs `26.8.0` never reaches comparison (parse error), while `providerupgrade.ParseVersion` accepts it as 26.8.0; the real defect is two contradictory parsers in one repository.
 - Current state, branch, PR and evidence links. Newest first.
 
-V2 claim verified against live worker session a08bdff0-189c-4671-87c7-917ad489bbb6 and fresh isolated lane; Flash holds for published-claim verification and GO.
+V2 claim verified against a live worker session and a fresh isolated lane; the worker holds for published-claim verification and GO.
 
 Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance oder Merge-Freigabe. PR #1891 auf Head e426cef3a937c5f42110c09366693104f97a9e16; Run 46274039224 auf exaktem Head, Trusted Plan und PR Selected Checks rot. Pflicht-CI bleibt offen; Owner-Queue OQ-6.
 
 ## Handoff-Verifikation 2026-11-29 — Scope-Korrektur offen
 
-- Worker-END für w407 wurde von Flash gemeldet; Live-API zeigt die Session idle. PR #1891 ist OPEN, base `develop`, exakter Head `aa0be5da5f1ae69d23302922b48a072044c449a5`; `git ls-remote` bestätigt denselben Head für `lane-0428-348-versionmsg`.
+- Worker-END für Lane wurde von Coordinator gemeldet; Live-API zeigt die Session idle. PR #1891 ist OPEN, base `develop`, exakter Head `aa0be5da5f1ae69d23302922b48a072044c449a5`; `git ls-remote` bestätigt denselben Head für `lane-0428-348-versionmsg`.
 - Hosted Run 46287158224 ist terminal failure auf exakt diesem Head. `PR · Trusted Plan` und `PR Selected Checks` sind rot (OQ-6); keine Acceptance oder Merge.
 - Unabhängiger Dateivergleich gegen trusted `develop` zeigt `scripts/pr-gate-coverage.json`: 321 source rows im Base, 166 im PR-Head; 158 Base-IDs fehlen, genau 3 neue karteneigene IDs wurden ergänzt und gemeinsame IDs sind unverändert. Der PR enthält insgesamt 297 additions und 1,799 deletions in vier Dateien.
 - Damit verletzt der Kandidat die Akzeptanz „nur die drei karteneigenen Zeilen ergänzen und alle bestehenden Zeilen erhalten“. Die Produktcode-Änderungen bleiben als Kandidateninhalt erhalten, aber #1891 ist nicht review-/mergefähig.
@@ -109,22 +109,22 @@ Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance o
 
 CLAIM_READY r4 und Live-API-busy verifiziert; Korrekturrunde r3 kann nach bestätigter Claim-Übergabe starten. Vollständigen develop-Katalog erhalten, nur drei eigene IDs ergänzen; bestehende Scratch-Verzeichnisse unberührt lassen.
 
-Flash-verifiziert: PR #1891 Head 9d33324491313d617b419819b02529477a93fe1a; der Katalog hat +3 eigene Components gegenüber merge-base 6944e8761 ohne ID-Verlust. Run 46289553446 ist completed/failure (Trusted Plan und PR Selected Checks gate-seitig OQ-6). Der END-Bericht behauptete fälschlich, develop enthalte die neuen Zeilen; Berichtigung steht aus. Kein Accept.
+Coordinator-verifiziert: PR #1891 Head 9d33324491313d617b419819b02529477a93fe1a; der Katalog hat +3 eigene Components gegenüber merge-base 6944e8761 ohne ID-Verlust. Run 46289553446 ist completed/failure (Trusted Plan und PR Selected Checks gate-seitig OQ-6). Der END-Bericht behauptete fälschlich, develop enthalte die neuen Zeilen; Berichtigung steht aus. Kein Accept.
 
-Flash-END v5 gegen Remote verglichen: trusted develop-Katalog 321 Basiszeilen (Hash 4f69f085), Candidate 324 mit +3 eigenen Components und 0 entfernten IDs; frühere Fehlbehauptung stammte aus lokal verunreinigtem develop-Ref und ist berichtigt. Run 46289553446 auf exaktem Head 9d33324491313d617b419819b02529477a93fe1a bleibt completed/failure (OQ-6). Review-fähig, nicht akzeptiert.
-
-
-## Luna correction-round dispatch — 2026-12-01
-
-Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1891 head `9d333244` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w474 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1891 branch, then normal push and exact-head Hosted checks. The task’s three disjoint catalog row IDs remain the only product write scope; conflicts mean abort/STOP. No acceptance or merge.
+Coordinator-END v5 gegen Remote verglichen: trusted develop-Katalog 321 Basiszeilen (Hash 4f69f085), Candidate 324 mit +3 eigenen Components und 0 entfernten IDs; frühere Fehlbehauptung stammte aus lokal verunreinigtem develop-Ref und ist berichtigt. Run 46289553446 auf exaktem Head 9d33324491313d617b419819b02529477a93fe1a bleibt completed/failure (OQ-6). Review-fähig, nicht akzeptiert.
 
 
-Flash-Nachtrag nach Handoff 1271: PR #1891 Run 46534740754 ist terminal fehlgeschlagen. Job 142257720813 scheitert an fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers` (`cmd/baha/context_terminal_test.go:467`); Job 142257720839 meldet zusätzlich `selected candidate gates missing executable declarations: atomic/docker/data-capabilities`. Das sind zwei unabhängige Blocker: Owner-Queue Runner-Umgebung und Dispatcher-Korrektur 0428-367. Kein unveränderter Rerun. w474 bleibt bis zu gesichertem END im bisherigen Claim; danach Karte auf `blocked`, bis beide Trigger erfüllt sind.
+## Coordinator correction-round dispatch — 2026-12-01
+
+Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1891 head `9d333244` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from Lane is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1891 branch, then normal push and exact-head Hosted checks. The task’s three disjoint catalog row IDs remain the only product write scope; conflicts mean abort/STOP. No acceptance or merge.
 
 
-## Luna-Disposition nach Handoff 1279 — 2026-12-01
+Coordinator-Nachtrag nach Handoff 1271: PR #1891 Run 46534740754 ist terminal fehlgeschlagen. Job 142257720813 scheitert an fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers` (`cmd/baha/context_terminal_test.go:467`); Job 142257720839 meldet zusätzlich `selected candidate gates missing executable declarations: atomic/docker/data-capabilities`. Das sind zwei unabhängige Blocker: Owner-Queue Runner-Umgebung und Dispatcher-Korrektur 0428-367. Kein unveränderter Rerun. Lane bleibt bis zu gesichertem END im bisherigen Claim; danach Karte auf `blocked`, bis beide Trigger erfüllt sind.
 
-Flash verifizierte w474 END und das Remote-Branch-Ziel `lane-0428-348-versionmsg` auf Merge-Head `6ec80beeb521cc568ee1319021e7d68145a0ccfc`; die Lane ist freigegeben. Run 46534740754 ist terminal fehlgeschlagen: Job 142257720813 wegen fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers`, Job 142257720839 wegen fehlender `atomic/docker/data-capabilities`-Deklaration. `PR Selected Checks` leitet den Go-Fehler weiter. Karte bleibt `blocked`, bis Owner-Runnerkorrektur und 0428-367 gelandet sind; danach frische Exakt-Head-Checks. Kein unveränderter Rerun, keine Annahme oder Merge. Akte: [0428-348 Sync-Handoff](../evidence/2026-12-01/0428-348-sync.md).
+
+## Coordinator-Disposition nach Handoff 1279 — 2026-12-01
+
+Coordinator verifizierte Lane END und das Remote-Branch-Ziel `lane-0428-348-versionmsg` auf Merge-Head `6ec80beeb521cc568ee1319021e7d68145a0ccfc`; die Lane ist freigegeben. Run 46534740754 ist terminal fehlgeschlagen: Job 142257720813 wegen fehlendem zsh für `TestEndToEndInstalledZshAndFishWrappers`, Job 142257720839 wegen fehlender `atomic/docker/data-capabilities`-Deklaration. `PR Selected Checks` leitet den Go-Fehler weiter. Karte bleibt `blocked`, bis Owner-Runnerkorrektur und 0428-367 gelandet sind; danach frische Exakt-Head-Checks. Kein unveränderter Rerun, keine Annahme oder Merge. Akte: [0428-348 Sync-Handoff](../evidence/2026-12-01/0428-348-sync.md).
 
 
 ## Historical active candidate — 2026-12-04 (superseded by the exact-head review below)

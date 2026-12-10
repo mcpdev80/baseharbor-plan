@@ -7,7 +7,7 @@ areas: [application]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "The anonymous Perses operator-access denial says which precondition is missing and which command to run next, so an operator…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44889694969", "h
 
 - [x] t-20261121-perses-denial-actionability · Perses anonymous denial must name the next command #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/application #kind/task
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1733](https://github.com/mcpdev80/baseharbor/pull/1733)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44889694969), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1733), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/perses-denial-actionability/round-2.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44889694969", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1733](https://github.com/mcpdev80/baseharbor/pull/1733)  
 **Source:** 
@@ -87,6 +87,6 @@ Branch, PR, exact head SHA, terminal hosted run id, evidence
 
 COMMISSIONED from hunt H-V24 (the one befund of that desk): message-only fix in internal/application/perses_management_ui.go:95-97 plus a content-bound assertion. Collision measured before dispatch: no open PR touches this file (gh pr view --json files over eleven PRs).
 
-HANDOFF COMPLETE: candidate published as PR #1733 (head 3a8b4a8b11de, base develop 40cb28c758b0, single commit, draft=false) plus akte evidence/r28-welle4-2026-11-21/perses-denial-actionability/round-1.md on plan main. Measured by coordinator: 'Workflow policy' pass, 'PR Selected Checks' fail — the red is the develop-inherited Go-unit cli shards (card 0428-215 explains why: at develop push only Runtime Docker/Podman run, both success, runs 44769994971/44769994909). So this waits for CODEX-REVIEW and for the seam fix 0428-204; not mergeable on its own.
+HANDOFF COMPLETE: candidate published as PR #1733 (head 3a8b4a8b11de, base develop 40cb28c758b0, single commit, draft=false) plus akte evidence/r28-welle4-2026-11-21/perses-denial-actionability/round-1.md on plan main. Measured by coordinator: 'Workflow policy' pass, 'PR Selected Checks' fail — the red is the develop-inherited Go-unit cli shards (card 0428-215 explains why: at develop push only Runtime Docker/Podman run, both success, runs 44769994971/44769994909). So this waits for REVIEW and for the seam fix 0428-204; not mergeable on its own.
 
-CODEX-REVIEW (ROLLE: REVIEW) VERDICT = APPROVE, content only, published on plan main (reviewer commit, plus owner's remote path witness 1f86706a, blob f9ecb731). Measured in the verdict and re-measured by coordinator: candidate #1733 head 3a8b4a8b11de identical before/after review (read-only respected); 'git merge-base --is-ancestor origin/develop <head>' = 0, so this candidate IS current; changed files exactly internal/application/perses_management_ui.go and its test (allowed write-set); the new Reason names the missing precondition, the next command 'baha login' and the path; ReasonCode stays operator_authentication_required; regression TestEvaluatePersesAnonymousDenialNamesNextCommand asserts wording by content. MERGE READINESS: NOT mergeable, because the required context 'PR Selected Checks' fails on the develop-inherited Go-unit cli shards (cards 0428-204 and 0428-215). This is the first approved candidate of the window, and it is blocked by the base, not by its own content.
+REVIEW (ROLLE: REVIEW) VERDICT = APPROVE, content only, published on plan main (reviewer commit, plus owner's remote path witness 1f86706a, blob f9ecb731). Measured in the verdict and re-measured by coordinator: candidate #1733 head 3a8b4a8b11de identical before/after review (read-only respected); 'git merge-base --is-ancestor origin/develop <head>' = 0, so this candidate IS current; changed files exactly internal/application/perses_management_ui.go and its test (allowed write-set); the new Reason names the missing precondition, the next command 'baha login' and the path; ReasonCode stays operator_authentication_required; regression TestEvaluatePersesAnonymousDenialNamesNextCommand asserts wording by content. MERGE READINESS: NOT mergeable, because the required context 'PR Selected Checks' fails on the develop-inherited Go-unit cli shards (cards 0428-204 and 0428-215). This is the first approved candidate of the window, and it is blocked by the base, not by its own content.

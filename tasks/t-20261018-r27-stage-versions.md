@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: high
-owner: coord-welle5 (Lane w197, freigegeben)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Persist desired, last applied and observed release/component references independently for application identity + selected Target…"
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1391"]
 
 - [x] t-20261018-r27-stage-versions · Deployments: isolate version and configuration per stage #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/state #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (Lane w197, freigegeben) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1391](https://github.com/mcpdev80/baseharbor/pull/1391)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1391)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1391"]
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-app-binding](t-20261018-r27-app-binding.md), [t-20261018-r27-candidate-contract](t-20261018-r27-candidate-contract.md), [t-20261018-r27-state-owner](t-20261018-r27-state-owner.md), [t-20261022-r27-ci-delivery](t-20261022-r27-ci-delivery.md)  
 **Required by:** [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-delegated-handoff](t-20261018-r27-delegated-handoff.md), [t-20261018-r27-promote](t-20261018-r27-promote.md), [t-20261018-r27-remote-rollout](t-20261018-r27-remote-rollout.md), [t-20261018-r27-team-proof](t-20261018-r27-team-proof.md), [t-20261018-r27-version-view](t-20261018-r27-version-view.md)  
-**Owner:** coord-welle5 (Lane w197, freigegeben)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1391](https://github.com/mcpdev80/baseharbor/pull/1391)  
 **Source:** 
@@ -79,10 +79,10 @@ in review-1391a.md.
 ## Runde 2 pruefbar 2026-11-06 (kopf 60d5896c9c4)
 Nachgemessen: ls-remote echt==head, develop 21d8d05cf1a VORFAHR (rc=0), lauf 42131821530 TERMINAL SUCCESS
 am exakten kopf, akte round-2.md traegt jetzt die finalen zeugen (END-zeile blieb alt — messe gilt,
-praeszedenz w185). Datenverlust-fix load-merge-refs drin, matrix+beide mutanten rot belegt.
+praeszedenz Lane). Datenverlust-fix load-merge-refs drin, matrix+beide mutanten rot belegt.
 
 ## ACCEPT 2026-11-06 (1391b + head-followup): merge UNTERWEGS (ac51c8819c9); schliesst bei develop-beleg.
 
-## Gemerged 2026-11-06 (CODEX-MERGE nach 1391b+followup ACCEPT): develop f01d2fbdea6, kanditat
+## Gemerged 2026-11-06 (MERGE nach 1391b+followup ACCEPT): develop f01d2fbdea6, kanditat
 ac51c8819c9 (nach vorwaerts-revert des querverbund-commits). Gewuenschte/angewandte/beobachtete referenzen
 getrennt haltbar + datenverlust-fix. Abhaengige (version-view, maintenance-client) pruefen bereitchaft.

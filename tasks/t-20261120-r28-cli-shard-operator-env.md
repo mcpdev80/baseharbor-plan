@@ -7,7 +7,7 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Jeder Pull Request, der auf develop 40cb28c758b0 (Merge von #1594, cli2-env-policy-head) gehopft wird, verliert die vier shards…"
@@ -28,7 +28,7 @@ superseded_by: t-20261121-develop-full-suite-red
 
 - [x] t-20261120-r28-cli-shard-operator-env · cli shards need operator env #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** coordinator  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44864365574), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44885697655), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1726), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-shard-operator-env/round-4.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/cli-shard-fanin/fanin-1726-disposition.md)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ superseded_by: t-20261121-develop-full-suite-red
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md), [t-20261120-r28-valkey-dashboard-unavailable-only](t-20261120-r28-valkey-dashboard-unavailable-only.md)  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
 **Source:** 
@@ -63,7 +63,7 @@ setzen muss (§3.8 letzter Absatz).
   (`cli2-identity-secrets-head` @ `1bc3362155`) und run `44765885244` (`cf7d1e6014`) = `completed/failure`.
 - develop selbst meldet am selben sha `4 success / 6 skipped / 0 failure`: die Push-Pfade laufen nicht über die
   cli-shards. Der Fehler ist also ein PR-Gate-Defekt, der auf develop unsichtbar bleibt.
-- Akten: `evidence/r28-welle4-2026-11-20/codex-review-wave/1718-0428-178-merge.md` (CODEX-MERGE END_BLOCKED,
+- Akten: `evidence/r28-welle4-2026-11-20/codex-review-wave/1718-0428-178-merge.md` (MERGE END_BLOCKED,
   kein merge) und `codex-review-wave/1718-0428-178.md` (APPROVE).
 
 ## Akzeptanz
@@ -83,7 +83,7 @@ setzen muss (§3.8 letzter Absatz).
 - Wenn die Reparatur eine Änderung an `internal/operatorauth/**` oder `internal/identityprovider/**` verlangt
   (Arbeitsfeld von #1650, owner laeuft dort): STOP + MELDEN mit der einen Zeile (§4.3).
 
-ARBEITET JETZT, kante gegen session gemessen (w198-0428-198-cligate, laptop, worktree aus develop 40cb28c758b0): der weg zurueck zu gruenen cli-shards ohne owner-env. ansatz: die zwei tests bauen ihre operator-identitaet im test auf (fixture, wie es sie im repo schon gibt), statt sie von der workflow-umgebung zu verlangen - am alten base f5ce95af war 'PR · Go unit · cli-2' naemlich executed/success (run 44759243414), die forderung kam mit #1594.Produkt-kode ist verschlossen, nur test-dateien; ist es WIRKLICH nur per umgebung loesbar, stoppt die lane und meldet (AGENTS 3.8).
+ARBEITET JETZT, kante gegen session gemessen (the lane, laptop, worktree aus develop 40cb28c758b0): der weg zurueck zu gruenen cli-shards ohne owner-env. ansatz: die zwei tests bauen ihre operator-identitaet im test auf (fixture, wie es sie im repo schon gibt), statt sie von der workflow-umgebung zu verlangen - am alten base f5ce95af war 'PR · Go unit · cli-2' naemlich executed/success (run 44759243414), die forderung kam mit #1594.Produkt-kode ist verschlossen, nur test-dateien; ist es WIRKLICH nur per umgebung loesbar, stoppt die lane und meldet (AGENTS 3.8).
 
 ZEugen erweitert (16:5x-17:0xZ, develop noch 40cb28c758b0), damit der Befund nicht an meinem diff haengt: (1) #1718 head ce5aa9633630 = 5 failure / 9 success / 20 skipped, die vier 'PR · Go unit · cli-0..3' + 'PR Selected Checks'. (2) #1714 head 5159192dadee (gerade von der korrekturrunde gepusht) = cli-0..3 failure, ZUSAETZLICH 'PR · Go unit · packages' failure - gleiche meldung, ganz anderer inhalt. (3) STAERKSTER ZEUGE: #1615 head 80961866f9, ein PR, den der owner selbst fuehrt = 20 FAIL-CHECKS. (4) develop-eigene pushes am selben sha: 0 failure, weil die push-pfade die cli-shards nicht fahren. lane 45dddcfc arbeitet zuerst die frage, die alles entscheidet: gibt es den erlaubten test-seitigen weg, eine operator-identitaet aufzubauen (main_test.go:60 und app_secrets_shared_runtime_test.go:44 nutzen ihn nicht), oder ist es umgebung = owner. die anderen lanes erhalten von mir keine weiteren runs mehr, bis der gate gangbar ist.
 

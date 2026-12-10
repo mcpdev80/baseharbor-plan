@@ -63,7 +63,7 @@ One deterministic datasource UID; authorized Prometheus query succeeds, missing/
 3. Add/adjust the smallest executable positive and negative regressions described here. **Test -> existing CI check -> file-change trigger -> actual result** is mandatory; no skipped assertion may count as pass.
 4. Run targeted source checks; native Docker/Podman/browser only where this card uniquely requires them. Reuse existing selected CI jobs and fixture owners; no shadow approval/evidence system.
 5. Open one limited product PR against the normal development branch and hand off exact commit SHA, changed files, commands/check IDs, actual passed assertions, gaps and rollback. No worker self-merges.
-6. **Codex reviews independently and merges** only after required tests on the exact PR HEAD. Coordinator updates this plan note/Obsidian state after acceptance; max five non-overlapping workers concurrently.
+6. **Independent reviews independently and merges** only after required tests on the exact PR HEAD. Coordinator updates this plan note/Obsidian state after acceptance; max five non-overlapping workers concurrently.
 
 ## Required checks and CI routing
 
@@ -77,7 +77,7 @@ Not claimed. Do not mark accepted from plan creation or a draft PR.
 
 Exact sources: `internal/metrics/prometheus.go`, `internal/metrics/prometheus_files.go`, `internal/metrics/management_ui.go`, `internal/capability/reference.go`, `internal/application/provider_registry.go`. Provision only existing authorized provider instance; use accepted Provider Contract seam and protected endpoint/CA. Never hardcode localhost, claim cross-Target read or invent scrape jobs. This card owns Prometheus only.
 
-Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. Codex checks exact source and CI selected gate before merge.
+Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. review worker checks exact source and CI selected gate before merge.
 
 ## Superseded by Owner decision (2026-11-14)
 

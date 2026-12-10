@@ -58,7 +58,7 @@ For each supported exporter, one live metric graph and no-data proof; provider a
 
 New internal/grafana/dashboards/databases* assets/tests only.
 
-Read this card, named exact files, accepted predecessor contracts and relevant tests only. Do NOT load whole repo. Check current source HEAD. One narrow feature change and tests; no new runtime collector, no cross-Target data, no unverified dashboard import. Show positive and negative test, source-change CI route, actual run/check result, PR HEAD. Codex reviews/merges; Coordinator updates accepted Kanban, max five non-overlapping workers.
+Read this card, named exact files, accepted predecessor contracts and relevant tests only. Do NOT load whole repo. Check current source HEAD. One narrow feature change and tests; no new runtime collector, no cross-Target data, no unverified dashboard import. Show positive and negative test, source-change CI route, actual run/check result, PR HEAD. Independent reviews/merges; Coordinator updates accepted Kanban, max five non-overlapping workers.
 
 ## Handoff
 

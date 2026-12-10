@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-129 (codeman 60be3d2d)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261119-r28-demo-drive-matcher-warning-marker · Demo: drive.py matcher auf das Warning-marker-verhalten der annerkennenden stadien ziehen #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-129 (codeman 60be3d2d)  
+    **Owner:** unassigned  
     **PR:** [baseharbor-demo#165](https://github.com/mcpdev80/baseharbor-demo/pull/165)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/demo-drive-matcher/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/165), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/44477622615), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/129-demo-165.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-129 (codeman 60be3d2d)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor-demo#165](https://github.com/mcpdev80/baseharbor-demo/pull/165)  
 **Source:** 
@@ -92,6 +92,6 @@ Content-abhaengig von 0428-126 (merged oder abgenommen); basis ist develop des d
 
 demo-seitig abgegeben: drive.py/new_edit.py nutzen jetzt EINE generierte regel auf der core-Warning-marker-basis aus #1696 ('Achtung:' nur als negativer guard), rote->gruene regression test_21..test_25, kandidat bc4c6113b auf lane-0428-demo-drive-matcher (basis demo origin/develop 5d1cf312e), run 44477622615 SUCCESS am exakten head, akte a372fe8c. OWNER-BEFUND: .github/workflows/pr-guided-consent.yml:5 triggert nur auf main — develop-kandidaten im demo-repo starten damit keine CI (aufgenommen in 0428-114)
 
-CODEX-REVIEW: ACCEPT at exact head bc4c6113be92599c962b2377b038173593483a18. The shared generated matcher covers marked/plain acknowledge and apply labels; production-path regression suite passes in exact-head PR run 44477622615 (41 seconds). CODEX-MERGE: squash merge adda7599cb5b79689702f6a63a5ca802179df967 verified as demo main. The current PR-gate workflow selects PRs to main only; develop-targeted candidates need the owner-scoped trigger fix tracked by 0428-114.
+REVIEW: ACCEPT at exact head bc4c6113be92599c962b2377b038173593483a18. The shared generated matcher covers marked/plain acknowledge and apply labels; production-path regression suite passes in exact-head PR run 44477622615 (41 seconds). MERGE: squash merge adda7599cb5b79689702f6a63a5ca802179df967 verified as demo main. The current PR-gate workflow selects PRs to main only; develop-targeted candidates need the owner-scoped trigger fix tracked by 0428-114.
 
-GEMERGT: CODEX-REVIEW ACCEPT auf exaktem head bc4c6113be92599c962b2377b038173593483a18, merge 07:34:17Z in baseharbor-demo main (der merge ist ein squash, deshalb ist bc4c6113b selbst nicht ancestor von main — inhalts-zeug: drive.py traegt die gemeinsame generierte marker-regel auf main). exact-head run 44477622615 SUCCESS, akte a372fe8c. F-4 aus dem closeout-heft (base=main statt develop) erweist sich damit als hinfaelig: das demo-repo integriert auf main, sein pr-guided-consent-gate haengt genau dort an (zeile 4-5 branches:[main]) — die branch-base ist also konsistent, nicht falsch
+GEMERGT: REVIEW ACCEPT auf exaktem head bc4c6113be92599c962b2377b038173593483a18, merge 07:34:17Z in baseharbor-demo main (der merge ist ein squash, deshalb ist bc4c6113b selbst nicht ancestor von main — inhalts-zeug: drive.py traegt die gemeinsame generierte marker-regel auf main). exact-head run 44477622615 SUCCESS, akte a372fe8c. F-4 aus dem closeout-heft (base=main statt develop) erweist sich damit als hinfaelig: das demo-repo integriert auf main, sein pr-guided-consent-gate haengt genau dort an (zeile 4-5 branches:[main]) — die branch-base ist also konsistent, nicht falsch

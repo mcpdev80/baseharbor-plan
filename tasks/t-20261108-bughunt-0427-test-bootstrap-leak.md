@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: cg-s3
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Runtime integration tests leave no residual bootstrap Core: after the test binary finishes, docker ps -a (and volumes/networks)…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1454", "https://github.c
 
 - [x] t-20261108-bughunt-0427-test-bootstrap-leak · Bug Hunt v0.4.27: Test-Bootstrap leak't Cores #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** cg-s3 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1454](https://github.com/mcpdev80/baseharbor/pull/1454)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1454), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/receipts/commits/22a3cb8a715f3a2063040ea3a3140c91d9e41ab6.json)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1454", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261108-bughunt-0427-target-env-ignored](t-20261108-bughunt-0427-target-env-ignored.md)  
-**Owner:** cg-s3  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1454](https://github.com/mcpdev80/baseharbor/pull/1454)  
 **Source:** 
@@ -46,7 +46,7 @@ Runtime integration tests leave no residual bootstrap Core: after the test binar
 
 ## Problem (bug-hunt intake 2026-11-08, verified before carding)
 
-Witnessed live on baha-docker 2026-11-08: three full Core stacks `bh-w169-ci-bootstrap-{2e0a4b61,d1dfaab2,afe2d8fa}-...` (keycloak/openbao/postgres sets) left `Up` by successive test runs of lane 0427-110-compose-native-acceptance. The prefix is hardcoded in `cmd/baha/runtime_integration_test_support_test.go:60` (`bootstrapTarget := "w169-ci-bootstrap-" + ...`); teardown does not destroy the bootstrap target (or fails silently), so every rerun leaks another isolated Core. "w169" is a stale wave label but the leak is current code.
+Witnessed live on baha-docker 2026-11-08: three full Core stacks `bh-w169-ci-bootstrap-{2e0a4b61,d1dfaab2,afe2d8fa}-...` (keycloak/openbao/postgres sets) left `Up` by successive test runs of lane 0427-110-compose-native-acceptance. The prefix is hardcoded in `cmd/baha/runtime_integration_test_support_test.go:60` (`bootstrapTarget := "w169-ci-bootstrap-" + ...`); teardown does not destroy the bootstrap target (or fails silently), so every rerun leaks another isolated Core. "Lane" is a stale wave label but the leak is current code.
 
 ## Acceptance
 
@@ -79,7 +79,7 @@ Depends on 0427-124 only if that fix changes target naming used by the helper; w
 
 Core PR #1454 merged. Qualification only: attach actual post-test zero owned bootstrap container/volume/network inventory from Docker and rootless Podman. Do not re-implement teardown.
 
-Existing implementation PRs have been retained; do not dispatch development Workers solely on this card. Attach current real checks/proofs and close only after exact-source Owner/Codex acceptance; an unrelated green selector is not native evidence.
+Existing implementation PRs have been retained; do not dispatch development Workers solely on this card. Attach current real checks/proofs and close only after exact-source Owner/review worker acceptance; an unrelated green selector is not native evidence.
 
 ## 2026-11-13 Maintainer acceptance — durable merge receipt
 
@@ -90,5 +90,5 @@ Existing implementation PRs have been retained; do not dispatch development Work
 ## 2026-11-13 cg-s3 qualification attempt
 
 - Claimed as `cg-s3` and moved to active before qualification began. PR #1454 is merged; prior records contain Docker cleanup evidence, but the requested Docker and rootless Podman post-test inventories are not both present.
-- Read-only SSH probes could not reach the designated hosts: aliases `baha-docker-2` and `baha-podman-2` fail DNS resolution; `192.168.6.205` rejects strict SSH because this machine has no trusted host key for it; `192.168.6.206` returns `No route to host`.
+- Read-only SSH probes could not reach the designated hosts: the secondary Docker/Podman test aliases fail DNS resolution; one designated host rejects strict SSH because this machine has no trusted host key for it; another returns `No route to host`.
 - No host key was accepted and no runtime test or resource mutation was started. Parked in `wait`; resume when routes are restored, Docker host identity is verified, and both native runtimes can be used for the exact-source cleanup proof.

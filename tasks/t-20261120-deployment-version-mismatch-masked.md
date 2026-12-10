@@ -7,7 +7,7 @@ areas: [cli, lifecycle]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w200-0428-200-verrmask
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -28,7 +28,7 @@ created: 2026-11-20
 
 - [x] t-20261120-deployment-version-mismatch-masked · record version mismatch masked #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w200-0428-200-verrmask  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1728](https://github.com/mcpdev80/baseharbor/pull/1728)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44892854823), [proof 2](https://github.com/mcpdev80/baseharbor/commit/4fa5293a49b7a6cd74c6513cf329dec15d08cfa9)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ created: 2026-11-20
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w200-0428-200-verrmask  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1728](https://github.com/mcpdev80/baseharbor/pull/1728)  
 **Source:** 
@@ -89,6 +89,6 @@ behind a statement that is false.
 - This card must not introduce a migration: an upgrade writer would need its own card and an owner decision.
 - No subagents (AGENTS 4.8), no `git add -A`, no merge, no force-push on develop/main.
 
-ARBEITET JETZT, kante gegen session gemessen (w200-0428-200-verrmask, laptop, worktree aus develop 40cb28c758b0): die MELDUNG wird repariert, nicht die entscheidung - version-mismatch eines bestehenden deployment-record bekommt eigene ursache ( gefundene version, erwartete version, naechster schritt) statt 'no registered deployment'; fail-closed bleibt byte-identisch; regression pro oberflaeche (status, destroy, list) durch die echte kommando-oberflaeche. schreibfeld absichtlich eng: internal/deployment/deployment_store.go (fehler-art + meldung) und cmd/baha/app_context.go (kind-abbildung). internal/serviceaccess/** ist EXPRESS verschlossen, weil dort gerade der policy-befund 2af892e4e (#1594-rail, karte 0428-202) liegt - lesen erlaubt, aendern nicht.
+ARBEITET JETZT, kante gegen session gemessen (the lane, laptop, worktree aus develop 40cb28c758b0): die MELDUNG wird repariert, nicht die entscheidung - version-mismatch eines bestehenden deployment-record bekommt eigene ursache ( gefundene version, erwartete version, naechster schritt) statt 'no registered deployment'; fail-closed bleibt byte-identisch; regression pro oberflaeche (status, destroy, list) durch die echte kommando-oberflaeche. schreibfeld absichtlich eng: internal/deployment/deployment_store.go (fehler-art + meldung) und cmd/baha/app_context.go (kind-abbildung). internal/serviceaccess/** ist EXPRESS verschlossen, weil dort gerade der policy-befund 2af892e4e (#1594-rail, karte 0428-202) liegt - lesen erlaubt, aendern nicht.
 
 ABNAHME ZURUECKGEWIESEN, DARUM BLEIBT active (kein wait, kein review): inhalt ist gut gemessen (branch == refs/pull/1727/head == 776812c21be0, 'git merge-base --is-ancestor 40cb28c758b0 <head>' = JA, 5 dateien, akte 63 zeilen, 0 checkboxen, cleanliness), aber DREI PFLICHTEN SIND OFFEN, alle mit eigenem zeugen belegt: (1) PR #1727 IST draft=TRUE ('gh api pulls/1727'), und solange das so ist, faehrt GitHub nur den draft-pfad - gemessen am head laufen exakt die zellen 'PR · Draft Go · cli-2 / cli-3 / packages' (run 44802438861, 1 success / 5 in_progress / 26 skipped). die Required-checks kommen bei draft=TRUE UBERHAUPT NICHT ZUM AUSFUEHREN, also ist punkt 1 eine vorbedingung und keine formsache (§5.2: drafts sind keine kandidaten). BEFOHLEN: 'gh api -X PATCH .../pulls/1727 -f draft=false' + titel/body mit kartennummer + head-sha + aktenpfad auf demselben weg ('gh pr edit' scheitert an Projects-classic-GraphQL). (2) plicht-check am exakten head bis zum terminalen zustand SELBST beobachten (§4.6) und run-id + conclusion je zelle in die akte. (3) die AKTE NENNT WEDER PR-NUMMER NOCH RUN-ID (gemessen: '1727' = 0 treffer, 'run <zahl>' = 0 treffer) - beide zeilen nachziehen. GATE-REFERENZ in der akte steht schon 3x richtig (0428-198). TRIGGER FUER DIE naechste KANTE: draft=false + beobachteter run in der akte; dann wieder entweder review (wenn die Required-cells ausserhalb des feld-gates gruen sind) oder wait mit den namen 0428-198/0428-202 (muster wie 177/199/201/083).

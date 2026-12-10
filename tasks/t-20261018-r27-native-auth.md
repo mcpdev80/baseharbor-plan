@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: high
-owner: coord-welle4 (Lane w135)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Reuse Git credential helper/SSH agent/config, registry/native credential references and native kube contexts; cloud credential…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/0476164a96d7e8bccdacf4
 
 - [x] t-20261018-r27-native-auth · Credentials: reuse native authentication before prompting #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w135) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1362](https://github.com/mcpdev80/baseharbor/pull/1362)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/0476164a96d7e8bccdacf4ffc1f2179a6b73f70e), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/41963065275)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/0476164a96d7e8bccdacf4
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-profile-contract](t-20261018-r27-profile-contract.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-artifact-resolution](t-20261018-r27-artifact-resolution.md), [t-20261018-r27-protected-credentials](t-20261018-r27-protected-credentials.md), [t-20261018-r27-registry-access](t-20261018-r27-registry-access.md)  
-**Owner:** coord-welle4 (Lane w135)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1362](https://github.com/mcpdev80/baseharbor/pull/1362)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -69,15 +69,15 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 ## Handoff-decision (w97, 2026-11-04)
 
-Production round delivered on PR #1362 (branch work/r27-native-auth, exact head 8f4cbd2b7394036b23bdb59a9540a41134595151). The three Luna review-1362a findings are closed: (1) callable path — `internal/credential/native` now exposes `Broker` implementing the accepted `credential.Broker` consumption path (compile-time proof); (2) git-helper protocol fixed to the real stdin/stdout `fill` line protocol; (3) `ExecRunner` stderr redacted to class+exit only. 19 tests green locally; PR #1362 CI run 41813494855 terminal green (go-build/go-vet/go-unit-tests/Source-format/Policy all success, product gates correctly skipped). Evidence: `evidence/r27-welle4-2026-11-04/native-auth/production-1.md`. Candidate is exact-SHA and review-ready for Codex closure + Maintainer merge; card status stays `active` until acceptance/merge.
+Production round delivered on PR #1362 (branch work/r27-native-auth, exact head 8f4cbd2b7394036b23bdb59a9540a41134595151). The three Coordinator review-1362a findings are closed: (1) callable path — `internal/credential/native` now exposes `Broker` implementing the accepted `credential.Broker` consumption path (compile-time proof); (2) git-helper protocol fixed to the real stdin/stdout `fill` line protocol; (3) `ExecRunner` stderr redacted to class+exit only. 19 tests green locally; PR #1362 CI run 41813494855 terminal green (go-build/go-vet/go-unit-tests/Source-format/Policy all success, product gates correctly skipped). Evidence: `evidence/r27-welle4-2026-11-04/native-auth/production-1.md`. Candidate is exact-SHA and review-ready for review worker closure + Maintainer merge; card status stays `active` until acceptance/merge.
 
 ## Base refresh commissioned 2026-11-04 (Owner option A)
-- Lane: Codex worker seat cx02, same mission as team-auth (second branch in the same pass).
+- Lane: worker seat, same mission as team-auth (second branch in the same pass).
 - From head a3eee132e3 onto develop ecbb8854. The running acceptance review (r1362b) judges the OLD head; its
   verdict is informational until the refreshed head is reviewed. PR stays ready, no merge before a positive
   verdict on the new SHA.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1362b, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1362b, verdict REJECT)
 - Der Native-Abfrage-Broker ist nicht in den echten Abfragefluss vor der interaktiven Eingabe eingebunden; ein
   Bool-Wert 'gefunden' ohne Inhalt wird als Erfolg gewertet (internal/credential/native/broker.go plus Aufrufer).
 - Erwartet: Auflösung über den bestehenden geschützten In-Memory-Vertrag weiterreichen, dokumentierter
@@ -85,7 +85,7 @@ Production round delivered on PR #1362 (branch work/r27-native-auth, exact head 
 - Korrekturen sind produktseitig; die Grundlagen-Auffrischung auf develop ecbb8854 läuft parallel in cx02.
 
 ## Schreibfelderweiterung 2026-11-04 (Coordinator-Autorisation, dokumentiert für die Abnahme)
-- Lane w125 meldete korrekt, dass der Native-Broker im Produktionspfad null Aufrufer hat; die Karte verlangt
+- The lane meldete korrekt, dass der Native-Broker im Produktionspfad null Aufrufer hat; die Karte verlangt
   aber die Wiederverwendung vor der interaktiven Eingabe, ein nicht aufgerufener Adapter erfüllt sie nicht.
 - Autorisiert ist ausschließlich der Aufrufer-Punkt in cmd/baha/app_init_prompts.go (promptSecretPolicies /
   promptSecretProvisionPolicy, Aufrufer app_init_selection.go:137) plus die nötige winzige Registrierung.

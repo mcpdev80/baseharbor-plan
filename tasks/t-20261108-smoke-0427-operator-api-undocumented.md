@@ -7,7 +7,7 @@ areas: [docs, cli]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Codex (Marcel, Wait sweep excluding #1615)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 wait_reason: ""
@@ -26,7 +26,7 @@ early: true
 
 - [x] t-20261108-smoke-0427-operator-api-undocumented · Remote Core: API route runbook missing #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/docs #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex (Marcel, Wait sweep excluding \#1615) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1587](https://github.com/mcpdev80/baseharbor/pull/1587), [baseharbor#1748](https://github.com/mcpdev80/baseharbor/pull/1748)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1748), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44913139742), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44913141140), [proof 4](https://github.com/mcpdev80/baseharbor/commit/22fc68ebc0655874bc3f6aa886ff356dcad79624)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ early: true
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md)  
-**Owner:** Codex (Marcel, Wait sweep excluding #1615)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1587](https://github.com/mcpdev80/baseharbor/pull/1587), [baseharbor#1748](https://github.com/mcpdev80/baseharbor/pull/1748)  
 **Source:** 
@@ -102,8 +102,8 @@ A developer can start and use the Core operator API from documentation alone.
 - On the already-running test-VM Core, strict-TLS read-only probes using its managed API CA returned `/healthz` 200, `/readyz` 200, unauthenticated `/api/v1/machine/discovery` 401, and plaintext `/healthz` 400. Exact results are in [operator-api-smoke.md](../evidence/r28-welle4-2026-11-21/operator-api-smoke.md). No server, container, or Core state was changed.
 - This does not cover the card's full authenticated workstation-to-Core flow. The workstation has no `baseharbor-core` Target configured, no workstation enrollment or operator login was used, and there is no authenticated discovery or CLI status proof. Keep the card in Wait until that acceptance path is run safely; #1615 was not inspected or changed.
 
-- 2026-11-21 Codex Wait sweep: PR [#1587](https://github.com/mcpdev80/baseharbor/pull/1587) moved from Draft to ready; merge commit `962d852fa42f69836bf618279cfbdfba674b5b21` brought current develop `40cb28c758b02960356434b630086a341ebe1738` into the PR branch without rewriting history. The diff against current develop remains the same nine docs/help files. Exact required run [44873370844](https://github.com/mcpdev80/baseharbor/actions/runs/44873370844) is terminal FAILURE: source format, trusted plan, workflow policy, build, vet, English/German MkDocs, docs audit, pages build, focused Python, and owner shard pass; CLI-0..3 fail on the managed-operator-auth gate belonging to excluded #1615; packages fails the Loki fixture tests tracked by 0428-212/#1734; `PR Selected Checks` fails on incomplete required Go shard coverage. GitHub rejected merge before the current-base run because `PR Selected Checks` was absent; no bypass attempted. Do not close until these shared gates are green. #1615 was not read or modified.
-- 2026-11-15 lane flash (0427-169): runbook published as draft PR [#1587](https://github.com/mcpdev80/baseharbor/pull/1587) (docs-only candidate 20e0537cc3332c53500091ca1776fc6b408670d0, base develop 0e9ccb582f5bdcdc74049bbe3996263cdce6500c, ancestry verified; CI run 43709246427 completed/success observed). Scope kept to the supported authenticated workstation-to-Core path; unverified topology stays labeled spec-only per the 2026-11-14 clarification. Evidence file: [akte.md](https://github.com/mcpdev80/baseharbor-plan/blob/8a65515263b712bac757ac137e14f6265c518d61/evidence/r28-welle1-2026-11-15/operator-runbook/akte.md) (immutable at the review-publishing commit). Awaiting CODEX-REVIEW and merge; no product behavior change.
+- 2026-11-21 review worker Wait sweep: PR [#1587](https://github.com/mcpdev80/baseharbor/pull/1587) moved from Draft to ready; merge commit `962d852fa42f69836bf618279cfbdfba674b5b21` brought current develop `40cb28c758b02960356434b630086a341ebe1738` into the PR branch without rewriting history. The diff against current develop remains the same nine docs/help files. Exact required run [44873370844](https://github.com/mcpdev80/baseharbor/actions/runs/44873370844) is terminal FAILURE: source format, trusted plan, workflow policy, build, vet, English/German MkDocs, docs audit, pages build, focused Python, and owner shard pass; CLI-0..3 fail on the managed-operator-auth gate belonging to excluded #1615; packages fails the Loki fixture tests tracked by 0428-212/#1734; `PR Selected Checks` fails on incomplete required Go shard coverage. GitHub rejected merge before the current-base run because `PR Selected Checks` was absent; no bypass attempted. Do not close until these shared gates are green. #1615 was not read or modified.
+- 2026-11-15 lane worker (0427-169): runbook published as draft PR [#1587](https://github.com/mcpdev80/baseharbor/pull/1587) (docs-only candidate 20e0537cc3332c53500091ca1776fc6b408670d0, base develop 0e9ccb582f5bdcdc74049bbe3996263cdce6500c, ancestry verified; CI run 43709246427 completed/success observed). Scope kept to the supported authenticated workstation-to-Core path; unverified topology stays labeled spec-only per the 2026-11-14 clarification. Evidence file: [akte.md](https://github.com/mcpdev80/baseharbor-plan/blob/8a65515263b712bac757ac137e14f6265c518d61/evidence/r28-welle1-2026-11-15/operator-runbook/akte.md) (immutable at the review-publishing commit). Awaiting REVIEW and merge; no product behavior change.
 - Found 2026-11-08 in E2E smoke-test (API route requirement confirmed with maintainer mid-run). Newest first.
 
 ## E2E follow-up 2026-11-08
@@ -124,4 +124,4 @@ The following is **source inspection only**, not a validated production startup 
 
 Deferred legacy `baha serve`/Connector operator API runbook details to follow the Connector enrollment topology card in v0.4.28; v0.4.27 still must have accurate `baha up`/`baha onboard` developer-to-VM documentation.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.

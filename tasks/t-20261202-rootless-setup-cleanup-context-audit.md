@@ -7,7 +7,7 @@ areas: [runtime, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether runApprovedRootlessSetup's Background-derived restoration context guarantees cleanup after a canceled or…"
@@ -31,7 +31,7 @@ Determine whether `runApprovedRootlessSetup`'s Background-derived restoration co
 
 - [x] t-20261202-rootless-setup-cleanup-context-audit · 0428 runtime: assess rootless bootstrap cleanup bound #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-416-rootless-setup-cleanup-context-audit.md), [proof 2](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/cmd/baha/rootless_bootstrap.go#L215-L260)  
     <!-- /generated:card -->
 
@@ -39,7 +39,7 @@ Determine whether `runApprovedRootlessSetup`'s Background-derived restoration co
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

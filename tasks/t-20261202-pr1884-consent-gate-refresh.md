@@ -57,7 +57,7 @@ Determine whether PR #1884's exact current candidate resolves the shared consent
 - Record timestamped PR state and exact head/base/develop SHAs, changed paths and latest relevant run IDs/outcomes.
 - Map the consent-recording acceptance criteria to source and Hosted evidence; leave missing, skipped or uncertain evidence UNKNOWN.
 - State the exact relationship to #1883's failing gate and whether #1884 is a valid prerequisite for #1883 requalification.
-- Save a redacted report under coordinator/evidence/handoff-2026-12-02/ and return its path to Luna through V2.
+- Save a redacted report and return its path for Plan publication.
 
 ## Required checks
 
@@ -73,6 +73,6 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 
 - Current state, branch, PR and evidence links. Newest first.
 
-## Luna PO-Disposition — Handoff 2469
+## Coordinator PO-Disposition — Handoff 2469
 
 The read-only diagnosis is accepted as a diagnosis only. At exact head `f6ebba6ecf610cccca884c2896ee69ed70b77ca6`, Hosted run 46102724251 failed `PR · Trusted Plan` and `PR Selected Checks`; 27 checks were skipped and the exact Selected Checks failure step is UNKNOWN. Although the PR head includes catalog entries, the trusted-base cause is not proven. Do not treat #1884 as qualified, do not claim the #1883 consent gate is green, and do not rerun without resolving the exact trusted-base/selected-check cause. The product consent change is a plausible prerequisite fix only. Product PR #1884 remains open and unaccepted.

@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-w135-count2
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: A clean go test -count=2 (without ambient Core) ends terminating rather than blocking; the confirm path leaks no pipe-holding…
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 ---
 - [x] t-20261108-bughunt-0427-count2-confirm-deadlock · Bug Hunt v0.4.27: Wiederholtest-Hänger im Bestätigungspfad #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-w135-count2 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-07/compose-host-isolation/round-9.md)  
     <!-- /generated:card -->
 
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **State:** dropped  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** lane-w135-count2  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

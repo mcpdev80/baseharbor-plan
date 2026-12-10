@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle3 (lane w33)
+owner: ""
 kanban_lane: closed
 kanban_summary: Execute TestRepositoryWorkflowRealLifecycle as an actual native Docker lifecycle on a fixed current develop candidate. Preserve…
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/41622395038]
 
 - [x] t-20261023-appid-repo-workflow-proof · execute native TestRepositoryWorkflowRealLifecycle on a fixed develop candidate #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle3 (lane w33)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/41622395038)  
     <!-- /generated:card -->
 
@@ -32,7 +32,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/actions/runs/41622395038]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-welle3 (lane w33)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -44,7 +44,7 @@ Execute `TestRepositoryWorkflowRealLifecycle` as an actual native Docker lifecyc
 
 ## Current Owner decision — 2026-11-03
 
-Marcel explicitly directs Codex to remove this blocker and carry out the required existing CI execution. Codex and the assigned coordination may trigger the existing Docker Core workflow for this card and retry diagnosed failed/affected work without another Owner permission round. GitHub-hosted runners, runtime isolation and cleanup remain mandatory. No release, tag, ruleset activation or unrelated workflow changes are authorized.
+Marcel explicitly directs review worker to remove this blocker and carry out the required existing CI execution. review worker and the assigned coordination may trigger the existing Docker Core workflow for this card and retry diagnosed failed/affected work without another Owner permission round. GitHub-hosted runners, runtime isolation and cleanup remain mandatory. No release, tag, ruleset activation or unrelated workflow changes are authorized.
 
 The supported push trigger `runtime-validation/docker/**` already exists in `.github/workflows/docker-runtime-acceptance.yml`. A temporary branch pinned to the candidate starts the ordinary workflow without changing product source or merging draft #1055. The old "Owner decision pending" and "workflow has 0 runs" notes are superseded.
 

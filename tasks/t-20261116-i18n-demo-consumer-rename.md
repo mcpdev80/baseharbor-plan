@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "baseharbor-demo/tests/guided/drive.py:431-432 (and 507-508, 203, newedithelperstest.py:190 per lane finding) still match the…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/164"]
 
 - [x] t-20261116-i18n-demo-consumer-rename · Demo: match renamed Warning marker after core 0428-093 lands #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord  
+    **Owner:** unassigned  
     **PR:** [baseharbor-demo#164](https://github.com/mcpdev80/baseharbor-demo/pull/164)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/164)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/164"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261115-bughunt-d28-i18n-achtung](t-20261115-bughunt-d28-i18n-achtung.md)  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor-demo#164](https://github.com/mcpdev80/baseharbor-demo/pull/164)  
 **Source:** 
@@ -80,7 +80,7 @@ One or two sentences: the observable outcome.
 
 - Current state, branch, PR and evidence links. Newest first.
 
-reviewer-poll: exact-head checks auf 86afbbebb existieren (Guided consent production-path regressions completed SUCCESS); 3-file diff erfuellt 0428-099 (Achtung|Warning dual-match + dedicated production-flow test). PR bleibt DRAFT bis CODEX-MERGE-Uebernahme — Ownership fuer review/promote/merge #164 an Codex geroutet (2026-11-19, Offer angenommen); Merge entblockt die #1663 merge-window-Dependency (demo-seitig)
+reviewer-poll: exact-head checks auf 86afbbebb existieren (Guided consent production-path regressions completed SUCCESS); 3-file diff erfuellt 0428-099 (Achtung|Warning dual-match + dedicated production-flow test). PR bleibt DRAFT bis MERGE-Uebernahme — Ownership fuer review/promote/merge #164 an review worker geroutet (2026-11-19, Offer angenommen); Merge entblockt die #1663 merge-window-Dependency (demo-seitig)
 
 MERGED: baseharbor-demo#164 closed, merge commit 5d1cf312e18d06915db35c340bebe4e3d4f39d45 auf demo-develop; exakter PR-head 86afbbebb7574b5c4bc1caeb098a4406e1e4a9e3, Guided consent production-path regressions SUCCESS; draft-Status vor merge aufgehoben (kein offener DRAFT-Vermerk mehr gueltig)
 ## Final state (2026-11-19): merged

@@ -7,7 +7,7 @@ areas: [runtime, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether the credential-rotation readiness verification's fixed 45-second timeout matches the caller deadline and…"
@@ -32,7 +32,7 @@ Determine whether the credential-rotation readiness verification's fixed 45-seco
 
 - [x] t-20261202-hunt42-credential-rotation-timeout-audit · 0428 hunt H-V42: assess credential rotation verification timeout #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/traces/credential_rotation.go#L145-L180), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-405-credential-rotation-timeout-audit.md)  
     <!-- /generated:card -->
 
@@ -40,7 +40,7 @@ Determine whether the credential-rotation readiness verification's fixed 45-seco
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -75,7 +75,7 @@ Read-only source and existing-test inspection only. No tests, builds, CI runs, P
 
 Link the report, measured develop SHA, rotation-state trace, and timeout disposition. This diagnosis does not authorize implementation, acceptance, or merge.
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die 45-s-Prüfung ist eine sekundäre, caller-bound Frist. Bei Timeout meldet der Pfad den Fehler und rollt vor Retirement sicher auf die alte gültige Identität zurück; kein Teil-Rotationszustand oder irreführender Erfolg. Eine Anpassung für langsamere, aber schließlich erfolgreiche Gateways ist eine optionale Resilienzverbesserung ohne belegten Defekt und bleibt außerhalb des v0.4.28-Auftrags. Quelle: `evidence/2026-12-02/0428-405-credential-rotation-timeout-audit.md`.
 

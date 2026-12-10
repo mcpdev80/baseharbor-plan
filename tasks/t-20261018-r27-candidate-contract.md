@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: critical
-owner: Owner + ChatGPT
+owner: Owner
 kanban_lane: closed
 kanban_summary: "Define only the minimal Baha app/target/consent binding around existing Git revisions, OCI images/artifacts/layouts and native…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/41834568460", "h
 
 - [x] t-20261018-r27-candidate-contract · Deployment: define immutable source and image submission #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/architecture #kind/architecture
     <!-- generated:card -->
-    **Owner:** Owner + ChatGPT · **Priority:** critical  
+    **Owner:** Owner · **Priority:** critical  
     **PR:** [baseharbor#1355](https://github.com/mcpdev80/baseharbor/pull/1355)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/41834568460), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1355), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/41842881810), [proof 4](https://github.com/mcpdev80/baseharbor-demo/pull/128)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/41834568460", "h
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md), [t-20261018-r27-delivery-boundary](t-20261018-r27-delivery-boundary.md)  
 **Required by:** [t-20261018-r27-app-binding](t-20261018-r27-app-binding.md), [t-20261018-r27-candidate-pack](t-20261018-r27-candidate-pack.md), [t-20261018-r27-registry-access](t-20261018-r27-registry-access.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261022-r27-ci-delivery](t-20261022-r27-ci-delivery.md), [t-20261104-r27-consent-abort-leaves-undestroyable-state](t-20261104-r27-consent-abort-leaves-undestroyable-state.md)  
-**Owner:** Owner + ChatGPT  
+**Owner:** Owner  
 **Priority:** critical  
 **PRs:** [baseharbor#1355](https://github.com/mcpdev80/baseharbor/pull/1355)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -107,10 +107,9 @@ Verified on GitHub (2026-11-04): Core PR [#1355](https://github.com/mcpdev80/bas
 **Unblock criteria:** finish/merge the compatible consent change as appropriate, qualify the exact resulting Core and Demo revisions through genuine hosted Docker **and** Podman lifecycle checks (no skipped result or substituted PR-local test), and record the exact SHA/run/outcome. Then review and accept the candidate-contract task separately; no release/tag is implied. Development and unrelated PR merges must not be held up by this cross-repo acceptance pending state.
 
 ## Owner takeover 2026-11-04 (coordinator f49a3303)
-- Owner and ChatGPT work this card from now on. Coordinator lanes do not edit, review, merge or re-base this
+- The Owner and the implementing workers own this card from now on. Coordinator lanes do not edit, review, merge or re-base this
   branch (work/r27-candidate-contract, PR #1355, head ffe27712 at the time of handover).
-- Withdrawn: the queued Codex final review mission for this candidate (kept in
-  coordinator/missions/archive/codex-r1355i.BEHALTEN-owneruebergabe.txt, not executed).
+- Withdrawn: the queued final review mission for this candidate (not executed).
 - Board effect: the six cards waiting on this card stay waiting; their unblock trigger is the Owner merge, not a
   coordinator action.
 

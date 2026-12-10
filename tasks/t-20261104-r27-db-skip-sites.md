@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle4 (Lane w152)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: The four database-connected integration tests fail with a clear setup error when the test database URL is absent and execute…
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1378", "https://github.c
 
 - [x] t-20261104-r27-db-skip-sites · Tests: four database integration tests fail closed without the test URL #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w152)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1378](https://github.com/mcpdev80/baseharbor/pull/1378)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1378), [proof 2](https://github.com/mcpdev80/baseharbor/commit/512dcd721ac3fb739bfd4cb0b990fd68d6794762), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/41922518146), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/db-skip-sites/review-1378c.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/db-skip-sites/neutral-1.md)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1378", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261022-r27-ci-delivery](t-20261022-r27-ci-delivery.md)  
-**Owner:** coord-welle4 (Lane w152)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1378](https://github.com/mcpdev80/baseharbor/pull/1378)  
 **Source:** 

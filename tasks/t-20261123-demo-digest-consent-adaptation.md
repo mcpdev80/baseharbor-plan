@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Coordinator (merge 1450) / 9b7683b5
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: The baseharbor-demo footprint consent test passes with the explicit candidate digest while the product-side fail-closed Consent…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1780"]
 
 - [x] t-20261123-demo-digest-consent-adaptation · Demo: pass explicit candidate digest in footprint consent test (fail-closed kept) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (merge 1450) / 9b7683b5  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1780](https://github.com/mcpdev80/baseharbor/pull/1780)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1780)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1780"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Coordinator (merge 1450) / 9b7683b5  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1780](https://github.com/mcpdev80/baseharbor/pull/1780)  
 **Source:** 

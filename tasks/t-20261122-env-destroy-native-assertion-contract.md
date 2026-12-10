@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: f0f6c8b4 (lane)
+owner: ""
 tags: [#task, #release/v0-4-28]
 kanban_status: closed
 kanban_lane: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627", "https://github.c
 
 - [x] t-20261122-env-destroy-native-assertion-contract · test: align native env-destroy assertion with the app stop contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** f0f6c8b4 (lane)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44996713389), [proof 3](https://github.com/mcpdev80/baseharbor/commit/acc34323968)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** f0f6c8b4 (lane)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
 **Source:** 

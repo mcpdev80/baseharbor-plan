@@ -44,7 +44,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 ## Goal
 
 Two independent gaps block a demo-app (services.secrets enabled) from reaching READY against an
-isolated single-default Core at commit 8bda98c1cd3, observed on baha-docker (166) during the w269
+isolated single-default Core at commit 8bda98c1cd3, observed on baha-docker (166) during the Lane
 docker-phase matrix:
 
 1. `oras` is required by the baseharbor CLI to resolve the development runtime image
@@ -84,12 +84,12 @@ docker-phase matrix:
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
-- Filed by w269 (coordinator a4573079, 2026-11-07): demo-app matrix cell blocked on the two gaps above.
+- Filed by Lane (coordinator a4573079, 2026-11-07): demo-app matrix cell blocked on the two gaps above.
   Evidence in evidence/r27-welle5-folge-2026-11-06/vm-integration-runs/round-1.md (DEMO-CELL section).
 
 owner-direktive #5 zugewiesen; zwei gaps (oras registry-resolution source_oci.go+application_registry_source.go fail-closed; edge-runtime /readyz not_ready broker bug). volle READY-validierung haengt an vm-integration-runs+oras-host (coord ops); produktfix+runnable tests jetzt. write-set dateidisjunkt zu 117/022/021.
 
-CODEX request-changes: /readyz default 503 ohne executor-URL (nur env-waiver) + unverified OCI mutable-fallback bei opt-in=true. korrektur in FRISCHE lane (alte frei).
+Review request-changes: /readyz default 503 ohne executor-URL (nur env-waiver) + unverified OCI mutable-fallback bei opt-in=true. korrektur in FRISCHE lane (alte frei).
 
 ## Owner-Merge — 2026-11-07
 

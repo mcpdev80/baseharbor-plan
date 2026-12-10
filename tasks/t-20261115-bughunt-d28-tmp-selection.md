@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: codex-open-pr-sweep-190 (audit_perses_blocked)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "BF-03 (daemon security): persisted target selection lives in a world-writable /tmp/baha-test- path. Found on develop 0e9ccb582…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1582", "https://github.c
 
 - [x] t-20261115-bughunt-d28-tmp-selection · BF-03 persisted target selection in world-writable /tmp path #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** codex-open-pr-sweep-190 (audit\_perses\_blocked)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1582](https://github.com/mcpdev80/baseharbor/pull/1582)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1582), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44662787996), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44663383369), [proof 4](https://github.com/mcpdev80/baseharbor/commit/f61ef0f4991cae88727c02b731d862bf395d8984)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1582", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** codex-open-pr-sweep-190 (audit_perses_blocked)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1582](https://github.com/mcpdev80/baseharbor/pull/1582)  
 **Source:** 

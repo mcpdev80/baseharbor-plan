@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle5 (Lane w213, freigegeben)
+owner: ""
 kanban_lane: closed
 kanban_summary: Accept and retain minimal authorized app/revision/consent metadata and the exact native input/reference for an operation. Reuse…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1398"]
 
 - [x] t-20261018-r27-candidate-ingress · Sources: persist authorized immutable deployment candidates #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/sources #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (Lane w213, freigegeben) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1398](https://github.com/mcpdev80/baseharbor/pull/1398)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1398)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1398"]
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-app-binding](t-20261018-r27-app-binding.md), [t-20261018-r27-candidate-pack](t-20261018-r27-candidate-pack.md), [t-20261022-r27-ci-authority](t-20261022-r27-ci-authority.md)  
 **Required by:** [t-20261018-r27-artifact-resolution](t-20261018-r27-artifact-resolution.md), [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-remote-material](t-20261018-r27-remote-material.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md)  
-**Owner:** coord-welle5 (Lane w213, freigegeben)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1398](https://github.com/mcpdev80/baseharbor/pull/1398)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -69,13 +69,13 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 ## Uebergabe 2026-11-06: w208-session degraded (tool-call-leck nach 1h28m), aber kandidat echt:
 PR#1398 head feffde2d5d5 auf platte gemessen, akte round-1.md vorhanden (END-abschnitt leer), hosted lauf
-fehlt noch (gemessen leer). w213 macht Runde 1 fertig gegen die beiden seam-entscheidungen (C, digest).
+fehlt noch (gemessen leer). Lane macht Runde 1 fertig gegen die beiden seam-entscheidungen (C, digest).
 
-## Runde 1 pruefbar 2026-11-06 (kopf 9fc32d4a1f9, uebernahme w208 von w213 vollendet)
+## Runde 1 pruefbar 2026-11-06 (kopf 9fc32d4a1f9, uebernahme Lane von Lane vollendet)
 Nachgemessen: ls-remote echt==head, develop VORFAHR (rc=0), lauf 42156133078 TERMINAL SUCCESS am exakten
 kopf, akte round-1.md auf origin/main. Discriminator auf Observed.State==ready geschaerft (verifizierter
 zustand geschuetzt, legitime pending-retrys bleiben gruen — 2 retry-zellen rot/gruen belegt), authoris
 ierungszelle + zusammenbau echt, mutante echte quellcode-mutation mit gegenprobe, red-first uebernommen.
 
-## Gemerged 2026-11-06 (CODEX-MERGE nach 1398a ACCEPT): kandidat 9fc32d4a1f9, uebernahme
-w208->w213 vollendet, ready-diskriminator beide richtungen belegt.
+## Gemerged 2026-11-06 (MERGE nach 1398a ACCEPT): kandidat 9fc32d4a1f9, uebernahme
+w208->Lane vollendet, ready-diskriminator beide richtungen belegt.

@@ -12,7 +12,7 @@ parent: ""
 depends_on: []
 blocked_by: []
 superseded_by: []
-owner: w165-pr0428-165-kchunt
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -25,7 +25,7 @@ wait_reason: ""
 ---
 - [x] t-20261120-r28-bughunt-keycloak-signal-scope · projekt-enthalzung der signal-ids befunden #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/capability #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** w165-pr0428-165-kchunt  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/bughunt-keycloak-signal-scope/round-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ wait_reason: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w165-pr0428-165-kchunt  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

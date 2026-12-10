@@ -7,7 +7,7 @@ areas: [platform]
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle5 (Lane w223, freigegeben)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "The change-during-read guard's regression test aborts the capture because a mutation is PROVEN to have been observed…"
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261105-r27-snapshot-change-guard-deterministic · Sources: the change-during-read guard must fail deterministically, not by timing (0.01s flake observed in CI) #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (Lane w223, freigegeben) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1387](https://github.com/mcpdev80/baseharbor/pull/1387), [baseharbor#1400](https://github.com/mcpdev80/baseharbor/pull/1400)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-05/candidate-pack/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-05/snapshot-flake/round-1.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-05/snapshot-flake/round-4.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1387), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1400)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-candidate-pack](t-20261018-r27-candidate-pack.md)  
-**Owner:** coord-welle5 (Lane w223, freigegeben)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1387](https://github.com/mcpdev80/baseharbor/pull/1387), [baseharbor#1400](https://github.com/mcpdev80/baseharbor/pull/1400)  
 **Source:** 
@@ -112,15 +112,15 @@ einzellauf-mutante 3x rot mit benanntem sentinel; EREIGNIS-barre im Produktionsl
 Ketihenbereinigung dokumentiert (reset auf 27cf86c + ein commit + develop-merge a53c10a7, ancestor rc=0;
 develop ist seitdem auf 10e8d646 weitergelaufen = merge-branch-notiz). round-3.md auf main.
 
-## Rueckruf (1387c REJECT, ein punkt): schluss-verifizierung der baseline-pfade muss wieder rein — ereignis-barre bleibt, verteidigung-in-tiefe. mission w189 fertig.
+## Rueckruf (1387c REJECT, ein punkt): schluss-verifizierung der baseline-pfade muss wieder rein — ereignis-barre bleibt, verteidigung-in-tiefe. mission Lane fertig.
 
 round-4: defense in depth. EREIGNIS barrier fixed to real os.Lstat mid-walk re-stat (root cause of round-3 flake); final baseline-path verification restored as Layer 2; late-mutation regression pinned. Hosted 42083071514 @ d21badc6 terminal SUCCESS (PR Selected Checks green).
 
 round-4: defense in depth. EREIGNIS barrier fixed to real os.Lstat mid-walk re-stat (root cause of round-3 flake); final baseline-path verification restored as Layer 2; late-mutation regression pinned. Hosted 42083071514 @ d21badc6 terminal SUCCESS (PR Selected Checks green).
 
-round-4 (w189): defense in depth. EREIGNIS barrier fixed to real os.Lstat mid-walk re-stat (root cause of round-3 flake); final baseline-path verification restored as Layer 2; late-mutation regression pinned deterministically. Hosted 42083071514 @ d21badc6 terminal SUCCESS (PR Selected Checks green). Evidence: round-4.md.
+round-4 (Lane): defense in depth. EREIGNIS barrier fixed to real os.Lstat mid-walk re-stat (root cause of round-3 flake); final baseline-path verification restored as Layer 2; late-mutation regression pinned deterministically. Hosted 42083071514 @ d21badc6 terminal SUCCESS (PR Selected Checks green). Evidence: round-4.md.
 
-round-4 (w189): defense in depth. EREIGNIS barrier fixed to real os.Lstat mid-walk re-stat (root cause of round-3 flake); final baseline-path verification restored as Layer 2; late-mutation regression pinned deterministically. Hosted 42083071514 @ d21badc6 terminal SUCCESS (PR Selected Checks green). Evidence: round-4.md.
+round-4 (Lane): defense in depth. EREIGNIS barrier fixed to real os.Lstat mid-walk re-stat (root cause of round-3 flake); final baseline-path verification restored as Layer 2; late-mutation regression pinned deterministically. Hosted 42083071514 @ d21badc6 terminal SUCCESS (PR Selected Checks green). Evidence: round-4.md.
 
 ## Runde 4 pruefbar 2026-11-05 (head d21badc6f4): WARMEURSACHE gefunden und benannt — die ereignis-barre\nverglich ein totes entry.Info() statt echter Lstat-inspektion mitten im run (das war der runde-3-rest-flake).\nEndcheck (verifyFinalBaseline) wieder drin; race50+quiet20 gruen, beide mutanten benannt rot, hosted am head.\n1387c-punkt damit adressiert + tiefer. round-4.md auf main.
 
@@ -129,7 +129,7 @@ round-4 (w189): defense in depth. EREIGNIS barrier fixed to real os.Lstat mid-wa
 ## Runde 5 pruefbar 2026-11-05 (head 0298871895c1)
 Nachgemessen: ls-remote echt==head, develop 3d8fc207 VORFAHR (rc=0, beide attestate in der akte), run
 42106254196 TERMINAL SUCCESS am exakten head, akte round-5.md auf main. END-zeile der lane nannte
-veraltet den zwischenkopf 07108f0847 — messe gilt (praeszedenz w185). Beide mutanten benannt rot, race50+
+veraltet den zwischenkopf 07108f0847 — messe gilt (praeszedenz Lane). Beide mutanten benannt rot, race50+
 quiet20 gruen, wahre ursache (totes entry.Info) behoben, endcheck wieder drin.
 
 ## Rueckruf (1387e REJECT, ein punkt): die late-mutation-barre ist einseitig — der writer startet zwar

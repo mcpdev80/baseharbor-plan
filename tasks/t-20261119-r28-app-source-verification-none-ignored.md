@@ -7,7 +7,7 @@ areas: [metrics, observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w203-0428-143-vernone
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -28,7 +28,7 @@ prs: [mcpdev80/baseharbor#1729]
 
 - [x] t-20261119-r28-app-source-verification-none-ignored · Verifier: Verification=none is ignored for application-class metrics sources #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w203-0428-143-vernone  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1729](https://github.com/mcpdev80/baseharbor/pull/1729)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44891055506), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1729), [proof 3](https://github.com/mcpdev80/baseharbor/commit/53f16a81f23a366fff8305dfd7743e34ac3ef943), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/verification-none-skip/round-2.md)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ prs: [mcpdev80/baseharbor#1729]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-verif-none-stale-target](t-20261120-verif-none-stale-target.md)  
-**Owner:** w203-0428-143-vernone  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1729](https://github.com/mcpdev80/baseharbor/pull/1729)  
 **Source:** 
@@ -104,7 +104,7 @@ application-source `VerificationNone` skip, a regression in
 comment. `go test ./internal/capability ./internal/metrics -count=1`,
 `go vet ./internal/capability ./internal/metrics`, and `git diff --check` pass locally.
 The normal `PR · Go unit · packages` shard auto-discovers the test. This commit is not
-pushed because #1693 had just been handed off and the Codeman Coordinator is busy; a new
+pushed because #1693 had just been handed off and the coordinator is busy; a new
 exact-head run must execute after integration. Current follow-up worktree:
 `/var/tmp/baseharbor-sweep-1693-hop`, branch `codex/0428-123-verify-none-hop`.
 
@@ -113,4 +113,4 @@ exact-head run must execute after integration. Current follow-up worktree:
 
 PR #1693 merged on 2026-11-20 (`head=6d7ea080c59f1a6c3d368da54904bc7cd5ef7a4b`, merge commit `6b8188df26a1e263750379a8c5e8255ee4ef740c`); current develop is `36d075fad77fa61ac8c153e979855546589b32c2`. The previous wait reason targeted the old #1693 head. Updated the wait reason to require reconciling the prepared follow-up onto current develop after Coordinator handoff, creating/updating its PR, and running exact-head CI. This task remains Wait; no acceptance claim is made for the follow-up.
 
-ARBEITET JETZT, kante gegen session gemessen (w203-0428-143-vernone, 6d078b3c, ornith, worktree aus develop 40cb28c758b0). GRUND FUER DIE KOMMISSIONIERUNG: Ihre Owner-Entscheidung (option A, einheitliche semantik) ist UMSETZBAR ohne den feld-gate und ohne eine fremde lane - und der auf der karte genannte lokale follow-up 82722617 mit worktree /var/tmp/baseharbor-sweep-1693-hop und branch codex/0428-123-verify-none-hop ist auf DIESEM host nicht mehr vorhanden (gemessen: 'git cat-file -t 82722617' ohne ausgabe, 'ls -d' fehlt, branch nicht in 'git branch -a'). darum NEU-IMPLEMENTIERUNG auf develop statt portieren - das aendert nichts an der entscheidung, nur am weg. UMFANG: dieselbe 'ObservabilityVerifyNone'-wache in die anwendungs-schleife von internal/metrics/prometheus_verify.go, die die provider-schleife schon hat; contract-satz an GENAU EINER stelle (internal/capability/integration_contract.go, definitionsort :37); regression im paket des verifiers, die die CI ausfuehrt (§5.3) und deren aufnahme in den 'PR · Go unit · packages'-shard am laufenden bestaetigt wird, nicht am glauben. DER ZWEITE BEFUND DER KARTE (stale emitted target, wenn eine quelle mit gleichem id auf VerificationNone wechselt) IST NICHT ihr auftrag: falls offen, in der akte als 'offener fund, file:line' notieren + mir melden, ich giess ihn in eine eigene karte (fund->karten-pflicht liegt bei mir, §3.3.5). keine neue konfiguration, kein framework, kein umbau drumherum (§4.2). gateway-faelle = feld-gate 198/202. sitz: ornith, konfliktfrei zu w202 (andere dateien derselben pakete nur bei prometheus_files.go vs prometheus_verify.go - disjunktion gemessen an den karten-write-sets).
+ARBEITET JETZT, kante gegen session gemessen (the lane, 6d078b3c, worker, worktree aus develop 40cb28c758b0). GRUND FUER DIE KOMMISSIONIERUNG: Ihre Owner-Entscheidung (option A, einheitliche semantik) ist UMSETZBAR ohne den feld-gate und ohne eine fremde lane - und der auf der karte genannte lokale follow-up 82722617 mit worktree /var/tmp/baseharbor-sweep-1693-hop und branch codex/0428-123-verify-none-hop ist auf DIESEM host nicht mehr vorhanden (gemessen: 'git cat-file -t 82722617' ohne ausgabe, 'ls -d' fehlt, branch nicht in 'git branch -a'). darum NEU-IMPLEMENTIERUNG auf develop statt portieren - das aendert nichts an der entscheidung, nur am weg. UMFANG: dieselbe 'ObservabilityVerifyNone'-wache in die anwendungs-schleife von internal/metrics/prometheus_verify.go, die die provider-schleife schon hat; contract-satz an GENAU EINER stelle (internal/capability/integration_contract.go, definitionsort :37); regression im paket des verifiers, die die CI ausfuehrt (§5.3) und deren aufnahme in den 'PR · Go unit · packages'-shard am laufenden bestaetigt wird, nicht am glauben. DER ZWEITE BEFUND DER KARTE (stale emitted target, wenn eine quelle mit gleichem id auf VerificationNone wechselt) IST NICHT ihr auftrag: falls offen, in der akte als 'offener fund, file:line' notieren + mir melden, ich giess ihn in eine eigene karte (fund->karten-pflicht liegt bei mir, §3.3.5). keine neue konfiguration, kein framework, kein umbau drumherum (§4.2). gateway-faelle = feld-gate 198/202. sitz: worker, konfliktfrei zu Lane (andere dateien derselben pakete nur bei prometheus_files.go vs prometheus_verify.go - disjunktion gemessen an den karten-write-sets).

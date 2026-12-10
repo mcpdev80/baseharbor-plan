@@ -7,7 +7,7 @@ areas: [runtime, cli, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "ChatGPT"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: A fresh Linux workstation can complete the supported baha up new local-Core journey without manually discovering how to install…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1664"]
 
 - [x] t-20261116-r28-guided-rootless-bootstrap · Guided rootless runtime prerequisite repair #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/runtime #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** ChatGPT · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1664](https://github.com/mcpdev80/baseharbor/pull/1664)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1664)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1664"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** ChatGPT  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1664](https://github.com/mcpdev80/baseharbor/pull/1664)  
 **Source:** 

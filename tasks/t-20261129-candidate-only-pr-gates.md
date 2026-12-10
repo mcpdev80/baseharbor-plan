@@ -51,7 +51,7 @@ Candidate-only gates introduced by a PR run as real blocking checks on that same
 - Add one dedicated regression file `scripts/test_pr_candidate_advisory.py` covering selection, executor mapping, output contract, and fail-closed behavior.
 - Contract with 0428-356: keep its trusted base/union result set intact and de-duplicate candidate IDs already executed there. A genuinely new candidate-only gate absent from the trusted registry is bootstrapped by its candidate manifest entry with `{id, runtime, checks}`; each check is a bounded typed Go/Python test target or a concrete workflow-job ID, never a command string. The Owner integrates and independently verifies the same-PR jobs.
 - Owner-owned integration: `.github/workflows/ci.yml` and required-final verification wire and enforce every candidate-only job on the exact PR head. The Owner integrates these workflow/final-check changes in this same PR.
-- Dispatch preference: Flash may use a fresh lane from the currently free laptop seat; canonical lane name follows `wNNN-0428-357-<short-title>`. Do not reuse another card's lane identity or write set.
+- Dispatch preference: Coordinator may use a fresh lane from the currently free laptop seat; canonical lane name follows `wNNN-0428-357-<short-title>`. Do not reuse another card's lane identity or write set.
 - Out of scope: changes to `scripts/pr-selected-runtime-matrix.py`, `scripts/pr-stage-boundary.py`, executor registry, `.github/**`, arbitrary candidate shell-command execution, product auth/consent, releases or deployments. `required_validation_checks` and their current advisory behavior are not changed by this card.
 
 ## Acceptance

@@ -7,7 +7,7 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO review)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Establish whether the current PR #1883 candidate satisfies the security and test contract of 0428-316, and identify the…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.c
 
 - [x] t-20261202-pr1883-ambient-secret-fix-diagnosis · CI: diagnose PR 1883 ambient secret fix #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt43-env-leak-disk.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 
@@ -57,7 +57,7 @@ Establish whether the current PR #1883 candidate satisfies the security and test
 - Record timestamped PR state, exact head/base/develop SHAs, changed paths, run IDs and terminal outcomes, relevant executed/skipped tests, and exact independent review status.
 - Map every 0428-316 acceptance criterion to source and Hosted evidence; leave missing or uncertain evidence UNKNOWN.
 - Recommend exactly one bounded next action and identify the correct card/lane and exact write-set or qualification requirement.
-- Save a redacted report in the worker handoff area and send Luna its path and conclusions through V2.
+- Save a redacted report in the worker handoff area and send Coordinator its path and conclusions through V2.
 
 ## Required checks
 
@@ -69,6 +69,6 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns or runtime ope
 - Owned files or areas: none; report artifact only.
 - Shared files: none; do not touch the PR branch or 0428-316 worktree.
 
-PO zu Flash-Handoff 2436: Bericht zeigt Podman-Fix und zugehörige Tests, aber Docker-FUND-B fehlt; #1884 bleibt externer CI-Blocker. Diagnose zur Abnahme, kein Accept von #1883 oder 0428-316.
+PO zu Handoff 2436: Bericht zeigt Podman-Fix und zugehörige Tests, aber Docker-FUND-B fehlt; #1884 bleibt externer CI-Blocker. Diagnose zur Abnahme, kein Accept von #1883 oder 0428-316.
 
 Abgeschlossen ist nur die Read-only-Diagnose 0428-395. Produktarbeit 0428-316 bleibt offen für Docker-FUND-B und die spätere Qualifikation nach #1884.

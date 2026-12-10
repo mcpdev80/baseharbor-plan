@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Grant OpenBao postgres backend the right privileges so it can connect to its storage database and postgres/template1 at startup.
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1269/merge@d4715f79"]
 
 - [x] t-20261102-ci-pgauth-openbao-privileges · fix(secrets): grant OpenBao postgres backend the right privileges #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1269/merge@d4715f79)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1269/merge@d4715f79"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269)  
 **Source:** 

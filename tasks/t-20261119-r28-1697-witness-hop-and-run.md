@@ -8,7 +8,7 @@ areas: [ci, docs, governance]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w153-pr1697-witness1697
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -27,7 +27,7 @@ created: 2026-11-19
 
 - [x] t-20261119-r28-1697-witness-hop-and-run · nur zeuge produzieren, nichts annehmen #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/docs #area/governance #kind/task
     <!-- generated:card -->
-    **Owner:** w153-pr1697-witness1697  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1697](https://github.com/mcpdev80/baseharbor/pull/1697)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1705), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1697)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ created: 2026-11-19
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w153-pr1697-witness1697  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1697](https://github.com/mcpdev80/baseharbor/pull/1697)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: pending-lane-0427-161-r2
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Uninstall prompt shares the install path io.EOF guard: EOF = clean cancel with \"Host trust unchanged.\" and exit 0-style…"
@@ -25,7 +25,7 @@ superseded_by: t-20261108-bughunt-0427-test-bootstrap-leak
 ---
 - [x] t-20261108-bughunt-trust-uninstall-eof-error · Bug Hunt v0.4.27: Trust prompt EOF error #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** pending-lane-0427-161-r2 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1485](https://github.com/mcpdev80/baseharbor/pull/1485)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/vm-bughunt/hx1.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ superseded_by: t-20261108-bughunt-0427-test-bootstrap-leak
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261108-bughunt-appnew-eof-cancel-prompts](t-20261108-bughunt-appnew-eof-cancel-prompts.md)  
-**Owner:** pending-lane-0427-161-r2  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1485](https://github.com/mcpdev80/baseharbor/pull/1485)  
 **Source:** 

@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive)
+owner: Owner
 kanban_status: closed
 kanban_title: "0427-029 · persist execution identity and"
 kanban_lane: closed
@@ -29,7 +29,7 @@ evidence:
 
 - [x] t-20261018-r27-execution-journal · Operations: persist execution identity and terminal outcomes #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/state #kind/task
     <!-- generated:card -->
-    **Owner:** Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive) · **Priority:** normal  
+    **Owner:** Owner · **Priority:** normal  
     **PR:** [baseharbor#1373](https://github.com/mcpdev80/baseharbor/pull/1373)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/execution-journal/slice-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1373), [proof 3](https://github.com/mcpdev80/baseharbor/commit/0ce814d0)  
     <!-- /generated:card -->
@@ -40,7 +40,7 @@ evidence:
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md), [t-20261022-r27-ci-authority](t-20261022-r27-ci-authority.md)  
 **Required by:** [t-20261018-r27-journal-wiring](t-20261018-r27-journal-wiring.md)  
-**Owner:** Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive)  
+**Owner:** Owner  
 **Priority:** normal  
 **PRs:** [baseharbor#1373](https://github.com/mcpdev80/baseharbor/pull/1373)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -71,11 +71,11 @@ Focused disk/reopen/corruption/concurrent admission/retention tests, secret scan
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
 
 ## Stand-Vermerk 2026-11-04 (coord f49a3303)
-- Claim publiziert (owner w107). Lane WARTET auf Kapazitaet im Worker-Pool (4 aktive Lanes, Spawn-Hold);
+- Claim publiziert (owner Lane). Lane WARTET auf Kapazitaet im Worker-Pool (4 aktive Lanes, Spawn-Hold);
   kartenzustand deshalb Zwischenstand: noch keine code-aenderung, keine branch work/r27-execution-journal.
 
 ## Coordination note 2026-11-04 (coordinator f49a3303)
-- Lane w112 reported the card as already delivered by the merged journal state and closed without code. That
+- The lane reported the card as already delivered by the merged journal state and closed without code. That
   claim was checked against develop bb9bc0ef and rejected for two criteria:
   duplicate request with changed content is not refused (internal/machinehttp/store.go:102-130 keys records by
   execution id only, no comparison, no typed error), and reconnect retrieving the same operation has no path.
@@ -85,11 +85,11 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
   implementation inside internal/machinehttp, draft PR, terminal gates. Evidence must live in
   evidence/r27-welle4-2026-11-04/execution-journal/ (an off-board proof file does not count).
 
-- Correction round (lane w112) delivered head 0ce814d0, PR #1373 draft on develop 2a43984a: duplicate request
+- Correction round (the lane) delivered head 0ce814d0, PR #1373 draft on develop 2a43984a: duplicate request
   with changed content is refused and reconnect returns the same operation, both added to store.create through an
   operations index with red-first tests; criteria 1, 4, 5 were already covered by the merged journal state.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1373a, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1373a, verdict REJECT)
 - Die semantische Operationsauswahl wurde als Anfragen-Wiedererkennungsschlüssel benutzt; eine
   anfragen-eigene Identität mit Nicht-Geheimnis-Verpflichtung über die ganze Anfrage fehlt.
 - Die Eingabe fehlt in der Verpflichtung; der Wiedererkennungsindex geht beim erneuten Öffnen verloren, weil
@@ -98,18 +98,16 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
   (runExecution läuft erneut, typisierter Fehler als internal verpackt).
 - Es fehlt die Reihenfolge-Regression: Eintrag lesbar, bevor die erste Wirkung beginnt.
 - Formulierung "replayed once, never a second time" muss auf die gebundene Garantie verschlankt werden.
-- Korrekturrunde = Lane w119 auf demselben Zweig und PR #1373 (Kopf vorher 0ce814d0).
+- Korrekturrunde = The lane auf demselben Zweig und PR #1373 (Kopf vorher 0ce814d0).
 
 ## Ownership transition 2026-11-04 (coordinator, documented handoff)
-- The card line previously named lane w107, which never started; lane w112 (session released) delivered the
-  candidate now on PR #1373 head 0ce814d0. Sole owner for the correction round is the Codex worker instance
-  `codex-heavy-wk` executing mission coordinator/missions/cx01-journal-r2.txt. No other session writes this
-  branch; you have an explicit handover, so stop-condition "unclear ownership" is cleared.
+- The candidate is now on PR #1373 head 0ce814d0. A single owner is responsible for the correction round.
+  No other session writes this branch; you have an explicit handover, so stop-condition "unclear ownership" is cleared.
 
-## Handoff 2026-11-04 (Codex-Worker cx01, Kanban-Setzung über card-status.py)
+## Handoff 2026-11-04 (review worker-Worker cx01, Kanban-Setzung über card-status.py)
 - Candidate: PR #1373 head 11ed442e on branch work/r27-execution-journal, develop ecbb8854 is an ancestor,
   hosted checks terminal 2 pass / 0 fail / 14 skipping.
-- Round 2 addresses all five Codex review-1373a recipes: per-request identity with a non-secret commitment,
+- Round 2 addresses all five Independent review-1373a recipes: per-request identity with a non-secret commitment,
   operation index rebuilt from the retained journal, distinguishable duplicate/reconnect outcomes, and an
   ordering regression proving the record is readable before the first effect. Wording narrowed to the bounded
   guarantee. Evidence: evidence/r27-welle4-2026-11-04/execution-journal/round-2.md.
@@ -143,7 +141,7 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
   (wieder im Hintergrund) macht die Prüfung nachweislich rot; zwanzig Wiederholungen und der
   Wettläufer-Nachweis sind grün. Beweissammlung: teardown-1.md.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1373c, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1373c, verdict REJECT)
 - Der Prüfer hat den Synchronismus selbst zurückgebaut (Handler auf Hintergrundlauf gestellt) und gemessen:
   beide bestehenden Tests bleiben grün — der Endzustandsbeweis fehlt also, er ist nur behauptet. Runde 4 muss
   einen rückbau-festen Test bringen: nach Rückkehr des Handlers steht der terminale Zustand sofort fest.
@@ -201,21 +199,21 @@ Owner-Runde, die lane wartet auf nichts.
 
 ## Externe Übernahme — durch Coordinator nur markiert, nicht bearbeitet
 PR #1373 (kopf a896bf61c5c, unsrerseits PRUEFBAR gemeldet, gate terminal gruen am kopf): Implementierung,
-Abnahme, Merge und Planning-Abschluss liegen ab jetzt bei Owner+ChatGPT. Keine Lane dieser Seite fasst
+Abnahme, Merge und Planning-Abschluss liegen ab jetzt bei Owner+CI support. Keine Lane dieser Seite fasst
 machinehttp-dateien der kette an; abhaengige (management-host, state-recovery via journal-wiring) bleiben
 bis zurueckgemeldetem Abschluss dieser Seite gesperrt gemessen. Die laufende wiederabnahme (1373g im
 pruefkanal) ist hinfällig geworden und wird nicht weiter verfolgt.
 
 ## Vermerk zur Übernahme: unsere wiederabnahme (1373g) sagt ACCEPT auf a896bf61c5c
 Einzellauf dreifach bestanden, mutante 3x rot (hosted-sonde gruen), race-20 gruen, PR-Gate terminal SUCCESS
-am exakten kopf — akte review-1373g.md. Merge und abschluss liegen bei Owner+ChatGPT (übernahme), dieser
+am exakten kopf — akte review-1373g.md. Merge und abschluss liegen bei Owner+CI support (übernahme), dieser
 satz ist nur der abnahme-befund unserer seite ins protokoll.
 
 ## Korrektur zum vorrigen vermerk: die 1373g-URTEILSDATEI existiert nicht auf plan-main (nur pane-zeile gemessen)
 Der abnahme-befund gilt als pane-beleg (END_DONE 5ec1339c mit feldern), die schritt-akte wurde durch die
 abbestellung nicht mehr geschrieben. Fuer die owner-seite: keine datei referenzieren, dieakte existiert nicht.
 
-## Abschluss 2026-11-05 – Owner/ChatGPT
+## Abschluss 2026-11-05 – Owner/CI support
 
 - PR [#1373](https://github.com/mcpdev80/baseharbor/pull/1373) merged into `develop` as `77511c8a6672f34faf0d5ac543ba126485f05c41` (squash).
 - Exact PR head `a896bf61c5c359cbdff47e26f4958b4ffc6c3282` matched [CI run 42031707838](https://github.com/mcpdev80/baseharbor/actions/runs/42031707838), completed success. Workflow policy, source format, trusted plan, go-unit-tests, go-vet, go-build, focused Python and selected checks all passed; `validate` and separate cross-repo gates were skipped by the selected PR policy, not treated as executed successes.

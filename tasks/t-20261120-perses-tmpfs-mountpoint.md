@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-083-
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44888485898", "h
 
 - [x] t-20261120-perses-tmpfs-mountpoint · Perses runtime smoke cannot mount tmpfs at /etc/perses/database on hosted runners #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-083-  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1724](https://github.com/mcpdev80/baseharbor/pull/1724)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44888485898), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1724), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/perses-tmpfs-mountpoint/round-2.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44888485898", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-083-  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1724](https://github.com/mcpdev80/baseharbor/pull/1724)  
 **Source:** 
@@ -129,7 +129,7 @@ Ist: das Starten scheitert im container-init, das Verzeichnis des Mountpoints ka
 Bleibt der Mount-Fehler auf dem Runner, obwohl die Produktstelle korrekt ist (storage-driver-bedingter Runner-Defekt),
 dann ist das kein Produktbug: Karte auf `blocked` mit dem Lauf als Zeugen und klaerer Owner-Anfrage.
 
-karte aus dem fehlgeschlagenen smoke-run 44717007640 (PR #1684) gegossen - fund->karten-pflicht, damit der beund nicht in einer lane-meldung verdampft. besetzt mit der lane, die ihn gefunden hat (sid 473e54be, '0428-083-', ornith 2/2), weil dort der kontext schon liegt; die umbenennung der lane folgt dem muster 'eine lane, zwei auftraege nur nacheinander' - ihr alter auftrag 0428-083 steht solange auf blocked. entscheidungsbedarf in der karte: elternverzeichnis vor dem mount anlegen ODER benanntes volume/bind mit gleicher isolation; sicherheitseigenschaft der tmpfs muss erhalten bleiben; regression muss in der CI rot werden, wenn die mount-konfiguration fehlt. STOPP-KRITERIUM: bleibt es ein runner-defekt, ist die karte kein produktfehler - dann koennte nur der owner einen anderen gate-ort freigeben
+karte aus dem fehlgeschlagenen smoke-run 44717007640 (PR #1684) gegossen - fund->karten-pflicht, damit der beund nicht in einer lane-meldung verdampft. besetzt mit der lane, die ihn gefunden hat (sid 473e54be, '0428-083-', worker 2/2), weil dort der kontext schon liegt; die umbenennung der lane folgt dem muster 'eine lane, zwei auftraege nur nacheinander' - ihr alter auftrag 0428-083 steht solange auf blocked. entscheidungsbedarf in der karte: elternverzeichnis vor dem mount anlegen ODER benanntes volume/bind mit gleicher isolation; sicherheitseigenschaft der tmpfs muss erhalten bleiben; regression muss in der CI rot werden, wenn die mount-konfiguration fehlt. STOPP-KRITERIUM: bleibt es ein runner-defekt, ist die karte kein produktfehler - dann koennte nur der owner einen anderen gate-ort freigeben
 
 END_BLOCKED DER LANE ABGELEHNT, NACHGEMESSEN, UND SELBST ENTSCHIEDEN (keine owner-decision nötig, weil der behauptete grund falsch ist): 'GitHub hat meinem branch die nummer 1684 zugewiesen' ist eine fehlwahrnung - (1) 'gh pr list --head perses-tmpfs-mountpoint-wt' = [] , es gibt also KEINEN PR und keine vergebene zahl; (2) #1684 fuehrt den ANDEREN branch lane-0428-083-datasources-r2 (head 43d3a8dc0c6c); (3) 'git merge-base --is-ancestor 03b66ceca 43d3a8dc0c6c' = NEIN, die historien sind getrennt; (4) ihr commit 03b66ceca53c hat parent EXAKT 40cb28c758b0. BEFEHL: erst 'gh pr list --head perses-tmpfs-mountpoint-wt' gegenpruefen, dann NEUER PR (base develop, titel 0428-177 + head-sha + aktenpfad), nichts in #1684 zusammenfuehren. karte bleibt active, bis PR + akte + ein beobachteter eigener run sichtbar sind (§4.6).
 

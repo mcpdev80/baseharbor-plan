@@ -65,4 +65,4 @@ Audit 2026-11-08 (zuerklaeren): fail-closed was called intentional in the dossie
 - `resolution: accepted`; no active worker claim remains.
 
 ## Review status
-CODEX-REVIEW 2026-11-08 on #1466 head daacddbbe: URTEIL korrektur - recipe in [act-1466-review.md](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/act-1466-review.md) (candidate ids in quick-init error, Next-text assertions, exact-head green required before approve).
+REVIEW 2026-11-08 on #1466 head daacddbbe: URTEIL korrektur - recipe in [act-1466-review.md](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/act-1466-review.md) (candidate ids in quick-init error, Next-text assertions, exact-head green required before approve).

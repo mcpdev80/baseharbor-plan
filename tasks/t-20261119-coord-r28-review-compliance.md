@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: review-compliance (codeman 5435da37-bf38-4790-9543-f33232f568ae)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/59358ba677993e7d62f
 
 - [x] t-20261119-coord-r28-review-compliance · Review-zulassungs-pruefung: jeder karte im zustand review ihr PR + exakten head + terminalen run + nicht-draft zuordnen, ausnahmen liste #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** review-compliance (codeman 5435da37-bf38-4790-9543-f33232f568ae)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/59358ba677993e7d62f5ed04a49a4ab823377a1b/evidence/r28-welle4-2026-11-19/review-compliance/befund-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/59358ba677993e7d62f
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** review-compliance (codeman 5435da37-bf38-4790-9543-f33232f568ae)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

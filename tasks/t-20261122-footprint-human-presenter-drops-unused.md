@@ -7,7 +7,7 @@ areas: [cli, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: owner (0847d100 fix + owner-patch) / coord
+owner: Owner
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/62784eff"]
 
 - [x] t-20261122-footprint-human-presenter-drops-unused · Human footprint presenter drops the Unused field present in JSON contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** owner (0847d100 fix + owner-patch) / coord · **Priority:** normal  
+    **Owner:** Owner · **Priority:** normal  
     **PR:** [baseharbor#1772](https://github.com/mcpdev80/baseharbor/pull/1772)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/62784eff)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/62784eff"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** owner (0847d100 fix + owner-patch) / coord  
+**Owner:** Owner  
 **Priority:** normal  
 **PRs:** [baseharbor#1772](https://github.com/mcpdev80/baseharbor/pull/1772)  
 **Source:** 

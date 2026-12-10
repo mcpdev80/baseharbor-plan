@@ -53,7 +53,7 @@ Verify the exact Docker path/config issue named by H-V43 from its original evide
 ## Acceptance
 - Cite the original source record and exact develop SHA/file:line evidence.
 - State whether the finding is current, already covered by another card, or unsupported by the available source record.
-- Recommend one narrow disposition for Luna; no implementation or test run.
+- Recommend one narrow disposition for Coordinator; no implementation or test run.
 
 ## Required checks
 ## Required checks
@@ -70,14 +70,14 @@ Verify the exact Docker path/config issue named by H-V43 from its original evide
 Read-only provenance and current-source check of the H-V43 Docker path/config finding; stop if its distinct source cannot be established.
 
 
-## Luna disposition — diagnostic handoff, 2026-11-30
+## Coordinator disposition — diagnostic handoff, 2026-11-30
 
 The original H-V43 evidence referenced by the card is absent from the workspace. The measured develop source shows only a latent raw-volume classification limitation; the worker could not reproduce a concrete defect. Keep this read-only card in wait for Maintainer disposition. Do not treat the diagnosis as product acceptance or silently expand its scope into implementation. See [diagnostic evidence](../evidence/2026-11-30/0428-317-dockpath.md).
 
 - Evidence target: `evidence/2026-12-01/0428-317-docker-path-config.md`. Commit the read-only report on baseharbor-plan and hand off the measured SHA and file:line evidence.
 
 
-## Luna-Disposition — 2026-12-01
+## Coordinator-Disposition — 2026-12-01
 
 The refreshed read-only report cannot reconstruct the referenced original H-V43 source record and finds no concrete defect at develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`. Keep waiting for Maintainer disposition on the missing provenance record; no implementation or general Docker hunt. See [re-verification](../evidence/2026-12-01/0428-317-docker-path-config.md).
 

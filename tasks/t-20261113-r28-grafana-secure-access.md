@@ -63,7 +63,7 @@ One authenticated private Grafana URL, operator-only access enforced by the exis
 3. Add/adjust the smallest executable positive and negative regressions described here. **Test -> existing CI check -> file-change trigger -> actual result** is mandatory; no skipped assertion may count as pass.
 4. Run targeted source checks; native Docker/Podman/browser only where this card uniquely requires them. Reuse existing selected CI jobs and fixture owners; no shadow approval/evidence system.
 5. Open one limited product PR against the normal development branch and hand off exact commit SHA, changed files, commands/check IDs, actual passed assertions, gaps and rollback. No worker self-merges.
-6. **Codex reviews independently and merges** only after required tests on the exact PR HEAD. Coordinator updates this plan note/Obsidian state after acceptance; max five non-overlapping workers concurrently.
+6. **Independent reviews independently and merges** only after required tests on the exact PR HEAD. Coordinator updates this plan note/Obsidian state after acceptance; max five non-overlapping workers concurrently.
 
 ## Required checks and CI routing
 
@@ -77,7 +77,7 @@ Not claimed. Do not mark accepted from plan creation or a draft PR.
 
 Exact source: `docs/spec/management-access-v1.md`, `docs/spec/provider-management-acceptance-v1.md`, `internal/metrics/management_ui.go`, `internal/providerui/application.go`, `cmd/baha/app_dev_routing.go`. Reuse existing management authentication class/role mapping and Core authority. Grafana auth is not automatically equal to Core OIDC: prove supported Grafana OSS flow and fail closed if role parity cannot be enforced.
 
-Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. Codex checks exact source and CI selected gate before merge.
+Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. review worker checks exact source and CI selected gate before merge.
 
 ## Superseded by Owner decision (2026-11-14)
 

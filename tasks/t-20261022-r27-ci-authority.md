@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: critical
-owner: coord-welle3 (lane w41)
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 
 - [x] t-20261022-r27-ci-authority · Deferred trusted CI readiness: authority #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle3 (lane w41) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/review-1354h.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/codex-merge-1354a.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md), [t-20261103-ci-plain-checks](t-20261103-ci-plain-checks.md)  
 **Required by:** [t-20261018-r27-app-binding](t-20261018-r27-app-binding.md), [t-20261018-r27-candidate-ingress](t-20261018-r27-candidate-ingress.md), [t-20261018-r27-ci-lanes](t-20261018-r27-ci-lanes.md), [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-docs](t-20261018-r27-docs.md), [t-20261018-r27-execution-journal](t-20261018-r27-execution-journal.md), [t-20261018-r27-journal-wiring](t-20261018-r27-journal-wiring.md), [t-20261018-r27-local-parity-proof](t-20261018-r27-local-parity-proof.md), [t-20261018-r27-management-host](t-20261018-r27-management-host.md), [t-20261018-r27-mutation-lock](t-20261018-r27-mutation-lock.md), [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-state-owner](t-20261018-r27-state-owner.md)  
-**Owner:** coord-welle3 (lane w41)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** none  
 **Source:** 
@@ -62,7 +62,7 @@ Actual selected checks execute and fail on missing/invalid required coverage; so
 
 ## Governing order and preserved history
 
-The sole execution order is [CODEMAN-START.md](../evidence/r27-ci-replacement-2026-10-26/CODEMAN-START.md). Codeman is resumed by the Owner; the coordinator preserves claims and unpublished work and assigns small non-overlapping iterations under the current order. [Pre-reset task, scope and results](https://github.com/mcpdev80/baseharbor-plan/blob/5df54047097107808e92ba4fe1bb2a8197f8772a/tasks/t-20261022-r27-ci-authority.md) remain immutable history, not competing operational instructions.
+[Pre-reset task, scope and results](https://github.com/mcpdev80/baseharbor-plan/blob/5df54047097107808e92ba4fe1bb2a8197f8772a/tasks/t-20261022-r27-ci-authority.md) remain immutable history, not competing operational instructions.
 
 ## Owner update 2026-10-29
 
@@ -81,10 +81,10 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
 
 ## Owner-Entscheid B1 2026-11-04 (PR #1354 comment 10:26Z): OPTION 1 genehmigt
 - 16-MB-budget UNVERAENDERT; im test aeltere gross-buchungen in terminal/finished state laufen lassen
-  (newest-per-id bleibt klein). Umsetzung: neue lane auf work/r27-ci-authority-ab, danach luna abschluss.
+  (newest-per-id bleibt klein). Umsetzung: neue lane auf work/r27-ci-authority-ab, danach Coordinator abschluss.
 
 
 ## Abschluss-Vermerk 2026-11-04 (coord f49a3303)
-- CODEX-REVIEW ABSCHLUSS verdict=ACCEPT open=none auf head 5a5f1b38 (evidence/r27-night-2026-11-02/review-1354h.md).
-- CODEX-MERGE: PR #1354 squash-merged, develop bb9bc0ef, post-merge checks 19 pass / 0 fail.
+- REVIEW ABSCHLUSS verdict=ACCEPT open=none auf head 5a5f1b38 (evidence/r27-night-2026-11-02/review-1354h.md).
+- MERGE: PR #1354 squash-merged, develop bb9bc0ef, post-merge checks 19 pass / 0 fail.
 - B1 nach Owner-Entscheid Option 1 (Budget 16 MiB unveraendert, aeltere Eintraege terminal im Test).

@@ -8,7 +8,7 @@ areas: [capability, lifecycle, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "w157-pr0428-157-footsight (codeman 3858080e, ornith:2)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -17,7 +17,7 @@ depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-source_note: "fuell-hunt nach AGENTS 3.3 punkt 5 (kein abhaengigkeitsfreie karte fuer den freien sitz ornith:2); anlass ist der 0428-151-befund, der als vertragsstreu endete: cmd/baha/app_core_requirement_test.go:192 verlangt eine shared instanz mit null bindungen, internal/application/footprint.go:345-347 rechnet Unused aus '!selected && keine bindings'. Reine befundung, keine produkt-aenderung."
+source_note: "fuell-hunt nach AGENTS 3.3 punkt 5 (kein abhaengigkeitsfreie karte fuer den freien Worker-Sitz); anlass ist der 0428-151-befund, der als vertragsstreu endete: cmd/baha/app_core_requirement_test.go:192 verlangt eine shared instanz mit null bindungen, internal/application/footprint.go:345-347 rechnet Unused aus '!selected && keine bindings'. Reine befundung, keine produkt-aenderung."
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/bughunt-footprint-destroy/round-1.md"]
 resolution: accepted
 created: 2026-11-19
@@ -25,7 +25,7 @@ created: 2026-11-19
 
 - [x] t-20261119-r28-bughunt-footprint-unused-visibility · destroy-pfade und unused-sicht pruefen #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/capability #area/cli #area/lifecycle #kind/task
     <!-- generated:card -->
-    **Owner:** w157-pr0428-157-footsight (codeman 3858080e, ornith:2)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/bughunt-footprint-destroy/round-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ created: 2026-11-19
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w157-pr0428-157-footsight (codeman 3858080e, ornith:2)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

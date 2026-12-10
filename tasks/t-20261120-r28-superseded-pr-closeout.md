@@ -12,7 +12,7 @@ parent: ""
 depends_on: []
 blocked_by: []
 superseded_by: []
-owner: w169-pr0428-169-closeout
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -26,7 +26,7 @@ wait_reason: ""
 
 - [x] t-20261120-r28-superseded-pr-closeout · close superseded PRs with ancestry proof #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/maintenance
     <!-- generated:card -->
-    **Owner:** w169-pr0428-169-closeout  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/pr-inventory-audit/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/superseded-pr-closeout/round-2.md)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ wait_reason: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w169-pr0428-169-closeout  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

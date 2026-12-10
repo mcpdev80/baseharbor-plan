@@ -70,10 +70,10 @@ Determine whether existing Hosted run 46321310200 contains direct, inspectable e
 
 ## Handoff
 
-- Baseline: PR #1906 head `c34ecc1ddc38569b513d3a95952b225930c3bb87`; Hosted run 46321310200, job 141529884347. Existing Codex note reports the test as inferred from shard assignment and successful job, with no named-test output yet.
+- Baseline: PR #1906 head `c34ecc1ddc38569b513d3a95952b225930c3bb87`; Hosted run 46321310200, job 141529884347. Existing review worker note reports the test as inferred from shard assignment and successful job, with no named-test output yet.
 - Dispatch only as a read-only diagnostic after the card is Ready and its claim is published; no CI run or product changes.
 
-## Luna-Disposition / Diagnose-Abschluss
+## Coordinator-Disposition / Diagnose-Abschluss
 
 Diagnose vollständig geprüft; Ergebnis für den damaligen Head: **kein direkter Named-Test-Nachweis**. Der spätere #1906-Head hat diese Evidenzlücke behoben, siehe Ablösung unten.
 

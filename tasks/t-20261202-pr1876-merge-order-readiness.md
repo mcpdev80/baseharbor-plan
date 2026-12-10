@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO review)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Establish whether PR #1876 is a safe first integration candidate whose source-catalog row could seed develop and remove PR…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.c
 
 - [x] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1876), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
 **Source:** 
@@ -57,7 +57,7 @@ Establish whether PR #1876 is a safe first integration candidate whose source-ca
 - Record timestamped PR/develop SHAs, changed paths, relevant run IDs and terminal outcomes, current independent review status, and merge readiness facts.
 - Decide whether #1876 is a plausible ordering prerequisite for #1877 or remains blocked; distinguish evidence that it seeds the needed row from permission to merge.
 - Recommend exactly one next action with owner and any exact future write-set.
-- Save a redacted report in the worker handoff area and send Luna the path and conclusion through V2.
+- Save a redacted report in the worker handoff area and send Coordinator the path and conclusion through V2.
 
 ## Required checks
 
@@ -69,6 +69,6 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, PR comments/r
 - Owned files or areas: none; report artifact only.
 - Shared files: none; do not touch the PR or catalog.
 
-PO zu Flash-Handoff 2433: Bericht bestätigt #1876 als vorgelagerte Catalog-Registrierung für #1877; beide PRs sind hinter develop, #1876 hat kein bestätigtes unabhängiges Review. Diagnose zur Abnahme, kein Mergeauftrag.
+PO zu Handoff 2433: Bericht bestätigt #1876 als vorgelagerte Catalog-Registrierung für #1877; beide PRs sind hinter develop, #1876 hat kein bestätigtes unabhängiges Review. Diagnose zur Abnahme, kein Mergeauftrag.
 
 Abgeschlossen ist nur die Read-only-Diagnose 0428-396. #1876 bleibt offen; vor jeder Merge-Entscheidung sind Rebase/CI und unabhängiges Review zu verifizieren.

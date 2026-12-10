@@ -7,7 +7,7 @@ areas: ["cli"]
 release: v0.4.28
 version: ""
 parent: ""
-owner: 584cca00 (fix+selector) + fecb runden
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261123-wizard-org-default-usageerror · Bug (hunt H-P1): app-new wizard: org-default missing-stack must return usageError parity, not hard error #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** 584cca00 (fix+selector) + fecb runden  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1802](https://github.com/mcpdev80/baseharbor/pull/1802), [baseharbor#1804](https://github.com/mcpdev80/baseharbor/pull/1804)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-23/hunt-hp1-f0f/t-20261123-wizard-org-default-usageerror.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1802), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1804)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 584cca00 (fix+selector) + fecb runden  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1802](https://github.com/mcpdev80/baseharbor/pull/1802), [baseharbor#1804](https://github.com/mcpdev80/baseharbor/pull/1804)  
 **Source:** 

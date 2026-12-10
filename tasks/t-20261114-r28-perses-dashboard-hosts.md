@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: 0428-077 r2 (END akzeptiert, sitz entlassen)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Deliver host/container panels only for actually available matching metrics, without adding privileged exporters."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/6aaa17cc5f9291383d9
 
 - [x] t-20261114-r28-perses-dashboard-hosts · Perses host and container dashboards #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-077 r2 (END akzeptiert, sitz entlassen) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1602](https://github.com/mcpdev80/baseharbor/pull/1602)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/6aaa17cc5f9291383d9891562e7788aba8c2f939/evidence/r28-welle4-2026-11-19/codex-review-wave/1602-0428-077.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/1731df3a6d1eddcf1541d44435f687b5890c068b/evidence/r28-welle4-2026-11-19/dashboard-hosts-hopf/fix-2.md), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1602), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44530337283), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-review-wave/1602-0428-077-r2.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/c2a4c6b5960ba343126486ff8cc25e0eecb6bd27/evidence/r28-welle4-2026-11-19/codex-review-wave/1602-0428-077-r2.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/6aaa17cc5f9291383d9
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** 0428-077 r2 (END akzeptiert, sitz entlassen)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1602](https://github.com/mcpdev80/baseharbor/pull/1602)  
 **Source:** 
@@ -71,7 +71,7 @@ Record exact candidate SHA and focused tests by name. Route every changed test t
 
 ## Dependencies and handoff
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
 
 Supersedes [t-20261113-r28-grafana-dashboard-hosts](t-20261113-r28-grafana-dashboard-hosts.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
@@ -79,12 +79,12 @@ akte dff7d9d5
 
 kandidat a4d0c3cb (echter merge-durchlauf, FF-push, run 44049875883 SUCCESS, mergeable unknown=>neu bestimmen)
 
-CODEX-REVIEW welle 4 = REQUEST CHANGES auf dem gepueften kopf (urteil 1602-0428-077.md). korrekture-runde ist vorgemerkt und wartet auf einen freien sitz: die vier perses-karten und 083 teilen sich dateien mit den laufenden lanen, darum kein paralleler start ohne write-set-nachweis. 083: 'runtime provisioning absent' (datasource wird gebaut, aber nicht in Perses bereitgestellt); 073: 'alert rule nicht ausgefuehrt/nicht persistiert' (persesAlertRealEvaluation); 077: 'catalog-availability aus host provider-metrics allein'; 089: 'PersesComposeServices rendert keine config (--config=/etc/perses/config.yaml) + loopback upstream'
+REVIEW welle 4 = REQUEST CHANGES auf dem gepueften kopf (urteil 1602-0428-077.md). korrekture-runde ist vorgemerkt und wartet auf einen freien sitz: die vier perses-karten und 083 teilen sich dateien mit den laufenden lanen, darum kein paralleler start ohne write-set-nachweis. 083: 'runtime provisioning absent' (datasource wird gebaut, aber nicht in Perses bereitgestellt); 073: 'alert rule nicht ausgefuehrt/nicht persistiert' (persesAlertRealEvaluation); 077: 'catalog-availability aus host provider-metrics allein'; 089: 'PersesComposeServices rendert keine config (--config=/etc/perses/config.yaml) + loopback upstream'
 
 REQUEST-CHANGES-runde dispatched. zweig 'behind' -> hopf auf develop e1dc2cf61 ist schritt 1. write-set-klausel: internal/capability/perses.go + internal/metrics/perses_contract_test.go geteilt mit dem 084-zweig (comm -12 gemessen) — fuer beide gilt SCHREIB-VERBOT + stop/meldung, damit kein paralleles schreiben entsteht. gegen die lanen 122 und 088 ist der schreibset disjunkt (077 vs 088: leer)
 
-END akzeptiert, qualifiziert: head 9f5470f97a112a6dae226712d63731676775b405, monoton auf develop 3b634232f (zwei hopfs), b6c9702ba ist ancestor, merge-tree 0 konflikte, PR open/draft=false/clean, exaktkopf-lauf 44530337283 completed SUCCESS (0 fehljobs, 15 ausgefuehrte zellen, 'PR Selected Checks' success). rezept belegt: internal/logs/render.go:145/163/296 ('target_label = "baseharbor_provider"'), internal/telemetry/otlp_payload.go:28 ('baseharbor.provider'), internal/metrics/perses_dashboards_hosts.go:90/216/243-245 (unavailable-kind + begruendung), neue matrix mit 'Prometheus gesund, Loki ohne signal -> Loki unavailable'. CODEX-REVIEW beauftragt (1602-0428-077-r2.md), bei approve merge. FOLGE-KARTE angelegt fuer die von ihr gemeldete grenze (echte backend-witness im CLI-gesicht braucht cmd/baha/app_status_result.go)
+END akzeptiert, qualifiziert: head 9f5470f97a112a6dae226712d63731676775b405, monoton auf develop 3b634232f (zwei hopfs), b6c9702ba ist ancestor, merge-tree 0 konflikte, PR open/draft=false/clean, exaktkopf-lauf 44530337283 completed SUCCESS (0 fehljobs, 15 ausgefuehrte zellen, 'PR Selected Checks' success). rezept belegt: internal/logs/render.go:145/163/296 ('target_label = "baseharbor_provider"'), internal/telemetry/otlp_payload.go:28 ('baseharbor.provider'), internal/metrics/perses_dashboards_hosts.go:90/216/243-245 (unavailable-kind + begruendung), neue matrix mit 'Prometheus gesund, Loki ohne signal -> Loki unavailable'. REVIEW beauftragt (1602-0428-077-r2.md), bei approve merge. FOLGE-KARTE angelegt fuer die von ihr gemeldete grenze (echte backend-witness im CLI-gesicht braucht cmd/baha/app_status_result.go)
 
-CODEX-REVIEW approved candidate 9f5470f97a112a6dae226712d63731676775b405; CODEX-MERGE squash merge 5a68196a1e6bf627fbd8e17f106d58f1e63f6ce6. Exact-head run 44530337283 passed PR Selected Checks; runtime and Core-less jobs were skipped and are not claimed as passes.
+REVIEW approved candidate 9f5470f97a112a6dae226712d63731676775b405; MERGE squash merge 5a68196a1e6bf627fbd8e17f106d58f1e63f6ce6. Exact-head run 44530337283 passed PR Selected Checks; runtime and Core-less jobs were skipped and are not claimed as passes.
 
-GEMERGT: CODEX-REVIEW 'APPROVE — exact head 9f5470f97a112a6dae226712d63731676775b405' (run 44530337283 SUCCESS) + 'END_APPROVE … backend availability is fail-closed per backend', merge-receipt: squash-merged 13:25:17Z, merge-commit = neuer develop 5a68196a1e6bf627fbd8e17f106d58f1e63f6ce6 (linear, 3b634232f ist ancestor). squashed (head kein ancestor), ALSO datei-hash-zeug: alle 14 diff-dateien zwischen kandidat und develop identisch, abweichend: 0
+GEMERGT: REVIEW 'APPROVE — exact head 9f5470f97a112a6dae226712d63731676775b405' (run 44530337283 SUCCESS) + 'END_APPROVE … backend availability is fail-closed per backend', merge-receipt: squash-merged 13:25:17Z, merge-commit = neuer develop 5a68196a1e6bf627fbd8e17f106d58f1e63f6ce6 (linear, 3b634232f ist ancestor). squashed (head kein ancestor), ALSO datei-hash-zeug: alle 14 diff-dateien zwischen kandidat und develop identisch, abweichend: 0

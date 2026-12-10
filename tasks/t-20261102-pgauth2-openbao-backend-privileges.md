@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: ornith (pgauth2)
+owner: ""
 kanban_lane: closed
 kanban_summary: "OpenBao's PostgreSQL storage backend must start legally under the MCP/hosted lifecycle sweep instead of failing with FATAL:…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1269"]
 
 - [x] t-20261102-pgauth2-openbao-backend-privileges · OpenBao: grant PG backend role legal connect on postgres/template1 #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** ornith (pgauth2)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1269")  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1269"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** ornith (pgauth2)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269)  
 **Source:** 

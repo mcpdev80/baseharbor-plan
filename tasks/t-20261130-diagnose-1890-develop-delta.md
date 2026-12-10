@@ -54,7 +54,7 @@ Assess the current develop delta for PR #1890 at head `57c4a476e285bdcfa9f6aa302
 
 - Record exact PR head, develop SHA, merge base, ahead/behind counts, and changed-path overlap with develop.
 - Identify conflict paths and explain whether they fall inside the existing task write-set; distinguish observed conflicts from predicted risk.
-- Recommend whether the existing task can proceed with normal `git merge origin/develop` or needs Luna disposition first; make no changes.
+- Recommend whether the existing task can proceed with normal `git merge origin/develop` or needs Coordinator disposition first; make no changes.
 - No tests, CI runs, edits, or acceptance/merge actions.
 
 ## Required checks
@@ -74,6 +74,6 @@ Assess the current develop delta for PR #1890 at head `57c4a476e285bdcfa9f6aa302
 - Dispatch only as a read-only diagnostic after the card is Ready and its claim is published; do not duplicate or perform the synchronization.
 
 
-## Luna acceptance and product disposition — 2026-11-30
+## Coordinator acceptance and product disposition — 2026-11-30
 
 The read-only diagnostic is accepted with the GitHub Compare correction (36, not 34, develop commits behind because the worker's local checkout was shallow). GitHub currently reports `MERGEABLE`, 6 ahead/36 behind, and no changed-path overlap. The parent product card t-20261126-hunt46-collectable-orphans-reserved-namespace remains open/review; no merge or CI is authorized until its documented trusted-planner Owner prerequisite is met.

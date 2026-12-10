@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: q260
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board-
 
 - [x] t-20261030-postrun-nonpr-producer-skip · Historical: Receipt Post-Run fails on non-PR producer runs (runtime-validation pushes) instead of clean skip #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** q260  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1230](https://github.com/mcpdev80/baseharbor/pull/1230)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board-2026-10-30/q260.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board-
 **State:** superseded  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** q260  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1230](https://github.com/mcpdev80/baseharbor/pull/1230)  
 **Source:** 

@@ -12,7 +12,7 @@ parent: ""
 depends_on: []
 blocked_by: []
 superseded_by: []
-owner: w160-pr0428-160-prinv
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -25,7 +25,7 @@ wait_reason: ""
 ---
 - [x] t-20261120-r28-pr-inventory-audit · offene pull-requests des fensters inventurieren #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/application #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** w160-pr0428-160-prinv  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/pr-inventory-audit/round-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ wait_reason: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w160-pr0428-160-prinv  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

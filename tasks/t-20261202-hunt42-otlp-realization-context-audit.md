@@ -7,7 +7,7 @@ areas: [telemetry, runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether runtimeOTLPRealization.Apply's five-second diagnostic call from context.Background() after apply failure…"
@@ -32,7 +32,7 @@ Determine whether `runtimeOTLPRealization.Apply`'s five-second diagnostic call f
 
 - [x] t-20261202-hunt42-otlp-realization-context-audit · 0428 hunt H-V42: assess OTLP realization diagnostic cancellation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/telemetry #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/telemetry/realization.go#L75-L110), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-408-otlp-realization-context-audit.md)  
     <!-- /generated:card -->
 
@@ -40,7 +40,7 @@ Determine whether `runtimeOTLPRealization.Apply`'s five-second diagnostic call f
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -80,6 +80,6 @@ Link the report, measured develop SHA, cancellation/error trace, and disposition
 H-V42 finding F5 identifies detached timeout contexts created from `context.Background()`. Current develop has a five-second diagnostics context in `internal/telemetry/realization.go:99`; this audit is limited to OTLP realization failures, separate from observer and Tempo diagnostics.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die nachgeschaltete Diagnose ist auf dem Fehlerpfad höchstens fünf Sekunden begrenzt, bewahrt den ursprünglichen Fehler und liefert nützliche Collector-Logs nach einem fehlgeschlagenen Start. Diese begrenzte Post-Mortem-Latenz ist hier akzeptiert. Korrektur zur Berichtsempfehlung: `context.WithoutCancel(ctx)` wäre ebenfalls vom Abbruch entkoppelt und würde die zusätzliche Wartezeit nicht verkürzen; eine Änderung ist daher nicht beauftragt. Quelle: `evidence/2026-12-02/0428-408-otlp-realization-context-audit.md`.

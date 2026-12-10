@@ -99,7 +99,7 @@ REQUEST CHANGES der abnahme, ausschliesslich fuer die commit-identitaet (akte ev
 PR 1714 exact run 44981355459 success at head 731302e9a7a (35 jobs, PR Selected Checks success) but base is the previous develop; second additive hop onto 82825e95 dispatched before review
 
 independent review at exact head 277ff976395 gave REQUEST CHANGES: internal/application/runtime_observability.go:253 always passes ObservabilityVerifyNone so the production path cannot reach the verified valkey dashboard; correction round dispatched to seat f0f6c8b4
-status_note: "linked PR #1714 MERGED on develop - close-disposition (resolution+evidence lines) reserved for Codex/Owner, coordinator records fact only"
+status_note: "linked PR #1714 MERGED on develop - close-disposition (resolution+evidence lines) reserved for review worker/Owner, coordinator records fact only"
 
 
 ## Stale Ready disposition (2026-12-02)

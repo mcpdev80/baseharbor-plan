@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: coord
+owner: ""
 kanban_status: closed
 source_note: "live-verify round-4 finding d3651819 (akte: evidence/r28-welle1-2026-11-15/live-verify/round-4.md) (owner-seitiger Hinweis: drop bf01 orphan test)"
 kanban_lane: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261115-bf01-orphan-test · BF-01 orphan test removal: drop unreachable leftover test from bf01 lineage #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/bf01-orphan-test/decision-1.md)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

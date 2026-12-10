@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: critical
-owner: coord-welle4 (Lane w128 + Codex-Worker cx05)
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261022-r27-ci-delivery · Deferred trusted CI readiness: delivery #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w128 + Codex-Worker cx05) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1377](https://github.com/mcpdev80/baseharbor/pull/1377)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/ci-delivery/review-1377b.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2ea2c6f1d3), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/ci-delivery/boundary-2.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-candidate-contract](t-20261018-r27-candidate-contract.md), [t-20261103-ci-plain-checks](t-20261103-ci-plain-checks.md)  
 **Required by:** [t-20261018-r27-artifact-resolution](t-20261018-r27-artifact-resolution.md), [t-20261018-r27-candidate-pack](t-20261018-r27-candidate-pack.md), [t-20261018-r27-ci-consumption](t-20261018-r27-ci-consumption.md), [t-20261018-r27-ci-lanes](t-20261018-r27-ci-lanes.md), [t-20261018-r27-delegated-handoff](t-20261018-r27-delegated-handoff.md), [t-20261018-r27-image-transfer](t-20261018-r27-image-transfer.md), [t-20261018-r27-local-registry](t-20261018-r27-local-registry.md), [t-20261018-r27-promote](t-20261018-r27-promote.md), [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-registry-access](t-20261018-r27-registry-access.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261018-r27-version-view](t-20261018-r27-version-view.md), [t-20261104-r27-db-skip-sites](t-20261104-r27-db-skip-sites.md)  
-**Owner:** coord-welle4 (Lane w128 + Codex-Worker cx05)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1377](https://github.com/mcpdev80/baseharbor/pull/1377)  
 **Source:** 
@@ -66,7 +66,7 @@ Actual selected checks execute and fail on missing/invalid required coverage; so
 
 ## Governing order and preserved history
 
-The sole execution order is [CODEMAN-START.md](../evidence/r27-ci-replacement-2026-10-26/CODEMAN-START.md). Codeman is resumed by the Owner; the coordinator preserves claims and unpublished work and assigns small non-overlapping iterations under the current order. [Pre-reset task, scope and results](https://github.com/mcpdev80/baseharbor-plan/blob/5df54047097107808e92ba4fe1bb2a8197f8772a/tasks/t-20261022-r27-ci-delivery.md) remain immutable history, not competing operational instructions.
+[Pre-reset task, scope and results](https://github.com/mcpdev80/baseharbor-plan/blob/5df54047097107808e92ba4fe1bb2a8197f8772a/tasks/t-20261022-r27-ci-delivery.md) remain immutable history, not competing operational instructions.
 
 ## Owner update 2026-10-29
 
@@ -82,7 +82,7 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
 - Dazu wird die gemeinsame Go-/Docker-/Datenbank-Testursache als eigenständiges Arbeitspaket abgegrenzt:
   Ursache, betroffene Gates, Minimalbeispiel und die saubere Trennung von Produktfehler gegen Umgebungsfehler.
 
-## Handoff 2026-11-04 (Lane w128, Korrekturrunde nach Provenanz-Befund)
+## Handoff 2026-11-04 (The lane, Korrekturrunde nach Provenanz-Befund)
 - Kandidat: PR #1377, Zweig work/r27-ci-delivery-dsn, Kopf 029e3ddd522, develop ecbb8854 ist Vorfahr.
 - Geänderte Dateien exakt zwei Integrationstests (internal/database/identity_tenant_resolver_integration_test.go,
   internal/database/tenant_integration_test.go): sie lesen die Verbindung jetzt aus BASEHARBOR_TEST_DATABASE_URL
@@ -93,7 +93,7 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
   er ist mit Beleg geschlossen und der Zweig gelöscht — die Trennung ist damit sauber.
 - Klassifikation über die offenen Kandidaten: 0 Produktfehler, 5 Umgebung, 2 Reihenfolge/Basis in dieser Familie.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1377a, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1377a, verdict REJECT)
 - Sechs von sieben Prüfpunkten bestanden: genau zwei Testdateien, keine fest kodierte Adresse, dieselbe Quelle
   wie das Aufbauskript, eigene Gegenprobe mit unerreichbarem Port wird rot.
 - Offen bleibt der scheingrüne Fall: ohne gesetzte Verbindungsay Variable werden beide Prüfungen übersprungen

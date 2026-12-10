@@ -63,17 +63,17 @@ OWNER ACTION DONE 19:4xZ: dispatched Release·Pre-Release Validation run 4525166
 
 fix landed YAML-only, scope clean, lane held (no scripts/** re-cross); blocked pending owner re-dispatch on correct ref
 
-OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (ref lane-0428-249-runtime-image-fix, Demo pin f23b6e09, 14 light gates; verified gh run headSha=69de976f1e). w249 resume: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). #1812 write-set clean (diff = ONLY .github yaml). No merge (frost).
+OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (ref lane-0428-249-runtime-image-fix, Demo pin f23b6e09, 14 light gates; verified gh run headSha=69de976f1e). Lane resume: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). #1812 write-set clean (diff = ONLY .github yaml). No merge (frost).
 
-OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (verified gh run headSha). w249: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). diff = ONLY .github yaml. No merge.
+OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (verified gh run headSha). Lane: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). diff = ONLY .github yaml. No merge.
 
 own-run terminal FAILURE at artifact preflight, not lane code; held pending CI-owner artifact fix
 
-OWNER artifact gap FIXED in-scope (same authorized workflow): head 5ab9fe4a63, diff = ONLY .github/workflows/pre-release-runtime-suite.yml (scripts/** + ci.yml clean, verified gh pr diff --name-only). Fallback: when baha-ci-operator-testonly absent, Demo installer builds it under the job GOFLAGS test-only tag for exact BASEHARBOR_SOURCE_REF; present-case version-SHA check stays fail-closed. PR hosted run 45258883468 = SUCCESS on 5ab9fe4. Fresh Pre-Release Validation 45259373990 in_progress on candidate ref 5ab9fe4 (14 Docker+Podman light gates). w249: watch OWN run 45259373990 to terminal + republish evidence/round-1.md to origin/main with head 5ab9fe4; END_DONE when the 14 gates go green. No merge (frost).
+OWNER artifact gap FIXED in-scope (same authorized workflow): head 5ab9fe4a63, diff = ONLY .github/workflows/pre-release-runtime-suite.yml (scripts/** + ci.yml clean, verified gh pr diff --name-only). Fallback: when baha-ci-operator-testonly absent, Demo installer builds it under the job GOFLAGS test-only tag for exact BASEHARBOR_SOURCE_REF; present-case version-SHA check stays fail-closed. PR hosted run 45258883468 = SUCCESS on 5ab9fe4. Fresh Pre-Release Validation 45259373990 in_progress on candidate ref 5ab9fe4 (14 Docker+Podman light gates). Lane: watch OWN run 45259373990 to terminal + republish evidence/round-1.md to origin/main with head 5ab9fe4; END_DONE when the 14 gates go green. No merge (frost).
 
 reconciled per Owner: 1812 in-scope fix complete; gate-red external (0428-250 fixture allowlist). Lane holds, no edit to shared fixture on this branch.
 
-No live owner lane (w249 gone); parked at exact-scope review. No coordinator/worker edit, CI-acceptance, or merge until owner decides.
+No live owner lane (Lane gone); parked at exact-scope review. No coordinator/worker edit, CI-acceptance, or merge until owner decides.
 
 Within 0428-249 approval; no alternate logic added. Owner-handled.
 
@@ -85,19 +85,19 @@ EXACT owner-approved 14 Docker+Podman Light acceptance gates running in workflow
 
 Lane correctly stopped, awaiting owner. No coordinator/worker edit. This is the same artifact-availability root as #1818/#1810 (baha-ci-operator-testonly production).
 
-Unblocked: batch #1822 merged to develop 90086a1f9 (baha-ci-operator-testonly production landed). Rebase+14-light-gate rerun onto new develop by w66 (mechanical, no owner-scope edits). CODEX merges on green.
+Unblocked: batch #1822 merged to develop 90086a1f9 (baha-ci-operator-testonly production landed). Rebase+14-light-gate rerun onto new develop by w66 (mechanical, no owner-scope edits). Review merges on green.
 
 Sequence step 1 (owner re-release): rebase #1812 onto develop 05ef48536; superseded files take develop version, only .github/workflows/pre-release-runtime-suite.yml (owner's existing delta) survives byte-for-byte. Trigger+verify exact-head run incl 14 runtime-suite gates. No merge. #1819/#1820 follow ONLY after #1812 terminal-green.
 
 Rebased onto develop 46d3dccc, exact head 47590207518, one-file diff pre-release-runtime-suite.yml. PR CI 45397265257 SUCCESS. Docker Light dispatch 45398943139 on head; w81 reports a .github resource-validation blocker (static_gates vs runtime_light_gates_* classification) at pre-release-runtime-suite.yml:237-246 — owner-scope, escalated (card 0428-280). Podman held until owner scope answer + Docker outcome.
 
-Core fixture handoff (2026-11-24): BaseHarbor PR [#1827](https://github.com/mcpdev80/baseharbor/pull/1827) merged at `adf43709b8b37cd2b18a6bf4710019d7343d54b4` (source `83d7c7afc84740b565ff654562a178361c3522c8`) with two exact-head green Hosted CI runs: [45455276409](https://github.com/mcpdev80/baseharbor/actions/runs/45455276409) and [45460654225](https://github.com/mcpdev80/baseharbor/actions/runs/45460654225). This closes only the Core test-only fixture half; #1812 still needs its own requalification after merge, assigned to w112. Existing #1812 scope and blocker are unchanged.## Handoff
+Core fixture handoff (2026-11-24): BaseHarbor PR [#1827](https://github.com/mcpdev80/baseharbor/pull/1827) merged at `adf43709b8b37cd2b18a6bf4710019d7343d54b4` (source `83d7c7afc84740b565ff654562a178361c3522c8`) with two exact-head green Hosted CI runs: [45455276409](https://github.com/mcpdev80/baseharbor/actions/runs/45455276409) and [45460654225](https://github.com/mcpdev80/baseharbor/actions/runs/45460654225). This closes only the Core test-only fixture half; #1812 still needs its own requalification after merge, assigned to a lane. Existing #1812 scope and blocker are unchanged.## Handoff
 
 - Catalog PR #1837 MERGED (develop f7540e591): 14 Light IDs required_for v0.4.28 (CI 45511970224 terminal green exact d57a8253; APPROVE stored as COMMENTED - same-account). #1812 final sequence resumed on this base (workflow-only diff).
 
 
 
-- CATALOG PR LIVE: #1837 head d57a8253b478f461e616d5058c42331d50c4662e - exactly the two approved files, 14 Light IDs required_for v0.4.28 only, v0.4.27 unchanged; run 45511970224 all-completed-green (pr-planner-tests pending). Terminal green -> independent Codex review/merge; after merge #1812 rebases for the 14-gate reruns.
+- CATALOG PR LIVE: #1837 head d57a8253b478f461e616d5058c42331d50c4662e - exactly the two approved files, 14 Light IDs required_for v0.4.28 only, v0.4.27 unchanged; run 45511970224 all-completed-green (pr-planner-tests pending). Terminal green -> independent review/merge; after merge #1812 rebases for the 14-gate reruns.
 
 
 - AUTHORIZATION GAP (2026-11-25): the 14 Docker/Podman Light-gate IDs are not required IDs in the current v0.4.28 catalog (only static/ci-fast-check + atomic/static/mcp; #1746/#1805 covered ci-fast-check). Catalog authorization decision = Owner. PR #1812 stays OPEN/nonqualifying; runs 45504224635/45505198117/45506742327 void.
@@ -162,17 +162,17 @@ OWNER ACTION DONE 19:4xZ: dispatched Release·Pre-Release Validation run 4525166
 
 fix landed YAML-only, scope clean, lane held (no scripts/** re-cross); blocked pending owner re-dispatch on correct ref
 
-OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (ref lane-0428-249-runtime-image-fix, Demo pin f23b6e09, 14 light gates; verified gh run headSha=69de976f1e). w249 resume: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). #1812 write-set clean (diff = ONLY .github yaml). No merge (frost).
+OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (ref lane-0428-249-runtime-image-fix, Demo pin f23b6e09, 14 light gates; verified gh run headSha=69de976f1e). Lane resume: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). #1812 write-set clean (diff = ONLY .github yaml). No merge (frost).
 
-OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (verified gh run headSha). w249: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). diff = ONLY .github yaml. No merge.
+OWNER re-dispatched Hosted Pre-Release Validation run 45255981415 on exact candidate 69de976f1e (verified gh run headSha). Lane: watch OWN run to terminal + reconcile PR body (still describes discarded scripts fix). diff = ONLY .github yaml. No merge.
 
 own-run terminal FAILURE at artifact preflight, not lane code; held pending CI-owner artifact fix
 
-OWNER artifact gap FIXED in-scope (same authorized workflow): head 5ab9fe4a63, diff = ONLY .github/workflows/pre-release-runtime-suite.yml (scripts/** + ci.yml clean, verified gh pr diff --name-only). Fallback: when baha-ci-operator-testonly absent, Demo installer builds it under the job GOFLAGS test-only tag for exact BASEHARBOR_SOURCE_REF; present-case version-SHA check stays fail-closed. PR hosted run 45258883468 = SUCCESS on 5ab9fe4. Fresh Pre-Release Validation 45259373990 in_progress on candidate ref 5ab9fe4 (14 Docker+Podman light gates). w249: watch OWN run 45259373990 to terminal + republish evidence/round-1.md to origin/main with head 5ab9fe4; END_DONE when the 14 gates go green. No merge (frost).
+OWNER artifact gap FIXED in-scope (same authorized workflow): head 5ab9fe4a63, diff = ONLY .github/workflows/pre-release-runtime-suite.yml (scripts/** + ci.yml clean, verified gh pr diff --name-only). Fallback: when baha-ci-operator-testonly absent, Demo installer builds it under the job GOFLAGS test-only tag for exact BASEHARBOR_SOURCE_REF; present-case version-SHA check stays fail-closed. PR hosted run 45258883468 = SUCCESS on 5ab9fe4. Fresh Pre-Release Validation 45259373990 in_progress on candidate ref 5ab9fe4 (14 Docker+Podman light gates). Lane: watch OWN run 45259373990 to terminal + republish evidence/round-1.md to origin/main with head 5ab9fe4; END_DONE when the 14 gates go green. No merge (frost).
 
 reconciled per Owner: 1812 in-scope fix complete; gate-red external (0428-250 fixture allowlist). Lane holds, no edit to shared fixture on this branch.
 
-No live owner lane (w249 gone); parked at exact-scope review. No coordinator/worker edit, CI-acceptance, or merge until owner decides.
+No live owner lane (Lane gone); parked at exact-scope review. No coordinator/worker edit, CI-acceptance, or merge until owner decides.
 
 Within 0428-249 approval; no alternate logic added. Owner-handled.
 
@@ -184,13 +184,13 @@ EXACT owner-approved 14 Docker+Podman Light acceptance gates running in workflow
 
 Lane correctly stopped, awaiting owner. No coordinator/worker edit. This is the same artifact-availability root as #1818/#1810 (baha-ci-operator-testonly production).
 
-Unblocked: batch #1822 merged to develop 90086a1f9 (baha-ci-operator-testonly production landed). Rebase+14-light-gate rerun onto new develop by w66 (mechanical, no owner-scope edits). CODEX merges on green.
+Unblocked: batch #1822 merged to develop 90086a1f9 (baha-ci-operator-testonly production landed). Rebase+14-light-gate rerun onto new develop by w66 (mechanical, no owner-scope edits). Review merges on green.
 
 Sequence step 1 (owner re-release): rebase #1812 onto develop 05ef48536; superseded files take develop version, only .github/workflows/pre-release-runtime-suite.yml (owner's existing delta) survives byte-for-byte. Trigger+verify exact-head run incl 14 runtime-suite gates. No merge. #1819/#1820 follow ONLY after #1812 terminal-green.
 
 Rebased onto develop 46d3dccc, exact head 47590207518, one-file diff pre-release-runtime-suite.yml. PR CI 45397265257 SUCCESS. Docker Light dispatch 45398943139 on head; w81 reports a .github resource-validation blocker (static_gates vs runtime_light_gates_* classification) at pre-release-runtime-suite.yml:237-246 — owner-scope, escalated (card 0428-280). Podman held until owner scope answer + Docker outcome.
 
-Core fixture handoff (2026-11-24): BaseHarbor PR [#1827](https://github.com/mcpdev80/baseharbor/pull/1827) merged at `adf43709b8b37cd2b18a6bf4710019d7343d54b4` (source `83d7c7afc84740b565ff654562a178361c3522c8`) with two exact-head green Hosted CI runs: [45455276409](https://github.com/mcpdev80/baseharbor/actions/runs/45455276409) and [45460654225](https://github.com/mcpdev80/baseharbor/actions/runs/45460654225). This closes only the Core test-only fixture half; #1812 still needs its own requalification after merge, assigned to w112. Existing #1812 scope and blocker are unchanged.
+Core fixture handoff (2026-11-24): BaseHarbor PR [#1827](https://github.com/mcpdev80/baseharbor/pull/1827) merged at `adf43709b8b37cd2b18a6bf4710019d7343d54b4` (source `83d7c7afc84740b565ff654562a178361c3522c8`) with two exact-head green Hosted CI runs: [45455276409](https://github.com/mcpdev80/baseharbor/actions/runs/45455276409) and [45460654225](https://github.com/mcpdev80/baseharbor/actions/runs/45460654225). This closes only the Core test-only fixture half; #1812 still needs its own requalification after merge, assigned to a lane. Existing #1812 scope and blocker are unchanged.
 
 ## W16 status correction (historical state)
 
@@ -206,7 +206,7 @@ At the time of the W16 correction, this card was reopened in `wait` because PR #
 
 ## Superseded evidence PR disposition — 2026-11-30
 
-Plan PR [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) was closed as superseded after comparing its shorter #1812 evidence with the fuller record already on main and preserving its other distinct w219 content. Head `51bcb2fe8b69cbc64b498eec55b09b5055b09eef` and branch history remain available. Product #1812 remains open; this is not product acceptance.
+Plan PR [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) was closed as superseded after comparing its shorter #1812 evidence with the fuller record already on main and preserving its other distinct Lane content. Head `51bcb2fe8b69cbc64b498eec55b09b5055b09eef` and branch history remain available. Product #1812 remains open; this is not product acceptance.
 
 ## Historical harvest PR disposition — 2026-11-30
 
@@ -214,7 +214,7 @@ Plan PR [#130](https://github.com/mcpdev80/baseharbor-plan/pull/130) contained a
 
 ## Historical #1812 run report retained — 2026-11-30
 
-Plan #122 head `c0e25e9788d6383f108066469029fc0f99cbc6df` contains the original [w322 exact-head report](../evidence/2026-11-26/w322-0428-249-pr1812gate/akte.md), preserved verbatim here. Its failed run 45814943294 concerns historical product head `7e42c1e686574b1317f8262696c0abd10d8f7e47`, not current qualification; the old sequential PR-chain language is historical and does not prohibit independent parallel work. Pagination of the full PR file list found 552 changed paths including 530 added paths absent from main. Only the report above is dispositioned here; Plan #122 remains open while the remaining historical stack is reviewed. The product PR/card remain unaccepted and their owner/status unchanged.
+Plan #122 head `c0e25e9788d6383f108066469029fc0f99cbc6df` contains the original [Lane exact-head report](../evidence/2026-11-26/w322-0428-249-pr1812gate/akte.md), preserved verbatim here. Its failed run 45814943294 concerns historical product head `7e42c1e686574b1317f8262696c0abd10d8f7e47`, not current qualification; the old sequential PR-chain language is historical and does not prohibit independent parallel work. Pagination of the full PR file list found 552 changed paths including 530 added paths absent from main. Only the report above is dispositioned here; Plan #122 remains open while the remaining historical stack is reviewed. The product PR/card remain unaccepted and their owner/status unchanged.
 
 
 2026-12-02 Live-Abgleich: PR #1812 bleibt OPEN auf c2dd3ff04, Basis develop, GitHub mergeStateStatus DIRTY. Verbleibende .github-Änderungen und Requalifikation sind Owner-handled; Karte zählt bis zu einer delegierbaren nicht-Workflow-Folgearbeit nicht als Ready-Reserve.
@@ -225,7 +225,7 @@ The Owner reactivated this card and authorized a continuation on the existing PR
 
 ## Technical blocker handoff — 2026-12-02
 
-The prepared technical-blocker handoff for claim `dc53a7f5-5128-4dcf-bd2a-6b97f8d2989e` records PR #1812 at `c03885619b55d477e6408ea4b05f255cab59d595`, based on current `develop` `df7b974c0a3c4dc67d7595465f27bc710509acb8`. GitHub confirms the PR remains OPEN. Exact-head pull-request run [46951656715](https://github.com/mcpdev80/baseharbor/actions/runs/46951656715) is terminal FAILURE: `PR · Native gate plan`, `PR · Candidate-added checks`, `PR Selected Checks`, and selected Docker/Podman runtime jobs did not qualify the candidate. The handoff attributes the planner failures to unresolved workflow-path classification and the runtime failures to candidate-consent and blob/manifest registry errors. This is not acceptance of the card.
+The prepared technical-blocker handoff for this claim records PR #1812 at `c03885619b55d477e6408ea4b05f255cab59d595`, based on current `develop` `df7b974c0a3c4dc67d7595465f27bc710509acb8`. GitHub confirms the PR remains OPEN. Exact-head pull-request run [46951656715](https://github.com/mcpdev80/baseharbor/actions/runs/46951656715) is terminal FAILURE: `PR · Native gate plan`, `PR · Candidate-added checks`, `PR Selected Checks`, and selected Docker/Podman runtime jobs did not qualify the candidate. The handoff attributes the planner failures to unresolved workflow-path classification and the runtime failures to candidate-consent and blob/manifest registry errors. This is not acceptance of the card.
 
 No existing task is an exact, currently assignable resolver for all of these failures. Card 0428-284 remains assigned to its distinct Demo #183 correction; cards 0428-351 and 0428-422 retain their separate reserved CI/catalog scopes, with 0428-351 still blocked by 0428-422; 0428-236 is a dropped historical consent investigation, not a live resolver. Do not reuse those cards as if they owned this exact scope and do not create a duplicate implementation lane. Keep 0428-249 in Planning with this specific `kanban_followup_needed` while the Owner decides the exact workflow-classification and candidate-consent route or assigns a non-overlapping resolver. Preserve PR #1812 and its existing one-file workflow boundary. Do not move the card to Blocked without a concrete linked resolver or to Ready before the required exact-head gates pass.
 

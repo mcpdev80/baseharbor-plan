@@ -58,7 +58,7 @@ Determine whether PR #1862 still implements the two low-severity H-V43 safeguard
 - Record timestamped PR state, exact head/base/develop SHAs, changed files, latest relevant Hosted run IDs and terminal outcomes.
 - Map each of the two safeguards to source, test and actual CI evidence; mark missing/skipped evidence UNKNOWN.
 - Verify whether the historical newline-guard claim is present in the current diff and code path.
-- Return one bounded next action and save a redacted report under coordinator/evidence/handoff-2026-12-02/.
+- Return one bounded next action and save a redacted report for Plan publication.
 
 ## Required checks
 
@@ -72,9 +72,9 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 
 ## Handoff
 
-Send the report path, exact evidence and bounded recommendation to Luna through V2.
+Send the report path, exact evidence and bounded recommendation to Coordinator through V2.
 
-## Luna PO-Disposition — Handoff 2480
+## Coordinator PO-Disposition — Handoff 2480
 
 The read-only diagnosis is accepted as diagnosis only. At PR head `5c20c2e322c5a2bf465b101d843be2f358e7da5a`, both H-V43 low-severity safeguards and their tests are present, but Hosted run 45933999005 failed `PR · Trusted Plan` on the missing source mappings for `internal/runtimeexecutor/compose.go` and `compose_test.go`; downstream selected checks and runtime gates were skipped. Do not treat PR #1862 as qualified or accept its product change.
 

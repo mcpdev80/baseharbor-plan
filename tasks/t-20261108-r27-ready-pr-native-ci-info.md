@@ -40,7 +40,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1463", "https://github.c
 **Source:** 
 <!-- /generated:links -->
 
-## Information for Codeman coordinator and workers (Owner decision, 2026-11-08)
+## Information for the coordinator and workers (Owner decision, 2026-11-08)
 
 **CI OWNER SCOPE: DO NOT IMPLEMENT OR DUPLICATE THIS CI WORK.** This is an informational handoff, not an instruction to allocate another worker.
 
@@ -58,9 +58,9 @@ The Owner is changing PR runtime qualification in `mcpdev80/baseharbor`:
 ## #1453 coordination
 
 - Earlier request for real hardware/manual VM tests was withdrawn in the Owner's comment on [PR #1453](https://github.com/mcpdev80/baseharbor/pull/1453).
-- Codeman's assigned lane retains ownership of #1453 product code. Do not take over its branch, reassign it or require hardware testing.
+- the assigned worker lane retains ownership of #1453 product code. Do not take over its branch, reassign it or require hardware testing.
 - When ready, switch PR to Ready for review and let GitHub Actions run the exact-SHA native acceptance. Merge only after applicable hosted checks pass.
-- CI Owner owns `.github/**`, selector and CI-policy updates; Codeman must not independently modify them.
+- CI Owner owns `.github/**`, selector and CI-policy updates; worker lanes must not independently modify them.
 
 ## Acceptance
 

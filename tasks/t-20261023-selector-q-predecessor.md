@@ -5,7 +5,7 @@ areas: []
 release: v0.4.26
 version: ""
 parent: ""
-owner: o47
+owner: ""
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1043"]
 
 - [x] t-20261023-selector-q-predecessor · Release v0.4.26: selector Q-predecessor PR (qualification entries on trusted base) #task #release/v0-4-26 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** o47  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1043](https://github.com/mcpdev80/baseharbor/pull/1043)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1043)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1043"]
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** o47  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1043](https://github.com/mcpdev80/baseharbor/pull/1043)  
 **Source:** 

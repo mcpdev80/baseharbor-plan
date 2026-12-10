@@ -48,7 +48,7 @@ Coordinate final review and acceptance. Follow the [owner working brief](../evid
 
 ## Scope
 
-Coordinator collects exact-SHA PRs, audit outputs, ownership and CI routing, reviews every slice and merged behavior against owner brief, and submits to Codex/Owner-delegated Maintainer for actual review and merges.
+Coordinator collects exact-SHA PRs, audit outputs, ownership and CI routing, reviews every slice and merged behavior against owner brief, and submits to review worker/Owner-delegated Maintainer for actual review and merges.
 
 ## Entry points and ownership
 
@@ -67,7 +67,7 @@ All preceding cards accepted, no silent failure/skips; independently review 154-
 
 - Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
 - Map every added/changed test to an existing CI check or native gate and its trigger. If routing is missing, coordinate with the CI owner and block acceptance until actual execution is proven. No parallel CI framework or indiscriminate full matrix.
-- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. Codex/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
+- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. review worker/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
 
 ## Handoff
 

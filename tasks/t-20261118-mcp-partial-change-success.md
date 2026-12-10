@@ -3,7 +3,7 @@ id: t-20261118-mcp-partial-change-success
 release: v0.4.28
 repos: [mcpdev80/baseharbor]
 depends_on: []
-owner: w1-lane-5584d84a (0428-120)
+owner: ""
 kanban_status: closed
 card_number: 0428-120
 card_short_title: MCP/HTTP edit path must fail
@@ -19,7 +19,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1688"]
 
 - [x] t-20261118-mcp-partial-change-success · MCP/HTTP edit path must fail loud on partial provider-change result #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w1-lane-5584d84a (0428-120)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1688](https://github.com/mcpdev80/baseharbor/pull/1688)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1688)  
     <!-- /generated:card -->
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1688"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w1-lane-5584d84a (0428-120)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1688](https://github.com/mcpdev80/baseharbor/pull/1688)  
 **Source:** 
@@ -46,8 +46,8 @@ Hunt 917 Befund 1 (MEDIUM): through `appMachineChangeDesired` an incomplete prov
 ## Dependencies and file ownership
 - Source: hunt 917 befund-1.md, evidence/r28-welle4-2026-11-18/hunt-silentsuccess/befund-1.md (band 1cf56980 snapshot, END_DONE by lane ae414bfe).
 
-END akzeptiert: head 23837dcc5 (rebase auf 9a37b4bc, base clean), exact-run 44426400958 SUCCESS, regression core921PendingPartialMCPReportsFailure red-without/green-with-fix, akte 7f622590 am band. Routing an CODEX-REVIEW
+END akzeptiert: head 23837dcc5 (rebase auf 9a37b4bc, base clean), exact-run 44426400958 SUCCESS, regression core921PendingPartialMCPReportsFailure red-without/green-with-fix, akte 7f622590 am band. Routing an REVIEW
 
-CODEX-REVIEW ACCEPT ohne Befund auf 75f67a526; Exact-head CI 44436020492 SUCCESS (PR Selected Checks von integration 15368), 21.20 runner-min; normaler Squash-Merge 7d343836447f976ec613fa4ae1cb09afcabbbbe0. Evidence: evidence/r28-welle4-2026-11-19/codex-welle3-review/1688.md.
+REVIEW ACCEPT ohne Befund auf 75f67a526; Exact-head CI 44436020492 SUCCESS (PR Selected Checks von integration 15368), 21.20 runner-min; normaler Squash-Merge 7d343836447f976ec613fa4ae1cb09afcabbbbe0. Evidence: evidence/r28-welle4-2026-11-19/codex-welle3-review/1688.md.
 
 MERGED: merge commit 7d3438364traegt #1688 (head 23837dcca5, review accepted mit merge-window-hopf wie verabredet). develop damit 7d3438364

@@ -81,22 +81,22 @@ For the changed files in Draft PR #1894, select only the focused tests and requi
 
 ## Handoff
 
-- Independent review: `coordinator/evidence/reviews/review-1894-gate-selection.md`, section `HA-Adoption-Integration`; five required regressions and exact code points are listed there.
+- Independent review report, section `HA-Adoption-Integration`; five required regressions and exact code points are listed there.
 - Independent review section `Kandidaten-Gates` specifies the trusted ID chain, exact output fields, fail-closed cases, and `test_candidate_gate_requires_trusted_executor_and_blocks_final_check`.
 - Latest observation after Owner changes: Draft #1894 head `85e261468615bc760750b25e12e2fca5b250cdd2`; run 46287786419 completed success on that SHA, but `PR Selected Checks`, `PR · Focused Python`, `PR · Trusted Plan`, `PR · Native gate plan`, and `PR · Public Contracts` all skip. Focused diagnostic run 46285872269 on temporary #1896 head `efe10103c27889ebe3292b129ca3c917a91adc3d` failed as expected on the missing-executor path. Neither run is acceptance evidence for the final integrated candidate.
 - No acceptance, merge, or release is implied by this card.
 
-Run 46291058743 auf SHA 98d583a7e293503d90a78cebc31e9078a08a4014 meldet completed/failure: 127 Tests, 2 Fehler, 3 Ausnahmen, 1 übersprungen. PR #1894 steht auf SHA c90a67f8334542e2f73891221e21e0a11110f29c; hierfür fehlt noch ein Hosted CI Ergebnis. w411 ist idle. Keine Abnahme.
+Run 46291058743 auf SHA 98d583a7e293503d90a78cebc31e9078a08a4014 meldet completed/failure: 127 Tests, 2 Fehler, 3 Ausnahmen, 1 übersprungen. PR #1894 steht auf SHA c90a67f8334542e2f73891221e21e0a11110f29c; hierfür fehlt noch ein Hosted CI Ergebnis. Lane ist idle. Keine Abnahme.
 
-w411 END r5 verified; contribution abf649b44 is an ancestor of current PR #1894 head 76c614c3. Current qualification evidence: run 46292041014 queued on matching #1896 tree; canary #1897 run 46291361290 reports consent failures in atomic/docker/full-destroy and atomic/podman/observability. Review may begin, but acceptance is blocked pending terminal exact-head Hosted CI and consent-path correction; no green claim.
+Lane END r5 verified; contribution abf649b44 is an ancestor of current PR #1894 head 76c614c3. Current qualification evidence: run 46292041014 queued on matching #1896 tree; canary #1897 run 46291361290 reports consent failures in atomic/docker/full-destroy and atomic/podman/observability. Review may begin, but acceptance is blocked pending terminal exact-head Hosted CI and consent-path correction; no green claim.
 
 Current PR #1894 head is d1f3c3233b65d4babe38c326e029c0d5928a1097 (Draft). Owner correction supersedes rollout of a broad 58 Area + 15 Native fallback as an assumed policy. Keep the candidate and prior evidence; targeted gate duties must be re-established from changed paths and actual required checks before more qualification. Canary run 46291361290 cancellation requested; it is still queued at last observation.
 
-Owner-Entscheid impact-only umgesetzt. w411 setzt dieselbe Karte im bestehenden sauberen Worktree fort; keine 58+15-Auswahl, keine breiten Läufe. Aktueller PR #1894 bleibt Draft/ungemerged; gezielte Impact-Map und Owner-bestätigte Pflichtchecks sind noch offen.
+Owner-Entscheid impact-only umgesetzt. Lane setzt dieselbe Karte im bestehenden sauberen Worktree fort; keine 58+15-Auswahl, keine breiten Läufe. Aktueller PR #1894 bleibt Draft/ungemerged; gezielte Impact-Map und Owner-bestätigte Pflichtchecks sind noch offen.
 
-w411 hat die Arbeit auf Stand 5f6a47e350 mit Zuordnung aller 21 geänderten Pfade beendet. #1894 ist noch ein Entwurf; Run 46292609924 hat PR Selected Checks und Trusted Plan übersprungen. Wir warten auf die Owner-Integration und den erforderlichen Run nach Aufhebung des Entwurfsstatus.
+Lane hat die Arbeit auf Stand 5f6a47e350 mit Zuordnung aller 21 geänderten Pfade beendet. #1894 ist noch ein Entwurf; Run 46292609924 hat PR Selected Checks und Trusted Plan übersprungen. Wir warten auf die Owner-Integration und den erforderlichen Run nach Aufhebung des Entwurfsstatus.
 
-Zusatzbeleg von Flash: w411s Stand 5f6a47e350 ist kein Vorfahr von #1894 auf d1f3c3233. Die Pfadzuordnung ist daher noch nicht im Kandidaten; Owner-Integration bleibt Voraussetzung. Run 46292609924 übersprang PR Selected Checks und Trusted Plan. Keine Abnahme.
+Zusatzbeleg von Coordinator: w411s Stand 5f6a47e350 ist kein Vorfahr von #1894 auf d1f3c3233. Die Pfadzuordnung ist daher noch nicht im Kandidaten; Owner-Integration bleibt Voraussetzung. Run 46292609924 übersprang PR Selected Checks und Trusted Plan. Keine Abnahme.
 
 
 

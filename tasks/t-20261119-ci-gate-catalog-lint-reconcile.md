@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex team (current thread)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Make the CI gate-catalog policy detect validation registration changes in existing planner, runner, and workflow files, then…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1581"]
 
 - [x] t-20261119-ci-gate-catalog-lint-reconcile · CI: reconcile catalog lint guard on current develop #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Codex team (current thread)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1581](https://github.com/mcpdev80/baseharbor/pull/1581)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1581)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1581"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex team (current thread)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1581](https://github.com/mcpdev80/baseharbor/pull/1581)  
 **Source:** 

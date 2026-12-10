@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle5 (Lane w201, freigegeben)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Revoke A without affecting B, apps or platform; bound stale sessions and active connections. Reconnect/renew require valid…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1394"]
 
 - [x] t-20261018-r27-device-lifecycle · Devices: renew and revoke one workstation independently #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (Lane w201, freigegeben) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1394](https://github.com/mcpdev80/baseharbor/pull/1394)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1394)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1394"]
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-device-enrollment](t-20261018-r27-device-enrollment.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-access-wizard](t-20261018-r27-access-wizard.md), [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-management-host](t-20261018-r27-management-host.md), [t-20261018-r27-onboarding-wizard](t-20261018-r27-onboarding-wizard.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md)  
-**Owner:** coord-welle5 (Lane w201, freigegeben)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1394](https://github.com/mcpdev80/baseharbor/pull/1394)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -63,9 +63,9 @@ Two-device stateful tests incl active-session revocation, restart, expiry and pr
 
 [Native delivery and stages](../decisions/2026-10-18-r27-native-delivery-and-stages.md) constrains this slice: reuse native tools/owners, no private release/registry/build/pipeline/controller framework; no default CI or GitOps prerequisite for local work. Runtime-specific unsupported behavior remains explicit.
 
-## Runde 2026-11-05 (Lane w193, gerundete Entscheidung 2026-11-05)
+## Runde 2026-11-05 (The lane, gerundete Entscheidung 2026-11-05)
 
-Begründete Entscheidung (Owner-Antwort 2026-11-05, Koordinationsauftrag w193):
+Begründete Entscheidung (Owner-Antwort 2026-11-05, Koordinationsauftrag Lane):
 
 - Write-Set bleibt auf die NEUEN lifecycle-Einträge beschränkt, die Enrollment-Interna werden nicht angefasst.
 - (a) `internal/workstationenrollment/Authority.go`: drei neue Owner-Methoden auf dem bestehenden
@@ -84,8 +84,7 @@ Begründete Entscheidung (Owner-Antwort 2026-11-05, Koordinationsauftrag w193):
 - Revokation läuft über den bestehenden `issuer.Revoke(serial)`/`RevokedStatus` (LocalIssuer CRL);
   Renew über `issuer.Renew`. Kein eigener PKI-Handler, kein standalone Adapter außerhalb des
   Namespaces (Dauerklausel: nur der echte Lebenszyklus-Pfad).
-- Docker/compose: NIET lokal auf dem Session-Host (codeman-server baha-runner-docker-2). Reine
-  Docker-/Podman-Tests nur per SSH auf baha-docker bzw. baha-podman, nie hier.
+- Docker/compose: not locally on the session host. Run Docker/Podman tests only via SSH on the dedicated test VMs (baha-docker / baha-podman), never here.
 
 ## Handoff
 
@@ -116,12 +115,12 @@ Nachgemessen: ls-remote echt==head, develop VORFAHR, lauf 42122669499 TERMINAL S
 akte round-3.md auf main. 1394b-punkt 5 geschlossen: echter restart (frischer pgx-pool, gleicher daten-
 bestand), serie nach restart == erneuert, gegenprobe unveraendert, race-20 db+ws gruen.
 
-## ACCEPT 2026-11-06 (1394c): merge-MISION UNTERWEGS (Luna, SHA fee055bffc5b); karte bleibt review bis gemergter develop-beleg vorliegt.
+## ACCEPT 2026-11-06 (1394c): merge-MISION UNTERWEGS (Coordinator, SHA fee055bffc5b); karte bleibt review bis gemergter develop-beleg vorliegt.
 
 ## Merge-BLOCK 2026-11-06 (1394): endlauf 42122669499 ROT am FREMDEN snapshot-flake
 (TestSourceSnapshotDetectsChangeDuringRead :224) — owner-praeczedenz: kein merge, warten auf den flake-fix
 (#1387 runde 6, laeuft zur abnahme). KEIN code-felder in dieser kette; retry nach flake-merge.
 
-## Gemerged 2026-11-06 (CODEX-MERGE KETTE nach 1394c ACCEPT): develop jetzt 21d8d05cf1a, PR MERGED
+## Gemerged 2026-11-06 (MERGE KETTE nach 1394c ACCEPT): develop jetzt 21d8d05cf1a, PR MERGED
 bestaetigt; der fruehere flake-block war das einzige hindernis, geheilt durch den vorangegangenen 1387-merge.
 Erneuern/Widerruf einzelner arbeitsplaetze inkl. neustart-persistenz DAMIT ECHT.

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-0427-180-impl
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/cb30f7a66"]
 
 - [x] t-20261109-0427-180-dangling-app-lock · 0427-180 · Killed app lifecycle holder leaves dangling per-app lock that blocks the target #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-0427-180-impl  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1517](https://github.com/mcpdev80/baseharbor/pull/1517)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/cb30f7a66)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/cb30f7a66"]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261109-0427-179-flock-not-enforced](t-20261109-0427-179-flock-not-enforced.md)  
-**Owner:** lane-0427-180-impl  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1517](https://github.com/mcpdev80/baseharbor/pull/1517)  
 **Source:** 

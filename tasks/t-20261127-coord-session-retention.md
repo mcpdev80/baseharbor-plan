@@ -8,10 +8,10 @@ areas: [coordination, tooling]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w255-0428-251-demo170codex (session eb8c3da9-6fcb-43a7-949e-dc1833cd7beb)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
-kanban_summary: "Make coordinator cleanup safely resumable after a partial release: resolve one Codeman lane to exactly one OpenCode session,…"
+kanban_summary: "Make coordinator cleanup safely resumable after a partial release: resolve one worker lane to exactly one OpenCode session,…"
 kanban_title: 0428-352 · cleanup session retry safety
 priority: ""
 depends_on: []
@@ -27,7 +27,7 @@ created: 2026-11-27
 
 - [x] t-20261127-coord-session-retention · 0428-352 Coordinator cleanup preserves session identity through PARTIAL retries #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/coordination #area/tooling #kind/maintenance
     <!-- generated:card -->
-    **Owner:** w255-0428-251-demo170codex (session eb8c3da9-6fcb-43a7-949e-dc1833cd7beb)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-28/0428-352-closeout/akte.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-28/0428-352-closeout/verdict13-w255.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-28/0428-352-closeout/praxis-w255.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-28/0428-352-closeout/implementation-w392.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ created: 2026-11-27
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w255-0428-251-demo170codex (session eb8c3da9-6fcb-43a7-949e-dc1833cd7beb)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -43,7 +43,7 @@ created: 2026-11-27
 
 ## Goal
 
-Make coordinator cleanup safely resumable after a partial release: resolve one Codeman lane to exactly one OpenCode session, preserve that reference across retries, and release the pool reservation only when the session is gone.
+Make coordinator cleanup safely resumable after a partial release: resolve one worker lane to exactly one OpenCode session, preserve that reference across retries, and release the pool reservation only when the session is gone.
 
 ## Finding
 
@@ -56,14 +56,14 @@ Make coordinator cleanup safely resumable after a partial release: resolve one C
 Use one of these durable identity strategies:
 
 - Give every lane an unambiguous, lane-specific working directory so directory matching cannot select multiple sessions; or
-- Persist the exact Codeman session ID and OpenCode session ID before any partial/destructive transition, and resume from that reference on every subsequent run.
+- Persist the exact worker session ID and OpenCode session ID before any partial/destructive transition, and resume from that reference on every subsequent run.
 
-In either strategy, the reference must survive the first PARTIAL result; do not consume or clear it until cleanup proves the Codeman session and OpenCode session are released. Keep the operation fail-closed: never guess a session or remove a sibling lane's reservation.
+In either strategy, the reference must survive the first PARTIAL result; do not consume or clear it until cleanup proves the worker session and OpenCode session are released. Keep the operation fail-closed: never guess a session or remove a sibling lane's reservation.
 
 ## Acceptance
 
 - A regression reproduces two lanes under a shared `.models/<channel>` directory and proves that cleanup selects the intended session by the unique per-lane directory or persisted exact session IDs.
-- A first PARTIAL attempt retains a durable retry reference. A subsequent `worker-cleanup.sh <lane> --run`, after structured acceptance and published evidence authorize release, uses that same exact reference and removes the Codeman session, deletes the mapped OpenCode session, and frees that lane's reservation.
+- A first PARTIAL attempt retains a durable retry reference. A subsequent `worker-cleanup.sh <lane> --run`, after structured acceptance and published evidence authorize release, uses that same exact reference and removes the worker session, deletes the mapped OpenCode session, and frees that lane's reservation.
 - After successful release, `python3 coordinator/scripts/pool-reconcile.py status` reports the seat vacant. An idle retained session must not be mistaken for a freed seat merely because its reservation disappeared.
 - A failure at any intermediate step preserves enough identity/state for retry and never deletes a different lane's session or reservation.
 - Add regression coverage to the coordinator tooling's durable CI/native gate in the same implementation change; record the exact test, gate, trigger, and executed result in the handoff.
@@ -87,7 +87,7 @@ Accepted after independent review of the exact coordinator candidate `2d357c3dfb
 
 The original transport/inventory defect was the shared `workers/.models/<channel>` working directory being treated as a unique lane identity, compounded by retry-reference loss on PARTIAL and replayed pending events. The accepted repair resolves exact lane identity before fallback, persists honest retry state, retains reservations until gone verification, and suppresses replay after removal.
 
-Coordinator cleanup receipts in `coordinator/scripts/.release-receipts.json`: W401 `opencode=2cd2e2d6-9a4d-4e87-ad3a-63559e9ac48c`, `pool=none`, timestamp `2026-11-28T01:14:55Z`; W402 `opencode=e0ed81d0-fac2-4f3d-aae3-0009e872f466`, `pool=none`, timestamp `2026-11-28T01:15:01Z`. The Coordinator reported both commands as `worker-cleanup.sh <lane> --run` and `RELEASED`. Current bounded `codeman agent list --json` lookup finds neither W401 nor W402; it finds W255, W267, and W392. `pool-reconcile.py status` reports one remaining worker (W392, ornith), with no expired holds.
+Coordinator cleanup receipts in `coordinator/scripts/.release-receipts.json`: W401 `opencode=<released>`, `pool=none`, timestamp `2026-11-28T01:14:55Z`; W402 `opencode=<released>`, `pool=none`, timestamp `2026-11-28T01:15:01Z`. The Coordinator reported both commands as `worker-cleanup.sh <lane> --run` and `RELEASED`. Current bounded worker-pool agent-list lookup finds neither W401 nor W402; it finds W255, W267, and W392. `pool-reconcile.py status` reports one remaining worker (W392), with no expired holds.
 
 Replay-storm counts recorded for the closure: W392 ×45, W255 ×90, W267 ×69, W401 ×36, W402 ×34.
 

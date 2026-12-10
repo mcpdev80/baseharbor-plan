@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w85-0428-281-consent
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -53,7 +53,7 @@ superseded_by: t-20261125-0428-282-demo-consent-recognizer-nested
 
 - [x] t-20261125-0428-281-baha-up-candidate-consent-lost · baha up loses candidate consent #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** w85-0428-281-consent · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-11-25/0428-281-consent/diagnosis.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45398943139), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1647)  
     <!-- /generated:card -->
 
@@ -61,7 +61,7 @@ superseded_by: t-20261125-0428-282-demo-consent-recognizer-nested
 **State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w85-0428-281-consent  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

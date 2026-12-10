@@ -63,15 +63,15 @@ First implementable architecture gate: integrate optional Grafana OSS into the *
 - The catalog must be the installable distribution catalog; the runtime registry must track an **actual owned instance**, not fabricated application bindings. Normal applications must never request `grafana` in portable intent.
 - Define concrete Go interface names and exact file paths in an accepted handoff appended to this task; all downstream workers must consume it, not invent a new registry.
 - Validate descriptor and management-surface behavior with short positive/negative conformance tests: invalid descriptor, unsupported scope, no-default install, foreign Target, missing protected source, forbidden access.
-- If introducing a UI-only provider requires changing established portable semantics or weakening `IntegrationDescriptor.Validate`, stop and hand the Coordinator/Codex one exact design decision. Never silently invent `visualization/v1` as an application capability.
+- If introducing a UI-only provider requires changing established portable semantics or weakening `IntegrationDescriptor.Validate`, stop and hand the Coordinator/review worker one exact design decision. Never silently invent `visualization/v1` as an application capability.
 
 ## Exclusive write paths
 
 Only necessary provider-contract/catalog/registry metadata, focused tests, and this handoff. No Grafana runtime assets, dashboards, secrets, gateways, or Console code.
 
-## Worker instructions and Codex handoff
+## Worker instructions and handoff
 
-Read only listed paths and direct tests at current Core `develop` SHA; compare existing behavior before editing. One small PR; record exact changed paths, schema, test -> existing CI job -> selection trigger -> actual result. Codex independently reviews and merges on exact green head, then Coordinator marks accepted and releases dependent workers. Five workers max; no shared-file parallel edits or release/tag.
+Read only listed paths and direct tests at current Core `develop` SHA; compare existing behavior before editing. One small PR; record exact changed paths, schema, test -> existing CI job -> selection trigger -> actual result. review worker independently reviews and merges on exact green head, then Coordinator marks accepted and releases dependent workers. Five workers max; no shared-file parallel edits or release/tag.
 
 ## Superseded by Owner decision (2026-11-14)
 

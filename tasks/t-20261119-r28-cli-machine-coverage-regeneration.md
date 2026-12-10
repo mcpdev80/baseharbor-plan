@@ -8,7 +8,7 @@ areas: [cli, docs, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "w154-pr0428-154-covcheck (codeman dbec9d13, ornith:2)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -26,7 +26,7 @@ created: 2026-11-19
 
 - [x] t-20261119-r28-cli-machine-coverage-regeneration · generierte cli-index-dateien neu erzeugen #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #area/docs #kind/task
     <!-- generated:card -->
-    **Owner:** w154-pr0428-154-covcheck (codeman dbec9d13, ornith:2)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/cli-coverage-regeneration/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1595)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ created: 2026-11-19
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-source-model](t-20261114-r28-cli2-source-model.md)  
-**Owner:** w154-pr0428-154-covcheck (codeman dbec9d13, ornith:2)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

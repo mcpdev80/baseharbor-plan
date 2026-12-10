@@ -63,7 +63,7 @@ One actual Tempo trace lookup and absent endpoint handling, TLS errors fail clos
 3. Implement ONLY the Goal in owned files, using the existing Core authority/transport and native provider patterns; do not add a new API, database, custom monitoring engine or provider capability.
 4. Add one executable positive and one negative test for the Acceptance, identify exact test -> existing CI check -> path/trigger -> real result. If missing CI routing, hand off to assigned shared CI owner rather than silently skipping.
 5. Run the smallest relevant checks and selected native proof where required. Open one limited PR to the product's normal integration branch; hand off head SHA, files, observed test output, exact gate run and unresolved issues.
-6. **Worker never reviews/merges. Codex is reviewer and merger** after required green exact-HEAD checks and real negative tests. Coordinator updates task state and schedules up to 5 ready non-overlapping workers; no release/tag authorization.
+6. **Worker never reviews/merges. review worker is reviewer and merger** after required green exact-HEAD checks and real negative tests. Coordinator updates task state and schedules up to 5 ready non-overlapping workers; no release/tag authorization.
 
 ## Handoff
 
@@ -73,7 +73,7 @@ Unassigned. No code or acceptance evidence yet.
 
 Existing Tempo: `internal/traces/tempo.go`, `internal/traces/runtime_retirement.go`, `internal/capability/reference.go`. Verify actual Tempo query endpoint and source-scoped trace access. No new trace source, no fake correlation, no direct Console credentials.
 
-Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. Codex checks exact source and CI selected gate before merge.
+Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. review worker checks exact source and CI selected gate before merge.
 
 ## Superseded by Owner decision (2026-11-14)
 

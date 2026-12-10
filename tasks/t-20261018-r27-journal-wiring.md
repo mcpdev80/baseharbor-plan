@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle5 (w235, entlassen)
+owner: ""
 kanban_lane: closed
 kanban_summary: Wire durable operation IDs into actual submit/poll/events and lifecycle correlation. Lost response does not submit again; server…
 kanban_status: closed
@@ -27,7 +27,7 @@ blocker: ""
 
 - [x] t-20261018-r27-journal-wiring · Operations: reconnect and reconcile interrupted executions #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/remote #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (w235, entlassen) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1393](https://github.com/mcpdev80/baseharbor/pull/1393), [baseharbor#1392](https://github.com/mcpdev80/baseharbor/pull/1392)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-2026-11-05/journal-wiring/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1393), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/42101103524)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ blocker: ""
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-execution-journal](t-20261018-r27-execution-journal.md), [t-20261018-r27-mutation-lock](t-20261018-r27-mutation-lock.md), [t-20261022-r27-ci-authority](t-20261022-r27-ci-authority.md)  
 **Required by:** [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-management-host](t-20261018-r27-management-host.md), [t-20261018-r27-remote-rollout](t-20261018-r27-remote-rollout.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md)  
-**Owner:** coord-welle5 (w235, entlassen)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1393](https://github.com/mcpdev80/baseharbor/pull/1393), [baseharbor#1392](https://github.com/mcpdev80/baseharbor/pull/1392)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -115,7 +115,7 @@ fired on the mutated path' — die journal-verdrahtung stoert die neue write-ack
 (zeitlicher/eingriffseffekt im production-walk). Die kur selbst funktioniert: sie faengt genau diesen fall.
 Merge bleibt block bis gruen; PR #1393 offener kanditat auf gleichem zweig.
 
-## Stand r4 (w207): write-set eigen 10x race gruen, coexist mit kur lokal gruen; GEHOSTET blockiert
+## Stand r4 (Lane): write-set eigen 10x race gruen, coexist mit kur lokal gruen; GEHOSTET blockiert
 durch kur-r7-rest (zeitlimitscher ack-wait, nicht dieser zweig). Merge wartet kur-r7.
 
 ## r4 END verifiziert 2026-11-06: head efa1600c7537 ls-remote echt, akte round-4.md auf main,

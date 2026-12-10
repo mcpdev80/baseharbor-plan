@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: ci-intake-audit (codeman 7add5c03-efa6-49d9-a355-bfc5f246eca1)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/74fa2814evidence"]
 
 - [x] t-20261119-coord-r28-ci-intake-audit · CI-aufnahme-audit: tests ohne gemappten trigger (perses-smoke, demo-pr-gate, weitere) — liste mit datei:zeile fuer die gate-map #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** ci-intake-audit (codeman 7add5c03-efa6-49d9-a355-bfc5f246eca1)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/74fa2814evidence)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/74fa2814evidence"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** ci-intake-audit (codeman 7add5c03-efa6-49d9-a355-bfc5f246eca1)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

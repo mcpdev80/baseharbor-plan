@@ -58,7 +58,7 @@ Unit tests prove eligible vs missing metric/label vs unauthorized provider vs ch
 
 New isolated internal/grafana/dashboards/catalog* files and focused tests; no existing provider runtime or shared CLI edits.
 
-Read this card, named exact files, accepted predecessor contracts and relevant tests only. Do NOT load whole repo. Check current source HEAD. One narrow feature change and tests; no new runtime collector, no cross-Target data, no unverified dashboard import. Show positive and negative test, source-change CI route, actual run/check result, PR HEAD. Codex reviews/merges; Coordinator updates accepted Kanban, max five non-overlapping workers.
+Read this card, named exact files, accepted predecessor contracts and relevant tests only. Do NOT load whole repo. Check current source HEAD. One narrow feature change and tests; no new runtime collector, no cross-Target data, no unverified dashboard import. Show positive and negative test, source-change CI route, actual run/check result, PR HEAD. Independent reviews/merges; Coordinator updates accepted Kanban, max five non-overlapping workers.
 
 ## Handoff
 
@@ -68,7 +68,7 @@ Not started.
 
 Read `internal/application/provider_registry.go`, `internal/capability/integration_contract.go`, `internal/capability/reference.go`, and accepted 0428-033 signal matrix. Only real metric names and labels permit template selection, not a declared provider alone.
 
-Worker must verify path and source at current exact commit, not assume any pre-existing proof means live readiness. Codex reviews source-specific tests and CI routing.
+Worker must verify path and source at current exact commit, not assume any pre-existing proof means live readiness. Independent reviews source-specific tests and CI routing.
 
 ## Superseded by Owner decision (2026-11-14)
 

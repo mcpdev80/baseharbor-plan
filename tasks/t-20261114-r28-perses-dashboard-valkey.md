@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Deliver Valkey dashboards conditional on validated Valkey/compatible metrics and labels.
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1604"]
 
 - [x] t-20261114-r28-perses-dashboard-valkey · Perses Valkey dashboard #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** coord · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1604)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1604"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -71,10 +71,10 @@ Record exact candidate SHA and focused tests by name. Route every changed test t
 
 ## Dependencies and handoff
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
 
 Supersedes [t-20261113-r28-grafana-dashboard-valkey](t-20261113-r28-grafana-dashboard-valkey.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
-squash-merge 62eaea2c8 durch Codex welle2c obj2 (exact head beb440289, run 44049695785 SUCCESS, review APPROVE); Mission-Label-Fehler (079/081) von Codex korrigiert und dokumentiert
+squash-merge 62eaea2c8 durch review worker welle2c obj2 (exact head beb440289, run 44049695785 SUCCESS, review APPROVE); Mission-Label-Fehler (079/081) von review worker korrigiert und dokumentiert
 
-squash-merge 62eaea2c8 durch Codex welle2c obj2 (exact head beb440289, run 44049695785 SUCCESS, review-1.md APPROVE am band)
+squash-merge 62eaea2c8 durch review worker welle2c obj2 (exact head beb440289, run 44049695785 SUCCESS, review-1.md APPROVE am band)

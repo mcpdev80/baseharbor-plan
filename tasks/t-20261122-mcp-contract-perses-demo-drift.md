@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: andere Codex-Session (demo)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261122-mcp-contract-perses-demo-drift · perses MCP contract demo drift #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** andere Codex-Session (demo)  
+    **Owner:** unassigned  
     **PR:** [baseharbor-demo#169](https://github.com/mcpdev80/baseharbor-demo/pull/169)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/mcp-contract-0428-232/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/commit/c23bd9ac)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** andere Codex-Session (demo)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor-demo#169](https://github.com/mcpdev80/baseharbor-demo/pull/169)  
 **Source:** 

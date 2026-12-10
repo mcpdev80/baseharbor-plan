@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Explain the exact cause of PR #1862's PR · Trusted Plan failure and consequent missing selected Go shard coverage, then…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.c
 
 - [x] t-20261201-diagnose-1862-trusted-plan-failure · CI: diagnose PR 1862 Trusted Plan failure #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1862), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45933999005), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-385-pr1862-trusted-plan-disposition.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1862", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1862](https://github.com/mcpdev80/baseharbor/pull/1862)  
 **Source:** 
@@ -51,7 +51,7 @@ Explain the exact cause of PR #1862's `PR · Trusted Plan` failure and consequen
   - Refresh PR #1862 head/base, `develop`, and run 45933999005; inspect failed step logs, trusted-base resolution, source diff, and current card 0428-318 ownership/dependencies.
   - Determine whether failure is candidate content, trusted-base policy, stale base, unavailable required inputs, or another cause; cite exact evidence and affected paths.
   - Record the exact SHA, job/step, failure evidence, and one recommended next action with owner/file boundary.
-  - Save a redacted report at `evidence/2026-12-01/0428-385-pr1862-trusted-plan-diagnosis.md` in baseharbor-plan and send Luna a short V2 handoff.
+  - Save a redacted report at `evidence/2026-12-01/0428-385-pr1862-trusted-plan-diagnosis.md` in baseharbor-plan and send Coordinator a short V2 handoff.
 - Out of scope:
   - Product, test, catalog, workflow, branch, or Plan-card edits; local tests/builds; CI triggers/reruns; PR comments/reviews; merge or acceptance.
   - Do not alter or weaken required checks. Do not start a large CI run.
@@ -61,7 +61,7 @@ Explain the exact cause of PR #1862's `PR · Trusted Plan` failure and consequen
 - Exact current PR/develop SHAs and run/job/step outcomes are recorded.
 - Root cause is supported by inspectable logs/source evidence; unknowns remain explicitly UNKNOWN.
 - The report recommends exactly one next action and names its owner/file boundary.
-- Report is redacted, published to baseharbor-plan, and handed to Luna by V2.
+- Report is redacted, published to baseharbor-plan, and handed to Coordinator by V2.
 
 ## Required checks
 

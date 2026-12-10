@@ -7,7 +7,7 @@ areas: [cli, architecture, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Codex (Marcel assigned)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Bind existing local runtime authorization to exactly one typed CLI operation, application/environment identity, and policy check…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1717", "https://github.c
 
 - [x] t-20261120-trusted-local-operation-grant · CLI security: Bind local operation grants to calls #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Marcel assigned) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1717](https://github.com/mcpdev80/baseharbor/pull/1717)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1717), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44758114769), [proof 3](https://github.com/mcpdev80/baseharbor/commit/3653369a4d832e16a427ebf862e959dcccb882b1)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1717", "https://github.c
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-uid-environment](t-20261114-r28-cli2-uid-environment.md)  
 **Required by:** [t-20261114-r28-cli2-env-policy](t-20261114-r28-cli2-env-policy.md), [t-20261114-r28-cli2-identity-secrets](t-20261114-r28-cli2-identity-secrets.md), [t-20261124-r28-trusted-local-failopen-seam-dead](t-20261124-r28-trusted-local-failopen-seam-dead.md)  
-**Owner:** Codex (Marcel assigned)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1717](https://github.com/mcpdev80/baseharbor/pull/1717)  
 **Source:** 

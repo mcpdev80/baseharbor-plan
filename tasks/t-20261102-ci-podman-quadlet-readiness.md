@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Emit podman/quadlet readiness checks in the baha doctor for Podman-target doctor verification.
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1267/merge@52d999b8"]
 
 - [x] t-20261102-ci-podman-quadlet-readiness · fix(baha): emit podman/quadlet readiness checks for Podman-target doctor #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1267/merge@52d999b8)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1267/merge@52d999b8"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267)  
 **Source:** 

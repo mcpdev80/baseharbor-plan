@@ -5,7 +5,7 @@ areas: []
 release: v0.4.26
 version: ""
 parent: ""
-owner: Codeman (o23 demo cleanup fix)
+owner: ""
 kanban_lane: closed
 kanban_summary: "On the frozen demo input D = 896dc3cb, harden the cleanup provenance ordering so the owned-container preview/verification in…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/118"]
 
 - [x] t-20261022-cleanup-provenance-order-fix · Demo: cleanup-provenance ordering fixes owned-container snapshot before teardown #task #release/v0-4-26 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codeman (o23 demo cleanup fix)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/118)  
     <!-- /generated:card -->
 
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/118"]
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Codeman (o23 demo cleanup fix)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

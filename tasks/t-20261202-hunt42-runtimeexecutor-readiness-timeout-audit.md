@@ -7,7 +7,7 @@ areas: [runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether the runtime executor's /readyz resource check is correctly bounded by both the incoming request and the fixed…"
@@ -32,7 +32,7 @@ Determine whether the runtime executor's `/readyz` resource check is correctly b
 
 - [x] t-20261202-hunt42-runtimeexecutor-readiness-timeout-audit · 0428 hunt H-V42: assess runtime executor readiness timeout contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/runtimeexecutor/server.go#L101-L118), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-404-runtimeexecutor-readiness-timeout-audit.md)  
     <!-- /generated:card -->
 
@@ -40,7 +40,7 @@ Determine whether the runtime executor's `/readyz` resource check is correctly b
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 
@@ -80,6 +80,6 @@ Link the report, measured develop SHA, deadline calculation, and timeout disposi
 H-V42 finding F6 identified the inline `3*time.Second` `checkCtx` in `internal/runtimeexecutor/server.go:105`. This focused task determines its actual API contract and user-visible effect; it is separate from the log probe, observer probe, and port retry cards.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. `GET /readyz` leitet den Probe-Context aus `r.Context()` ab, kappt ihn auf drei Sekunden, meldet Fehler einschließlich Timeout als 503 und nur erfolgreiche Dependency-Prüfung als 200. Der einzige aktuelle CLI-Aufrufer hat eine engere Zwei-Sekunden-Clientfrist. Der Probe-Check ist nicht Teil des Shutdown-Pfads. Ein benannter Timeout wäre nur eine optionale Konfigurations-/Lesbarkeitsänderung ohne belegten Defekt und wird nicht aufgemacht. Quelle: `evidence/2026-12-02/0428-404-runtimeexecutor-readiness-timeout-audit.md`.

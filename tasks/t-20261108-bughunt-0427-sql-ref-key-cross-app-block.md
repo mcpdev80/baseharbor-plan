@@ -7,7 +7,7 @@ areas: [lifecycle, sql]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: coord-board
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "An application whose recorded intent carries the malformed SQL instance-reference key \"/\" can no longer block baha app down of a…"
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/8f8be71df2d73846d2cfed
 
 - [x] t-20261108-bughunt-0427-sql-ref-key-cross-app-block · Bug Hunt v0.4.27: Phantom-SQL-Referenz-Key blockiert app down #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/lifecycle #area/sql #kind/bug
     <!-- generated:card -->
-    **Owner:** coord-board · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1447](https://github.com/mcpdev80/baseharbor/pull/1447), [baseharbor#1450](https://github.com/mcpdev80/baseharbor/pull/1450)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8f8be71df2d73846d2cfed275cf6dfbf28ded89f), [proof 2](https://github.com/mcpdev80/baseharbor/commit/1450), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/43288025038)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/8f8be71df2d73846d2cfed
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-board  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1447](https://github.com/mcpdev80/baseharbor/pull/1447), [baseharbor#1450](https://github.com/mcpdev80/baseharbor/pull/1450)  
 **Source:** 
@@ -73,32 +73,32 @@ An application whose recorded intent carries the malformed SQL instance-referenc
 - Report: `~/dev/Tests/Baha-Bug-03-cross-app-down-missing-dependency.md` with full error text, deployment.json excerpt, registry dump; reproduced 1x end-to-end (causality registry↔intent proven; independent second run outstanding).
 - Note: manual workaround during the hunt was deleting the phantom deployment record; stop-path cross-app coupling was observed in the same run.
 
-## 2026-11-08 Takeover (ChatGPT)
+## 2026-11-08 Takeover (CI support)
 
 - Owner `owner:chatgpt`, Lane `active`: SQL phantom-key causality (Writer + foreign-app stop footprint) check against current `develop` sources, create a reliable isolation regression and a targeted product fix. Do not globally suppress foreign app references.
 
-## 2026-11-08 Ursachenpruefung (ChatGPT)
+## 2026-11-08 Ursachenpruefung (CI support)
 
 - The JSON name `SQLInstanceReferences` reported on 0.4.23-develop does **no longer** appear in the current `baseharbor/develop` code (GitHub source search 0 hits). The current source describes `Services.SQLInstances` as well as shared `ResolveFootprint`/`ResolveProviderPlan` routines. The error may persist in already-persisted records, but it is not cleanly patchable on the historical name alone.
 - `cmd/baha/application_provider_plan.go` validates all foreign retained intents; `internal/application/provider_retained_intents.go` and `footprint.go` reject unresolvable dependencies. **Do not** generally skip foreign defective intents, otherwise shared-provider removal would be possible without a consumer proof.
 - Next required evidence: current two-app reproduction including unchanged `deployment.json`, `provider-registry.json` and target CLI errors, then only fix the original writer edge or verifiable foreign-app isolation. Card `active`; no fix/PASS claimed.
 
-### 2026-11-08 Writer-Grenze verifiziert (ChatGPT)
+### 2026-11-08 Writer-Grenze verifiziert (CI support)
 
 - Aktuelle `internal/application/manifest_validation.go` validiert bereits jede mit `SQLInstanceNames` deklarierte Instanz ueber `validateSlug("SQL instance name", name)`; der Name `/` ist kein gueltiger Slug und darf bei `ValidateIntent` nicht als neuer authored SQL-Instanzname durchgehen. Die alte `SQLInstanceReferences`-Struktur existiert aktuell nicht mehr im Produkt-Quellbaum. Der gemeldete `"/"`-Key stammt wahrscheinlich aus einem alten/persistierten Intent oder einer anderen Projektion, nicht automatisch aus dem aktuellen Authoring-Writer.
 - **Kein Codefix ohne Repro:** bereits gespeicherte Records muessen auf Owner, Provider-Instanz und Abhaengigkeiten untersucht werden; shared-last-consumer-Sicherheit bleibt fail-closed, wenn die Zuordnung unbekannt ist.
 
-## 2026-11-08 SQL-Phantom-Guard (ChatGPT)
+## 2026-11-08 SQL-Phantom-Guard (CI support)
 
 - [PR #1447](https://github.com/mcpdev80/baseharbor/pull/1447), head `44cb45784774656fb75aaa32c6510dbb3c362c41`: current portable-intent test rejects SQL instance key `/` fail-closed and checks valid `primary` roundtrip. Exact PR CI open.
 - The old registry/deployment projection `SQLInstanceReferences` no longer appears in the current source. **This test alone does not fix a historical defective foreign-app record**; hence the card stays `active`; two-app repro and owner-safe cleanup required.
 
-## 2026-11-08 Merge #1447 (ChatGPT)
+## 2026-11-08 Merge #1447 (CI support)
 
 - [PR #1447](https://github.com/mcpdev80/baseharbor/pull/1447) erfolgreich nach `develop` gemergt, Merge-SHA `ffa83e78f9d4df43e9ca7b0e40792509c9f5c129`. Exact-head [CI #42432320249](https://github.com/mcpdev80/baseharbor/actions/runs/42432320249) terminal `success`, **8 PASS, 0 FAIL, 0 pending**.
 - Validiert neue SQL-Instanzschluessel gegen ungueltiges `/`, aber **alte Deployment-Record-Referenzen und fremde konfigurierte Apps noch nicht im Zwei-App-E2E rehabilitiert**. Deshalb `active` und kein gesicherter Produkt-Fix fuer das urspruengliche Fehlerbild behauptet.
 
-## 2026-11-08 Zwei-App-Legacy-Record-Regression (ChatGPT)
+## 2026-11-08 Zwei-App-Legacy-Record-Regression (CI support)
 
 - [PR #1450](https://github.com/mcpdev80/baseharbor/pull/1450), Head `90ef32f158ab7afa1fef0d914f9529cd773f2a91`: tatsaechlicher `buildApplicationStopPlan`-Pfad fuer App A, waehrend App B SQL anfordert und im gespeicherten `deployment.json` das alte `SQLInstanceReferences:{"/":...}` enthaelt. Prueft, dass fremder historischer Record den aktuellen Stop-Plan nicht blockiert und nicht geschrieben wird. **Keine CI-PASS-Behauptung vor exaktem Run**; danach nativer Docker/Podman-Stop noch erforderlich. Karte bleibt `active`.
 

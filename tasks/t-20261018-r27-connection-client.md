@@ -90,7 +90,7 @@ Nachgemessen: ls-remote echt==head, develop a53c10a7 drin (ancestor rc=0), gehos
 TERMINAL SUCCESS am exakten kopf. Mutanten benannt rot, 1386-resolver nur gelesen (authority.go blob
 unveraendert), fails-closed belegt. round-1.md (welle5) auf main.
 
-## Gemerged 2026-11-05 (CODEX-MERGE nach 1380b ACCEPT): develop 3d8fc207de, merge-zweig 560945201e
+## Gemerged 2026-11-05 (MERGE nach 1380b ACCEPT): develop 3d8fc207de, merge-zweig 560945201e
 (develop-abgleich a53c10a7+drin), same-head flake-rerun 42093092814 attempt2 SUCCESS, merge ohne bypass.
 Drei-Autoritaeten-trennung + fails-closed pfad damit ECHT im zweig.
 

@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Provide the exact reviewed candidate for PR #1272 registration-mixed fix through the pr-planner infrastructure."
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1275/merge@940cc1cd"]
 
 - [x] t-20261102-ci-planner-registered-candidate · pr-planner: exact reviewed candidate for PR #1272 registration-mixed fix #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1275/merge@940cc1cd)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1275/merge@940cc1cd"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275)  
 **Source:** 

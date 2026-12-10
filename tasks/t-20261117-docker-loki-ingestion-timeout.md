@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Remove the invalid Prometheus-attributed application workload log source that caused the Docker Loki ingestion gate to query a…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1680", "https://github.c
 
 - [x] t-20261117-docker-loki-ingestion-timeout · Observability: Docker Loki provider ingestion gate times out #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1680](https://github.com/mcpdev80/baseharbor/pull/1680)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1680), [proof 2](https://github.com/mcpdev80/baseharbor/commit/504a8678c2391cb379622fa02c2c8d9769fa192b), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44057402207), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44057603711), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44057705927), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/44049176474), [proof 7](https://github.com/mcpdev80/baseharbor/commit/aadee4520ce5c01cf614662d078c05d684f44233), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/44396957393), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/44427948182)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1680", "https://github.c
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261117-observability-native-gate-bootstrap](t-20261117-observability-native-gate-bootstrap.md)  
 **Required by:** [t-20261117-hunt-signals-102](t-20261117-hunt-signals-102.md)  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1680](https://github.com/mcpdev80/baseharbor/pull/1680)  
 **Source:** 

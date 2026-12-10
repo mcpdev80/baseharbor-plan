@@ -61,7 +61,7 @@ Fix the trusted PR planner so a PR can register a precise gate mapping for a new
 - Keep the implementation and focused regression tests in the same PR. Use existing Hosted planner checks and `PR Selected Checks`; do not add a new gate or broaden unrelated runtime jobs.
 - On the exact candidate head containing both the new source file and its catalog row, prove forward-registration resolves only additively, trusted-base selected routes remain unchanged, and a true ghost row fails closed.
 - Provide exact test IDs, changed-path selection, candidate SHA, and terminal Hosted run evidence. Product acceptance and integration of #1860 remain governed by 0428-312.
-- Because #1904 and #1901 both edit `scripts/pr-gate-plan.py`, do not implement on a divergent competing candidate. Begin only after the linked planner owners' dependencies are accepted or Flash confirms a common-head integration reservation; validate the combined #1860 file-plus-row path on that common head.
+- Because #1904 and #1901 both edit `scripts/pr-gate-plan.py`, do not implement on a divergent competing candidate. Begin only after the linked planner owners' dependencies are accepted or Coordinator confirms a common-head integration reservation; validate the combined #1860 file-plus-row path on that common head.
 
 ## Required checks
 

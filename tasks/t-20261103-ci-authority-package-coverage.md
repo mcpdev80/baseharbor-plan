@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 version: ""
 parent: ""
-owner: "Codex (CI completion 2026-11-03)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Resolve the real unknown-impact failure in PR 1326 by executing the authority, stable-ID and service-access package tests…"
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1345]
 
 - [x] t-20261103-ci-authority-package-coverage · CI: execute authority and stable-ID package checks for their real Go changes #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (CI completion 2026-11-03) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1345)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1345]
 **State:** superseded  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261103-ci-receipt-source-recovery](t-20261103-ci-receipt-source-recovery.md)  
-**Owner:** Codex (CI completion 2026-11-03)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -53,7 +53,7 @@ Resolve the real unknown-impact failure in PR 1326 by executing the authority, s
 
 - The complete real PR 1326 diff has resolved coverage and executes the package checks, documentation checks and final required verifier.
 - Missing tests, failing tests or unsupported paths cannot become success.
-- Keep all product files and active Codeman branches unchanged. No self-hosted runners, ruleset activation, receipt re-verification, release or tag.
+- Keep all product files and active worker-pool branches unchanged. No self-hosted runners, ruleset activation, receipt re-verification, release or tag.
 
 ## Required checks
 

@@ -63,7 +63,7 @@ Actual selected native jobs execute all assertions and clean up on exact HEAD/pi
 3. Implement ONLY the Goal in owned files, using the existing Core authority/transport and native provider patterns; do not add a new API, database, custom monitoring engine or provider capability.
 4. Add one executable positive and one negative test for the Acceptance, identify exact test -> existing CI check -> path/trigger -> real result. If missing CI routing, hand off to assigned shared CI owner rather than silently skipping.
 5. Run the smallest relevant checks and selected native proof where required. Open one limited PR to the product's normal integration branch; hand off head SHA, files, observed test output, exact gate run and unresolved issues.
-6. **Worker never reviews/merges. Codex is reviewer and merger** after required green exact-HEAD checks and real negative tests. Coordinator updates task state and schedules up to 5 ready non-overlapping workers; no release/tag authorization.
+6. **Worker never reviews/merges. review worker is reviewer and merger** after required green exact-HEAD checks and real negative tests. Coordinator updates task state and schedules up to 5 ready non-overlapping workers; no release/tag authorization.
 
 ## Handoff
 
@@ -73,7 +73,7 @@ Unassigned. No code or acceptance evidence yet.
 
 Use current `internal/metrics/prometheus.go`, `internal/logs/query.go`, `internal/traces/tempo.go` and existing selected native CI. Validate conditional provider dashboard activation and genuine Docker/Podman Grafana operation; no Console UI E2E.
 
-Worker must verify path and source at current exact commit, not assume any pre-existing proof means live readiness. Codex reviews source-specific tests and CI routing.
+Worker must verify path and source at current exact commit, not assume any pre-existing proof means live readiness. Independent reviews source-specific tests and CI routing.
 
 ## Superseded by Owner decision (2026-11-14)
 

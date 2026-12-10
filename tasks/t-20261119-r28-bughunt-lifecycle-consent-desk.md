@@ -7,7 +7,7 @@ areas: [runtime, ownership, qa]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w146-0428-146-huntlifecycle
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -24,7 +24,7 @@ card_short_title: "hunt lifecycle/consent desk"
 
 - [x] t-20261119-r28-bughunt-lifecycle-consent-desk · hunt lifecycle/consent desk #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ownership #area/qa #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** w146-0428-146-huntlifecycle  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/1019190d8dc0ecac7693f3461153e76be0e2cb8a), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/bughunt-hv18-grant-consent-desk/round-1.md), [proof 3](https://github.com/mcpdev80/baseharbor/commit/1019190d8dc0ecac7693f3461153e76be0e2cb8a), [proof 4](https://github.com/mcpdev80/baseharbor/commit/8dccd4fe1)  
     <!-- /generated:card -->
 
@@ -32,7 +32,7 @@ card_short_title: "hunt lifecycle/consent desk"
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w146-0428-146-huntlifecycle  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
