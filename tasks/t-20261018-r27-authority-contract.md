@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: critical
-owner: w1-authority (lane)
+owner: ""
 kanban_lane: closed
 kanban_summary: Define installation identity versus management connection versus Target; one authoritative state/lock owner per managed…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 
 - [x] t-20261018-r27-authority-contract · Authority: define one installation owner for local and remote work #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/architecture #kind/architecture
     <!-- generated:card -->
-    **Owner:** w1-authority (lane) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1348](https://github.com/mcpdev80/baseharbor/pull/1348)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/review-1326k.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/merge-1348.md)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261018-r27-candidate-contract](t-20261018-r27-candidate-contract.md), [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md), [t-20261018-r27-delivery-boundary](t-20261018-r27-delivery-boundary.md), [t-20261018-r27-device-enrollment](t-20261018-r27-device-enrollment.md), [t-20261018-r27-execution-journal](t-20261018-r27-execution-journal.md), [t-20261018-r27-node-service](t-20261018-r27-node-service.md), [t-20261018-r27-state-owner](t-20261018-r27-state-owner.md), [t-20261022-r27-ci-authority](t-20261022-r27-ci-authority.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
-**Owner:** w1-authority (lane)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1348](https://github.com/mcpdev80/baseharbor/pull/1348)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

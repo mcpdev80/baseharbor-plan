@@ -8,7 +8,7 @@ areas: [metrics, observability, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w53-0428-152-alertfix
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -26,7 +26,7 @@ created: 2026-11-19
 
 - [x] t-20261119-r28-perses-alert-verifier-caller-wiring · alert-verifier haengt in der luft #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/metrics #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** w53-0428-152-alertfix  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1816](https://github.com/mcpdev80/baseharbor/pull/1816)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-review-wave/1704-0428-073.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/cd2fcda7e6704781ee59a9b4c25a38afbd09560e), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-review-wave/1704-0428-073.md)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ created: 2026-11-19
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261119-r28-perses-status-backend-witness](t-20261119-r28-perses-status-backend-witness.md)  
 **Required by:** [t-20261124-r28-alert-evaluator-live-health-wiring](t-20261124-r28-alert-evaluator-live-health-wiring.md)  
-**Owner:** w53-0428-152-alertfix  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1816](https://github.com/mcpdev80/baseharbor/pull/1816)  
 **Source:** 

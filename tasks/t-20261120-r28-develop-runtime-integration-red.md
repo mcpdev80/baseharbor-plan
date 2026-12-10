@@ -7,7 +7,7 @@ areas: [ci, runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w174-pr0428-174-runtime-red
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Make the native runtime integration path green on develop again. The job docker-runtime, step \"Run runtime integration tests…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1711"]
 
 - [x] t-20261120-r28-develop-runtime-integration-red · Develop: runtime integration tests fail serially in docker-runtime (base defect) #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** w174-pr0428-174-runtime-red  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1711](https://github.com/mcpdev80/baseharbor/pull/1711)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1711)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1711"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md)  
-**Owner:** w174-pr0428-174-runtime-red  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1711](https://github.com/mcpdev80/baseharbor/pull/1711)  
 **Source:** 

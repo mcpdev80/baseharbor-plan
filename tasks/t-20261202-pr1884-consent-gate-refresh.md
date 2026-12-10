@@ -57,7 +57,7 @@ Determine whether PR #1884's exact current candidate resolves the shared consent
 - Record timestamped PR state and exact head/base/develop SHAs, changed paths and latest relevant run IDs/outcomes.
 - Map the consent-recording acceptance criteria to source and Hosted evidence; leave missing, skipped or uncertain evidence UNKNOWN.
 - State the exact relationship to #1883's failing gate and whether #1884 is a valid prerequisite for #1883 requalification.
-- Save a redacted report under coordinator/evidence/handoff-2026-12-02/ and return its path to Luna through V2.
+- Save a redacted report and return its path for Plan publication.
 
 ## Required checks
 

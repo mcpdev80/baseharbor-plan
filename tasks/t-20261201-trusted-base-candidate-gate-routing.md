@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO review)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Correction round after independent Codex review r1 returned REQUEST-CHANGES.
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [x] t-20261201-trusted-base-candidate-gate-routing · CI: separate trusted base and candidate gates #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-handoff.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46555369644), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46556619631), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-handoff.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r2-findings.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46563115376), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46620765200), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-po-scope-r3.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r3-findings.md), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r4.md), [proof 11](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-r6-w503-handoff.md), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r6.md), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/46630020137), [proof 14](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-second-run-attempt.md), [proof 15](https://github.com/mcpdev80/baseharbor/commit/df7b974c0a3c4dc67d7595465f27bc710509acb8), [proof 16](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-codex-review-r8.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261125-hunt47-config-mutation-migration-parity](t-20261125-hunt47-config-mutation-migration-parity.md), [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md), [t-20261126-hunt46-never-delivered-proof-leak](t-20261126-hunt46-never-delivered-proof-leak.md), [t-20261202-pr1868-postfix-gate-declaration](t-20261202-pr1868-postfix-gate-declaration.md)  
-**Owner:** Luna (PO review)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 

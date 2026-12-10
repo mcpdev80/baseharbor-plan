@@ -7,7 +7,7 @@ areas: [cli, lifecycle]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w200-0428-200-verrmask
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -28,7 +28,7 @@ created: 2026-11-20
 
 - [x] t-20261120-deployment-version-mismatch-masked · record version mismatch masked #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** w200-0428-200-verrmask  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1728](https://github.com/mcpdev80/baseharbor/pull/1728)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44892854823), [proof 2](https://github.com/mcpdev80/baseharbor/commit/4fa5293a49b7a6cd74c6513cf329dec15d08cfa9)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ created: 2026-11-20
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w200-0428-200-verrmask  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1728](https://github.com/mcpdev80/baseharbor/pull/1728)  
 **Source:** 

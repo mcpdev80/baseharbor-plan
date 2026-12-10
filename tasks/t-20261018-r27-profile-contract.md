@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: critical
-owner: codeman-coordinator (w1-profile lane)
+owner: ""
 kanban_lane: closed
 kanban_summary: Define non-secret profile versus sensitive one-use device enrollment versus explicitly encrypted local-credential export. Pin…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 
 - [x] t-20261018-r27-profile-contract · Access: define portable connection and device profile records #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/architecture
     <!-- generated:card -->
-    **Owner:** codeman-coordinator (w1-profile lane) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1324](https://github.com/mcpdev80/baseharbor/pull/1324)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/review-1324n.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/merge-1324.md)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261018-r27-device-enrollment](t-20261018-r27-device-enrollment.md), [t-20261018-r27-native-auth](t-20261018-r27-native-auth.md), [t-20261018-r27-profile-codec](t-20261018-r27-profile-codec.md), [t-20261018-r27-team-auth](t-20261018-r27-team-auth.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
-**Owner:** codeman-coordinator (w1-profile lane)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1324](https://github.com/mcpdev80/baseharbor/pull/1324)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

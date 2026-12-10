@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: "coordinator"
+owner: ""
 kanban_lane: closed
 kanban_summary: Native success continues silently; import one trusted device bundle or non-secret team profile and authenticate only as policy…
 kanban_status: closed
@@ -28,7 +28,7 @@ wait_reason: ""
 
 - [x] t-20261018-r27-onboarding-wizard · Onboarding: attach a workstation with minimal questions #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/wizard #kind/task
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1435](https://github.com/mcpdev80/baseharbor/pull/1435), [baseharbor#1438](https://github.com/mcpdev80/baseharbor/pull/1438)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/e2e-abnahme/podman2.md)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ wait_reason: ""
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-device-lifecycle](t-20261018-r27-device-lifecycle.md), [t-20261018-r27-profile-codec](t-20261018-r27-profile-codec.md), [t-20261018-r27-secure-export](t-20261018-r27-secure-export.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md)  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1435](https://github.com/mcpdev80/baseharbor/pull/1435), [baseharbor#1438](https://github.com/mcpdev80/baseharbor/pull/1438)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -81,7 +81,7 @@ r2 review REQUEST-CHANGES (bundle-import dead end + root registration/classifica
 
 HANDOVER an Owner+ChatGPT (Owner-Direktive 2026-11-07): r2-PR#1435 head 09ec640b in review-REQUEST (root registration/classification/index offen); r3-wip 0d60f6b5 auf refs/heads/lane/0427-onboarding-r3 (bundle-import durch enrollment-seam, tests lokal gruen). Handover-comment auf PR. Evidenz round-2/round-3 auf origin/main. Worker-lane freigegeben, keine weiteren lane-aenderungen.
 
-- **2026-11-07 Uebernahme und Integration:** Codeman hat die Worker-Lanes gestoppt und den finalen SHA-/Evidence-Stand in den bestehenden PRs dokumentiert. ChatGPT hat die unveraenderten R3-/R4-Worker-Artefakte, den Operator-/Tenant-Bootstrap und den Remote-App-Start im [Integrations-PR #1438](https://github.com/mcpdev80/baseharbor/pull/1438) zusammengefuehrt. Aktueller Integrations-Head `7f8fee2f6091a9eb5d3d0d4686ad51eb9ddc8951` mit erfolgreichem hosted CI-Lauf [42404964550](https://github.com/mcpdev80/baseharbor/actions/runs/42404964550). **Status bleibt active**: Default-/Advanced-Wizard, aus verifizierten Core-Daten automatisch befuelltes Enrollment-Bundle sowie echter Docker-/Podman-E2E-Nachweis muessen noch funktional endabgenommen werden. Keine Freigabe fuer Merge/Release allein aufgrund der CI-Matrix. Dieses Integration-PR ist die gemeinsame Arbeitsquelle; Ursprungs-PRs bleiben unveraendert zur Rueckverfolgbarkeit.
+- **2026-11-07 Uebernahme und Integration:** The implementation lanes were stopped and the final SHA/evidence state was documented in the existing PRs. The unchanged R3/R4 artifacts, the operator/tenant bootstrap and the remote app start were merged in [integration PR #1438](https://github.com/mcpdev80/baseharbor/pull/1438). Aktueller Integrations-Head `7f8fee2f6091a9eb5d3d0d4686ad51eb9ddc8951` mit erfolgreichem hosted CI-Lauf [42404964550](https://github.com/mcpdev80/baseharbor/actions/runs/42404964550). **Status bleibt active**: Default-/Advanced-Wizard, aus verifizierten Core-Daten automatisch befuelltes Enrollment-Bundle sowie echter Docker-/Podman-E2E-Nachweis muessen noch funktional endabgenommen werden. Keine Freigabe fuer Merge/Release allein aufgrund der CI-Matrix. Dieses Integration-PR ist die gemeinsame Arbeitsquelle; Ursprungs-PRs bleiben unveraendert zur Rueckverfolgbarkeit.
 
 - **2026-11-07 Integrations-CI (ChatGPT):** Die Integration auf [Core-PR #1438](https://github.com/mcpdev80/baseharbor/pull/1438) umfasst nun `baha onboard` Default/Advanced samt verifiziertem Keycloak-PKCE/Initial-Tenant (`baseharbor` oder custom), API-Bindung an den Operator-Issuer/Client, Tenant-Aufloesung aus Core-authentifizierter Membership, Core-seitiges public-Endpoint/CA-Profil und ein dateibasiertes One-Time-Node-Enrollment. Ein eigener PR-CI-Pruefblock verlangt exakt PASS fuer neun relevante Tests inklusive echter PostgreSQL-Transaktion (nicht nur go test Exitcode), und der vorhandene CI-Workflow wurde um gezielte native Docker-/Podman-Keycloak+Core-Jobs fuer betroffene PR-Dateien erweitert. Integrations-Head `fbc0d9d153482be27979fd6b31897eb6ad2f53ab`, nativer [PR-CI-Lauf #42407311186](https://github.com/mcpdev80/baseharbor/actions/runs/42407311186) **noch nicht abgenommen**. Echte durchgehende Remote-Connector-/App-E2E-Ergebnisse (Docker und Podman) bleiben verpflichtend; keine Release-/Merge-Freigabe ohne belastbare PASS-Ergebnisse. Karte `active`, nicht `done`.
 

@@ -7,7 +7,7 @@ areas: ["cli"]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Coordinator (owner-merge + fecb delta-APPROVE) / f0f6c8b4
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1801", "https://github.c
 
 - [x] t-20261123-edit-toggle-ack · Bug (hunt H-P1): app-edit: space-toggle lacks on-screen acknowledgement #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (owner-merge + fecb delta-APPROVE) / f0f6c8b4  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1801](https://github.com/mcpdev80/baseharbor/pull/1801)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1801), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-23/sweep-1801/review-merge-delta.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1801", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Coordinator (owner-merge + fecb delta-APPROVE) / f0f6c8b4  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1801](https://github.com/mcpdev80/baseharbor/pull/1801)  
 **Source:** 

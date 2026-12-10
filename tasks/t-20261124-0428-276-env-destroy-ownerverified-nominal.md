@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w67-0428-276-destroyverify
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [x] t-20261124-0428-276-env-destroy-ownerverified-nominal · Bug-Hunt H-V27 intake: env destroy OwnerVerified marker is nominal #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** w67-0428-276-destroyverify · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1824](https://github.com/mcpdev80/baseharbor/pull/1824)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-24/0428-276-env-destroy-ownerverified/evidence.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1824)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w67-0428-276-destroyverify  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1824](https://github.com/mcpdev80/baseharbor/pull/1824)  
 **Source:** 

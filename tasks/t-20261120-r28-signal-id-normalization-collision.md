@@ -12,7 +12,7 @@ parent: ""
 depends_on: [t-20261120-r28-keycloak-signal-id-migration-gap]
 blocked_by: []
 superseded_by: []
-owner: 0428-166-
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -26,7 +26,7 @@ wait_reason: ""
 
 - [x] t-20261120-r28-signal-id-normalization-collision · collide project names by token fold #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/capability #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** 0428-166-  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1712](https://github.com/mcpdev80/baseharbor/pull/1712)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/bughunt-keycloak-signal-scope/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44727442216), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1712), [proof 4](https://github.com/mcpdev80/baseharbor/commit/96f2ae11a25a508998c44a9854ef17f8fa15c112), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/pr-sweep/continuation-2026-11-20.md)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ PR #1712 was fixed and merged. The collision boundary now preserves an existing 
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-keycloak-signal-id-migration-gap](t-20261120-r28-keycloak-signal-id-migration-gap.md)  
-**Owner:** 0428-166-  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1712](https://github.com/mcpdev80/baseharbor/pull/1712)  
 **Source:** 

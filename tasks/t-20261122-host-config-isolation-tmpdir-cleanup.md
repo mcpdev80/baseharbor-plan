@@ -8,7 +8,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Owner (#1762 owner-merge) / Coordinator
+owner: Owner
 tags: [#task, #release/v0.4-28]
 kanban_status: closed
 kanban_lane: closed
@@ -26,7 +26,7 @@ resolution: accepted
 
 - [x] t-20261122-host-config-isolation-tmpdir-cleanup · CLI: release the per-test host config isolation directory #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Owner (\#1762 owner-merge) / Coordinator  
+    **Owner:** Owner  
     **PR:** [baseharbor#1725](https://github.com/mcpdev80/baseharbor/pull/1725), [baseharbor#1762](https://github.com/mcpdev80/baseharbor/pull/1762)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/workload-port-0428-199/hop-develop-c463edf8-w17235.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1762), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45001383922), [proof 4](https://github.com/mcpdev80/baseharbor/commit/cace61802dcd34e59e4e7edebfd67f57dd3b07ad)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ resolution: accepted
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Owner (#1762 owner-merge) / Coordinator  
+**Owner:** Owner  
 **Priority:** not set  
 **PRs:** [baseharbor#1725](https://github.com/mcpdev80/baseharbor/pull/1725), [baseharbor#1762](https://github.com/mcpdev80/baseharbor/pull/1762)  
 **Source:** 

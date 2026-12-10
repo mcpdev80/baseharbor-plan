@@ -5,7 +5,7 @@ type: architecture
 release: v0.4.x
 version: ""
 parent: v0.4.x
-owner: "t1229-svc-binding (Flash; owner-directive, prior=marcel)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Complete standards-first service/provider contract alignment before the v0.5 freeze without discarding the working v0.4…
 kanban_status: closed
@@ -23,7 +23,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board
 
 - [x] core-390 · Architecture: align service contracts and provider catalog #task #release/v0-4-x #status/closed #view/closed #board/planned #area/architecture #kind/architecture
     <!-- generated:card -->
-    **Owner:** t1229-svc-binding (Flash; owner-directive, prior=marcel)  
+    **Owner:** unassigned  
     **Blocker:** coverage-unresolved: native targeted qualification fehlt (rootless-runner Cutover, geteilt mit \#1236/\#1232/\#1220). ALLE product-Gates success (Public Contracts/Trusted Plan/source-contracts/capability-package/Focused Python) + local gofmt/…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board-2026-10-30/w390.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/dd1923dc), [proof 3](https://github.com/mcpdev80/baseharbor/blob/develop/docs/decisions/0013-standards-first-service-provider-contracts.md)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** [core-893](core-893-ci-enforce-selected-pr-checks.md), [core-895](core-895-reviews-require-maintainer-approval.md), [core-896](core-896-runners-isolate-parallel-pr-checks.md)  
-**Owner:** t1229-svc-binding (Flash; owner-directive, prior=marcel)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** [baseharbor#390](https://github.com/mcpdev80/baseharbor/issues/390)

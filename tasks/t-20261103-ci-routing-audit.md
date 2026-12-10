@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 version: ""
 parent: ""
-owner: "Codex (CI routing audit 2026-11-03)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Owner requests the JSON parser fix and a complete audit of all existing CI mappings, including current open PRs. Normal tests…"
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1349, https://github.com/
 
 - [x] t-20261103-ci-routing-audit · CI: conservative routing, ready-PR cadence and reliable test execution #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (CI routing audit 2026-11-03) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1349](https://github.com/mcpdev80/baseharbor/pull/1349), [baseharbor#1350](https://github.com/mcpdev80/baseharbor/pull/1350)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1349), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1350)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1349, https://github.com/
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261103-ci-plain-checks](t-20261103-ci-plain-checks.md)  
-**Owner:** Codex (CI routing audit 2026-11-03)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1349](https://github.com/mcpdev80/baseharbor/pull/1349), [baseharbor#1350](https://github.com/mcpdev80/baseharbor/pull/1350)  
 **Source:** 
@@ -47,7 +47,7 @@ Owner requests the JSON parser fix and a complete audit of all existing CI mappi
 
 - Own scripts/pr-gate-plan.py, scripts/pr-check-runner.py, their focused tests, .github/workflows/ci.yml and a compact source-routing inventory/check.
 - Parser lane owns runner and runner tests; coordinator owns planner/workflow; audit lane reads all mappings and inventories declared checks, workflow executors, test families and native gates.
-- Preserve active Codeman product claims, their source branches and unpublished work. Product failures in State Owner remain with the product owner.
+- Preserve active the existing product claims, their source branches and unpublished work. Product failures in State Owner remain with the product owner.
 - Deployment routing must execute its package/consumer tests and actual Docker/Podman lifecycle where production ownership/state behavior is affected. Unknown valid paths must execute conservative Go unit/vet/build checks and applicable Docker/Podman lifecycle tests instead of blocking solely on a missing mapping. Invalid source/diff/catalog data still fails.
 
 - Owner additionally requests cheap Draft-PR checks, selected checks on ready PRs and later pushes, no ordinary branch-push CI, and no duplicate develop-push suite after merge. Explicit validation branches/manual runs stay available.

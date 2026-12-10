@@ -97,4 +97,4 @@ still needs history normalization plus a fresh exact-head run.
 
 ## Status reconciliation (2026-11-27)
 
-Codeman session witness: `codeman agent list --json` at 2026-11-27T10:21:58Z, filtered for `w391-0428-224-commitidentity`, returned `absent from live session list`; the stale active owner was cleared. The Plan-main akte linked above records the completed inventory. This resolution closes the inventory scope only; historical PR commit attribution remains with each owning PR review.
+A read-only worker-session witness at 2026-11-27T10:21:58Z filtered for this card's lane returned `absent from live session list`; the stale active owner was cleared. The Plan-main akte linked above records the completed inventory. This resolution closes the inventory scope only; historical PR commit attribution remains with each owning PR review.

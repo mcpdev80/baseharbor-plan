@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w183-0428-320-0428-audits-enonly
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1844", "https://github.c
 
 - [x] t-20261125-hunt44-audits-en-only-declaration · 0428 hunt H-V44: declare internal-audits tree EN-only in STYLE_GUIDE (parity scope) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w183-0428-320-0428-audits-enonly  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1844), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45619972563), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45620233713)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1844", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w183-0428-320-0428-audits-enonly  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

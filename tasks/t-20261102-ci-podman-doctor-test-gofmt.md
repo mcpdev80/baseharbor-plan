@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Apply gofmt to podmandoctorcheckstest.go to ensure consistent code style in the test file.
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1282/merge@7c6de98b"]
 
 - [x] t-20261102-ci-podman-doctor-test-gofmt · style: gofmt podman_doctor_checks_test.go #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1282](https://github.com/mcpdev80/baseharbor/pull/1282)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1282/merge@7c6de98b)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1282/merge@7c6de98b"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1282](https://github.com/mcpdev80/baseharbor/pull/1282)  
 **Source:** 

@@ -88,7 +88,7 @@ Independent review confirmed reviewed product head `c2886fe2a1988fb63dc616f4cd89
 
 ## Historical frozen-worktree evidence — 2026-11-30
 
-The 2026-11-30 read-only inspection recorded a Codeman worktree at the then-observed path and HEAD `3355ea80e1519106cf37fc28d8decb19705aac04`; the prior evidence path appeared staged deleted with a same-path untracked file. The tracked HEAD blob is `d727a57d7b1eaa8279d307a155f14b157030134f`; the untracked file has SHA-256 `1d349ce56466445f5656253507cab6472f48d7d5925611b898ac1faf4538826a`. No file, index, branch, worker or PR was changed during that historical inspection. The old hold was later superseded by the verified normal-transport replacement PR #1944.
+The 2026-11-30 read-only inspection recorded a worker worktree at the then-observed path and HEAD `3355ea80e1519106cf37fc28d8decb19705aac04`; the prior evidence path appeared staged deleted with a same-path untracked file. The tracked HEAD blob is `d727a57d7b1eaa8279d307a155f14b157030134f`; the untracked file has SHA-256 `1d349ce56466445f5656253507cab6472f48d7d5925611b898ac1faf4538826a`. No file, index, branch, worker or PR was changed during that historical inspection. The old hold was later superseded by the verified normal-transport replacement PR #1944.
 
 Read-only follow-up: streaming the tracked HEAD blob through SHA-256 produced `1d349ce56466445f5656253507cab6472f48d7d5925611b898ac1faf4538826a`, equal to the untracked file hash; both are 5,139 bytes. Thus the on-disk file is byte-identical to HEAD despite the staged deletion plus untracked presentation. This establishes equality for this file only, without changing the index or lifting the hold.
 

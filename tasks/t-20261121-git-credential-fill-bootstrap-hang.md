@@ -9,7 +9,7 @@ repos: [mcpdev80/baseharbor]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "The first authenticated Git operation inside a test or a first-time target bootstrap never returns a clean failure: it invokes…"
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1742"]
 
 - [x] t-20261121-git-credential-fill-bootstrap-hang · 0428-217 git credential fill must not block in test or first-run paths #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1742](https://github.com/mcpdev80/baseharbor/pull/1742)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1742)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1742"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1742](https://github.com/mcpdev80/baseharbor/pull/1742)  
 **Source:** 

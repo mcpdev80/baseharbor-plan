@@ -73,12 +73,6 @@ Two differently-named destructive scopes both delete owned volumes, but the data
 
 Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lifecycle/ on origin/main 62de9bb74, anchor develop 2a141387d; re-verified against develop 384d857b5 at intake). BF-46-1 LIVE. The whole-installation `destroy --all` path is discovered/reported as `full-destroy` (runtime_destroy_discovery.go: discoverFullDestroyTargets, discoverFullDestroyDeployments, fullDestroyResult). The single Core module path, `control-plane destroy`, is gated by a different context key `selectedCoreDataDeletionKey` / `DeleteData` flag, not by `full-destroy` (control_plane_destroy.go:19, 39, 70-72). Vocabulary gap: the "after" consequence text is built conditionally on `p.DeleteData`; full-destroy names "continuing to preserve application-owned workload data volumes" (CHANGELOG.md:473) while the selected-core `--delete-data` path (line 71) says "Volume contents are permanently lost". Neither surfaces a shared "DESTRUCTIVE DATA LOSS" tag in one place. Fix: unify the data-loss consequence vocabulary, or explicitly document that they are distinct scopes.
 
-## Handoff to Codeman (2026-11-29)
-
-PR https://github.com/mcpdev80/baseharbor/pull/1888 is open at c16b52dd60aa90bea6f41229ca1d885af8bac1d1. Trusted Plan and PR Selected Checks fail. BHR-4 identifies invalid Go test selection / uncatalogued changed sources in run 46250902398; inspect the current logs and repair on the existing branch before independent review. Preserve the LobeHub worker workspace.
-
-Active claim published in parallel with the verified Flash dispatch on 2026-12-01 under the Owner immediate-start rule. Mission requires the fresh worktree at the exact current PR head, normal develop integration only, purpose-bound tests and no .github changes; preserve all prior worktrees and artifacts.
-
 ## Luna-PO-Entscheidung (2026-12-01)
 
 - PR #1888 behält seine fünf geänderten Source-Zeilen und zwei nativen Gate-Zuordnungen in `scripts/pr-gate-coverage.json`; sie gehören zur Regression dieses Tasks und werden nicht als separates Baseline-PR nach `develop` gehoppt.

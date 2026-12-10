@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: codex-open-pr-sweep-1580
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Add stable target identity. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1580", "https://github.c
 
 - [x] t-20261114-r28-cli2-uid-target · CLI redesign: Add stable target identity #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** codex-open-pr-sweep-1580 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1580](https://github.com/mcpdev80/baseharbor/pull/1580)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1580), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44641180590), [proof 3](https://github.com/mcpdev80/baseharbor/commit/bbc937c8f1b1f1604bd5b68f4c66259dc3a3e978)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ STACK (owner-anweisung 2026-11-15): basis-karte = cli2-uid-environment (kette ap
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-contract](t-20261114-r28-cli2-contract.md), [t-20261114-r28-cli2-uid-environment](t-20261114-r28-cli2-uid-environment.md)  
 **Required by:** [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-env-registry](t-20261114-r28-cli2-env-registry.md)  
-**Owner:** codex-open-pr-sweep-1580  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1580](https://github.com/mcpdev80/baseharbor/pull/1580)  
 **Source:** 

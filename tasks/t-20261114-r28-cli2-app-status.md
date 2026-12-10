@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Coordinator (auto-merge be5c6c890) / f0f6c8b4 hop + 043d rework receipts
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Unify app status and versions. Follow the owner working brief, command mapping and code entry index; revalidate current develop…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1614"]
 
 - [x] t-20261114-r28-cli2-app-status · CLI redesign: Unify app status and versions #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (auto-merge be5c6c890) / f0f6c8b4 hop + 043d rework receipts · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1614](https://github.com/mcpdev80/baseharbor/pull/1614)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1614)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1614"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-contract](t-20261114-r28-cli2-contract.md), [t-20261114-r28-cli2-source-model](t-20261114-r28-cli2-source-model.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
-**Owner:** Coordinator (auto-merge be5c6c890) / f0f6c8b4 hop + 043d rework receipts  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1614](https://github.com/mcpdev80/baseharbor/pull/1614)  
 **Source:** 

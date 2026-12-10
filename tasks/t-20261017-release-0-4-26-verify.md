@@ -6,7 +6,7 @@ release: v0.4.26
 version: v0.4.26
 release_stage: verify
 parent: v0.4.26
-owner: "Codex (Owner-authorized publication verification)"
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -24,7 +24,7 @@ superseded_by: t-20261026-v0426-owner-publication-closeout
 
 - [x] t-20261017-release-0-4-26-verify · v0.4.26 · Release: verify publication, artifacts, Pages and closeout #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** Codex (Owner-authorized publication verification) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.26), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/6ea0e8dc08a9a8e335721fcd6982d36da8832ecb/releases/v0.4.26.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ superseded_by: t-20261026-v0426-owner-publication-closeout
 **Release:** [v0.4.26](../releases/v0.4.26.md) (v0.4.26)  
 **Depends on:** [t-20261017-release-0-4-26-publish](t-20261017-release-0-4-26-publish.md)  
 **Required by:** [t-20261017-release-0-4-27-cleanup](t-20261017-release-0-4-27-cleanup.md)  
-**Owner:** Codex (Owner-authorized publication verification)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Determine the real aggregate shutdown delay and cancellation behavior when serveControlPlaneServers uses detached five-second…
@@ -31,7 +31,7 @@ Determine the real aggregate shutdown delay and cancellation behavior when `serv
 
 - [x] t-20261202-hunt42-controlplane-shutdown-context-audit · 0428 runtime: assess aggregate control-plane shutdown bound #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/controlplaneruntime/server_run.go#L492-L529), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-409-controlplane-shutdown-context-audit.md)  
     <!-- /generated:card -->
 
@@ -39,7 +39,7 @@ Determine the real aggregate shutdown delay and cancellation behavior when `serv
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

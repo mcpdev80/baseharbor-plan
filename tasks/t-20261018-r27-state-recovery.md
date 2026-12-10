@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: normal
-owner: coord-welle5 (w252, zelle5 auf docker-2 laeuft)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Consistent backup of installation identity, deployments/provider ownership, accepted candidates, required protected snapshots…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261018-r27-state-recovery · Recovery: restore the installation state and reconcile owned targets #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/recovery #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (w252, zelle5 auf docker-2 laeuft) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-06/state-recovery/round-3.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-app-binding](t-20261018-r27-app-binding.md), [t-20261018-r27-candidate-ingress](t-20261018-r27-candidate-ingress.md), [t-20261018-r27-device-lifecycle](t-20261018-r27-device-lifecycle.md), [t-20261018-r27-journal-wiring](t-20261018-r27-journal-wiring.md), [t-20261018-r27-state-owner](t-20261018-r27-state-owner.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
 **Required by:** [t-20261018-r27-docs](t-20261018-r27-docs.md), [t-20261018-r27-maintenance-client](t-20261018-r27-maintenance-client.md), [t-20261018-r27-team-proof](t-20261018-r27-team-proof.md)  
-**Owner:** coord-welle5 (w252, zelle5 auf docker-2 laeuft)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-126 (codeman 5f65f620)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261119-hunt-metrics-dualmatch-marker-docs · Warning/Achtung dual-match: ein CLI-Stadium druckt kein Warning + EN-Normdoku hinter rename zurueck #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-126 (codeman 5f65f620)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1696](https://github.com/mcpdev80/baseharbor/pull/1696)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/dualmatch-docs/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1696), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44471319498), [proof 4](https://github.com/mcpdev80/baseharbor/commit/da76c5cf9)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-126 (codeman 5f65f620)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1696](https://github.com/mcpdev80/baseharbor/pull/1696)  
 **Source:** 

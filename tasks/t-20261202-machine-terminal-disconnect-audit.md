@@ -7,7 +7,7 @@ areas: [runtime, security]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether removing the stream context's cancellation before applying the terminal deadline lets command execution…"
@@ -32,7 +32,7 @@ Determine whether removing the stream context's cancellation before applying the
 
 - [x] t-20261202-machine-terminal-disconnect-audit · 0428 runtime: assess terminal client-disconnect cancellation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/machinehttp/terminal.go#L35-L75), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-413-machine-terminal-disconnect-audit.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md)  
     <!-- /generated:card -->
 
@@ -40,7 +40,7 @@ Determine whether removing the stream context's cancellation before applying the
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

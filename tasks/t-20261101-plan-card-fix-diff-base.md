@@ -5,7 +5,7 @@ areas: [ci]
 release: backlog
 version: ""
 parent: ""
-owner: worker-ornith (session 35cdb02e)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Repair the planning card tasks/diff-base.md that commit 6cc2371 (PR#1251-Merge-Epoche) introduced by hand instead of via…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1251", "https://github.c
 
 - [x] t-20261101-plan-card-fix-diff-base · Regenerate diff-base planning card to valid schema (mechanical, no content rewrite) #task #release/backlog #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** worker-ornith (session 35cdb02e)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1251](https://github.com/mcpdev80/baseharbor/pull/1251)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1251), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/41311582975)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1251", "https://github.c
 **State:** accepted  
 **Release:** [backlog](../releases/backlog.md)  
 **Depends on:** none  
-**Owner:** worker-ornith (session 35cdb02e)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1251](https://github.com/mcpdev80/baseharbor/pull/1251)  
 **Source:** [baseharbor#1251](https://github.com/mcpdev80/baseharbor/issues/1251)

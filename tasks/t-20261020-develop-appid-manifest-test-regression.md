@@ -5,7 +5,7 @@ areas: [ci, contract]
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: "Flash (codeman w1-baseharbor)"
+owner: ""
 kanban_lane: closed
 kanban_summary: origin/develop (bb91fbc3) fails TestRepositoryWorkflowRealLifecycle because the test fixture writes app.id into a developer…
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1029", "https://github.c
 
 - [x] t-20261020-develop-appid-manifest-test-regression · Docker: prove the accepted app.id fixture on the native develop lifecycle #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/ci #area/contract #kind/bug
     <!-- generated:card -->
-    **Owner:** Flash (codeman w1-baseharbor) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1008](https://github.com/mcpdev80/baseharbor/pull/1008), [baseharbor#1029](https://github.com/mcpdev80/baseharbor/pull/1029), [baseharbor#1046](https://github.com/mcpdev80/baseharbor/pull/1046), [baseharbor#1047](https://github.com/mcpdev80/baseharbor/pull/1047), [baseharbor#1050](https://github.com/mcpdev80/baseharbor/pull/1050), [baseharbor#1056](https://github.com/mcpdev80/baseharbor/pull/1056)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1029), [proof 2](https://github.com/mcpdev80/baseharbor/commit/30e112431b04a7e24e7e7e9ea76a3600e439a988), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/39627285799/attempts/2), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/39619782116), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1046), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1047), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/40076426268), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/39995102290), [proof 9](https://github.com/mcpdev80/baseharbor/commit/f39295680d41290fc505c0a8cc1769da51699293), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/40128173805), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/40128173805/job/120973982875), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/final-release-audit-2026-10-24/FINAL-NATIVE.md)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1029", "https://github.c
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Flash (codeman w1-baseharbor)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1008](https://github.com/mcpdev80/baseharbor/pull/1008), [baseharbor#1029](https://github.com/mcpdev80/baseharbor/pull/1029), [baseharbor#1046](https://github.com/mcpdev80/baseharbor/pull/1046), [baseharbor#1047](https://github.com/mcpdev80/baseharbor/pull/1047), [baseharbor#1050](https://github.com/mcpdev80/baseharbor/pull/1050), [baseharbor#1056](https://github.com/mcpdev80/baseharbor/pull/1056)  
 **Source:** 

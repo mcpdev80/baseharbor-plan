@@ -7,7 +7,7 @@ areas: [lifecycle,compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-0427-124-target-env
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "The production CLI target-selection slice is accepted on PR #1451. Greenfield core bootstrap and isolated-target ownership…"
@@ -30,7 +30,7 @@ The production CLI target-selection slice is accepted on PR #1451. Greenfield co
 
 - [x] t-20261108-bughunt-0427-target-env-ignored · 0427-124 · BASEHARBOR_TARGET wird ignoriert #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-0427-124-target-env · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1443](https://github.com/mcpdev80/baseharbor/pull/1443), [baseharbor#1451](https://github.com/mcpdev80/baseharbor/pull/1451)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1451), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e39b0004346cdfd082e34ba55d94d24757bbbd27)  
     <!-- /generated:card -->
@@ -40,7 +40,7 @@ The production CLI target-selection slice is accepted on PR #1451. Greenfield co
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261108-bughunt-0427-test-bootstrap-leak](t-20261108-bughunt-0427-test-bootstrap-leak.md)  
-**Owner:** lane-0427-124-target-env  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1443](https://github.com/mcpdev80/baseharbor/pull/1443), [baseharbor#1451](https://github.com/mcpdev80/baseharbor/pull/1451)  
 **Source:** 

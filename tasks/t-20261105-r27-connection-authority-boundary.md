@@ -7,7 +7,7 @@ areas: [platform]
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle4 (Lane w172, freigegeben)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Expose, inside the already accepted boundary internal/coreinstallation (authority), a resolution call that takes the VERIFIED…"
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-we
 
 - [x] t-20261105-r27-connection-authority-boundary · Authority: target-scoped live-connection resolution without an application context #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w172, freigegeben) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1386](https://github.com/mcpdev80/baseharbor/pull/1386)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-05/connection-client/blocker-1.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-we
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md)  
-**Owner:** coord-welle4 (Lane w172, freigegeben)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1386](https://github.com/mcpdev80/baseharbor/pull/1386)  
 **Source:** 

@@ -58,7 +58,7 @@ Determine whether PR #1862 still implements the two low-severity H-V43 safeguard
 - Record timestamped PR state, exact head/base/develop SHAs, changed files, latest relevant Hosted run IDs and terminal outcomes.
 - Map each of the two safeguards to source, test and actual CI evidence; mark missing/skipped evidence UNKNOWN.
 - Verify whether the historical newline-guard claim is present in the current diff and code path.
-- Return one bounded next action and save a redacted report under coordinator/evidence/handoff-2026-12-02/.
+- Return one bounded next action and save a redacted report for Plan publication.
 
 ## Required checks
 

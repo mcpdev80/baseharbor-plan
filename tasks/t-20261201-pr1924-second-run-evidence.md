@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Capture a second distinct, qualifying successful Hosted CI run for PR #1924 at exact head…"
@@ -25,7 +25,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1924, https://github.com/
 
 - [x] t-20261201-pr1924-second-run-evidence · CI: capture the second qualifying run for PR 1924 #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1924), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46620765200), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46630020137), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-367-pr1924-second-run-attempt.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1924, https://github.com/
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1924](https://github.com/mcpdev80/baseharbor/pull/1924)  
 **Source:** 

@@ -7,7 +7,7 @@ kanban_status: closed
 card_number: 0428-116
 card_short_title: receipt verification guard
 kanban_title: 0428-116 · receipt verification guard
-owner: w01-0428-116r4 (codeman 4d606ac2)
+owner: ""
 wait_reason: ""
 blocker: ""
 prs: [mcpdev80/baseharbor#1686]
@@ -19,7 +19,7 @@ resolution: accepted
 
 - [x] t-20261118-receipt-guard-single-operand · receipt verification guard collapses to single operand #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w01-0428-116r4 (codeman 4d606ac2)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1686](https://github.com/mcpdev80/baseharbor/pull/1686)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1686), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44438849188), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/receipt-guard/r4-1.md), [proof 4](https://github.com/mcpdev80/baseharbor/commit/40b9901398a6bae5b92ee45494ef3b70f192a2a7)  
     <!-- /generated:card -->
@@ -28,7 +28,7 @@ resolution: accepted
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w01-0428-116r4 (codeman 4d606ac2)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1686](https://github.com/mcpdev80/baseharbor/pull/1686)  
 **Source:** 

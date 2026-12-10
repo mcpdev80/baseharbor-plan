@@ -7,7 +7,7 @@ areas: [cli, observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: fecbada9 (review+merge) / owner (hop) / coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Every MCP mutation path whose test expects the verbatim gate message Managed-environment machine operations require an…
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261121-mcp-operator-seam-uncovered · 0428-218 make the MCP operator seam reachable from MCP tests #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** fecbada9 (review+merge) / owner (hop) / coord · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1741](https://github.com/mcpdev80/baseharbor/pull/1741), [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1769](https://github.com/mcpdev80/baseharbor/pull/1769)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45025980720), [proof 3](https://github.com/mcpdev80/baseharbor/commit/cdca12b6e87940d50dc1652ee47d01cd0b85c7e1)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** fecbada9 (review+merge) / owner (hop) / coord  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1741](https://github.com/mcpdev80/baseharbor/pull/1741), [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1769](https://github.com/mcpdev80/baseharbor/pull/1769)  
 **Source:** 

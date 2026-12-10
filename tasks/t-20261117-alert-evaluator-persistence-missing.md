@@ -11,7 +11,7 @@ kanban_summary: ""
 sources: []
 source_note: "hunt hunt-releasegate (akte: evidence/r28-welle3-2026-11-16/hunt-releasegate/befund-1.md)"
 depends_on: [t-20261114-r28-perses-alerts]
-owner: Codex (Marcel Wait sweep 2026-11-21)
+owner: ""
 blocker: ""
 wait_reason: ""
 resolution: superseded
@@ -29,7 +29,7 @@ card_short_title: Alert rule evaluation and
 
 - [x] t-20261117-alert-evaluator-persistence-missing · Alert rule evaluation and persistence missing #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Marcel Wait sweep 2026-11-21)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1704](https://github.com/mcpdev80/baseharbor/pull/1704)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/hunt-releasegate/befund-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1704), [proof 3](https://github.com/mcpdev80/baseharbor/commit/dea88c8f2caa2db93c1216c619993e444080a9d2), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44908265726), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44908259476), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/44908259346)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ card_short_title: Alert rule evaluation and
 **State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md)  
-**Owner:** Codex (Marcel Wait sweep 2026-11-21)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1704](https://github.com/mcpdev80/baseharbor/pull/1704)  
 **Source:** 

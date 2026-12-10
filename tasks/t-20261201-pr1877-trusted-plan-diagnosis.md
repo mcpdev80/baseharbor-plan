@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w553-0428-391-diag1877
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether PR #1877's known Trusted Plan and selected-check failures remain current, and whether the related PR #1876…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [x] t-20261201-pr1877-trusted-plan-diagnosis · CI: diagnose PR 1877 Trusted Plan blocker #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w553-0428-391-diag1877 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w553-0428-391-diag1877  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1877](https://github.com/mcpdev80/baseharbor/pull/1877), [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
 **Source:** 

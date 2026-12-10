@@ -7,7 +7,7 @@ areas: [runtime, ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "ChatGPT"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Reduce rootless Podman lifecycle latency without weakening project ownership, Quadlet systemd controls, readiness or security;…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1600"]
 
 - [x] t-20261115-r28-podman-runtime-performance · Speed up Podman lifecycle #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** ChatGPT · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1600](https://github.com/mcpdev80/baseharbor/pull/1600)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1600)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1600"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** ChatGPT  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1600](https://github.com/mcpdev80/baseharbor/pull/1600)  
 **Source:** 

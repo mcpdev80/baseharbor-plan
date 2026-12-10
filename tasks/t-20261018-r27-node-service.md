@@ -8,7 +8,7 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 priority: normal
-owner: coord-welle4 (Codex-Worker cx09)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Review retained PR #4 exact unique work against current Core before extending; preserve it.…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261018-r27-node-service · Connector: reconcile enrollment service and restart behavior #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/connector #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Codex-Worker cx09) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor-node-connector#19](https://github.com/mcpdev80/baseharbor-node-connector/pull/19)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/node-service/round-5.md), [proof 2](https://github.com/mcpdev80/baseharbor-node-connector/commit/816720c4480d2ded55b9029fa711b843ef5bfdac), [proof 3](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41920428445), [proof 4](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41920428585)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
 **Required by:** [nc-3](nc-3-core-enrollment-remote-runtime-acceptance.md), [t-20261018-r27-node-trust](t-20261018-r27-node-trust.md), [t-20261104-r27-vm-smoke-docker-podman](t-20261104-r27-vm-smoke-docker-podman.md)  
-**Owner:** coord-welle4 (Codex-Worker cx09)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor-node-connector#19](https://github.com/mcpdev80/baseharbor-node-connector/pull/19)  
 **Source:** [baseharbor-node-connector#3](https://github.com/mcpdev80/baseharbor-node-connector/issues/3)

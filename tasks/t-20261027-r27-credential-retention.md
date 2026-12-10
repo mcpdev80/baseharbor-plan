@@ -7,7 +7,7 @@ areas: [application]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: z3-lane
+owner: ""
 kanban_lane: closed
 kanban_summary: "Native credential retention with an explicit provenance decision on the switch-back path, so the retention work that only ever…"
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1096"]
 
 - [x] t-20261027-r27-credential-retention · Implement native credential retention + provenance (supersedes #1077 debt) #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/application #kind/task
     <!-- generated:card -->
-    **Owner:** z3-lane  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1077](https://github.com/mcpdev80/baseharbor/pull/1077)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1096)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1096"]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** z3-lane  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1077](https://github.com/mcpdev80/baseharbor/pull/1077)  
 **Source:** 

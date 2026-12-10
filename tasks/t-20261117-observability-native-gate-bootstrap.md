@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codex-open-pr-sweep-114
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Make the existing observability runtime acceptance runnable and selectable for application observability changes, so the Loki…"
@@ -28,7 +28,7 @@ evidence:
 
 - [x] t-20261117-observability-native-gate-bootstrap · CI: Run observability acceptance with verified ORAS bootstrap #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** codex-open-pr-sweep-114  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1708](https://github.com/mcpdev80/baseharbor/pull/1708)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44657509162), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44658591587), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e20f6f6e3b27fb7f5d5e88c9f3d0365de8c5aa03)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ evidence:
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261117-docker-loki-ingestion-timeout](t-20261117-docker-loki-ingestion-timeout.md)  
-**Owner:** codex-open-pr-sweep-114  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1708](https://github.com/mcpdev80/baseharbor/pull/1708)  
 **Source:** 
@@ -97,7 +97,7 @@ ZWEIFEL queued for the existing CI owner. Exact failure evidence is in runs 4405
 - PR #1708 is OPEN + Ready, based on current develop `83b19dce`, and at exact head `2ba3d0e3463627095696f671f25640aeb2d48dd4` after a monotone merge-hop from `542e3b6e`; the merge tree is conflict-free and the PR has zero commits behind its base. Exact PR run `44657509162` completed green, including selected Docker observability runtime, all required Go shards, validation, and PR Selected Checks. GitHub reports mergeable/CLEAN.
 - The separate post-hop full-stack acceptance has started as run `44658591587` on exact candidate SHA `2ba3d0e3463627095696f671f25640aeb2d48dd4`, with Docker and rootless Podman jobs both selected; both were in progress at handoff. The earlier dual-runtime pass `44656074577` on `542e3b6e` is supporting history, not a substitute for this post-hop evidence. Do not merge until both jobs in `44658591587` pass and review/PR state is refreshed.
 - Independent agent review of the hop confirmed its tree exactly matches the union of prior PR head `542e3b6e` and current develop `83b19dce`; `git diff --check` is clean. The CI branch-base routing covers `cli2-*` and `w0*` consistently in trigger and job conditions, and the consent retry only supplies the exact digest surfaced by a typed fail-closed error. No material blocker found; minor scope note: `w0*` intentionally receives the full PR graph.
-- A fresh independent open-PR audit found no other safe Review candidate: other non-draft PRs are actively owned, stale, or blocked by acceptance/dependency requirements. Live Codeman sessions were inspected read-only: Coordinator plus W124, W168, W119, W083, and W078 are busy; no Codeman prompt/session/worktree/config/file was changed.
+- A fresh independent open-PR audit found no other safe Review candidate: other non-draft PRs are actively owned, stale, or blocked by acceptance/dependency requirements. Live worker sessions were inspected read-only: The coordinator and five worker seats are busy; no worker prompt/session/worktree/config/file was changed.
 - #1594 / 0428-053 remains OPEN+DRAFT at `2af892e4`, exact run `44653386231` failed, and no owner-authoritative per-environment TrustedLocal policy source or production caller wiring has appeared. Keep downstream stack blocked; stable target/environment identifiers and the existing target-bound connection check do not authorize TrustedLocal.
 - Canonical plan main advanced to `afa1c378`; this handoff is being added on top of that fetched main. Keep 0428-114 active pending exact post-hop Docker+Podman completion and merge evidence.
 

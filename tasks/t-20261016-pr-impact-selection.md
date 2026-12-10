@@ -5,7 +5,7 @@ type: task
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: mcpdev80 (session 2)
+owner: mcpdev80
 kanban_lane: closed
 kanban_summary: "Correct the existing #892 trusted diff-to-check planner without changing the #893 executor and final-check owners. This is a…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/942", "https://github.co
 
 - [x] t-20261016-pr-impact-selection · CI: correct PR impact selection and unresolved coverage #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** mcpdev80 (session 2) · **Priority:** high  
+    **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#942](https://github.com/mcpdev80/baseharbor/pull/942)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/942), [proof 2](https://github.com/mcpdev80/baseharbor/commit/14d864dfd38801a56e54901ea520f3b02db134b2), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/38821273254), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/38828055047), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/38882179679)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/942", "https://github.co
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** mcpdev80 (session 2)  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** [baseharbor#942](https://github.com/mcpdev80/baseharbor/pull/942)  
 **Source:** 

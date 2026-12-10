@@ -11,7 +11,7 @@ kanban_summary: ""
 sources: []
 source_note: "hunt hunt-signals befund-1 (akte: evidence/r28-welle3-2026-11-16/hunt-signals/befund-1.md)"
 depends_on: [t-20261117-trace-probe-adapter-gap, t-20261117-docker-loki-ingestion-timeout]
-owner: Codex
+owner: ""
 blocker: ""
 wait_reason: ""
 resolution: accepted
@@ -27,7 +27,7 @@ Owner decision (2026-11-17): Unblock for implementation. Integrate the already m
 
 - [x] t-20261117-hunt-signals-102 · application-Klasse fehlt in der Signal-Registry #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1677](https://github.com/mcpdev80/baseharbor/pull/1677)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/hunt-signals/befund-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1677), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44031866829), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1679), [proof 5](https://github.com/mcpdev80/baseharbor/commit/0ec4706b12c8fa869a2c23db18b6cab4f91f2178), [proof 6](https://github.com/mcpdev80/baseharbor/commit/dd62b9d30d96ee988e6f914fe86c4d15bf762512), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/44427948182), [proof 8](https://github.com/mcpdev80/baseharbor/commit/97a840e54dd037949cea3e6ae2614621f637eefb), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/codex-welle3-review/1677.md)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ Owner decision (2026-11-17): Unblock for implementation. Integrate the already m
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261117-trace-probe-adapter-gap](t-20261117-trace-probe-adapter-gap.md), [t-20261117-docker-loki-ingestion-timeout](t-20261117-docker-loki-ingestion-timeout.md)  
 **Required by:** [t-20261117-hunt-signals-103](t-20261117-hunt-signals-103.md), [t-20261117-hunt-signals-104](t-20261117-hunt-signals-104.md)  
-**Owner:** Codex  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1677](https://github.com/mcpdev80/baseharbor/pull/1677)  
 **Source:** 

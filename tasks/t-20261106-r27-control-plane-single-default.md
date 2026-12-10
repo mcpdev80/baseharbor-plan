@@ -7,7 +7,7 @@ areas: [platform, runtime, testing]
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle5 (w277, entlassen)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: The default BaseHarbor developer/control-plane deployment MUST use a single instance per required service. Currently the shipped…
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/recei
 
 - [x] t-20261106-r27-control-plane-single-default · Control plane: default deployment must be SINGLE instances (per-service one postgres/one openbao, no HA ensemble); HA only as explicit opt-in #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/platform #area/runtime #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (w277, entlassen) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1404](https://github.com/mcpdev80/baseharbor/pull/1404)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/receipts/commits/f3db942859c68e78fe2e7c0a339be7eb0e380acb.json)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/recei
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-welle5 (w277, entlassen)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1404](https://github.com/mcpdev80/baseharbor/pull/1404)  
 **Source:** 
@@ -69,7 +69,7 @@ The default BaseHarbor developer/control-plane deployment MUST use a single inst
 ## Required tests
 
 - Deterministic tests for default profile, Compose-rendered topology, actual CLI/devenv entrypoint, SINGLE validation, and HA opt-in; document red-first and mutation control.
-- Real isolated smoke matrix on `baha-docker` and `baha-podman`: per runtime (1) default SINGLE with exact instance counts and health, (2) explicit HA with cluster health, (3) restart/idempotency and persisted state. Never execute tests on the Codeman/coordinator host `baha-runner-docker-2`.
+- Real isolated smoke matrix on `baha-docker` and `baha-podman`: per runtime (1) default SINGLE with exact instance counts and health, (2) explicit HA with cluster health, (3) restart/idempotency and persisted state. Never execute tests on the coordinator host.
 - Targeted Go tests, build, vet, formatting, and GitHub Selected Checks at the final SHA, plus real runtime transcripts committed to the planning repository. Skipped runtime gates do not count.
 
 ## Dependencies and file ownership

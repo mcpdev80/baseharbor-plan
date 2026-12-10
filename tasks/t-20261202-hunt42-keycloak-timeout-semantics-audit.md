@@ -7,7 +7,7 @@ areas: [identity, runtime]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Resolve H-V42's reported mismatch between the four-minute Keycloak endpoint readiness bound and a 30-second client-secret…"
@@ -32,7 +32,7 @@ Resolve H-V42's reported mismatch between the four-minute Keycloak endpoint read
 
 - [x] t-20261202-hunt42-keycloak-timeout-semantics-audit · 0428 hunt H-V42: resolve Keycloak readiness/secret timeout semantics #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/identity #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/identityprovider/keycloak_driver.go#L680-L740), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-406-keycloak-timeout-semantics-audit.md)  
     <!-- /generated:card -->
 
@@ -40,7 +40,7 @@ Resolve H-V42's reported mismatch between the four-minute Keycloak endpoint read
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

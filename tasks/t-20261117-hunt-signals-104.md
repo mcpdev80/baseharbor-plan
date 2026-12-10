@@ -11,7 +11,7 @@ kanban_summary: ""
 sources: []
 source_note: "hunt hunt-signals befund-1 (akte: evidence/r28-welle3-2026-11-16/hunt-signals/befund-1.md)"
 depends_on: [t-20261117-hunt-signals-101, t-20261117-hunt-signals-102]
-owner: w104-pr0428-104-sighunt
+owner: ""
 blocker: ""
 wait_reason: ""
 resolution: accepted
@@ -23,7 +23,7 @@ card_short_title: Drei Quellen ohne
 
 - [x] t-20261117-hunt-signals-104 · Drei Quellen ohne Destroy-Cleanup #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w104-pr0428-104-sighunt  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/hunt-signals/befund-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-104/round-1.md)  
     <!-- /generated:card -->
 
@@ -31,7 +31,7 @@ card_short_title: Drei Quellen ohne
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261117-hunt-signals-101](t-20261117-hunt-signals-101.md), [t-20261117-hunt-signals-102](t-20261117-hunt-signals-102.md)  
-**Owner:** w104-pr0428-104-sighunt  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

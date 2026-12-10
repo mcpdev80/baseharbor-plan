@@ -8,7 +8,7 @@ areas: [capability, lifecycle]
 release: v0.4.28
 version: ""
 parent: ""
-owner: codex-open-pr-sweep-0428-151
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -33,7 +33,7 @@ created: 2026-11-19
 
 - [x] t-20261119-r28-registry-orphan-shared-instance · shared-provider retention is by contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/capability #area/lifecycle #kind/task
     <!-- generated:card -->
-    **Owner:** codex-open-pr-sweep-0428-151  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/d5c11753ea437495eb2469a02f80b91d788fef4f/internal/application/provider_registry.go#L49-L51), [proof 2](https://github.com/mcpdev80/baseharbor/blob/d5c11753ea437495eb2469a02f80b91d788fef4f/internal/application/provider_registry.go#L270-L289), [proof 3](https://github.com/mcpdev80/baseharbor/blob/d5c11753ea437495eb2469a02f80b91d788fef4f/cmd/baha/app_core_requirement_test.go#L192-L212), [proof 4](https://github.com/mcpdev80/baseharbor/blob/d5c11753ea437495eb2469a02f80b91d788fef4f/internal/application/provider_registry_test.go#L347-L375), [proof 5](https://github.com/mcpdev80/baseharbor/blob/d5c11753ea437495eb2469a02f80b91d788fef4f/cmd/baha/runtime_openbao_registry_test.go#L39-L52), [proof 6](https://github.com/mcpdev80/baseharbor/blob/d5c11753ea437495eb2469a02f80b91d788fef4f/internal/capability/registry.go#L366-L389), [proof 7](https://github.com/mcpdev80/baseharbor/blob/d5c11753ea437495eb2469a02f80b91d788fef4f/cmd/baha/app_metrics.go#L149-L156), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/vm-bughunt/baha-podman-146.md)  
     <!-- /generated:card -->
 
@@ -41,7 +41,7 @@ created: 2026-11-19
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codex-open-pr-sweep-0428-151  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

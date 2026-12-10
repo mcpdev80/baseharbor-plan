@@ -11,7 +11,7 @@ kanban_summary: ""
 sources: []
 source_note: "hunt hunt-uid-docs (akte: evidence/r28-welle3-2026-11-16/hunt-uid-docs/befund-1.md)"
 depends_on: []
-owner: 0428-110 r2 (codeman 14c1d53d, END akzeptiert)
+owner: ""
 blocker: ""
 wait_reason: ""
 resolution: accepted
@@ -23,7 +23,7 @@ card_short_title: Corrupt-config and mutation
 
 - [x] t-20261117-hunt-uid-docs-110 · Corrupt-config and mutation paths stay silent despite fail-l #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-110 r2 (codeman 14c1d53d, END akzeptiert)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1682](https://github.com/mcpdev80/baseharbor/pull/1682)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/hunt-uid-docs/befund-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/hunt-uid-docs-110/fix-1.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/6aaa17cc5f9291383d9891562e7788aba8c2f939/evidence/r28-welle4-2026-11-19/codex-review-wave/1682-0428-110.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1682), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/0a65a9ad503c9ad81c86ede4692a61093484a600/evidence/r28-welle4-2026-11-19/codex-review-wave/1682-0428-110-r2.md)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ card_short_title: Corrupt-config and mutation
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-110 r2 (codeman 14c1d53d, END akzeptiert)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1682](https://github.com/mcpdev80/baseharbor/pull/1682)  
 **Source:** 

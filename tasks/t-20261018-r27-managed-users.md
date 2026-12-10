@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle5 (w265, entlassen)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Optional managed Identity path: discover/invite owned users through least-privilege native API; IdP owns…"
 kanban_status: closed
@@ -27,7 +27,7 @@ blocker: ""
 
 - [x] t-20261018-r27-managed-users · Identity: invite users through the native provider admin adapter #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/identity #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (w265, entlassen) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1397](https://github.com/mcpdev80/baseharbor/pull/1397)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-2026-11-06/managed-users/act-1397g.md)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ blocker: ""
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-access-profiles](t-20261018-r27-access-profiles.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-access-wizard](t-20261018-r27-access-wizard.md)  
-**Owner:** coord-welle5 (w265, entlassen)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1397](https://github.com/mcpdev80/baseharbor/pull/1397)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

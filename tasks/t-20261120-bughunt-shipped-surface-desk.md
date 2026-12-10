@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w196-0428-196-huntswt
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Reine Befundung (kein Produktwechsel): was die seit dieser Woche geschlossenen Karten an der ausgelieferten Oberflaeche (baha)…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261120-bughunt-shipped-surface-desk · hunt shipped-surface desk #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w196-0428-196-huntswt  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/bughunt-hv21-shipped-surface/round-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w196-0428-196-huntswt  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

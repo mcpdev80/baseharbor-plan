@@ -3,7 +3,7 @@ id: t-20261118-app-env-recovery-flags-claim
 release: v0.4.28
 repos: [mcpdev80/baseharbor]
 depends_on: []
-owner: w01-0428-117r4 (codeman 28318f22)
+owner: ""
 kanban_status: closed
 card_number: 0428-117
 card_short_title: align app env recovery-flag
@@ -19,7 +19,7 @@ resolution: accepted
 
 - [x] t-20261118-app-env-recovery-flags-claim · align app env recovery-flag docs with the real command contract #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w01-0428-117r4 (codeman 28318f22)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1687](https://github.com/mcpdev80/baseharbor/pull/1687)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44439013578), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44441702644), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1687)  
     <!-- /generated:card -->
@@ -28,7 +28,7 @@ resolution: accepted
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w01-0428-117r4 (codeman 28318f22)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1687](https://github.com/mcpdev80/baseharbor/pull/1687)  
 **Source:** 

@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: high
-owner: w85-demo-consent
+owner: ""
 kanban_lane: closed
 kanban_summary: "The guided happy path (baha up via tests/guided/drive.py) captures the printed confirm-hash and, when the Core binary supports…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 
 - [x] t-20261104-r27-demo-guided-consent · Demo: guided up supplies candidate consent (feature-detected) #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/demo #kind/task
     <!-- generated:card -->
-    **Owner:** w85-demo-consent · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-demo#128](https://github.com/mcpdev80/baseharbor-demo/pull/128)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/review-128d.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/commit/c355d2a15f)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** w85-demo-consent  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-demo#128](https://github.com/mcpdev80/baseharbor-demo/pull/128)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

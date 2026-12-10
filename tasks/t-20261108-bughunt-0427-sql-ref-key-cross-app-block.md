@@ -7,7 +7,7 @@ areas: [lifecycle, sql]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: coord-board
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "An application whose recorded intent carries the malformed SQL instance-reference key \"/\" can no longer block baha app down of a…"
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/8f8be71df2d73846d2cfed
 
 - [x] t-20261108-bughunt-0427-sql-ref-key-cross-app-block · Bug Hunt v0.4.27: Phantom-SQL-Referenz-Key blockiert app down #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/lifecycle #area/sql #kind/bug
     <!-- generated:card -->
-    **Owner:** coord-board · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1447](https://github.com/mcpdev80/baseharbor/pull/1447), [baseharbor#1450](https://github.com/mcpdev80/baseharbor/pull/1450)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8f8be71df2d73846d2cfed275cf6dfbf28ded89f), [proof 2](https://github.com/mcpdev80/baseharbor/commit/1450), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/43288025038)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/8f8be71df2d73846d2cfed
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-board  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1447](https://github.com/mcpdev80/baseharbor/pull/1447), [baseharbor#1450](https://github.com/mcpdev80/baseharbor/pull/1450)  
 **Source:** 

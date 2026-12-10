@@ -53,7 +53,7 @@ BASEHARBOR_CONNECTOR_ENROLLMENT_ENABLED=true \
   baha serve --listen 0.0.0.0:8443 --core-target local
 # effective target on this host resolves via remote binding ->
 # "Connector enrollment requires an explicit Core authority Target" / authority-target access-provider check fails
-baha node add dev-box --target app-node-01 --node mcp178 --core-address https://192.168.6.178:8443
+baha node add dev-box --target app-node-01 --node mcp178 --core-address https://<test-host>:8443
 # same enrollment grant path -> capability-missing, no grant issued
 ```
 

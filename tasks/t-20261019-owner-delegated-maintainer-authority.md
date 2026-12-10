@@ -5,7 +5,7 @@ areas: [docs, ci]
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: "Codex (Owner-authorized Maintainer policy)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Marcel explicitly directed that agents acting on his instructions through @mcpdev80 inherit his repository Maintainer authority…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1006","https://github.co
 
 - [x] t-20261019-owner-delegated-maintainer-authority · Document Owner-delegated Maintainer merge authority #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/ci #area/docs #kind/maintenance
     <!-- generated:card -->
-    **Owner:** Codex (Owner-authorized Maintainer policy) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1006](https://github.com/mcpdev80/baseharbor/pull/1006)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1006), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/39236044976), [proof 3](https://github.com/mcpdev80/baseharbor/commit/bb91fbc327414952b36a88271153db43970280cc)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1006","https://github.co
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Codex (Owner-authorized Maintainer policy)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1006](https://github.com/mcpdev80/baseharbor/pull/1006)  
 **Source:** 

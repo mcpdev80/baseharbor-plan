@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: worker-ornith-1245 (Ornith; session 35cdb02e)
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/master/evidence/boar
 
 - [x] t-20261101-docker-engine-1245 · resolve the ACTIVE Docker context (rootless + rootful) without a hardcoded uid socket #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** worker-ornith-1245 (Ornith; session 35cdb02e)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1250](https://github.com/mcpdev80/baseharbor/pull/1250)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/master/evidence/board-2026-11-01/docker-engine-1245/evidence.md)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/master/evidence/boar
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** worker-ornith-1245 (Ornith; session 35cdb02e)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1250](https://github.com/mcpdev80/baseharbor/pull/1250)  
 **Source:** 

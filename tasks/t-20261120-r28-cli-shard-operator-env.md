@@ -7,7 +7,7 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Jeder Pull Request, der auf develop 40cb28c758b0 (Merge von #1594, cli2-env-policy-head) gehopft wird, verliert die vier shards…"
@@ -28,7 +28,7 @@ superseded_by: t-20261121-develop-full-suite-red
 
 - [x] t-20261120-r28-cli-shard-operator-env · cli shards need operator env #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** coordinator  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44864365574), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44885697655), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1726), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-shard-operator-env/round-4.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/cli-shard-fanin/fanin-1726-disposition.md)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ superseded_by: t-20261121-develop-full-suite-red
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md), [t-20261120-r28-valkey-dashboard-unavailable-only](t-20261120-r28-valkey-dashboard-unavailable-only.md)  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1726](https://github.com/mcpdev80/baseharbor/pull/1726)  
 **Source:** 

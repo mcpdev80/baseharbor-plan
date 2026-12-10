@@ -99,7 +99,7 @@ PR #1932 is OPEN, non-draft at exact head 63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f
 
 ## Follow-up disposition — 2026-12-02
 
-The prepared handoff for claim `1564bbb5-da03-46fe-b859-c7d49efd33e5` is resolved by existing follow-up card 0428-351, which owns the shared coverage-catalog dependency needed by PR #1932. Current PR #1932 is OPEN at `63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f71`; exact-head run 46832186386 is terminal SUCCESS, but Candidate-added checks and PR Exact Candidate were SKIPPED and required coverage rows remain absent. Card 0428-351 is Blocked by existing 0428-422. No duplicate follow-up is needed. Keep this card Blocked by 0428-351 until it is accepted; then add the rows to this same PR and obtain exact-head qualification.
+The prepared handoff for this claim is resolved by existing follow-up card 0428-351, which owns the shared coverage-catalog dependency needed by PR #1932. Current PR #1932 is OPEN at `63ef9f34e7136b2bcdc2d51c3d6789c4a5dd0f71`; exact-head run 46832186386 is terminal SUCCESS, but Candidate-added checks and PR Exact Candidate were SKIPPED and required coverage rows remain absent. Card 0428-351 is Blocked by existing 0428-422. No duplicate follow-up is needed. Keep this card Blocked by 0428-351 until it is accepted; then add the rows to this same PR and obtain exact-head qualification.
 
 ## Current qualification
 

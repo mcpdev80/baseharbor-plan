@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: "t1232-engine-probe (Qwen3.6; owner-directive, prior=o261 dead)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/master/evidence/boar
 
 - [x] t-20261030-podman-quadlet-engine-probe · CI: podman-quadlet job probes Docker engine context (fail-closed on podman runner) #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** t1232-engine-probe (Qwen3.6; owner-directive, prior=o261 dead)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1231](https://github.com/mcpdev80/baseharbor/pull/1231), [baseharbor#1241](https://github.com/mcpdev80/baseharbor/pull/1241)  
     **Blocker:** CI-hosted Qualifier wartet auf gemergtes \#1225/\#1226 (Cutover-Kette, selbst an Rootless-Runner-Infra RUNBOOK 6.2 gebunden). Engine-Probe lokal PASS (o265 34e60037, q1242 e4464b68).  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/master/evidence/board-2026-10-30/o261.md)  
@@ -34,7 +34,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/master/evidence/boar
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** t1232-engine-probe (Qwen3.6; owner-directive, prior=o261 dead)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1231](https://github.com/mcpdev80/baseharbor/pull/1231), [baseharbor#1241](https://github.com/mcpdev80/baseharbor/pull/1241)  
 **Source:** 

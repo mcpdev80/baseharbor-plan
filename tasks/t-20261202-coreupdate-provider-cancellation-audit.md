@@ -7,7 +7,7 @@ areas: [runtime, deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether RunNativeProviderUpdates should honor its caller's context or intentionally detach provider updates from…"
@@ -31,7 +31,7 @@ Determine whether `RunNativeProviderUpdates` should honor its caller's context o
 
 - [x] t-20261202-coreupdate-provider-cancellation-audit · 0428 runtime: assess native provider update cancellation semantics #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/deployment #area/runtime #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/coreupdate/provider_driver.go#L46-L116), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-410-coreupdate-provider-cancellation-audit.md)  
     <!-- /generated:card -->
 
@@ -39,7 +39,7 @@ Determine whether `RunNativeProviderUpdates` should honor its caller's context o
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

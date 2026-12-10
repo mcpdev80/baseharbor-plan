@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w21-pr1702-0428-142-compat
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "validate and PR · Draft Go · cli- stop failing on missing runner tools, so a PR that only changes product code can reach a…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1754", "https://github.c
 
 - [x] t-20261122-ci-cells-missing-runner-prerequisites · 0428-229 · Provision the runner prerequisites the two PR CI cells already require #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w21-pr1702-0428-142-compat · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1754](https://github.com/mcpdev80/baseharbor/pull/1754)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1754), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/ci-cells-shells/review-1754-head0975e671.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/ci-cells-shells/review-1754-headacd8dd95.md), [proof 4](https://github.com/mcpdev80/baseharbor/commit/82825e95a6f6083702d0ba5401d97f356085c722)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1754", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w21-pr1702-0428-142-compat  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1754](https://github.com/mcpdev80/baseharbor/pull/1754)  
 **Source:** 

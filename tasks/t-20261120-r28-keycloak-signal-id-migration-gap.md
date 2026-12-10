@@ -12,7 +12,7 @@ parent: ""
 depends_on: []
 blocked_by: []
 superseded_by: []
-owner: w168-pr0428-168-signal-mig-r3
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -26,7 +26,7 @@ wait_reason: ""
 
 - [x] t-20261120-r28-keycloak-signal-id-migration-gap · migrate un-prefixed keycloak registrations #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/capability #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w168-pr0428-168-signal-mig-r3  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1709](https://github.com/mcpdev80/baseharbor/pull/1709)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/bughunt-keycloak-signal-scope/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44692628196), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44699615600), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44700696085), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1709-0428-168-r2.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1709-0428-168-r3.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/pr-sweep/continuation-2026-11-20.md), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1709), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1709-0428-168-r4.md), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/44704834012), [proof 11](https://github.com/mcpdev80/baseharbor/commit/681700ca66f3619998e24bbfd71bc86912cf38ec)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ wait_reason: ""
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-r28-provider-signal-id-scope-inconsistency](t-20261120-r28-provider-signal-id-scope-inconsistency.md), [t-20261120-r28-signal-id-normalization-collision](t-20261120-r28-signal-id-normalization-collision.md)  
-**Owner:** w168-pr0428-168-signal-mig-r3  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1709](https://github.com/mcpdev80/baseharbor/pull/1709)  
 **Source:** 

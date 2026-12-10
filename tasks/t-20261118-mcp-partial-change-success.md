@@ -3,7 +3,7 @@ id: t-20261118-mcp-partial-change-success
 release: v0.4.28
 repos: [mcpdev80/baseharbor]
 depends_on: []
-owner: w1-lane-5584d84a (0428-120)
+owner: ""
 kanban_status: closed
 card_number: 0428-120
 card_short_title: MCP/HTTP edit path must fail
@@ -19,7 +19,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1688"]
 
 - [x] t-20261118-mcp-partial-change-success · MCP/HTTP edit path must fail loud on partial provider-change result #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w1-lane-5584d84a (0428-120)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1688](https://github.com/mcpdev80/baseharbor/pull/1688)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1688)  
     <!-- /generated:card -->
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1688"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w1-lane-5584d84a (0428-120)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1688](https://github.com/mcpdev80/baseharbor/pull/1688)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 version: ""
 parent: ""
-owner: "Codex (Owner CI simplification 2026-11-03)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Owner explicitly authorizes complete removal of gate manifests, CI evidence collection/reverification, receipt approval/shadow…"
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1345, https://github.com/
 
 - [x] t-20261103-ci-plain-checks · CI: remove evidence verification and keep normal checks plus commit receipts #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Owner CI simplification 2026-11-03) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1345](https://github.com/mcpdev80/baseharbor/pull/1345), [baseharbor#1346](https://github.com/mcpdev80/baseharbor/pull/1346), [baseharbor-demo#127](https://github.com/mcpdev80/baseharbor-demo/pull/127), [baseharbor-console#16](https://github.com/mcpdev80/baseharbor-console/pull/16), [baseharbor-node-connector#18](https://github.com/mcpdev80/baseharbor-node-connector/pull/18)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1345), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1346), [proof 3](https://github.com/mcpdev80/baseharbor-demo/pull/127), [proof 4](https://github.com/mcpdev80/baseharbor-console/pull/16), [proof 5](https://github.com/mcpdev80/baseharbor-node-connector/pull/18)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1345, https://github.com/
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [core-766](core-766-cleanup-orphaned-owned-runtime-resources.md), [core-815](core-815-tests-greenfield-stacks-native-runtimes.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md), [t-20261022-r27-ci-authority](t-20261022-r27-ci-authority.md), [t-20261022-r27-ci-delivery](t-20261022-r27-ci-delivery.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md), [t-20261103-ci-routing-audit](t-20261103-ci-routing-audit.md)  
-**Owner:** Codex (Owner CI simplification 2026-11-03)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1345](https://github.com/mcpdev80/baseharbor/pull/1345), [baseharbor#1346](https://github.com/mcpdev80/baseharbor/pull/1346), [baseharbor-demo#127](https://github.com/mcpdev80/baseharbor-demo/pull/127), [baseharbor-console#16](https://github.com/mcpdev80/baseharbor-console/pull/16), [baseharbor-node-connector#18](https://github.com/mcpdev80/baseharbor-node-connector/pull/18)  
 **Source:** 

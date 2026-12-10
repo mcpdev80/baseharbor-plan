@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: coord-welle4-rest (wartet Owner)
+owner: ""
 kanban_lane: closed
 kanban_summary: "The runtime-broker Compose container reaches readiness in time: app apply's /readyz wait no longer times out because the broker…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1287/merge@6ddef0ff", "h
 
 - [x] t-20261102-broker-ready3-widen-readiness-grace · Widen broker readiness grace to the established healthcheck pattern #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4-rest (wartet Owner)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1287](https://github.com/mcpdev80/baseharbor/pull/1287)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1287/merge@6ddef0ff), [proof 2](https://github.com/mcpdev80/baseharbor/issues/1287)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1287/merge@6ddef0ff", "h
 **State:** dropped  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** coord-welle4-rest (wartet Owner)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1287](https://github.com/mcpdev80/baseharbor/pull/1287)  
 **Source:** 

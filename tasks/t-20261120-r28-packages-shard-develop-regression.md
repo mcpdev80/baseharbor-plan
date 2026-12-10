@@ -7,7 +7,7 @@ areas: [ci, observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w207-0428-202-lokifix
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -28,7 +28,7 @@ superseded_by: t-20261121-loki-verify-probe
 
 - [x] t-20261120-r28-packages-shard-develop-regression · packages shard red on develop #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w207-0428-202-lokifix  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1732](https://github.com/mcpdev80/baseharbor/pull/1732)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/packages-shard-develop-regression/round-2.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ superseded_by: t-20261121-loki-verify-probe
 **State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-env-policy](t-20261114-r28-cli2-env-policy.md)  
-**Owner:** w207-0428-202-lokifix  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1732](https://github.com/mcpdev80/baseharbor/pull/1732)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [lifecycle,dx]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: "cg-s3"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: The two-stage interactive consent behavior and fail-closed refusal paths are covered by the merged CI regression test. Native…
@@ -30,7 +30,7 @@ The two-stage interactive consent behavior and fail-closed refusal paths are cov
 
 - [x] t-20261108-bughunt-0427-shared-core-machine-consent · 0427-123 · App up/down haengt an machine-consent #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/dx #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** cg-s3 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1445](https://github.com/mcpdev80/baseharbor/pull/1445), [baseharbor#1446](https://github.com/mcpdev80/baseharbor/pull/1446)  
     **Evidence:** [proof 1](https://github.com/marcel/dev/baseharbor/commit/db06f01e9), [proof 2](https://github.com/mcpdev80/baseharbor/commit/db06f01e9), [proof 3](https://github.com/mcpdev80/baseharbor/commit/1446), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1446), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/42431899984)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ The two-stage interactive consent behavior and fail-closed refusal paths are cov
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** cg-s3  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1445](https://github.com/mcpdev80/baseharbor/pull/1445), [baseharbor#1446](https://github.com/mcpdev80/baseharbor/pull/1446)  
 **Source:** 

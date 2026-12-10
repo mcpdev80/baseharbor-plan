@@ -8,7 +8,7 @@ areas: [coordination, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Codex (Owner-directed wait-card closeout, 2026-11-21)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -27,7 +27,7 @@ created: 2026-11-19
 
 - [x] t-20261119-r28-window-integrity-verify · fensterstand gegen abnahmebelege pruefen #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/coordination #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Owner-directed wait-card closeout, 2026-11-21)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/window-integrity/verify-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/window-integrity/verify-2.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ created: 2026-11-19
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex (Owner-directed wait-card closeout, 2026-11-21)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -66,4 +66,3 @@ zurueckgesetzt auf planned: der einzige freie sitz (laptop:2) ging an die korrek
 
 Read-only closeout complete. Per-card exact PR head, merge blob, regression, selected gate and hosted run are in evidence/window-integrity/verify-2.md. Original broader findings and V4–V6 remain in verify-1.md. #1697 still has a review-verdict SHA gap; the old #1684 formatting failure was fixed, while its current failures are shared auth/Loki/native gates. Handoff to Maintainer review; no product change or merge.
 
-Werkzeug-Hinweis: die Ablaufe dieser Karte werden von Coordinator-Skripten getragen; Werkzeug-Details und -Fehler laufen im Tooling-Repo https://github.com/mcpdev80/codeman-coordinator-tooling, nicht als Produktkarten.

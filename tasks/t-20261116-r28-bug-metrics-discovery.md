@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w162-0428-290-pr1832-requal
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Wizard found /metrics from a Bruno file and defaulted to caddy; generated source caddy:8080/metrics is not supported by Compose…"
@@ -27,7 +27,7 @@ resolution: accepted
 
 - [x] t-20261116-r28-bug-metrics-discovery · Validate metrics source mapping #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w162-0428-290-pr1832-requal · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1832](https://github.com/mcpdev80/baseharbor/pull/1832)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1832)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ resolution: accepted
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w162-0428-290-pr1832-requal  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1832](https://github.com/mcpdev80/baseharbor/pull/1832)  
 **Source:** 

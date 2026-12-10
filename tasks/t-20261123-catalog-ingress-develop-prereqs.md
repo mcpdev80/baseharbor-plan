@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Owner (#1790 owner-merge) / f0f6c8b4
+owner: Owner
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One develop-only catalog PR registers the base rows that Trusted Plan needs to admit already-existing product sources in #1753…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/c6a7138ce2bf7de88f45f2
 
 - [x] t-20261123-catalog-ingress-develop-prereqs · Catalog ingress: register existing-path sources in develop base catalog #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Owner (\#1790 owner-merge) / f0f6c8b4  
+    **Owner:** Owner  
     **PR:** [baseharbor#1790](https://github.com/mcpdev80/baseharbor/pull/1790)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/c6a7138ce2bf7de88f45f2a68e5168c835601a16)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/c6a7138ce2bf7de88f45f2
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Owner (#1790 owner-merge) / f0f6c8b4  
+**Owner:** Owner  
 **Priority:** not set  
 **PRs:** [baseharbor#1790](https://github.com/mcpdev80/baseharbor/pull/1790)  
 **Source:** 

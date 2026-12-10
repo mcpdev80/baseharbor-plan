@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w632-0428-421-421diag
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine why PR #1868 still fails PR · Candidate-added checks after the trusted-base candidate dispatcher correction in PR…"
@@ -30,7 +30,7 @@ evidence:
 
 - [x] t-20261202-pr1868-postfix-gate-declaration · Diagnose PR #1868's post-fix candidate-gate declaration failure #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w632-0428-421-421diag · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1868), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46832014022), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-326-sync.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1924), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
-**Owner:** w632-0428-421-421diag  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868)  
 **Source:** 
@@ -64,7 +64,7 @@ Determine why PR #1868 still fails `PR · Candidate-added checks` after the trus
 - Cite the artifact fields and source lines that explain how the two gate IDs enter `selected`, `base_selected`, `trusted`, and `missing` for this run.
 - State whether the prior diagnosis remains correct, is incomplete, or is superseded, with evidence for the distinction.
 - Recommend exactly one next action with its owner and file boundary, or document why no further action is warranted.
-- Save a redacted report at `coordinator/evidence/handoff-2026-12-02/0428-421-pr1868-postfix-declaration.md` and send Luna a short V2 handoff.
+- Save a redacted report and send a short handoff for Plan publication.
 
 ## Required checks
 
@@ -74,7 +74,7 @@ None. This is read-only diagnosis; no tests, builds, Hosted CI runs, runtime wor
 
 - Owned files or areas: none; GitHub run artifacts, PR metadata, and source inspection only.
 - Dependencies: `t-20261201-trusted-base-candidate-gate-routing` (0428-367) is accepted and merged; no other task is a prerequisite.
-- Evidence output: `coordinator/evidence/handoff-2026-12-02/0428-421-pr1868-postfix-declaration.md` in the coordinator handoff area; Luna publishes Plan evidence after handoff.
+- Evidence output: a redacted report in the handoff area; Plan evidence is published after handoff.
 
 ## Handoff
 

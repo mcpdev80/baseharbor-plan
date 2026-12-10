@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-0427-178-rebase
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Selection reconciles issuer state the way the read path already does (status works): either re-establishes/derives the issuer…"
@@ -26,7 +26,7 @@ resolution: accepted
 ---
 - [x] t-20261108-bughunt-use-activate-issuer-failclosed · Bug Hunt v0.4.27: Select fails without issuer #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-0427-178-rebase · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1489](https://github.com/mcpdev80/baseharbor/pull/1489), [baseharbor#1510](https://github.com/mcpdev80/baseharbor/pull/1510)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/vm-bughunt/hx3.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ resolution: accepted
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** lane-0427-178-rebase  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1489](https://github.com/mcpdev80/baseharbor/pull/1489), [baseharbor#1510](https://github.com/mcpdev80/baseharbor/pull/1510)  
 **Source:** 

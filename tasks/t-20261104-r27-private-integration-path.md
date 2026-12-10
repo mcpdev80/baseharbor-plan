@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle4 (Lane w166, freigegeben)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1379"]
 
 - [x] t-20261104-r27-private-integration-path · Betrieb: ein privater Prüfstapel muss ohne geteilte Dienste auskommen #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w166, freigegeben)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1379](https://github.com/mcpdev80/baseharbor/pull/1379)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1379)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1379"]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-welle4 (Lane w166, freigegeben)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1379](https://github.com/mcpdev80/baseharbor/pull/1379)  
 **Source:** 

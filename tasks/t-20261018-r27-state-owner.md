@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: high
-owner: Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive)
+owner: Owner
 kanban_lane: closed
 kanban_summary: Bind existing deployment/provider state to the selected installation and server-owned durable root. Workstation paths are…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/41991822834", "h
 
 - [x] t-20261018-r27-state-owner · State: enforce installation-owned deployment storage #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/state #kind/task
     <!-- generated:card -->
-    **Owner:** Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive) · **Priority:** high  
+    **Owner:** Owner · **Priority:** high  
     **PR:** [baseharbor#1347](https://github.com/mcpdev80/baseharbor/pull/1347)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/41991822834), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1347)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/41991822834", "h
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md), [t-20261022-r27-ci-authority](t-20261022-r27-ci-authority.md)  
 **Required by:** [t-20261018-r27-app-binding](t-20261018-r27-app-binding.md), [t-20261018-r27-management-host](t-20261018-r27-management-host.md), [t-20261018-r27-mutation-lock](t-20261018-r27-mutation-lock.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md)  
-**Owner:** Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive)  
+**Owner:** Owner  
 **Priority:** high  
 **PRs:** [baseharbor#1347](https://github.com/mcpdev80/baseharbor/pull/1347)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

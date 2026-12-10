@@ -7,7 +7,7 @@ areas: [cli, observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex (w120)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Both Perses status faces now report live evaluator health only after confirming the runtime stamp matches the resolved…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1831", "https://github.c
 
 - [x] t-20261124-r28-alert-evaluator-live-health-wiring · VerifyPersesAlertEvaluatorHealth has no CLI/MCP caller and the applied alert face derives from the manifest alone, so applied-but-failing reads as configured_unverified. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex (w120)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1831](https://github.com/mcpdev80/baseharbor/pull/1831)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1831), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45468539868), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45469392236), [proof 4](https://github.com/mcpdev80/baseharbor/commit/d0a6f370bdab87386819b61c0a85ae64e7814caf)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1831", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261119-r28-perses-alert-verifier-caller-wiring](t-20261119-r28-perses-alert-verifier-caller-wiring.md)  
-**Owner:** Codex (w120)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1831](https://github.com/mcpdev80/baseharbor/pull/1831)  
 **Source:** 

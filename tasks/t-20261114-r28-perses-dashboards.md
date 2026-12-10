@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w208-0428-082-dashboards
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Create native Perses infrastructure dashboards with verified metrics and explicit missing-signal behavior.
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44895755773", "h
 
 - [x] t-20261114-r28-perses-dashboards · Perses infrastructure dashboards #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** w208-0428-082-dashboards · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1665](https://github.com/mcpdev80/baseharbor/pull/1665)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44895755773), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1665)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44895755773", "h
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md), [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** w208-0428-082-dashboards  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1665](https://github.com/mcpdev80/baseharbor/pull/1665)  
 **Source:** 

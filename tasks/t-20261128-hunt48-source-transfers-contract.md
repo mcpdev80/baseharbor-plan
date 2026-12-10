@@ -65,7 +65,7 @@ At head `692efd1ea8e97acc335f5bdd8ea0c0a71812327a`, [run 46880827912](https://gi
 
 ## Historical PO disposition — V2 3233/3236 (2026-12-02; catalog hold superseded)
 
-The German mirror correction is complete on PR #1879 head `ad4db5cd6b090a408f79f90195cfb6eeaed8e286`. Terminal run `46886067661` confirms `documentation-audit` SUCCESS and `PR · Affected Go packages` SUCCESS; `PR · Candidate-added checks` and `PR Selected Checks` fail only because trusted-base declarations for `atomic/docker/data-capabilities` remain unresolved under 0428-351/#1901. Worker evidence and END_BLOCKED record are preserved at `coordinator/evidence/handoff-2026-12-02/w626-346-source-transfer-de-mirror.md` and `w626-346-endblocked-record.md`; w626 is released.
+The German mirror correction is complete on PR #1879 head `ad4db5cd6b090a408f79f90195cfb6eeaed8e286`. Terminal run `46886067661` confirms `documentation-audit` SUCCESS and `PR · Affected Go packages` SUCCESS; `PR · Candidate-added checks` and `PR Selected Checks` fail only because trusted-base declarations for `atomic/docker/data-capabilities` remain unresolved under 0428-351/#1901. Worker evidence and END_BLOCKED record are preserved in the handoff records; the worker is released.
 
 Decision: keep PR #1879 open and unaccepted. Clear the released worker owner and set 0428-346 to `wait` with dependency on 0428-351. Once 0428-351 is accepted and the trusted-base declaration is present, the existing dependency will promote 0428-346 back to Ready; rerun the focused package gate against the then-current exact head. Do not edit the shared catalog row from this card.
 

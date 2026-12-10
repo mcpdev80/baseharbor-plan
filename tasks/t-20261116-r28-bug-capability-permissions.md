@@ -91,10 +91,6 @@ Init J-Commerce and inspect queue default, Runtime API operation discovery and l
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 status_note: "owner-verified order 06:5xZ: #1865 ACCEPT c651db3/run 45868149534 (merge HELD under freeze, comment 7199319282); consumer chain #1864 <- #1865: requalify #1864 only after actual baseline landing + fresh consumer exact-head CI"
 
-## Handoff to Codeman (2026-11-29)
-
-PR #1864 is open at b9675cc0b6dc and behind develop. The prior handoff flags foreign commits and disjoint ancestry. Inspect the protected workspace and consider a fresh replacement branch/PR under repository rules; no force push. Preserve original evidence.
-
 ## Historical Plan acceptance disposition — 2026-11-30
 
 Plan PR #144 proposed the explicit RabbitMQ criterion above; it is recorded here without changing this card’s existing owner or wait state. Product PR #1864 remains open and requires its own current candidate and qualification.
@@ -102,7 +98,6 @@ Plan PR #144 proposed the explicit RabbitMQ criterion above; it is recorded here
 ## Superseded Plan PR disposition — 2026-11-30
 
 Plan PR [#144](https://github.com/mcpdev80/baseharbor-plan/pull/144) was closed after its intended RabbitMQ criterion was added to this current card and the unrelated old stack was separately dispositioned. Its head `1f577784798154c2edc8aee59bcdfe7fc577fea9` and branch history remain available. Product #1864 remains open and unaccepted.
-
 
 ## Luna readiness update — PR #1864 (2026-12-01)
 
@@ -128,7 +123,6 @@ Flash reports forward commit `882ad82bd3` on top of `63a2d9df51`, authored with 
 
 PR #1864 is at exact head 882ad82bd31da37e84ae8d6b78ebf2441330684e. Run 46574545161 completed success on this head; run 46571270388 completed success on parent 63a2d9df5103b5bd93fd8a76792bf4bc69a50e93. GitHub reports identical tree SHA 32db66bb8595fbc72cda078d5e6788c4a043b1a6 for both; PR Selected Checks succeeded on both. Current PR diff is exactly the four authorized files. The current run executed Docker data-capabilities successfully; Podman and HA lanes were skipped. Independent review must assess acceptance criteria and confirm skipped runtime lanes are not applicable to this wizard-only change. Do not accept or merge before independent review.
 
-
 ## Luna-Disposition nach unabhängiger Review r2 — 2026-12-01
 
 Review r2 von PR #1864 fordert Änderungen: Der geforderte Default-Wirkpfad ist noch nicht implementiert; `app_init_selection.go` setzt keinen Messaging-Queue-Default, und die Ein-Instanz-Promptlogik zeigt keinen Defaultgrund. Die vorhandenen positiven Tests tippen die Auswahl manuell. Außerdem fehlt der geforderte Hosted Red-first-Nachweis; Compile-Abwesenheit ist kein roter Lauf. Details stehen in [Review r2](../evidence/2026-12-01/0428-291-codex-review-r2.md).
@@ -137,18 +131,15 @@ Ich requeue die bestehende Karte und erweitere den Write-Set zweckgebunden um `c
 
 Red-first ist Hosted-only: zuerst die deterministische Regression als Test-only Vorwärtscommit auf demselben PR-Kandidaten, passenden Hosted-Lauf bis terminal beobachten und den exakten Baseline-FAIL belegen; danach die Produktkorrektur in demselben PR und frische Hosted-Prüfungen auf dem exakten End-Head. Keine lokalen Tests, kein Force-Push/Cherry-pick, kein PR-Accept oder Merge. PR #1864 bleibt der einzige Kandidat.
 
-
 ## Luna-Disposition r3 — 2026-12-01
 
 Flash verifizierte w507-END, #1864 exact head `84c687ea2f192a45a355da0f47fd6a2c76b50d6d` und Hosted run `46629234705` success einschließlich cli-0 und `PR Selected Checks` (Integration 15368). Baseline run `46623215330` ist am Test-only head `df004aae73` rot an `TestMessagingQueuePreselectsOnDefaultNoManualEntry`; damit ist die Hosted red-first-/candidate-green-Kette dokumentiert. Karte geht zur unabhängigen r3-Prüfung auf `review`; noch keine Akzeptanz oder Merge. Die Worker-Akte enthält außerdem widersprüchliche Angaben zu lokalen Testausführungen (`go test`/Red-Proof trotz Hosted-only-Regel); dieser Prozessbefund ist ausdrücklich Teil der Review-Eingabe und lokale Resultate zählen nicht als Evidence. Vollständige Akte: [w507 r3 handoff](../evidence/2026-12-01/0428-291-w507-r3-handoff.md).
-
 
 ## Current normal-base candidate — 2026-12-04
 
 The previous candidate `8ef35402eefc751ea5c6d6d0f1f6d0b499c77599` passed exact run [47276530709](https://github.com/mcpdev80/baseharbor/actions/runs/47276530709), including CLI checks and both Native and Atomic Docker/Podman data-capabilities. It is now strictly behind the merged #1952 scheduler update at `9805f259044f00843f787fea3874c2a1f0009d25`; do not use that green run as current-head qualification.
 
 Historical pre-merge candidate status: #1864 was OPEN at `1a077d3213f9d4c3ae8d2c205fd58b9c1f9391db` on base `9805f259044f00843f787fea3874c2a1f0009d25`, with Hosted run [47282630925](https://github.com/mcpdev80/baseharbor/actions/runs/47282630925) pending. This state was superseded by the verified merge and terminal run recorded below.
-
 
 ## Stage A — merged candidate in Review — 2026-12-04
 
@@ -159,7 +150,6 @@ Exact PR run [47282630925](https://github.com/mcpdev80/baseharbor/actions/runs/4
 Independent product review approved the same four product-file blobs in the final PR head; the final test-file adjustment is the independently approved fixture-only change `15524fba6bc668d0a54e6a1260bba238c4fa4522`, whose test blob matches this head exactly. It removes an ambiguous synthetic third Compose service and tightens the intended two-workload assertions. The older 0428-379 gate-diagnosis card remains historical and is not treated as product acceptance evidence.
 
 Stage A recorded Review only, with `merge_heads` bound to the full PR head above. Stage B then wrote the live GitHub witness and completed the scoped acceptance below.
-
 
 ## Stage B — live merge witness and acceptance — 2026-12-04
 

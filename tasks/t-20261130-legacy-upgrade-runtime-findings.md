@@ -7,7 +7,7 @@ areas: [cli, ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w437-0428-359-legacytriage
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Make an explicit current disposition for the independent findings preserved from historical Plan PRs #133 and #139, so relevant…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [x] t-20261130-legacy-upgrade-runtime-findings · Triage preserved legacy upgrade and runtime findings #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** w437-0428-359-legacytriage · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/README.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/legacy-task-disposition/current-triage.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w437-0428-359-legacytriage  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

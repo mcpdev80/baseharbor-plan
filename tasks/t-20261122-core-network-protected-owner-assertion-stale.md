@@ -7,7 +7,7 @@ areas: [testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: owner (#1766) / coord (closeout)
+owner: Owner
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1766", "https://github.c
 
 - [x] t-20261122-core-network-protected-owner-assertion-stale · Static test asserts protected-owner while product emits a valid longer core/shared-backend owner diagnostic #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** owner (\#1766) / coord (closeout) · **Priority:** high  
+    **Owner:** Owner · **Priority:** high  
     **PR:** [baseharbor#1766](https://github.com/mcpdev80/baseharbor/pull/1766)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1766), [proof 2](https://github.com/mcpdev80/baseharbor/commit/64eab13e23f)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1766", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** owner (#1766) / coord (closeout)  
+**Owner:** Owner  
 **Priority:** high  
 **PRs:** [baseharbor#1766](https://github.com/mcpdev80/baseharbor/pull/1766)  
 **Source:** 

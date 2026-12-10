@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (Maintainer disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify…"
@@ -27,7 +27,7 @@ kanban_followup_needed: ""
 
 - [x] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (Maintainer disposition) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv), [proof 4](https://github.com/mcpdev80/baseharbor/tree/df7b974c0a3c4dc67d7595465f27bc710509acb8/.github/workflows)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ kanban_followup_needed: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (Maintainer disposition)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

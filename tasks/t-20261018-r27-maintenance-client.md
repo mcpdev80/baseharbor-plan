@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: lane-0427-034-maintenance-r6
+owner: ""
 kanban_lane: closed
 kanban_summary: Route update/backup/restore/destroy through the selected authority and existing lifecycle/consent owners. Archive…
 kanban_status: closed
@@ -28,7 +28,7 @@ wait_reason: ""
 
 - [x] t-20261018-r27-maintenance-client · CLI: submit maintenance operations without workstation path assumptions #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/remote #kind/task
     <!-- generated:card -->
-    **Owner:** lane-0427-034-maintenance-r6 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1428](https://github.com/mcpdev80/baseharbor/pull/1428)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/419b0211317bab63cb0fa66d07892488685d3ed8)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ wait_reason: ""
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
 **Required by:** [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-team-proof](t-20261018-r27-team-proof.md)  
-**Owner:** lane-0427-034-maintenance-r6  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1428](https://github.com/mcpdev80/baseharbor/pull/1428)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

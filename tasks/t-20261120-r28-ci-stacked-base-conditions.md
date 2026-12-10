@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex (baseharbor-pr-sweep-fortsetzen)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44735405029"]
 
 - [x] t-20261120-r28-ci-stacked-base-conditions · CI: stacked PRs on cli2-*/w0* base branches get no exact-head checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (baseharbor-pr-sweep-fortsetzen)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1594](https://github.com/mcpdev80/baseharbor/pull/1594), [baseharbor#1615](https://github.com/mcpdev80/baseharbor/pull/1615)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44735405029)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44735405029"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex (baseharbor-pr-sweep-fortsetzen)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1594](https://github.com/mcpdev80/baseharbor/pull/1594), [baseharbor#1615](https://github.com/mcpdev80/baseharbor/pull/1615)  
 **Source:** 

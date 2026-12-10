@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle4 (Lanes w90 bis cx06)
+owner: ""
 kanban_lane: closed
 kanban_summary: Validate version/trust/installation/scope before any writes; transactional import and explicit conflicts. Default export…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261018-r27-profile-codec · Profiles: import and export non-secret connection metadata #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lanes w90 bis cx06) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1363](https://github.com/mcpdev80/baseharbor/pull/1363)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/profile-codec/review-1363e.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e444ae1171), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/profile-codec/round-6.md)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-profile-contract](t-20261018-r27-profile-contract.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md), [t-20261018-r27-onboarding-wizard](t-20261018-r27-onboarding-wizard.md), [t-20261018-r27-secure-export](t-20261018-r27-secure-export.md)  
-**Owner:** coord-welle4 (Lanes w90 bis cx06)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1363](https://github.com/mcpdev80/baseharbor/pull/1363)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -101,8 +101,7 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 ## Handoff 2026-11-04 (Runde 4, Kandidatenstand)
 - Kopf 952299b5a7, develop ecbb8854 ist Vorfahr, Gatebild terminal 10 grün / 0 rot / 10 übersprungen
   (Documentation-Audit und ausgewählte Prüfungen nach der Spezifikationsangleichung grün).
-- Prüfauftrag für diesen Kopf ist geschrieben und läuft, sobald der Abnahmekanal frei ist
-  (coordinator/missions/codex-r1363c.txt).
+- The review assignment for this head is written and runs as soon as the acceptance channel is free.
 
 ## Review-Rueckruf 2026-11-04 (Codex review-1363c, verdict REJECT)
 - Kanonische Datensatzversion war nur an Aufruferargumente gekoppelt, nicht Pflicht in Export und Import.

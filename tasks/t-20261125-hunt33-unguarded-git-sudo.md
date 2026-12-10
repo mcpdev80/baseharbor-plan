@@ -106,7 +106,7 @@ Cast from H-V33-01 in `evidence/r28-welle6-2026-11-26/bughunt-hv33-runner-census
 
 ## Lane pause receipt — 2026-11-30
 
-Flash reported that session 6d7767e4 had already changed only `internal/development/pinned_git_archive.go` and `cmd/baha/dev_hosts.go` before the protocol hold, with no tests, commit, or push. Luna verified the isolated worktree `/home/marcel/dev/baseharbor-ecosystem/w426-0428-294-gitguards`: branch `lane-0428-294-gitguards`, HEAD and merge base both `5d7386ffed4531afe264a4195271cd19f9c5cb73`, lane-local Git identity `w426-0428-294-gitguards`, exactly those two modified paths. The session is currently idle. Changes are preserved; no cleanup or reset was performed. Resume only after the lane is live, sends a fresh CLAIM_READY and receives renewed GO.
+Flash reported that session 6d7767e4 had already changed only `internal/development/pinned_git_archive.go` and `cmd/baha/dev_hosts.go` before the protocol hold, with no tests, commit, or push. The coordinator verified the isolated worktree: branch `lane-0428-294-gitguards`, HEAD and merge base both `5d7386ffed4531afe264a4195271cd19f9c5cb73`, lane-local Git identity `w426-0428-294-gitguards`, exactly those two modified paths. The session is currently idle. Changes are preserved; no cleanup or reset was performed. Resume only after the lane is live, sends a fresh CLAIM_READY and receives renewed GO.
 
 2026-11-30: fresh CLAIM_READY v3 independently checked. Worktree-only user.name/email both identify w426; HEAD equals origin/develop 5d7386ff; exactly the two scoped guard files remain modified; no remote ref. Flash may issue GO.
 

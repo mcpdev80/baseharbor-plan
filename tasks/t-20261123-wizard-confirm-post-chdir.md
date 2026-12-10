@@ -7,7 +7,7 @@ areas: ["cli"]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Coordinator (owner-merge) / 584cca00
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1798"]
 
 - [x] t-20261123-wizard-confirm-post-chdir · Bug (hunt H-P1): Wizard UX: candidate-confirm fires after chdir into new project (clarity) #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (owner-merge) / 584cca00  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1798](https://github.com/mcpdev80/baseharbor/pull/1798)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1798)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1798"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Coordinator (owner-merge) / 584cca00  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1798](https://github.com/mcpdev80/baseharbor/pull/1798)  
 **Source:** 

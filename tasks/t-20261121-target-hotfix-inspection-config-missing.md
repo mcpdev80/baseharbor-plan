@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-220-hottarget
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "collectTargetInspection after the hotfix command path returns the configured target instead of failing with target \"edge-a\" is…"
@@ -30,7 +30,7 @@ superseded_by: ""
 
 - [x] t-20261121-target-hotfix-inspection-config-missing · 0428-220 target hotfix inspection reports the target as unconfigured in CI #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** 0428-220-hottarget · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/target-hotfix-inspection/round-1.md), [proof 3](https://github.com/mcpdev80/baseharbor/commit/e6c199e7b7dd7d076a776d11c3ba16f25e59c254), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md)  
     <!-- /generated:card -->
 
@@ -38,7 +38,7 @@ superseded_by: ""
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261121-all-targets-config-loss](t-20261121-all-targets-config-loss.md)  
-**Owner:** 0428-220-hottarget  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 

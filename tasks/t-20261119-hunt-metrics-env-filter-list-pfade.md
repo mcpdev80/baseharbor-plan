@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-121 (END akzeptiert, sitz entlassen, abnahme beauftragt)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261119-hunt-metrics-env-filter-list-pfade · Environment-Filter wirkt nicht auf alle list-Pfade (caller-side prefix workaround only) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-121 (END akzeptiert, sitz entlassen, abnahme beauftragt)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1691](https://github.com/mcpdev80/baseharbor/pull/1691)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/env-filter-fix/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1691-route2-review.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/env-filter-fix/fix-4.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1691-anchor-recheck.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1691), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1691#issuecomment-7005246254), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/44495408370), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/44495408370/job/135465056267), [proof 9](https://github.com/mcpdev80/baseharbor/pull/1691#issuecomment-7006167759), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/44503654267), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/44503654267/job/135494319127), [proof 12](https://github.com/mcpdev80/baseharbor/pull/1691#issuecomment-7006544772), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/44506393063), [proof 14](https://github.com/mcpdev80/baseharbor/pull/1691#issuecomment-7006780126), [proof 15](https://github.com/mcpdev80/baseharbor/actions/runs/44506393063/job/135499103544), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/44512393468), [proof 17](https://github.com/mcpdev80/baseharbor/pull/1691#issuecomment-7007503951), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/44512393468/job/135523754447), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/44516157576), [proof 20](https://github.com/mcpdev80/baseharbor/actions/runs/44516157576/job/135536735403), [proof 21](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-review-wave/1691-0428-121-r6.md), [proof 22](https://github.com/mcpdev80/baseharbor-plan/blob/eeaaf95e62f4bef5f2d69a0c064159f39f72c4d3/evidence/r28-welle4-2026-11-19/codex-review-wave/1691-0428-121-r6.md), [proof 23](https://github.com/mcpdev80/baseharbor-plan/blob/7d6c02d6c41ab1ef7c35587ae7b8579384ab7ff7/evidence/r28-welle4-2026-11-19/codex-review-wave/1691-0428-121-r6.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-121 (END akzeptiert, sitz entlassen, abnahme beauftragt)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1691](https://github.com/mcpdev80/baseharbor/pull/1691)  
 **Source:** 
@@ -107,7 +107,7 @@ Independent review at exact head f28b97a53870bb3f5cb5c90618dea977df3f1c2b: CI ru
 
 r5 angesetzt wegen PR-kommentar 7005246254: head f28b97a53 ist terminal SUCCESS (workflow policy, native/trusted plan, source format, candidate, build/vet, 6 go-unit shards, focused Python, ausgewaehlte runtime-identity/observability-zellen; 13 skipped = release-/HA-/main-pfade) — aber TestRoute2AnchorRuleTable prueft nur projectTokenFromID, und an der caller-sichtbaren schaerfe fehlen die List-aussagen fuer die zwei kollidierenden anker-faelle: (demo, bh-local-demo-prod-west, 'west') => AUSGESCHLOSSEN, (demo-prod, selben projekt, 'west') => SICHTBAR, (my-app, bh-prod-my-app-dev, dev/prod) => sichtbar/ausgeschlossen, plus mutations-kontrolle. ohne produkt-logik zu aendern; dann exact-head CI + akte fix-5.md. #1695/#1692 bleiben seriell dahinter
 
-Korrekturrunde r5 ist live auf Codeman-Session 43911492. Der Review-Hold aus Comment 7005246254 bleibt: caller-visible List/ListLogs-Matrix ergänzen, dann ready head + exakte Required Checks + erneute Review. #1695/#1692 bleiben seriell dahinter.
+Korrekturrunde r5 ist live auf worker session 43911492. Der Review-Hold aus Comment 7005246254 bleibt: caller-visible List/ListLogs-Matrix ergänzen, dann ready head + exakte Required Checks + erneute Review. #1695/#1692 bleiben seriell dahinter.
 
 live-reviewer-befund AN DIE LANE weitergegeben und von MIR im worktree bestaetigt (datei internal/observability/envfilter_route5_listseam_test.go): faelle (a)/(b) waren trivial — zeilen 29/33 Class=SourceApplication + Target 'bhm-abc:9464' (legacy metrics-pfad, laeuft NICHT durch projectTokenFromID/trailingProjectEnvironment) und zeilen 42/50 List(...,false,false,false,'west') / ListLogs(...,false,false,'west'): die app-quellen sind VOR der sichtbarkeits-pruefung abgeschaltet, (a) besteht durch nichts, (b) kann nie enthalten sein. befehl: (a)/(b) auf echte provider-fixtures wie in (c)/(d) ab zeile 114 (Class=SourceApplicationProvider, Target=RuntimeTarget('bh-local-demo-prod-west','prometheus'), provider-foermige ID, includeApplicationProviders=true), same-project-vergleich demo (ausgeschlossen) vs demo-prod (enthalten) bei requested 'west', my-app dev/prod und mutations-kontrolle behalten, zusatzlich je fall eine nachweis-zeile, dass projectTokenFromID das fixture mit 'prod-west',true loest (nicht der metrics-pfad). dann gofmt / fokus-test / readability-audit / build / vet / hopf / push (ancestor auf f28b97a53) / exact-head CI terminal / akte fix-5.md. KEIN commit vorher, keine neue lane
 

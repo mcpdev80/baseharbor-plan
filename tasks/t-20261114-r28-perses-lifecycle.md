@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: 0428-084 korrektur (codeman 3ae5c022, ornith) — monoton auf develop, aggregate gruen
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Guide enable/status/disable and ownership-safe removal of optional Perses using the accepted CLI contract; preserve monitoring…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/2fd8d98dc8066b74bc2
 
 - [x] t-20261114-r28-perses-lifecycle · Perses lifecycle commands #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-084 korrektur (codeman 3ae5c022, ornith) — monoton auf develop, aggregate gruen · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1598](https://github.com/mcpdev80/baseharbor/pull/1598)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/2fd8d98dc8066b74bc2b7c121412cef3089e7ca3/evidence/r28-welle4-2026-11-19/codex-review-wave/1598-0428-084.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/c7376f916380d9d95d70e05204a10da2ef42d9b6/evidence/r28-welle4-2026-11-19/codex-review-wave/1598-0428-084-r2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/6f05b59ccf3f13065093f7848de098063548d84f/evidence/r28-welle4-2026-11-19/perses-lifecycle-hopf/fix-3.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/c23cf7586911b623cde384d8769001626a686dd8/evidence/r28-welle4-2026-11-19/perses-lifecycle-hopf/fix-4.md), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1598), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/c5927a9bb48b75ccd592c091fa7c0d49dfa1c547/evidence/r28-welle4-2026-11-19/codex-review-wave/1598-0428-084-r3.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/2fd8d98dc8066b74bc2
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-contract-seam](t-20261114-r28-perses-contract-seam.md), [t-20261114-r28-perses-runtime](t-20261114-r28-perses-runtime.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** 0428-084 korrektur (codeman 3ae5c022, ornith) — monoton auf develop, aggregate gruen  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1598](https://github.com/mcpdev80/baseharbor/pull/1598)  
 **Source:** 
@@ -85,7 +85,7 @@ hopf delivered und von mir geprueft: head 831c2bea8bd9b87aac71588353318e66d582c9
 
 END angenommen, von mir ferngeprueft: head 3852472aa5281e6f69d38cba07cfb2cd7b9db018 monoton auf da76c5cf9, merge-tree 0 konflikte, PR open/draft=false/clean, exaktkopf-lauf 44510690944 completed SUCCESS mit NULL fehljobs und 'PR Selected Checks' = success (die 'PR · Selected Runtime'/'Core-less'-zellen skipped, wie vorgesehen). kopf-folge war: 831c2bea8 documentation-classification (44499778660 FAIL, machine_documentation_test.go:48), 6e371c99b golden-record (44509535053 FAIL, contracts/machine_control_test.go:41), 3852472aa gruen. abnahme fehlt noch — CODEX-REVIEW dafuer beauftragt
 
-URTEIL REQUEST CHANGES auf dem CI-gruenen kopf 3852472aa (lauf 44510690944 SUCCESS, 'PR Selected Checks' success — CI sagt ueber diese stelle nichts: das lifecycle-convergence-gate ist invertiert, machine transports skippen den runtime-apply, direkter CLI fuehrt ihn sofort aus). rezept: cmd/baha/perses_lifecycle.go + geteilte CLI/MCP-lifecycle-tests, transport/aktions-matrix ueber enable/disable/remove, stop-kriterium 'machine transport meldet erfolg ohne apply'. MISSION vorbereitet (/var/tmp/missions/mission-084-convergence-gate.md), startet auf dem naechsten freien sitz. GRUND, warum ich sie NICHT schon jetzt dispatche: ihr schreibset teilt internal/machine/contract.go + contracts/machine/v1/control.golden.json + docs/reference/mcp.md mit der LAUFENDEN 057-lane (comm -12 gemessen) — paralleles schreiben in dieselben dateien ist ohne integrationsplan verboten (§4.3)
+URTEIL REQUEST CHANGES auf dem CI-gruenen kopf 3852472aa (lauf 44510690944 SUCCESS, 'PR Selected Checks' success — CI sagt ueber diese stelle nichts: das lifecycle-convergence-gate ist invertiert, machine transports skippen den runtime-apply, direkter CLI fuehrt ihn sofort aus). rezept: cmd/baha/perses_lifecycle.go + geteilte CLI/MCP-lifecycle-tests, transport/aktions-matrix ueber enable/disable/remove, stop-kriterium 'machine transport meldet erfolg ohne apply'. Die Korrekturmission ist vorbereitet und startet auf dem naechsten freien Sitz. GRUND, warum ich sie NICHT schon jetzt dispatche: ihr schreibset teilt internal/machine/contract.go + contracts/machine/v1/control.golden.json + docs/reference/mcp.md mit der LAUFENDEN 057-lane (comm -12 gemessen) — paralleles schreiben in dieselben dateien ist ohne integrationsplan verboten (§4.3)
 
 REQUEST-CHANGES-runde laeuft, gestartet auf dem frei gewordenen 057-sitz: das parallel-schreiben an internal/machine/contract.go + contracts/machine/v1/control.golden.json + docs/reference/mcp.md ist aufgehoben, weil 057 END_BLOCKED gemeldet und die lane entlassen ist (§4.3). kopf 3852472aa ist CI-gruen, aber das convergence-gate ist invertiert (machine transports skippen apply, direkter CLI fuehrt aus)
 

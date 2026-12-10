@@ -7,7 +7,7 @@ areas: [application]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "The anonymous Perses operator-access denial says which precondition is missing and which command to run next, so an operator…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44889694969", "h
 
 - [x] t-20261121-perses-denial-actionability · Perses anonymous denial must name the next command #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/application #kind/task
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1733](https://github.com/mcpdev80/baseharbor/pull/1733)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44889694969), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1733), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/perses-denial-actionability/round-2.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44889694969", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1733](https://github.com/mcpdev80/baseharbor/pull/1733)  
 **Source:** 

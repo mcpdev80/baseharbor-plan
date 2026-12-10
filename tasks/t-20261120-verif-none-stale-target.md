@@ -7,7 +7,7 @@ areas: [metrics, observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w205-0428-203-staletgt
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "When an already-verified metrics source switches its Verification mode to none while keeping the same source ID, the emitted…"
@@ -27,7 +27,7 @@ evidence:
 
 - [x] t-20261120-verif-none-stale-target · Stale emitted target after Verification=none switch #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w205-0428-203-staletgt · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1730](https://github.com/mcpdev80/baseharbor/pull/1730)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44892032852), [proof 2](https://github.com/mcpdev80/baseharbor/commit/b09e4a0a66a1f4160adf5162db3cfd839e483e18)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261119-r28-app-source-verification-none-ignored](t-20261119-r28-app-source-verification-none-ignored.md)  
-**Owner:** w205-0428-203-staletgt  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1730](https://github.com/mcpdev80/baseharbor/pull/1730)  
 **Source:** 

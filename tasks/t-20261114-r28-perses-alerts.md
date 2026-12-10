@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Codex (Marcel Wait sweep 2026-11-21)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Provision alert rules through the existing supported Prometheus contract and have Prometheus evaluate them; persist the alert…
@@ -30,7 +30,7 @@ evidence:
 
 - [x] t-20261114-r28-perses-alerts · Define and provision alert rules #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Marcel Wait sweep 2026-11-21) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1613](https://github.com/mcpdev80/baseharbor/pull/1613), [baseharbor#1704](https://github.com/mcpdev80/baseharbor/pull/1704)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1704), [proof 2](https://github.com/mcpdev80/baseharbor/commit/dea88c8f2caa2db93c1216c619993e444080a9d2), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44908265726), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44908259476), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44908259346)  
     <!-- /generated:card -->
@@ -40,7 +40,7 @@ evidence:
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md)  
 **Required by:** [t-20261114-r28-perses-contact-routing](t-20261114-r28-perses-contact-routing.md), [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md), [t-20261117-alert-evaluator-persistence-missing](t-20261117-alert-evaluator-persistence-missing.md), [t-20261117-hunt-signals-105](t-20261117-hunt-signals-105.md)  
-**Owner:** Codex (Marcel Wait sweep 2026-11-21)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1613](https://github.com/mcpdev80/baseharbor/pull/1613), [baseharbor#1704](https://github.com/mcpdev80/baseharbor/pull/1704)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: codex-pr-1899
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Document the provider-image and host-runtime prerequisites for the object-storage acceptance cell in the English and German…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46308208025", "h
 
 - [x] t-20261125-hunt33-cell-prereq-docs · 0428 hunt H-V33: hunt33-cell-prereq-docs #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** codex-pr-1899  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46308208025), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46378973057), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1899), [proof 4](https://github.com/mcpdev80/baseharbor/commit/939dc6a9c3e49a0530309facbd9360aff9e22ea1)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46308208025", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** codex-pr-1899  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1899](https://github.com/mcpdev80/baseharbor/pull/1899)  
 **Source:** 
@@ -91,7 +91,7 @@ Independent Codex review of head `bdd958e86db49dc9fc32462acd7e9dfa40f94f6f` retu
 
 ## Independent final review and exact-head checks — 2026-11-30
 
-Separate Codex desktop review session `01a22b7c-6e61-7b11-aeee-37cfdf4da812` independently reviewed the complete current PR #1899 diff and returned **APPROVE** for head `4d8444d27df9bbaded0fdf41f38cdb4eec01a854`, base `5d7386ffed4531afe264a4195271cd19f9c5cb73`. Its earlier finding was corrected: both language pages now name `.github/workflows/runtime-s3-acceptance.yml`. The reviewer verified the image and ProviderImage source, weed utility, Docker-specific rootless CI prerequisite, in-scope EN/DE files and working language links. Hosted run [46378973057](https://github.com/mcpdev80/baseharbor/actions/runs/46378973057) completed SUCCESS on that head: documentation audit, EN and DE strict builds, candidate Pages build and required `PR Selected Checks` passed; the required check belongs to GitHub Actions integration 15368. Runtime gates were not selected. Acceptance awaits the actual PR merge and verification of its merge commit.
+A separate desktop review session independently reviewed the complete current PR #1899 diff and returned **APPROVE** for head `4d8444d27df9bbaded0fdf41f38cdb4eec01a854`, base `5d7386ffed4531afe264a4195271cd19f9c5cb73`. Its earlier finding was corrected: both language pages now name `.github/workflows/runtime-s3-acceptance.yml`. The reviewer verified the image and ProviderImage source, weed utility, Docker-specific rootless CI prerequisite, in-scope EN/DE files and working language links. Hosted run [46378973057](https://github.com/mcpdev80/baseharbor/actions/runs/46378973057) completed SUCCESS on that head: documentation audit, EN and DE strict builds, candidate Pages build and required `PR Selected Checks` passed; the required check belongs to GitHub Actions integration 15368. Runtime gates were not selected. Acceptance awaits the actual PR merge and verification of its merge commit.
 
 ## Accepted and merged — 2026-11-30
 

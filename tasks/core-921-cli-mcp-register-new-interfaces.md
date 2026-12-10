@@ -6,7 +6,7 @@ release: v0.4.26
 priority: critical
 version: ""
 parent: v0.4.26
-owner: "Flash (codeman w1-baseharbor); prior implementation: ChatGPT (core-921 registration implementation)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "The finished separate handlers are reachable consistently through the real CLI/JSON/MCP entry points. Lane: single shared…"
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1026", "https://github.c
 
 - [x] core-921 · CLI and MCP: register new interfaces consistently #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Flash (codeman w1-baseharbor); prior implementation: ChatGPT (core-921 registration implementation) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#998](https://github.com/mcpdev80/baseharbor/pull/998), [baseharbor#1026](https://github.com/mcpdev80/baseharbor/pull/1026)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1026), [proof 2](https://github.com/mcpdev80/baseharbor/commit/fe2d0c4a8c1df2d15058e338abb78adeb4cc9b83), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/39621449266), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/39605072620)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1026", "https://github.c
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** [core-917](core-917-app-new-connect-wizard-lifecycle.md), [core-918](core-918-app-edit-apply-confirmed-changes.md), [core-919](core-919-footprint-cli-json-one-projection.md), [core-920](core-920-machine-adapters-capability-changes-footprint.md), [t-20261016-registration-ci-readiness](t-20261016-registration-ci-readiness.md)  
 **Required by:** [core-922](core-922-docs-new-edit-provider-selection.md), [core-923](core-923-acceptance-new-edit-journeys-consumers.md), [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Flash (codeman w1-baseharbor); prior implementation: ChatGPT (core-921 registration implementation)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#998](https://github.com/mcpdev80/baseharbor/pull/998), [baseharbor#1026](https://github.com/mcpdev80/baseharbor/pull/1026)  
 **Source:** [baseharbor#921](https://github.com/mcpdev80/baseharbor/issues/921)
@@ -76,7 +76,7 @@ The finished separate handlers are reachable consistently through the real CLI/J
 
 ## Handoff
 
-> CURRENT (2026-10-22): task accepted via #1026; #998 CLOSED-superseded. All handoff entries below this line are historical. See evidence/codeman-2026-10-21/HANDOFF.md.
+> CURRENT (2026-10-22): task accepted via #1026; #998 CLOSED-superseded. All handoff entries below this line are historical.
 
 
 ### 2026-10-21 — ACCEPTED: real registration, SDK and native proof integrated
@@ -160,39 +160,39 @@ The finished separate handlers are reachable consistently through the real CLI/J
 
 ### 2026-10-19 — Maintainer resumption: source correction active
 
-- Marcel explicitly reconfirmed Codeman's continuation and required current board status. Existing Flash claim/branch and protected o1 work are retained; this update is an assignment, not evidence that an external worker was started.
+- The Owner explicitly reconfirmed the worker pool's continuation and required current board status. The existing claim/branch and protected work are retained; this update is an assignment, not evidence that an external worker was started.
 - This task is ACTIVE for correction of review5569055023: actual MCP schema, phase-specific inputs and typed public errors with real SDK/handler regressions. These are work to perform, not a reason to leave the source task globally blocked.
 - Removed only the unfinished exact-source binding from implementation depends_on: no missing callable input or test executor prevents correcting #998. The existing registration/CLI/docs/contract test profile already executes; the binding can only be finalized after corrected source review. Keeping it as a hard implementation predecessor inverted that order. All accepted interface dependencies remain unchanged.
 - Final immutable binding remains a mandatory ACCEPTANCE gate: [existing o1 binding task](t-20261019-core921-coverage-binding.md), fresh independent full-source review, complete file/status inventory and current green Required Checks are required before merge/accepted. No coverage, review or test requirement is waived.
-- Current product develop19548bf0; current published source756b22dc remains Changes required. Preserve o1's two uncommitted files; no competing implementation, force push or task acceptance.
+- Current product develop19548bf0; current published source756b22dc remains Changes required. Preserve the two uncommitted files; no competing implementation, force push or task acceptance.
 
 ### 2026-10-19 — Complete-release review: source changes required, existing owner to correct
 
 - Exact current #998 source remains756b22dc8967d0daa7393065cd5bc15f262c7050. Independent full-release review [5569055023](https://github.com/mcpdev80/baseharbor/pull/998#pullrequestreview-5569055023) overrides the earlier positive source assumption: missing JSON tags infer PascalCase and require proposal/consent for propose; the reject-any-error SDK test does not reach the actual consent handler.
 - Correct public/nested snake_case schema and optional phase-specific fields through this existing owner/branch. Assert tools/list schema; execute valid real MCP propose and consented apply plus specific missing/stale/wrong-target denial with no writes. Ordinary errors and private appMachineError currently map through machineMCPFailure/main.go to internal_error; reuse existing typed error owners and assert public error codes/remediation.
-- Flash retains ownership. No source mutation or claim transfer by this audit. Existing selected registration/adapter/docs/CLI tests must actually execute on the corrected source before a fresh independent full-source review; no old coverage binding may qualify the rejected source in advance.
-- Preserve/checkpoint o1's two original uncommitted planner files. Finish the existing binding only after the corrected reviewed source/status set is known, preserving accepted infrastructure and disjoint coordinator SQL-layout qualification. The new source correction precedes final policy acceptance; do not wait idly for an approval of the defective old source.
+- The existing owner retains ownership. No source mutation or claim transfer by this audit. Existing selected registration/adapter/docs/CLI tests must actually execute on the corrected source before a fresh independent full-source review; no old coverage binding may qualify the rejected source in advance.
+- Preserve/checkpoint the two original uncommitted planner files. Finish the existing binding only after the corrected reviewed source/status set is known, preserving accepted infrastructure and disjoint coordinator SQL-layout qualification. The new source correction precedes final policy acceptance; do not wait idly for an approval of the defective old source.
 
 ### 2026-10-19 — Controlled existing-owner resumption
 
 - Infrastructure hold superseded by the [controlled resumption decision](../decisions/2026-10-19-ci-stabilization-controlled-resumption.md). Flash/o1 claim preserved; complete its existing binding predecessor first, with dirty work checkpointed and current accepted infrastructure normally integrated.
-- #998 remains at 756b22dc8967d0daa7393065cd5bc15f262c7050; no product source or branch changed here. After independent binding acceptance, integrate current develop normally, confirm reviewed source equivalence, execute actual selected registration/docs/contract gates and obtain final Maintainer acceptance. This task remains blocked on its unfinished predecessor, not on a global Codeman pause or unrelated #995 native recovery.
+- #998 remains at 756b22dc8967d0daa7393065cd5bc15f262c7050; no product source or branch changed here. After independent binding acceptance, integrate current develop normally, confirm reviewed source equivalence, execute actual selected registration/docs/contract gates and obtain final Maintainer acceptance. This task remains blocked on its unfinished predecessor, not on a global worker-pool pause or unrelated #995 native recovery.
 
 ### 2026-10-19 — PAUSED: BaseHarbor CI stabilization (coordinator hold)
 
-- Controlled development pause ordered by Marcel; infrastructure prerequisite (GC evidence preservation) fixed via merged #999/#1000, but trusted gates still block: `integration_sha_mismatch` (#995/#985 lane) and `coverage-unresolved` needing exact reviewed-bundle qualification (#998/#993/#990/#989). No CI reruns, no correction loops, no merges during the pause.
-- Independent local Ornith review COMPLETED at `756b22dc8967d0daa7393065cd5bc15f262c7050`: verdict APPROVE, read-only proven by before/after sha256 equality (evidence/board-2026-10-19/o1-core921-review.md). Coverage gate root cause diagnosed and CI predecessor t-20261019-core921-coverage-binding created; its implementation is paused UNCOMMITTED. #998 stays draft; no CI rerun during pause.
+- Controlled development pause ordered by the Owner; infrastructure prerequisite (GC evidence preservation) fixed via merged #999/#1000, but trusted gates still block: `integration_sha_mismatch` (#995/#985 lane) and `coverage-unresolved` needing exact reviewed-bundle qualification (#998/#993/#990/#989). No CI reruns, no correction loops, no merges during the pause.
+- An independent local review COMPLETED at `756b22dc8967d0daa7393065cd5bc15f262c7050`: verdict APPROVE, read-only proven by before/after sha256 equality. Coverage gate root cause diagnosed and CI predecessor t-20261019-core921-coverage-binding created; its implementation is paused UNCOMMITTED. #998 stays draft; no CI rerun during pause.
 
 ### 2026-10-19 — Independent local review complete; CI predecessor added
 
-- Ornith review worker o1 (session b70198fc) reviewed exact candidate `756b22dc8967d0daa7393065cd5bc15f262c7050` read-only with before/after sha256 equality; verdict **APPROVE**, no candidate-blocking findings (report: ecosystem `evidence/board-2026-10-19/o1-core921-review.md`).
-- Root cause of the persistent `coverage-unresolved` finalcheck is a missing develop-side reviewed-bundle binding for the 13-file registration set; created predecessor [t-20261019-core921-coverage-binding](t-20261019-core921-coverage-binding.md). After that lands on develop, rerun #998 selected checks, then submit for Codex 6.1 final acceptance.
+- An independent review worker reviewed the exact candidate `756b22dc8967d0daa7393065cd5bc15f262c7050` read-only with before/after sha256 equality; verdict **APPROVE**, no candidate-blocking findings.
+- Root cause of the persistent `coverage-unresolved` finalcheck is a missing develop-side reviewed-bundle binding for the 13-file registration set; created predecessor [t-20261019-core921-coverage-binding](t-20261019-core921-coverage-binding.md). After that lands on develop, rerun #998 selected checks, then submit for final acceptance.
 
-### 2026-10-19 — Resumed reconciliation; ownership transferred to Codeman lane
+### 2026-10-19 — Resumed reconciliation; ownership transferred to worker lane
 
-- Prior claim: ChatGPT (core-921 registration implementation); implementation was handed off 2026-10-18 and the claim sat dormant through the ended pause. Operation transfers to Flash (codeman w1-baseharbor) under the 2026-10-19 board mandate; prior records preserved.
+- The prior core-921 registration implementation claim was handed off 2026-10-18 and sat dormant through the ended pause. Operation transferred under the 2026-10-19 board mandate; prior records preserved.
 - Verified on resume: Draft #998 open at `756b22dc8967d0daa7393065cd5bc15f262c7050`, MERGEABLE against develop `f2bad5ef`; GitHub review list shows no formal review records — earlier positive notes exist only as planning handoffs. The sole non-green check in run 39130075369 is the fail-closed `Enforce every required check` step; functional/docs/wizard-registration lanes green; runtime jobs skipped on `coverage-unresolved` for the new registration/machine-operation paths.
-- Next boundary: independent Ornith local source review plus immutable coverage binding following the merged #991 pattern, then Codex 6.1 final acceptance; #998 stays draft until then.
+- Next boundary: independent local source review plus immutable coverage binding following the merged #991 pattern, then final acceptance; #998 stays draft until then.
 
 ### 2026-10-18 — Published candidate; paused for Horde/Codex handover
 
@@ -218,4 +218,4 @@ The [standard v0.4.26 task rules](../releases/v0.4.26.md#standard-rules-for-v042
 
 - Remote #998 remains756b22dc8967d0daa7393065cd5bc15f262c7050 unchanged. No competing CORE_921 binding was created in #1001/#1002/#1003.
 - Existing binding task documents o1's exactly two unpublished/uncommitted files at paused basef2bad5ef, no PR. The local APPROVE report and ecosystem coordinator status are not in reachable published trees; their contents have not been independently read here. Published task confirms pause and ownership, not source publication.
-- Owner/claim preserved. Maintainer coordination marks this prerequisite genuinely blocked while Codeman remains paused; this does not release or transfer the claim. Required continuation: explicit resumption/release, preserve and integrate o1's original work on current trusted develop, finish negative tests, publish, independent policy review, then normal current #998 integration and real Required CI. No automatic worker restart after infrastructure success.
+- Owner/claim preserved. Maintainer coordination marks this prerequisite genuinely blocked while the worker pool remains paused; this does not release or transfer the claim. Required continuation: explicit resumption/release, preserve and integrate o1's original work on current trusted develop, finish negative tests, publish, independent policy review, then normal current #998 integration and real Required CI. No automatic worker restart after infrastructure success.

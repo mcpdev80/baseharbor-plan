@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-w160c-stalelist3
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "list/status reconciles against the live provider state (failed unit = not applied, actionable hint); MISSING gains a next-action…"
@@ -25,7 +25,7 @@ superseded_by: t-20261108-bughunt-0427-test-bootstrap-leak
 ---
 - [x] t-20261108-bughunt-list-stale-after-kill · Bug Hunt v0.4.27: Liste zeigt Leichen #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-w160c-stalelist3 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1491](https://github.com/mcpdev80/baseharbor/pull/1491)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/vm-bughunt/hx2.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ superseded_by: t-20261108-bughunt-0427-test-bootstrap-leak
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261108-bughunt-app-prune-dangling-record](t-20261108-bughunt-app-prune-dangling-record.md)  
-**Owner:** lane-w160c-stalelist3  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1491](https://github.com/mcpdev80/baseharbor/pull/1491)  
 **Source:** 

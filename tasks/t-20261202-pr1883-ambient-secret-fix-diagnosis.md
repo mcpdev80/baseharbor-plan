@@ -7,7 +7,7 @@ areas: [security, ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO review)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Establish whether the current PR #1883 candidate satisfies the security and test contract of 0428-316, and identify the…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.c
 
 - [x] t-20261202-pr1883-ambient-secret-fix-diagnosis · CI: diagnose PR 1883 ambient secret fix #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/security #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1883), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261125-hunt43-env-leak-disk.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1883", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1883](https://github.com/mcpdev80/baseharbor/pull/1883)  
 **Source:** 

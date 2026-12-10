@@ -7,7 +7,7 @@ areas: [release, documentation]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 wait_reason: ""
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1577", "https://github.c
 
 - [x] t-20261114-r28-perses-release-boundary · Align release docs with Perses and archived projects #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/documentation #area/release #kind/task
     <!-- generated:card -->
-    **Owner:** coord · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1577](https://github.com/mcpdev80/baseharbor/pull/1577)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1577), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/d0ea1485ac6ed68d11dad843cfd693b12f4ad419/evidence/r28-welle3-2026-11-16/perses-release-boundary/merge-1.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1577", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1577](https://github.com/mcpdev80/baseharbor/pull/1577)  
 **Source:** 

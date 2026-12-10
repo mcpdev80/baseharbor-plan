@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "BF-04 (ux/i18n): German \"Achtung\" hint appears in English output and inside the JSON contract (15 sites). Found on develop…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261115-bughunt-d28-i18n-achtung · BF-04 German 'Achtung' hint in English output and JSON contract (15 sites) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1663](https://github.com/mcpdev80/baseharbor/pull/1663)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-14/vm-bughunt/h-d28.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1663)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-i18n-demo-consumer-rename](t-20261116-i18n-demo-consumer-rename.md)  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1663](https://github.com/mcpdev80/baseharbor/pull/1663)  
 **Source:** 

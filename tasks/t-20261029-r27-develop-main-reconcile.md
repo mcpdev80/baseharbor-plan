@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 status: closed
 parent: v0.4.27
-owner: "o217 (d2ee29b3, ornith; Handoff von q207 nach 2 Fehlschlaegen, Strategy-Change gemaess rv1206C)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Make develop a strict superset of main's CI hardening so promotion is lossless"
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1206","https://github.co
 
 - [x] t-20261029-r27-develop-main-reconcile · CI: forward-port main-only hardening back to develop #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** o217 (d2ee29b3, ornith; Handoff von q207 nach 2 Fehlschlaegen, Strategy-Change gemaess rv1206C) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1206](https://github.com/mcpdev80/baseharbor/pull/1206)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1206), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1214), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1218)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1206","https://github.co
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** o217 (d2ee29b3, ornith; Handoff von q207 nach 2 Fehlschlaegen, Strategy-Change gemaess rv1206C)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1206](https://github.com/mcpdev80/baseharbor/pull/1206)  
 **Source:** 

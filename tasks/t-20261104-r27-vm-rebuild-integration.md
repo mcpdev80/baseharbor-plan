@@ -7,7 +7,7 @@ areas: [platform]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: "coord-welle4 (lanes w116, w117)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Both test hosts are rebuilt from their own setup scripts instead of patched by hand, and afterwards the real Docker and Podman…"
 kanban_status: closed
@@ -26,7 +26,7 @@ superseded_by: t-20261104-r27-vm-integration-runs
 
 - [x] t-20261104-r27-vm-rebuild-integration · Operations: reproducible rebuild of the Docker and Podman test VMs and real cross-repo integration runs #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (lanes w116, w117) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/tasks/t-20261104-r27-vm-integration-runs.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/vm-integration/rebuild-1.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ superseded_by: t-20261104-r27-vm-integration-runs
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261104-r27-vm-integration-runs](t-20261104-r27-vm-integration-runs.md)  
-**Owner:** coord-welle4 (lanes w116, w117)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** none  
 **Source:** 
@@ -124,7 +124,7 @@ references, so release qualification rests on executed runs rather than skipped 
 
 ## Security finding 2026-11-04 — nicht bestätigt, Blocker aufgehoben
 - Ein als Klartext-GitHub-Token gemeldeter Fund in `.codex/auth.json` auf dem Docker-Testrechner ist
-  aufgeklärt: Die Datei `/home/marcel/.codex/auth.json` gehört zum OpenAI-Codex-Werkzeug selbst
+  aufgeklärt: Die Datei `~/.codex/auth.json` gehört zum OpenAI-Codex-Werkzeug selbst
   (Eigentümer `marcel`, Modus `600`, kein Weltleserecht). In den fünf BaseHarbor-Repositories existiert kein
   Commit dieses Dateipfads.
 - Bewertung: kein Befund aus diesem Ökosystem, keine Entwertung oder Rotation eines Tokens veranlasst, nichts

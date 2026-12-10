@@ -4,7 +4,7 @@ release: v0.4.28
 repos: [mcpdev80/baseharbor]
 depends_on: []
 kanban_status: closed
-owner: w01-0428-118 (codeman d5ecb550)
+owner: ""
 prs: [mcpdev80/baseharbor#1689]
 card_number: 0428-118
 card_short_title: fix DIAG_EXEC if-true leak in
@@ -19,7 +19,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1689"]
 
 - [x] t-20261118-diag-exec-iftrue-leak · fix DIAG_EXEC if-true leak in app_edit_apply.go #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w01-0428-118 (codeman d5ecb550)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1689](https://github.com/mcpdev80/baseharbor/pull/1689)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1689)  
     <!-- /generated:card -->
@@ -28,7 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1689"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w01-0428-118 (codeman d5ecb550)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1689](https://github.com/mcpdev80/baseharbor/pull/1689)  
 **Source:** 

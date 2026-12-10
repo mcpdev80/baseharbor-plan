@@ -8,7 +8,7 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 priority: normal
-owner: coord-welle5 (Lane w215, freigegeben)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Preserve existing logs/exec/PTY/metrics implementation; prove cursor expiry, at-least-once replay, stream limits/deadlines and…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/pull/22"]
 
 - [x] t-20261018-r27-node-streams · Connector: bound log replay and terminal cancellation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/connector #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (Lane w215, freigegeben) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor-node-connector#22](https://github.com/mcpdev80/baseharbor-node-connector/pull/22)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-node-connector/pull/22)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/pull/22"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261018-r27-node-trust](t-20261018-r27-node-trust.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md), [t-20261105-r27-test-wire-helper](t-20261105-r27-test-wire-helper.md)  
 **Required by:** [nc-3](nc-3-core-enrollment-remote-runtime-acceptance.md)  
-**Owner:** coord-welle5 (Lane w215, freigegeben)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor-node-connector#22](https://github.com/mcpdev80/baseharbor-node-connector/pull/22)  
 **Source:** [baseharbor-node-connector#3](https://github.com/mcpdev80/baseharbor-node-connector/issues/3)

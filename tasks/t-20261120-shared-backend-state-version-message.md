@@ -7,7 +7,7 @@ areas: [lifecycle]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Coordinator (merge 1450/owner) / 043d+584 lineage
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -26,7 +26,7 @@ created: 2026-11-20
 
 - [x] t-20261120-shared-backend-state-version-message · shared state version message #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** Coordinator (merge 1450/owner) / 043d+584 lineage  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1725](https://github.com/mcpdev80/baseharbor/pull/1725)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pulls/1725), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/workload-port-0428-199/hop-develop-c463edf8-w17235.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44995066580), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44998846458), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/stale-pr-census/ancestry-rule-clarification.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1725), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/45014090675)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ created: 2026-11-20
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Coordinator (merge 1450/owner) / 043d+584 lineage  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1725](https://github.com/mcpdev80/baseharbor/pull/1725)  
 **Source:** 

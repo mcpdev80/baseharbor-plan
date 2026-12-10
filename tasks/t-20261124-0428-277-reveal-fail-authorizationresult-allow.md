@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w86-0428-277-1823test
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1823"]
 
 - [x] t-20261124-0428-277-reveal-fail-authorizationresult-allow · Bug-Hunt H-V27 intake: reveal failure records AuthorizationResult=allow #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** w86-0428-277-1823test · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1823](https://github.com/mcpdev80/baseharbor/pull/1823)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1823)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1823"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w86-0428-277-1823test  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1823](https://github.com/mcpdev80/baseharbor/pull/1823)  
 **Source:** 

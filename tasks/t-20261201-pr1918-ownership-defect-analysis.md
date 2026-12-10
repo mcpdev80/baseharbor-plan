@@ -7,7 +7,7 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Resolve the current ownership UNKNOWN around PR #1918 / task 0428-292 and refresh the exact-head failure evidence and file…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.c
 
 - [x] t-20261201-pr1918-ownership-defect-analysis · CI: diagnose PR 1918 ownership and defect scope #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -48,7 +48,7 @@ Resolve the current ownership UNKNOWN around PR #1918 / task 0428-292 and refres
 
 - Execution: read-only.
 - Baseline measured 2026-12-01: PR #1918 OPEN, branch `codex/m2-consent-on-m1`, head `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`, base `develop` at `64a16557d2a1493a15acbb8dffb464866c2471ee`, state BEHIND. Refresh every value at task start.
-- Verify task 0428-292's listed owner `codex-ci-backlog` against the live Codeman `/api/sessions`, dispatch/mission records, current branch/worktree inventory, and `git ls-remote`. If any matching preserved worktree exists, inspect identity and porcelain read-only; do not alter, release, clean, switch, or delete it. Mark any missing/ambiguous mapping UNKNOWN.
+- Verify task 0428-292's listed owner against the live worker-pool `/api/sessions`, dispatch/mission records, current branch/worktree inventory, and `git ls-remote`. If any matching preserved worktree exists, inspect identity and porcelain read-only; do not alter, release, clean, switch, or delete it. Mark any missing/ambiguous mapping UNKNOWN.
 - Refresh PR #1918's current head and `develop`, current terminal Hosted runs, job IDs and failure lines. Known baseline is Run `46492820308` on `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`: Docker candidate gate passed; Podman job `142110751702` failed in `TestRemoteApplyCandidateConsentConnectorRuntime` with readiness timeout/`services=[]`, followed by test-owned Quadlet cleanup failure. Mark this run stale if a newer relevant run/head exists.
 - Inventory the exact current PR changed-file set and classify Apply/consent behavior, the exclusive 0428-360 test file, `scripts/pr-gate-coverage.json`, and any overlap with PR #1884 or live task owners. Cite source file:line and remote diff/run evidence. Explain which exact files are candidates for a future bounded task and which remain excluded by 0428-360 or Owner scope. Do not infer write ownership from an old Plan owner string.
 - Out of scope: edits to product, tests, fixtures, CI/catalog/workflow files, task cards or PR descriptions; local tests; CI triggers/reruns; PR actions/comments/reviews; code checkout or mutation; merge/acceptance; changing auth, consent, digest, refusal, or no-mutation semantics.
@@ -59,7 +59,7 @@ Resolve the current ownership UNKNOWN around PR #1918 / task 0428-292 and refres
 - State whether a current live session/worktree/mission matches 0428-292 and who, if anyone, owns each active #1918 write-set. Cite the API/session and remote-ref witnesses; preserve UNKNOWN when evidence is incomplete.
 - Provide exact file:line and file-list evidence separating the Podman test-only cleanup scope, the unproven production readiness path, the consent implementation, and catalog/gate ownership. Keep 0428-360's existing blocker and the #1918/#1884 shared-candidate constraints explicit.
 - Recommend one next action with a minimal proposed write-set and explicit stop condition, or recommend continued hold with the missing witness named. No implementation or CI action may be inferred from this report.
-- Save the report at `coordinator/evidence/handoff-2026-12-01/0428-373-pr1918-ownership-defect.md` and hand it to Luna through V2. Do not edit baseharbor-plan.
+- Save the report and hand it off for Plan publication. Do not edit baseharbor-plan.
 
 ## Required checks
 

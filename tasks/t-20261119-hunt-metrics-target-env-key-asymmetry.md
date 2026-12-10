@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w99-0428-125 (hopf-handoff 045d7e8a-bundel)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261119-hunt-metrics-target-env-key-asymmetry · Runtime-metrics target-file-key fuehrt environment nicht, group-label schon — asymmetrische Zuordnung #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w99-0428-125 (hopf-handoff 045d7e8a-bundel)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1694](https://github.com/mcpdev80/baseharbor/pull/1694)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/target-env-key/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1694.md), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1694), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44465054273), [proof 5](https://github.com/mcpdev80/baseharbor/commit/21161b101)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w99-0428-125 (hopf-handoff 045d7e8a-bundel)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1694](https://github.com/mcpdev80/baseharbor/pull/1694)  
 **Source:** 

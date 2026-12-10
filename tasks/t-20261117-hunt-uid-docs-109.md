@@ -11,7 +11,7 @@ kanban_summary: "Document the merged v0.4.28 configuration-error behavior from #
 sources: []
 source_note: "hunt hunt-uid-docs (akte: evidence/r28-welle3-2026-11-16/hunt-uid-docs/befund-1.md)"
 depends_on: []
-owner: Codex (Codeman lane)
+owner: ""
 blocker: ""
 wait_reason: ""
 resolution: accepted
@@ -23,7 +23,7 @@ card_short_title: v0.4.28 lacks release notes
 
 - [x] t-20261117-hunt-uid-docs-109 · v0.4.28 lacks release notes page and populated CHANGELOG #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Codeman lane)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1681](https://github.com/mcpdev80/baseharbor/pull/1681)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/hunt-uid-docs/befund-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/b548828d33856e70a8f206a5150824ed9f8fe520), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1681), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44060670144), [proof 5](https://github.com/mcpdev80/baseharbor/commit/907f16713cbf38693d30c9dadaad7fe299759219)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ card_short_title: v0.4.28 lacks release notes
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex (Codeman lane)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1681](https://github.com/mcpdev80/baseharbor/pull/1681)  
 **Source:** 

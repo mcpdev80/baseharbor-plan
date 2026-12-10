@@ -5,7 +5,7 @@ areas: [runtime]
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: "Codex (Maintainer-authorized bounded #995 correction; prior Flash claim preserved)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Make the real native backup/restore acceptance reach and verify its full recovery chain using the existing selected-Target…
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1027", "https://github.c
 
 - [x] t-20261018-podman-recovery-bootstrap-cleanup · Podman recovery acceptance: reuse initialized OpenBao and clean owned resources on failure #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex (Maintainer-authorized bounded \#995 correction; prior Flash claim preserved) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#995](https://github.com/mcpdev80/baseharbor/pull/995), [baseharbor#1027](https://github.com/mcpdev80/baseharbor/pull/1027)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1027), [proof 2](https://github.com/mcpdev80/baseharbor/commit/213c15e43ac9f3c333ad5eabed202475eefb501f), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/39623691937), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/39605258769)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1027", "https://github.c
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md), [t-20261018-podman-recovery-core-state-owner](t-20261018-podman-recovery-core-state-owner.md)  
-**Owner:** Codex (Maintainer-authorized bounded #995 correction; prior Flash claim preserved)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#995](https://github.com/mcpdev80/baseharbor/pull/995), [baseharbor#1027](https://github.com/mcpdev80/baseharbor/pull/1027)  
 **Source:** 
@@ -77,7 +77,7 @@ BASEHARBOR_APP_BACKUP_ACCEPTANCE=true BASEHARBOR_TEST_RUNTIME=podman go test ./c
 
 ## Handoff
 
-> CURRENT (2026-10-22): accepted via #1027; #995 CLOSED-superseded. Entries below are historical. See evidence/codeman-2026-10-21/HANDOFF.md.
+> CURRENT (2026-10-22): accepted via #1027; #995 CLOSED-superseded. Entries below are historical.
 
 
 ### 2026-10-21 — ACCEPTED: complete rootless recovery integrated
@@ -133,17 +133,17 @@ BASEHARBOR_APP_BACKUP_ACCEPTANCE=true BASEHARBOR_TEST_RUNTIME=podman go test ./c
 
 - Controlled development pause ordered by Marcel; infrastructure prerequisite (GC evidence preservation) fixed via merged #999/#1000, but trusted gates still block: `integration_sha_mismatch` (#995/#985 lane) and `coverage-unresolved` needing exact reviewed-bundle qualification (#998/#993/#990/#989). No CI reruns, no correction loops, no merges during the pause.
 - New candidate pushed before halt: `d359af833649a16f6b2b121704d5c2a6613f8e36` on the #995 branch (capability-aligned fixture manifest + non-native parser regression + bounded redacted cleanup diagnostics; implementation evidence evidence/board-2026-10-19/o2-995-fix.md). Independent re-review (worker o4) stopped PARTIAL: targeted checks done, one long go-test batch and two source checks open (evidence/board-2026-10-19/o4-995-rereview.md).
-- PR gate status: `integration_sha_mismatch` — invalid/unaccepted PR integration; no reruns during pause. Native Qwen retest must not start before a complete independent exact-SHA review.
+- PR gate status: `integration_sha_mismatch` — invalid/unaccepted PR integration; no reruns during pause. The native retest must not start before a complete independent exact-SHA review.
 
-### 2026-10-19 — Resumed under Codeman lane; implementation boundaries
+### 2026-10-19 — Resumed under worker lane; implementation boundaries
 
-- Prior owner ChatGPT (PR #995 bootstrap-cleanup correction) dormant since the ended pause; claim transferred to Flash (codeman w1-baseharbor) per the 2026-10-19 board mandate; prior records preserved.
+- The prior PR #995 bootstrap-cleanup claim was dormant since the ended pause and was transferred per the 2026-10-19 board mandate; prior records preserved.
 - Verified: #995 open at `eaf86813f789f62b393ecf9ad287ae04b3ff7561`, MERGEABLE; no formal approving reviews recorded (maintainer comment reviews only); latest CI run 39128733229 fails only at the fail-closed enforcement step.
 - Implementation scope per resume instructions: replace obsolete postgres/redis fixture manifest keys through the real capability parser without parser exceptions; add real fixture-path regression coverage; emit bounded redacted structured cleanup diagnostics through existing ownership/consent authority without weakening guards. Native Podman retest follows an independently reviewed new exact-SHA candidate.
 
-### 2026-10-18 — Latest Qwen native FAIL; paused, no recovery qualification
+### 2026-10-18 — Latest native FAIL; paused, no recovery qualification
 
-- Exact source `eaf86813f789f62b393ecf9ad287ae04b3ff7561`, rootless Podman 5.7.0 / Go 1.26.9. User-supplied Qwen run reports FAIL after 166.76s. Manager has not run this native test or read the private local full report.
+- Exact source `eaf86813f789f62b393ecf9ad287ae04b3ff7561`, rootless Podman 5.7.0 / Go 1.26.9. The user-supplied native run reports FAIL after 166.76s. Manager has not run this native test or read the private local full report.
 - Test reaches app apply (app_backup_restore_integration_test.go:81), then fails with `unsupported service "postgres"`. Legacy postgres/redis manifest keys conflict with the same source's capability-key parser; replace through the actual supported manifest contract, not a parser exception. Qwen reports same mismatch on prior develop; that cross-runtime conclusion is source-based, not an executed Docker run.
 - Registered cleanup runs and reports an error, but existing approvedNativeFixtureCleanup -> destroyInstallation refuses unverified Target/deployment ownership before deleting own resources. Qwen observed own containers, volume, networks and Quadlet units left behind. Structured cleanup details were discarded by io.Discard. The exact authority guard/caller is not yet identified; do not weaken it or classify a product destroy bug without isolating the cause.
 - Qwen removed only owned resources by identity; unrelated resources preserved, no global/helper reset or code mutation. A source checkout remains on the authorized system. Its private location and access identifiers are intentionally not published. Qwen must checkpoint any useful sanitized logs and remove only that owned checkout if no longer needed; no SSH cleanup by other sessions.
@@ -200,33 +200,33 @@ BASEHARBOR_APP_BACKUP_ACCEPTANCE=true BASEHARBOR_TEST_RUNTIME=podman go test ./c
 
 - Current remote #995 HEAD 2ff6846c3b4d246d1291ae2c90d09d231c4214bc is a genuine develop integration of worker source d359af833649a16f6b2b121704d5c2a6613f8e36. All four candidate source blobs are unchanged. Actual run 39183081916 accepts integration; build/vet/guided/source validations pass. The previous integration_sha_mismatch is resolved, not hidden by a verifier exception.
 - This does not upgrade the prior PARTIAL source review or establish native recovery. The obsolete manifest keys were corrected in worker source, but actual successful Backup→Destroy→Restore with SQL/secrets/consumer access and identity regeneration, plus owned cleanup on failure, is still absent. The last supplied native failure belongs to eaf86813 and is not proof of failure or success of the new candidate.
-- Owner remains paused Codeman Flash; no product claim takeover or file change by stabilization coordinator. Before resumption: independent complete four-file re-review (including newly added non-_test cleanup diagnostic source), then Qwen/authorized native lane executes the exact reviewed candidate and proves recovery plus scoped cleanup. No native credentials/executor are available to this coordinator; no unauthorized test or fabricated coverage is provided. Existing ownership/consent guards stay mandatory.
+- Owner remains the paused worker pool Flash; no product claim takeover or file change by stabilization coordinator. Before resumption: independent complete four-file re-review (including newly added non-_test cleanup diagnostic source), then Qwen/authorized native lane executes the exact reviewed candidate and proves recovery plus scoped cleanup. No native credentials/executor are available to this coordinator; no unauthorized test or fabricated coverage is provided. Existing ownership/consent guards stay mandatory.
 
 ### 2026-10-19 — Complete independent current-source review
 
 - Full four-file exact-source review of 2ff6846c3b4d246d1291ae2c90d09d231c4214bc is now complete, not deferred: CHANGES REQUIRED, review https://github.com/mcpdev80/baseharbor/pull/995#pullrequestreview-5566018799.
 - Confirmed P2: ownershipSubject returns applicationDestructionPlan.Scope.Owner.Subject, which the actual destruction owner fills with DeploymentID; approvedNativeFixtureCleanup logs it. This violates the new coarse-only/no-ID diagnostic contract. Emit fixed categories by actual plan type, never raw Subject/Owner, and add sentinel identity/project/target/path regressions with real machine.Error and plan types. No actual private identifiers are published.
 - Manifest/parser, authenticated readiness, early cleanup registration, fresh bounded context, recovery assertions and consent/ownership guards are retained. No further confirmed source blocker. Diagnostic wrapper does not prove successful cleanup; full authorized native recovery and fail-path ownership evidence remain absent.
-- Flash/Codeman retains product claim while paused; Qwen/authorized native lane owns retest only after corrected independent source review. Infrastructure coordinator neither overwrites paused source nor grants source/native coverage.
+- The product claim is retained while paused; the authorized native lane owns the retest only after a corrected independent source review. The infrastructure coordinator neither overwrites paused source nor grants source/native coverage.
 
 ### 2026-10-19 — Final stabilized integration handoff
 
 - Current #995 HEAD02b4cd5f48e449085bc58df625ef6af8fa7bbd73, trusted develop7827e6491a7715e0ffffb1e7938764f6788cc30b. Four worker source blobs unchanged; no product correction or claim transfer by CI coordinator.
 - Actual CI39185883757: Trusted Plan, policy, Focused Python, Guided, build, vet and Source Contracts SUCCESS; final117848399067 blocks only qualified native coverage of the four source files, not integration_sha_mismatch. Current trusted plan artifact retained30days. Final PR handoff5566105009.
-- Source CHANGES REQUIRED review5566018799 remains applicable: bound diagnostic output to fixed owner categories, exclude raw identities and prove sentinels. Paused Flash/Codeman owns correction after explicit continuation; then independent re-review and authorized Qwen full recovery/owned-cleanup proof. #990 narrow fix remains dependent and unaccepted; existing claims preserved. No source policy waiver, native run or merge of #995/#990. Infrastructure acceptance never resumes Codeman automatically.
+- Source CHANGES REQUIRED review5566018799 remains applicable: bound diagnostic output to fixed owner categories, exclude raw identities and prove sentinels. The paused product owner owns the correction after explicit continuation; then independent re-review and authorized native full recovery/owned-cleanup proof. #990 narrow fix remains dependent and unaccepted; existing claims preserved. No source policy waiver, native run or merge of #995/#990. Infrastructure acceptance never resumes the worker pool automatically.
 
 ### 2026-10-19 — Requested continuation; bounded correction proposal ready
 
-- Marcel requested further progress. Codeman and all existing claims remain paused/protected; this continuation does not silently transfer product ownership or o1's binding work.
+- The Owner requested further progress. The worker pool and all existing claims remain paused/protected; this continuation does not silently transfer product ownership or the preserved binding work.
 - Prepared reviewable **unapplied**, unreferenced proposal commit https://github.com/mcpdev80/baseharbor/commit/36310f08467f6e963f080b22936ffbaf5d763b74, parent exact #995 HEAD02b4cd5f. Only diagnostic source and existing diagnostic-test owner changed in the proposal; no product branch/ref, worktree or claim updated. No competing PR.
 - Separate independent static review positive: fixed owner-category/type mapping and fixed failure classifications; no private identity/plan/material/error fields read. Two actual-helper TestGuidedBackupCleanupDiagnostic* tests use real typed errors/real plan types plus private sentinels and wrapped/nil/unknown cases. Existing safety/ownership/consent/cleanup decisions unchanged. This is not executable proof or native acceptance.
 - Local executor unavailable; HF Jobs ps endpoint again returns UNAVAILABLE (tool not returned by tools/list). No invented test/format success or additional failed-job rerun. Once explicitly authorized on the existing owned branch, run the two exact unit tests, gofmt/vet/build and current Guided CI before new source qualification; authorized native recovery remains necessary afterward.
 - Corrected stale PR descriptions: #995 now distinguishes its actual production diagnostic source and current review failure from older fixture-only claims; #998 identifies the actual published756b22dc and protected unpublished binding. Source heads remain02b4cd5f/756b22dc.
-- Required next authorization is narrowly applying the concrete #995 proposal despite the existing product-claim hold. It does not resume Codeman or release/change core-921/o1. Original CI stabilization acceptance and published closures remain valid.
+- Required next authorization is narrowly applying the concrete #995 proposal despite the existing product-claim hold. It does not resume the worker pool or release/change core-921. Original CI stabilization acceptance and published closures remain valid.
 
 ### 2026-10-19 — Explicit bounded continuation authorized and claimed
 
-- Marcel explicitly approved applying and finishing the prepared #995 correction while Codeman and o1 remain paused. Codex claims only this bounded continuation on existing #995, preserving prior Flash/source history; no general worker restart or core-921 ownership change.
+- The Owner explicitly approved applying and finishing the prepared #995 correction while the worker pool and the preserved work remain paused. Only this bounded continuation on existing #995 proceeds, preserving prior source history; no general worker restart or core-921 ownership change.
 - Owned change: cmd/baha/native_fixture_cleanup_diagnostics.go and existing cmd/baha/native_fixture_cleanup_diagnostics_test.go. Prepared candidate36310f08467f6e963f080b22936ffbaf5d763b74 has separate positive static review; no executed test is claimed yet. Existing branch HEAD02b4cd5f, develop7827e649 verified unchanged immediately before application.
 - Apply via normal expected-SHA fast-forward, then inspect actual focused Guided/build/vet/source CI before any further candidate. Preserve ownership/consent/destroy behavior. Full recovery, private-data retention and owned cleanup remain real native acceptance requirements; do not turn source-unit success into native success.
 
@@ -238,7 +238,7 @@ BASEHARBOR_APP_BACKUP_ACCEPTANCE=true BASEHARBOR_TEST_RUNTIME=podman go test ./c
 - Full independent read-only five-file source review POSITIVE, published https://github.com/mcpdev80/baseharbor/pull/995#pullrequestreview-5568575016. This supersedes previous P2 changes-required finding for the bounded source correction, not native acceptance. Current integrationaa53ee44486c58c7e28ccfaff317bce669574f18 is accepted; final117952916212 blocks only unresolved qualification of the five source paths, no integration mismatch.
 - Authorized native Qwen/lane handoff published https://github.com/mcpdev80/baseharbor/pull/995#issuecomment-6262605610. Exact candidate36310f; first focused diagnostic unit tests plus gofmt precheck, then actual `BASEHARBOR_APP_BACKUP_ACCEPTANCE=true BASEHARBOR_TEST_RUNTIME=podman go test ./cmd/baha -run '^TestAppBackupRestoreCLIRealDisasterRecovery$' -count=1 -v`, umask0022, exclusive verified isolation. Preserve full SQL recovery_probe/secret/consumer/backup-recovery metadata/fresh-token-certificate assertions. Prove successful automatic owned cleanup separately from any manual fallback; never touch unrelated resources or use global/helper reset.
 - Native Recovery/Cleanup is NOT executed or qualified here. No authorized native executor is connected to this session; Qwen retains native test responsibility. Publish sanitized exact-SHA outcomes without private host/access/path/secret/material data. A related lifecycle/control-plane gate does not prove this exact backup fixture; current Podman acceptance/reusable integration command does not select this exact opt-in test. Do not invent that coverage. After real proof, independently bind the complete five-file/status inventory and matching mandatory checks before any merge.
-- #990 narrow fixture input remains blocked on this full native result; #998/o1 unchanged and protected. Codeman remains PAUSED; only the explicitly authorized #995 correction proceeded. No source policy exemption, artificially green finalcheck, native execution or merge.
+- #990 narrow fixture input remains blocked on this full native result; #998/o1 unchanged and protected. the worker pool remains PAUSED; only the explicitly authorized #995 correction proceeded. No source policy exemption, artificially green finalcheck, native execution or merge.
 
 ### 2026-10-19 — Current trusted-target integration
 

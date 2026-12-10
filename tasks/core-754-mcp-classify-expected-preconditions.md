@@ -5,7 +5,7 @@ type: bug
 release: v0.4.x
 version: ""
 parent: v0.4.x
-owner: Flash (codeman w1-baseharbor)
+owner: ""
 kanban_lane: closed
 kanban_summary: Expected machine/MCP preconditions get stable typed codes instead of being flattened to internalerror.
 kanban_status: closed
@@ -23,7 +23,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/985#pullrequestreview-55
 
 - [x] core-754 · MCP: classify expected preconditions correctly #task #release/v0-4-x #status/closed #view/closed #board/planned #area/mcp #kind/bug
     <!-- generated:card -->
-    **Owner:** Flash (codeman w1-baseharbor)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#985](https://github.com/mcpdev80/baseharbor/pull/985)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/985#pullrequestreview-5566030344), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/39185230474), [proof 3](https://github.com/mcpdev80/baseharbor/commit/6c3c936028e1e12c0f198518253cc9f1f42387a8)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/985#pullrequestreview-55
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** [core-893](core-893-ci-enforce-selected-pr-checks.md), [core-895](core-895-reviews-require-maintainer-approval.md), [core-896](core-896-runners-isolate-parallel-pr-checks.md)  
-**Owner:** Flash (codeman w1-baseharbor)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#985](https://github.com/mcpdev80/baseharbor/pull/985)  
 **Source:** [baseharbor#754](https://github.com/mcpdev80/baseharbor/issues/754)
@@ -77,7 +77,7 @@ Expected machine/MCP preconditions get stable typed codes instead of being flatt
 
 ### 2026-10-19 — Resumed; develop integration and actual Go execution next
 
-- Prior owner mcpdev80 (core-754 MCP preconditions) dormant since the ended pause; claim transferred to Flash (codeman w1-baseharbor) under the 2026-10-19 board mandate; prior records preserved.
+- The prior mcpdev80 claim (core-754 MCP preconditions) was dormant since the ended pause and was transferred under the 2026-10-19 board mandate; prior records preserved.
 - Verified: Draft #985 open at `5a3813385af5392a9be3095bd038424a4f9950b7`; no formal review records. The #986 supersession was verified administratively (see [2026-10-19 decision](../decisions/2026-10-19-pause-lifted-codeman-delegation.md)): the runner/gate scripts exist and evolved on current develop through merged #991; #986 is closed unmerged as administrative supersession.
 - Next: integrate current develop into the branch, execute both exact MCP-precondition Go families plus vet/build, push for actual trusted-base current CI.
 
@@ -156,4 +156,4 @@ Expected machine/MCP preconditions get stable typed codes instead of being flatt
 - Accepted exact final #985 head4954f0b1f1f7fdb922dbb1a3566d58c7507d2808 after fresh independent full-diff review5566030344 of unchanged one-file source3dfac93c, reviewed finite qualification#1003, and normal trusted-target integration. No product source takeover or rewritten history.
 - Actual GitHub CI39185230474 SUCCESS: Trusted Plan, exact two MCP families (job117846187636 reports both matched RUN/PASS), CLI build/vet/gofmt, Focused Python and required PR Selected Checks117846412392. Required runner loaded from trusted BASE_SHA. No missing/skip inference, no native claim.
 - Real trusted-pr-plan artifact exists unexpired through2026-11-18 (30-day retention); authenticated current check outcomes consumed by actual final verifier. Original stale integration input repaired, copied/resolved old history not silently trusted; fresh exact-source review anchor required.
-- Regular protected squash merge6c3c936028e1e12c0f198518253cc9f1f42387a8. Maintainer resolution accepted/closed; historical owner/claim and releasev0.4.x retained, no release-scope expansion. No required-check bypass or fabricated self-approval. Codeman remains paused separately.
+- Regular protected squash merge6c3c936028e1e12c0f198518253cc9f1f42387a8. Maintainer resolution accepted/closed; historical owner/claim and releasev0.4.x retained, no release-scope expansion. No required-check bypass or fabricated self-approval. the worker pool remains paused separately.

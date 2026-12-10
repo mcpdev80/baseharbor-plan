@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: "o203 (3fba91dd, ornith)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Close the fail-closed publication gap found on run 40834168626
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1201", "https://github.c
 
 - [x] t-20261029-r27-postrun-token-mapping · CI: pass Planning write token to receipt writer publish step #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** o203 (3fba91dd, ornith) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1201](https://github.com/mcpdev80/baseharbor/pull/1201), [baseharbor#1202](https://github.com/mcpdev80/baseharbor/pull/1202), [baseharbor#1205](https://github.com/mcpdev80/baseharbor/pull/1205)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1201), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1211), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/41022064363)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1201", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** o203 (3fba91dd, ornith)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1201](https://github.com/mcpdev80/baseharbor/pull/1201), [baseharbor#1202](https://github.com/mcpdev80/baseharbor/pull/1202), [baseharbor#1205](https://github.com/mcpdev80/baseharbor/pull/1205)  
 **Source:** 
@@ -60,7 +60,7 @@ Run focused validation for the changed surface; record exact revision and result
 
 Exclusive: .github/workflows/receipt-post-run.yml + its focused test files. No overlap with receipt-approval.yml (#1200 owner) or verifier scripts.
 
-Dependency semantics: t-20261017-release-0-4-27-updates is the release-start intake card and is intentionally NOT accepted yet; this slice runs under the r27 CI-replacement order (early: true, CODEMAN-START 2026-10-29), which authorizes CI-infrastructure slices ahead of release intake. This is prerequisite documentation, not an acceptance claim about the intake card.
+Dependency semantics: t-20261017-release-0-4-27-updates is the release-start intake card and is intentionally NOT accepted yet; this slice runs under the r27 CI-replacement order (early: true, 2026-10-29), which authorizes CI-infrastructure slices ahead of release intake. This is prerequisite documentation, not an acceptance claim about the intake card.
 
 ## Handoff
 

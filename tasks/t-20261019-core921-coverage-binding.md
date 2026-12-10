@@ -5,7 +5,7 @@ areas: [ci]
 release: v0.4.26
 version: ""
 parent: ""
-owner: Flash (codeman w1-baseharbor)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Trusted PR gate planning resolves coverage for the corrected, independently re-reviewed core-921 registration candidate by an…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1016", "https://github.c
 
 - [x] t-20261019-core921-coverage-binding · CI: bind reviewed core-921 registration coverage #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Flash (codeman w1-baseharbor) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1016](https://github.com/mcpdev80/baseharbor/pull/1016), [baseharbor#1021](https://github.com/mcpdev80/baseharbor/pull/1021), [baseharbor#1026](https://github.com/mcpdev80/baseharbor/pull/1026)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1016), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/39594986570), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1021), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/39612685995), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/39621449266)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1016", "https://github.c
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Flash (codeman w1-baseharbor)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1016](https://github.com/mcpdev80/baseharbor/pull/1016), [baseharbor#1021](https://github.com/mcpdev80/baseharbor/pull/1021), [baseharbor#1026](https://github.com/mcpdev80/baseharbor/pull/1026)  
 **Source:** 
@@ -66,7 +66,7 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 
 ## Handoff
 
-> CURRENT (2026-10-22): binding functions on develop (trusted-base activation #1030 merged 7fbc1ec5); #1007 CLOSED-superseded. Entries below are historical. See evidence/codeman-2026-10-21/HANDOFF.md.
+> CURRENT (2026-10-22): binding functions on develop (trusted-base activation #1030 merged 7fbc1ec5); #1007 CLOSED-superseded. Entries below are historical.
 
 ### 2026-10-24 — P state #1056: REQUEST_CHANGES at `b0abe105`, correction chain R'/Q'/H' pending (board sync round 5, mission f60)
 
@@ -182,7 +182,7 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 
 ### 2026-10-19 — Existing preparation active; final binding follows corrected source review
 
-- Marcel reconfirmed controlled Codeman continuation. Existing Flash/o1 ownership remains ACTIVE for preserving/checkpointing original work, normal trusted-target integration and generic negative/executor tests. No external worker start is claimed by this remote status update.
+- The Owner reconfirmed controlled worker-pool continuation. Existing ownership remains ACTIVE for preserving/checkpointing original work, normal trusted-target integration and generic negative/executor tests. No external worker start is claimed by this remote status update.
 - Final exact SHA/status publication waits for corrected independently reviewed #998 source. The source correction is now active and no longer lists this unfinished final binding as a hard implementation predecessor; no task/interface or required final qualification is falsely accepted.
 - Preserve all current trusted bindings, including accepted #1005, and actual registration/MCP/CLI/docs/Public Contracts families. No rejected756b22dc source qualification, copied-tree ancestry shortcut or claim takeover.
 

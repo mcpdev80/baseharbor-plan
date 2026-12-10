@@ -114,7 +114,7 @@ Keep the public CLI help surface versioned and reviewable: the golden snapshot i
 
 ## Claim reconciliation (2026-11-27)
 
-The live session `w396-0428-306-goldenhelp` (Codeman session `7c12281f-8210-4a2f-b612-11227fc271a3`) is busy and working in `/home/marcel/dev/baseharbor-ecosystem/workers/.models/flash`. Its product worktree is on branch `lane-0428-306-golden-help-guard`, one commit ahead of `lane-origin/develop` at `07999fa201`; the modified paths are `cmd/baha/help_golden_guard_test.go`, `cmd/baha/help_golden_invocation_test.go`, `internal/cli/cli.go`, and `internal/cli/help_surface_test.go`, matching this card's golden help surface and invocation scope. The task/branch match is confirmed.
+The live worker session for this card is busy and working in an isolated worker worktree. Its product worktree is on branch `lane-0428-306-golden-help-guard`, one commit ahead of `lane-origin/develop` at `07999fa201`; the modified paths are `cmd/baha/help_golden_guard_test.go`, `cmd/baha/help_golden_invocation_test.go`, `internal/cli/cli.go`, and `internal/cli/help_surface_test.go`, matching this card's golden help surface and invocation scope. The task/branch match is confirmed.
 
 Historical note from 2026-11-27: Plan PR #220 published the same card claim and was then considered redundant with the active owner assignment. PR #220 later merged on 2026-11-27. Its follow-up evidence and the catalog-wait board update were recorded in Plan PRs #224 and #228; both also later merged. These are historical Plan records, not current product qualification.
 

@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "laptop-worker-2 (LobeHub BHR-5 completed)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -29,7 +29,7 @@ evidence:
 
 - [x] t-20261124-0428-278-perses-provision-ghost-coverage-rows · gate-plan ghost source rows #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** laptop-worker-2 (LobeHub BHR-5 completed) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1889](https://github.com/mcpdev80/baseharbor/pull/1889)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-24/postmerge-verify-2b9a2c6d.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46426940914), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1889), [proof 4](https://github.com/mcpdev80/baseharbor/commit/a8e96547f1f586d83f08d77a382755cd8dbb7552)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** laptop-worker-2 (LobeHub BHR-5 completed)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1889](https://github.com/mcpdev80/baseharbor/pull/1889)  
 **Source:** 
@@ -65,10 +65,6 @@ Choose the fail-loud behavior. The planner must report a clear error when a cove
 ## Handoff
 
 - **Lösung (Codex-Lane w118):** Befund: Kartenloesung = ghost-Zeilen in scripts/pr-gate-plan.py entfernen/fixen -> scripts/** Owner-Scope; Lane hat keine Aenderung gesetzt (Disjunktheit zu 0428-265-Selector-Konflikt gewahrt). Owner-Entscheidung noetig, dann Re-Kommissionierung.
-
-## Handoff to Codeman (2026-11-29)
-
-Historical handoff: #1889 was open at `5520284b9df3048a65de364a4160a6d64042151e`. The final candidate no longer changes `.github/workflows/ci.yml`; planner writes were reviewed against the paused 0428-272 lane.
 
 ## Accepted and closed — 2026-11-30
 

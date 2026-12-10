@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO review)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Establish whether PR #1876 is a safe first integration candidate whose source-catalog row could seed develop and remove PR…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.c
 
 - [x] t-20261202-pr1876-merge-order-readiness · CI: assess PR 1876 merge order #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO review) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1876), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1877-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1876", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO review)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1876](https://github.com/mcpdev80/baseharbor/pull/1876)  
 **Source:** 

@@ -125,7 +125,7 @@ The substantive requirements remain unresolved. The current PR diff still accept
 
 The exact-head CODEX-REVIEW r3 artifact [1650-0428-078-r3.md](../evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md) returned **REQUEST CHANGES** on `7705a33660736a3ab21b441bebe9057bcccc60fe`. It confirms the new local production status test and mutation proof, but finds no regression through a non-local target / remote status return. This completes the Review handoff without accepting the PR. The review's suggested remote-positive `configured_unverified` expectation conflicts with maintainer comment [7031412203](https://github.com/mcpdev80/baseharbor/pull/1650#issuecomment-7031412203), which explicitly requires verified-only eligibility; resolve that contract conflict by keeping `ConfiguredUnverified` ineligible before merge. Native Keycloak/Core and targeted runtime acceptance also remain skipped/unproven.
 
-I moved 0428-078 from Review to **Wait** because the started correction is paused after REQUEST CHANGES and the fresh read-only Codeman pool snapshot reports workers 5/5, no open seats, reviewer/merger 1/1. Wait reason records the concrete next work: remote status regression, verified-only predicate/test, applicable runtime acceptance and exact-head checks when capacity is available. PR #1650 stays OPEN+Ready; no formal GitHub review or approval exists, and `resolution` remains empty.
+I moved 0428-078 from Review to **Wait** because the started correction is paused after REQUEST CHANGES and the fresh read-only worker pool snapshot reports workers 5/5, no open seats, reviewer/merger 1/1. Wait reason records the concrete next work: remote status regression, verified-only predicate/test, applicable runtime acceptance and exact-head checks when capacity is available. PR #1650 stays OPEN+Ready; no formal GitHub review or approval exists, and `resolution` remains empty.
 
 CODEX-REVIEW r3 am exakten head 7705a3366073 = REQUEST CHANGES (akte codex-review-wave/1650-0428-078-r3.md, reviewer-session 01a1f4dc, read: PR head vor/nach review gleich). erfuellt und bestaetigt: dashboard-realisierung, mutationsbeweis aus round-4.md stimmt mit dem kandidaten-stand, CI run 44692217649 terminal, mergeable=clean, base develop 36d075fad77f. EIN offener punkt: der neue test (cmd/baha/app_status_perses_gate_test.go:111-140) faehrt nur ein LOKALES target (configureTestTarget, cmd/baha/target_test_helpers_test.go:44-56); die serialisierte FERNE statusantwort (:173-181) ist nicht abgedeckt. korrektur = ein remote-target-fixture mit nicht-lokalem access provider im selben test, assertions auf die serialisierten felder, mutationsbeweis fuer den fernen fall. korrekturauftrag hinaus, akte round-5.md
 
@@ -204,7 +204,7 @@ HERRIN DER KARTE ist jetzt ihr sweep - ich bestelle keine dritte runde und schre
 
 ## Board reconciliation — 2026-11-20
 
-The latest exact-head review recorded REQUEST CHANGES on PR #1650. The Codeman live inventory has no busy Codex reviewer assigned to this card, so implementation is paused. This is started work waiting for correction, not an Owner-decision or technical-impossibility blocker.
+The latest exact-head review recorded REQUEST CHANGES on PR #1650. The live worker inventory has no busy Codex reviewer assigned to this card, so implementation is paused. This is started work waiting for correction, not an Owner-decision or technical-impossibility blocker.
 
 ## Codex follow-up — 2026-11-20
 

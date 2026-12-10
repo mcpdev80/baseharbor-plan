@@ -7,7 +7,7 @@ areas: [platform]
 release: v0.4.27
 version: ""
 parent: ""
-owner: cg-s2
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "TestRepositoryWorkflowRealLifecycle, TestRepositoryComposeWorkloadUsesBaseHarborBackendsInCI,…"
@@ -26,7 +26,7 @@ blocker: ""
 
 - [x] t-20261105-r27-compose-host-isolation · CI: composed InCI tests must run against an isolated runtime state, never a shared live daemon #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** cg-s2 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1383](https://github.com/mcpdev80/baseharbor/pull/1383)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1383), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/receipts/commits/812c99c8873df400348fbc8cc9be5e650b8966c4.json), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-07/compose-host-isolation/round-9.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ blocker: ""
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** cg-s2  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1383](https://github.com/mcpdev80/baseharbor/pull/1383)  
 **Source:** 
@@ -122,25 +122,21 @@ FALSCH-GRUEN (die tests liefen in keinem der laeufe). Zwei wege raus: (a) VM-IPA
 (aktueller blocker), (b) PR-plan-mapping korrigieren lassen (ci-impact hoheit des owners, befund notiert).
 Rueckwirkend zu pruefen: ob aehnliche test-only-ketten (streams? flake?) dieselbe skip-klischee traf.
 
-## Entsperrt 2026-11-05 (ohne owner-entscheidung): der ADRESSPOOL-Konflikt war keine Kapazitaets-
-grenze, sondern ORPHAN-netze toter lanes auf dem coordinator-host (baha-runner-docker-2 = codeman-server,
-wo Tests per Owner-Direktive verboten sind). Nach tilt (10 container + 57 volumes + netz-prune) ist der
-pool dort wieder frei; testausfuehrung liegt jetzt fest auf baha-docker/baha-podman per SSH (dispatch-
-klausel ergaenzt). Mission: gate auf baha-docker, design A1 (frische isolierte Core pro lebenszyklus-test).
+## Unblocked 2026-11-05 (without an Owner decision): the address-pool conflict was not a capacity limit but orphan networks from dead lanes on the coordinator host (where tests are prohibited by Owner directive). After cleanup (10 containers + 57 volumes + network prune) the pool was free again; test execution is pinned to the isolated test VMs (baha-docker / baha-podman) per SSH, with a fresh isolated Core per lifecycle test.
 
 ## Additional acceptance: real default SINGLE topology (Owner, 2026-11-06)
 
 - Governing contract: `t-20261106-r27-control-plane-single-default`. Compose isolation tests MUST NOT implicitly assume the existing HA ensemble is the default, nor conceal an incorrect default through explicitly enabled HA in fixtures.
 - Each of the four runtime test cells must additionally verify the actual selected profile, rendered Compose configuration, and isolated running container inventory. The default must be SINGLE; an HA ensemble may start only with recorded explicit opt-in.
 - Provide a red-first reproduction of the incorrect default on the unchanged prior template, a green-after result on the candidate, and an independent explicit HA positive test on Docker and Podman; record exact SHA and run transcripts. Green `PR Selected Checks` with skipped `validate`/runtime steps are NOT sufficient.
-- Existing acceptance criteria for per-test daemon, socket, and state isolation remain fully binding. Never run tests on the Codeman host `baha-runner-docker-2`.
+- Existing acceptance criteria for per-test daemon, socket, and state isolation remain fully binding. Never run tests on the coordinator host.
 
 ## Owner takeover: provider and target resolution fix (2026-11-06)
 
 - PR #1383 retains its existing branch `work/r27-compose-isolation`. Product commit `7e419c2280a4faa8ff3a582d1689f07ca738f9f7` adds a regression test and replaces the per-test hard-coded Docker target with the explicitly selected Docker/Podman runtime provider.
 - Each test now creates a collision-resistant target name and verifies the actually persisted target through `deployment.LoadConfig`, `selectedTargetName`, and `Config.ResolveTarget` (name, runtime provider, access provider). The former environment-only and synthetic network-name claims were removed.
 - **Not accepted yet:** configuration resolution does not prove daemon/socket-level isolation. Actual clean/polluted Docker+Podman cells, the omitted-isolation mutant, per-runtime single-default and explicit-HA checks, and final-SHA hosted CI still require recorded successful execution. No skipped runtime gate counts as success. Do not merge solely on PR Selected Checks.
-- No change to Docker daemon settings and no tests on `baha-runner-docker-2` (Codeman host). Use only approved isolated test VMs with owner coordination.
+- No change to Docker daemon settings and no tests on the coordinator host. Use only approved isolated test VMs with owner coordination.
 
 ## Owner implementation continuation (2026-11-06, exact PR #1383)
 
@@ -149,7 +145,7 @@ klausel ergaenzt). Mission: gate auf baha-docker, design A1 (frische isolierte C
 - The control-plane/bootstrap phase uses a separate bounded 10-minute context, while each lifecycle test starts its own shorter timeout only after bootstrap. This corrects the measured 2-/3-minute test budget versus 4-minute Identity readiness mismatch.
 - Missing runtime capability now FAILS rather than SKIPS the real repository lifecycle test. A unit regression covers the default Docker and explicit Podman provider selection. Go-format regression detected by GitHub was fixed.
 - **Still required before ACCEPT/merge**: exact-HEAD hosted success plus observed runtime four-cell matrix on Docker and Podman, clean and polluted ambient core, isolation omission mutant RED and restored GREEN, actual resolved socket/network/runtime checks, SINGLE default and explicit HA checks, cleanup and evidence publication. These are not claimed to have run. Test-only PR CI currently marks `validate` and Selected Runtime SKIPPED by policy; those are not substitutes for executed VM cells.
-- Only approved Docker and Podman test VMs may execute runtime workloads; `baha-runner-docker-2` is the Codeman server and is prohibited for these tests.
+- Only approved Docker and Podman test VMs may execute runtime workloads; the coordinator host is prohibited for these tests.
 
 ## Bootstrap target cleanup follow-up (2026-11-06)
 

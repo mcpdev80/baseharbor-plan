@@ -70,10 +70,6 @@ merge_heads: ["mcpdev80/baseharbor#1970@e748d83c01b033f126423b7365b974f72a7ba6c6
 
 Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lifecycle/ on origin/main 62de9bb74, anchor develop 2a141387d; re-verified against develop 384d857b5 at intake). BF-46-6 LIVE. `InventoryRepositoryVolumes` returns `RepositoryVolume{Shared bool}`; a volume is `Shared=true` (preserved) when mounted-shared, foreign/conflicting, unlabeled, or carries a recovery/backup label. The recovery/backup preservation (repository_volume_inventory.go:73-77) is a heuristic: `strings.Contains(strings.ToLower(key), "recovery")` plus a value substring check — a case-insensitive substring search, not an authoritative ownership record. A volume whose recovery data is labeled with a non-"recovery"/"backup" substring is classified as exclusively owned and deleted under full-destroy. Fix: tighten to an authoritative label-key match so full-destroy cannot delete recovery/backup data via a mislabeled volume.
 
-## Handoff to Codeman (2026-11-29)
-
-PR #1861 is open at ade7dab3cf06 and behind develop; Trusted Plan/Selected Checks failed. Recheck head, catalog dependency and CI before correction.
-
 ## Historical evidence preserved — 2026-11-30
 
 Historical Plan #139 snapshot is preserved at [w334 evidence](../evidence/2026-11-27/w334-0428-329-recoveryheuristic/akte.md). Newer #1861 evidence and its actual current state remain authoritative; this is not product acceptance.
@@ -82,11 +78,9 @@ Historical Plan #139 snapshot is preserved at [w334 evidence](../evidence/2026-1
 
 Plan PR [#139](https://github.com/mcpdev80/baseharbor-plan/pull/139) was closed after its target evidence and seven additional historical task descriptions were preserved on main. Those descriptions and their read-only triage are in [legacy task disposition](../evidence/2026-11-30/legacy-task-disposition/README.md); several still need current-board disposition, and no old card numbers were reactivated. PR head `9e238c7a2daea535da8e7f79f7f64bdd8801e9d5` and its branch/history remain available, including other historical stack material. This closure does not accept or merge the associated product work.
 
-
 ## PO scope disposition — 2026-12-01
 
 The current PR body/test claim that an owned backup volume is preserved conflicts with acceptance: full destroy deletes every installation-owned volume, including recovery/backup volumes. Keep ownership derived from authoritative installation scope, and keep foreign volumes untouched regardless of misleading label text. Correct this same PR within the exact three-file write set recorded above. See [scope evidence](../evidence/2026-12-01/0428-329-scope-disposition.md). PR #1861 is stale against current develop; merge develop normally, correct the behavior, then run fresh exact-head Hosted checks. No acceptance or merge.
-
 
 ## PO transport disposition — 2026-12-01
 
@@ -96,11 +90,9 @@ Supersedes the previous recommendation to continue PR #1861. Flash and local Git
 
 Der Basisvergleich widerlegt die frühere Vermutung eines transienten Runner-Rennens: Run `46632962916` scheitert reproduzierbar am fehlenden Trusted-Plan-Katalogeintrag für `internal/runtime/repository_volume_inventory.go`; nachgelagerte Checks wurden übersprungen. Kandidat #1926 bleibt in `review`, nicht angenommen. Die gemeldete vierte Testdatei weicht außerdem vom engen Write-Set ab. Kein Rerun, Katalog-Edit, PR-Kommentar oder Merge, bis 0428-378 die gemeinsame Katalog-Ownership und den minimalen Integrationspfad geklärt hat.
 
-
 ## Trusted Plan coverage condition from 0428-378
 
 The #1926 Trusted Plan failure in run [46632962916](https://github.com/mcpdev80/baseharbor/actions/runs/46632962916) reported the missing coverage row for `internal/runtime/repository_volume_inventory.go`, a source surface needed for this card's Docker/Podman data-capabilities acceptance. Any correction must bind that exact source row and the relevant same-PR test/source change. The proposed #1869 rows were rejected with its false-path patch and create no remaining dependency on #1918. Any #1926 row needed for this card must still be serialized against verified active shared-catalog work, including #1918/#1891 where their current diffs overlap; 0428-378 assigns no current lane owner and authorizes no catalog edit. This is a CI-coverage requirement, not evidence that the volume-destruction behavior has passed. See [0428-378 coordination evidence](../evidence/2026-12-01/0428-378-pr1926-catalog-ownership.md).
-
 
 ## Earlier route reclassification — 2026-12-04
 

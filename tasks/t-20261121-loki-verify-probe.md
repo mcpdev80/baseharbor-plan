@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "TestPersesLokiDatasourceVerifyNeverReportsHealthy proves the health path rejects an unreachable Loki, not merely a missing…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44882903559", "h
 
 - [x] t-20261121-loki-verify-probe · loki health verify must reach the probe, not a missing-file exit #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1734](https://github.com/mcpdev80/baseharbor/pull/1734)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44882903559), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44882903559", "h
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-r28-valkey-dashboard-unavailable-only](t-20261120-r28-valkey-dashboard-unavailable-only.md)  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1734](https://github.com/mcpdev80/baseharbor/pull/1734)  
 **Source:** 

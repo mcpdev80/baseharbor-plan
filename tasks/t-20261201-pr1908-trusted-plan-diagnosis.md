@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w548-0428-390-diag1908
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Establish whether the known Trusted Plan failure on PR #1908 is still current at its exact candidate head and identify the…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [x] t-20261201-pr1908-trusted-plan-diagnosis · CI: diagnose PR 1908 Trusted Plan blocker #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** w548-0428-390-diag1908 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/pr1908-trusted-plan-diagnosis.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w548-0428-390-diag1908  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1908](https://github.com/mcpdev80/baseharbor/pull/1908)  
 **Source:** 

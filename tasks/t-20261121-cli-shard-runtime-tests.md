@@ -7,7 +7,7 @@ areas: [ci, cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "The PR · Go unit · cli- shards contain no test whose pass condition requires a container runtime, ORAS, or memory that the…"
@@ -37,7 +37,7 @@ evidence:
 
 - [x] t-20261121-cli-shard-runtime-tests · 0428-215 Go-unit cli shards run tests that need a real runtime #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1743](https://github.com/mcpdev80/baseharbor/pull/1743)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1743), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44875389702), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44875693455), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44876072403), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44876725420), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/44877364076), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/44877777956), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/44878287581), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/44878727267), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/44887314441), [proof 11](https://github.com/mcpdev80/baseharbor/commit/4da7ce94b015d5bbd3a8006311785ade5f97b530), [proof 12](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/cli-shard-runtime-tests/round-9.md)  
     <!-- /generated:card -->
@@ -46,7 +46,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1743](https://github.com/mcpdev80/baseharbor/pull/1743)  
 **Source:** 

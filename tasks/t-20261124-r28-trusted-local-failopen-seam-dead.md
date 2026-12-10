@@ -7,7 +7,7 @@ areas: [security, access, cli]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w61-0428-270-failopen
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Either the trusted-local fail-open branch in authorizeMachineOperation becomes a live, policy-driven path for trusted host-local…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1821"]
 
 - [x] t-20261124-r28-trusted-local-failopen-seam-dead · ManagedEnvironment always reports managed, so the trusted-local fail-open branch in authorizeMachineOperation is unreachable for every production caller. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/access #area/cli #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** w61-0428-270-failopen · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#0](https://github.com/mcpdev80/baseharbor/pull/0), [baseharbor#1821](https://github.com/mcpdev80/baseharbor/pull/1821)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1821)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1821"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-trusted-local-operation-grant](t-20261120-trusted-local-operation-grant.md)  
-**Owner:** w61-0428-270-failopen  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#0](https://github.com/mcpdev80/baseharbor/pull/0), [baseharbor#1821](https://github.com/mcpdev80/baseharbor/pull/1821)  
 **Source:** 

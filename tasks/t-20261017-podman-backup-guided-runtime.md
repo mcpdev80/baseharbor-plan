@@ -5,7 +5,7 @@ areas: [runtime]
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: "ChatGPT (bug-988 implementation session)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Run the existing native Podman disaster-recovery test successfully from isolated state and prove actual backup/restored data and…
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1027", "https://github.c
 
 - [x] t-20261017-podman-backup-guided-runtime · Podman backup/restore: resolve isolated guided runtime and prove recovery #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** ChatGPT (bug-988 implementation session) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#990](https://github.com/mcpdev80/baseharbor/pull/990), [baseharbor#1027](https://github.com/mcpdev80/baseharbor/pull/1027)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1027), [proof 2](https://github.com/mcpdev80/baseharbor/commit/213c15e43ac9f3c333ad5eabed202475eefb501f), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/39623691937), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/39605258769)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1027", "https://github.c
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md), [t-20261018-podman-recovery-core-state-owner](t-20261018-podman-recovery-core-state-owner.md)  
-**Owner:** ChatGPT (bug-988 implementation session)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#990](https://github.com/mcpdev80/baseharbor/pull/990), [baseharbor#1027](https://github.com/mcpdev80/baseharbor/pull/1027)  
 **Source:** 
@@ -66,7 +66,7 @@ Focused Go fixture/runtime-selection tests and existing trusted CI; targeted nat
 
 ## Handoff
 
-> CURRENT (2026-10-22): accepted via #1027; #990 CLOSED-superseded. Entries below are historical. See evidence/codeman-2026-10-21/HANDOFF.md.
+> CURRENT (2026-10-22): accepted via #1027; #990 CLOSED-superseded. Entries below are historical.
 
 
 ### 2026-10-21 — ACCEPTED: complete rootless recovery integrated
@@ -87,7 +87,7 @@ Focused Go fixture/runtime-selection tests and existing trusted CI; targeted nat
 ### 2026-10-19 — Current external acceptance dependency
 
 - BLOCKED remains intentional: #9954ca9881766fc88e850ccdbbc2d837cabb19ebab5 includes the narrow fixture correction. Independent source/integration review and full hosted Source Preflight39227471936 PASS do not prove native recovery or actual owned automatic cleanup.
-- Qwen exact-SHA native assignment6263758673 is current; older36310f/eaf868 source assignments are historical. Await that real result and matching independent qualification before accepting/superseding #990. Codeman source work may proceed independently.
+- Qwen exact-SHA native assignment6263758673 is current; older36310f/eaf868 source assignments are historical. Await that real result and matching independent qualification before accepting/superseding #990. worker-pool source work may proceed independently.
 
 ### 2026-10-19 — PAUSED: BaseHarbor CI stabilization (coordinator hold)
 
@@ -127,13 +127,13 @@ Focused Go fixture/runtime-selection tests and existing trusted CI; targeted nat
 ### 2026-10-19 — Narrow fix versus full recovery acceptance
 
 - #990 remains unchanged at bc6bb47a238e4fcd3d18c9ee4a51d7052f98616f. Its target-selection fixture correction is already included in pending #995; accepting it alone would not prove native backup/restore. Do not close this release dependency as successful or duplicate its implementation.
-- Current #995 candidate 2ff6846c3b4d246d1291ae2c90d09d231c4214bc has valid integration (39183081916), but full four-file re-review, real native recovery and fail-path owned cleanup evidence remain outstanding. Owner: paused Codeman Flash for source; Qwen/authorized native lane for actual run, after separate source qualification. This coordinator does not have authorized native execution access. Claim retained.
+- Current #995 candidate 2ff6846c3b4d246d1291ae2c90d09d231c4214bc has valid integration (39183081916), but full four-file re-review, real native recovery and fail-path owned cleanup evidence remain outstanding. Owner: the paused worker pool Flash for source; Qwen/authorized native lane for actual run, after separate source qualification. This coordinator does not have authorized native execution access. Claim retained.
 
 ### 2026-10-19 — Final stabilized integration handoff
 
 - Current #995 HEAD02b4cd5f48e449085bc58df625ef6af8fa7bbd73, trusted develop7827e6491a7715e0ffffb1e7938764f6788cc30b. Four worker source blobs unchanged; no product correction or claim transfer by CI coordinator.
 - Actual CI39185883757: Trusted Plan, policy, Focused Python, Guided, build, vet and Source Contracts SUCCESS; final117848399067 blocks only qualified native coverage of the four source files, not integration_sha_mismatch. Current trusted plan artifact retained30days. Final PR handoff5566105009.
-- Source CHANGES REQUIRED review5566018799 remains applicable: bound diagnostic output to fixed owner categories, exclude raw identities and prove sentinels. Paused Flash/Codeman owns correction after explicit continuation; then independent re-review and authorized Qwen full recovery/owned-cleanup proof. #990 narrow fix remains dependent and unaccepted; existing claims preserved. No source policy waiver, native run or merge of #995/#990. Infrastructure acceptance never resumes Codeman automatically.
+- Source CHANGES REQUIRED review5566018799 remains applicable: bound diagnostic output to fixed owner categories, exclude raw identities and prove sentinels. The paused product owner owns the correction after explicit continuation; then independent re-review and authorized native full recovery/owned-cleanup proof. #990 narrow fix remains dependent and unaccepted; existing claims preserved. No source policy waiver, native run or merge of #995/#990. Infrastructure acceptance never resumes the worker pool automatically.
 
 ### 2026-10-19 — Authorized correction implemented; actual CI and full source review positive
 
@@ -143,7 +143,7 @@ Focused Go fixture/runtime-selection tests and existing trusted CI; targeted nat
 - Full independent read-only five-file source review POSITIVE, published https://github.com/mcpdev80/baseharbor/pull/995#pullrequestreview-5568575016. This supersedes previous P2 changes-required finding for the bounded source correction, not native acceptance. Current integrationaa53ee44486c58c7e28ccfaff317bce669574f18 is accepted; final117952916212 blocks only unresolved qualification of the five source paths, no integration mismatch.
 - Authorized native Qwen/lane handoff published https://github.com/mcpdev80/baseharbor/pull/995#issuecomment-6262605610. Exact candidate36310f; first focused diagnostic unit tests plus gofmt precheck, then actual `BASEHARBOR_APP_BACKUP_ACCEPTANCE=true BASEHARBOR_TEST_RUNTIME=podman go test ./cmd/baha -run '^TestAppBackupRestoreCLIRealDisasterRecovery$' -count=1 -v`, umask0022, exclusive verified isolation. Preserve full SQL recovery_probe/secret/consumer/backup-recovery metadata/fresh-token-certificate assertions. Prove successful automatic owned cleanup separately from any manual fallback; never touch unrelated resources or use global/helper reset.
 - Native Recovery/Cleanup is NOT executed or qualified here. No authorized native executor is connected to this session; Qwen retains native test responsibility. Publish sanitized exact-SHA outcomes without private host/access/path/secret/material data. A related lifecycle/control-plane gate does not prove this exact backup fixture; current Podman acceptance/reusable integration command does not select this exact opt-in test. Do not invent that coverage. After real proof, independently bind the complete five-file/status inventory and matching mandatory checks before any merge.
-- #990 narrow fixture input remains blocked on this full native result; #998/o1 unchanged and protected. Codeman remains PAUSED; only the explicitly authorized #995 correction proceeded. No source policy exemption, artificially green finalcheck, native execution or merge.
+- #990 narrow fixture input remains blocked on this full native result; #998/o1 unchanged and protected. the worker pool remains PAUSED; only the explicitly authorized #995 correction proceeded. No source policy exemption, artificially green finalcheck, native execution or merge.
 
 ### 2026-10-20 - q19 stacked resolution (review)
 

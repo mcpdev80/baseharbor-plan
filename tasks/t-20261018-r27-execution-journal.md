@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive)
+owner: Owner
 kanban_status: closed
 kanban_title: "0427-029 · persist execution identity and"
 kanban_lane: closed
@@ -29,7 +29,7 @@ evidence:
 
 - [x] t-20261018-r27-execution-journal · Operations: persist execution identity and terminal outcomes #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/state #kind/task
     <!-- generated:card -->
-    **Owner:** Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive) · **Priority:** normal  
+    **Owner:** Owner · **Priority:** normal  
     **PR:** [baseharbor#1373](https://github.com/mcpdev80/baseharbor/pull/1373)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/execution-journal/slice-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1373), [proof 3](https://github.com/mcpdev80/baseharbor/commit/0ce814d0)  
     <!-- /generated:card -->
@@ -40,7 +40,7 @@ evidence:
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md), [t-20261022-r27-ci-authority](t-20261022-r27-ci-authority.md)  
 **Required by:** [t-20261018-r27-journal-wiring](t-20261018-r27-journal-wiring.md)  
-**Owner:** Owner/ChatGPT (externe Übernahme 2026-11-05, Direktive)  
+**Owner:** Owner  
 **Priority:** normal  
 **PRs:** [baseharbor#1373](https://github.com/mcpdev80/baseharbor/pull/1373)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -101,10 +101,8 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 - Korrekturrunde = Lane w119 auf demselben Zweig und PR #1373 (Kopf vorher 0ce814d0).
 
 ## Ownership transition 2026-11-04 (coordinator, documented handoff)
-- The card line previously named lane w107, which never started; lane w112 (session released) delivered the
-  candidate now on PR #1373 head 0ce814d0. Sole owner for the correction round is the Codex worker instance
-  `codex-heavy-wk` executing mission coordinator/missions/cx01-journal-r2.txt. No other session writes this
-  branch; you have an explicit handover, so stop-condition "unclear ownership" is cleared.
+- The candidate is now on PR #1373 head 0ce814d0. A single owner is responsible for the correction round.
+  No other session writes this branch; you have an explicit handover, so stop-condition "unclear ownership" is cleared.
 
 ## Handoff 2026-11-04 (Codex-Worker cx01, Kanban-Setzung über card-status.py)
 - Candidate: PR #1373 head 11ed442e on branch work/r27-execution-journal, develop ecbb8854 is an ancestor,

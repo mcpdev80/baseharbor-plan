@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: lane-0428-046-r28
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Audit identity and access semantics. Follow the owner working brief, command mapping and code entry index; revalidate current…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/commit/19021e7"]
 
 - [x] t-20261114-r28-cli2-audit-access · CLI redesign: Audit identity and access semantics #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** lane-0428-046-r28 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/commit/19021e7)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/commit/19021e7"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261114-r28-cli2-contract](t-20261114-r28-cli2-contract.md)  
-**Owner:** lane-0428-046-r28  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

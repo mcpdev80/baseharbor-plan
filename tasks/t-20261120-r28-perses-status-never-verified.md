@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w186-0428-186-hop
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/951014e98b2fcdbbb870ed
 
 - [x] t-20261120-r28-perses-status-never-verified · No source API yields verified: status --json can never report true #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** w186-0428-186-hop  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1810](https://github.com/mcpdev80/baseharbor/pull/1810)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/951014e98b2fcdbbb870ed4355c6fca7106654c4)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/951014e98b2fcdbbb870ed
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261124-r28-app-status-unauthorized-live-probe](t-20261124-r28-app-status-unauthorized-live-probe.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
-**Owner:** w186-0428-186-hop  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1810](https://github.com/mcpdev80/baseharbor/pull/1810)  
 **Source:** 

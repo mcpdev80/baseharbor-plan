@@ -3,7 +3,7 @@ id: t-20261118-enrollment-two-phase-boundary-doc
 release: v0.4.28
 repos: [mcpdev80/baseharbor]
 depends_on: []
-owner: w99-0428-115 r5 (codeman baf201fd)
+owner: ""
 kanban_status: closed
 card_number: 0428-115
 card_short_title: document the enrollment
@@ -19,7 +19,7 @@ resolution: accepted
 
 - [x] t-20261118-enrollment-two-phase-boundary-doc · document the enrollment consume/issue two-phase boundary #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w99-0428-115 r5 (codeman baf201fd)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1685](https://github.com/mcpdev80/baseharbor/pull/1685)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/enrollment-twophase/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1685), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44408281995), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1685.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44446194802), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/44457842661), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/44460025899), [proof 8](https://github.com/mcpdev80/baseharbor/commit/deeeb64778b3f6109d3a8e49fd652d490901e89c), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1685-final.md), [proof 10](https://github.com/mcpdev80/baseharbor/commit/deeeb6477)  
     <!-- /generated:card -->
@@ -28,7 +28,7 @@ resolution: accepted
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w99-0428-115 r5 (codeman baf201fd)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1685](https://github.com/mcpdev80/baseharbor/pull/1685)  
 **Source:** 

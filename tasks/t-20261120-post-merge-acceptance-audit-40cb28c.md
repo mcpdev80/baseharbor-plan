@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w197-0428-197-postmerge
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Reine Befundung (kein Produktwechsel): Abnahme des ERGEBNISSES von fuenf heutigen develop-Merges - hat jede Akzeptanzzeile eine…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261120-post-merge-acceptance-audit-40cb28c · post-merge acceptance audit #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w197-0428-197-postmerge  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/post-merge-40cb28c/round-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w197-0428-197-postmerge  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

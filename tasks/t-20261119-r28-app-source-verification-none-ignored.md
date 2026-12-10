@@ -7,7 +7,7 @@ areas: [metrics, observability]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w203-0428-143-vernone
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -28,7 +28,7 @@ prs: [mcpdev80/baseharbor#1729]
 
 - [x] t-20261119-r28-app-source-verification-none-ignored · Verifier: Verification=none is ignored for application-class metrics sources #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w203-0428-143-vernone  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1729](https://github.com/mcpdev80/baseharbor/pull/1729)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44891055506), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1729), [proof 3](https://github.com/mcpdev80/baseharbor/commit/53f16a81f23a366fff8305dfd7743e34ac3ef943), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/verification-none-skip/round-2.md)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ prs: [mcpdev80/baseharbor#1729]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-verif-none-stale-target](t-20261120-verif-none-stale-target.md)  
-**Owner:** w203-0428-143-vernone  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1729](https://github.com/mcpdev80/baseharbor/pull/1729)  
 **Source:** 
@@ -104,7 +104,7 @@ application-source `VerificationNone` skip, a regression in
 comment. `go test ./internal/capability ./internal/metrics -count=1`,
 `go vet ./internal/capability ./internal/metrics`, and `git diff --check` pass locally.
 The normal `PR · Go unit · packages` shard auto-discovers the test. This commit is not
-pushed because #1693 had just been handed off and the Codeman Coordinator is busy; a new
+pushed because #1693 had just been handed off and the the coordinator is busy; a new
 exact-head run must execute after integration. Current follow-up worktree:
 `/var/tmp/baseharbor-sweep-1693-hop`, branch `codex/0428-123-verify-none-hop`.
 

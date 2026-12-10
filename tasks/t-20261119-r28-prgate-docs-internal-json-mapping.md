@@ -7,7 +7,7 @@ areas: [ci, docs]
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Codex team (Owner-delegated Maintainer)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -29,7 +29,7 @@ prs: [mcpdev80/baseharbor#1705]
 
 - [x] t-20261119-r28-prgate-docs-internal-json-mapping · docs/internal/**/*.json faellt durch die DOC_CHECKS-verzweigung von pr-gate-plan.py und wird nie validiert #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/docs #kind/task
     <!-- generated:card -->
-    **Owner:** Codex team (Owner-delegated Maintainer)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1705](https://github.com/mcpdev80/baseharbor/pull/1705)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1705), [proof 2](https://github.com/mcpdev80/baseharbor/commit/28fb427f057499efca705c1b7459e7653bd532a8), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44619193702), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44622989624), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/prgate-docs-internal-json/witness-1.md)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ prs: [mcpdev80/baseharbor#1705]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261119-r28-en-docs-warning-term](t-20261119-r28-en-docs-warning-term.md)  
-**Owner:** Codex team (Owner-delegated Maintainer)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1705](https://github.com/mcpdev80/baseharbor/pull/1705)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [remote, deployment]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: m186-policy-presets (0427-186 lane)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -32,7 +32,7 @@ PR #1588 is verified CLOSED without merge at the exact preserved head above. The
 
 - [x] t-20261109-r27-target-policy-presets · Target: editable best-practice deployment policy presets #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/deployment #area/remote #kind/feature
     <!-- generated:card -->
-    **Owner:** m186-policy-presets (0427-186 lane) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1588](https://github.com/mcpdev80/baseharbor/pull/1588)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1588), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1588#issuecomment-7069156506), [proof 3](https://github.com/mcpdev80/baseharbor/commit/28842990d8fe86cc9090b1867c6b503b57adccdc)  
     <!-- /generated:card -->
@@ -41,7 +41,7 @@ PR #1588 is verified CLOSED without merge at the exact preserved head above. The
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md)  
-**Owner:** m186-policy-presets (0427-186 lane)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1588](https://github.com/mcpdev80/baseharbor/pull/1588)  
 **Source:** 
@@ -93,7 +93,7 @@ Historical review and lane state before the later Owner disposition (dated 2026-
 
 Historical lane status before that Owner disposition: active -> blocked due to dead owner lane and cross-world security blocker; assignment to Owner in a dedicated worktree was requested, with no lane or second worker.
 
-Historical closure note before that Owner disposition: after the Owner's merge-free PR close, the card was recorded as blocked (not closed, not accepted), with no worker assigned and no Codeman seat used.
+Historical closure note before that Owner disposition: after the Owner's merge-free PR close, the card was recorded as blocked (not closed, not accepted), with no worker assigned and no worker seat used.
 
 ## Superseding Owner disposition — 2026-11-21 (recorded 2026-11-22)
 

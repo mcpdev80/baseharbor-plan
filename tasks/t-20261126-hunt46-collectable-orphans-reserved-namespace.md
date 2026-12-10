@@ -90,7 +90,7 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 
 - Plan PR #147 remains OPEN at head 3a560adde4cef48bc8ce3c5a577e65e7dd58905e. Its corrected Akte identifies the reproduced never-delivered record as a collectable orphan and rejects the old “NO PRODUCT LEAK” conclusion. This receipt carries that card-relevant finding; it does not absorb #147’s broad file tree or close the PR. No product PR is linked; the card remains unassigned and planned.
 
-V2 claim verified against live worker session 43bb6838-2821-4e5e-a342-ff823cc5df78 and fresh isolated lane; Flash holds for published-claim verification and GO.
+V2 claim verified against a live worker session and a fresh isolated lane; the worker holds for published-claim verification and GO.
 
 V2 process deviation: Flash sent GO without a recorded CLAIM_READY for w409. Read-only review found only in-scope changes to deployment_list.go and collectable_orphans_test.go, no commit or push, and both file mtimes after GO; preserve them. Resume this same lane only after Flash rechecks the claim and sends a fresh explicit GO. Hosted CI and independent review gates remain required.
 

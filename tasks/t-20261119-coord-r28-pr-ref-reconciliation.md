@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: pr-ref-reconciliation (codeman 3b553796, ornith)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/b2cc2ffbfa58ce20175
 
 - [x] t-20261119-coord-r28-pr-ref-reconciliation · Review-karten gegen fernzeuge nachziehen: PR-verweise korrigieren (nachfolger zu #1603/#1610/#1619, basis-ast von #1665) und grund je karte dokumentieren #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** pr-ref-reconciliation (codeman 3b553796, ornith)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/b2cc2ffbfa58ce20175a5d36d94a9f32af9f3c47/evidence/r28-welle4-2026-11-19/pr-ref-reconciliation/befund-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/b2cc2ffbfa58ce20175
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** pr-ref-reconciliation (codeman 3b553796, ornith)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

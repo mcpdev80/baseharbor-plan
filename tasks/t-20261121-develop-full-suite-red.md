@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: fecbada9/1450c201 (review) + Owner (merge autorisiert durch sweep-klaerung)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "The whole-package Go unit suite (go test ./...) is red on develop and no merge gate runs it: make the suite pass on develop…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1750", "https://github.c
 
 - [x] t-20261121-develop-full-suite-red · CI: full-suite unit tests are red on develop and no merge gate runs them #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** fecbada9/1450c201 (review) + Owner (merge autorisiert durch sweep-klaerung)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1750](https://github.com/mcpdev80/baseharbor/pull/1750)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1750), [proof 2](https://github.com/mcpdev80/baseharbor/commit/c463edf87ee6f12c9da2ae2ee02ea6fe7c7ef0f9), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44990801974), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/testcontext-0428-223/review-1750-headf6d3fc5c23.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1750", "https://github.c
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-workload-port-flag-ignored-locally](t-20261120-workload-port-flag-ignored-locally.md), [t-20261122-footprint-show-not-admitted-in-data-capabilities-gate](t-20261122-footprint-show-not-admitted-in-data-capabilities-gate.md), [t-20261122-static-cells-operator-auth-helper](t-20261122-static-cells-operator-auth-helper.md)  
-**Owner:** fecbada9/1450c201 (review) + Owner (merge autorisiert durch sweep-klaerung)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1750](https://github.com/mcpdev80/baseharbor/pull/1750)  
 **Source:** 

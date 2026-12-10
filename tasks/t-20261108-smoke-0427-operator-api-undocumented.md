@@ -7,7 +7,7 @@ areas: [docs, cli]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Codex (Marcel, Wait sweep excluding #1615)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 wait_reason: ""
@@ -26,7 +26,7 @@ early: true
 
 - [x] t-20261108-smoke-0427-operator-api-undocumented · Remote Core: API route runbook missing #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/docs #kind/bug
     <!-- generated:card -->
-    **Owner:** Codex (Marcel, Wait sweep excluding \#1615) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1587](https://github.com/mcpdev80/baseharbor/pull/1587), [baseharbor#1748](https://github.com/mcpdev80/baseharbor/pull/1748)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1748), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44913139742), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44913141140), [proof 4](https://github.com/mcpdev80/baseharbor/commit/22fc68ebc0655874bc3f6aa886ff356dcad79624)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ early: true
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md)  
-**Owner:** Codex (Marcel, Wait sweep excluding #1615)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1587](https://github.com/mcpdev80/baseharbor/pull/1587), [baseharbor#1748](https://github.com/mcpdev80/baseharbor/pull/1748)  
 **Source:** 

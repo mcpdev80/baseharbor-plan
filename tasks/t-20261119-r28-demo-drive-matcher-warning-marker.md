@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-129 (codeman 60be3d2d)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261119-r28-demo-drive-matcher-warning-marker · Demo: drive.py matcher auf das Warning-marker-verhalten der annerkennenden stadien ziehen #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-129 (codeman 60be3d2d)  
+    **Owner:** unassigned  
     **PR:** [baseharbor-demo#165](https://github.com/mcpdev80/baseharbor-demo/pull/165)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/demo-drive-matcher/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/165), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/44477622615), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/129-demo-165.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-129 (codeman 60be3d2d)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor-demo#165](https://github.com/mcpdev80/baseharbor-demo/pull/165)  
 **Source:** 

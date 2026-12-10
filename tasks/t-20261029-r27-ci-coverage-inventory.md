@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: "o202 (1138dbc9, ornith)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Map all current required checks and replacement coverage
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/docs/internal/ci
 
 - [x] t-20261029-r27-ci-coverage-inventory · CI: map current required checks and replacement coverage #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** o202 (1138dbc9, ornith) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/docs/internal/ci-binding-qualifications.md), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/docs/development/minimal-ci-receipts.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/docs/internal/ci
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** none  
-**Owner:** o202 (1138dbc9, ornith)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -61,5 +61,5 @@ Planning handoff under evidence/r27-ci-replacement-2026-10-29/coverage-inventory
 
 ## Handoff
 
-Schema note: review status requires a PR; this is a read-only planning deliverable, so the card stays active until the integrated candidate PR carries it. Lane o202 delivered coverage-inventory.md (END o202-DONE, planning commit verified on origin/main, disk-checked by coordinator). Coordinator verification: substantive inventory correct; ONE misdiagnosis — section 1 "rulesets are empty shells" is wrong: GET /rulesets/{id} shows rule 'required_status_checks' (context PR Selected Checks, integration_id 15368) on id 25223521; the lane used a nonexistent /rules sub-endpoint (404). PLANNING_RECEIPT_WRITE_TOKEN exists (names-only check). Awaiting independent review at content level; acceptance per CODEMAN-START proof section.
+Schema note: review status requires a PR; this is a read-only planning deliverable, so the card stays active until the integrated candidate PR carries it. coverage-inventory.md was delivered and its planning commit verified on origin/main. Verification found the substantive inventory correct, with ONE misdiagnosis — section 1 "rulesets are empty shells" is wrong: GET /rulesets/{id} shows rule 'required_status_checks' (context PR Selected Checks, integration_id 15368) on id 25223521; the inventory used a nonexistent /rules sub-endpoint (404). PLANNING_RECEIPT_WRITE_TOKEN exists (names-only check). Awaiting independent review at content level.
 

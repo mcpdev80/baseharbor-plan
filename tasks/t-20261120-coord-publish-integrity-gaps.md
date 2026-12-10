@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w630-0428-175-175integrity
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Every published planning text passes the same integrity gates a dispatched payload passes, and the watch registry can be cleaned…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [x] t-20261120-coord-publish-integrity-gaps · Coordinator tooling: card-status.py bypasses the payload integrity gates; watch.py rm signature unusable #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/maintenance
     <!-- generated:card -->
-    **Owner:** w630-0428-175-175integrity  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-175-integrity.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w630-0428-175-175integrity  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -78,7 +78,7 @@ delegate statt selbst: die beiden defekte habe ich gemessen (card-status.py laes
 
 ## PO-Disposition after V2 3258 — 2026-12-02
 
-Owner-directed restart is authorized through an isolated Coordinator worktree from `5eb4c42b7`. w628 was safely released without edits; the dirty primary checkout remains untouched, and its 335-line diff is preserved at `coordinator/evidence/handoff-2026-12-02/w627-coordinator-delta/uncommitted-175-targets.patch`. Clear the stale w628 claim and return this card to planned for Flash to dispatch the prepared w630 mission in an isolated worktree. Preserve both dirty primary files, do not merge into the primary checkout, and do not push or run CI.
+Owner-directed restart is authorized through an isolated Coordinator worktree from `5eb4c42b7`. w628 was safely released without edits; the dirty primary checkout remains untouched, and its 335-line diff is preserved as an uncommitted patch record in the handoff file. Clear the stale w628 claim and return this card to planned for Flash to dispatch the prepared w630 mission in an isolated worktree. Preserve both dirty primary files, do not merge into the primary checkout, and do not push or run CI.
 
 
 ## Luna-Abnahme nach Automatik 3275 — 2026-12-02

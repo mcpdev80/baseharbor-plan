@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w112-0428-283-staticmcp
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -32,7 +32,7 @@ evidence:
 
 - [x] t-20261125-0428-283-static-mcp-gate-operator-gap · static-mcp operator gap #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/bug
     <!-- generated:card -->
-    **Owner:** w112-0428-283-staticmcp · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1826](https://github.com/mcpdev80/baseharbor/pull/1826)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/45474619605), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45480707229), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45480707229/job/138756755764), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45482875408), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/45482875373), [proof 6](https://github.com/mcpdev80/baseharbor/commit/145b4a20f35179a0ac6bc0a66666a846c1ae35c0), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1826#issuecomment-7143836376)  
     <!-- /generated:card -->
@@ -41,7 +41,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w112-0428-283-staticmcp  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1826](https://github.com/mcpdev80/baseharbor/pull/1826)  
 **Source:** 

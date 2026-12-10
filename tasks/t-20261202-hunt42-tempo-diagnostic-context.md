@@ -7,7 +7,7 @@ areas: [runtime, traces]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Determine whether Driver.Verify should stop collecting optional runtime diagnostics when its caller context is canceled. At…
@@ -28,7 +28,7 @@ evidence:
 
 - [x] t-20261202-hunt42-tempo-diagnostic-context · 0428-399 · Diagnose Tempo cancellation during diagnostics #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #area/traces #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/64a16557d2a1493a15acbb8dffb464866c2471ee/internal/traces/tempo.go#L360-L365), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv42-timeout-retry/hv42-findings.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-02/0428-399-hunt42-tempo-diagnosis.md)  
     <!-- /generated:card -->
 
@@ -36,7 +36,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** none  
 **Source:** 

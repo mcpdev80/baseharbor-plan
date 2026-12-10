@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Codex owner (authenticated base hop)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: The Pre-Release workflow reports unexpected MCP tools baseharbor.app.perses.disable/enable/remove/status while…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1751", "https://github.c
 
 - [x] t-20261121-mcp-release-gate-perses-tool-drift · MCP release gate rejects the app.perses.* tools the machine contract declares #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex owner (authenticated base hop)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1751](https://github.com/mcpdev80/baseharbor/pull/1751)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1751), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44965123423)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1751", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex owner (authenticated base hop)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1751](https://github.com/mcpdev80/baseharbor/pull/1751)  
 **Source:** 
@@ -134,7 +134,7 @@ escalated to the Owner in the coordination ledger (row 940); this card does not 
 
 - Current state, branch, PR and evidence links. Newest first.
 
-planned -> active: hosted proof from PR #1746 static gate (job 136970241277): 'MCP contract mismatch: missing=[] unexpected=[baseharbor.app.perses.disable,.enable,.remove,.status]'. Fresh laptop lane dispatched (mission coordinator/missions/0428-225-mcp-contract-drift.md). Scope per card: internal/machine/contract.go + contracts/machine/v1/control.golden.json; scripts/**, docs/releases/**, .github/** stay Owner scope.
+planned -> active: hosted proof from PR #1746 static gate (job 136970241277): 'MCP contract mismatch: missing=[] unexpected=[baseharbor.app.perses.disable,.enable,.remove,.status]'. Fresh laptop lane dispatched. Scope per card: internal/machine/contract.go + contracts/machine/v1/control.golden.json; scripts/**, docs/releases/**, .github/** stay Owner scope.
 
 KORREKTUR NACH OWNER-AUFKLARUNG 00:5xZ, mein vorheriger wait-grund war teilweise FALSCH: der fehlgeschlagene run 44952645994 war ein MISPARAMETERIZETER 'Release Pre-Release Validation'-workflow_dispatch (tag/ref/demo_ref nicht gesetzt), NICHT ein fehlender refs/heads/release/v0.4.28. der gehoffte 'Static · mcp'-cell war deshalb nur skipped. Die eigentliche PR-CI 44951681560 ist completed/success auf head bdc7c1a9e6e (35 jobs, 14 success / 21 skipped, 0 failed); der trusted plan verlangt cli-build/gofmt/go test ./cmd/baha/vet/source-contracts, selected_gates ist leer, weil dieser PR nur cmd/baha/agent_mcp_test.go aendert - alle required checks sind gruen. OFFEN ist damit nur noch: der PR-base ist 1080986, develop ist 513488eeb6d (back=7) -> hop auf den aktuellen develop, dann exakter PR-CI-run, dann review. Keine lokalen tests als ersatz (owner-anweisung).
 

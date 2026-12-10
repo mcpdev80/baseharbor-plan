@@ -7,7 +7,7 @@ areas: [ci, release, testing, platform]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w65-0428-269-batchbaseline
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Produce baha-ci-operator-testonly in the candidate artifact the pre-release runtime suite consumes, so a release runtime gate…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1822"]
 
 - [x] t-20261124-r28-release-candidate-testonly-binary · The release candidate artifact never contains baha-ci-operator-testonly, so every release runtime gate fails its test -s under set -e. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/platform #area/release #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** w65-0428-269-batchbaseline · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1822](https://github.com/mcpdev80/baseharbor/pull/1822)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1822)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1822"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261122-runtime-image-registry-artifact-unknown](t-20261122-runtime-image-registry-artifact-unknown.md)  
-**Owner:** w65-0428-269-batchbaseline  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1822](https://github.com/mcpdev80/baseharbor/pull/1822)  
 **Source:** 

@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: normal
-owner: 0427-051-exposure-node
+owner: ""
 kanban_lane: closed
 kanban_summary: Build remote provider/exposure/TLS projections using existing provider owners. Secrets/keys remain protected at required…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261018-r27-remote-material · Remote providers: project exposure material to the actual target #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/providers #kind/task
     <!-- generated:card -->
-    **Owner:** 0427-051-exposure-node · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1418](https://github.com/mcpdev80/baseharbor/pull/1418)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-06/remote-material/act-1418c-merge.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1418)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-artifact-resolution](t-20261018-r27-artifact-resolution.md), [t-20261018-r27-candidate-ingress](t-20261018-r27-candidate-ingress.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
 **Required by:** [t-20261018-r27-remote-docker-web](t-20261018-r27-remote-docker-web.md)  
-**Owner:** 0427-051-exposure-node  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1418](https://github.com/mcpdev80/baseharbor/pull/1418)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

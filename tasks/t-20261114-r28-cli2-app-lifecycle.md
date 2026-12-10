@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Owner (#1738 owner-merge ef73b50b) / f0f6c8b4 (hop+runs) / Coordinator
+owner: Owner
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Unify up and down semantics. Follow the owner working brief, command mapping and code entry index; revalidate current develop…"
@@ -26,7 +26,7 @@ resolution: accepted
 
 - [x] t-20261114-r28-cli2-app-lifecycle · CLI redesign: Unify up and down semantics #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** Owner (\#1738 owner-merge ef73b50b) / f0f6c8b4 (hop+runs) / Coordinator · **Priority:** high  
+    **Owner:** Owner · **Priority:** high  
     **PR:** [baseharbor#1747](https://github.com/mcpdev80/baseharbor/pull/1747), [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/e6c199e7b7dd7d076a776d11c3ba16f25e59c254), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ef73b50b6aee3dea8d4badf347c264daefa3d064)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ resolution: accepted
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-contract](t-20261114-r28-cli2-contract.md), [t-20261114-r28-cli2-env-policy](t-20261114-r28-cli2-env-policy.md)  
 **Required by:** [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md)  
-**Owner:** Owner (#1738 owner-merge ef73b50b) / f0f6c8b4 (hop+runs) / Coordinator  
+**Owner:** Owner  
 **Priority:** high  
 **PRs:** [baseharbor#1747](https://github.com/mcpdev80/baseharbor/pull/1747), [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738)  
 **Source:** 

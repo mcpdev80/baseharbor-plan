@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: high
-owner: "ChatGPT (isolated v0.4.27 prototype)"
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1055"]
 
 - [x] t-20261024-r27-candidate-trigger-prototype · Historical: Deferred explicit candidate-trigger policy (after skeleton) #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** ChatGPT (isolated v0.4.27 prototype) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1055](https://github.com/mcpdev80/baseharbor/pull/1055)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1055)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1055"]
 **State:** superseded  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** ChatGPT (isolated v0.4.27 prototype)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1055](https://github.com/mcpdev80/baseharbor/pull/1055)  
 **Source:** 

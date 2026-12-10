@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: 0428-077 r2 (END akzeptiert, sitz entlassen)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Deliver host/container panels only for actually available matching metrics, without adding privileged exporters."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/6aaa17cc5f9291383d9
 
 - [x] t-20261114-r28-perses-dashboard-hosts · Perses host and container dashboards #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-077 r2 (END akzeptiert, sitz entlassen) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1602](https://github.com/mcpdev80/baseharbor/pull/1602)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/6aaa17cc5f9291383d9891562e7788aba8c2f939/evidence/r28-welle4-2026-11-19/codex-review-wave/1602-0428-077.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/1731df3a6d1eddcf1541d44435f687b5890c068b/evidence/r28-welle4-2026-11-19/dashboard-hosts-hopf/fix-2.md), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1602), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44530337283), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-review-wave/1602-0428-077-r2.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/c2a4c6b5960ba343126486ff8cc25e0eecb6bd27/evidence/r28-welle4-2026-11-19/codex-review-wave/1602-0428-077-r2.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/6aaa17cc5f9291383d9
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** 0428-077 r2 (END akzeptiert, sitz entlassen)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1602](https://github.com/mcpdev80/baseharbor/pull/1602)  
 **Source:** 

@@ -8,7 +8,7 @@ areas: [coordination, ci, tooling]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w155-pr0428-155-waitfix
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -25,7 +25,7 @@ created: 2026-11-19
 
 - [x] t-20261119-coord-tooling-defects · skript-zeile statt bahn-pruefen #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
-    **Owner:** w155-pr0428-155-waitfix  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/coord-tooling/fix-2.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ created: 2026-11-19
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w155-pr0428-155-waitfix  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

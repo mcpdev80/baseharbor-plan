@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: cg-s3
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: The serial repository workload lifecycle suite must run on the current develop merge candidate and fail if any required test is…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/recei
 
 - [x] t-20261109-0427-183-repository-workload-ci-rot · 0427-183 · Repository lifecycle/compose CI tests fail on develop head #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** cg-s3  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/receipts/commits/1cbfaefe24e19ed6110a0cc68eb8b9b869880e52.json), [proof 2](https://github.com/mcpdev80/baseharbor/blob/1cbfaefe24e19ed6110a0cc68eb8b9b869880e52/.github/workflows/ci.yml#L351-L383)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/recei
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** cg-s3  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

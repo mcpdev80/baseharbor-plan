@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: critical
-owner: Owner/ChatGPT (Übergabe 2026-11-04, Direktive)
+owner: Owner
 kanban_lane: closed
 kanban_summary: An app apply that is refused by the candidate-consent gate (missing or wrong --confirm-candidate digest) must leave NO state…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1375, https://github.com/
 
 - [x] t-20261104-r27-consent-abort-leaves-undestroyable-state · Deployment: refused candidate apply must leave destroyable state #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/deployment #kind/bug
     <!-- generated:card -->
-    **Owner:** Owner/ChatGPT (Übergabe 2026-11-04, Direktive) · **Priority:** critical  
+    **Owner:** Owner · **Priority:** critical  
     **PR:** [baseharbor#1375](https://github.com/mcpdev80/baseharbor/pull/1375)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1375), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ea3fb38e8f372ab2da38c10d964f3ea452fb8561), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/41917374377)  
     <!-- /generated:card -->
@@ -39,7 +39,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1375, https://github.com/
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-candidate-contract](t-20261018-r27-candidate-contract.md)  
 **Required by:** [t-20261104-r27-destroy-after-aborted-apply](t-20261104-r27-destroy-after-aborted-apply.md)  
-**Owner:** Owner/ChatGPT (Übergabe 2026-11-04, Direktive)  
+**Owner:** Owner  
 **Priority:** critical  
 **PRs:** [baseharbor#1375](https://github.com/mcpdev80/baseharbor/pull/1375)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

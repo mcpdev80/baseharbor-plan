@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Codex team (current chat)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Deliver RabbitMQ panels conditional on real supported metrics.
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1701", "https://github.c
 
 - [x] t-20261114-r28-perses-dashboard-messaging · Perses messaging dashboards #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** Codex team (current chat) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1701](https://github.com/mcpdev80/baseharbor/pull/1701)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1701), [proof 2](https://github.com/mcpdev80/baseharbor/commit/f9f02507ba69c178185c54987384cfc0fc6a006f), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44581190442), [proof 4](https://github.com/mcpdev80/baseharbor/commit/558dc42d0c8c9d798fcdf5938be2ea14e432b754)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1701", "https://github.c
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md)  
-**Owner:** Codex team (current chat)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1701](https://github.com/mcpdev80/baseharbor/pull/1701)  
 **Source:** 

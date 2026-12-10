@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Coordinator (owner-verifizierter merge) / b90e4ba1
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One develop-only catalog PR registers cmd/baha/appaccess.go and cmd/baha/appaccesstest.go in the trusted BASE so #1620…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/15c652136b0fce19dd0ae2
 
 - [x] t-20261123-catalog-ingress-app-access · Catalog ingress 2: register cmd/baha/app_access source rows in base #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (owner-verifizierter merge) / b90e4ba1  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1791](https://github.com/mcpdev80/baseharbor/pull/1791)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/15c652136b0fce19dd0ae286b341b38cac3f7854)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/15c652136b0fce19dd0ae2
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Coordinator (owner-verifizierter merge) / b90e4ba1  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1791](https://github.com/mcpdev80/baseharbor/pull/1791)  
 **Source:** 

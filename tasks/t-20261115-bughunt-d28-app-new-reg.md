@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: "Codex (Wait sweep; 2026-11-21)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "BF-02 (UX/documentation): explain that the default baha app new create-only path writes project files but does not register a…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261115-bughunt-d28-app-new-reg · BF-02 baha app new writes no registration (only up/apply create state) #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Wait sweep; 2026-11-21)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1744](https://github.com/mcpdev80/baseharbor/pull/1744)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-14/vm-bughunt/h-d28.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-21/bf02-app-new-registration/round-1.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44879306761)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** Codex (Wait sweep; 2026-11-21)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1744](https://github.com/mcpdev80/baseharbor/pull/1744)  
 **Source:** 

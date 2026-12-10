@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle5 (Lane w201, freigegeben)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Revoke A without affecting B, apps or platform; bound stale sessions and active connections. Reconnect/renew require valid…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1394"]
 
 - [x] t-20261018-r27-device-lifecycle · Devices: renew and revoke one workstation independently #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (Lane w201, freigegeben) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1394](https://github.com/mcpdev80/baseharbor/pull/1394)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1394)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1394"]
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-device-enrollment](t-20261018-r27-device-enrollment.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-access-wizard](t-20261018-r27-access-wizard.md), [t-20261018-r27-client-commands](t-20261018-r27-client-commands.md), [t-20261018-r27-management-host](t-20261018-r27-management-host.md), [t-20261018-r27-onboarding-wizard](t-20261018-r27-onboarding-wizard.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md)  
-**Owner:** coord-welle5 (Lane w201, freigegeben)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1394](https://github.com/mcpdev80/baseharbor/pull/1394)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -84,8 +84,7 @@ Begründete Entscheidung (Owner-Antwort 2026-11-05, Koordinationsauftrag w193):
 - Revokation läuft über den bestehenden `issuer.Revoke(serial)`/`RevokedStatus` (LocalIssuer CRL);
   Renew über `issuer.Renew`. Kein eigener PKI-Handler, kein standalone Adapter außerhalb des
   Namespaces (Dauerklausel: nur der echte Lebenszyklus-Pfad).
-- Docker/compose: NIET lokal auf dem Session-Host (codeman-server baha-runner-docker-2). Reine
-  Docker-/Podman-Tests nur per SSH auf baha-docker bzw. baha-podman, nie hier.
+- Docker/compose: not locally on the session host. Run Docker/Podman tests only via SSH on the dedicated test VMs (baha-docker / baha-podman), never here.
 
 ## Handoff
 

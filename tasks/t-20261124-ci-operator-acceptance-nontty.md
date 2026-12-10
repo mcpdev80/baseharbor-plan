@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w116-0428-285-takeover
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Loesung: Core test-only up fixture regression accepted; entschieden von Codex-Lane w116 under the Owner mandate of 2026-11-24.…"
@@ -29,7 +29,7 @@ evidence:
 
 - [x] t-20261124-ci-operator-acceptance-nontty · CI operator acceptance non-interactive in CI #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w116-0428-285-takeover  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1827](https://github.com/mcpdev80/baseharbor/pull/1827)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1827), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45455276409), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45460654225), [proof 4](https://github.com/mcpdev80/baseharbor/commit/adf43709b8b37cd2b18a6bf4710019d7343d54b4)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w116-0428-285-takeover  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1827](https://github.com/mcpdev80/baseharbor/pull/1827)  
 **Source:** 
@@ -108,7 +108,7 @@ Loesung: Core test-only `up` fixture regression accepted; entschieden von Codex-
 - **Decision:** Core fixture scope is accepted and complete; the separate Demo acceptance lane remains with card 0428-284. BaseHarbor PR [#1827](https://github.com/mcpdev80/baseharbor/pull/1827) merged at `adf43709b8b37cd2b18a6bf4710019d7343d54b4`; source head `83d7c7afc84740b565ff654562a178361c3522c8`, based on develop `08274e67dfd61d65834f5c4bdb4bf6640fa11576`.
 - The final diff is only seven added cases/comments in `cmd/baha/ci_integration_operator_enabled_test.go`, covering `up --yes` and `up --yes --confirm-candidate <digest>` on policy and connectivity fixtures. Existing regression `TestCIIntegrationOperatorAdmitsFiveCoreFixtureFormsOnlyOnConsumerGate` ran in `ci-integration-operator-seam-tests`; PR CI selected Docker and rootless Podman `data-capabilities` gates as well.
 - Exact-head Hosted PR CI runs [45455276409](https://github.com/mcpdev80/baseharbor/actions/runs/45455276409) and [45460654225](https://github.com/mcpdev80/baseharbor/actions/runs/45460654225) both completed successfully on `83d7c7afc84740b565ff654562a178361c3522c8`, with all 35 jobs terminal and zero failures. `PR Selected Checks` succeeded from GitHub Actions integration 15368 in both runs; Docker and Podman selected runtime jobs succeeded.
-- Independent review: Codex CLI `gpt-6-luna`, session `01a20ec8-9b1e-7e73-a9c2-cf52c0535e23`, approved the complete diff at `83d7c7af` against base `08274e67`; review artifact was `/tmp/w116-0428-285-review-83d7c7af.md`. Horde task: none; the review was performed in a separate Codex CLI session.
+- Independent review approved the complete diff at `83d7c7af` against base `08274e67`. Horde task: none; the review was performed in a separate session.
 - Scope trim: removed the original production allow-list policy-check admission and kept only the test-only regression cases. No product-auth semantics, workflow files, or Demo files changed. The diagnosed seam-test failure on the earlier `27f60e22` candidate was an incorrect connectivity-fixture expectation and was corrected in the final test-only diff.
 - Void witnesses: `45445355381` (`19ce34ef`, superseded head) was cancelled and is void; `45450521570` (`8c580f96`, stale base `f14fb87c`) is void after the owner-directed hop; `45460647858` was the cancelled draft-transition workflow; `45461209724` was an unsuccessful Pre-Release dispatch whose source planner rejected the mismatched Demo input before any gate executed. None count toward acceptance. Earlier candidate runs `45447834402` and `45455276409` were not substitutes for the final two-run pair; final qualifying IDs are only `45455276409` and `45460654225`.
 - Post-merge boundary: Demo login and acceptance-group work remains independently owned by card 0428-284. #1812 must refresh/requalify after this merge; owner assigned that develop-merge requalification to w112. The shared test file also appears in #1826, which must refresh against the new develop tip.

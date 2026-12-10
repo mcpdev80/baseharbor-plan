@@ -61,7 +61,7 @@ Determine why the rootless Podman `TestRemoteApplyCandidateConsentConnectorRunti
 - Evidence distinguishes which of these are proven, disproven, or still uncertain: request/admit timeout; Quadlet/systemd activation failure; successful start followed by premature removal.
 - Record exact source file/line and hosted artifact/log evidence for each conclusion; explicitly preserve unresolved alternatives where the evidence is insufficient.
 - Recommend one bounded next action with exact file paths. Any production write-set expansion returns to Luna for disposition before implementation.
-- Publish the report at `coordinator/evidence/2026-12-02/0428-419-podman-root-cause.md`; do not change PR #1918.
+- Publish the report; do not change PR #1918.
 
 ## Required checks
 

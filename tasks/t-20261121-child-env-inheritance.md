@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w21-pr1702-0428-142-compat
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1749", "https://github.c
 
 - [x] t-20261121-child-env-inheritance · 0428-222 child process environment replaced instead of inherited in corebackup/coreupdate etcd probes #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w21-pr1702-0428-142-compat  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1749](https://github.com/mcpdev80/baseharbor/pull/1749)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1749), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44961731917)  
     <!-- /generated:card -->
@@ -73,7 +73,7 @@ One or two sentences: the observable outcome.
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w21-pr1702-0428-142-compat  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1749](https://github.com/mcpdev80/baseharbor/pull/1749)  
 **Source:** 

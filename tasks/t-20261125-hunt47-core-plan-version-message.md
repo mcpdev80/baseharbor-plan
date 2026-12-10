@@ -95,7 +95,7 @@ The Core update plan tells the truth about why a provider transition is unsuppor
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-6 LIVE with two intake corrections: (1) the message conflation is confirmed by direct `Build` probe (installed `17.9-aarch64`, target `18.1` → Unsupported "Core provider downgrade or unverifiable version" — an actually-newer target reported as a downgrade); (2) the akte's cross-parser example is wrong — `26.8.0-rc1` vs `26.8.0` never reaches comparison (parse error), while `providerupgrade.ParseVersion` accepts it as 26.8.0; the real defect is two contradictory parsers in one repository.
 - Current state, branch, PR and evidence links. Newest first.
 
-V2 claim verified against live worker session a08bdff0-189c-4671-87c7-917ad489bbb6 and fresh isolated lane; Flash holds for published-claim verification and GO.
+V2 claim verified against a live worker session and a fresh isolated lane; the worker holds for published-claim verification and GO.
 
 Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance oder Merge-Freigabe. PR #1891 auf Head e426cef3a937c5f42110c09366693104f97a9e16; Run 46274039224 auf exaktem Head, Trusted Plan und PR Selected Checks rot. Pflicht-CI bleibt offen; Owner-Queue OQ-6.
 

@@ -57,7 +57,7 @@ Determine whether PR #1863 implements the Go-tool prerequisite behavior from H-V
 - Record timestamped PR state, exact head/base/develop SHAs, changed paths, latest Hosted run IDs and terminal outcomes.
 - Map each H-V33 acceptance criterion to current source/test evidence; distinguish executed checks from skipped or inferred coverage.
 - Explain the current mergeability or CI blocker and recommend one bounded next action with owner and exact write-set.
-- Save a redacted report under coordinator/evidence/handoff-2026-12-02/ and return its path to Luna through V2.
+- Save a redacted report and return its path for Plan publication.
 
 Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, reviews or mutations.
 
@@ -75,10 +75,6 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 
 Hunt H-V33 fund: `go` invoked on targets without documenting it as a target prerequisite (product runtime path). Clarify docs + fail-closed error message if go absent (product code, in scope).
 
-## Handoff to Codeman (2026-11-29)
-
-PR #1863 is open at 0eafa9f5a42d and behind develop; Trusted Plan/Selected Checks failed. Recheck current head and catalog dependencies.
-
 ## Preserved historical hop evidence — 2026-11-30
 
 The 0428-299 hop report from [Plan PR #178](https://github.com/mcpdev80/baseharbor-plan/pull/178) is preserved at [the historical evidence file](../evidence/w362-0428-299-1863hop/akte.md), with its outdated Plan-validator claim explicitly dated. Independent review confirmed the reported product head and failed run; this evidence does not accept or merge product PR #1863. The card remains in its existing wait state. The separate w219 file in #178 is being evaluated independently before that PR is dispositioned.
@@ -92,7 +88,6 @@ Plan evidence PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) a
 ## Luna PO-Disposition — Handoff 2463
 
 The read-only diagnosis is accepted as a diagnosis only. It records PR #1863 head `0eafa9f5a42dc068f653b565f9f5c8c91bed4c5f`, develop `64a16557d2a1493a15acbb8dffb464866c2471ee`, and failing run 45935170048 with Trusted Plan failure and downstream Selected Checks/gates skipped. Classification: trusted-base source-catalog gap, not a product defect; a further hop alone is insufficient. Product #1863 remains open and unaccepted. The w559 lane is released.
-
 
 ## Product integration status — 2026-12-04
 

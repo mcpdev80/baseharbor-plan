@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-083-
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44888485898", "h
 
 - [x] t-20261120-perses-tmpfs-mountpoint · Perses runtime smoke cannot mount tmpfs at /etc/perses/database on hosted runners #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-083-  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1724](https://github.com/mcpdev80/baseharbor/pull/1724)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44888485898), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1724), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/perses-tmpfs-mountpoint/round-2.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/44888485898", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-083-  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1724](https://github.com/mcpdev80/baseharbor/pull/1724)  
 **Source:** 

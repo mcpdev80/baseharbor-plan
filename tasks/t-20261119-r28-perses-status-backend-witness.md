@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w21-pr1702-0428-142-compat
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "'baha perses status' nennt pro observability-signal eine ECHTE backend-witness (erreicht / gematcht / nicht erreichbar) statt…"
@@ -33,7 +33,7 @@ a fresh exact-head run; it is not ready to merge.
 
 - [x] t-20261119-r28-perses-status-backend-witness · CLI-Gesicht: echte backend-witness fuer perses host-status (app_status_result.go), damit Loki/Tempo nicht dauerhaft 'unavailable' gemeldet bleiben #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w21-pr1702-0428-142-compat  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1702](https://github.com/mcpdev80/baseharbor/pull/1702)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/513488eeb6d788f0e5eec054be89807505f05e08)  
     <!-- /generated:card -->
@@ -43,7 +43,7 @@ a fresh exact-head run; it is not ready to merge.
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261119-r28-perses-alert-verifier-caller-wiring](t-20261119-r28-perses-alert-verifier-caller-wiring.md), [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
-**Owner:** w21-pr1702-0428-142-compat  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1702](https://github.com/mcpdev80/baseharbor/pull/1702)  
 **Source:** 

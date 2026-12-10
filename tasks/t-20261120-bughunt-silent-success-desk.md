@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: w195-0428-195-huntsilent
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Reine Befundung (kein Produktwechsel) des Musters \"stillen Erfolgs\" in der gesamten Repository: Stellen, an denen ein Test oder…"
@@ -26,7 +26,7 @@ created: 2026-11-20
 
 - [x] t-20261120-bughunt-silent-success-desk · hunt silent-success desk #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** w195-0428-195-huntsilent  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/bughunt-hv20-silent-success/round-1.md)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ created: 2026-11-20
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w195-0428-195-huntsilent  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
