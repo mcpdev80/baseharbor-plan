@@ -78,7 +78,7 @@ Expected machine/MCP preconditions get stable typed codes instead of being flatt
 ### 2026-10-19 — Resumed; develop integration and actual Go execution next
 
 - The prior mcpdev80 claim (core-754 MCP preconditions) was dormant since the ended pause and was transferred under the 2026-10-19 board mandate; prior records preserved.
-- Verified: Draft #985 open at `5a3813385af5392a9be3095bd038424a4f9950b7`; no formal review records. The #986 supersession was verified administratively (see [2026-10-19 decision](../decisions/2026-10-19-pause-lifted-codeman-delegation.md)): the runner/gate scripts exist and evolved on current develop through merged #991; #986 is closed unmerged as administrative supersession.
+- Verified: Draft #985 open at `5a3813385af5392a9be3095bd038424a4f9950b7`; no formal review records. The #986 supersession was verified administratively (2026-10-19 board decision): the runner/gate scripts exist and evolved on current develop through merged #991; #986 is closed unmerged as administrative supersession.
 - Next: integrate current develop into the branch, execute both exact MCP-precondition Go families plus vet/build, push for actual trusted-base current CI.
 
 ### 2026-10-18 — Handover snapshot; remaining CI not implementation activity
