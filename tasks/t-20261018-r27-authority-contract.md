@@ -153,6 +153,6 @@ Expiry checking itself is REQUIRED on this card and is not deferred.
 
 ### Coordinator acceptance note (2026-11-03, r1326k)
 
-CODEX-REVIEW verdict on head cf95e6e1: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1326k.md).
+REVIEW verdict on head cf95e6e1: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1326k.md).
 Deferrals: independent CA/installation cross-binding -> state-owner seams (note 2026-11-03 there);
-authority call-site fan-out -> consumer surfaces. Merge via CODEX-MERGE in flight.
+authority call-site fan-out -> consumer surfaces. Merge via MERGE in flight.

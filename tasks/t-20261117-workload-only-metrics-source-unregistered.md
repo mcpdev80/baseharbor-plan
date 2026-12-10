@@ -84,8 +84,8 @@ One or two sentences: the observable outcome.
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
-- r3-owner: codex (parallel-autorisiert 2026-11-17T04:17Z)
-- 2026-11-17 owner clarified the contract: workload-only runtime identity is logical snapshot metadata, with no invented scrape endpoint; real scrape sources retain normal verification. PR #1676 head `ecfccbb9bb897e3bcd1d4cad8f5559b3a6e23e6c` passed exact-head run [44018836577](https://github.com/mcpdev80/baseharbor/actions/runs/44018836577) and local build/vet/package tests. Review-1 `CHANGES_REQUESTED` is superseded by this explicit owner decision; Codex requested a sequential review-2 against the revised card acceptance. PR is not merged pending review-2.
+- r3-owner: review lane (parallel-autorisiert 2026-11-17T04:17Z)
+- 2026-11-17 owner clarified the contract: workload-only runtime identity is logical snapshot metadata, with no invented scrape endpoint; real scrape sources retain normal verification. PR #1676 head `ecfccbb9bb897e3bcd1d4cad8f5559b3a6e23e6c` passed exact-head run [44018836577](https://github.com/mcpdev80/baseharbor/actions/runs/44018836577) and local build/vet/package tests. Review-1 `CHANGES_REQUESTED` is superseded by this explicit owner decision; review worker requested a sequential review-2 against the revised card acceptance. PR is not merged pending review-2.
 ## contract-ruling (coord 04:5xZ)
 
 Snapshot-only registration ist der gebilligte contract fuer workload-only apps: source erscheint im snapshot-metadata, aber NICHT als scrape-target (file_sd/network/query) — ein erfundener endpoint waere der gemeldete perpetually-down-bug. Evidenz-pflicht: positiver absence-test im generierten file_sd + unveraenderte pruefung echter endpoints. Review hat gegen diesen contract zu pruefen.
@@ -99,4 +99,4 @@ Snapshot-only registration ist der gebilligte contract fuer workload-only apps: 
 
 2026-11-17: snapshot-only contract reviewed; PR #1676 merged at bcae1e8c1261c9e44db03fe285a5d090c532dfcd after exact-head run 44022175082 and REVIEW-3 APPROVE. Full witness in review-3.md.
 
-review-3 APPROVE (akte) + merged 05:16:49Z als bcae1e8c1 (Codex, head-guard; contract: snapshot-only ruling)
+review-3 APPROVE (akte) + merged 05:16:49Z als bcae1e8c1 (review worker, head-guard; contract: snapshot-only ruling)

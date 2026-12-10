@@ -71,14 +71,14 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 bahn nach system-reboot frisch beauftragt (takeover der toten lane), konfliktfreie produkt-/testarbeit unter aufgehobenem basis-HOLD (develop 934be499b), .github weiterhin owner-tabu
 
-verhaltens-rotnachweis (letzter CODEX-blocker act-1405a) ist auf main erfuellt (round-6-redfirst.md, sick 64d93e94 verhaltens-ROT / cand 0f08b877 GRUEN, mutation L0==L2); die frisch beauftragte red-first-bahn war ueberfluessige doppelarbeit der durch reboot gestorbenen w289 und wird freigegeben; kopf 0f08b877 pflicht-ci ohne rot. CODEX-REVIEW act-1405b dispatcht.
+verhaltens-rotnachweis (letzter Review-blocker act-1405a) ist auf main erfuellt (round-6-redfirst.md, sick 64d93e94 verhaltens-ROT / cand 0f08b877 GRUEN, mutation L0==L2); die frisch beauftragte red-first-bahn war ueberfluessige doppelarbeit der durch reboot gestorbenen Lane und wird freigegeben; kopf 0f08b877 pflicht-ci ohne rot. REVIEW act-1405b dispatcht.
 
-CODEX act-1405b REJECT: rotnachweis+CI ok, aber neuer echter code-defekt cmd/baha/serve.go:41-43/97-103 (startup bleibt bei RuntimeAppName!=nil -> nil-context). frische korrektur-bahn 0427-036-serve-startup auf freiem ornith-sitz dispatcht (rezept= startup:=ctx + regression RuntimeAppName!=..).
+Review act-1405b REJECT: rotnachweis+CI ok, aber neuer echter code-defekt cmd/baha/serve.go:41-43/97-103 (startup bleibt bei RuntimeAppName!=nil -> nil-context). frische korrektur-bahn 0427-036-serve-startup auf freiem worker-sitz dispatcht (rezept= startup:=ctx + regression RuntimeAppName!=..).
 
 korrektur geliefert: head 5b8d0f5745 auf develop 934be499b (drift behoben), startup ctx-init in BEIDEN zweigen, regression nil-ctx server_run.go:369 ROT-ohne-fix/GRUEN-mit-fix, ci 42336074504 TERMINAL success, round-8 akte auf main. erfuellt act-1405b rezept -> re-review act-1405c dispatcht.
 
-codex act-1405c REJECT NUR wegen basis-ahnenschaft (serve.go-fix + regression ACCEPTED, ci terminal success); merge-base dddf0d782, develop 934 nicht Vorfahr. leichte mechanische basis-auffrischungs-bahn dispatched (flash), kein neuer code.
+review act-1405c REJECT NUR wegen basis-ahnenschaft (serve.go-fix + regression ACCEPTED, ci terminal success); merge-base dddf0d782, develop 934 nicht Vorfahr. leichte mechanische basis-auffrischungs-bahn dispatched (worker), kein neuer code.
 
 basis-auffrischung geliefert: head 6014a8fc, is-ancestor 934 rc0, produktcode identisch zu acceptedem 5b8d0f5745 (nur develop-merge), ci 10 success/0 fail, round-9 akte auf main. gegenprobe act-1405d.
 
-CODEX act-1405d ACCEPT + act-1405e MERGE in develop (66310729e1789a59e3025fcbfb270015f83b8d08); serve.go startup nicht-nil beide zweige + regression; basis-auffrischung auf develop gebracht; gemergt.
+Review act-1405d ACCEPT + act-1405e MERGE in develop (66310729e1789a59e3025fcbfb270015f83b8d08); serve.go startup nicht-nil beide zweige + regression; basis-auffrischung auf develop gebracht; gemergt.

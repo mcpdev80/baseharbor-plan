@@ -40,4 +40,4 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **Source:** 
 <!-- /generated:links -->
 
-PR #1878 merged at 6944e8761af6f07b801f55e39bb9a5409226c10b via Codex exact-head verdict (w267). Exact-head pull_request runs 46011434426 and 46019281170 both passed; workflow_dispatch failures 46012999025 and 46016374374 remain nonqualifying context findings in the akte.
+PR #1878 merged at 6944e8761af6f07b801f55e39bb9a5409226c10b via review worker exact-head verdict (Lane). Exact-head pull_request runs 46011434426 and 46019281170 both passed; workflow_dispatch failures 46012999025 and 46016374374 remain nonqualifying context findings in the akte.

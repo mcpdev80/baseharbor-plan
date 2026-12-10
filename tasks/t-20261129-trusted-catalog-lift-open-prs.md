@@ -59,8 +59,8 @@ Add trusted-base catalog rows on `develop` for the nine source paths currently b
 - #1890: `source.internal_deployment_collectable_orphans_test_go` (`internal/deployment/collectable_orphans_test.go`).
 - #1891: `source.internal_coreupdate_ha_spilo_compose_go` (`internal/coreupdate/ha_spilo_compose.go`); `source.internal_coreupdate_plan_go` (`internal/coreupdate/plan.go`); `source.internal_coreupdate_plan_test_go` (`internal/coreupdate/plan_test.go`).
 - #1892: `source.cmd_baha_shared_core_dedup_runtime_test_go` (`cmd/baha/shared_core_dedup_runtime_test.go`); `source.cmd_baha_test_environment_audit_test_go` (`cmd/baha/test_environment_audit_test.go`); `source.internal_telemetry_otlp_test_go` (`internal/telemetry/otlp_test.go`).
-- Use #1885 / 0428-310 as the catalog-row pattern. Shared-file integration plan: own only these nine IDs; preserve #1885's rows. After #1885 lands, integrate via `git merge origin/develop` and normal push, resolving both row sets. If rows overlap or cannot be reconciled, stop and report to Luna; no force push or cherry-pick.
-- If trusted-plan evidence identifies additional missing paths, stop and report them to Luna for a scope decision; do not silently expand this list.
+- Use #1885 / 0428-310 as the catalog-row pattern. Shared-file integration plan: own only these nine IDs; preserve #1885's rows. After #1885 lands, integrate via `git merge origin/develop` and normal push, resolving both row sets. If rows overlap or cannot be reconciled, stop and report to Coordinator; no force push or cherry-pick.
+- If trusted-plan evidence identifies additional missing paths, stop and report them to Coordinator for a scope decision; do not silently expand this list.
 
 ## Acceptance
 

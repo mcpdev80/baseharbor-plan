@@ -65,9 +65,9 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
 
 Deferred from v0.4.27 release: GitHub Actions/GitLab example consumption is optional developer integration documentation, not the VM CLI->Core acceptance gate.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
 
-## Codex continuation — 2026-11-19
+## review worker continuation — 2026-11-19
 
 The current thread took over the existing PR #1589 in an isolated product worktree while the worker pool remained occupied. No worker-pool worker, coordinator, or shared checkout was changed.
 

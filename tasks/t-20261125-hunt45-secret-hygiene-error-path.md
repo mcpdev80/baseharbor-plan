@@ -112,7 +112,7 @@ Secret hygiene on the CLI error path: scrub known secret values from external ru
 
 ## Claim transfer — 2026-11-30
 
-Flash verified CLAIM_READY for w424-0428-324-scrubfresh (session bfc4e998), live and working; mission matches 0428-324 and base is current origin/develop `5d7386ffed`. GO follows this published claim. The previous w419 worktree, PR and incorrect-identity commits remain preserved as historical evidence; this fresh lane rebuilds from the current base with its own Git identity.
+Coordinator verified CLAIM_READY for the lane (session bfc4e998), live and working; mission matches 0428-324 and base is current origin/develop `5d7386ffed`. GO follows this published claim. The previous Lane worktree, PR and incorrect-identity commits remain preserved as historical evidence; this fresh lane rebuilds from the current base with its own Git identity.
 
 
 ## PO disposition — clean rebuild and coverage dependency — 2026-11-30
@@ -121,7 +121,7 @@ PR #1907 at `8224ac20f1cf5aa1c96048591f9e8c8bb4e9536a` is preserved as historica
 
 Rebuild the same card from current `develop` in a fresh isolated worktree and new branch with verified lane-local identity. Reimplement only the card's product files and focused tests. Do not edit `scripts/pr-gate-coverage.json` until 0428-351 lands; then add this card's own exact rows to the new candidate and qualify the resulting exact head. No local tests.
 
-The current w424 tree was prepared from the contaminated branch, so it is not a valid CLAIM_READY for this rebuild. Flash must submit a fresh CLAIM_READY for an isolated worktree rooted at current `origin/develop`, including session, branch, exact base/head, lane-local identity and clean porcelain. Luna then republishes the active claim before Flash GO.
+The current Lane tree was prepared from the contaminated branch, so it is not a valid CLAIM_READY for this rebuild. Coordinator must submit a fresh CLAIM_READY for an isolated worktree rooted at current `origin/develop`, including session, branch, exact base/head, lane-local identity and clean porcelain. Coordinator then republishes the active claim before Coordinator GO.
 
 No acceptance or merge for PR #1907. Exact-head Hosted qualification and independent review are required for a clean replacement candidate.
 
@@ -129,17 +129,17 @@ PO h629 decision published in evidence/r29-welle6-2026-11-30/0428-351-324-coordi
 
 PO h629 decision published in evidence/r29-welle6-2026-11-30/0428-351-324-coordination/luna-h629-catalog-and-clean-rebuild-decision.md.
 
-Flash verified fresh CLAIM_READY from w424-0428-324-scrubfresh on isolated rebuild branch lane-0428-324-rebuild based on current develop 5d7386ffed, empty porcelain and verified effective lane identity. Live API now reports the session isWorking=true. Prior contaminated #1907 candidate remains preserved and excluded; Flash may issue GO.
+Coordinator verified fresh CLAIM_READY from the lane on isolated rebuild branch lane-0428-324-rebuild based on current develop 5d7386ffed, empty porcelain and verified effective lane identity. Live API now reports the session isWorking=true. Prior contaminated #1907 candidate remains preserved and excluded; Coordinator may issue GO.
 
 ## PO disposition — preserved idle handoff — 2026-11-30
 
-A read-only handoff package with porcelain, tracked patch, four new files, base SHA and checksums has been created. The current live API reports w424 working again, so keep this same card active and continue the assigned commit/push/Hosted-CI handoff. Preserve the original unclean worktree; do not clean it, edit the reserved catalog, or assign a second lane. Local test execution remains a recorded policy deviation and cannot satisfy acceptance. Full receipt: [656/657 disposition](../evidence/r29-welle6-2026-11-30/0428-325-324-355-disposition.md).
+A read-only handoff package with porcelain, tracked patch, four new files, base SHA and checksums has been created. The current live API reports Lane working again, so keep this same card active and continue the assigned commit/push/Hosted-CI handoff. Preserve the original unclean worktree; do not clean it, edit the reserved catalog, or assign a second lane. Local test execution remains a recorded policy deviation and cannot satisfy acceptance. Full receipt: [656/657 disposition](../evidence/r29-welle6-2026-11-30/0428-325-324-355-disposition.md).
 
-2026-11-30 PO-Entscheidung zu Handoff 666: Abdeckungszeilen nur für internal/runtime/compose_command.go, internal/runtime/compose_files.go, internal/apierror/scrub.go und cmd/baha/dev_access.go. Je Zeile ausschließlich source.gate.atomic.docker.data.capabilities und source.gate.atomic.podman.data.capabilities; keine breiteren oder Full-Matrix-Surfaces. Testdateien werden nicht als zusätzliche Quellzeilen aufgenommen. PR #1911 Head f2be7d04655465e4138250ee9988f95e62344e4e bleibt offen und unqualifiziert; #1907 bleibt historischer, kontaminierter Kandidat und wird nicht wiederverwendet. Nach #1901: normalen Forward-Merge von origin/develop, nur die vier eigenen Zeilen ergänzen, Planner-Auswahl validieren, erforderliche Hosted-Gates am exakten neuen Head laufen lassen. Da die Karte bis dahin auf die Katalogabhängigkeit wartet, darf Flash w424 nach gesichertem Handoff freigeben und nur auf eine andere konfliktfreie, tatsächlich ausführungsreife Karte setzen.
+2026-11-30 PO-Entscheidung zu Handoff 666: Abdeckungszeilen nur für internal/runtime/compose_command.go, internal/runtime/compose_files.go, internal/apierror/scrub.go und cmd/baha/dev_access.go. Je Zeile ausschließlich source.gate.atomic.docker.data.capabilities und source.gate.atomic.podman.data.capabilities; keine breiteren oder Full-Matrix-Surfaces. Testdateien werden nicht als zusätzliche Quellzeilen aufgenommen. PR #1911 Head f2be7d04655465e4138250ee9988f95e62344e4e bleibt offen und unqualifiziert; #1907 bleibt historischer, kontaminierter Kandidat und wird nicht wiederverwendet. Nach #1901: normalen Forward-Merge von origin/develop, nur die vier eigenen Zeilen ergänzen, Planner-Auswahl validieren, erforderliche Hosted-Gates am exakten neuen Head laufen lassen. Da die Karte bis dahin auf die Katalogabhängigkeit wartet, darf Coordinator Lane nach gesichertem Handoff freigeben und nur auf eine andere konfliktfreie, tatsächlich ausführungsreife Karte setzen.
 
 2026-12-02 PO-Abgleich: keine Live-Session w424. #1901 ist weiterhin OPEN; #1911 steht weiterhin auf f2be7d04655465e4138250ee9988f95e62344e4e, #1907 bleibt historischer Kandidat. Ghost-Owner entfernt. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
 
-2026-12-02 PO disposition: Ghost-Owner w424 entfernt. #1907 bleibt historisch/contaminiert; kein Wiederverwenden. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
+2026-12-02 PO disposition: Ghost-Owner Lane entfernt. #1907 bleibt historisch/contaminiert; kein Wiederverwenden. Keine neue Lane bis 0428-351 die gemeinsame Datei freigibt.
 
 
 ## Queue disposition (historical as of 2026-12-02)

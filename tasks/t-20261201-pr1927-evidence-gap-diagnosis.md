@@ -42,7 +42,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 ## Goal
 
-Determine the smallest valid way to close the two evidence gaps on existing PR #1927 without treating skipped or cancelled jobs as proof. Give Luna a source-backed disposition so the existing 0428-287 card can move forward safely.
+Determine the smallest valid way to close the two evidence gaps on existing PR #1927 without treating skipped or cancelled jobs as proof. Give Coordinator a source-backed disposition so the existing 0428-287 card can move forward safely.
 
 ## Scope
 
@@ -56,7 +56,7 @@ Determine the smallest valid way to close the two evidence gaps on existing PR #
 - Search existing Hosted runs for rootless-Podman qualification of the exact PR #1927 candidate and relevant behavior. Record exact SHA, test/gate, runtime, run ID, outcome, and links; skipped jobs count as no evidence.
 - Explain why the exact-head run skipped `Targeted HA · podman` and both `candidate_remote_consent_*` gates from trusted selection evidence. The 0428-287 contract requires rootless-Podman evidence, so recommend the smallest same-PR mapping change to select an existing applicable gate if the trusted plan treated it as unaffected; do not propose a new gate or broaden unrelated checks.
 - If a compliant path requires a candidate change or new CI run, specify the exact files/action and leave execution to a separately dispatched implementation/qualification round.
-- Save a redacted report in the worker handoff area and deliver it to Luna through V2. Luna publishes the reviewed report at `evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md` in baseharbor-plan.
+- Save a redacted report in the worker handoff area and deliver it to Coordinator through V2. Coordinator publishes the reviewed report at `evidence/2026-12-01/0428-386-pr1927-evidence-gap-diagnosis.md` in baseharbor-plan.
 
 ## Required checks
 
@@ -70,6 +70,6 @@ Determine the smallest valid way to close the two evidence gaps on existing PR #
 
 ## Handoff
 
-- Send Luna a concise V2 handoff with the report path, exact evidence, and recommended next action. No PR or CI action.
+- Send Coordinator a concise V2 handoff with the report path, exact evidence, and recommended next action. No PR or CI action.
 
 Read-only diagnosis verified and published. Rootless Podman absent at exact candidate; cancelled RED is not usable. Narrow same-PR catalog correction authorized on 0428-287; coordinate scripts/pr-gate-coverage.json with #1928 before dispatch.

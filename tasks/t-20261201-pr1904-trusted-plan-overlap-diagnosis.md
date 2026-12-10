@@ -55,7 +55,7 @@ Determine whether the current changes in PRs #1904 and #1901 already provide the
 - Record exact PR heads, current base, relevant files and current check state for #1904, #1901 and #1860.
 - Explain whether either existing PR can safely resolve #1860's candidate-side source mapping while preserving every trusted-base gate; distinguish an implemented behavior from a possible follow-up.
 - Recommend whether 0428-388 should remain queued, be narrowed, be incorporated through its current owner after handoff, or be dropped as redundant. Identify exact conflicts and dependencies.
-- Save a redacted report in the worker handoff area and send Luna its path and conclusions via V2. No Plan writes by the worker.
+- Save a redacted report in the worker handoff area and send Coordinator its path and conclusions via V2. No Plan writes by the worker.
 
 ## Required checks
 

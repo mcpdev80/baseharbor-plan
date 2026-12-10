@@ -71,8 +71,8 @@ Both Perses status faces now report live evaluator health only after confirming 
 
 Test -> check/gate -> trigger -> result: `TestPersesAlertEvaluatorObservationReflectsLiveHealth`, `TestPersesAlertEvaluatorObservationFailsClosedOnLiveProbeError`, `TestDeploymentAppliedRejectsRuntimeStampedForDifferentDeployment`, and CLI status-face tests -> Hosted `PR · Go unit` CLI shards -> `pull_request` -> success on exact candidate `fa1608b69f0bce7f305b6e90ac4b3691ff5061cc`. Runs `45468539868` and `45469392236` both completed top-level success. In run `45469392236`, `PR Selected Checks` succeeded from GitHub Actions integration 15368, all four CLI shards succeeded, and the targeted Core-less Docker lifecycle jobs plus Docker data-capabilities runtime gate succeeded. Skipped jobs were reviewed by the owner.
 
-Independent Codex review covered the full five-file diff at that exact candidate against base `adf43709b8b37cd2b18a6bf4710019d7343d54b4`; no correctness or security blockers were found. Review note: [PR #1831 review comment](https://github.com/mcpdev80/baseharbor/pull/1831#issuecomment-7142616196).
+Independent review covered the full five-file diff at that exact candidate against base `adf43709b8b37cd2b18a6bf4710019d7343d54b4`; no correctness or security blockers were found. Review note: [PR #1831 review comment](https://github.com/mcpdev80/baseharbor/pull/1831#issuecomment-7142616196).
 
 Merged by owner-authorized squash through PR [#1831](https://github.com/mcpdev80/baseharbor/pull/1831). Merge SHA: `d0a6f370bdab87386819b61c0a85ae64e7814caf`; remote `develop` was witnessed at that SHA with `git ls-remote` after merge.
 
-Loesung: Die Live-Regelgesundheit ist an beide Perses-Statusfaces angeschlossen und wird nur fuer die passende angewandte Deployment-Identitaet behauptet. Entschieden von Codex-Lane w120.
+Loesung: Die Live-Regelgesundheit ist an beide Perses-Statusfaces angeschlossen und wird nur fuer die passende angewandte Deployment-Identitaet behauptet. Entschieden von review the lane.

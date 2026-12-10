@@ -46,7 +46,7 @@ Runtime integration tests leave no residual bootstrap Core: after the test binar
 
 ## Problem (bug-hunt intake 2026-11-08, verified before carding)
 
-Witnessed live on baha-docker 2026-11-08: three full Core stacks `bh-w169-ci-bootstrap-{2e0a4b61,d1dfaab2,afe2d8fa}-...` (keycloak/openbao/postgres sets) left `Up` by successive test runs of lane 0427-110-compose-native-acceptance. The prefix is hardcoded in `cmd/baha/runtime_integration_test_support_test.go:60` (`bootstrapTarget := "w169-ci-bootstrap-" + ...`); teardown does not destroy the bootstrap target (or fails silently), so every rerun leaks another isolated Core. "w169" is a stale wave label but the leak is current code.
+Witnessed live on baha-docker 2026-11-08: three full Core stacks `bh-w169-ci-bootstrap-{2e0a4b61,d1dfaab2,afe2d8fa}-...` (keycloak/openbao/postgres sets) left `Up` by successive test runs of lane 0427-110-compose-native-acceptance. The prefix is hardcoded in `cmd/baha/runtime_integration_test_support_test.go:60` (`bootstrapTarget := "w169-ci-bootstrap-" + ...`); teardown does not destroy the bootstrap target (or fails silently), so every rerun leaks another isolated Core. "Lane" is a stale wave label but the leak is current code.
 
 ## Acceptance
 
@@ -79,7 +79,7 @@ Depends on 0427-124 only if that fix changes target naming used by the helper; w
 
 Core PR #1454 merged. Qualification only: attach actual post-test zero owned bootstrap container/volume/network inventory from Docker and rootless Podman. Do not re-implement teardown.
 
-Existing implementation PRs have been retained; do not dispatch development Workers solely on this card. Attach current real checks/proofs and close only after exact-source Owner/Codex acceptance; an unrelated green selector is not native evidence.
+Existing implementation PRs have been retained; do not dispatch development Workers solely on this card. Attach current real checks/proofs and close only after exact-source Owner/review worker acceptance; an unrelated green selector is not native evidence.
 
 ## 2026-11-13 Maintainer acceptance — durable merge receipt
 

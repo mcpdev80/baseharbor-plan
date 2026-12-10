@@ -69,7 +69,7 @@ Entry-point tests for duplicate/large lists, cancel/EOF/stale/denied/offline; ma
 
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
 
-head 3a699a287 drift-frei (develop 812c99c88 vorfahr), #110-lifecycle/fixture-kollision behoben (delta nur eigene wizard-dateien), PR#1430 mechanisch geoeffnet (laptop ohne gh). CI pending->terminal abwarten dann CODEX-REVIEW. lane geliefert -> sitz frei.
+head 3a699a287 drift-frei (develop 812c99c88 vorfahr), #110-lifecycle/fixture-kollision behoben (delta nur eigene wizard-dateien), PR#1430 mechanisch geoeffnet (laptop ohne gh). CI pending->terminal abwarten dann REVIEW. lane geliefert -> sitz frei.
 
 PR#1430 3a699a287 drift-frei+sauberer write-set, ABER 3 FAILS = kommando-registrierung: 'baha access assign' ist NICHT klassifiziert (TestMachineDocumentationTracksRegistryAndCommandTree + TestMachineCoverageCIRealTreeAndJSONClassification registration_ci_readiness_test.go:82) UND docs/cli/command-index.md drift (TestHumanCommandIndexTracksExactCommandMetadata human_documentation_test.go:101). Kein review bis behebt. Korrektur: kommando in die classification registrieren + command-index.md neu erzeugen. frische lane noetig (orig freigegeben), pool voll -> queued.
 
@@ -77,38 +77,38 @@ korrektur dispatched (df554d91): nur die 3 kommando-registrierung FAILS heben (b
 
 ## Mitarbeit / CI-Abnahme — 2026-11-07
 
-- **Mitwirkender:** ChatGPT (CI-Tests/Review). PR [#1430](https://github.com/mcpdev80/baseharbor/pull/1430), unklassifizierte `baha access assign`/`offboard` Machine-Registry-Operationen und generierte CLI-Index-Drift analysiert; verbindlichen Befund als PR-Kommentar dokumentiert. Die `lane-0427-access-wizard-r2` bleibt fachlicher Owner. Zusätzliche Negative- und Trennungsregressionen in eigenständigem Test-Scope beauftragt; **kein CI-Gate abschwächen, keine Karte ohne Review schließen**.
+- **Mitwirkender:** CI support (CI-Tests/Review). PR [#1430](https://github.com/mcpdev80/baseharbor/pull/1430), unklassifizierte `baha access assign`/`offboard` Machine-Registry-Operationen und generierte CLI-Index-Drift analysiert; verbindlichen Befund als PR-Kommentar dokumentiert. Die `lane-0427-access-wizard-r2` bleibt fachlicher Owner. Zusätzliche Negative- und Trennungsregressionen in eigenständigem Test-Scope beauftragt; **kein CI-Gate abschwächen, keine Karte ohne Review schließen**.
 
-## ChatGPT CI-Sicherheitsregression — 2026-11-07
+## CI support CI-Sicherheitsregression — 2026-11-07
 
-- **Bearbeiter:** ChatGPT (CI/Owner-Unterstützung), zusätzlich zu `lane-0427-access-wizard-r2`.
+- **Bearbeiter:** CI support (CI/Owner-Unterstützung), zusätzlich zu `lane-0427-access-wizard-r2`.
 - [Stacked Test-PR #1433](https://github.com/mcpdev80/baseharbor/pull/1433) basiert auf PR #1430 und prüft beide `access assign`/`offboard`-CLI-Befehle: getrennt von Core Login/Node Connect, fehlende/mehrfache PERSON ablehnen, Name aus CLI muss exakt dem im Wizard geprüften Personennamen entsprechen, JSON-Antwort bleibt auf Person/Decision beschränkt. Kleine fail-closed-Korrektur vor beiden Policy-Mutationscallbacks.
 - Card bleibt **active**, bis #1433 übernommen, #1430 CI grün und die finale Review-Abnahme erfolgt. Keine falsche Closed-/Merge-Markierung.
 
-## ChatGPT CI Offboarding-Finding — 2026-11-07
+## CI support CI Offboarding-Finding — 2026-11-07
 
-- **Bearbeiter:** ChatGPT (CI/Sicherheitsregression). In [PR #1433](https://github.com/mcpdev80/baseharbor/pull/1433) weitergehenden echten Bug gefunden: `RevokeAssignment` erwartete Profilname, CLI übergab Target-Name; bei Namenskollision potenziell falsches Profil betroffen. Mit exakter Person+Target-Prüfung vor `Manager.Revoke` korrigiert; targeted Regressionen für erlaubtes Offboarding, falsch benannte Targets, unbekannte Person, nil Authority und Bestandsschutz anderer Profile hinzugefügt (`794377d`, `1a36cb2`).
+- **Bearbeiter:** CI support (CI/Sicherheitsregression). In [PR #1433](https://github.com/mcpdev80/baseharbor/pull/1433) weitergehenden echten Bug gefunden: `RevokeAssignment` erwartete Profilname, CLI übergab Target-Name; bei Namenskollision potenziell falsches Profil betroffen. Mit exakter Person+Target-Prüfung vor `Manager.Revoke` korrigiert; targeted Regressionen für erlaubtes Offboarding, falsch benannte Targets, unbekannte Person, nil Authority und Bestandsschutz anderer Profile hinzugefügt (`794377d`, `1a36cb2`).
 - Keine endgültige CI-Aussage für den gestapelten PR: #1433 basiert auf `work/r27-access-wizard` und löst derzeit keinen eigenständigen `develop`-PR-Lauf aus. Testübernahme in #1430 plus dessen vollständiger CI-/Review-PASS bleibt notwendig. **Active**, kein Merge, keine Abnahme.
 
-3 registration fails fixed: baha access assign/offboard classified; command-index regenerated from registry; DE parity mirrored; CI terminal green run 5054 SUCCESS wizard-registration-tests and documentation-audit. Ready for CODEX-REVIEW.
+3 registration fails fixed: baha access assign/offboard classified; command-index regenerated from registry; DE parity mirrored; CI terminal green run 5054 SUCCESS wizard-registration-tests and documentation-audit. Ready for REVIEW.
 
-3 registration fails fixed: baha access assign/offboard classified; command-index regenerated from registry; DE parity mirrored; CI terminal green run 5054 SUCCESS wizard-registration-tests and documentation-audit. Ready for CODEX-REVIEW.
+3 registration fails fixed: baha access assign/offboard classified; command-index regenerated from registry; DE parity mirrored; CI terminal green run 5054 SUCCESS wizard-registration-tests and documentation-audit. Ready for REVIEW.
 
 r2 registration ok, aber drift gegen develop 8a3f58da9 (#119 merged) -> OCI-dateien im diff = drift nicht collision. rebase (delta nur wizard-dateien) dann review. #1433 korrigierter kopf.
 
-r2 Kandidat PR#1430 head e651cb1c drift-frei (develop 8a3f58da9 ancestor), kollisionsfrei (delta nur wizard/accesswizard), CI terminal 14-pass (wizard-registration + documentation-audit + go-vet/build/unit/gofmt). CODEX-REVIEW. #1433 = veraltetes duplikat (alter kopf mit drift+collision) -> nach #1430 merge schliessen.
+r2 Kandidat PR#1430 head e651cb1c drift-frei (develop 8a3f58da9 ancestor), kollisionsfrei (delta nur wizard/accesswizard), CI terminal 14-pass (wizard-registration + documentation-audit + go-vet/build/unit/gofmt). REVIEW. #1433 = veraltetes duplikat (alter kopf mit drift+collision) -> nach #1430 merge schliessen.
 
 review REQUEST-CHANGES (4 punkte: persistenz der zuweisung/offboarding, cancel schreibt weiterhin, multiple targets gekuerzt, non-profile offboarding kinds ohne routes). r3 korrektur auf frischer laptop-lane c3f838ed. karte active MIT worker.
 
-r3 Kandidat head 5ccb81472: drift-frei, CI terminal success (coord-uebernahme nach 3x stillstand ohne END), punkte 1-3 behoben (persistence/cancel/multi-target + indices neu), punkt 4 = cross-card befund managed-users. CODEX-REVIEW laeuft.
+r3 Kandidat head 5ccb81472: drift-frei, CI terminal success (coord-uebernahme nach 3x stillstand ohne END), punkte 1-3 behoben (persistence/cancel/multi-target + indices neu), punkt 4 = cross-card befund managed-users. REVIEW laeuft.
 
-review r3: registration OK + CI gruen, aber 4 funktionale kernpunkte offen (persistenz-zueckeschreiben, cancel-write, multi-target-loop, kinds fail-closed) — rezept mit file:line in act-1430-review.md (20810abd). r4 frisch auf ornith 496759eb. karte active.
+review r3: registration OK + CI gruen, aber 4 funktionale kernpunkte offen (persistenz-zueckeschreiben, cancel-write, multi-target-loop, kinds fail-closed) — rezept mit file:line in act-1430-review.md (20810abd). r4 frisch auf worker 496759eb. karte active.
 
-review r3: registration OK+CI gruen, 4 funktionale kernpunkte offen (persistenz-rueckschreiben, cancel-write, multi-target, kinds fail-closed); rezept mit file:line in act-1430-review.md (20810abd). r4 frisch auf ornith 496759eb. karte active.
+review r3: registration OK+CI gruen, 4 funktionale kernpunkte offen (persistenz-rueckschreiben, cancel-write, multi-target, kinds fail-closed); rezept mit file:line in act-1430-review.md (20810abd). r4 frisch auf worker 496759eb. karte active.
 
-r4 head be65de6d: CI run 42421669238 TERMINAL success (14/0), drift-frei, fail-closed-guard fuer unimplementierte kinds neu (finding 4); these 'findings 1-3 schon in 5ccb' mit stelle-nachweisen in round-4.md — reviewer-recheck entscheidet mit file:line-pflicht. CODEX-REVIEW dispatched.
+r4 head be65de6d: CI run 42421669238 TERMINAL success (14/0), drift-frei, fail-closed-guard fuer unimplementierte kinds neu (finding 4); these 'findings 1-3 schon in 5ccb' mit stelle-nachweisen in round-4.md — reviewer-recheck entscheidet mit file:line-pflicht. REVIEW dispatched.
 
-recheck: persistenz/cancel/kinds ok, NEUER befund: multi-target assignment UEBERSCHREIBT fruehere targets + multi-target revoke kann PARTIELL persistieren (atomarität je batch fehlt). rezept in neuester act-1430-review.md. r5 folgt auf freiem ornith-sitz (H-P1 hunt wird dafuer eingezogen).
+recheck: persistenz/cancel/kinds ok, NEUER befund: multi-target assignment UEBERSCHREIBT fruehere targets + multi-target revoke kann PARTIELL persistieren (atomarität je batch fehlt). rezept in neuester act-1430-review.md. r5 folgt auf freiem worker-sitz (H-P1 hunt wird dafuer eingezogen).
 
 hunt H-P1 sofort gestoppt (owner-direktive: echte arbeit > hunt) — sitz an access-r5 c38f521b: multi-target atomaritaet (alle-oder-nichts je batch) laut recheck-befund. H-P1-slice kehrt bei naechstem freien sitz zurueck in die matrix.
 

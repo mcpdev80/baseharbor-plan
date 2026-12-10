@@ -46,7 +46,7 @@ Make develop a strict superset of main's CI hardening so promotion is lossless
 
 ## Scope
 
-Root cause (codex-rv1205 finding 1): CI fixes #1193-#1198 landed main-only and were never forward-ported. Port main's hardening (tasklink GITHUB_TOKEN, GH_WORKFLOW_TOKEN plan_commit env, writer --product wiring abf4d075, pin bump d92c1654, witness GH_TOKEN 7a417d37) onto develop without losing develop's newer chain content (#1200 vars pin, #1201 write-token env, #1202 pins/GH_TOKEN). PR base=develop; merge via Codex path. Afterwards refresh PR #1205 head to the reconciled develop tip.
+Root cause (codex-rv1205 finding 1): CI fixes #1193-#1198 landed main-only and were never forward-ported. Port main's hardening (tasklink GITHUB_TOKEN, GH_WORKFLOW_TOKEN plan_commit env, writer --product wiring abf4d075, pin bump d92c1654, witness GH_TOKEN 7a417d37) onto develop without losing develop's newer chain content (#1200 vars pin, #1201 write-token env, #1202 pins/GH_TOKEN). PR base=develop; merge via review worker path. Afterwards refresh PR #1205 head to the reconciled develop tip.
 
 ## Acceptance
 

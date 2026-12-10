@@ -61,7 +61,7 @@ Determine whether the exact-head Podman remote-Apply readiness failure on PR #19
 - File:line map connecting readiness observations to the production path and the test fixture; explain the causal link only if existing artifacts prove it.
 - Clear disposition of the cleanup failure as causal or downstream, and a distinct comparison to the passing Docker candidate gate.
 - One bounded next-action recommendation with explicit stop condition and ownership boundary; no implementation or CI action.
-- Save the report at `evidence/2026-12-01/0428-374-pr1918-podman-source.md` in baseharbor-plan and hand the report path to Luna through V2.
+- Save the report at `evidence/2026-12-01/0428-374-pr1918-podman-source.md` in baseharbor-plan and hand the report path to Coordinator through V2.
 
 ## Required checks
 
@@ -81,6 +81,6 @@ Die Diagnose erfüllt ihren Vertrag, trennt These A (Quadlet/Fixture-Timing) und
 
 Refresh all remote witnesses first. If artifacts are unavailable, record UNKNOWN and stop at source-only correlation; do not trigger CI to replace missing evidence. Return one next-step recommendation and release the lane after report publication and handoff.
 
-## Luna-Abschluss — PO-Disposition 2026-12-01
+## Coordinator-Abschluss — PO-Disposition 2026-12-01
 
 Die Diagnose erfüllt ihren Vertrag mit UNKNOWN und benennt die fehlende Journal-Evidence; Folgeauftrag 0428-376 wurde erledigt. Diese Annahme schließt nur den Diagnoseauftrag, nicht PR #1918.

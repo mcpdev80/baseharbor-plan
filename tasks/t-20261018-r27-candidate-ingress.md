@@ -69,13 +69,13 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 ## Uebergabe 2026-11-06: w208-session degraded (tool-call-leck nach 1h28m), aber kandidat echt:
 PR#1398 head feffde2d5d5 auf platte gemessen, akte round-1.md vorhanden (END-abschnitt leer), hosted lauf
-fehlt noch (gemessen leer). w213 macht Runde 1 fertig gegen die beiden seam-entscheidungen (C, digest).
+fehlt noch (gemessen leer). Lane macht Runde 1 fertig gegen die beiden seam-entscheidungen (C, digest).
 
-## Runde 1 pruefbar 2026-11-06 (kopf 9fc32d4a1f9, uebernahme w208 von w213 vollendet)
+## Runde 1 pruefbar 2026-11-06 (kopf 9fc32d4a1f9, uebernahme Lane von Lane vollendet)
 Nachgemessen: ls-remote echt==head, develop VORFAHR (rc=0), lauf 42156133078 TERMINAL SUCCESS am exakten
 kopf, akte round-1.md auf origin/main. Discriminator auf Observed.State==ready geschaerft (verifizierter
 zustand geschuetzt, legitime pending-retrys bleiben gruen — 2 retry-zellen rot/gruen belegt), authoris
 ierungszelle + zusammenbau echt, mutante echte quellcode-mutation mit gegenprobe, red-first uebernommen.
 
-## Gemerged 2026-11-06 (CODEX-MERGE nach 1398a ACCEPT): kandidat 9fc32d4a1f9, uebernahme
-w208->w213 vollendet, ready-diskriminator beide richtungen belegt.
+## Gemerged 2026-11-06 (MERGE nach 1398a ACCEPT): kandidat 9fc32d4a1f9, uebernahme
+w208->Lane vollendet, ready-diskriminator beide richtungen belegt.

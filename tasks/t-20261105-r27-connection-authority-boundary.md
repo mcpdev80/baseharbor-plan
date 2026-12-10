@@ -52,7 +52,7 @@ explicit-selection verification on the real `use`/`target activate` production p
 
 - In scope: one new exported resolver in `internal/coreinstallation` + its tests; wiring evidence for the
   consuming card.
-- Out of scope (hard, measured by lane w164 2026-11-05): any change to `resolveApplication`,
+- Out of scope (hard, measured by the lane 2026-11-05): any change to `resolveApplication`,
   `resolveApplicationCoreRuntime`, `resolveManagementConnectionIssuer` call shape, or app-command paths
   (apply/plan/destroy). Measured fact driving this card: `use` (use_target.go:19) → `target activate.Run`
   (target.go:241) / guided activation (target_activate_wizard.go:15) never build a `resolvedApplication{}`,
@@ -65,7 +65,7 @@ explicit-selection verification on the real `use`/`target activate` production p
   no fabricated app context).
 - Existing app-path resolver behavior is untouched (blob-identical files listed in evidence).
 - Fail-closed: unverifiable installation or foreign target yields a named error, never a permissive empty.
-- Red-first is the blocker transcript itself (w164 END_BLOCKED chain above).
+- Red-first is the blocker transcript itself (Lane END_BLOCKED chain above).
 
 ## Required checks
 
@@ -73,10 +73,10 @@ explicit-selection verification on the real `use`/`target activate` production p
 
 ## Handoff
 
-Coordinator decision 2026-11-05 after lane w164 honored the STOP clause with a full call-chain witness.
+Coordinator decision 2026-11-05 after the lane honored the STOP clause with a full call-chain witness.
 Consuming candidate: PR #1380 (connection-client), which resumes on a free seat once this lands.
 
-w168 IMPLEMENTATION DONE 2026-11-05: ResolverForTargetSelection in internal/coreinstallation/authority.go (a14bac06, branch work/r27-connection-authority cut from connection-client head). Derives live CA issuer from verified install+target state via serviceaccess.Issuer, no app-context; fail-closed ErrUnverifiableInstallation/ErrForeignTarget. coreinstall green; cmd/baha green (1 pre-existing Docker-socket flaky on pristine HEAD). name-only=2 files; log=own commit only; lsremote a14bac06. Ready for integration into consumer PR #1380 (w164) — no second PR/rerun/.github edits per scope split.
+Lane IMPLEMENTATION DONE 2026-11-05: ResolverForTargetSelection in internal/coreinstallation/authority.go (a14bac06, branch work/r27-connection-authority cut from connection-client head). Derives live CA issuer from verified install+target state via serviceaccess.Issuer, no app-context; fail-closed ErrUnverifiableInstallation/ErrForeignTarget. coreinstall green; cmd/baha green (1 pre-existing Docker-socket flaky on pristine HEAD). name-only=2 files; log=own commit only; lsremote a14bac06. Ready for integration into consumer PR #1380 (Lane) — no second PR/rerun/.github edits per scope split.
 
 ## Kandidat pruefbar 2026-11-05 (head b730243cbe1, zweiter Schnitt)
 Nach der Basis-Korrektur gemessen: develop ist Vorfahr, EIN eigener Commit, Querschnitt nur Autoritaet +

@@ -81,4 +81,4 @@ One or two sentences: the observable outcome.
 
 - Current state, branch, PR and evidence links. Newest first.
 
-merged 2026-11-17T03:30:15Z als 1df7c343 (Luna CODEX-MERGE welle1c, identity-check sauber)
+merged 2026-11-17T03:30:15Z als 1df7c343 (Coordinator MERGE welle1c, identity-check sauber)

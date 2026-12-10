@@ -73,15 +73,15 @@ Two differently-named destructive scopes both delete owned volumes, but the data
 
 Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lifecycle/ on origin/main 62de9bb74, anchor develop 2a141387d; re-verified against develop 384d857b5 at intake). BF-46-1 LIVE. The whole-installation `destroy --all` path is discovered/reported as `full-destroy` (runtime_destroy_discovery.go: discoverFullDestroyTargets, discoverFullDestroyDeployments, fullDestroyResult). The single Core module path, `control-plane destroy`, is gated by a different context key `selectedCoreDataDeletionKey` / `DeleteData` flag, not by `full-destroy` (control_plane_destroy.go:19, 39, 70-72). Vocabulary gap: the "after" consequence text is built conditionally on `p.DeleteData`; full-destroy names "continuing to preserve application-owned workload data volumes" (CHANGELOG.md:473) while the selected-core `--delete-data` path (line 71) says "Volume contents are permanently lost". Neither surfaces a shared "DESTRUCTIVE DATA LOSS" tag in one place. Fix: unify the data-loss consequence vocabulary, or explicitly document that they are distinct scopes.
 
-## Luna-PO-Entscheidung (2026-12-01)
+## Coordinator-PO-Entscheidung (2026-12-01)
 
 - PR #1888 behält seine fünf geänderten Source-Zeilen und zwei nativen Gate-Zuordnungen in `scripts/pr-gate-coverage.json`; sie gehören zur Regression dieses Tasks und werden nicht als separates Baseline-PR nach `develop` gehoppt.
 - Den 0428-330-spezifischen Hardcode-Hunk in `scripts/pr-gate-plan.py` entfernen: Karte 0428-355 besitzt diese Datei und die generische Same-PR-Trusted-Coverage-Arbeit. Der Fehler in Run 46668958071 ist `coverage_status=unresolved` für `internal/application/provider_change_consent.go`; keine Abnahme, bis 0428-355 integriert ist und #1888 auf dem exakten neuen Head alle Pflichtchecks erfüllt.
-- Abhängigkeit zu 0428-355 ist erfasst. Karte bleibt aktiv bis w515 den korrigierten Stand und Handoff gesichert hat; danach auf `wait` setzen.
+- Abhängigkeit zu 0428-355 ist erfasst. Karte bleibt aktiv bis Lane den korrigierten Stand und Handoff gesichert hat; danach auf `wait` setzen.
 
 ## Preserved dependency record
 
-Abhaengigkeit t-20261129-trusted-plan-additive-coverage (0428-355) ist unaccepted. Live-Pool enthaelt w515 nicht; PR #1888 steht auf 91b56c86b22016f84f3f0f4db1dd79ea0a4a8e2a, base develop 64a16557d2a1493a15acbb8dffb464866c2471ee, mergeState BLOCKED. Erst nach bestaetigter 355-Akzeptanz aktuelle PR-Basis, Write-Set und Pflichtchecks neu pruefen; Arbeitsstaende erhalten.
+Abhaengigkeit t-20261129-trusted-plan-additive-coverage (0428-355) ist unaccepted. Live-Pool enthaelt Lane nicht; PR #1888 steht auf 91b56c86b22016f84f3f0f4db1dd79ea0a4a8e2a, base develop 64a16557d2a1493a15acbb8dffb464866c2471ee, mergeState BLOCKED. Erst nach bestaetigter 355-Akzeptanz aktuelle PR-Basis, Write-Set und Pflichtchecks neu pruefen; Arbeitsstaende erhalten.
 
 ## Development reset disposition
 

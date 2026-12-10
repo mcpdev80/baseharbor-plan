@@ -67,7 +67,7 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 Deferred from v0.4.27 release: broader three-stage/demo acceptance is assigned to v0.4.28. The earlier Connector dependency was removed under the 2026-11-14 public scope decision; use supported Core-owned paths and keep the actual multi-environment acceptance. Current 0.4.27 single-host Core remote workstation proof remains required.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
 
 ## Owner scope decision — 2026-11-14
 

@@ -60,7 +60,7 @@ blocked_by: [t-20261202-affected-go-shells]
 - This card owns only the following source rows in `scripts/pr-gate-coverage.json`:
 - `source.internal_deployment_collectable_orphans_test_go` (`internal/deployment/collectable_orphans_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
 - Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
-- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Coordinator coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
 - Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
 
 ## Acceptance
@@ -92,33 +92,33 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 
 V2 claim verified against a live worker session and a fresh isolated lane; the worker holds for published-claim verification and GO.
 
-V2 process deviation: Flash sent GO without a recorded CLAIM_READY for w409. Read-only review found only in-scope changes to deployment_list.go and collectable_orphans_test.go, no commit or push, and both file mtimes after GO; preserve them. Resume this same lane only after Flash rechecks the claim and sends a fresh explicit GO. Hosted CI and independent review gates remain required.
+V2 process deviation: Coordinator sent GO without a recorded CLAIM_READY for the lane. Read-only review found only in-scope changes to deployment_list.go and collectable_orphans_test.go, no commit or push, and both file mtimes after GO; preserve them. Resume this same lane only after Coordinator rechecks the claim and sends a fresh explicit GO. Hosted CI and independent review gates remain required.
 
-Recovery disposition: the original GO lacked a durable CLAIM_READY; that process deviation remains recorded above. The lane has now supplied a one-line recovery CLAIM_READY and Flash verified its live identity and preserved worktree. Luna re-authorizes this same lane to continue only in the two existing in-scope edits. Flash must verify this active owner on origin/main and deliver a fresh GO before further edits. Hosted CI and independent review gates remain required.
+Recovery disposition: the original GO lacked a durable CLAIM_READY; that process deviation remains recorded above. The lane has now supplied a one-line recovery CLAIM_READY and Coordinator verified its live identity and preserved worktree. Coordinator re-authorizes this same lane to continue only in the two existing in-scope edits. Coordinator must verify this active owner on origin/main and deliver a fresh GO before further edits. Hosted CI and independent review gates remain required.
 
 END v2 und eigener Hosted-Run gegen exakten Remote-Head 57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29 verifiziert; Run 46285754600 ist completed/failure (nicht success). Trusted Plan rot wegen OQ-6; cmd/baha-Fail ist vorbestehend und kartenfremd. Status review zur unabhängigen Kandidatenprüfung, keine Acceptance.
 
 ## Historical reissue report retained — 2026-11-30
 
-The original corrected report from Plan #147 head `3a560adde4cef48bc8ce3c5a577e65e7dd58905e` is preserved at [w339 reissue report](../evidence/2026-11-27/w339-0428-327-reissue132/akte.md). It supersedes the earlier contrary historical conclusion about the crafted reserved namespace; its code and CI observations remain bound to the historical refs in the report, not current qualification of product #1890. Plan #147 carries a much larger historical stack that still requires disposition, so this preservation does not close it. The product card and PR remain open and unaccepted.
+The original corrected report from Plan #147 head `3a560adde4cef48bc8ce3c5a577e65e7dd58905e` is preserved at [Lane reissue report](../evidence/2026-11-27/w339-0428-327-reissue132/akte.md). It supersedes the earlier contrary historical conclusion about the crafted reserved namespace; its code and CI observations remain bound to the historical refs in the report, not current qualification of product #1890. Plan #147 carries a much larger historical stack that still requires disposition, so this preservation does not close it. The product card and PR remain open and unaccepted.
 
 
-## Luna disposition — PR #1890 ancestry diagnosis, 2026-11-30
+## Coordinator disposition — PR #1890 ancestry diagnosis, 2026-11-30
 
 The bounded read-only 0428-362 report is accepted and archived at [0428-362 exact-head evidence](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-362-develop-delta.md). GitHub Compare reports PR #1890 head `57c4a476e285bdcfa9f6aa302b9244dc4dbf2b29` 6 ahead/36 behind current develop `59205b274d004dc7c71bd6e114660e9c73440267`, with the three PR files not overlapping develop's changed paths and current GitHub mergeability `MERGEABLE`. The local 6/34 count and merge-tree result are not relied upon because the shared checkout is shallow. The normal develop sync remains held until the trusted-planner Owner prerequisite recorded above is available; remeasure immediately before any later sync. No push, CI, acceptance or merge was performed.
 
 
-## Luna correction-round dispatch — 2026-12-01
+## Coordinator correction-round dispatch — 2026-12-01
 
-Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1890 head `57c4a476` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w475 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1890 branch, then normal push and exact-head Hosted checks. Preserve the task’s exact row-only catalog scope; conflicts mean abort/STOP. No acceptance or merge.
-
-
-## Luna-Disposition nach Handoff 1265 — 2026-12-01
-
-Flash verifizierte END für w475 und gab die Lane frei. PR #1890 Head `6a0f494ce9d805244122c3915aa8daad91fb916e`, Run 46533406090: `PR · Affected Go packages` ist rot, weil `TestEndToEndInstalledZshAndFishWrappers` zsh und fish voraussetzt, die in dieser Runner-Zelle fehlen; alle übrigen berichteten Gates am exakten Head waren grün. Das ist der bereits in QUEUE.md dokumentierte Owner-scope Runner-/Test-Routing-Blocker, nicht der Dispatcher-Fix 0428-367. Karte 0428-327 daher `blocked`; Trigger ist Owner-Korrektur oder genehmigte, coverage-erhaltende Test-Routing-Lösung. Keine unveränderte Wiederholung.
+Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1890 head `57c4a476` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from Lane is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1890 branch, then normal push and exact-head Hosted checks. Preserve the task’s exact row-only catalog scope; conflicts mean abort/STOP. No acceptance or merge.
 
 
-Flash-Nachtrag nach Handoff 1271: Attempt 2 für Run 46533406090 ist terminal `failure`; Job 142265413767 meldet `TestEndToEndInstalledZshAndFishWrappers` und `context_terminal_test.go:467: zsh is required` / `exec: zsh: executable file not found in PATH`. Der bereits dokumentierte Owner-Queue-Runner-Blocker bleibt; keine neue Runde bis zur Korrektur.
+## Coordinator-Disposition nach Handoff 1265 — 2026-12-01
+
+Coordinator verifizierte END für Lane und gab die Lane frei. PR #1890 Head `6a0f494ce9d805244122c3915aa8daad91fb916e`, Run 46533406090: `PR · Affected Go packages` ist rot, weil `TestEndToEndInstalledZshAndFishWrappers` zsh und fish voraussetzt, die in dieser Runner-Zelle fehlen; alle übrigen berichteten Gates am exakten Head waren grün. Das ist der bereits in QUEUE.md dokumentierte Owner-scope Runner-/Test-Routing-Blocker, nicht der Dispatcher-Fix 0428-367. Karte 0428-327 daher `blocked`; Trigger ist Owner-Korrektur oder genehmigte, coverage-erhaltende Test-Routing-Lösung. Keine unveränderte Wiederholung.
+
+
+Coordinator-Nachtrag nach Handoff 1271: Attempt 2 für Run 46533406090 ist terminal `failure`; Job 142265413767 meldet `TestEndToEndInstalledZshAndFishWrappers` und `context_terminal_test.go:467: zsh is required` / `exec: zsh: executable file not found in PATH`. Der bereits dokumentierte Owner-Queue-Runner-Blocker bleibt; keine neue Runde bis zur Korrektur.
 
 ## Linked blocker source — 2026-12-02
 

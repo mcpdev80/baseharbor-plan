@@ -82,7 +82,7 @@ One or two sentences: the observable outcome.
 
 Cast from hunt H-V39 (akte origin/main ac6b10bfa, evidence/r28-welle6-2026-11-2[67]/bughunt-hv39* - exact path in commit): F4 - workload-volume recovery-manifest assertion missing; add test asserting every workload volume appears in the recovery manifest (fail-closed on omission).
 
-## Luna-Disposition — 2026-12-01
+## Coordinator-Disposition — 2026-12-01
 
 The PR implementation and three tests are present, but Hosted run `45934371723` cannot select them because the trusted-base catalog lacks their mapping. 0428-388 owns the necessary same-PR additive Trusted Plan correction. Requalify #1860 after 0428-388 is accepted and merged; no separate catalog-only baseline PR.
 

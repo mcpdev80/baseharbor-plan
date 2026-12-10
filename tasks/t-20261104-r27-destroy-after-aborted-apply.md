@@ -55,7 +55,7 @@ undestroyable through the normal path.
   the consent gate (blob-identical, fail-closed, unchanged); the never-delivered case already fixed by
   `t-20261104-r27-consent-abort-leaves-undestroyable-state` (that cell lacked deployment.json entirely).
 
-## Measured reproduction (2026-11-04, VM lane w150, host baha-docker rebuilt from develop ea3fb38e;
+## Measured reproduction (2026-11-04, VM the lane, host baha-docker rebuilt from develop ea3fb38e;
 full transcript: [rebuild-1.md](../evidence/r27-welle4-2026-11-04/vm-integration/rebuild-1.md))
 
 - `baha target create` → `app init --yes` rc=0 → `app apply --no-input` rc=1 with

@@ -127,7 +127,7 @@ valid links to planning destinations (not repo-absent tasks/ paths).
 
 ### Coordinator acceptance note (2026-11-03, r1324n)
 
-CODEX-REVIEW verdict on head 775f7a23: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1324n.md).
+REVIEW verdict on head 775f7a23: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1324n.md).
 Formal deferrals tracked on follow-up cards: independent CA/installation/scope binding + trusted time
 -> authority-contract and state-owner; import side effects -> consumer cards (ci-access, native-auth);
-production DR wiring -> follow-up. Merge pending via CODEX-MERGE; card closes on merge proof.
+production DR wiring -> follow-up. Merge pending via MERGE; card closes on merge proof.

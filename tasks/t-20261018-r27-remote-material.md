@@ -68,12 +68,12 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 bahn nach system-reboot frisch beauftragt (takeover der toten lane), konfliktfreie produkt-/testarbeit unter aufgehobenem basis-HOLD (develop 934be499b), .github weiterhin owner-tabu
 
-kandidat efb6c2d2c auf develop 934be499b (vor-reboot von w287 geliefert, uebernahme-bahn hat konvergiert + nichts neu gepusht); akte round-1..4 auf main; docker+podman-runtime-zellen SKIPPED am kopf — CODEX-REVIEW prueft ausdrucklich ob das ein CI-aufnahmepflicht-reject ist (AGENTS 5.3).
+kandidat efb6c2d2c auf develop 934be499b (vor-reboot von Lane geliefert, uebernahme-bahn hat konvergiert + nichts neu gepusht); akte round-1..4 auf main; docker+podman-runtime-zellen SKIPPED am kopf — REVIEW prueft ausdrucklich ob das ein CI-aufnahmepflicht-reject ist (AGENTS 5.3).
 
-CODEX act-1418a REJECT am kopf efb6c2d2c: go-unit gruen, aber (a) echte produktmaengel runtime_postgres.go exposure-only ohne gateway + gateway ohne Caddy-serving + rotation/node-consumption ohne verhaltensabdeckung, (b) docker+podman runtime-zellen SKIPPED weil .github/ci.yml:171-176,213-218 sie auf push-refs beschraenkt (OWNER-Scope, im END als befund gemeldet). frische korrektur-bahn 0427-051-exposure-node dispatched.
+Review act-1418a REJECT am kopf efb6c2d2c: go-unit gruen, aber (a) echte produktmaengel runtime_postgres.go exposure-only ohne gateway + gateway ohne Caddy-serving + rotation/node-consumption ohne verhaltensabdeckung, (b) docker+podman runtime-zellen SKIPPED weil .github/ci.yml:171-176,213-218 sie auf push-refs beschraenkt (OWNER-Scope, im END als befund gemeldet). frische korrektur-bahn 0427-051-exposure-node dispatched.
 
 single-owner caddy.go gelandet: head a91debbb0 auf develop 934 (ancestor), totes round-4 duplikat efb6c2d2c ersetzt, F1/F2/F3 behoben, run 4984 terminal, go-unit deckt internal/exposure, runtime cells skipped=owner-gate, akte round-5 auf main. re-review act-1418b.
 
 PR #1418 merged unchanged as eee11d50b7a7b55675a282f03d4a1a78e4511cf0; accepted head a91debbb047d6ea7a0f258194c0a3474978687bd verified as ancestor of develop. Review and merge evidence are published under evidence/r27-welle5-folge-2026-11-06/remote-material/.
 
-CODEX act-1418b ACCEPT + act-1418c MERGE in develop (eee11d50b7a7b55675a282f03d4a1a78e4511cf0). single-owner caddy.go serving route + node rotation regression; F1/F2/F3 erfuellt.
+Review act-1418b ACCEPT + act-1418c MERGE in develop (eee11d50b7a7b55675a282f03d4a1a78e4511cf0). single-owner caddy.go serving route + node rotation regression; F1/F2/F3 erfuellt.

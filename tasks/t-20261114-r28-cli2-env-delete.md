@@ -66,7 +66,7 @@ Test shared app cross-env protection, ownership unknown fail-closed, recoverabil
 
 - Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
 - Map every added/changed test to a real CI check or native gate and its trigger. If no suitable route exists, add or extend the minimal gate, selector/catalog entry and trigger in this same card and PR; coordinate shared-file edits with the CI owner, but do not wait for a separate CI-owner task. Prove actual exact-head execution before acceptance. No parallel CI framework or indiscriminate full matrix.
-- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. Codex/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
+- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. review worker/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
 
 ## Independent review
 

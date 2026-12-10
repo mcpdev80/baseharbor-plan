@@ -44,7 +44,7 @@ superseded_by: t-20261120-cli-operator-entrypoints
 **Source:** 
 <!-- /generated:links -->
 
-Source: CODEX-REVIEW `evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md` (P2, logged failure lines).
+Source: REVIEW `evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md` (P2, logged failure lines).
 
 ## Goal
 
@@ -53,7 +53,7 @@ tree wiring it asserts is actually exercised on the runner instead of stopping a
 
 ## Why
 
-CODEX-REVIEW of PR #1738 counted exactly three first-level FAIL lines in run 44867319394 (903158 bytes of log) and states that
+REVIEW of PR #1738 counted exactly three first-level FAIL lines in run 44867319394 (903158 bytes of log) and states that
 none of them carries the inherited gate text `Managed-environment machine operations require an authenticated BaseHarbor
 operator`. One of the three is this test: `cmd/baha/secure_profile_export_command_test.go:125` reports
 `baha app secure-profile export through the command tree failed: operator authentication needs interactive setup`, raised in

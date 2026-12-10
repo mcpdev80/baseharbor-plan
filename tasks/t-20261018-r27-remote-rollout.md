@@ -69,7 +69,7 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 Advanced revision replacement, last-good recovery and restart/reconciliation for repeated remote rollouts move to v0.4.28. Initial remote apply, status and destroy as shipped in v0.4.27 are not deferred; no promise of zero-downtime update/automatic rollback in release notes.
 
-No implementation/acceptance is inferred; original stable card_number remains unchanged. Complete this through the normal v0.4.28 Coordinator/Worker/Codex merge process and current native tests.
+No implementation/acceptance is inferred; original stable card_number remains unchanged. Complete this through the normal v0.4.28 Coordinator/Worker/review worker merge process and current native tests.
 
 ## Owner-directed closure — 2026-11-14
 

@@ -81,7 +81,7 @@ The default BaseHarbor developer/control-plane deployment MUST use a single inst
 
 - Ready for an implementation lane. The defect is verified; no product fix or new test execution is asserted by this card.
 
-2026-11-06 w248 base refresh assigned by Owner. Scope: merge current develop into existing PR branch without content changes, run the resulting hosted gates to terminal, and publish round-2 base-refresh evidence.
+2026-11-06 Lane base refresh assigned by Owner. Scope: merge current develop into existing PR branch without content changes, run the resulting hosted gates to terminal, and publish round-2 base-refresh evidence.
 
 ## Owner decision — 2026-11-07
 

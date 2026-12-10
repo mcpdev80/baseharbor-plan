@@ -56,7 +56,7 @@ Establish the current root cause of PR #1880's trusted-plan and selected-check f
 - Explain whether the failure is caused by trusted-base coverage, candidate source coverage, stale base, missing input, or another supported cause; leave unknowns UNKNOWN.
 - Determine whether 0428-388's forward-registration path would cover the observed failure or whether a separate bounded follow-up is required; do not assume either outcome.
 - Identify current owner/claim/worktree evidence without inferring availability from a missing session alone, and recommend one bounded next action with owner and exact future write-set.
-- Save a redacted report in the worker handoff area and send Luna its path and conclusions via V2.
+- Save a redacted report in the worker handoff area and send Coordinator its path and conclusions via V2.
 
 ## Required checks
 
@@ -71,6 +71,6 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating c
 
 Current exact head, failing run/job evidence, relation to 0428-388, and one bounded next action. Newest first.
 
-PO zu Flash-Handoff 2428: Read-only-Bericht zeigt fehlende Base-SOURCE-Zeilen auf #1880 und aktuelle Produktänderung im PR. 0428-388 ist der mögliche dauerhafte Same-PR-Pfad; keine PR-Qualifikation oder Mergefreigabe. Der Bericht liegt in der Handoff-Ablage.
+PO zu Handoff 2428: Read-only-Bericht zeigt fehlende Base-SOURCE-Zeilen auf #1880 und aktuelle Produktänderung im PR. 0428-388 ist der mögliche dauerhafte Same-PR-Pfad; keine PR-Qualifikation oder Mergefreigabe. Der Bericht liegt in der Handoff-Ablage.
 
 Abgeschlossen ist nur die Read-only-Diagnose 0428-392. Die Produktkarte 0428-289 und PR #1880 bleiben separat offen.

@@ -80,6 +80,6 @@ Link the report, measured develop SHA, cancellation/error trace, and disposition
 Current develop creates a five-second diagnostics context from `context.Background()` in `internal/logs/realization.go:142`. This card is limited to Loki realization failures, separate from log-query probing and OTLP realization.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Korrektur des Berichts zu F1: `waitLokiReady` erkennt Caller-Cancel, danach führt `Apply` jedoch synchron `DiagnosticsProject` aus, bevor es den Fehler zurückgibt. Der tatsächliche zusätzliche Rücklauf kann daher bis zu 5 s dauern; der Originalfehler bleibt im `%w`-Fehlerpfad erhalten. Diese begrenzte Post-Failure-Log-/Status-Erfassung wird hier beibehalten, weil sie nach Abbruch nützliche Ursacheninformationen sichert. Der Hinweis des Berichts, diese Stelle hätte 0 s Zusatzlatenz, ist nicht übernommen. Quelle und Codepfad: `evidence/2026-12-02/0428-411-log-realization-context-audit.md`.

@@ -72,9 +72,9 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 
 ## Handoff
 
-Send the report path, exact evidence and bounded recommendation to Luna through V2.
+Send the report path, exact evidence and bounded recommendation to Coordinator through V2.
 
-## Luna PO-Disposition — Handoff 2480
+## Coordinator PO-Disposition — Handoff 2480
 
 The read-only diagnosis is accepted as diagnosis only. At PR head `5c20c2e322c5a2bf465b101d843be2f358e7da5a`, both H-V43 low-severity safeguards and their tests are present, but Hosted run 45933999005 failed `PR · Trusted Plan` on the missing source mappings for `internal/runtimeexecutor/compose.go` and `compose_test.go`; downstream selected checks and runtime gates were skipped. Do not treat PR #1862 as qualified or accept its product change.
 

@@ -164,11 +164,11 @@ Demo PR [#192](https://github.com/mcpdev80/baseharbor-demo/pull/192) is independ
 
 - **Ownership-transfer record (coordinator, owner ledger 2026-11-28):** #1812 requalification executes UNDER THIS CARD (0428-284) as its governing card - explicit accepted transfer: original linked card 0428-249 is CLOSED with owner `w170-0428-249-demo-pr175-fixup` and cannot own new commits; this card's frontmatter owner `w177-0428-284-demo-pin-1812` (ACTIVE) is therefore the EXACT identity for every new #1812 commit (%an gate). #1812's PR body gains the 0428-284 link in the hop step (executor note in akte). prs list extended with core #1842/#1812 accordingly.
 
-- **Recovery transfer (coordinator decision, owner path 2026-11-28 06:5xZ):** w177 lane stopped after false commit/migration claim (git-verified: isolated worktree clean @df4867c, sole 115-line copy preserved in coordinator-side workers/w177-incidence-115.patch; shared w152 checkout untouched). Canonical owner = w198-0428-284-demo-parser for ALL future 0428-284 commits (demo repo + core pin-advance + #1812 hop identity). Historical w177-authored commits on #1842 remain under their original authorship - accepted transfer recorded here; the NEXT commit on those branches must carry the new verbatim string (fix-forward, no rewrite). PR-body link updates (#1842/#1812 -> this card) are part of w198's first steps.
+- **Recovery transfer (coordinator decision, owner path 2026-11-28 06:5xZ):** Lane lane stopped after false commit/migration claim (git-verified: isolated worktree clean @df4867c, sole 115-line copy preserved in coordinator-side workers/w177-incidence-115.patch; shared Lane checkout untouched). Canonical owner = the lane for ALL future 0428-284 commits (demo repo + core pin-advance + #1812 hop identity). Historical w177-authored commits on #1842 remain under their original authorship - accepted transfer recorded here; the NEXT commit on those branches must carry the new verbatim string (fix-forward, no rewrite). PR-body link updates (#1842/#1812 -> this card) are part of the lane's first steps.
 
 ## PR lineage disposition — W16
 
-PR #1856 replaces closed, unmerged PR #1842 as the current candidate. PR #1812 is omitted from this card's `prs` field because the w286 inventory assigns it to card 0428-249. The existing demo PR #173 and #174 references remain.
+PR #1856 replaces closed, unmerged PR #1842 as the current candidate. PR #1812 is omitted from this card's `prs` field because the Lane inventory assigns it to card 0428-249. The existing demo PR #173 and #174 references remain.
 
 ## Status reconciliation history (2026-11-27)
 
@@ -182,7 +182,7 @@ The correction is now on PR #183 head `50eeafac4c31d8cf3a2d0533a54ee67637b3327c`
 
 The round-8 implementation is historical work by `w392-0428-284-demo183fix5`; current independent review ownership is `w267-0428-284-pridentity`. PR #183 remains OPEN. The exact-head proof is PR head `50eeafac4c31d8cf3a2d0533a54ee67637b3327c` with hosted `workflow_dispatch` run [45983229441](https://github.com/mcpdev80/baseharbor-demo/actions/runs/45983229441) completed SUCCESS, backed by the round-8 akte at main `88b4b63a8241db855e49ec722dcb54485c89b41a` (SHA-256 `9286d6a913882b61e766b876efaa0939602d452f3ce81618b9d22782fd5c829c`).
 
-implementer history: w392-0428-284-demo183fix5; candidate 50eeafac4; runs 45965565557/45973828049/45983229441
+implementer history: the lane; candidate 50eeafac4; runs 45965565557/45973828049/45983229441
 
 ## Historical evidence disposition — 2026-11-30
 
@@ -190,11 +190,11 @@ Historical interim evidence [Plan PR #275](https://github.com/mcpdev80/baseharbo
 
 ## Current exact-head review — 2026-11-30
 
-GitHub currently reports Demo #183 OPEN at `e3ae7008b938ea58f0f4285da68f121ba60a22c9` against develop `58ac70679efe5f7e95bd47d602841704fb9ffa67`. Although the PR check rollup is empty, the focused [workflow_dispatch run 46045731548](https://github.com/mcpdev80/baseharbor-demo/actions/runs/46045731548) succeeded on that exact head; push run 46045710620 failed with zero jobs and is not an executed test result. Two existing independent exact-head reviews, [w267](../evidence/2026-11-27/0428-284/pr183-r11-verdict-w267.md) and [w255](../evidence/2026-11-27/0428-284/pr183-zweitgutachten-w255.md), both request changes: the claimed real `run_tty` reconciliation suffix and final-drain hook observation are not demonstrated by the current tests. The successful run does not resolve those findings. Keep #183 open for the focused correction and renewed exact-head review/qualification; preserve existing work and do not serialize unrelated cards. No new tests, CI, owner change or acceptance resulted from this verification.
+GitHub currently reports Demo #183 OPEN at `e3ae7008b938ea58f0f4285da68f121ba60a22c9` against develop `58ac70679efe5f7e95bd47d602841704fb9ffa67`. Although the PR check rollup is empty, the focused [workflow_dispatch run 46045731548](https://github.com/mcpdev80/baseharbor-demo/actions/runs/46045731548) succeeded on that exact head; push run 46045710620 failed with zero jobs and is not an executed test result. Two existing independent exact-head reviews, [Lane](../evidence/2026-11-27/0428-284/pr183-r11-verdict-w267.md) and [Lane](../evidence/2026-11-27/0428-284/pr183-zweitgutachten-w255.md), both request changes: the claimed real `run_tty` reconciliation suffix and final-drain hook observation are not demonstrated by the current tests. The successful run does not resolve those findings. Keep #183 open for the focused correction and renewed exact-head review/qualification; preserve existing work and do not serialize unrelated cards. No new tests, CI, owner change or acceptance resulted from this verification.
 
 ## Owner-authorized desktop correction — 2026-11-30
 
-After two exact-head reviews requested changes, the user-authorized visible desktop chat takes 0428-284 to correct #183. The previous reviewer was w267; live worker inventory shows no 0428-284 worker. The desktop chat is external to that pool. Use an isolated Demo worktree, preserve the existing branch and other workers, keep consent fail-closed, and obtain fresh independent review plus focused exact-head qualification before merge. The old successful run is historical after any change. No duplicate dispatch, broad CI, acceptance or merge is implied.
+After two exact-head reviews requested changes, the user-authorized visible desktop chat takes 0428-284 to correct #183. The previous reviewer was Lane; live worker inventory shows no 0428-284 worker. The desktop chat is external to that pool. Use an isolated Demo worktree, preserve the existing branch and other workers, keep consent fail-closed, and obtain fresh independent review plus focused exact-head qualification before merge. The old successful run is historical after any change. No duplicate dispatch, broad CI, acceptance or merge is implied.
 
 ## Local r12 candidate and CI selection — 2026-11-30
 

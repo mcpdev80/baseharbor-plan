@@ -41,7 +41,7 @@ created: 2026-11-19
 
 ## Goal
 
-Der coordinator prueft bahnen mit eigenen skripten. Wenn ein skript sich irrt, verliert das fenster zeit an schein-fehler: heute vier falsche alarme (todo-brett 'MISSING', VM-zaehlung, pool-artefakt, codex-praedikat) und drei still fehlgeschlagene karten-pubs. Ziel ist, die fuenf bekannten zeilen so zu korrigieren, dass ein fund wieder eine aussage ueber eine bahn ist und nicht eine aussage ueber mein werkzeug — und dass eine frei-gabe nicht von der uhr-zeit abhaengt.
+Der coordinator prueft bahnen mit eigenen skripten. Wenn ein skript sich irrt, verliert das fenster zeit an schein-fehler: heute vier falsche alarme (todo-brett 'MISSING', VM-zaehlung, pool-artefakt, review-praedikat) und drei still fehlgeschlagene karten-pubs. Ziel ist, die fuenf bekannten zeilen so zu korrigieren, dass ein fund wieder eine aussage ueber eine bahn ist und nicht eine aussage ueber mein werkzeug — und dass eine frei-gabe nicht von der uhr-zeit abhaengt.
 
 ## Scope
 

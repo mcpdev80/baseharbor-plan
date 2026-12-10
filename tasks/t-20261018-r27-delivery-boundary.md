@@ -92,6 +92,6 @@ internal/deployment edits.
 
 ### Coordinator acceptance note (2026-11-03, r1333q)
 
-CODEX-REVIEW verdict on head 337ed4ee: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1333q.md).
+REVIEW verdict on head 337ed4ee: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1333q.md).
 Deferral: live reconciler detection and cross-process runtime lock -> authority-contract + state-owner
-cards (recorded there as of 2026-11-02/03). Merge via CODEX-MERGE in flight; card closes on merge proof.
+cards (recorded there as of 2026-11-02/03). Merge via MERGE in flight; card closes on merge proof.

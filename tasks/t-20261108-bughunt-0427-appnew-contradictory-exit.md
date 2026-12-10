@@ -56,18 +56,18 @@ app new exits with exactly one truthful verdict (success XOR actionable error + 
 
 Depends only on the release umbrella. Write-set per repo rules; intake evidence carries the exact repro.
 
-## 2026-11-08 Takeover (ChatGPT)
+## 2026-11-08 Takeover (CI support)
 
 - Owner: `owner:chatgpt`; Lane: `active`.
 - Work order: a small, targeted product fix including regression and a mandatory PR CI. No simultaneous changes to other cards.
 - No product commit and no PASS/completion claimed yet; evidence/PR added after actual implementation.
 
-## 2026-11-08 Produktarbeit (ChatGPT)
+## 2026-11-08 Produktarbeit (CI support)
 
 - [PR #1440](https://github.com/mcpdev80/baseharbor/pull/1440), Head `425777028faadd7ac100e3f2dd1ef4d0cb308a5a`: `app new` meldet `Created` und `Validation: SATISFIED` erst nach erfolgreicher Target-Registrierung bzw. optionalem Lifecycle. Zuvor moegliche gleichzeitige Erfolg/Fehler-Ausgabe wird verhindert.
 - Regression ensures a failed lifecycle does not emit a success signal. PR CI pending, card `active`, not complete.
 
-## 2026-11-08 Acceptance (ChatGPT)
+## 2026-11-08 Acceptance (CI support)
 
 - [PR #1440](https://github.com/mcpdev80/baseharbor/pull/1440) **merged to develop**: `1e83abd3ccd4f0b6622bde601384c628dd2cbef1`; checked head `425777028faadd7ac100e3f2dd1ef4d0cb308a5a`.
 - [CI #42429399440](https://github.com/mcpdev80/baseharbor/actions/runs/42429399440) terminal `success`, all jobs successful, no errors; native cross-repo VM journey was not part of this small bug acceptance.

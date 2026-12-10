@@ -80,6 +80,6 @@ Link the report, measured develop SHA, deadline calculation, and timeout disposi
 H-V42 finding F6 identified the inline `3*time.Second` `checkCtx` in `internal/runtimeexecutor/server.go:105`. This focused task determines its actual API contract and user-visible effect; it is separate from the log probe, observer probe, and port retry cards.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. `GET /readyz` leitet den Probe-Context aus `r.Context()` ab, kappt ihn auf drei Sekunden, meldet Fehler einschließlich Timeout als 503 und nur erfolgreiche Dependency-Prüfung als 200. Der einzige aktuelle CLI-Aufrufer hat eine engere Zwei-Sekunden-Clientfrist. Der Probe-Check ist nicht Teil des Shutdown-Pfads. Ein benannter Timeout wäre nur eine optionale Konfigurations-/Lesbarkeitsänderung ohne belegten Defekt und wird nicht aufgemacht. Quelle: `evidence/2026-12-02/0428-404-runtimeexecutor-readiness-timeout-audit.md`.

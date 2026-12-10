@@ -63,9 +63,9 @@ Two-device stateful tests incl active-session revocation, restart, expiry and pr
 
 [Native delivery and stages](../decisions/2026-10-18-r27-native-delivery-and-stages.md) constrains this slice: reuse native tools/owners, no private release/registry/build/pipeline/controller framework; no default CI or GitOps prerequisite for local work. Runtime-specific unsupported behavior remains explicit.
 
-## Runde 2026-11-05 (Lane w193, gerundete Entscheidung 2026-11-05)
+## Runde 2026-11-05 (The lane, gerundete Entscheidung 2026-11-05)
 
-Begründete Entscheidung (Owner-Antwort 2026-11-05, Koordinationsauftrag w193):
+Begründete Entscheidung (Owner-Antwort 2026-11-05, Koordinationsauftrag Lane):
 
 - Write-Set bleibt auf die NEUEN lifecycle-Einträge beschränkt, die Enrollment-Interna werden nicht angefasst.
 - (a) `internal/workstationenrollment/Authority.go`: drei neue Owner-Methoden auf dem bestehenden
@@ -115,12 +115,12 @@ Nachgemessen: ls-remote echt==head, develop VORFAHR, lauf 42122669499 TERMINAL S
 akte round-3.md auf main. 1394b-punkt 5 geschlossen: echter restart (frischer pgx-pool, gleicher daten-
 bestand), serie nach restart == erneuert, gegenprobe unveraendert, race-20 db+ws gruen.
 
-## ACCEPT 2026-11-06 (1394c): merge-MISION UNTERWEGS (Luna, SHA fee055bffc5b); karte bleibt review bis gemergter develop-beleg vorliegt.
+## ACCEPT 2026-11-06 (1394c): merge-MISION UNTERWEGS (Coordinator, SHA fee055bffc5b); karte bleibt review bis gemergter develop-beleg vorliegt.
 
 ## Merge-BLOCK 2026-11-06 (1394): endlauf 42122669499 ROT am FREMDEN snapshot-flake
 (TestSourceSnapshotDetectsChangeDuringRead :224) — owner-praeczedenz: kein merge, warten auf den flake-fix
 (#1387 runde 6, laeuft zur abnahme). KEIN code-felder in dieser kette; retry nach flake-merge.
 
-## Gemerged 2026-11-06 (CODEX-MERGE KETTE nach 1394c ACCEPT): develop jetzt 21d8d05cf1a, PR MERGED
+## Gemerged 2026-11-06 (MERGE KETTE nach 1394c ACCEPT): develop jetzt 21d8d05cf1a, PR MERGED
 bestaetigt; der fruehere flake-block war das einzige hindernis, geheilt durch den vorangegangenen 1387-merge.
 Erneuern/Widerruf einzelner arbeitsplaetze inkl. neustart-persistenz DAMIT ECHT.

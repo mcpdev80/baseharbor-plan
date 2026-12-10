@@ -84,16 +84,16 @@ references, so release qualification rests on executed runs rather than skipped 
 - Owner directive 2026-11-04 (16:0x): test VMs are pure test environments, full cleanup and rebuild authorized,
   prefer reproducible rebuild over manual repair, Proxmox and productive services untouched, then run the real
   Docker/Podman integration tests with Core and Demo on Docker and Podman, in parallel to the PR fixes. Console and Connector are outside the .27 run.
-- Lanes w116 (Docker host) and w117 (Podman host) execute the rebuild phase. A second pair of lanes executes
+- Lanes Lane (Docker host) and Lane (Podman host) execute the rebuild phase. A second pair of lanes executes
   the integration phase once both hosts report functional.
 
 ## Progress 2026-11-04
-- Podman host: rebuilt from its own setup script by lane w117, functional proofs recorded (rootless run, port
+- Podman host: rebuilt from its own setup script by the lane, functional proofs recorded (rootless run, port
   mapping, rc=0 lines) and the lane's own containers removed while every shared stack stayed up. The only
   remaining unhealthy item on that host is the external backup-recovery broker deployment, documented there as a
   blocker with cause and next trigger; it is not owned by this card.
-- Docker host: lane w116 is executing the same rebuild now.
-- Integration phase (core, demo, console, connector against a functional host) starts after w116 reports.
+- Docker host: the lane is executing the same rebuild now.
+- Integration phase (core, demo, console, connector against a functional host) starts after Lane reports.
 
 ## Scope split 2026-11-04
 - This card is the host phase only: rebuild both test hosts from their setup scripts and prove each runtime
@@ -111,7 +111,7 @@ references, so release qualification rests on executed runs rather than skipped 
   show the matching version.
 - Related pin to fix in the same pass: baseharbor-demo `baseharbor-core.ref` still points at 212ae90e.
 
-## Ops probe result 2026-11-04 (second Codex instance, owner-requested test)
+## Ops probe result 2026-11-04 (second review worker instance, owner-requested test)
 - The instance reported BLOCKED and wrote no evidence file: no stacks rebuilt, `baha` still 0.4.23
   (revision 9514a768be) on the Podman host. Useful facts, but the operating task belongs to a worker lane.
 - Verified by the coordinator on the host: the backup-recovery broker container no longer exists (it was

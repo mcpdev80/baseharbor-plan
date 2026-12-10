@@ -101,11 +101,11 @@ Run `46902167319`, Head `7e6060ec2cb745f376c15371c1a5755ea1c480b4`, wiederholt d
 
 PR #1936 is open at exact head `3a4dbe0b6cc07a0545839b00d405d7b6787aca44`; Hosted Run `46910391649` completed successfully for `PR Selected Checks`, `PR · Native gate plan`, `PR · Candidate-added checks`, `PR · Validation · pr-planner-tests`, `PR · Focused Python`, `PR · Validation · ci-executor-tests`, and `PR · Validation · receipt-execution-tests`. The active card remains unaccepted pending the two independent review decisions and the terminal handoff.
 
-## PO disposition after independent Codex review round 3 — 2026-12-02
+## PO disposition after independent review round 3 — 2026-12-02
 
 Independent review returned BLOCK at unchanged PR #1936 head `3a4dbe0b6cc07a0545839b00d405d7b6787aca44`. B1 and B2 pass, but the new retention guard at `scripts/pr-gate-plan.py:2236-2238` matches seam files by basename and unions all trusted package fallback paths into the seam set. This can classify an unrelated same-basename path as a seam and replace catalog selection. Keep the existing 0428-272 owner, status, and two-file write set active. Correct the match to qualified operatorauth paths (or prove each fallback belongs to the exact seam) and add a negative same-basename path outside `internal/operatorauth` regression in `scripts/test_pr_gate_plan.py`. Preserve the positive B1 lifecycle pair, resolved B2 metrics negative case, and the ordinary Go fallback assertion. Re-run the required Hosted checks at the exact corrected head and obtain a fresh independent review; no merge or acceptance before both.
 
-## PO-Disposition nach CODEX-BLOCK Runde 4 — 2026-12-02
+## PO-Disposition nach Review-BLOCK Runde 4 — 2026-12-02
 
 Der exakte Kandidat `d20bb0fcab6510c752d9e418ec1e27d3192dd634` ist unverändert geprüft. Befund 1 blockiert Acceptance 2: `test_same_basename_outside_operatorauth_is_not_the_seam` verwendet `assertNotEqual` gegen exakt das Gate-Paar; dadurch kann ein einzelnes Seam-Lifecycle-Gate bestehen bleiben. Korrektur im bestehenden Testfile: die Schnittmenge der ausgewählten Gates mit `{atomic/docker/lifecycle, atomic/podman/lifecycle}` muss leer sein; den separaten metrics-only Negativfall weiterhin als `resolved` mit exakt leerer `selected_gates` prüfen. Positiver Operatorauth-Fall muss nach Overlay beide Lifecycle-Gates behalten; ordinary-Go-Fallback-Assertions unverändert lassen. Write-Set bleibt `scripts/pr-gate-plan.py` und `scripts/test_pr_gate_plan.py`; Run 46919012008 ist nur Evidence für den alten Head und qualifiziert keine Korrektur.
 

@@ -82,7 +82,7 @@ Init J-Commerce and inspect queue default, Runtime API operation discovery and l
 
 ## Dependencies and file ownership
 
-- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_prompts.go` (purpose-bound addition for the visible preselection reason), `cmd/baha/app_init_runtime_permission_scope_test.go`, `cmd/baha/app_init_wizard.go` (purpose-bound addition per earlier Luna disposition).
+- Owned files or areas: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_prompts.go` (purpose-bound addition for the visible preselection reason), `cmd/baha/app_init_runtime_permission_scope_test.go`, `cmd/baha/app_init_wizard.go` (purpose-bound addition per earlier Coordinator disposition).
 - Shared files: none; preserve the PR #1864 branch and integrate `origin/develop` only with a normal merge.
 - Coordinate any newly discovered shared CLI, wizard, lifecycle or provider file with its current owner before changing it; do not broaden permissions.
 
@@ -99,31 +99,31 @@ Plan PR #144 proposed the explicit RabbitMQ criterion above; it is recorded here
 
 Plan PR [#144](https://github.com/mcpdev80/baseharbor-plan/pull/144) was closed after its intended RabbitMQ criterion was added to this current card and the unrelated old stack was separately dispositioned. Its head `1f577784798154c2edc8aee59bcdfe7fc577fea9` and branch history remain available. Product #1864 remains open and unaccepted.
 
-## Luna readiness update — PR #1864 (2026-12-01)
+## Coordinator readiness update — PR #1864 (2026-12-01)
 
 PR #1865 merged at `c651db35f34ae7f1d11279e0edb67171d2e3d200` on 2026-11-26, satisfying the baseline prerequisite. PR #1864 is OPEN at `b9675cc0b6dc8fee0d96015c778d0645365acc5a`; its recorded base `c167fa5dd323ae0746385caa2bdb8364ec7ad03f` is behind current `origin/develop` `96f18baafd6cf25705a6c6c13324ca5de06324a9`. Run `45908303397` and `PR Selected Checks` integration 15368 passed on the old exact head. The next lane must refresh PR/develop, normally merge current `origin/develop`, preserve the then-authorized write-set (as updated by later scope corrections), and run/monitor the required focused Hosted checks on the resulting exact head. No local tests, merge or acceptance.
 
-## Luna scope correction — w492 handoff 1531 (2026-12-01)
+## Coordinator scope correction — Lane handoff 1531 (2026-12-01)
 
-Flash reports that candidate `63a2d9df5103b5bd93fd8a76792bf4bc69a50e93` includes `cmd/baha/app_init_wizard.go` in addition to the three listed files, and that its Git identity resolves to the foreign w424 configuration. I authorize `cmd/baha/app_init_wizard.go` as one purpose-bound scope addition for this card: the wizard change is part of the same guided-init capability and reasoning path required by the accepted behavior. The exact write-set for the current correction is therefore these four files: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, and `cmd/baha/app_init_wizard.go`. No other files are authorized.
+Coordinator reports that candidate `63a2d9df5103b5bd93fd8a76792bf4bc69a50e93` includes `cmd/baha/app_init_wizard.go` in addition to the three listed files, and that its Git identity resolves to the foreign Lane configuration. I authorize `cmd/baha/app_init_wizard.go` as one purpose-bound scope addition for this card: the wizard change is part of the same guided-init capability and reasoning path required by the accepted behavior. The exact write-set for the current correction is therefore these four files: `cmd/baha/app_init_detection.go`, `cmd/baha/app_init_selection.go`, `cmd/baha/app_init_runtime_permission_scope_test.go`, and `cmd/baha/app_init_wizard.go`. No other files are authorized.
 
-The same w492 lane may correct the identity on the existing assignment, integrate current `origin/develop` with a normal merge, and add a forward commit with the canonical lane identity; do not rewrite or force-push existing history. Update evidence to explain the identity contamination and the purpose-bound wizard file. Run and observe the required Hosted checks on the resulting exact head before handoff. This disposition does not accept or merge PR #1864.
+The same Lane lane may correct the identity on the existing assignment, integrate current `origin/develop` with a normal merge, and add a forward commit with the canonical lane identity; do not rewrite or force-push existing history. Update evidence to explain the identity contamination and the purpose-bound wizard file. Run and observe the required Hosted checks on the resulting exact head before handoff. This disposition does not accept or merge PR #1864.
 
-## Luna requeue after independent review r1 (2026-12-01)
+## Coordinator requeue after independent review r1 (2026-12-01)
 
 Independent review of PR #1864 at `882ad82bd31da37e84ae8d6b78ebf2441330684e` returned REQUEST-CHANGES; see [review evidence](../evidence/2026-12-01/0428-291-codex-review-r1.md). The Messaging Queue capability is still not among the guided defaults, so the positive RabbitMQ path remains deselected unless the user enters it manually. The existing positive test forces selection and does not prove the default. Add a deterministic regression for the default and visible reason, retaining optional behavior for absent or ambiguous findings.
 
-The contract's red-first requirement is also unmet. Demonstrate the regression test failing against the pre-fix behavior and passing after the fix using Hosted CI only; do not run tests locally. Keep test and product fix in this same PR and the four-file write-set already authorized above. Refresh PR #1864 and current develop (`64a16557d2a1493a15acbb8dffb464866c2471ee` was the last verified develop head), merge current `origin/develop` normally, and record exact-head Hosted evidence. w492 is released; the stale owner is cleared and the card is Ready for a fresh unique claim. No force-push, cherry-pick, acceptance or merge.
+The contract's red-first requirement is also unmet. Demonstrate the regression test failing against the pre-fix behavior and passing after the fix using Hosted CI only; do not run tests locally. Keep test and product fix in this same PR and the four-file write-set already authorized above. Refresh PR #1864 and current develop (`64a16557d2a1493a15acbb8dffb464866c2471ee` was the last verified develop head), merge current `origin/develop` normally, and record exact-head Hosted evidence. Lane is released; the stale owner is cleared and the card is Ready for a fresh unique claim. No force-push, cherry-pick, acceptance or merge.
 
-## Interim progress — w492 handoff 1537 (2026-12-01)
+## Interim progress — Lane handoff 1537 (2026-12-01)
 
-Flash reports forward commit `882ad82bd3` on top of `63a2d9df51`, authored with the exact w492 lane identity and without rewriting history. GitHub independently confirms PR #1864 head `882ad82bd31da37e84ae8d6b78ebf2441330684e` and run `46574545161` is `in_progress` on that same SHA. w492 is observing the run. Keep this card active and do not accept or merge until terminal run evidence and the remaining task evidence are checked.
+Coordinator reports forward commit `882ad82bd3` on top of `63a2d9df51`, authored with the exact Lane lane identity and without rewriting history. GitHub independently confirms PR #1864 head `882ad82bd31da37e84ae8d6b78ebf2441330684e` and run `46574545161` is `in_progress` on that same SHA. Lane is observing the run. Keep this card active and do not accept or merge until terminal run evidence and the remaining task evidence are checked.
 
-## Luna review handoff (2026-12-01)
+## Coordinator review handoff (2026-12-01)
 
 PR #1864 is at exact head 882ad82bd31da37e84ae8d6b78ebf2441330684e. Run 46574545161 completed success on this head; run 46571270388 completed success on parent 63a2d9df5103b5bd93fd8a76792bf4bc69a50e93. GitHub reports identical tree SHA 32db66bb8595fbc72cda078d5e6788c4a043b1a6 for both; PR Selected Checks succeeded on both. Current PR diff is exactly the four authorized files. The current run executed Docker data-capabilities successfully; Podman and HA lanes were skipped. Independent review must assess acceptance criteria and confirm skipped runtime lanes are not applicable to this wizard-only change. Do not accept or merge before independent review.
 
-## Luna-Disposition nach unabhängiger Review r2 — 2026-12-01
+## Coordinator-Disposition nach unabhängiger Review r2 — 2026-12-01
 
 Review r2 von PR #1864 fordert Änderungen: Der geforderte Default-Wirkpfad ist noch nicht implementiert; `app_init_selection.go` setzt keinen Messaging-Queue-Default, und die Ein-Instanz-Promptlogik zeigt keinen Defaultgrund. Die vorhandenen positiven Tests tippen die Auswahl manuell. Außerdem fehlt der geforderte Hosted Red-first-Nachweis; Compile-Abwesenheit ist kein roter Lauf. Details stehen in [Review r2](../evidence/2026-12-01/0428-291-codex-review-r2.md).
 
@@ -131,9 +131,9 @@ Ich requeue die bestehende Karte und erweitere den Write-Set zweckgebunden um `c
 
 Red-first ist Hosted-only: zuerst die deterministische Regression als Test-only Vorwärtscommit auf demselben PR-Kandidaten, passenden Hosted-Lauf bis terminal beobachten und den exakten Baseline-FAIL belegen; danach die Produktkorrektur in demselben PR und frische Hosted-Prüfungen auf dem exakten End-Head. Keine lokalen Tests, kein Force-Push/Cherry-pick, kein PR-Accept oder Merge. PR #1864 bleibt der einzige Kandidat.
 
-## Luna-Disposition r3 — 2026-12-01
+## Coordinator-Disposition r3 — 2026-12-01
 
-Flash verifizierte w507-END, #1864 exact head `84c687ea2f192a45a355da0f47fd6a2c76b50d6d` und Hosted run `46629234705` success einschließlich cli-0 und `PR Selected Checks` (Integration 15368). Baseline run `46623215330` ist am Test-only head `df004aae73` rot an `TestMessagingQueuePreselectsOnDefaultNoManualEntry`; damit ist die Hosted red-first-/candidate-green-Kette dokumentiert. Karte geht zur unabhängigen r3-Prüfung auf `review`; noch keine Akzeptanz oder Merge. Die Worker-Akte enthält außerdem widersprüchliche Angaben zu lokalen Testausführungen (`go test`/Red-Proof trotz Hosted-only-Regel); dieser Prozessbefund ist ausdrücklich Teil der Review-Eingabe und lokale Resultate zählen nicht als Evidence. Vollständige Akte: [w507 r3 handoff](../evidence/2026-12-01/0428-291-w507-r3-handoff.md).
+Coordinator verifizierte w507-END, #1864 exact head `84c687ea2f192a45a355da0f47fd6a2c76b50d6d` und Hosted run `46629234705` success einschließlich cli-0 und `PR Selected Checks` (Integration 15368). Baseline run `46623215330` ist am Test-only head `df004aae73` rot an `TestMessagingQueuePreselectsOnDefaultNoManualEntry`; damit ist die Hosted red-first-/candidate-green-Kette dokumentiert. Karte geht zur unabhängigen r3-Prüfung auf `review`; noch keine Akzeptanz oder Merge. Die Worker-Akte enthält außerdem widersprüchliche Angaben zu lokalen Testausführungen (`go test`/Red-Proof trotz Hosted-only-Regel); dieser Prozessbefund ist ausdrücklich Teil der Review-Eingabe und lokale Resultate zählen nicht als Evidence. Vollständige Akte: [Lane r3 handoff](../evidence/2026-12-01/0428-291-w507-r3-handoff.md).
 
 ## Current normal-base candidate — 2026-12-04
 

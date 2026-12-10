@@ -77,7 +77,7 @@ Record exact candidate SHA and focused tests by name. Route every changed test t
 
 ## Dependencies and handoff
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
 
 Supersedes [t-20261113-r28-grafana-signal-inventory](t-20261113-r28-grafana-signal-inventory.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 

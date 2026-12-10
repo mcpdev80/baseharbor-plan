@@ -80,6 +80,6 @@ Link the report, measured develop SHA, cancellation/latency trace, and dispositi
 H-V42 finding F5 identifies detached timeout contexts created from `context.Background()`. Current develop has a five-second diagnostic context in `internal/application/shared_backends_runtime.go:177`; this audit is limited to that shared PostgreSQL readiness path.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Die Diagnose ist angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Der abgelöste 5-s-Diagnose-Context ist beabsichtigtes Post-Failure-Snapshot-Verhalten: er erhält `compose ps -a` und Logs nach Caller-Abbruch. Das erzeugt höchstens etwa 5 s zusätzliche Rückkehrlatenz, bewahrt aber den ursprünglichen Readiness-Fehler und leakt keinen Goroutine-Lauf. Das ist begrenzt und kein belegter Defekt. Quelle: `evidence/2026-12-02/0428-407-shared-backend-diagnostic-context-audit.md`.

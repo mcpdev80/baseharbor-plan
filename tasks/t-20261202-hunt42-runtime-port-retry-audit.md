@@ -81,6 +81,6 @@ Link the report, measured develop SHA, caller/exclusion trace, and bounded dispo
 H-V42 finding F3 noted the 16-attempt loop in `internal/application/runtime_contract.go:751`. The loop obtains a port from the OS, closes the listener, and retries only when the port appears in `exclude`; this card determines whether that bounded behavior presents a supported user-visible failure mode.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Der vom Worker behauptete Socket-Leak ist im zitierten Code widerlegt: `listener.Close()` läuft bei Zeile 757-759 vor dem Collision-`continue` in Zeile 760-762. Die Retry-Schleife hat 16 synchrone Versuche ohne Sleep und endet mit einem Fehler. Fehlender `context.Context`-Durchgriff ist ein struktureller Unterschied, aber wegen des kurzen, begrenzten lokalen Port-Probes kein belegter Nutzerdefekt. Die vorgeschlagenen Context- und FD-Tests sind deshalb kein gerechtfertigter Folgeauftrag. Reviewbericht und Korrektur: `evidence/2026-12-02/0428-401-runtime-port-retry-audit.md` und `evidence/2026-12-02/0428-401-luna-disposition.md`.

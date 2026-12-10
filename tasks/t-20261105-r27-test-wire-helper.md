@@ -73,8 +73,8 @@ the connector package.
 
 ## Origin and sequencing handoff
 
-Born 2026-11-05 from lane w153's dialog escalation on t-20261018-r27-node-streams (case-b evidence path).
-Coordinator owns sequencing: w153 waits; helper lane delivers; w153 resumes with the import.
+Born 2026-11-05 from the lane's dialog escalation on t-20261018-r27-node-streams (case-b evidence path).
+Coordinator owns sequencing: Lane waits; helper lane delivers; Lane resumes with the import.
 
 ## Kandidat pruefbar 2026-11-05 (head e3afb49a8f2)
 - Genau zwei neue Dateien (exportierter Test-Draht + Smoke-Test), alle bestehenden Vertrauens-/Sitzungs-

@@ -78,9 +78,9 @@ delegate statt selbst: die beiden defekte habe ich gemessen (card-status.py laes
 
 ## PO-Disposition after V2 3258 — 2026-12-02
 
-Owner-directed restart is authorized through an isolated Coordinator worktree from `5eb4c42b7`. w628 was safely released without edits; the dirty primary checkout remains untouched, and its 335-line diff is preserved as an uncommitted patch record in the handoff file. Clear the stale w628 claim and return this card to planned for Flash to dispatch the prepared w630 mission in an isolated worktree. Preserve both dirty primary files, do not merge into the primary checkout, and do not push or run CI.
+Owner-directed restart is authorized through an isolated Coordinator worktree from `5eb4c42b7`. Lane was safely released without edits; the dirty primary checkout remains untouched, and its 335-line diff is preserved as an uncommitted patch record in the handoff file. Clear the stale Lane claim and return this card to planned for Coordinator to dispatch the prepared Lane mission in an isolated worktree. Preserve both dirty primary files, do not merge into the primary checkout, and do not push or run CI.
 
 
-## Luna-Abnahme nach Automatik 3275 — 2026-12-02
+## Coordinator-Abnahme nach Automatik 3275 — 2026-12-02
 
-Der w630-Worktree wurde read-only geprüft: Evidence-Commit `aab4a35f000603e0af09107ae9ce84029d6f4b0c` liegt sauber auf Branch `lane-0428-175-integrity`; Basis `5eb4c42b7` enthält bereits den Implementierungscommit `b2ddb78e747ad3da62593c28a722a785a4947d96`. Regressionstranskript und 13 bestandene lokale Coordinator-Tooling-Selbsttests erfüllen den Task-Vertrag. Der Bericht ist dauerhaft unter `evidence/2026-12-02/0428-175-integrity.md` gesichert. Karte angenommen/geschlossen; keine CI oder Änderung am gemeinsamen dirty Checkout.
+Der the isolated worktree wurde read-only geprüft: Evidence-Commit `aab4a35f000603e0af09107ae9ce84029d6f4b0c` liegt sauber auf Branch `lane-0428-175-integrity`; Basis `5eb4c42b7` enthält bereits den Implementierungscommit `b2ddb78e747ad3da62593c28a722a785a4947d96`. Regressionstranskript und 13 bestandene lokale Coordinator-Tooling-Selbsttests erfüllen den Task-Vertrag. Der Bericht ist dauerhaft unter `evidence/2026-12-02/0428-175-integrity.md` gesichert. Karte angenommen/geschlossen; keine CI oder Änderung am gemeinsamen dirty Checkout.

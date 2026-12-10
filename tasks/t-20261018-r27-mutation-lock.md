@@ -72,18 +72,18 @@ Der Kandidat ist ungeroestet: kein commit, kein test, kein zweig — die lane ha
 als handlungsblockierend erkannt und gemeldet. Mutation-lock selbst ist voll abhaengig frei (state-owner +
 ci-authority + updates geschlossen).
 
-## Konflikt Aufloesung (flash-sitz):
-COST_CONTROL.md (2026-10-18) verbietet CODEX-implementierungs-Sessions und weist schwere Arbeit den
-LOKALEN modellen zu. Owner-Anweisung 2026-11-05: 'nutze einmalig ein worker flash' — w184 laeuft auf dem
-worker-flash-kanal (AgentGateway, kein codex). Kein verstoss gegen den stop; AGENTS 2026-11-04 pool
-bleibt fuers protokoll notiert, flash-sitz gilt als einmalige ausnahme dieser schicht.
+## Konflikt Aufloesung (worker-sitz):
+COST_CONTROL.md (2026-10-18) verbietet Review-implementierungs-Sessions und weist schwere Arbeit den
+LOKALEN modellen zu. Owner-Anweisung 2026-11-05: 'nutze einmalig ein worker lane' — Lane laeuft auf dem
+worker channel (AgentGateway, kein codex). Kein verstoss gegen den stop; AGENTS 2026-11-04 pool
+bleibt fuers protokoll notiert, worker-sitz gilt als einmalige ausnahme dieser schicht.
 
 ## Runde 2 pruefbar 2026-11-05 (kopf c8c8810f017)
 Nachgemessen: ls-remote echt==head, gehosteter lauf terminal SUCCESS am kopf; zweiprozess-locktest echt
 + wörtlich, klienten-inventar 21 vor/nach identisch, beide mutanten rot; develop-stand bei schnitt a53c10a7
-(weiterer drift 10e8d646 = merge-zweig-notiz). round-1.md auf main, übergabe der flash-rest-kette
+(weiterer drift 10e8d646 = merge-zweig-notiz). round-1.md auf main, übergabe der worker-rest-kette
 dokumentiert (05bb5a25 → w184c).
 
-## ACCEPT 2026-11-05 (1390a): merge-MISION UNTERWEGS (Luna, SHA c8c8810f017); karte bleibt review bis gemergter develop-beleg vorliegt.
+## ACCEPT 2026-11-05 (1390a): merge-MISION UNTERWEGS (Coordinator, SHA c8c8810f017); karte bleibt review bis gemergter develop-beleg vorliegt.
 
-## Gemerged 2026-11-05 (CODEX-MERGE nach 1390a ACCEPT): develop 2301ad0f10, merge-zweig ab382be70d,\ngehosteter lauf 42070352204 terminal success am kopf, gh pr merge --merge ohne bypass. Abhängige\ndamit entriegelt (journal-wiring, management-host — nur NOTIZ).
+## Gemerged 2026-11-05 (MERGE nach 1390a ACCEPT): develop 2301ad0f10, merge-zweig ab382be70d,\ngehosteter lauf 42070352204 terminal success am kopf, gh pr merge --merge ohne bypass. Abhängige\ndamit entriegelt (journal-wiring, management-host — nur NOTIZ).

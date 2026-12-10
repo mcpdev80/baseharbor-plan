@@ -84,7 +84,7 @@ Historical state recorded 2026-11-13 (superseded by the later Owner disposition 
 
 Deferred remaining target-policy work: accepted PR #1514 foundation remains in 0.4.27; unverified Core provenance and remote target policy editing must not be claimed complete until 0.4.28 acceptance.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
 
 
 ## Review findings — 2026-11-21

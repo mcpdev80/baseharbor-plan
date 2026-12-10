@@ -81,6 +81,6 @@ Link the report, measured develop SHA, function/cancellation trace, and disposit
 H-V42 finding F2 alleges that a 20-second `probeCtx` is replaced by a 3-second context in `internal/logs/query.go`. The earlier 0428-314 card addressed cancel-not-deferred/leak claims, not whether these source locations belong to distinct functions or the alleged context replacement is present.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die behauptete Ersetzung des 20-s-Probe-Contexts durch 3 s liegt nicht vor: 20 s gehört zu `waitForStream`, während 3 s in `waitForSeries` und `waitForQuery` jeweils eigene Funktionen mit eigenen 45-s-Deadlines und Cancel-Funktionen betreffen. Der Caller-Context bleibt Eltern-Deadline; keine verlorene Cancellation. Ein zusätzlicher Test würde nur künftige Werte gegen versehentliche Änderung absichern, ohne einen aktuellen Defekt zu beheben. Quelle: `evidence/2026-12-02/0428-403-log-probe-context-audit.md`.

@@ -81,6 +81,6 @@ Link the report, measured develop SHA, retry-duration calculation, and bounded d
 H-V42 finding F3 identified fixed 4096-attempt budgets at `environment_identity.go:240` and `environment_association.go:247,335`. The finding is not yet a demonstrated defect: this card explicitly checks actual elapsed bound and caller API before recommending code changes.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die nicht-blockierende `flock(LOCK_NB)`-Akquisition liefert bei Konflikt sofort zurück. Die 4096 × 1-ms-Wiederholungen sind begrenzt auf etwa 4,1 Sekunden je Schleife und maximal etwa 8,2 Sekunden für den verschachtelten Registrierungspfad; Exhaustion konvergiert auf vorhandene Daten oder liefert einen Fehler statt zu hängen. Ohne belegte anhaltende Write-Contention ist eine parametrisierte Retry-Änderung nicht gerechtfertigt. Dieses Ergebnis schließt nur 0428-400. Quelle: `evidence/2026-12-02/0428-400-environment-retry-audit.md`.

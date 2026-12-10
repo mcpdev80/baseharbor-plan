@@ -56,7 +56,7 @@ Existing documentation/workflow checks selected by trusted CI; regular Planning 
 
 ## Dependencies and file ownership
 
-Owned docs: product docs/DEVELOPMENT_GUIDELINES.md, docs/de/DEVELOPMENT_GUIDELINES.md, docs/internal/review-protection.md; Planning AGENTS.md, WORKFLOW.md and the delegation decision. Preserve Flash/o1's existing source/binding work.
+Owned docs: product docs/DEVELOPMENT_GUIDELINES.md, docs/de/DEVELOPMENT_GUIDELINES.md, docs/internal/review-protection.md; Planning AGENTS.md, WORKFLOW.md and the delegation decision. Preserve Coordinator/worker pool's existing source/binding work.
 
 ## Handoff
 
@@ -64,13 +64,13 @@ Owned docs: product docs/DEVELOPMENT_GUIDELINES.md, docs/de/DEVELOPMENT_GUIDELIN
 
 - PR1006 final source7ff6972651733820286b5205f840058f55d6271d: actual CI39236044976 SUCCESS, including app15368 PR Selected Checks118005658109, Trusted Plan, workflow policy, Focused Python, EN/DE strict builds, documentation audit and Pages candidate.
 - Owner-authorized acceptance executed without another repository reviewer or fabricated self/independent approval. Regular Maintainer squash merge succeeded asbb91fbc327414952b36a88271153db43970280cc using the existing User22537373 PR-only review exception. Separate technical Required Checks were green; no ruleset or required-check bypass changed.
-- Product guidelines EN/DE and current/historical review-protection note are published on develop. Existing product AGENTS central-process link adopts that authority; Planning AGENTS/WORKFLOW and accepted delegation decision are already published. No runtime/CI code, native tests, protected o1 files or unrelated source claims changed.
+- Product guidelines EN/DE and current/historical review-protection note are published on develop. Existing product AGENTS central-process link adopts that authority; Planning AGENTS/WORKFLOW and accepted delegation decision are already published. No runtime/CI code, native tests, protected the worker files or unrelated source claims changed.
 - This task is accepted/closed by the explicitly delegated Maintainer; remaining release/native work is not accepted by implication. Publish regular generated Planning/Obsidian closeout and validate the final pushed SHA.
 
 ### 2026-10-19 — Existing-linked central policy published in PR1006
 
 - Current candidate7ff6972651733820286b5205f840058f55d6271d changes exactly three documentation files. Product agent entry point uses its existing central process link; Planning AGENTS/WORKFLOW already publish the Owner mandate.
-- Earlier CI39235529033 found EN/DE literal mismatch, corrected in German guidelines. CI39235714798 then passed all selected docs checks but blocked unknown AGENTS.md impact. Removed only the redundant agent entry-point addition; no planner/CI exception, false qualification or o1 change. New exact candidate CI must pass before Owner-authorized regular merge.
+- Earlier CI39235529033 found EN/DE literal mismatch, corrected in German guidelines. CI39235714798 then passed all selected docs checks but blocked unknown AGENTS.md impact. Removed only the redundant agent entry-point addition; no planner/CI exception, false qualification or the worker change. New exact candidate CI must pass before Owner-authorized regular merge.
 - No additional repository review requested, no GitHub self-approval submitted. Existing account-level PR-only review exception is the authorized merge path; separate Required Checks remain enforced.
 
 ### 2026-10-19 — Explicit Owner assignment and claim before product changes

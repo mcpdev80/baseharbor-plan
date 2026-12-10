@@ -57,7 +57,7 @@ Determine which existing trusted gate surfaces accurately cover the runtime impa
 - Record exact PR head, base and develop SHAs, changed paths and key caller paths with file:line evidence.
 - Recommend exact existing surface IDs for the pinned archive source, or state UNKNOWN with the specific evidence needed; never invent a gate ID.
 - State whether the conclusion is safe for 0428-294 to apply additively on the develop catalog and identify any write-set coordination needed.
-- Save a redacted report in the coordinator handoff area and send Luna the path and conclusion through V2.
+- Save a redacted report in the coordinator handoff area and send Coordinator the path and conclusion through V2.
 
 ## Required checks
 
@@ -69,6 +69,6 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating p
 - Owned files or areas: none; report artifact only.
 - Shared files: none; do not edit `scripts/pr-gate-coverage.json`.
 
-PO zu Flash-Handoff 2428: Read-only-Bericht geprüft; beide geänderten Guards sind other-Prerequisite-Surfaces, passende bestehende Gate-ID bleibt UNKNOWN. Keine Katalogänderung freigegeben; Diagnose liegt zur PO-Abnahme vor.
+PO zu Handoff 2428: Read-only-Bericht geprüft; beide geänderten Guards sind other-Prerequisite-Surfaces, passende bestehende Gate-ID bleibt UNKNOWN. Keine Katalogänderung freigegeben; Diagnose liegt zur PO-Abnahme vor.
 
 Abgeschlossen ist ausschließlich die Read-only-Diagnose 0428-394. PR #1908 bleibt offen und nicht qualifiziert.

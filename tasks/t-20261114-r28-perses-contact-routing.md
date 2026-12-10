@@ -53,7 +53,7 @@ Phase 1 is a read-only compatibility inspection of current Core/Prometheus alert
 
 Phase 2 was conditional on the original ownership review and was never authorized. The original implementation constraints remain recorded here; they grant no current implementation authority. Any separately approved future scope must define its own file ownership, tests and review path.
 
-- Owned files or areas: none authorized yet; Phase 2 file list is pending Luna’s review of CLAIM_READY. Do not select or edit files independently.
+- Owned files or areas: none authorized yet; Phase 2 file list is pending Coordinator’s review of CLAIM_READY. Do not select or edit files independently.
 
 ## Verified starting points and bounded implementation
 
@@ -82,20 +82,20 @@ Resolved and closed: queue-124 selected explicitly configured opt-in destination
 
 ## Dependencies and handoff
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
 
 Supersedes [t-20261113-r28-grafana-contact-routing](t-20261113-r28-grafana-contact-routing.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
 ## Coordinator disposition — 2026-11-30
 
-Both original prerequisites, 0428-073 (`t-20261114-r28-perses-alerts`) and 0428-089 (`t-20261114-r28-perses-secure-access`), are accepted. Owner decision queue-124 defines opt-in destinations and no external notification without a configured route. The implementation card is Ready. Flash has prepared w473 for the card’s existing compatibility-inspection phase; Luna will fix the exact implementation write set from its CLAIM_READY before any product edits. Preserve the opt-in and secret-handling requirements above.
+Both original prerequisites, 0428-073 (`t-20261114-r28-perses-alerts`) and 0428-089 (`t-20261114-r28-perses-secure-access`), are accepted. Owner decision queue-124 defines opt-in destinations and no external notification without a configured route. The implementation card is Ready. Coordinator has prepared Lane for the card’s existing compatibility-inspection phase; Coordinator will fix the exact implementation write set from its CLAIM_READY before any product edits. Preserve the opt-in and secret-handling requirements above.
 
 
-## Luna status update — Phase 1 started, 2026-11-30
+## Coordinator status update — Phase 1 started, 2026-11-30
 
-Flash verified w473 CLAIM_READY against Plan main `b396d12e9d68b03e109501ad7c9c94b0c1a87ca3`: branch `lane-0428-074-alertoptin-w473`, HEAD `59205b274d` matches `origin/develop`, worktree clean and lane Git identity verified. The published claim is assigned to w473. Flash confirms Phase 1 read-only has started; implementation files remain unauthorized until Luna reviews the proposed file list.
+Coordinator verified Lane CLAIM_READY against Plan main `b396d12e9d68b03e109501ad7c9c94b0c1a87ca3`: branch `lane-0428-074-alertoptin-w473`, HEAD `59205b274d` matches `origin/develop`, worktree clean and lane Git identity verified. The published claim is assigned to a lane. Coordinator confirms Phase 1 read-only has started; implementation files remain unauthorized until Coordinator reviews the proposed file list.
 
 
-## Luna disposition — no compatible notification route, 2026-11-30
+## Coordinator disposition — no compatible notification route, 2026-11-30
 
 The Phase 1 read-only inspection found no Alertmanager or other compatible notification integration at develop `59205b274d`; the current system only renders and evaluates Prometheus rules and explicitly has no notification route. The proposed new `perses_alert_routing.go` would create a custom router, which the approved card/queue-124 contract forbids. Do not authorize Phase 2, add infrastructure, or claim the routing feature complete. Keep notifications disabled when no route exists and hold this card for Owner scope direction. Evidence: [0428-074 preflight](../evidence/2026-11-30/0428-074-alertmanager-preflight.md).

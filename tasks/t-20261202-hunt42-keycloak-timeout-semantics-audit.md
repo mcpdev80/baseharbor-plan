@@ -80,11 +80,11 @@ Link the report, measured develop SHA, phase/context trace, and disposition. Thi
 H-V42 finding F4 cited `identityEndpointReadyTimeout=4m` and `keycloakClientSecretPropagationTimeout=30s` in `internal/identityprovider/keycloak_driver.go`. Current develop retains the former but the named 30-second constant is not found; this card determines whether propagation moved, was removed, or was bounded elsewhere.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Die Diagnose ist angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die H-V42-30s-Voraussetzung ist veraltet: der 30-s-Secret-Propagation-Timeout ist weiterhin vorhanden und begrenzt eine spätere, getrennte Phase vom 4-minütigen Endpoint-Readiness-Check. Beide leiten sich vom Caller-Context ab. Quelle: `evidence/2026-12-02/0428-406-keycloak-timeout-semantics-audit.md`.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Die Diagnose ist angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die H-V42-30-s-Voraussetzung ist veraltet: der 30-s-Secret-Propagation-Timeout ist weiterhin vorhanden und begrenzt eine spätere, getrennte Phase vom 4-minütigen Endpoint-Readiness-Check. Beide leiten sich vom Caller-Context ab. Quelle: `evidence/2026-12-02/0428-406-keycloak-timeout-semantics-audit.md`.

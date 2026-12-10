@@ -80,6 +80,6 @@ Link the report, measured develop SHA, cancellation/error trace, and disposition
 H-V42 finding F5 identifies detached timeout contexts created from `context.Background()`. Current develop has a five-second diagnostics context in `internal/telemetry/realization.go:99`; this audit is limited to OTLP realization failures, separate from observer and Tempo diagnostics.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die nachgeschaltete Diagnose ist auf dem Fehlerpfad höchstens fünf Sekunden begrenzt, bewahrt den ursprünglichen Fehler und liefert nützliche Collector-Logs nach einem fehlgeschlagenen Start. Diese begrenzte Post-Mortem-Latenz ist hier akzeptiert. Korrektur zur Berichtsempfehlung: `context.WithoutCancel(ctx)` wäre ebenfalls vom Abbruch entkoppelt und würde die zusätzliche Wartezeit nicht verkürzen; eine Änderung ist daher nicht beauftragt. Quelle: `evidence/2026-12-02/0428-408-otlp-realization-context-audit.md`.

@@ -48,7 +48,7 @@ Remove the shared legacy app-token fallback for broker-consuming services that l
 ## Scope
 
 - In scope: requalify the canonical existing product/test PR #1877 after a normal merge of current `develop`; preserve its implementation and run the checks selected for the final exact head. Existing PR paths: `cmd/baha/app_workload.go`, `cmd/baha/app_workload_runtime_identity_fallback_test.go`, and `scripts/pr-gate-coverage.json` (existing rows only).
-- Out of scope: candidate consent changes, a new identity store, broad authorization redesign, edits to separate catalog PR #1876, a new PR, or edits to the preserved dirty w397 worktree. Requalify #1877 only in a fresh isolated worktree after 0428-306 releases the shared coverage-file lane; if its normal merge conflicts in that file, stop and report.
+- Out of scope: candidate consent changes, a new identity store, broad authorization redesign, edits to separate catalog PR #1876, a new PR, or edits to the preserved dirty Lane worktree. Requalify #1877 only in a fresh isolated worktree after 0428-306 releases the shared coverage-file lane; if its normal merge conflicts in that file, stop and report.
 
 ## Acceptance
 
@@ -88,7 +88,7 @@ Remove the shared legacy app-token fallback. Require an explicit, narrowly scope
 
 - Current state, branch, PR and evidence links. Newest first.
 
-- **w397 (2026-11-27):** implemented the fix + focused regressions and registered
+- **Lane (2026-11-27):** implemented the fix + focused regressions and registered
   them in the trusted CI coverage catalog. Product branch `w397-0428-307-idfallback`
   head `254621f5655051d087d79fb7668b683dcfda5b93` (PR #1875, base develop):
   `cmd/baha/app_workload.go` admits a service to `RuntimeIdentityServices` only on
@@ -108,7 +108,7 @@ Remove the shared legacy app-token fallback. Require an explicit, narrowly scope
   CI on `254621f565`. Evidence:
   `evidence/2026-11-27/w397-0428-307-idfallback.md`.
 
-- **w397 resolved the blocker root (2026-11-27):** verified the trusted CI reads
+- **Lane resolved the blocker root (2026-11-27):** verified the trusted CI reads
   the catalog from `effective_base`, which for a develop-targeted PR push where
   `INTEGRATION_SHA == HEAD_SHA` equals the develop tip (ci.yml line 832). #1876 is
   still unmerged, so the develop tip is `ea5218d7` (catalog absent). Simulating
@@ -128,16 +128,16 @@ Cast from hunt H-V37 (akte plan main 687af1678, evidence/r28-welle6-2026-11-26/b
 ## Current PR receipt (2026-11-27)
 
 - #1875 was the implementation + focused-regressions PR (closed as an identical duplicate of #1877 on 2026-11-30) at head 254621f5655051d087d79fb7668b683dcfda5b93; run 45993507477 failed the trusted develop-catalog gate.
-- #1876 is held after Codex review at head 98cb8a725ac78e56959ead4dd6b7757ebabde856; review evidence: https://github.com/mcpdev80/baseharbor-plan/blob/ff473fde6a6bdf8f17b28caacf186c8fe1d65b14/evidence/2026-11-27/0428-307/pr1876-exacthead-review.md.
+- #1876 is held after Independent review at head 98cb8a725ac78e56959ead4dd6b7757ebabde856; review evidence: https://github.com/mcpdev80/baseharbor-plan/blob/ff473fde6a6bdf8f17b28caacf186c8fe1d65b14/evidence/2026-11-27/0428-307/pr1876-exacthead-review.md.
 - #1877 is the canonical-identity reissue carrier at head 013fdfb82cf9dcab862aa430459bd880c0a806fd; run 45998693008 failed because the trusted develop catalog does not yet declare runtime-gate ownership for the changed source files.
 
 ## Duplicate PR disposition — 2026-11-30
 
 After independent review and exact file-blob comparison, [#1875](https://github.com/mcpdev80/baseharbor/pull/1875) was closed as superseded by the canonical-identity reissue [#1877](https://github.com/mcpdev80/baseharbor/pull/1877). Both heads have identical blobs for `cmd/baha/app_workload.go`, `cmd/baha/app_workload_runtime_identity_fallback_test.go` and `scripts/pr-gate-coverage.json`; #1875 head `254621f5655051d087d79fb7668b683dcfda5b93` and its branch/history remain available. #1877 stays open and is not qualified or merged; separate catalog PR #1876 also stays open. Closing #1875 does not accept this card or assert that the product fix has landed.
 
-2026-12-02 PO-Requalifikation nach Flash 2937: PR #1877 bleibt OPEN auf 013fdfb82cf9dcab862aa430459bd880c0a806fd; der letzte Trusted-Plan-Fail liegt vor dem candidate-coverage-Landing in develop. Ghost-Claim entfernt; keine Live-Session mehr. Das erhaltene Worktree ist dirty (lokale Loeschung scripts/pr-gate-coverage.json und untracked evidence) und bleibt unangetastet. Fuer Nacharbeit nach 0428-306 nur frisches isoliertes Worktree auf Basis des bestehenden PR #1877 verwenden; keine parallele Aenderung am gemeinsamen scripts/pr-gate-coverage.json. #1876 nur nach Live-Abgleich behandeln; normale develop-Merge-Regel, keine Force-Aktion.
+2026-12-02 PO-Requalifikation nach Coordinator 2937: PR #1877 bleibt OPEN auf 013fdfb82cf9dcab862aa430459bd880c0a806fd; der letzte Trusted-Plan-Fail liegt vor dem candidate-coverage-Landing in develop. Ghost-Claim entfernt; keine Live-Session mehr. Das erhaltene Worktree ist dirty (lokale Loeschung scripts/pr-gate-coverage.json und untracked evidence) und bleibt unangetastet. Fuer Nacharbeit nach 0428-306 nur frisches isoliertes Worktree auf Basis des bestehenden PR #1877 verwenden; keine parallele Aenderung am gemeinsamen scripts/pr-gate-coverage.json. #1876 nur nach Live-Abgleich behandeln; normale develop-Merge-Regel, keine Force-Aktion.
 
-2026-12-02 PO-Disposition: w617 freigegeben. PR #1877 ist offen bei SHA 1d06bd10d56eb7b1ea31540b0274fd8eedde5940; der develop-Abgleich ist abgeschlossen. Keine Abnahme wegen des terminal fehlgeschlagenen Zusatzchecks. PR und Worktree bleiben erhalten. Flash ermittelt die zuständige Karte für die fehlende Gate-Deklaration. Erst nach dieser Korrektur gezielte Hosted-CI-Verifikation.
+2026-12-02 PO-Disposition: Lane freigegeben. PR #1877 ist offen bei SHA 1d06bd10d56eb7b1ea31540b0274fd8eedde5940; der develop-Abgleich ist abgeschlossen. Keine Abnahme wegen des terminal fehlgeschlagenen Zusatzchecks. PR und Worktree bleiben erhalten. Coordinator ermittelt die zuständige Karte für die fehlende Gate-Deklaration. Erst nach dieser Korrektur gezielte Hosted-CI-Verifikation.
 
 ## Verified qualification and merge — 2026-12-04
 

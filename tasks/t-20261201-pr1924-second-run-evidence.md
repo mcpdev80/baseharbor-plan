@@ -57,7 +57,7 @@ Capture a second distinct, qualifying successful Hosted CI run for PR #1924 at e
 
 ## Required checks
 
-No new test execution. Read-only hosted run inspection or the specific safe qualification run already authorized by the existing w510 mission only.
+No new test execution. Read-only hosted run inspection or the specific safe qualification run already authorized by the existing Lane mission only.
 
 
 

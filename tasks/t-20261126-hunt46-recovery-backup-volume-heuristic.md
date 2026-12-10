@@ -72,7 +72,7 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 
 ## Historical evidence preserved — 2026-11-30
 
-Historical Plan #139 snapshot is preserved at [w334 evidence](../evidence/2026-11-27/w334-0428-329-recoveryheuristic/akte.md). Newer #1861 evidence and its actual current state remain authoritative; this is not product acceptance.
+Historical Plan #139 snapshot is preserved at [Lane evidence](../evidence/2026-11-27/w334-0428-329-recoveryheuristic/akte.md). Newer #1861 evidence and its actual current state remain authoritative; this is not product acceptance.
 
 ## Superseded Plan PR disposition — 2026-11-30
 
@@ -84,9 +84,9 @@ The current PR body/test claim that an owned backup volume is preserved conflict
 
 ## PO transport disposition — 2026-12-01
 
-Supersedes the previous recommendation to continue PR #1861. Flash and local Git confirm that `ade7dab3cf06658efd9a172ce3a674b887bd3c79` has no common ancestor with current `develop` `64a16557d2a1493a15acbb8dffb464866c2471ee`; normal develop integration is impossible. Preserve the old branch/evidence, supersede and close #1861, and create the sole replacement PR from current develop by manually recreating the approved behavior in the same three files. No cherry-pick, rebase, or force-push. Fresh exact-head Hosted checks and independent review are required; no acceptance or merge. See [transport evidence](../evidence/2026-12-01/0428-329-transport-disposition.md).
+Supersedes the previous recommendation to continue PR #1861. Coordinator and local Git confirm that `ade7dab3cf06658efd9a172ce3a674b887bd3c79` has no common ancestor with current `develop` `64a16557d2a1493a15acbb8dffb464866c2471ee`; normal develop integration is impossible. Preserve the old branch/evidence, supersede and close #1861, and create the sole replacement PR from current develop by manually recreating the approved behavior in the same three files. No cherry-pick, rebase, or force-push. Fresh exact-head Hosted checks and independent review are required; no acceptance or merge. See [transport evidence](../evidence/2026-12-01/0428-329-transport-disposition.md).
 
-## Luna-Entscheidung — Refresh-Handoff 1777, 2026-12-01
+## Coordinator-Entscheidung — Refresh-Handoff 1777, 2026-12-01
 
 Der Basisvergleich widerlegt die frühere Vermutung eines transienten Runner-Rennens: Run `46632962916` scheitert reproduzierbar am fehlenden Trusted-Plan-Katalogeintrag für `internal/runtime/repository_volume_inventory.go`; nachgelagerte Checks wurden übersprungen. Kandidat #1926 bleibt in `review`, nicht angenommen. Die gemeldete vierte Testdatei weicht außerdem vom engen Write-Set ab. Kein Rerun, Katalog-Edit, PR-Kommentar oder Merge, bis 0428-378 die gemeinsame Katalog-Ownership und den minimalen Integrationspfad geklärt hat.
 

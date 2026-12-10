@@ -58,30 +58,30 @@ Production command paths honour `BASEHARBOR_TARGET` (or an explicit equivalent) 
 
 Depends only on the release umbrella. Write-set per repo rules; intake evidence carries the exact repro.
 
-## 2026-11-08 Takeover (ChatGPT)
+## 2026-11-08 Takeover (CI support)
 
 - Owner `owner:chatgpt`, `active` for targeted diagnosis of `BASEHARBOR_TARGET` in the real core CLI startup path; no implicit target switching and do not manipulate foreign resources.
 - Result still open; reproduction and regression required before completion.
 
-## 2026-11-08 Produktionspfad-Diagnose (ChatGPT)
+## 2026-11-08 Produktionspfad-Diagnose (CI support)
 
 - [PR #1443](https://github.com/mcpdev80/baseharbor/pull/1443), head `37019b5c1445dda0cc47204e334c734c1e61aff7`: regression checks `BASEHARBOR_TARGET` directly in the production `effectiveTarget()` resolution and via `baha target show --json`, each against a diverging persisted target. Exact CI pending.
 - Code inspection: `cmd/baha/target.go` reads the variable; `deployment_record.go` also uses it during the boot target selection. The observed `ErrDeploymentOwnerMissing` for an isolated target **may** come from the separate installation-owner check; no insecure automatic core checkout introduced.
 - Still open: isolated native Docker+Podman `baha up --control-plane-only` on another target without access to foreign resources; card stays `active`.
 
-### 2026-11-08 Repro-Praezisierung (ChatGPT)
+### 2026-11-08 Repro-Praezisierung (CI support)
 
 The VM file `evidence/r27-welle5-folge-2026-11-07/vm-bughunt/docker2.md` shows `BASEHARBOR_TARGET=ghisolated baha status` with `ErrDeploymentOwnerMissing`, but **no** exact `BASEHARBOR_TARGET=ghisolated baha up --control-plane-only` command. The later `baha up` command is documented without ENV prefix; hence a regression to the stored/default target for this command is not proof of an ignored ENV. Two separate questions are: (1) target resolution on the production CLI path (PR #1443), (2) independent core installation/owner recovery of the isolated target (still open). No fail-closed loosening, no lending of foreign core authority. Card stays active until the native isolated up/destroy evidence.
 
-## 2026-11-08 Merge #1443 (ChatGPT)
+## 2026-11-08 Merge #1443 (CI support)
 
 - [PR #1443](https://github.com/mcpdev80/baseharbor/pull/1443) merged to `develop`: `c27d259dfdd072533b115cf38c38a3f992082bb2`. Exact-head [CI #42430159943](https://github.com/mcpdev80/baseharbor/actions/runs/42430159943) `success`.
 - The existing production `BASEHARBOR_TARGET` selection path is now tested against a persisted target override. **No evidence** of a successful isolated core up/owner cycle; card stays `active` until native Docker/Podman operation evidence is provided.
 
-### 2026-11-08 CODEX-MERGE #1451 scope decision
+### 2026-11-08 MERGE #1451 scope decision
 
 - Coordinator decision moves greenfield isolation/core bootstrap to follow-up 0427-133 (`t-20261108-bughunt-0427-greenfield-isolation`), dependent on access-wizard authority work. The target-selection slice is therefore independently acceptable without claiming a native greenfield bootstrap result.
 - PR #1451 merged to `develop` as `e39b0004346cdfd082e34ba55d94d24757bbbd27`; exact-head CI run 42433354279 was successful before merge.
 - Post-merge Runtime Docker Core run 42435313622 and Runtime Podman Core run 42435313588 both completed successfully on the merge SHA. Runtime-specific cells were skipped by their source-only impact selectors; these runs do not claim native Docker/Podman greenfield validation.
 
-CODEX-MERGE #1451 e39b0004346cdfd082e34ba55d94d24757bbbd27; greenfield isolation moved to 0427-133 by coordinator decision; post-merge runtime Docker/Podman runs 42435313622 and 42435313588 success, source-only runtime cells skipped.
+MERGE #1451 e39b0004346cdfd082e34ba55d94d24757bbbd27; greenfield isolation moved to 0427-133 by coordinator decision; post-merge runtime Docker/Podman runs 42435313622 and 42435313588 success, source-only runtime cells skipped.

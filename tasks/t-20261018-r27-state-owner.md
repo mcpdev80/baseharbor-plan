@@ -83,13 +83,13 @@ already lives; this card consumes it at its Load/Save seams once that lands. Rec
 
 ### Coordinator acceptance note (2026-11-03, r1347i)
 
-CODEX-REVIEW verdict on head 33badf7d: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1347i.md).
+REVIEW verdict on head 33badf7d: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1347i.md).
 Deferrals as noted on this and the authority card (same-target installation-ID binding lives
-on these seams once authority-contract lands). Merge via CODEX-MERGE in flight; closes on proof.
+on these seams once authority-contract lands). Merge via MERGE in flight; closes on proof.
 
 
 ## Coordinator-Statusvermerk 2026-11-03 (review s + hosted CI)
-CODEX-REVIEW r1347s: ACCEPT-WITH-DEFERRAL (ID-Bindung an Authority-Vertrag delegiert;
+REVIEW r1347s: ACCEPT-WITH-DEFERRAL (ID-Bindung an Authority-Vertrag delegiert;
 Prioritätsabsicherung = kombinierter Save-Test, angenommen als Deckung). Neutraler CLI-Beweis:
 evidence/r27-night-2026-11-02/verify-cli-1347.md (Branch- und develop-Seitig identische cmd-Fehlschläge).
 ABER Merge zurückgestellt: gehosteter Lauf 41632606424 auf Head be00b1c8 zeigt 4 Fehlschläge im
@@ -123,9 +123,9 @@ Owner authorizes a **narrow product correction** of the App Edit / provider-reti
 **Developer Experience:** The developer must be able to finish an ordinary app edit without installing fictitious tenants or manually repairing fixture/runtime state. Only real unsafe retirement is blocked.
 
 ## Evidence-Nachlieferung 2026-11-04 (coord f49a3303)
-- Lane w101 delivered head 03e4e01b (develop bb9bc0ef is an ancestor, ls-remote verified) and reported a
+- The lane delivered head 03e4e01b (develop bb9bc0ef is an ancestor, ls-remote verified) and reported a
   side-by-side comparison, but the named evidence file does not exist on disk or on origin/main. A claim
-  without a written proof is not accepted (owner directive 2026-10-28), so lane w111 re-runs the identical
+  without a written proof is not accepted (owner directive 2026-10-28), so the lane re-runs the identical
   five-case comparison on neutral develop and on the candidate and commits
   evidence/r27-welle4-2026-11-04/state-owner/adr22-fix-1.md before its END.
 - Hosted #1347 gates: 16 pass / 4 fail (PR Selected Checks, cli-package-tests, go-unit-tests,
@@ -137,15 +137,15 @@ Owner authorizes a **narrow product correction** of the App Edit / provider-reti
   cases behave identically on develop and on the candidate; locally the app-edit case stops at a Docker
   endpoint preflight that is absent on this host. No product regression from the boundary fix.
 - Hosted red on PR #1347 is therefore an environment cause, named by the Owner: the core lifecycle/PKI fixture
-  lacks runtime/compose.yaml. Lane w111 is making that fixture self-contained (no skip, no bypass, no .github
+  lacks runtime/compose.yaml. The lane is making that fixture self-contained (no skip, no bypass, no .github
   edits); if a workflow change is required the lane stops and reports, and I clear it with the Owner.
 
 ## Status 2026-11-04 (Kanban-Setzung über card-status.py)
 - Candidate: PR #1347 head fd4980a1, develop ecbb8854 is an ancestor, hosted checks 16 pass / 4 fail.
-- Blocked on the CI environment cause that lane w122 is locating, not on product work. PR #1374 was closed with
+- Blocked on the CI environment cause that the lane is locating, not on product work. PR #1374 was closed with
   supersession proof so this chain keeps exactly one candidate.
 
-## Fortschritt 2026-11-04 (lane w111, Kanban-Setzung über card-status.py)
+## Fortschritt 2026-11-04 (the lane, Kanban-Setzung über card-status.py)
 - Fixture-Stufe 1 (nur cmd/baha/app_edit_apply_test.go, 18 Zeilen, Commit 069b02b5) hat die fehlende
   compose.yaml behoben; der PR #1347-Kopf ist fd4980a1 mit develop ecbb8854 als Vorfahr.
 - Die nächste Blockerstufe ist lokalisiert und dokumentiert: die Fixtur erzeugt compose.yaml und runtime.env,
@@ -159,7 +159,7 @@ Owner authorizes a **narrow product correction** of the App Edit / provider-reti
   der Prüfungsaufbau stellt nur die Datenbank her, der Produktionspfad verlangt absichtlich den
   verwalteten Tresordienst und lehnt ohne ihn geschlossen ab. Nächster Auslöser: Prüfaufbau mit
   Tresordienst herstellen und genau diese Prüfung erneut laufen; erst ihr Ausgabeergebnis entscheidet.
-- Nachmessung 2026-11-04 (zweiter Durchgang, Lane w139, Kopf 4decc28ecb7 auf der neuen Hauptlinie): die
+- Nachmessung 2026-11-04 (zweiter Durchgang, The lane, Kopf 4decc28ecb7 auf der neuen Hauptlinie): die
   Datenbankpaarung ist auf dem Läufer grün (Lauf 41898648858, Paket internen Bereich in Ordnung). Es bleibt
   GENAU EINE Stelle: der vollständige Anwendungsänderungsdurchlauf verlangt den verwalteten Tresordienst
   ("openbao-admin läuft nicht"), gemessen an cmd/baha/app_edit_apply_test.go im Änderungsnachweisblock.
@@ -174,13 +174,13 @@ Owner authorizes a **narrow product correction** of the App Edit / provider-reti
 - Nächster fachlicher Schritt: Local-Owner-Vertrag explizit abgrenzen (lokaler eigenständiger Zustand vs. managed Core-Target), mit negativen Fremd-Owner-Tests und realen lokalen Lifecycle-Gegenproben. Separat OpenBao-Integration auf GitHub-hosted Docker mit echter Bootstrap-Identität qualifizieren. Erst wenn alle gewählten CI-Checks auf dem exakten PR-Head erfolgreich sind, mergen.
 
 ## Externe Übernahme — durch Coordinator nur markiert, nicht bearbeitet
-PR #1347 (Kopf 76d4df9ef2) inkl. Fixture-Frage (openbao-admin Umgebungsdatei) liegen bei Owner+ChatGPT:
+PR #1347 (Kopf 76d4df9ef2) inkl. Fixture-Frage (openbao-admin Umgebungsdatei) liegen bei Owner+CI support:
 Implementierung, CI, Review, Merge und Planning-Abschluss. Keine Lane von dieser Seite aendert an den
 State-Owner-Dateien; abhaengige Karten bleiben bis zurueckgemeldetem Abschluss gesperrt. Bisheriger
 Blocker-Text bleibt als Historie stehen, seine Bearbeitung liegt jetzt bei der Uebernahme.
 
 
-## Abschluss 2026-11-05 – Owner/ChatGPT
+## Abschluss 2026-11-05 – Owner/CI support
 
 - PR [#1347](https://github.com/mcpdev80/baseharbor/pull/1347) merged into `develop`, squash commit `42bfcb1cb481c9e37ecd6ce30580e27829284113`.
 - Final source head `4a5f45e5bbe089e0baf50b9584f3d9c0b01b8df2` verified against [Actions #41991822834](https://github.com/mcpdev80/baseharbor/actions/runs/41991822834): completed / success, all selected jobs successful.

@@ -65,7 +65,7 @@ One or two sentences: the observable outcome.
 
 - Current state, branch, PR and evidence links. Newest first.
 
-## Befund 2026-11-04 (Koordinator, plattenfest, Lane w142 + eigene Gegenmessung)
+## Befund 2026-11-04 (Koordinator, plattenfest, The lane + eigene Gegenmessung)
 Der positive Anwendungs-Zyklus als Nachweis ist auf den Prüfrechnern derzeit NICHT herstellbar, ohne den
 gemeinsamen Stapel anzufassen. Zwei harte Stellen, beide nachgemessen:
 - Die Demo-Auslage verlangt ein Bild, das auf dem Rechner nicht beziehbar ist:
@@ -85,7 +85,7 @@ Bis dahin ist die Kartenlage "Integration auf den Rechnern" für den positiven N
 der negative Nachweis (Ablehnung ohne Wirkung, Zerstörbarkeit) bleibt gültig.
 
 ## Claim 2026-11-04
-- Aus dem Integrationslauf w142 entstanden und von mir auf dem Rechner nachgemessen (Bildabruf mit
+- Aus dem Integrationslauf Lane entstanden und von mir auf dem Rechner nachgemessen (Bildabruf mit
   Fehlerausgabe wiederholt). Kein Auftrag an eine laufende Lane: alle fünf Sitze belegt, erste freie lane
   erhält diese Arbeit.
 

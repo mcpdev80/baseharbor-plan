@@ -61,7 +61,7 @@ Document the source-transfer authentication statuses in English and German and p
 
 ## Historical implementation handoffs — 2026-12-02
 
-At head `692efd1ea8e97acc335f5bdd8ea0c0a71812327a`, [run 46880827912](https://github.com/mcpdev80/baseharbor/actions/runs/46880827912) failed documentation audit, candidate checks and the required aggregate. The German mirror entered scope to fix the audit. Earlier head `7d3ca40a485cdc1162c41dd98736aa33a448777b` targeted `ea5218d72e263f21e79853b679af50074dab8c25`. The branch and same-PR coverage row were preserved during implementation, while 0428-351 owned the shared catalog reservation. The earlier live-claim check found no w392 session or worktree for that branch; the distinct 0428-343 worktree was preserved.
+At head `692efd1ea8e97acc335f5bdd8ea0c0a71812327a`, [run 46880827912](https://github.com/mcpdev80/baseharbor/actions/runs/46880827912) failed documentation audit, candidate checks and the required aggregate. The German mirror entered scope to fix the audit. Earlier head `7d3ca40a485cdc1162c41dd98736aa33a448777b` targeted `ea5218d72e263f21e79853b679af50074dab8c25`. The branch and same-PR coverage row were preserved during implementation, while 0428-351 owned the shared catalog reservation. The earlier live-claim check found no Lane session or worktree for that branch; the distinct 0428-343 worktree was preserved.
 
 ## Historical PO disposition — V2 3233/3236 (2026-12-02; catalog hold superseded)
 

@@ -57,7 +57,7 @@ Establish whether the current PR #1883 candidate satisfies the security and test
 - Record timestamped PR state, exact head/base/develop SHAs, changed paths, run IDs and terminal outcomes, relevant executed/skipped tests, and exact independent review status.
 - Map every 0428-316 acceptance criterion to source and Hosted evidence; leave missing or uncertain evidence UNKNOWN.
 - Recommend exactly one bounded next action and identify the correct card/lane and exact write-set or qualification requirement.
-- Save a redacted report in the worker handoff area and send Luna its path and conclusions through V2.
+- Save a redacted report in the worker handoff area and send Coordinator its path and conclusions through V2.
 
 ## Required checks
 
@@ -69,6 +69,6 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns or runtime ope
 - Owned files or areas: none; report artifact only.
 - Shared files: none; do not touch the PR branch or 0428-316 worktree.
 
-PO zu Flash-Handoff 2436: Bericht zeigt Podman-Fix und zugehörige Tests, aber Docker-FUND-B fehlt; #1884 bleibt externer CI-Blocker. Diagnose zur Abnahme, kein Accept von #1883 oder 0428-316.
+PO zu Handoff 2436: Bericht zeigt Podman-Fix und zugehörige Tests, aber Docker-FUND-B fehlt; #1884 bleibt externer CI-Blocker. Diagnose zur Abnahme, kein Accept von #1883 oder 0428-316.
 
 Abgeschlossen ist nur die Read-only-Diagnose 0428-395. Produktarbeit 0428-316 bleibt offen für Docker-FUND-B und die spätere Qualifikation nach #1884.

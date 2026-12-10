@@ -71,26 +71,26 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 
 PR#1428 head 2e371f5fc GELIEFERT aber NICHT review-ready: DRIFT (develop 812c99c88 nicht vorfahr) + SCHREIBSATZ-KOLLISION mit #110 (app_repository/app_workload_integration + repository_runtime_fixture = #110/#1383 owned) + CI 1-pending (lane geparkt ohne END, 4.6). korrektur dispatched: rebase + 3 dateien raus + CI terminal + END. karte active.
 
-r2 drift-frei (head d4d0f77c0, develop 812c99c88 vorfahr), #110-collision behoben (delta nur 9 maintenance-dateien), CI run 42386457934 terminal success (9 pass, selbst beobachtet). CODEX-REVIEW. offene findings: public-surfaces-registrierung(1), kein .github-bedarf(2).
+r2 drift-frei (head d4d0f77c0, develop 812c99c88 vorfahr), #110-collision behoben (delta nur 9 maintenance-dateien), CI run 42386457934 terminal success (9 pass, selbst beobachtet). REVIEW. offene findings: public-surfaces-registrierung(1), kein .github-bedarf(2).
 
-CODEX-REVIEW r1 = REQUEST-CHANGES (local destroy reihenfolge window<->authority, remote destroy laesst window weg, history-append verlust riskiert replay-kontinuitaet). frische korrektur-bahn fd89eda0 (orig lane freigegeben, kandidat von origin#1428 abgeholt). 3 punkte + causal mutants.
+REVIEW r1 = REQUEST-CHANGES (local destroy reihenfolge window<->authority, remote destroy laesst window weg, history-append verlust riskiert replay-kontinuitaet). frische korrektur-bahn fd89eda0 (orig lane freigegeben, kandidat von origin#1428 abgeholt). 3 punkte + causal mutants.
 
-r2 alle 3 behebungen: destroy committet window ausbehaltener authority VOR teardown (local+remote), fail-closed history append mit rollback+capacity preflight. head a3416743b drift-frei (develop 06e4b1eaa), kollisionsfrei, delta nur maintenance_*, CI run 42395015763 terminal 9-pass, 6 gruen + last-bearing mutants. CODEX re-review.
+r2 alle 3 behebungen: destroy committet window ausbehaltener authority VOR teardown (local+remote), fail-closed history append mit rollback+capacity preflight. head a3416743b drift-frei (develop 06e4b1eaa), kollisionsfrei, delta nur maintenance_*, CI run 42395015763 terminal 9-pass, 6 gruen + last-bearing mutants. Review re-review.
 
 RE-REVIEW r2 = REQUEST-CHANGES (2. bounce auf destroy-ablauf): (1) teardown loescht jetzt ein ZU-FRUEH vorgelegtes window, (2) failed destroy kann history-residue hinterlassen, (3) capacity preflight prueft ALTEN statt ZIEL-zustand. STRATEGIE-WECHSEL (3.6 zwei erfolgslose korrekturen): nicht weiter punktweise patchen — destroy als ATOMARE zustandsmaschine modellieren (commit->teardown->history-append als eine transaktionale folge) + eine table-driven regression ueber ALLE ausgaenge (success/failed-destroy/teardown-error). review act-1428-review.md origin/main bcf251f25. pool voll -> queue, bahn wenn sitz frei.
 
 r3 (2.bounce destroy) mit STRATEGIE-WECHSEL: atomare zustandsmaschine (commit->teardown->append) + table-driven regression alle ausgaenge, statt punkt-patch. lane ea81397a busy. board: aktiver worker.
 
-r3 endgueltig auf PR#1428 head 165405832: drift-frei, r3-vollstaendig (state-machine + round3-tests), CI TERMINAL 9-pass, evidence origin/main 31ee442c. lane stand zweimal ohne END (coord hat run-beobachtung uebernommen, dokumentiert); transport-notiz der lane: force-ausweich auf eigenem branch nach spurious up-to-date — befunl gering (eigener lane-branch), finaler sha gegen develop geprueft. CODEX-REVIEW.
+r3 endgueltig auf PR#1428 head 165405832: drift-frei, r3-vollstaendig (state-machine + round3-tests), CI TERMINAL 9-pass, evidence origin/main 31ee442c. lane stand zweimal ohne END (coord hat run-beobachtung uebernommen, dokumentiert); transport-notiz der lane: force-ausweich auf eigenem branch nach spurious up-to-date — befunl gering (eigener lane-branch), finaler sha gegen develop geprueft. REVIEW.
 
 r3 review REQUEST-CHANGES (3.bounce): stale destroy-tombstone (reload nach erfolg) + all-exit matrix fehlt — rezept liegt in act-1428-review.md section 'actionable recipe' auf origin/main 5eddad3b. r4 auf frischer laptop-lane 36e03dd3. karte active MIT worker.
 
-r4 VOLL geliefert: head 39652986 auf PR#1428 (fast-forward, ls-remote bezeugt), CI run 42416537555 TERMINAL success auf finaler sha, drift-frei, delta nur maintenance-dateien. beide review-punkte behoben: commitiertes destroy-tombstone ohne reload (local+remote) + all-exit matrix 7 zeilen table-driven. CODEX-REVIEW.
+r4 VOLL geliefert: head 39652986 auf PR#1428 (fast-forward, ls-remote bezeugt), CI run 42416537555 TERMINAL success auf finaler sha, drift-frei, delta nur maintenance-dateien. beide review-punkte behoben: commitiertes destroy-tombstone ohne reload (local+remote) + all-exit matrix 7 zeilen table-driven. REVIEW.
 
 r4 review REQUEST-CHANGES (4.bounce): retry-oracle invertiert + tombstone-replay pfad fehlt — beide mechanisch, rezept in act-1428-review.md. r5 auf laptop (52277f38). Eskalation an owner ankuendigt falls r5 erneut bounce auf gleichem thema.
 
 r5 = prove-only widerspruch: beide r4-review-punkte seien in head 396529860e1f laengs implementiert; mutation-red-probes + datei:zeilen in round-5.md. KANDIDAT UNVERAENDERT. reviewer-recheck noetig: widerlegen (file:line repro) oder zuruecknehmen+approve.
 
-r5-widerspruch durch reviewer-recheck ZURUECKGWIESEN (2 code-befunde: oracle invertiert/dupliziert + tombstone OHNE production-replay-reader). r6 auf flash (72cd7871). karte active. PRÄZEDENZ: 5 bounces — bei ratlos-frage sofort QUESTION, nicht raten.
+r5-widerspruch durch reviewer-recheck ZURUECKGWIESEN (2 code-befunde: oracle invertiert/dupliziert + tombstone OHNE production-replay-reader). r6 auf worker (72cd7871). karte active. PRÄZEDENZ: 5 bounces — bei ratlos-frage sofort QUESTION, nicht raten.
 
-r5-widerspruch durch reviewer-recheck ZURUECKGEWIESEN (oracle invertiert/dupliziert + tombstone ohne production-replay-reader). r6 auf flash 72cd7871. 5.bounce-praezedenz: ratlos => QUESTION, nicht raten.
+r5-widerspruch durch reviewer-recheck ZURUECKGEWIESEN (oracle invertiert/dupliziert + tombstone ohne production-replay-reader). r6 auf worker 72cd7871. 5.bounce-praezedenz: ratlos => QUESTION, nicht raten.

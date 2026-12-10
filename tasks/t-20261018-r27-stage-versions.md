@@ -79,10 +79,10 @@ in review-1391a.md.
 ## Runde 2 pruefbar 2026-11-06 (kopf 60d5896c9c4)
 Nachgemessen: ls-remote echt==head, develop 21d8d05cf1a VORFAHR (rc=0), lauf 42131821530 TERMINAL SUCCESS
 am exakten kopf, akte round-2.md traegt jetzt die finalen zeugen (END-zeile blieb alt — messe gilt,
-praeszedenz w185). Datenverlust-fix load-merge-refs drin, matrix+beide mutanten rot belegt.
+praeszedenz Lane). Datenverlust-fix load-merge-refs drin, matrix+beide mutanten rot belegt.
 
 ## ACCEPT 2026-11-06 (1391b + head-followup): merge UNTERWEGS (ac51c8819c9); schliesst bei develop-beleg.
 
-## Gemerged 2026-11-06 (CODEX-MERGE nach 1391b+followup ACCEPT): develop f01d2fbdea6, kanditat
+## Gemerged 2026-11-06 (MERGE nach 1391b+followup ACCEPT): develop f01d2fbdea6, kanditat
 ac51c8819c9 (nach vorwaerts-revert des querverbund-commits). Gewuenschte/angewandte/beobachtete referenzen
 getrennt haltbar + datenverlust-fix. Abhaengige (version-view, maintenance-client) pruefen bereitchaft.

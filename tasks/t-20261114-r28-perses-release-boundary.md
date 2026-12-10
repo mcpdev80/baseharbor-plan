@@ -53,7 +53,7 @@ Align current Core release/audit entry points with the accepted public scope: Co
 
 ## Acceptance and checks
 
-All live v0.4.28 Core entry points, documentation and selected gates consistently exclude archived repositories while honestly covering shipped supported functionality; Perses is optional and not asserted implemented. Exact impacted tests and docs audit map to actual existing CI triggers. Codex/Owner-delegated Maintainer reviews exact HEAD and merges only after required real checks.
+All live v0.4.28 Core entry points, documentation and selected gates consistently exclude archived repositories while honestly covering shipped supported functionality; Perses is optional and not asserted implemented. Exact impacted tests and docs audit map to actual existing CI triggers. review worker/Owner-delegated Maintainer reviews exact HEAD and merges only after required real checks.
 
 ## Owner decision 2026-11-15 (option 1)
 

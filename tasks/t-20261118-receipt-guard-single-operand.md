@@ -65,7 +65,7 @@ r2 END: head 7459d615d (guard unveraendert), exact-run 44423543955 SUCCESS vom r
 ## Runtime debt (uebernommen aus 0428-113/#1680, Owner-Ausnahme 2026-11-18)
 #1680 wurde ohne ORAS gemergt: die Runtime-Docker-/Podman-Evidence fuer den Loki-/Prometheus-Pfad ist offen (see evidence/1680.md). Diese karte (0428-114) ist ausdrueckliche Eigentuemerin dieser Debt; Abschluss erfordert ORAS-verfuegbare Runner-Cellen oder eine dokumentierte Alternative, bevor die Observability-Kette als voll qualifiziert gilt. Kein Block fuer den r3-guard-kandidaten selbst.
 
-r3 END akzeptiert: merge-head 304673c28 (eltern 7459d615d+9a37b4bc, monoton, kein force), guard/test byte-identisch zu r2, exact-run 44429419752 SUCCESS, akte ddb1174d mit revision-labels; stale r3-1.md getilgt. 'behind' nur durch #1677-merge — merge-fenster-rebase steht wie bei den anderen. Routing an CODEX-REVIEW
+r3 END akzeptiert: merge-head 304673c28 (eltern 7459d615d+9a37b4bc, monoton, kein force), guard/test byte-identisch zu r2, exact-run 44429419752 SUCCESS, akte ddb1174d mit revision-labels; stale r3-1.md getilgt. 'behind' nur durch #1677-merge — merge-fenster-rebase steht wie bei den anderen. Routing an REVIEW
 
 REOPEN nach abnahme-entscheid (2026-11-19, reviewer unter owner-delegation): invariant FINAL fail-closed — applied non-continuation receipt mit unerwartetem continuation-edge faellt. mein downgrading ruling (2f35cf72) ist damit ueberstimmt: es war koordinatorenruling, der abnahmebefund + urspruenglicher akzeptanzsatz 'single-operand must FAIL' tragen. r4-lane fuehrt hopf auf de53246585 + guard-schaerfung + pin-umkehr + matrix-regression aus; alter head 304673c28 nicht merge-bar
 ## Invariant ruling FINAL (abnahme-instanz, 2026-11-19, unter owner-delegation)
@@ -73,12 +73,12 @@ FAIL CLOSED overrides both coord rulings: an applied non-continuation receipt ca
 ## Acceptance contract detail (abnahme, 2026-11-19)
 Fail-closed regression must assert BOTH: Status==failed AND ErrorCode=='actual-disposition-differs' (non-continuation ghost edge); continuation branch keeps its missing-evidence code. Base must contain current develop at push time (coordination note: normal merge, monotonic).
 
-r4 END akzeptiert: head 96ac1b2e mit normalem develop-merge 7d343836 (monoton), fail-closed guard + exact ErrorCode-MATRIX (failed + actual-disposition-differs, reviewer-gegenprueft), run 44438849188 SUCCESS, r4-1.md am band 20d206e5 + r2-1.md ce9890-stornierung. Merge-fenster: review-finaliteit obliegt CODEX
+r4 END akzeptiert: head 96ac1b2e mit normalem develop-merge 7d343836 (monoton), fail-closed guard + exact ErrorCode-MATRIX (failed + actual-disposition-differs, reviewer-gegenprueft), run 44438849188 SUCCESS, r4-1.md am band 20d206e5 + r2-1.md ce9890-stornierung. Merge-fenster: review-finaliteit obliegt Review
 
-Codex reviewer: current exact head 96ac1b2e independently reviewed; fail-closed matrix asserts failed plus actual-disposition-differs; run 44438849188 terminal SUCCESS; base current develop 7d34383644. Source/tests accepted; merge gate passed.
+Independent reviewer: current exact head 96ac1b2e independently reviewed; fail-closed matrix asserts failed plus actual-disposition-differs; run 44438849188 terminal SUCCESS; base current develop 7d34383644. Source/tests accepted; merge gate passed.
 
-Accepted by independent Codex review at exact head 96ac1b2e; exact run 44438849188 SUCCESS; merge 40b9901398a6bae5b92ee45494ef3b70f192a2a7 verified as develop.
+Accepted by independent review at exact head 96ac1b2e; exact run 44438849188 SUCCESS; merge 40b9901398a6bae5b92ee45494ef3b70f192a2a7 verified as develop.
 
-CODEX-REVIEW FOLLOW-UP REQUEST CHANGES at 96ac1b2e7: code/matrix and exact-head run 44438849188 SUCCESS (PR Selected Checks integration 15368; 21.48 runner-min) pass. Blocking: provider_change_result.go:51-52 says fail-closed but retains stale “status=applied”; align comment with failed / actual-disposition-differs. Reuse existing exact-head CI if code head stays unchanged; do not merge before correction. Evidence: evidence/r28-welle4-2026-11-19/codex-welle3-review/1686-r4.md.
+REVIEW FOLLOW-UP REQUEST CHANGES at 96ac1b2e7: code/matrix and exact-head run 44438849188 SUCCESS (PR Selected Checks integration 15368; 21.48 runner-min) pass. Blocking: provider_change_result.go:51-52 says fail-closed but retains stale “status=applied”; align comment with failed / actual-disposition-differs. Reuse existing exact-head CI if code head stays unchanged; do not merge before correction. Evidence: evidence/r28-welle4-2026-11-19/codex-welle3-review/1686-r4.md.
 
 MERGED: develop 40b9901398 traegt #1686 (head 96ac1b2e, fail-closed guard + ErrorCode-matrix, run 44438849188 SUCCESS). Invariant-Geschichte der karte: coord-downgrade -> abnahme-entscheid FAIL CLOSED (final, ruling FINAL am band). ORAS-runtime-debt bleibt als abschnitt auf dieser karte offen (von 113 uebernommen, eigenfaendige qualifikation)

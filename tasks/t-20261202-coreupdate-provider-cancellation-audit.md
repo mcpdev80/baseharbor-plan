@@ -79,6 +79,6 @@ Link the report, measured develop SHA, caller/side-effect trace, and cancellatio
 At current develop, `RunNativeProviderUpdates(ctx context.Context, ...)` assigns a new `context.WithTimeout(context.Background(), 2*time.Minute)` at line 99. This card verifies the intended transaction boundary and concrete caller-visible effect before any implementation is proposed.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Die Prüfung ist abgeschlossen; kein Produktfehler und keine Produktänderung. Read-only Reachability-Prüfung bei develop `64a16557d2` zeigt, dass `RunNativeProviderUpdates` (`internal/coreupdate/provider_driver.go:50`) keine Produktionsaufrufe hat. Der einzige Produktionsaufruf in `cmd/baha/update_core_native.go:572` geht an `RunMixedProviderUpdates`, der Gegenstand von 0428-414 ist. Der Workerbericht verfolgt in diesem Teil die Mixed-Funktion statt der benannten Native-Funktion; seine Native-Aussage wird daher nicht als Nutzerverhalten gewertet. Für die nicht aufgerufene Native-Entry-Point-Funktion ist kein user-visible Defekt nachgewiesen; keine Implementierung/Folgekarte. Quelle und Erreichbarkeitsnachweis: `evidence/2026-12-02/0428-410-coreupdate-provider-cancellation-audit.md`.

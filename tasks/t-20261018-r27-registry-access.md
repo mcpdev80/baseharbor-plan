@@ -74,7 +74,7 @@ zusammenbau echt, red-first belegt.
 belegt) aber NICHT an den anwendungs-lebenszyklus angeschlossen — kein produktionsaufrufer von RegistrySource/
 Resolve. Rezept punkt 4 in review-1395a.md: die echte release/anwendungsauswahl muss darueber laufen.
 
-## Coordinator-scope-call 2026-11-06 (w203 QUESTION): production-caller-Naht erLAUBT als
+## Coordinator-scope-call 2026-11-06 (Lane QUESTION): production-caller-Naht erLAUBT als
 begrenzte ausnahme zum write-set-text — GENAU app_broker.go:58 compose.PullImage ueber RegistrySource.
 Begruendung: karten-outcome (enterprise-endpunkt in echt BENUTZT) ist sonst nicht erfuellbar; 1395a-punkt 4
 fordert genau diesen caller; alternativen Karten (artifact-resolution) sind nicht angenommen. Keine weitere
@@ -101,7 +101,7 @@ RegistrySource.Resolve, mutante caller-entfernt ROT, gegenprobe GRUEN (diskrimin
 
 ## Rueckruf (1395b REJECT, drei punkte): lauf gruen, ABER (1) develop f01d2fb kein vorfahr
 (alter basis-punkt), (2) caller-zelle ohne diskriminierung — echter caller-entfernung bleibt gruen,
-(3) diff-hinweis app_broker_registry_p*. Akte folgt von Luna (quota-nachlieferung). Rezept steht (w210).
+(3) diff-hinweis app_broker_registry_p*. Akte folgt vom Coordinator (quota-nachlieferung). Rezept steht (Lane).
 
 ## Runde 3 pruefbar 2026-11-06 (kopf 2f073f5149b)
 Nachgemessen: ls-remote echt==head, develop f01d2fb VORFAHR (rc=0, merge 4304d828), lauf 42152771162
@@ -133,6 +133,6 @@ drin (KOORD 2026-11-06).
 
 ## ACCEPT 2026-11-06 (1395e je-schicht-matrix bestaetigt): merge UNTERWEGS (kopf 99b3e144dd5); schliesst bei develop-beleg.
 
-## Gemerged 2026-11-06 (CODEX-MERGE nach 1395e ACCEPT): kopf 99b3e144dd5, develop ea656d1fcfc.
+## Gemerged 2026-11-06 (MERGE nach 1395e ACCEPT): kopf 99b3e144dd5, develop ea656d1fcfc.
 Dritte Runde naechste stufe: diskriminierungsmatrix je schicht statt ein-mutant-fuer-alle; beide mutanten
 (M1/M7) von der pruefinstanz selbst nachgebaut.

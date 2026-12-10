@@ -51,7 +51,7 @@ Explain the exact cause of PR #1862's `PR · Trusted Plan` failure and consequen
   - Refresh PR #1862 head/base, `develop`, and run 45933999005; inspect failed step logs, trusted-base resolution, source diff, and current card 0428-318 ownership/dependencies.
   - Determine whether failure is candidate content, trusted-base policy, stale base, unavailable required inputs, or another cause; cite exact evidence and affected paths.
   - Record the exact SHA, job/step, failure evidence, and one recommended next action with owner/file boundary.
-  - Save a redacted report at `evidence/2026-12-01/0428-385-pr1862-trusted-plan-diagnosis.md` in baseharbor-plan and send Luna a short V2 handoff.
+  - Save a redacted report at `evidence/2026-12-01/0428-385-pr1862-trusted-plan-diagnosis.md` in baseharbor-plan and send Coordinator a short V2 handoff.
 - Out of scope:
   - Product, test, catalog, workflow, branch, or Plan-card edits; local tests/builds; CI triggers/reruns; PR comments/reviews; merge or acceptance.
   - Do not alter or weaken required checks. Do not start a large CI run.
@@ -61,7 +61,7 @@ Explain the exact cause of PR #1862's `PR · Trusted Plan` failure and consequen
 - Exact current PR/develop SHAs and run/job/step outcomes are recorded.
 - Root cause is supported by inspectable logs/source evidence; unknowns remain explicitly UNKNOWN.
 - The report recommends exactly one next action and names its owner/file boundary.
-- Report is redacted, published to baseharbor-plan, and handed to Luna by V2.
+- Report is redacted, published to baseharbor-plan, and handed to Coordinator by V2.
 
 ## Required checks
 

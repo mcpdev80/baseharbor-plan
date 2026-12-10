@@ -70,7 +70,7 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 
 ### 2026-10-24 — P state #1056: REQUEST_CHANGES at `b0abe105`, correction chain R'/Q'/H' pending (board sync round 5, mission f60)
 
-- Live gh re-check: #1056 (`o90-planner-pr`) OPEN/BLOCKED at head `b0abe105`; CI green, but the independent Codex-REVIEW verdict cmf12 is REQUEST_CHANGES with findings F1 strict-planner bootstrap fallback and F2 pins-data validator (`evidence/board-2026-10-24/codex-verdict-1056-H.md`). The correction chain R'/Q'/H' has not started yet; it is serialized behind #1060.
+- Live gh re-check: #1056 (`o90-planner-pr`) OPEN/BLOCKED at head `b0abe105`; CI green, but the independent review worker-REVIEW verdict cmf12 is REQUEST_CHANGES with findings F1 strict-planner bootstrap fallback and F2 pins-data validator (`evidence/board-2026-10-24/codex-verdict-1056-H.md`). The correction chain R'/Q'/H' has not started yet; it is serialized behind #1060.
 - No new acceptance is inferred from this Planning/CardBoard state sync; the card remains accepted with its recorded 2026-10-21 acceptance untouched.
 
 ### 2026-10-24 — Chain Q landed (o124-Q-record #1063 → develop `65aa063e`); P state #1056 awaiting review
@@ -113,7 +113,7 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 - docs/internal/*.md classifies as generic documentation (DOC_CHECKS: documentation-audit, mkdocs-en/de-strict, pages-candidate-build), NOT documentation-workflow. Record PR must keep those checks green (docs/internal files are already in the tree; nav exposure for the new file must be verified at authoring time). Skeleton path/fence expectations are handled by the loader lane p24; checklist item 8 corrected accordingly.
 
 
-### 2026-10-20 late — Codex round-4: bootstrap path = docs/internal markdown record; e2060ea0 enforcement gaps named; loader adjustment is the next narrow scope
+### 2026-10-20 late — review worker round-4: bootstrap path = docs/internal markdown record; e2060ea0 enforcement gaps named; loader adjustment is the next narrow scope
 
 - Q2 ruling: record moves to docs/internal/ci-binding-qualifications.md (single fenced JSON) - Markdown documentation classification bootstraps the prerequisite PR without path exemptions; loader must read that path from the authenticated base and fail closed on missing/ambiguous/malformed.
 - Q3: q15 blanket APPROVE REJECTED - four enforcement gaps in e2060ea0 (files/file_hashes key-set equality; repository+target_branch compared to context; plan() passing repository to loader; evidence-dir repro is not the trusted base). Loader adjustment + independent review BEFORE freezing new H; p21 lands CORE_921 re-pin to 89d3ddef meanwhile.
@@ -121,34 +121,34 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 
 ### 2026-10-20 — ruling 3a guard set implemented: trusted-base policy anchor (head 99d0749c, pushed)
 
-- Codex ruling 3a forbids loading the reviewed head/content from the candidate PR branch. The previous inline `BINDING_PR_1007_REVIEWED_CONTENT_SHA256` dict + `core752_binding_content_sha256` helper read the reviewed content onto the candidate — exactly 3a rejects. Rewritten: the binding clause loads its qualification record exclusively from the authenticated target base via `load_binding_qualification_record(target_base_sha)` (reads `git show <target_base>:scripts/ci-binding-qualifications.json`; fails closed on unreadable/bad/unparsable/missing-fields via `_valid_binding_record`). Anchor is head_sha == H (linear #1007 verified) + clean integration parents `core752_clean_integration_parents(target_base, head, integration)` (parents exactly `[target_base, head]`). Full diff inventory `_binding_inventory_matches` and content hashes `_binding_content_hashes_verified` re-hash each reviewed blob at head_sha and compare to the base pin.
+- review worker ruling 3a forbids loading the reviewed head/content from the candidate PR branch. The previous inline `BINDING_PR_1007_REVIEWED_CONTENT_SHA256` dict + `core752_binding_content_sha256` helper read the reviewed content onto the candidate — exactly 3a rejects. Rewritten: the binding clause loads its qualification record exclusively from the authenticated target base via `load_binding_qualification_record(target_base_sha)` (reads `git show <target_base>:scripts/ci-binding-qualifications.json`; fails closed on unreadable/bad/unparsable/missing-fields via `_valid_binding_record`). Anchor is head_sha == H (linear #1007 verified) + clean integration parents `core752_clean_integration_parents(target_base, head, integration)` (parents exactly `[target_base, head]`). Full diff inventory `_binding_inventory_matches` and content hashes `_binding_content_hashes_verified` re-hash each reviewed blob at head_sha and compare to the base pin.
 - Deleted the inline content dict + content helper; retained `BINDING_PR_1007_REVIEWED_FILES` and `core752_binding_linear_ancestry`. `core_921` pin stays `a66e5de6`; re-pin after #998 freeze is a separate 2-line commit — not combined here. `plan()` gained a `repository='.'` parameter threaded to the helpers; all existing callers unchanged.
 - Repro `evidence/board-2026-10-19/repro_binding_trusted_base.py` (run from `scripts/` with the worktree as arg): CASE 1 (record absent from base → current PR branch) = `unresolved` with `scripts/pr-check-runner.py: ci-executor-unresolved`; CASE 2 (record loaded from authenticated develop) = `resolved`, reason `reviewed #1007 binding-PR qualification via trusted base policy record: head equals the frozen reviewed candidate, complete diff inventory and content hashes verified, clean trusted-target merge with parents [target_base, head] only`.
 - `test_pr_gate_plan.BindingPR1007TrustedBasePolicyTests` (6, all pass); full suite green: `test_pr_gate_plan.py` 68, `test_pr_registration_ci.py` 9, `test_pr_diff_base.py` 13, `test_local_qualification` (+ others) 26, `test_pr_required_final` 10, `test_pr_runner_isolation` 10, `test_pr_runtime_request` 5, `test_pr_selected_runtime_matrix` 5. Only the binding clause + new helpers changed; every other clause byte-identical.
-- Committed `99d0749c` ci(core-921): bind binding-PR clause to trusted base policy (Codex ruling 3a); pushed to `origin/work/ci-core921-coverage-binding`. Board stays active (correction round of ruling 3a). Pending Codex 6.1 final acceptance — the board-status move to `#status/review` is the Maintainer/acceptance step, not Flash's.
+- Committed `99d0749c` ci(core-921): bind binding-PR clause to trusted base policy (review worker ruling 3a); pushed to `origin/work/ci-core921-coverage-binding`. Board stays active (correction round of ruling 3a). Pending final acceptance — the board-status move to `#status/review` is the Maintainer/acceptance step, not the coordinator's.
 
 ### 2026-10-20 — ruling (a) implemented (head 36e4f991) but self-reference paradox found by coordinator verification
 
 - Independent verification of the pushed head: (1) line 654 still compares CI head_sha against 48def9e8 (always false for head 36e4f991); (2) without it the content pins sit INSIDE pr-gate-plan.py and would need to hash the file containing them - no fixed point. Worker repro used head_sha=48def9e8, which CI never supplies.
-- Resolution proposal was CORRECTED by Codex (fe5dff6c, ruling capture: logs/codex-r3a-raw-pane-capture.txt + verbatim file pending): candidate-controlled JSON pins do not establish trust. Legitimate design: freeze final reviewed head H of #1007, publish its qualification record via a SEPARATE independently reviewed prerequisite PR into trusted base policy, planner loads the record only from the authenticated target revision, head_sha == H (or verified clean target merges) is the anchor. Bootstrap: freeze H -> review+merge prerequisite record PR green -> evaluate #1007. Coordinator consequence: #1007 finalization waits for #998 freeze (CORE_921 pin), then H freezes, then the small record PR (different candidate, no paradox) precedes the #1007 evaluation. One worker round will implement exactly the ruling's guard set. Board stays active (correction round of ruling (a)), not review.
+- Resolution proposal was CORRECTED by review worker (ruling capture: logs/codex-r3a-raw-pane-capture.txt + verbatim file pending): candidate-controlled JSON pins do not establish trust. Legitimate design: freeze final reviewed head H of #1007, publish its qualification record via a SEPARATE independently reviewed prerequisite PR into trusted base policy, planner loads the record only from the authenticated target revision, head_sha == H (or verified clean target merges) is the anchor. Bootstrap: freeze H -> review+merge prerequisite record PR green -> evaluate #1007. Coordinator consequence: #1007 finalization waits for #998 freeze (CORE_921 pin), then H freezes, then the small record PR (different candidate, no paradox) precedes the #1007 evaluation. One worker round will implement exactly the ruling's guard set. Board stays active (correction round of ruling (a)), not review.
 
 
-### 2026-10-20 — Codex design ruling: option (a); (b) rejected as workaround, (c) rejected as drafted
+### 2026-10-20 — review worker design ruling: option (a); (b) rejected as workaround, (c) rejected as drafted
 
 - Ruling (codex-verdict-core921-round3.md): chain already accepts a linear head when head==reviewed; the failure was the anchor mismatch db45db83 != 48def9e8; `rev-list --parents` returns 3 fields for TWO parents (premise correction). Implement (a): content-hash anchoring + first-parent base-ancestry for self-qualifying binding PRs; final PR head must satisfy head==reviewed semantics via content binding, not merge fabrication. Stale-base webhook defect stays a separate CI-owner item. CORE_921 pin still open until #998 final head lands.
 
 
 ### 2026-10-20 — BLOCKED: self-qualification anchoring is a design question for the CI reviewer
 
-- Two implementation rounds (o12, o15) exhausted the correction budget. Machine-verified facts (repro in o15-binding-final.md + coordinator follow-up on pushed head `db45db83`): `core752_reviewed_merge_chain` (pr-gate-plan.py) accepts only `head == reviewed` or 3-parent merge heads; a linear PR-open head can therefore never satisfy any strict clause for its OWN files; precedent #999/#1005 qualified on merge/integration commits, not PR-open heads.
+- Two implementation rounds (the lane, the lane) exhausted the correction budget. Machine-verified facts (repro in the lane-binding-final.md + coordinator follow-up on pushed head `db45db83`): `core752_reviewed_merge_chain` (pr-gate-plan.py) accepts only `head == reviewed` or 3-parent merge heads; a linear PR-open head can therefore never satisfy any strict clause for its OWN files; precedent #999/#1005 qualified on merge/integration commits, not PR-open heads.
 - The pushed head `db45db83` contains clause code that still cannot fire for its own PR (verified locally: tests OK, but clause condition `head_sha == 48def9e8` != real head `db45db83`). No further correction rounds will be run by the coordinator.
-- Question escalated to Codex reviewer session fe5dff6c (design ruling requested; candidates: (a) qualify binding PRs on the integration/merge commit semantics with a content-hash clause that tolerates 1-parent heads, (b) accept merge-queue-style integration for #1007, (c) CI-owner-side diff-base change per q2 proposal). #998 review can proceed in parallel - it is complete and independently re-verified.
+- Question escalated to the independent reviewer (design ruling requested; candidates: (a) qualify binding PRs on the integration/merge commit semantics with a content-hash clause that tolerates 1-parent heads, (b) accept merge-queue-style integration for #1007, (c) CI-owner-side diff-base change per q2 proposal). #998 review can proceed in parallel - it is complete and independently re-verified.
 
 
 ### 2026-10-19 — Structural blocker found (r4): binding clause unreachable for linear heads; fix + re-pin to a66e5de6 delegated
 
 - r4-planner-mode-analysis.md: pre-merge green was impossible for THIS PR because `core752_reviewed_merge_chain` requires a merge-anchored chain and #1007's head is linear (independent second bug: stale `base.sha` payload belongs to the CI owner, see ci-finding-integration-sha-mismatch.md).
-- o12 implements #999-style fix (develop-merge into branch) or r4's option-B chain relaxation (with negative test), re-pins CORE_921 to a66e5de6, reproduces planner resolution locally BEFORE push.
+- the lane implements #999-style fix (develop-merge into branch) or r4's option-B chain relaxation (with negative test), re-pins CORE_921 to a66e5de6, reproduces planner resolution locally BEFORE push.
 
 
 ### 2026-10-19 — Self-qualification independently APPROVED; awaiting #998 native SHA for final re-pin
@@ -165,18 +165,18 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 
 ### 2026-10-19 — Independent review of 706b5244: APPROVE
 
-- Worker o13 (session b7ed0ce6, read-only, sha256 before/after equal) independently approved the round-2 head `706b5244`: cli-gofmt plus all four coverage families present in the emitted required list; ancestry negatives run against the temporary repo; stubbed variant deleted; wrong-status-only negative real; all other clauses intact (84+18 tests). Evidence: ecosystem `evidence/board-2026-10-19/o13-1007-review.md`.
+- Worker the lane (session b7ed0ce6, read-only, sha256 before/after equal) independently approved the round-2 head `706b5244`: cli-gofmt plus all four coverage families present in the emitted required list; ancestry negatives run against the temporary repo; stubbed variant deleted; wrong-status-only negative real; all other clauses intact (84+18 tests). Evidence: ecosystem `evidence/board-2026-10-19/o13-1007-review.md`.
 - Open: self-qualification clause for the PR's own `scripts/pr-check-runner.py` change (worker o9, cause budget round 1) and final re-pin of CORE_921_PRODUCTION_REVIEWED_HEAD to #998's post-native SHA.
 
 
-### 2026-10-19 — Codex round 2 gate/negative fixes pushed; self-qualification running
+### 2026-10-19 — review worker round 2 gate/negative fixes pushed; self-qualification running
 
-- Head `706b5244`: cli-gofmt + four coverage families required in the emitted checks (reproduced), stubbed ancestry test deleted, real wrong-status-only negative added (84+18 planner/runner tests pass). Codex round-2 findings on these two causes were closed by this commit; independent review of this head running with worker o13.
+- Head `706b5244`: cli-gofmt + four coverage families required in the emitted checks (reproduced), stubbed ancestry test deleted, real wrong-status-only negative added (84+18 planner/runner tests pass). review worker round-2 findings on these two causes were closed by this commit; independent review of this head running with worker the lane.
 - New independent cause found via CI: run 39267109503 fails with 'CI execution/evidence impact requires specific qualification: scripts/pr-check-runner.py' - #1007's own runner change needs the established self-qualification clause pattern (mirroring merged #1005/#999, not a new mechanism). Worker o9 implementing (fresh budget round 1). CORE_921_PRODUCTION_REVIEWED_HEAD remains 6931ba9c pending #998 native proof re-pin.
 
 ### 2026-10-19 — Binding finalized; PR #1007 open for develop
 
-- Worker o1 (session b70198fc) delivered: develop integrated (bb91fbc3), clause `CORE_921_PRODUCTION_REVIEWED_HEAD = 08d8f498fd82992e762d764967ac892721d9adeb` with complete fifteen path/status pairs from the exact two-dot diff; #991/#1005/#974 and all accepted clauses preserved; positive/negative regressions pin the exact match. Branch head `417b8cbb03d585a2607663f44eb38c1c9e13250d`, PR #1007 non-draft.
+- Worker the worker (session b70198fc) delivered: develop integrated (bb91fbc3), clause `CORE_921_PRODUCTION_REVIEWED_HEAD = 08d8f498fd82992e762d764967ac892721d9adeb` with complete fifteen path/status pairs from the exact two-dot diff; #991/#1005/#974 and all accepted clauses preserved; positive/negative regressions pin the exact match. Branch head `417b8cbb03d585a2607663f44eb38c1c9e13250d`, PR #1007 non-draft.
 - Full planner suites green (see `evidence/board-2026-10-19/o1-binding-final.md`). Independent review and merge are Maintainer actions.
 
 
@@ -188,13 +188,13 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 
 ### 2026-10-19 — Preserve original work; final binding waits for corrected MCP source
 
-- The complete-release audit found source-blocking #998 defects in review5569055023. Existing Flash/core-921 owner must correct the MCP schema and typed-error boundary on its existing source branch and obtain a fresh independent full-source review.
-- o1 may preserve/checkpoint its original two-file work and finish generic negative-test preparation, but must update the final exact source/status inventory to that corrected reviewed candidate; the old13-file/SHA scope below is historical, not permission to qualify the rejected source.
+- The complete-release audit found source-blocking #998 defects in review5569055023. Existing Coordinator/core-921 owner must correct the MCP schema and typed-error boundary on its existing source branch and obtain a fresh independent full-source review.
+- the worker may preserve/checkpoint its original two-file work and finish generic negative-test preparation, but must update the final exact source/status inventory to that corrected reviewed candidate; the old13-file/SHA scope below is historical, not permission to qualify the rejected source.
 - Preserve the actual registration/MCP/consent/CLI/docs/Public Contracts requirements, not only CI_CHECKS+DOC_CHECKS. Integrate accepted #1001/#1002/#1003 and the disjoint #1005 SQL-layout qualification normally before publication; no competing CORE_921 implementation or local worktree mutation was made by the coordinator.
 
 ### 2026-10-19 — Controlled owner continuation authorized
 
-- The [controlled resumption decision](../decisions/2026-10-19-ci-stabilization-controlled-resumption.md) supersedes the historical pause below. Flash/o1 retains the existing claim and two unpublished files; no competing CORE_921 binding was created.
+- The [controlled resumption decision](../decisions/2026-10-19-ci-stabilization-controlled-resumption.md) supersedes the historical pause below. Coordinator/worker pool retains the existing claim and two unpublished files; no competing CORE_921 binding was created.
 - First action: inspect and checkpoint the protected dirty diff, then normally integrate current trusted develop (handoff baseline 7827e6491a7715e0ffffb1e7938764f6788cc30b), preserving accepted #1001/#1002/#1003 changes. No reset, force push or copied-tree ancestry shortcut. The old rebase instruction below is historical; use normal integration without rewriting published history.
 - Finish exact source/status and genuine Git negatives, focused planner/runner/diff-base checks, publish on the existing branch and obtain separate independent review plus actual Required CI. Then continue existing #998 after policy acceptance. #995 native testing does not block this disjoint task.
 - No worker restart or local coordinator-file edit has been performed by this remote coordinator; the local owner must consume the published handoff and resume its own preserved work.
@@ -202,7 +202,7 @@ Trusted PR gate planning resolves coverage for the corrected, independently re-r
 ### 2026-10-19 — PAUSED: BaseHarbor CI stabilization (coordinator hold)
 
 - Controlled development pause ordered by Marcel; infrastructure prerequisite (GC evidence preservation) fixed via merged #999/#1000, but trusted gates still block: `integration_sha_mismatch` (#995/#985 lane) and `coverage-unresolved` needing exact reviewed-bundle qualification (#998/#993/#990/#989). No CI reruns, no correction loops, no merges during the pause.
-- State at halt: worker o1 (b70198fc) implemented the CORE_921 exact-match clause + tests UNCOMMITTED on branch work/ci-core921-coverage-binding (base f2bad5ef; develop has advanced to include #999/#1000 — rebase after resumption). No commit, no push, no PR. Snapshot: evidence/board-2026-10-19/o1-binding-pause-note.md.
+- State at halt: worker the worker (b70198fc) implemented the CORE_921 exact-match clause + tests UNCOMMITTED on branch work/ci-core921-coverage-binding (base f2bad5ef; develop has advanced to include #999/#1000 — rebase after resumption). No commit, no push, no PR. Snapshot: evidence/board-2026-10-19/o1-binding-pause-note.md.
 - Resume point: rebase onto post-#1000 develop, complete `test_pr_gate_plan.py` negatives, commit, push, PR against develop, independent review, then rerun #998 selected checks.
 
-- Created 2026-10-19 from the o1 core-921 review diagnosis (evidence/board-2026-10-19/o1-core921-review.md Round 2): the #974 bootstrap binds only its six test/CI files; the nine registration production paths land in the mixed-unresolved handler or match no handler, so #998 cannot resolve coverage without this develop-side binding clause. No PR yet.
+- Created 2026-10-19 from the worker core-921 review diagnosis (evidence/board-2026-10-19/o1-core921-review.md Round 2): the #974 bootstrap binds only its six test/CI files; the nine registration production paths land in the mixed-unresolved handler or match no handler, so #998 cannot resolve coverage without this develop-side binding clause. No PR yet.

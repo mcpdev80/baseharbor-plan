@@ -84,6 +84,6 @@ abhaengige: #1753 (227) und #1765 (209) blockiert auf diesen base-ingress. Row-f
 
 arbeit beginnt: drei base-rows, lokale validator-pflicht, dann PR + exact-head run. package-root-kapitel gestrichen (owner-schienenroute).
 
-kandidat complete: PR #1790 head b103495b6, base develop ef73b50b, ready, diff exakt +27/0 (drei component-rows, KEIN package-root  scope-gemaess; title fix wurde lane aufgetragen). Exact-head run 45086017941 COMPLETED/SUCCESS (alle jobs inkl. executor/planner tests). Uebergabe an CODEX (REVIEW dann MERGE, owner-autorisiert durch diese karte + ingress-entscheidung 2026-11-23).
+kandidat complete: PR #1790 head b103495b6, base develop ef73b50b, ready, diff exakt +27/0 (drei component-rows, KEIN package-root  scope-gemaess; title fix wurde lane aufgetragen). Exact-head run 45086017941 COMPLETED/SUCCESS (alle jobs inkl. executor/planner tests). Uebergabe an Review (REVIEW dann MERGE, owner-autorisiert durch diese karte + ingress-entscheidung 2026-11-23).
 
 0428-252 CLOSED: #1790 gemergt 00:01:01Z als c6a7138ce (current develop), exact-head run 45086017941 SUCCESS, drei base-rows fern-verifiziert im develop-tree. Title berichtigt (owner). Nachfolger: re-hops #1753/#1765 auf c6a7138, dann deren gruen-exact-heads; #1725 umzug folgt.

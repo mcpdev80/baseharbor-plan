@@ -66,6 +66,6 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 
 > Inventar-Deliverables liegen als https-Evidence an der Karte; ein PR existiert nicht (read-only Analyse), deshalb bleibt Status active bis Owner-Abnahme der Vorschlaege.
 
-**2026-10-23 (q43-o52 verified):** NOCH keine offene Renovate-PRs in den 4 Repos; apply-slice leer; offene Entscheidung = Owner-Scope fuer Majors (mongo 7->9 etc.).
+**2026-10-23 (q43-the lane verified):** NOCH keine offene Renovate-PRs in den 4 Repos; apply-slice leer; offene Entscheidung = Owner-Scope fuer Majors (mongo 7->9 etc.).
 
 **2026-10-31 (Coordinator):** cleanup erbracht, updates freigegeben. 10 offene PRs baseharbor (#1227-#1232 CI-Kette), je 1 in demo/console/nc — gegenpruefen, ob Renovate/dependency-Prs darunter (nicht CI-Kette).

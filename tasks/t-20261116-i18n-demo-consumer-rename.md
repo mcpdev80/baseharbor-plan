@@ -80,7 +80,7 @@ One or two sentences: the observable outcome.
 
 - Current state, branch, PR and evidence links. Newest first.
 
-reviewer-poll: exact-head checks auf 86afbbebb existieren (Guided consent production-path regressions completed SUCCESS); 3-file diff erfuellt 0428-099 (Achtung|Warning dual-match + dedicated production-flow test). PR bleibt DRAFT bis CODEX-MERGE-Uebernahme — Ownership fuer review/promote/merge #164 an Codex geroutet (2026-11-19, Offer angenommen); Merge entblockt die #1663 merge-window-Dependency (demo-seitig)
+reviewer-poll: exact-head checks auf 86afbbebb existieren (Guided consent production-path regressions completed SUCCESS); 3-file diff erfuellt 0428-099 (Achtung|Warning dual-match + dedicated production-flow test). PR bleibt DRAFT bis MERGE-Uebernahme — Ownership fuer review/promote/merge #164 an review worker geroutet (2026-11-19, Offer angenommen); Merge entblockt die #1663 merge-window-Dependency (demo-seitig)
 
 MERGED: baseharbor-demo#164 closed, merge commit 5d1cf312e18d06915db35c340bebe4e3d4f39d45 auf demo-develop; exakter PR-head 86afbbebb7574b5c4bc1caeb098a4406e1e4a9e3, Guided consent production-path regressions SUCCESS; draft-Status vor merge aufgehoben (kein offener DRAFT-Vermerk mehr gueltig)
 ## Final state (2026-11-19): merged

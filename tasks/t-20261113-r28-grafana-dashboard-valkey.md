@@ -53,7 +53,7 @@ Selected Valkey with real compatible metrics yields real memory/client/command g
 
 Only `internal/grafana/dashboards/valkey*` assets and tests. Read `internal/capability/reference.go`, `internal/application/provider_registry.go`, accepted 0428-033 signals; no provider backend changes.
 
-Worker reads only named paths at exact current Core SHA, accepted predecessors and direct tests. One narrow PR; report test name -> selected CI job -> source trigger -> exact successful assertion, and denial/no-data case. Missing exporter is a legitimate unsupported state, not a license to expand scope. Coordinator assigns at most five disjoint workers; Codex independently reviews and merges.
+Worker reads only named paths at exact current Core SHA, accepted predecessors and direct tests. One narrow PR; report test name -> selected CI job -> source trigger -> exact successful assertion, and denial/no-data case. Missing exporter is a legitimate unsupported state, not a license to expand scope. Coordinator assigns at most five disjoint workers; review worker independently reviews and merges.
 
 ## Handoff
 

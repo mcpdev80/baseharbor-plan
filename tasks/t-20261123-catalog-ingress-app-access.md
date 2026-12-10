@@ -81,6 +81,6 @@ One develop-only catalog PR registers cmd/baha/app_access.go and cmd/baha/app_ac
 
 EXAKT-GRUEN: head d3eed85ab, run 45091676596 failed=0 (TP gruen 137422407321; native/Go structuur... 
 
-EXAKT-GRUEN: head d3eed85ab, run 45091676596 failed=0, TP gruen (job 137422407321); zwei rows rein additiv (app_access.go ohne rs nach app_edit-muster, test.go mit rs nach provider-muster  begruendung in akte); dup 0, validator lokal gruen, release v0.4.27. Uebergabe an CODEX 1450c201 (review->merge laeuft).
+EXAKT-GRUEN: head d3eed85ab, run 45091676596 failed=0, TP gruen (job 137422407321); zwei rows rein additiv (app_access.go ohne rs nach app_edit-muster, test.go mit rs nach provider-muster  begruendung in akte); dup 0, validator lokal gruen, release v0.4.27. Uebergabe an Review 1450c201 (review->merge laeuft).
 
 INGRESS-2 CLOSED: #1791 gemergt 01:06:49Z als 15c652136 (= develop-tipp), exact run 45091676596 success am head d3eed85ab, review->merge durch 1450c201 rollenkonform. #1620 kann base-seitig admitieren; re-hop dispatched bei sitzfrei.

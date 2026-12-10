@@ -43,7 +43,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47271640153", "h
 
 ## Found by bug hunt H-103 (funded from card t-20261117-hunt-signals-103, AGENTS 3.3.5 finding-to-card duty)
 
-CODEX-REVIEW of PR #1650 (evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md, P4) found that git grep at the candidate head shows no production call site for PersesIdentityDashboardAvailability / identityDashboardCatalog - every use is inside the new tests. The reviewer states plainly: a test-only golden is not a release proof. 0428-078 asked whether to widen her write-set into internal/capability/perses_selection.go or internal/application/perses_runtime.go; the coordinator refused both (perses_selection.go is closed by owner ruling, and #1684 is live in perses_runtime.go), and shrank her PR to the predicate-only write-set the owner already ruled.
+REVIEW of PR #1650 (evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md, P4) found that git grep at the candidate head shows no production call site for PersesIdentityDashboardAvailability / identityDashboardCatalog - every use is inside the new tests. The reviewer states plainly: a test-only golden is not a release proof. 0428-078 asked whether to widen her write-set into internal/capability/perses_selection.go or internal/application/perses_runtime.go; the coordinator refused both (perses_selection.go is closed by owner ruling, and #1684 is live in perses_runtime.go), and shrank her PR to the predicate-only write-set the owner already ruled.
 
 ## Acceptance
 
@@ -73,9 +73,9 @@ Declared dependency `t-20261114-r28-perses-datasources` (#1684): that PR is open
 `internal/application/perses_runtime.go` - the file this card's call-site work would also touch. Start here only after #1684
 lands, or report the conflict instead of editing the same file twice (AGENTS 4.3).
 
-Dep-free now (#1810 probe merged 951014e9; 0428-083 on develop). w54 dispatched: wire PersesDashboardCatalog/identity selection witness into production provision/export path in internal/application/perses_runtime.go + regression proving keycloak identity dashboard reaches Perses. Write-set CONSTRAINED to perses_runtime.go; MUST NOT edit internal/metrics/perses_dashboards* / app_status_result.go (#1650/w078 owns them) — post QUESTION if needed there. This is the Option-A full-delivery consumer #1650 depends on. no merge; no Codex.
+Dep-free now (#1810 probe merged 951014e9; 0428-083 on develop). w54 dispatched: wire PersesDashboardCatalog/identity selection witness into production provision/export path in internal/application/perses_runtime.go + regression proving keycloak identity dashboard reaches Perses. Write-set CONSTRAINED to perses_runtime.go; MUST NOT edit internal/metrics/perses_dashboards* / app_status_result.go (#1650/w078 owns them) — post QUESTION if needed there. This is the Option-A full-delivery consumer #1650 depends on. no merge; no review worker.
 
-Design decision made (contract silent on export target): Option 1 — provisioning/dashboards/ under providers/management-ui/perses (mirrors globaldatasource/), registered via config.yaml file provider so Perses LOADS them; gated by #1810 PersesBackendAnswersStatusNow + identity witness. Option 2 rejected (Owner Option-A = real delivery, not status-only). Write-set constrained vs #1650/w078. Documented in evidence for Owner/CODEX review. exact-head Hosted; no merge; no Codex.
+Design decision made (contract silent on export target): Option 1 — provisioning/dashboards/ under providers/management-ui/perses (mirrors globaldatasource/), registered via config.yaml file provider so Perses LOADS them; gated by #1810 PersesBackendAnswersStatusNow + identity witness. Option 2 rejected (Owner Option-A = real delivery, not status-only). Write-set constrained vs #1650/w078. Documented in evidence for Owner/Review review. exact-head Hosted; no merge; no review worker.
 
 Owner keeps PR open; coordinator books accepted/closed only on owner exact-diff accept+merge. Target-bound ruling is the linchpin for #1819 + #1818.
 
@@ -83,13 +83,13 @@ TARGET-BOUND RESOLVED (owner question ruled target-bound, secure-by-design; matc
 
 Exact JSON entries are in run 45320885286 Trusted Plan log (the error prints them). Owner: file a #1817-style catalog PR; then w54 rebases + reruns.
 
-Rebased onto develop 90086a1f9, head ff261fce9 terminal-green (18 PASS/0 FAIL), MERGEABLE. Handed to CODEX-REVIEW+MERGE. target-bound producer; keycloak-identity NOT in observability catalog.
+Rebased onto develop 90086a1f9, head ff261fce9 terminal-green (18 PASS/0 FAIL), MERGEABLE. Handed to REVIEW+MERGE. target-bound producer; keycloak-identity NOT in observability catalog.
 
-CODEX-REVIEW verdict CHANGES REQUESTED (not merged, develop 90086a1f9). RC1: producer-path fail-closed regression (unqualified identity witness -> no keycloak-identity.json, via persesDashboardProvisionForLifecycle). RC2: byte/hash stability proof vs pinned Perses schema / real export in CI. Correction round on w54.
+REVIEW verdict CHANGES REQUESTED (not merged, develop 90086a1f9). RC1: producer-path fail-closed regression (unqualified identity witness -> no keycloak-identity.json, via persesDashboardProvisionForLifecycle). RC2: byte/hash stability proof vs pinned Perses schema / real export in CI. Correction round on w54.
 
-RC1+RC2 correction landed: head 92ce49501 terminal-green (18 PASS/0 FAIL) on base develop 05ef48536. Re-handed to CODEX-REVIEW+MERGE (verify producer-path fail-closed regression + byte/hash stability proof).
+RC1+RC2 correction landed: head 92ce49501 terminal-green (18 PASS/0 FAIL) on base develop 05ef48536. Re-handed to REVIEW+MERGE (verify producer-path fail-closed regression + byte/hash stability proof).
 
-CODEX re-review: RC1+RC2 fixes correct (run 45375290795) but head 92ce49501 behind develop 05ef48536 (#1821 merged). w54 rebase-onto-05ef48536 + rerun + link RC2 run/hash on card.
+Review re-review: RC1+RC2 fixes correct (run 45375290795) but head 92ce49501 behind develop 05ef48536 (#1821 merged). w54 rebase-onto-05ef48536 + rerun + link RC2 run/hash on card.
 
 ## Current PR state — 2026-11-30
 

@@ -67,11 +67,11 @@ Focused trust/session race tests and bounded real Core/Connector rotation+reconn
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
 
 ## Externe Übernahme — durch Coordinator nur markiert, nicht bearbeitet
-Implementierung, Review, CI, Merge und vollständiger Planning-Abschluss liegen bei ChatGPT. Keine Claims,
+Implementierung, Review, CI, Merge und vollständiger Planning-Abschluss liegen bei CI support. Keine Claims,
 keine Lanes, keine Prüfkapazität von dieser Seite; abhängige Karten (node-cli, node-streams, nc-3,
 release-0-4-27-updates) bleiben auf dieser Seite gesperrt bis bestätigter Merge + Planning-Abschluss.
 
-## ChatGPT implementation 2026-11-04
+## CI support implementation 2026-11-04
 
 - Draft [PR #20](https://github.com/mcpdev80/baseharbor-node-connector/pull/20) on `work/r27-node-trust-chatgpt`, currently bounded reconnect backoff handling with regression tests.
 - Task is actively being implemented; neither completed trust qualification nor final merge/acceptance is claimed.

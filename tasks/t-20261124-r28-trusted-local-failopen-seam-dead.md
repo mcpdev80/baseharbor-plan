@@ -65,8 +65,8 @@ Either the `trusted-local` fail-open branch in `authorizeMachineOperation` becom
 - Qualification gap: changes to this seam are routed to package checks only, never to a native runtime gate — Owner card [0428-272](t-20261124-r28-runtime-authority-gate-routing.md).
 - Source: bughunt-hv26 F3 dossier `evidence/r28-welle6-2026-11-24/bughunt-hv26-candidate-consent-gate/round-1.md` (develop 3ebfb90d).
 
-Dispatched w61 (flash). Fix dead trusted-local fail-open seam (config.go:89-110 ManagedEnvironment always true -> authorization.go:276-282 branch unreachable). Resolve fail-closed (policy-driven live path only if real trust signal, else remove seam). Colinearity guard: stop if owner editing operatorauth. Regression in existing package (avoid new catalog row). Merge-frost.
+Dispatched w61 (worker). Fix dead trusted-local fail-open seam (config.go:89-110 ManagedEnvironment always true -> authorization.go:276-282 branch unreachable). Resolve fail-closed (policy-driven live path only if real trust signal, else remove seam). Colinearity guard: stop if owner editing operatorauth. Regression in existing package (avoid new catalog row). Merge-frost.
 
-Rebased onto develop 90086a1f9, head 229d59083 terminal-green (run 45369190884, 19 PASS/0 FAIL, PR Selected Checks aggregate PASS, Trusted Plan green on 0428-275), MERGEABLE. Handed to CODEX-REVIEW+MERGE. dead trusted-local fail-open seam removed fail-closed.
+Rebased onto develop 90086a1f9, head 229d59083 terminal-green (run 45369190884, 19 PASS/0 FAIL, PR Selected Checks aggregate PASS, Trusted Plan green on 0428-275), MERGEABLE. Handed to REVIEW+MERGE. dead trusted-local fail-open seam removed fail-closed.
 
-merged by CODEX-MERGE; develop 90086a1f9->05ef48536, merge commit 05ef48536, run 45369190884 green, codex-merge-1821.md. Trusted-local fail-open dead seam removed fail-closed.
+merged by MERGE; develop 90086a1f9->05ef48536, merge commit 05ef48536, run 45369190884 green, codex-merge-1821.md. Trusted-local fail-open dead seam removed fail-closed.

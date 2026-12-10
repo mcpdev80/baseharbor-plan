@@ -64,6 +64,6 @@ A new owning card for the docker-2 `local` Core that is half-frozen: Core contai
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
-- Filed by w269 (coordinator ec2254ac, 2026-11-06): the half-frozen docker-2 Core is a stale holdover (likely w252 window), not created by this lane. Evidence in evidence/r27-welle5-folge-2026-11-06/vm-integration-runs/docker-2-finding.md.
+- Filed by Lane (coordinator ec2254ac, 2026-11-06): the half-frozen docker-2 Core is a stale holdover (likely Lane window), not created by this lane. Evidence in evidence/r27-welle5-folge-2026-11-06/vm-integration-runs/docker-2-finding.md.
 
-owner-direktive 2026-11-07 ACCEPT nach bestaetigtem health-check: docker-2 kern-dienste up 17h, container-2-container+name-resolve OK, half-frozen behoben (orphan w169+frozen w266dn downed, bh-local preserved). ops-card, kein merge noetig.
+owner-direktive 2026-11-07 ACCEPT nach bestaetigtem health-check: docker-2 kern-dienste up 17h, container-2-container+name-resolve OK, half-frozen behoben (orphan Lane+frozen w266dn downed, bh-local preserved). ops-card, kein merge noetig.

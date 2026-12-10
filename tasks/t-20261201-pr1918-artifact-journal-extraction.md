@@ -55,7 +55,7 @@ Determine from the already-created artifact whether the missing `bh-remote-remot
 - Record refreshed exact PR head, develop SHA, run and artifact metadata/availability.
 - Extract only the relevant service-unit journal or state explicitly that the artifact does not contain it / cannot be safely retrieved.
 - Distinguish the two hypotheses only when the extracted witness supports it; otherwise preserve UNKNOWN and recommend the smallest next evidence step.
-- Save a redacted report at `evidence/2026-12-01/0428-376-pr1918-artifact-journal.md` and hand it to Luna through V2. No CI, code, tests, runtime, or PR actions.
+- Save a redacted report at `evidence/2026-12-01/0428-376-pr1918-artifact-journal.md` and hand it to Coordinator through V2. No CI, code, tests, runtime, or PR actions.
 
 ## Required checks
 

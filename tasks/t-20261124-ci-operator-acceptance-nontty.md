@@ -10,7 +10,7 @@ parent: ""
 owner: ""
 kanban_status: closed
 kanban_lane: closed
-kanban_summary: "Loesung: Core test-only up fixture regression accepted; entschieden von Codex-Lane w116 under the Owner mandate of 2026-11-24.…"
+kanban_summary: "Loesung: Core test-only up fixture regression accepted; entschieden von der Review-Lane under the Owner mandate of 2026-11-24.…"
 kanban_title: 0428-285 · CI operator Accept
 priority: ""
 depends_on: []
@@ -46,7 +46,7 @@ evidence:
 
 ## Goal
 
-Loesung: Core test-only `up` fixture regression accepted; entschieden von Codex-Lane w116 under the Owner mandate of 2026-11-24. Demo login and acceptance-group behavior remains with 0428-284; #1812 runtime requalification remains downstream.
+Loesung: Core test-only `up` fixture regression accepted; entschieden von review the lane under the Owner mandate of 2026-11-24. Demo login and acceptance-group behavior remains with 0428-284; #1812 runtime requalification remains downstream.
 
 ## Scope
 
@@ -88,23 +88,23 @@ Loesung: Core test-only `up` fixture regression accepted; entschieden von Codex-
 - **CI-Route-Befund (Owner 2026-11-25):** Branch lane-0428-250-demo-operator-root hat KEINE PR-Workflow-Runs: aktive Demo-Workflows triggern nur PRs gegen main bzw. Pushes auf release/work-Zweige, #170 zielt auf develop => das CLEAN-MERGE-Label ist keine Testevidence. Zaehlt wird nur ein tatsaechlich ausgefuehrter Hosted-Pfad: echte Core-Hosted-Qualifikation mit demo_ref auf #170 (derzeit durch Pin-Regel gesperrt, s. Leg-B) oder aquivalenter Run; der startup_failure-Lauf mit null Jobs zaehlt nicht.
 ## Handoff
 
-- ROUTE-C DISPOSITION (owner 2026-11-26, accurate): #170 remains OPEN/DRAFT at 0249c9f7; comparison vs pinned Demo b4112772 is DIVERGED - the PR-only change tests/config-matrix/run.sh (11/12) is ABSENT from the pin. Core witness run 45518363769 ran on develop f7540e with both Docker guided/lifecycle jobs marked REUSED (artifacts from 45515666142): it verifies the PINNED DEMO runtime path, NOT #170's code. Therefore no merge on stale/unpinned head; close ONLY as superseded if the owner explicitly establishes that disposition on this card. Pending podman retry (w143) verifies the same pinned-demo path - evidence must say exactly that.
+- ROUTE-C DISPOSITION (owner 2026-11-26, accurate): #170 remains OPEN/DRAFT at 0249c9f7; comparison vs pinned Demo b4112772 is DIVERGED - the PR-only change tests/config-matrix/run.sh (11/12) is ABSENT from the pin. Core witness run 45518363769 ran on develop f7540e with both Docker guided/lifecycle jobs marked REUSED (artifacts from 45515666142): it verifies the PINNED DEMO runtime path, NOT #170's code. Therefore no merge on stale/unpinned head; close ONLY as superseded if the owner explicitly establishes that disposition on this card. Pending podman retry (Lane) verifies the same pinned-demo path - evidence must say exactly that.
 
 
-- **Leg-A/Befund (Codex-Lane w113b, #170-Demo-Route):** kein Input-Schema-Mismatch; Workflow-Blob zum letzten funktionierenden Lauf identisch (bbcff8dc6); startup_failure VOR Job-Scheduling (resolve ohne Condition, null Jobs/Logs) = Plattform-Klasse. Leg-B-Supersession streng gated auf Merge von Core #1830 (demo_ref weggelassen=Pin); #170 bleibt open.
+- **Leg-A/Befund (review lane w113b, #170-Demo-Route):** kein Input-Schema-Mismatch; Workflow-Blob zum letzten funktionierenden Lauf identisch (bbcff8dc6); startup_failure VOR Job-Scheduling (resolve ohne Condition, null Jobs/Logs) = Plattform-Klasse. Leg-B-Supersession streng gated auf Merge von Core #1830 (demo_ref weggelassen=Pin); #170 bleibt open.
 
 - **Post-#1830 Leg-B Auftrag (Owner):** erst nachdem Core #1830 mit dem finalen Pin `b41127723e523134a1c14ee3c36cf133237162ce` gemergt ist, die autorisierte `pre-release.yml`-Supersession-Dispatch ausführen: `ref=develop-tip`, `demo_ref` OMITTED (damit der Pin inkl. Demo #174 verwendet wird), `only_gates=atomic,static,config-matrix`. Den terminalen Run und das Ergebnis des `config-matrix`-Gates als Supersession-Witness auf dieser Karte sowie in `evidence/r28-welle6-2026-11-25/170-ci-route/close-proposal.md` dokumentieren. Vor #1830-Merge keine Dispatches/CI-Ausgaben für Leg-B.
 - **Close boundary:** auch bei grünem `config-matrix`-Gate #170 nicht stillschweigend schließen. #170 bleibt offen, bis eine owner-sichtbare Bestätigungszeile in der Kanban-Karte steht; der Close-Proposal hält diese Bedingung und die tatsächliche Run-Evidence fest.
 
 
-- **Lösung (Codex-Lane w116, Übernahme von Worker w111):** Umfang = Core-test-only allow-list beider up-Formen + Seam-Regression; entschieden von w116 nach Mandat; Seam-Test am Diagnosedhead grün, finale Qualifikation nach Hop auf develop inkl. #1828.
+- **Lösung (review the lane, Übernahme von Worker Lane):** Umfang = Core-test-only allow-list beider up-Formen + Seam-Regression; entschieden von Lane nach Mandat; Seam-Test am Diagnosedhead grün, finale Qualifikation nach Hop auf develop inkl. #1828.
 
 
 - Current state, branch, PR and evidence links. Newest first.
 
 ### Takeover closeout (2026-11-24)
 
-- Loesung: Core test-only `up` fixture regression accepted after merge and two exact-head green CI runs; entschieden von Codex-Lane w116 under the Owner mandate of 2026-11-24.
+- Loesung: Core test-only `up` fixture regression accepted after merge and two exact-head green CI runs; entschieden von review the lane under the Owner mandate of 2026-11-24.
 - **Decision:** Core fixture scope is accepted and complete; the separate Demo acceptance lane remains with card 0428-284. BaseHarbor PR [#1827](https://github.com/mcpdev80/baseharbor/pull/1827) merged at `adf43709b8b37cd2b18a6bf4710019d7343d54b4`; source head `83d7c7afc84740b565ff654562a178361c3522c8`, based on develop `08274e67dfd61d65834f5c4bdb4bf6640fa11576`.
 - The final diff is only seven added cases/comments in `cmd/baha/ci_integration_operator_enabled_test.go`, covering `up --yes` and `up --yes --confirm-candidate <digest>` on policy and connectivity fixtures. Existing regression `TestCIIntegrationOperatorAdmitsFiveCoreFixtureFormsOnlyOnConsumerGate` ran in `ci-integration-operator-seam-tests`; PR CI selected Docker and rootless Podman `data-capabilities` gates as well.
 - Exact-head Hosted PR CI runs [45455276409](https://github.com/mcpdev80/baseharbor/actions/runs/45455276409) and [45460654225](https://github.com/mcpdev80/baseharbor/actions/runs/45460654225) both completed successfully on `83d7c7afc84740b565ff654562a178361c3522c8`, with all 35 jobs terminal and zero failures. `PR Selected Checks` succeeded from GitHub Actions integration 15368 in both runs; Docker and Podman selected runtime jobs succeeded.

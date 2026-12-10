@@ -81,6 +81,6 @@ None. This is read-only diagnosis; no tests, builds, Hosted CI runs, runtime wor
 This diagnosis is disjoint from implementation/requalification card 0428-326 and the Owner-only workflow blocker 0428-351. Current witness: PR #1868 head `17f75e697bfbde56b91563b222eecb3f2e2b84cb`; run 46832014022 failed at candidate declaration validation on post-merge base `df7b974c0a3c4dc67d7595465f27bc710509acb8`. Refresh all refs and claims before starting.
 
 
-## Luna-Abnahme nach Flash 3334 — 2026-12-02
+## Coordinator-Abnahme nach Coordinator 3334 — 2026-12-02
 
 Die read-only Diagnose ist angenommen und geschlossen. Sie belegt, dass Run 46832014022 durch den Rebase-Integrationshead die trusted-native Witness-Referenzen verlor; aktuelles `develop` ist weiterhin `df7b974c0a3c4dc67d7595465f27bc710509acb8`, PR #1868 steht OPEN/BEHIND auf `17f75e697bfbde56b91563b222eecb3f2e2b84cb`. Siehe [Diagnosebericht](../evidence/2026-12-02/0428-421-pr1868-gate-diagnosis.md). PO-Disposition: 0428-326 reaktiviert für den normalen Develop-Merge und exakte Hosted-Requalifikation gemäß bestehendem Task-Vertrag.

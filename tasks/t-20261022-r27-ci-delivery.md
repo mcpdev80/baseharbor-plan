@@ -82,7 +82,7 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
 - Dazu wird die gemeinsame Go-/Docker-/Datenbank-Testursache als eigenständiges Arbeitspaket abgegrenzt:
   Ursache, betroffene Gates, Minimalbeispiel und die saubere Trennung von Produktfehler gegen Umgebungsfehler.
 
-## Handoff 2026-11-04 (Lane w128, Korrekturrunde nach Provenanz-Befund)
+## Handoff 2026-11-04 (The lane, Korrekturrunde nach Provenanz-Befund)
 - Kandidat: PR #1377, Zweig work/r27-ci-delivery-dsn, Kopf 029e3ddd522, develop ecbb8854 ist Vorfahr.
 - Geänderte Dateien exakt zwei Integrationstests (internal/database/identity_tenant_resolver_integration_test.go,
   internal/database/tenant_integration_test.go): sie lesen die Verbindung jetzt aus BASEHARBOR_TEST_DATABASE_URL
@@ -93,7 +93,7 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
   er ist mit Beleg geschlossen und der Zweig gelöscht — die Trennung ist damit sauber.
 - Klassifikation über die offenen Kandidaten: 0 Produktfehler, 5 Umgebung, 2 Reihenfolge/Basis in dieser Familie.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1377a, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1377a, verdict REJECT)
 - Sechs von sieben Prüfpunkten bestanden: genau zwei Testdateien, keine fest kodierte Adresse, dieselbe Quelle
   wie das Aufbauskript, eigene Gegenprobe mit unerreichbarem Port wird rot.
 - Offen bleibt der scheingrüne Fall: ohne gesetzte Verbindungsay Variable werden beide Prüfungen übersprungen

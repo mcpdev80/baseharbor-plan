@@ -80,6 +80,6 @@ Link the report, measured develop SHA, and one bounded recommendation. This diag
 H-V42 finding F5 identified the `context.Background()` diagnostic at `internal/traces/tempo.go:360`; current develop `64a16557d2a1493a15acbb8dffb464866c2471ee` still contains it. This is separate from task 0428-314, which audited cancellation-resource leaks and was dropped because the cited per-attempt contexts were already canceled.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Die Diagnose ist angenommen und geschlossen. `Driver.Verify` leitet den Diagnose-Probe-Context aus dem Caller-Context ab und propagiert Cancellation; `context.Background()` betrifft nur den separaten, auf 15 Sekunden begrenzten Provisionierungsfehler-Pfad. Keine Produktänderung und kein Folgeauftrag: die optionale Entry-Guard wäre nur eine redundante Frühprüfung, da die nachfolgende HTTP-Probe den bereits beendeten Context ohnehin respektiert. Dieses Ergebnis schließt ausschließlich die Diagnosekarte, nicht den übrigen H-V42-Befund. Quelle: `evidence/2026-12-02/0428-399-hunt42-tempo-diagnosis.md`.

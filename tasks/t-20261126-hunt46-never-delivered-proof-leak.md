@@ -70,7 +70,7 @@ PR #1924 / task 0428-367 is merged to develop, so the recorded candidate-only di
 - The original same-PR proposal listed both `app_runtime_retirement.go` and W341. Current Develop `67b33edca4d39848231b30fe68dcf632d52f5367` already has the exact trusted row for `app_runtime_retirement.go` with Docker/Podman data-capabilities and guided surfaces, `runtime_specific: true`; do not add that row again.
 - Keep the already authorized `source.cmd_baha_w341_never_delivered_retire_proof_test_go` (`cmd/baha/w341_never_delivered_retire_proof_test.go`) as the only new candidate row, with the existing Docker and Podman data-capabilities surfaces and `runtime_specific: true`. No other new mapping is authorized.
 - Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. At the time of this directive the trusted-base planner fix was still in progress; it later landed through #1953 as recorded below.
-- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Coordinator coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
 - Historical wait condition: fresh Hosted qualification was held until the trusted-base planner fix was available. That fix is now integrated; the current #1868 candidate still needs ordinary current-Develop integration and exact-head qualification by its PR owner. Preserve prior evidence and avoid repeated unchanged runs.
 
 ## Acceptance
@@ -102,11 +102,11 @@ Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lif
 
 - Plan PR #189 remains OPEN at head a20abbcf29fc486cb12a93afa413d5aec4d3808a. Its Akte records a local prework hop only, with no hosted product run, push, or merge; it reports two uncatalogued cmd/baha sources. This receipt carries that finding and leaves #189 open; it does not claim #1868 is qualified.
 
-V2 claim published after live API, open PR #1868 head 57320af6949eaf8fc450205da87a4f6ba7166324, and develop 6944e8761af6f07b801f55e39bb9a5409226c10b verification; waiting for Flash GO before product changes.
+V2 claim published after live API, open PR #1868 head 57320af6949eaf8fc450205da87a4f6ba7166324, and develop 6944e8761af6f07b801f55e39bb9a5409226c10b verification; waiting for Coordinator GO before product changes.
 
 Review-Beschluss: unabhängige technische Review freigegeben, keine Acceptance oder Merge-Freigabe. PR #1868 auf Head 42f2e204f25f6de195fdc5b8b854ffcbbffc3f0a; Run 46271217587 auf exaktem Head, Trusted Plan und PR Selected Checks rot. Pflicht-CI bleibt offen; Owner-Queue OQ-6.
 
-Worker-END von Flash gegen Remote-Head 856eeb93e1 und beide Hosted-Runs verifiziert; die 321 Basiszeilen bleiben bytegleich, zwei eigene Zeilen ergänzt. Trusted Plan ist weiterhin rot (OQ-6). Status review zur unabhängigen Kandidatenprüfung, keine Acceptance.
+Worker-END von Coordinator gegen Remote-Head 856eeb93e1 und beide Hosted-Runs verifiziert; die 321 Basiszeilen bleiben bytegleich, zwei eigene Zeilen ergänzt. Trusted Plan ist weiterhin rot (OQ-6). Status review zur unabhängigen Kandidatenprüfung, keine Acceptance.
 
 ## Historical evidence preserved — 2026-11-30
 
@@ -118,23 +118,23 @@ Plan PR [#133](https://github.com/mcpdev80/baseharbor-plan/pull/133) was closed 
 
 ## Historical pre-work report retained — 2026-11-30
 
-Plan #189 head `a20abbcf29fc486cb12a93afa413d5aec4d3808a` contains the historical w382 pre-work report, now preserved verbatim at [w382 original report](../evidence/2026-11-30/plan-189/w382-original-akte.md). Its planner output concerns product #1868 head `57320af6949eaf8fc450205da87a4f6ba7166324` and historical develop `ea5218d72e263f21e79853b679af50074dab8c25`; it is not a current CI result. The historical claim that an Owner release-label authorization and separate baseline catalog change are mandatory is superseded by the same-PR policy and current #1894 implementation. The other changed report carries formatting-only changes; old task and generated-view snapshots must not overwrite current main. Preserve product PR #1868, its current owner/status, and all existing acceptance requirements. Retaining this report does not qualify or accept the product PR.
+Plan #189 head `a20abbcf29fc486cb12a93afa413d5aec4d3808a` contains the historical Lane pre-work report, now preserved verbatim at [Lane original report](../evidence/2026-11-30/plan-189/w382-original-akte.md). Its planner output concerns product #1868 head `57320af6949eaf8fc450205da87a4f6ba7166324` and historical develop `ea5218d72e263f21e79853b679af50074dab8c25`; it is not a current CI result. The historical claim that an Owner release-label authorization and separate baseline catalog change are mandatory is superseded by the same-PR policy and current #1894 implementation. The other changed report carries formatting-only changes; old task and generated-view snapshots must not overwrite current main. Preserve product PR #1868, its current owner/status, and all existing acceptance requirements. Retaining this report does not qualify or accept the product PR.
 
 Plan [#189](https://github.com/mcpdev80/baseharbor-plan/pull/189) was closed as superseded after the original report was retained on main in `e4fc0640a`. Its unchanged head `a20abbcf29fc486cb12a93afa413d5aec4d3808a` and branch remain available. This closes only the historical Plan pre-work PR; product #1868 remains open and unaccepted.
 
 
-## Luna correction-round dispatch — 2026-12-01
+## Coordinator correction-round dispatch — 2026-12-01
 
-Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1868 head `856eeb93` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from w476 is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1868 branch, then normal push and exact-head Hosted checks. Preserve the task’s exact row-only catalog scope; conflicts mean abort/STOP. No acceptance or merge.
+Owner CI PR #1894 is merged (`5d7386ffed4531afe264a4195271cd19f9c5cb73`) and current develop is `59205b274d004dc7c71bd6e114660e9c73440267`. The old #1868 head `856eeb93` is behind and its Trusted Plan/PR Selected Checks failed before this trusted-base fix. Fresh CLAIM_READY from Lane is verified; authorize only one normal `git merge origin/develop` transport onto the existing #1868 branch, then normal push and exact-head Hosted checks. Preserve the task’s exact row-only catalog scope; conflicts mean abort/STOP. No acceptance or merge.
 
 
-## Luna disposition — wait on 0428-367 dispatcher correction — 2026-12-01
+## Coordinator disposition — wait on 0428-367 dispatcher correction — 2026-12-01
 
-Worker w476 completed the ordinary develop merge and exact-head run, but required checks failed because the candidate-only dispatcher treated two trusted-base native gates as missing candidate declarations. The durable run and code-path diagnosis are in [0428-326 sync evidence](../evidence/2026-12-01/0428-326-sync.md). Park this card on 0428-367; when that fix is accepted, the existing PR owner must merge current develop normally and qualify the new exact head. No acceptance or merge.
+Worker Lane completed the ordinary develop merge and exact-head run, but required checks failed because the candidate-only dispatcher treated two trusted-base native gates as missing candidate declarations. The durable run and code-path diagnosis are in [0428-326 sync evidence](../evidence/2026-12-01/0428-326-sync.md). Park this card on 0428-367; when that fix is accepted, the existing PR owner must merge current develop normally and qualify the new exact head. No acceptance or merge.
 
-2026-12-02 PO disposition from Flash handoff 2819: w601 END_DONE and lane released; code/tests are present. Do not review or accept until the OQ-6 candidate gate failure is corrected and exact-head Hosted checks pass.
+2026-12-02 PO disposition from worker handoff 2819: Lane END_DONE and lane released; code/tests are present. Do not review or accept until the OQ-6 candidate gate failure is corrected and exact-head Hosted checks pass.
 
-2026-12-02 PO disposition from Flash handoff 2819: w601 END_DONE and lane released; product code/tests are present. No review or acceptance until the required executable declarations exist and exact-head Hosted checks pass.
+2026-12-02 PO disposition from worker handoff 2819: Lane END_DONE and lane released; product code/tests are present. No review or acceptance until the required executable declarations exist and exact-head Hosted checks pass.
 
 
 ## PO-Disposition after 0428-421 diagnosis — 2026-12-02

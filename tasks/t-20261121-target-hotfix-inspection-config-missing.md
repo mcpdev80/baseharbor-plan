@@ -44,7 +44,7 @@ superseded_by: ""
 **Source:** 
 <!-- /generated:links -->
 
-Source: CODEX-REVIEW `evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md` (P2, logged failure lines).
+Source: REVIEW `evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md` (P2, logged failure lines).
 
 ## Goal
 

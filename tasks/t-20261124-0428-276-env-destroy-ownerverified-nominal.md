@@ -70,4 +70,4 @@ PR #1824 ready at bcfb13dc1; exact-head run 45383351496 PR Selected Checks pass
 
 PR #1824 ready at bcfb13dc1; exact-head run 45383351496 PR Selected Checks pass
 
-merged by CODEX-MERGE; merge commit 2b9a2c6d (11:59:36Z), run 45383351496 green incl docker+podman coreless-lifecycle. OwnerVerified = genuine per-deployment VerifyDeploymentOwner re-check; fail-closed guard.
+merged by MERGE; merge commit 2b9a2c6d (11:59:36Z), run 45383351496 green incl docker+podman coreless-lifecycle. OwnerVerified = genuine per-deployment VerifyDeploymentOwner re-check; fail-closed guard.

@@ -49,7 +49,7 @@ Einzelschritte in der referenzierten hunt-akte (befund-1.md); Umsetzung als norm
 
 ## Handoff - 2026-11-17
 
-**ZWEIFEL — returned to the queue without product changes.** The develop-wide absence of alert-rule registration is confirmed by the hunt evidence and current develop source, but the overlapping implementation is already owned by 0428-073 / PR #1613, which is still a draft and has not merged. Avoid a second alert-evaluator write set. This card now depends on 0428-073 and can be reassessed after that task is accepted. No product branch, commit or PR was created. Codex hands this lane to the next release-blocking Ready card 0428-113, the repeated Docker Loki log-ingestion timeout.
+**ZWEIFEL — returned to the queue without product changes.** The develop-wide absence of alert-rule registration is confirmed by the hunt evidence and current develop source, but the overlapping implementation is already owned by 0428-073 / PR #1613, which is still a draft and has not merged. Avoid a second alert-evaluator write set. This card now depends on 0428-073 and can be reassessed after that task is accepted. No product branch, commit or PR was created. review worker hands this lane to the next release-blocking Ready card 0428-113, the repeated Docker Loki log-ingestion timeout.
 
 
 ## Resolution — 2026-11-21

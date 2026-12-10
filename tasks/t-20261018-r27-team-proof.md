@@ -79,7 +79,7 @@ The acceptance cannot be met as stated because the callable shared-deployment pa
 3. Without one shared server-owned identity, the dependent acceptance items are not callable over a local Docker Core either: concurrent mutation serialization on the same deployment, stale-approval rejection against the same pending deployment, lost response/management restart without duplicate mutation, and revoking A while preserving B (the `baha workstation revoke` surface is Keycloak/OpenBao+Postgres-backed Core-host administration, `cmd/baha/workstation_command.go` `openWorkstationAuthority`, not present on the fixture's Coreless app Target).
 4. The 2026-11-21 reopening correctly withdrew the prior evidence: the existing `TestClientCommandsTwoHomesSameDeploymentPrecedence` (Core PR mcpdev80/baseharbor#1420, registered in `scripts/pr-go-unit-shard.py` REQUIRED_CLIENT_TESTS) asserts per-home server-assigned IDs and its own comment concedes IDs are per-home; the round-1 Docker witness recorded two distinct IDs. A Demo `tests/team-authority` fixture using only the accepted predecessor interfaces can reproduce that witness — i.e. an assertion of distinct IDs — but cannot satisfy "B observes the same server-assigned IDs".
 
-Requested disposition: Coordinator/Codex to either (a) extend the card scope/ownership to add the Core-side shared-deployment attachment seam (product change in mcpdev80/baseharbor, with the Demo two-client fixture then exercising it), or (b) amend the acceptance wording, or (c) confirm an existing supported attachment interface I should target. Saved work location: no product changes; probe witnesses in this session's handoff detail and worker log.
+Requested disposition: Coordinator/review worker to either (a) extend the card scope/ownership to add the Core-side shared-deployment attachment seam (product change in mcpdev80/baseharbor, with the Demo two-client fixture then exercising it), or (b) amend the acceptance wording, or (c) confirm an existing supported attachment interface I should target. Saved work location: no product changes; probe witnesses in this session's handoff detail and worker log.
 
 ## Reopened for acceptance gap — 2026-11-21
 
@@ -89,7 +89,7 @@ The prior review accepted the two-home evidence, but the stated acceptance requi
 
 Two concurrent independent workstation sessions, revocation isolation and multi-user authority stress acceptance move to v0.4.28. v0.4.27 still requires real single-workstation authenticated management, ownership and denial proof.
 
-No implementation/acceptance is inferred; original stable card_number remains unchanged. Complete this through the normal v0.4.28 Coordinator/Worker/Codex merge process and current native tests.
+No implementation/acceptance is inferred; original stable card_number remains unchanged. Complete this through the normal v0.4.28 Coordinator/Worker/review worker merge process and current native tests.
 
 ## Historical harvest PR disposition — 2026-11-30
 

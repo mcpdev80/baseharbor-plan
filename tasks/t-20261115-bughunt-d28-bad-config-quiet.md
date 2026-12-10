@@ -71,6 +71,6 @@ BF-05 (daemon): corrupted config file is silently ignored. Found on develop 0e9c
 
 - Current state, branch, PR and evidence links. Newest first.
 
-merged 04:08:30Z als 8db0d9bdf (Luna CODEX-MERGE batch22, identity-check delta=develop-only)
+merged 04:08:30Z als 8db0d9bdf (Coordinator MERGE batch22, identity-check delta=develop-only)
 
-merged 04:08:30Z als 8db0d9bdf (Luna CODEX-MERGE batch22, identity-check delta=develop-only)
+merged 04:08:30Z als 8db0d9bdf (Coordinator MERGE batch22, identity-check delta=develop-only)

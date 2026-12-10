@@ -75,7 +75,7 @@ Read-only source and existing-test inspection only. No tests, builds, CI runs, P
 
 Link the report, measured develop SHA, rotation-state trace, and timeout disposition. This diagnosis does not authorize implementation, acceptance, or merge.
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Die 45-s-Prüfung ist eine sekundäre, caller-bound Frist. Bei Timeout meldet der Pfad den Fehler und rollt vor Retirement sicher auf die alte gültige Identität zurück; kein Teil-Rotationszustand oder irreführender Erfolg. Eine Anpassung für langsamere, aber schließlich erfolgreiche Gateways ist eine optionale Resilienzverbesserung ohne belegten Defekt und bleibt außerhalb des v0.4.28-Auftrags. Quelle: `evidence/2026-12-02/0428-405-credential-rotation-timeout-audit.md`.
 

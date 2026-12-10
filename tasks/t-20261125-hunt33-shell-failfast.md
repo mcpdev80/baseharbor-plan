@@ -94,7 +94,7 @@ The requested source-path comparison is complete. `context_terminal_test.go:460-
 - Evidence target: `evidence/2026-12-01/0428-301-shell-failfast.md`. Commit the read-only report on baseharbor-plan and hand off the measured SHA and file:line evidence.
 
 
-## Luna-Disposition — 2026-12-01
+## Coordinator-Disposition — 2026-12-01
 
 The latest read-only evidence corrects the prior disposition: the fail-fast commit is on an unmerged feature branch and the test/setup are absent from current develop/main. Current mainline behavior is unproven. Hold for explicit Maintainer disposition; if restored, CI shell provisioning is a separately authorized `.github/**` change. No tests or implementation are authorized by this diagnostic. See [current-mainline report](../evidence/2026-12-01/0428-301-shell-failfast.md).
 

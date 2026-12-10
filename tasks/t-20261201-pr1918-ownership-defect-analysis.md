@@ -75,12 +75,12 @@ Resolve the current ownership UNKNOWN around PR #1918 / task 0428-292 and refres
 Dispatch after publication and unique claim verification. Report exact PR/develop SHAs, live session/worktree result, terminal run/job evidence, file:line boundaries, and one narrow recommendation. No code change, CI run, or PR action.
 
 
-## Luna-Disposition nach Worker-Handoff 1650 — 2026-12-01
+## Coordinator-Disposition nach Worker-Handoff 1650 — 2026-12-01
 
 Der read-only Bericht ist in Plan-Evidence gesichert. Er belegt: `codex-ci-backlog` hat keine Remote-Ref, keine Live-Session oder Worktree hält den PR-Head; #1918 ist ein herrenloser konservierter Kandidat. Der Podman-Fehler liegt auf dem Readiness-Pfad mit `services=[]`; Docker besteht denselben Kandidaten-Gate-Test. Die Clean-up-Abweichung ist nachgelagert. Die Produktions-Apply-/Consent-Dateien bleiben durch 0428-360 und Owner-Scope geschützt; #1884 und Katalog-PRs überlappen.
 
-Nächster Schritt ist ausschließlich die read-only Auswertung der bestehenden PR-Artefakte und des Podman Observe-/Readiness-Pfads in Folgekarte 0428-374. Kein CI-Lauf, keine PR-Aktion und keine Produktänderung. 0428-360 bleibt blockiert bis zur expliziten Scope-Entscheidung; kein Owner-Freigabepunkt wird vorweggenommen. Diese Diagnose bleibt `planned` unter Luna zur PO-Disposition, da read-only Tasks ohne PR nicht in `review` überführt werden können.
+Nächster Schritt ist ausschließlich die read-only Auswertung der bestehenden PR-Artefakte und des Podman Observe-/Readiness-Pfads in Folgekarte 0428-374. Kein CI-Lauf, keine PR-Aktion und keine Produktänderung. 0428-360 bleibt blockiert bis zur expliziten Scope-Entscheidung; kein Owner-Freigabepunkt wird vorweggenommen. Diese Diagnose bleibt `planned` unter Coordinator zur PO-Disposition, da read-only Tasks ohne PR nicht in `review` überführt werden können.
 
-## Luna-Abschluss — PO-Disposition 2026-12-01
+## Coordinator-Abschluss — PO-Disposition 2026-12-01
 
 Der Read-only-Bericht und die PO-Disposition sind veröffentlicht; Ownership bleibt für Produktänderungen UNKNOWN/geschützt. Diese Annahme schließt nur den Diagnoseauftrag, nicht PR #1918.

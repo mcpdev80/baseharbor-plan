@@ -73,7 +73,7 @@ Every raw `os.Setenv` call in a `_test.go` file carries a paired restore (`t.Set
 - `source.cmd_baha_test_environment_audit_test_go` (`cmd/baha/test_environment_audit_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
 - `source.internal_telemetry_otlp_test_go` (`internal/telemetry/otlp_test.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
 - Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
-- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
+- Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Coordinator coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
 - Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
 
 ## Acceptance
@@ -108,13 +108,13 @@ Every raw `os.Setenv` call in a `_test.go` file carries a paired restore (`t.Set
 
 ## Handoff
 
-- State: planned (intake pour). No candidate commit, no PR, no `.github` change. Reproduced vs develop tip `99d9ddebcfb6cbd107ec45a6ad5ca6656c04ac82`. Full source: akte [w197-0428-224-intake](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv51-config-env/w197-0428-224-intake.md).
+- State: planned (intake pour). No candidate commit, no PR, no `.github` change. Reproduced vs develop tip `99d9ddebcfb6cbd107ec45a6ad5ca6656c04ac82`. Full source: akte [the lane](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle6-2026-11-27/bughunt-hv51-config-env/w197-0428-224-intake.md).
 
 V2 pool refill: prior owner lane-0428-192-hunt-v51-testenv has no live session, worktree, remote branch or PR. Clear stale owner before fresh isolated dispatch; existing test-only scope remains unchanged.
 
-V2-Claim: Dauerhaftes CLAIM_READY von w410 (Handoff 37) bestätigt; Live-Session verifiziert. Produktänderungen erst nach Flash-GO und unabhängiger Prüfung von Owner und Status. .github/** bleibt außerhalb des Scopes.
+V2-Claim: Dauerhaftes CLAIM_READY von Lane (Handoff 37) bestätigt; Live-Session verifiziert. Produktänderungen erst nach Coordinator-GO und unabhängiger Prüfung von Owner und Status. .github/** bleibt außerhalb des Scopes.
 
-Review candidate at exact head 3943abdc60. Flash verified the two runs 46276187452 and 46278980349: 11 gates pass; Trusted Plan and PR Selected Checks remain blocked by the trusted-base catalog finding OQ-6, not by product test failures. Evidence is published in the linked akte. No acceptance or merge implied.
+Review candidate at exact head 3943abdc60. Coordinator verified the two runs 46276187452 and 46278980349: 11 gates pass; Trusted Plan and PR Selected Checks remain blocked by the trusted-base catalog finding OQ-6, not by product test failures. Evidence is published in the linked akte. No acceptance or merge implied.
 
 ## Exact qualification — 2026-12-04
 

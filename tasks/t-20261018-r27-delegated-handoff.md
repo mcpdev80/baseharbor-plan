@@ -90,6 +90,6 @@ exakten kopf, akte round-3.md auf origin/main. Neue statuszelle (leere digeste+l
 true-flag) diskriminiert den validate-aufruf SELBST: ein-zeilen-mutante => NUR diese zelle rot (+42
 diff-beleg), gegenprobe gruen, regressionen gruen.
 
-## Gemerged 2026-11-06 (CODEX-MERGE nach 1399c ACCEPT): kandidat 5074b69ea03, develop af3491889ec.
+## Gemerged 2026-11-06 (MERGE nach 1399c ACCEPT): kandidat 5074b69ea03, develop af3491889ec.
 Dritte Runde noetig weil 1399b die diskriminierungslose schutzfunktion entlarvte; jetzt traegt die
 null-beweis-statuszelle den validate-aufruf allein.

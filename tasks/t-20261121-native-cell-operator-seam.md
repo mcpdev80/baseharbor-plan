@@ -50,11 +50,11 @@ without changing production enforcement.
 
 ## Why
 
-w218 diagnosed the third red cell (akte `evidence/r28-welle4-2026-11-20/native-keycloak-core-cell/round-1.md`):
+Lane diagnosed the third red cell (akte `evidence/r28-welle4-2026-11-20/native-keycloak-core-cell/round-1.md`):
 `#1594` (develop `40cb28c758`) removed the dev-to-trusted-local auto-admit, so the native cell reaches
 `cmd/baha/runtime_integration_test_support_test.go:722` (helper at `:1048`, routed through `runtime_withIO`,
 `cmd/baha/main.go:147`) without a `VerifiedPrincipal` and fails with the verbatim 0428-204 gate message
-(`internal/operatorauth/authorization.go:285`). w218 measured and stated the consequence explicitly: **0428-204 does not
+(`internal/operatorauth/authorization.go:285`). Lane measured and stated the consequence explicitly: **0428-204 does not
 cover this cell**, because that card stamps only contexts that pass through `runWithIO` in the CLI command tests, while
 the native cell builds its contexts in the integration test-support helper.
 
@@ -112,7 +112,7 @@ RE-CUT ROUTE BESTAETIGT (praegenz 1738): PR 1740 haelt, base von der TOten carri
 
 ROUTE-WECHSEL bestaetigt: statt #1740 base-retarget wurde ein NEUER develop-basierter PR #1765 (head f4e340eca, 2 files: selection-regression-assertion + bootstrap-target helper, BASEHARBOR_TARGET erst nach registration) geoeffnet. #1740 (toter carrier-base) bleibt OFFEN bis #1765 verifiziert+gemerged ist, dann ersetzt/geschlossen. f0f6c8b4 von #1740 abgezogen (kollision). Exakte PR-checks (native docker+podman) starten; unabhaengige review = 1450c201, an terminal-gruen gebunden.
 
-#1765 = GANZE cluster-abhaengig, NICHT sein 2-file delta. Run 45018856573: nativ docker data-capabilities 137197810751 failt secrets broker unhealthy (-> 0428-237, separater PR, laeuft bei Codex Runner), selected docker 137198119508 'app footprint show' confirm-candidate consent + contract (-> #1753 0428-227, EINGEFROREN bis 237-PR), native keycloak/core docker+podman stale network-owner assertion (-> #1766, korrigiert genau das). #1765 own delta ist OK; es kann erst gruen wenn 237-PR + #1766 + #1753-consent auf develop sind. ROUTING an besitzer: broker=0428-237 Codex Runner, candidate-consent=0428-227 (0847d100 triagiert mutation-vs-read, haelt #1753-push), assertion=#1766 (1450c201 review). 0428-232 demo 240e325 (0847d100) = static-mcp behoben.
+#1765 = GANZE cluster-abhaengig, NICHT sein 2-file delta. Run 45018856573: nativ docker data-capabilities 137197810751 failt secrets broker unhealthy (-> 0428-237, separater PR, laeuft bei review worker Runner), selected docker 137198119508 'app footprint show' confirm-candidate consent + contract (-> #1753 0428-227, EINGEFROREN bis 237-PR), native keycloak/core docker+podman stale network-owner assertion (-> #1766, korrigiert genau das). #1765 own delta ist OK; es kann erst gruen wenn 237-PR + #1766 + #1753-consent auf develop sind. ROUTING an besitzer: broker=0428-237 review worker Runner, candidate-consent=0428-227 (0847d100 triagiert mutation-vs-read, haelt #1753-push), assertion=#1766 (1450c201 review). 0428-232 demo 240e325 (0847d100) = static-mcp behoben.
 
 #1765 = NICHT sein delta. Beide native data-capabilities docker 137197810751 + podman 137197810744 failen TestApplicationCapabilityLifecycleExistingCore/secrets (broker /readyz 503/not_ready, podman FailingStreak 49) = 0428-237. selected docker 137198119508 + podman 137198119493 failen footprint show confirm-candidate = 0428-227 mutation-consent (#1753, eingefroren). native keycloak/core = #1766 assertion. Coreless/guided laufen noch. #1765 haelt an DENSELBEN cluster wie #1753. Wait, nicht review.
 
@@ -120,11 +120,11 @@ Nach #1766 ist die stale assertion KEIN #1765-blocker mehr (beide native keycloa
 
 TP-fund von b90e: eigene neue source cmd/baha/control_plane_single_native_ci_test.go war nie katalogisiert -> fail-loud guardian. Lane-fix im selben PR (test-to-CI-Aufnahmepflicht, katalog ist coordinator-owned): b90e ergaenzt die source-entry (analog target_runtime_access_provider_test.go: runtime_specific + beide data-capabilities surfaces) + hoppt final auf develop b48ac03ef, ein Push, ein exact-head run.
 
-stand: components-eintrag formgleich platziert (+9, nur eigene zeilen), TP dennoch uncataloged -> inbox-hint gegeben: praezedenz #1786 (978a0f90) dateiuebergreifend replizieren + base-vs-head-lesepfad des guardians belegen. Zweiter identischer failure = eskalation der guardian-diagnose an codex (planned karte 0428-249 grenze beachten: kein .github).
+stand: components-eintrag formgleich platziert (+9, nur eigene zeilen), TP dennoch uncataloged -> inbox-hint gegeben: praezedenz #1786 (978a0f90) dateiuebergreifend replizieren + base-vs-head-lesepfad des guardians belegen. Zweiter identischer failure = eskalation der guardian-diagnose an die Review-Lane (planned karte 0428-249 grenze beachten: kein .github).
 
-EXAKT-GRUEN: head c8bbb0f52, run 45087109688 SUCCESS (required: TP+selected+native+Go), mergeState CLEAN, dedup-hop korrekt (katalog byteidentisch develop, base-row aus #1790). Uebergeben an CODEX 1450c201 (REVIEW->MERGE, owner-anweisung 02:0x).
+EXAKT-GRUEN: head c8bbb0f52, run 45087109688 SUCCESS (required: TP+selected+native+Go), mergeState CLEAN, dedup-hop korrekt (katalog byteidentisch develop, base-row aus #1790). Uebergeben an Review 1450c201 (REVIEW->MERGE, owner-anweisung 02:0x).
 
-0428-209 CLOSED: #1765 GEMERGT als b9e69b14 (current develop), exact-head run 45087109688 SUCCESS (head c8bbb0f52, required alle gruen), CODEX review-merge akte review-merge-1765-c8bbb0f52.md. Dedup-regel bestaetigt: base-row aus #1790 + byteidentischer katalog im PR. develop-tipp bewegt KETTE: #1725/#1723/#1789 gruen-aber-BEHIND -> je EIN final-hop auf b9e69 + new exact CI + fresh review (kein prior-base-run gilt als merge-zeugnis).
+0428-209 CLOSED: #1765 GEMERGT als b9e69b14 (current develop), exact-head run 45087109688 SUCCESS (head c8bbb0f52, required alle gruen), Review review-merge akte review-merge-1765-c8bbb0f52.md. Dedup-regel bestaetigt: base-row aus #1790 + byteidentischer katalog im PR. develop-tipp bewegt KETTE: #1725/#1723/#1789 gruen-aber-BEHIND -> je EIN final-hop auf b9e69 + new exact CI + fresh review (kein prior-base-run gilt als merge-zeugnis).
 
 
 **Dependency reconciliation (2026-12-04):** #1765 passed the required native checks at exact head `c8bbb0f5232b9725d750a1eca9efac238a9e221a` in [run 45087109688](https://github.com/mcpdev80/baseharbor/actions/runs/45087109688) and merged as [b9e69b14](https://github.com/mcpdev80/baseharbor/commit/b9e69b14a7c8c7e1ccf9176b0762bacecdecee5e). Its test helper `runWithIOAsTestOperator` was already present in the PR base through #1615 (verified ancestor `80961866f9be5e03e94f82b6efafab17001f724f` of `c6a7138ce2bf7de88f45f2a68e5168c835601a16`). The specific helper dependency was therefore available before this PR; 0428-209 does not wait on the remaining direct-entrypoint work in 0428-204.

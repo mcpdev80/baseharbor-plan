@@ -77,7 +77,7 @@ gegenprobe gruen, zusammenbau echt, red-first belegt.
 KONTO aktivieren (lookup-leer-zweig); (2) der eingreichte 'mutante' war keine echte quellcode-mutation.
 Rezept in review-1397a.md zeilen 21-22.
 
-## Stand r2 (w211): inhalt fertig + basis-refresh gemessen (head 44e18f1b43d, vorfahr rc=0, akte
+## Stand r2 (Lane): inhalt fertig + basis-refresh gemessen (head 44e18f1b43d, vorfahr rc=0, akte
 auf main). HOSTED zweimal ROT an ANDEREN zeilen (:363 am alten, :247 am neuen kopf), lokal alles gruen,
 identityprovider- paket in BEIDEN laeufen gruen, internal/development byte-identical — dieselbe
 zeitlimitierte kur-erkrankung, die kur-r7 gerade heilt (praeszedenz w207-gleichbehandlung). REZEPT NACH

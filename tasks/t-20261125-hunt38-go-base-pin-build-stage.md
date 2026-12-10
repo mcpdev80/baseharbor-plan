@@ -68,19 +68,19 @@ Pin the sole unpinned Go build-stage image in `deploy/control-plane/Dockerfile` 
 
 - Reviewed candidate before rework: PR #1898 head `c2886fe2a1988fb63dc616f4cd89891d9cf4e534`; prior exact-head run `46306891178` succeeded.
 - Current PR head `3355ea80e1519106cf37fc28d8decb19705aac04` is not a descendant of the reviewed head (GitHub compare reports divergent history). The current PR diff contains broad `.github/**` workflow edits outside this card, plus commits `trigger PR-ci on e13874675` and `nudge PR-ci e13874675 head`; workflow_dispatch runs `46310376414` and `46310394900` were cancelled.
-- Flash issued STOP/QUESTION; the latest pane snapshot shows the stop instruction and no later command. At that time the instruction was to keep PR #1898 open and preserve its worktree, refs and logs. This is historical hold context; the PR was later closed unmerged and the replacement completed through #1944.
+- Coordinator issued STOP/QUESTION; the latest pane snapshot shows the stop instruction and no later command. At that time the instruction was to keep PR #1898 open and preserve its worktree, refs and logs. This is historical hold context; the PR was later closed unmerged and the replacement completed through #1944.
 
 ## Historical handoff — 2026-11-29
 
-- Worker END and remote head were verified by Flash. At that time PR #1898 remained open and unmerged; review was pending exact-head evidence refresh and independent final review. PR #1898 was later closed unmerged; see final product completion below.
+- Worker END and remote head were verified by Coordinator. At that time PR #1898 remained open and unmerged; review was pending exact-head evidence refresh and independent final review. PR #1898 was later closed unmerged; see final product completion below.
 
 ## Task
 
 Cast from hunt H-V38 (akte evidence/r28-welle6-2026-11-26/bughunt-hv38-artifact-pins/ on origin/main, anchor a87da7d1): F4 REAL - build-stage base image (Go) at Dockerfile:1 unpinned (tag-only). Pin to explicit version+digest; keep build behavior; regression via existing image tests. Cross-reference F5 (setup-node@v6 SHA pinning) = DUPLICATE of existing card t-20261125-hunt33-setup-node-sha-pin (owner-scope) - cite, do not re-cast.
 
-## Historical Flash freeze evidence — 2026-11-29
+## Historical Coordinator freeze evidence — 2026-11-29
 
-Flash recorded the exact remote head and found `merge-base c2886fe2a..FETCH_HEAD` failed (rc=1). The worktree was then reported at head `3355ea80e`; the prior evidence path appeared staged for deletion alongside an untracked evidence directory. Flash did not reset, restore, clean, or push. The then-current hold directed preserving the worktree and refs. PR #1898 was later closed unmerged and the replacement completed through #1944; this freeze is historical.
+Coordinator recorded the exact remote head and found `merge-base c2886fe2a..FETCH_HEAD` failed (rc=1). The worktree was then reported at head `3355ea80e`; the prior evidence path appeared staged for deletion alongside an untracked evidence directory. Coordinator did not reset, restore, clean, or push. The then-current hold directed preserving the worktree and refs. PR #1898 was later closed unmerged and the replacement completed through #1944; this freeze is historical.
 
 ## Historical read-only recovery assessment — 2026-11-30
 

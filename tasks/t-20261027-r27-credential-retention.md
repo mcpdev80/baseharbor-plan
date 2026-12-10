@@ -45,7 +45,7 @@ Native credential retention with an explicit provenance decision on the switch-b
 
 ## Context: cmf23 findings C1 and C2 (P1)
 
-Source: Codex review verdict cmf23 on `baseharbor#1077` (reviewed head `a39e6bf5`), where switch-back restores backend credential values without any provenance check (C1) and the resulting credential placement transitions leave impact-consent state stale against the credentials the runtime actually uses (C2). Both findings stay unaddressed today because develop carries no retention path at all.
+Source: Independent review verdict cmf23 on `baseharbor#1077` (reviewed head `a39e6bf5`), where switch-back restores backend credential values without any provenance check (C1) and the resulting credential placement transitions leave impact-consent state stale against the credentials the runtime actually uses (C2). Both findings stay unaddressed today because develop carries no retention path at all.
 
 ## Scope
 
@@ -77,7 +77,7 @@ Source: Codex review verdict cmf23 on `baseharbor#1077` (reviewed head `a39e6bf5
   MERGED into develop as squash `3431b22c94b068f15f9bd7b31b9f87e846200f0f`
   (mergedAt 2026-10-27T03:10:34Z), so the earlier review state resolves to
   accepted/closed. Evidence: root repo `evidence/board-2026-10-26/z3-credential-retention.md`
-  (implementation + green local checks), `z5-reviews-1096.md` (independent CODEX-REVIEW
+  (implementation + green local checks), `z5-reviews-1096.md` (independent REVIEW
   of head `b7b21dad`), `z7-covmap.md` (coverage mapping landed on the PR branch) and
   `z18-pr3-plan.md` (planning note). Resolution string "merged squash 3431b22c" is
   recorded here because the schema resolution field is the enum

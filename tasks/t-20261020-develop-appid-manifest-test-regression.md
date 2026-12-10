@@ -68,7 +68,7 @@ Delegated Maintainer accepts this contract on final Core `3e27497b4ef7b567858ba6
 
 ### 2026-10-24 — #1046 source tests pass (q118/cmf10), qualifier PR serialized after C/D (board sync round 5, mission f60)
 
-- Live gh re-check: #1046 (`fix/f27-appid-env-robust`) OPEN/BEHIND at head `1ec67f8d`, reviewDecision=REVIEW_REQUIRED; develop anchor `65aa063e`. Source tests pass per q118 with Codex verdict cmf10 (`evidence/board-2026-10-24/q118-1046runtime.md`, `codex-verdict-1046-runtime.md`).
+- Live gh re-check: #1046 (`fix/f27-appid-env-robust`) OPEN/BEHIND at head `1ec67f8d`, reviewDecision=REVIEW_REQUIRED; develop anchor `65aa063e`. Source tests pass per q118 with review worker verdict cmf10 (`evidence/board-2026-10-24/q118-1046runtime.md`, `codex-verdict-1046-runtime.md`).
 - The remaining #1046 qualifier PR stays serialized after the C/D chain (#1060/#1056 correction order); no new review verdict on the current head exists yet. Card state remains REVIEW — no acceptance instance has acted; the final `TestRepositoryWorkflowRealLifecycle` develop-head proof is still outstanding. No acceptance inferred from this Planning/CardBoard state sync.
 
 ### 2026-10-24 — #1046 live head `1ec67f8d` BEHIND, runtime diagnosis ACCEPTED as serialized later (mission o134)
@@ -85,7 +85,7 @@ Delegated Maintainer accepts this contract on final Core `3e27497b4ef7b567858ba6
 
 ### 2026-10-24 — Live gh state of the appid chain: #1047 green and develop-fresh, #1046 still behind
 
-- [#1047](https://github.com/mcpdev80/baseharbor/pull/1047) head `40351fd30af9d1b12a3ea5b4b450056ea714f475` (branch merge of develop a2abc17a into 79e0aa2b, mission f47, fast-forward push, no force): every required check green including PR Selected Checks in [run 40076426268](https://github.com/mcpdev80/baseharbor/actions/runs/40076426268); mergeable=MERGEABLE, mergeStateStatus=BLOCKED solely for the develop ruleset GitHub-approval requirement — merges/approvals belong to the Codex-Maintainer lane, not this board update.
+- [#1047](https://github.com/mcpdev80/baseharbor/pull/1047) head `40351fd30af9d1b12a3ea5b4b450056ea714f475` (branch merge of develop a2abc17a into 79e0aa2b, mission f47, fast-forward push, no force): every required check green including PR Selected Checks in [run 40076426268](https://github.com/mcpdev80/baseharbor/actions/runs/40076426268); mergeable=MERGEABLE, mergeStateStatus=BLOCKED solely for the develop ruleset GitHub-approval requirement — merges/approvals belong to the review worker-Maintainer lane, not this board update.
 - [#1046](https://github.com/mcpdev80/baseharbor/pull/1046) head `35582508` remains OPEN with mergeStateStatus=BEHIND; its latest PR Selected Checks is FAIL in [run 39995102290](https://github.com/mcpdev80/baseharbor/actions/runs/39995102290). #1047's gate-plan clause binds exactly this reviewed source via the merge-chain check, so #1046 needs its own develop-fresh qualification before either lands.
 - Card state remains REVIEW (candidates exist with PRs; nothing here claims acceptance). Chain status synchronized live per mission o116.
 
@@ -133,7 +133,7 @@ Delegated Maintainer accepts this contract on final Core `3e27497b4ef7b567858ba6
 - A separate JSON-Doctor/preflight correction is prepared; no implicit system-daemon fallback or global cleanup on failed preflight. Task stays blocked for genuine native evidence, not for the already fixed planner policy.
 
 
-> Coordinator verification 2026-10-23 (sharpened, bounded): `TestExternalProviderRegistrationAndRemoval` fails on develop 1861ed07, 9f4916be, 2adae47a AND origin/main with `provider-registry-ownership-unverifiable`. Failure is reproducible only when the ownership verifier cannot establish file ownership (unverifiable UID on the checkout path or an unwritable/unowned temp root), NOT on a normal owned checkout. Reproduced by o53 on detached develop 1861ed07 (local, no daemon) and by the reviewwave live checks; source `internal/application/external_provider_scope.go:184-205` verifies ancestor directories by Lstat UID/permissions with no CI-runner exemption, so pass/fail tracks filesystem ownership+permissions, not CI-vs-local. This is an environment-dependent test, not a C2 regression and separate from the still-required final `TestRepositoryWorkflowRealLifecycle` native lifecycle.
+> Coordinator verification 2026-10-23 (sharpened, bounded): `TestExternalProviderRegistrationAndRemoval` fails on develop 1861ed07, 9f4916be, 2adae47a AND origin/main with `provider-registry-ownership-unverifiable`. Failure is reproducible only when the ownership verifier cannot establish file ownership (unverifiable UID on the checkout path or an unwritable/unowned temp root), NOT on a normal owned checkout. Reproduced by the lane on detached develop 1861ed07 (local, no daemon) and by the reviewwave live checks; source `internal/application/external_provider_scope.go:184-205` verifies ancestor directories by Lstat UID/permissions with no CI-runner exemption, so pass/fail tracks filesystem ownership+permissions, not CI-vs-local. This is an environment-dependent test, not a C2 regression and separate from the still-required final `TestRepositoryWorkflowRealLifecycle` native lifecycle.
 
 > NOTE: #1047 (mcpdev80/baseharbor, head 79e0aa2b…, OPEN, base develop) qualifies the exact #1046 test-only source with a narrow planner lane and does not change the parser, ownership guard or the required native lifecycle. #1047 bleibt SKIP (mergeStateStatus=BLOCKED durch Self-approve-Regel, Maintainer nicht lifted); Status ohne Owner-Entscheidung unveraendert.
 
@@ -164,7 +164,7 @@ native runtime gate but emits an empty gate list, so `runtime_required` stays
 false and the docker-runtime acceptance job never runs. `scripts/pr-required-final.py:24`
 fails closed on `coverage_status != 'resolved'`.
 
-Action for Marcel / Codex 6.1: add a lane in `pr-gate-plan.py` for audited
+Action for Marcel / final acceptance: add a lane in `pr-gate-plan.py` for audited
 test-only fixture changes mapped to the static package validations already
 emitted (`go test ./cmd/baha`, `go test ./internal/application/... ./contracts/...`,
 `go vet`, `go build`), so the coverage gate resolves without an atomic runtime
@@ -176,7 +176,7 @@ Local evidence: `evidence/board-2026-10-19/p22-nativejob.md`. Found by p22 split
 
 ### 2026-10-20 - lane status
 
-- Fix delivered as draft PR #1008 (test-only, parser untouched). CI shows the coverage-unresolved bootstrap contradiction this card surfaced; o1 investigating legitimate green path vs documented wait-on-#1007.
+- Fix delivered as draft PR #1008 (test-only, parser untouched). CI shows the coverage-unresolved bootstrap contradiction this card surfaced; the worker investigating legitimate green path vs documented wait-on-#1007.
 
 ### 2026-10-21 — CI policy correction in review
 

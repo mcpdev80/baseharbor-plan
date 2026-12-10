@@ -91,7 +91,7 @@ The finished separate handlers are reachable consistently through the real CLI/J
 
 - Published #998 remains `61d6ab5620eb078aa00b63db72c3ed70e13b1fae` while coherent corrections are batched; historical PR description and older positive source anchors are not current native evidence.
 - Current native fixture pre-wrote desired SQL intent, accepted partial success, and never actually applied wrong consent or a stale proposal. A disjoint correction is checkpointed at `103de2c4fa44907211d336084e9366a3b63bf058`, not yet on the PR ref: real MCP Propose/Apply JSON roundtrips, actual wrong-consent/stale Apply denials, complete verified SQL result and full relevant persisted-state invariance. Six focused tests and Go 1.26.9 vet PASS; actual isolated native execution remains open.
-- Trusted planner activation #1012 is merged with green mandatory CI; corrected #1007 and the final source/native binding are separate pending acceptance gates. Existing Flash history is retained; Codex coordinates the explicit Owner recovery corrections without claiming an independent approval that did not occur.
+- Trusted planner activation #1012 is merged with green mandatory CI; corrected #1007 and the final source/native binding are separate pending acceptance gates. Existing Coordinator history is retained; review worker coordinates the explicit Owner recovery corrections without claiming an independent approval that did not occur.
 
 
 ### 2026-10-20 - docker-runtime CI forensics (not a product defect)
@@ -104,53 +104,53 @@ The finished separate handlers are reachable consistently through the real CLI/J
 - `docker-runtime` failure root cause: self-hosted endpoint autodetection used `unix:///run/user/1001/docker.sock`; after the VM reboot that rootless session dir is gone. System docker is active and `github-runner` is in group docker. Fix: explicit `DOCKER_HOST=unix:///var/run/docker.sock` in the docker-runtime job env (p22 addendum). Principle: CI evidence must not depend on hidden host session state.
 
 
-### 2026-10-20 late — Codex round-4 answers in; #998 native proof moves to hosted runner job
+### 2026-10-20 late — review worker round-4 answers in; #998 native proof moves to hosted runner job
 
-- Codex ruled (codex-round4-answers.md): native app.edit lifecycle executes on a fresh GitHub-hosted ubuntu-24.04 docker runner (pattern: docker-runtime-acceptance.yml provider-ha); shared-VM containers insufficient; assertCorelessHost stays. Correction accepted: the baha-docker o10 run tested the OLD apply path - the app.edit proof is only delivered by the new job. Lane p22 adds the focused workflow job to 89d3ddef, pushes, and reports the CI result; #998 head advances once more, final re-pin of #1007 follows.
+- review worker ruled (review-round4-answers.md): native app.edit lifecycle executes on a fresh GitHub-hosted ubuntu-24.04 docker runner (pattern: docker-runtime-acceptance.yml provider-ha); shared-VM containers insufficient; assertCorelessHost stays. Correction accepted: the baha-docker the lane run tested the OLD apply path - the app.edit proof is only delivered by the new job. Lane p22 adds the focused workflow job to 89d3ddef, pushes, and reports the CI result; #998 head advances once more, final re-pin of #1007 follows.
 
 
-### 2026-10-20 (post-reboot) — Codex round 3 delivered CHANGES_REQUESTED; app.edit wiring fix in progress
+### 2026-10-20 (post-reboot) — review worker round 3 delivered CHANGES_REQUESTED; app.edit wiring fix in progress
 
-- Codex verdict (round2 + round3): the native proof must run through baseharbor.app.edit (propose -> JSON round-trip -> apply with consent, verified execution; stale/wrong-consent negatives must compare relevant persisted state byte-wise). All four findings reproduced statically against a66e5de6 (tests called plan/apply only).
-- Correction lane p20 (Ornith, post-reboot resume of interrupted o20) is reworking cmd/baha/app_mcp_provider_edit_native_test.go in the branch worktree, native re-run on baha-docker, push, evidence o20-appedit-fix.md. CORE_921 pins in the binding must re-pin to the resulting final head.
-- Binding #1007: trusted-base clause implementation verified (q15 guard-set review APPROVE, all six guards); pending items are #998 final head, H freeze, separate record PR (draft prepared + under audit r8), then Codex round 4. Reviewer session fe5dff6c was lost in the VM reboot; replacement restart pending Maintainer go.
+- review worker verdict (round2 + round3): the native proof must run through baseharbor.app.edit (propose -> JSON round-trip -> apply with consent, verified execution; stale/wrong-consent negatives must compare relevant persisted state byte-wise). All four findings reproduced statically against a66e5de6 (tests called plan/apply only).
+- Correction lane p20 (worker, post-reboot resume of interrupted lane work) is reworking cmd/baha/app_mcp_provider_edit_native_test.go in the branch worktree, native re-run on baha-docker, push, evidence the lane-appedit-fix.md. CORE_921 pins in the binding must re-pin to the resulting final head.
+- Binding #1007: trusted-base clause implementation verified (q15 guard-set review APPROVE, all six guards); pending items are #998 final head, H freeze, separate record PR (draft prepared + under audit r8), then review worker round 4. The reviewer session was lost in the VM reboot; replacement restart pending Maintainer go.
 
 
 ### 2026-10-20 — TODO queued: PR metadata rewrite after final heads (per q12 audit)
 
-- Coordinator action after o20/o21 final SHAs: rewrite #998 body (current head lineage + native gate evidence), `gh pr ready` #998, rewrite #1007 title/body (three stale SHAs: title 6931ba9c / body 08d8f498 / real head). Labels/milestones deliberately unchanged (repo convention: merged #999/#1005/#1006 also lack them). Evidence: q12-pr-state-audit.md.
+- Coordinator action after the two final lane SHAs: rewrite #998 body (current head lineage + native gate evidence), `gh pr ready` #998, rewrite #1007 title/body (three stale SHAs: title 6931ba9c / body 08d8f498 / real head). Labels/milestones deliberately unchanged (repo convention: merged #999/#1005/#1006 also lack them). Evidence: q12-pr-state-audit.md.
 
 
-### 2026-10-20 — Codex round 3: CHANGES_REQUESTED on candidate a66e5de6 (new cause: app.edit wiring)
+### 2026-10-20 — review worker round 3: CHANGES_REQUESTED on candidate a66e5de6 (new cause: app.edit wiring)
 
 - Reviewer findings (verbatim: evidence/board-2026-10-19/codex-verdict-core921-round3.md): the native test drives baseharbor.plan/apply, never baseharbor.app.edit; it pre-writes the manifest instead of obtaining an app.edit propose and round-tripping the proposal JSON into the apply phase; negative assertions check presence instead of before/after persisted-state and the inventory helper returns success on inspection failure. Coordinator reproduced finding 1 statically (CallTool names in a66e5de6 test file).
 - Fresh error cause, new correction budget. Smallest sufficient gate per reviewer: one isolated Docker test: app.edit propose -> JSON round-trip -> app.edit apply with matching consent and verified execution; stale proposal + wrong consent -> structured errors with unchanged relevant persisted state.
-- Consequence for #1007: CORE_921 constants must re-pin to the final #998 head after this round; binding lane implements Codex design ruling (a) (content-hash anchoring for self-qualifying binding PRs) in parallel (disjoint write set).
+- Consequence for #1007: CORE_921 constants must re-pin to the final #998 head after this round; binding lane implements review worker design ruling (a) (content-hash anchoring for self-qualifying binding PRs) in parallel (disjoint write set).
 
 
 ### 2026-10-19 — Native MCP gate PROVEN on baha-docker; #998 head now a66e5de6 (delta review running)
 
-- o10 ran the real native lifecycle on baha-docker (202 s, exit 0): valid propose->apply converges a supported SQL add with verified complete receipt (State:running Verified:true); stale proposal -> structured `conflict` with unchanged binding; missing second stage -> `approval-required` with unchanged binding. Closes Codex round-2 native gap. Evidence: ecosystem `evidence/board-2026-10-19/o10-native-mcp-proof.md`; new commit `a66e5de6` (parent 6931ba9c, +1 test file) pushed to `work/core-921-central-cli-mcp-registration`.
-- Independent delta review (6931ba9c..a66e5de6): **APPROVE** (r3) - implements exactly Codex's four requirements against the real baseharbor.apply MCP entry, genuine opt-in env skip (CI-safe, matches sibling lifecycle test), gofmt/vet clean. Evidence: ecosystem `evidence/board-2026-10-19/r3-998-native-delta-review.md`. Candidate `a66e5de6` fully reviewed locally; awaiting #1007 binding fix+re-pin (o12) for consolidated Codex handoff.
-- Independent re-verification by a qwen3.6 session (fresh isolated dir on baha-docker, same SHA): **REVERIFIED** exit 0, ~235 s, structured conflict/approval-required negatives unchanged-state confirmed. Evidence: ecosystem `evidence/board-2026-10-19/q1-native-reverify.md`. binding re-pin to a66e5de6 delegated to o12 together with the r4 merge-chain reachability fix on #1007.
+- the lane ran the real native lifecycle on baha-docker (202 s, exit 0): valid propose->apply converges a supported SQL add with verified complete receipt (State:running Verified:true); stale proposal -> structured `conflict` with unchanged binding; missing second stage -> `approval-required` with unchanged binding. Closes review worker round-2 native gap. Evidence: ecosystem `evidence/board-2026-10-19/o10-native-mcp-proof.md`; new commit `a66e5de6` (parent 6931ba9c, +1 test file) pushed to `work/core-921-central-cli-mcp-registration`.
+- Independent delta review (6931ba9c..a66e5de6): **APPROVE** (r3) - implements exactly review worker's four requirements against the real baseharbor.apply MCP entry, genuine opt-in env skip (CI-safe, matches sibling lifecycle test), gofmt/vet clean. Evidence: ecosystem `evidence/board-2026-10-19/r3-998-native-delta-review.md`. Candidate `a66e5de6` fully reviewed locally; awaiting #1007 binding fix+re-pin (the lane) for consolidated handoff.
+- Independent re-verification by a AI review session (fresh isolated dir on baha-docker, same SHA): **REVERIFIED** exit 0, ~235 s, structured conflict/approval-required negatives unchanged-state confirmed. Evidence: ecosystem `evidence/board-2026-10-19/q1-native-reverify.md`. binding re-pin to a66e5de6 delegated to the lane together with the r4 merge-chain reachability fix on #1007.
 
 
 ### 2026-10-19 — Local pre-review of candidate 6931ba9c: F1-F4 PASS, only native proof open
 
-- Independent read-only pre-review (qwen3.6 session r1): snake_case schemas, typed classifyAppMachineError paths, structured handler negatives with zero-write proof, repo conventions - all PASS with file:line evidence; build/vet/tests/gofmt green at 6931ba9c. Single CHANGES_REQUESTED item is the known native propose->apply gate (o10 lane, in progress), no new findings. Evidence: ecosystem `evidence/board-2026-10-19/r1-998-prereview.md`.
+- Independent read-only pre-review (AI review session r1): snake_case schemas, typed classifyAppMachineError paths, structured handler negatives with zero-write proof, repo conventions - all PASS with file:line evidence; build/vet/tests/gofmt green at 6931ba9c. Single CHANGES_REQUESTED item is the known native propose->apply gate (the lane, in progress), no new findings. Evidence: ecosystem `evidence/board-2026-10-19/r1-998-prereview.md`.
 
 
-### 2026-10-19 — Codex round 2: typed errors accepted, native happy-path open
+### 2026-10-19 — review worker round 2: typed errors accepted, native happy-path open
 
-- Codex 6.1 round-2 verdict (session fe5dff6c, evidence/board-2026-10-19/codex-verdict-core921-round2.md): #998 at `6931ba9c` CHANGES_REQUESTED with exactly one blocking gap - fully successful real MCP propose->apply requires one focused native proof on the docker VM (Codex named the smallest sufficient gate). All round-1 P1/P2 items (schema root assertion, typed adapter classifications, structured negatives, zero-write by snapshot equality) verified closed; guards unchanged.
-- Independent delta review of `6931ba9c` by worker o8: APPROVE (evidence/board-2026-10-19/o8-998-delta.md). Worker o10 now implementing the native MCP proof on baha-docker (isolated state, disposable app; podman/#995 untouched). Binding must re-pin to o10's resulting SHA.
+- final acceptance round-2 verdict (evidence/board-2026-10-19/codex-verdict-core921-round2.md): #998 at `6931ba9c` CHANGES_REQUESTED with exactly one blocking gap - fully successful real MCP propose->apply requires one focused native proof on the docker VM (review worker named the smallest sufficient gate). All round-1 P1/P2 items (schema root assertion, typed adapter classifications, structured negatives, zero-write by snapshot equality) verified closed; guards unchanged.
+- Independent delta review of `6931ba9c` by worker o8: APPROVE (evidence/board-2026-10-19/o8-998-delta.md). Worker the lane now implementing the native MCP proof on baha-docker (isolated state, disposable app; podman/#995 untouched). Binding must re-pin to the lane's resulting SHA.
 
 ### 2026-10-19 — Corrected candidate reviewed; handed to Maintainer with binding PR #1007
 
 - FINAL source `08d8f498fd82992e762d764967ac892721d9adeb` (branch head; merge of develop plus F1 typed-error closure). Independent full-source review at `24119eb9` and delta review to `08d8f498` both **APPROVE** (worker o4, session 19d72a4b): snake_case public/nested schemas with phase-conditional proposal/consent, typed `machine.NewError(machine.ErrorConflict,...)` classifications, structured-code handler negatives with proven zero writes, valid real MCP propose→apply, guards byte-unchanged; `evidence/board-2026-10-19/o4-998-rereview.md`.
 - Coverage predecessor PR **#1007** open (non-draft, MERGEABLE): exact binding of reviewed head `08d8f498` plus the complete fifteen path/status pairs, all develop-side clauses preserved, `evidence/board-2026-10-19/o1-binding-final.md`.
 - Open infrastructure finding handed to the CI owner: stale webhook `base.sha` vs regenerated merge ref causes `integration_sha_mismatch` on otherwise healthy runs; `evidence/board-2026-10-19/ci-finding-integration-sha-mismatch.md`. #998 selected checks are expected to resolve after #1007 lands and CI re-plans on a current base.
-- Maintenance boundary: independent review/acceptance/merge of #1007 and #998 belong to the Maintainer (Codex 6.1 lane). Flash sets this task to review; no self-acceptance.
+- Maintenance boundary: independent review/acceptance/merge of #1007 and #998 belong to the Maintainer (final acceptance lane). Coordinator sets this task to review; no self-acceptance.
 
 
 ### 2026-10-19 — Resumed: review 5569055023 defects corrected on the existing branch
@@ -163,7 +163,7 @@ The finished separate handlers are reachable consistently through the real CLI/J
 - The Owner explicitly reconfirmed the worker pool's continuation and required current board status. The existing claim/branch and protected work are retained; this update is an assignment, not evidence that an external worker was started.
 - This task is ACTIVE for correction of review5569055023: actual MCP schema, phase-specific inputs and typed public errors with real SDK/handler regressions. These are work to perform, not a reason to leave the source task globally blocked.
 - Removed only the unfinished exact-source binding from implementation depends_on: no missing callable input or test executor prevents correcting #998. The existing registration/CLI/docs/contract test profile already executes; the binding can only be finalized after corrected source review. Keeping it as a hard implementation predecessor inverted that order. All accepted interface dependencies remain unchanged.
-- Final immutable binding remains a mandatory ACCEPTANCE gate: [existing o1 binding task](t-20261019-core921-coverage-binding.md), fresh independent full-source review, complete file/status inventory and current green Required Checks are required before merge/accepted. No coverage, review or test requirement is waived.
+- Final immutable binding remains a mandatory ACCEPTANCE gate: [existing the worker binding task](t-20261019-core921-coverage-binding.md), fresh independent full-source review, complete file/status inventory and current green Required Checks are required before merge/accepted. No coverage, review or test requirement is waived.
 - Current product develop19548bf0; current published source756b22dc remains Changes required. Preserve the two uncommitted files; no competing implementation, force push or task acceptance.
 
 ### 2026-10-19 — Complete-release review: source changes required, existing owner to correct
@@ -175,7 +175,7 @@ The finished separate handlers are reachable consistently through the real CLI/J
 
 ### 2026-10-19 — Controlled existing-owner resumption
 
-- Infrastructure hold superseded by the [controlled resumption decision](../decisions/2026-10-19-ci-stabilization-controlled-resumption.md). Flash/o1 claim preserved; complete its existing binding predecessor first, with dirty work checkpointed and current accepted infrastructure normally integrated.
+- Infrastructure hold superseded by the [controlled resumption decision](../decisions/2026-10-19-ci-stabilization-controlled-resumption.md). Coordinator/worker pool claim preserved; complete its existing binding predecessor first, with dirty work checkpointed and current accepted infrastructure normally integrated.
 - #998 remains at 756b22dc8967d0daa7393065cd5bc15f262c7050; no product source or branch changed here. After independent binding acceptance, integrate current develop normally, confirm reviewed source equivalence, execute actual selected registration/docs/contract gates and obtain final Maintainer acceptance. This task remains blocked on its unfinished predecessor, not on a global worker-pool pause or unrelated #995 native recovery.
 
 ### 2026-10-19 — PAUSED: BaseHarbor CI stabilization (coordinator hold)
@@ -194,7 +194,7 @@ The finished separate handlers are reachable consistently through the real CLI/J
 - Verified on resume: Draft #998 open at `756b22dc8967d0daa7393065cd5bc15f262c7050`, MERGEABLE against develop `f2bad5ef`; GitHub review list shows no formal review records — earlier positive notes exist only as planning handoffs. The sole non-green check in run 39130075369 is the fail-closed `Enforce every required check` step; functional/docs/wizard-registration lanes green; runtime jobs skipped on `coverage-unresolved` for the new registration/machine-operation paths.
 - Next boundary: independent local source review plus immutable coverage binding following the merged #991 pattern, then final acceptance; #998 stays draft until then.
 
-### 2026-10-18 — Published candidate; paused for Horde/Codex handover
+### 2026-10-18 — Published candidate; paused for Horde/review worker handover
 
 - Actual open Draft #998: `756b22dc8967d0daa7393065cd5bc15f262c7050`, branch `work/core-921-central-cli-mcp-registration`; trusted develop `f2bad5efa27fa2a791e5b357509af92d8861a3f1`.
 - Implementation handed off; canonical status corrected from active to review. Reported CI 39130075369 passes selected functional/docs checks; finalcheck unresolved. Independent full source review and formal coverage have not been performed by Manager and must not be inferred from this handover.
@@ -217,5 +217,5 @@ The [standard v0.4.26 task rules](../releases/v0.4.26.md#standard-rules-for-v042
 ### 2026-10-19 — Verified external ownership boundary during CI stabilization
 
 - Remote #998 remains756b22dc8967d0daa7393065cd5bc15f262c7050 unchanged. No competing CORE_921 binding was created in #1001/#1002/#1003.
-- Existing binding task documents o1's exactly two unpublished/uncommitted files at paused basef2bad5ef, no PR. The local APPROVE report and ecosystem coordinator status are not in reachable published trees; their contents have not been independently read here. Published task confirms pause and ownership, not source publication.
-- Owner/claim preserved. Maintainer coordination marks this prerequisite genuinely blocked while the worker pool remains paused; this does not release or transfer the claim. Required continuation: explicit resumption/release, preserve and integrate o1's original work on current trusted develop, finish negative tests, publish, independent policy review, then normal current #998 integration and real Required CI. No automatic worker restart after infrastructure success.
+- Existing binding task documents the worker's exactly two unpublished/uncommitted files at paused basef2bad5ef, no PR. The local APPROVE report and ecosystem coordinator status are not in reachable published trees; their contents have not been independently read here. Published task confirms pause and ownership, not source publication.
+- Owner/claim preserved. Maintainer coordination marks this prerequisite genuinely blocked while the worker pool remains paused; this does not release or transfer the claim. Required continuation: explicit resumption/release, preserve and integrate the worker's original work on current trusted develop, finish negative tests, publish, independent policy review, then normal current #998 integration and real Required CI. No automatic worker restart after infrastructure success.

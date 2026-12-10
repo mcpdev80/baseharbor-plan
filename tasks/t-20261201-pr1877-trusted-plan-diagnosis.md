@@ -56,7 +56,7 @@ Determine whether PR #1877's known Trusted Plan and selected-check failures rema
 - Separate trusted-base validation from candidate-added coverage; state whether 0428-388 changes the follow-up decision, without assuming it resolves these PRs.
 - Identify any active owners or concrete write-set overlap; do not infer availability from missing sessions alone.
 - Recommend exactly one bounded next action and name the responsible task/owner plus any exact future write-set.
-- Save a redacted report in the worker handoff area and send Luna its path and conclusions via V2.
+- Save a redacted report in the worker handoff area and send Coordinator its path and conclusions via V2.
 
 ## Required checks
 
@@ -71,6 +71,6 @@ Read-only inspection only. No tests, builds, CI dispatches/reruns, or mutating c
 
 Current exact heads, relevant run evidence, findings separating base and candidate gates, and one recommended next action. Newest first.
 
-Runtime disposition 2026-12-01: Flash reports w549 session died idle after Ornith model file/mount disappeared; lane released with no messages. Keep this read-only diagnosis Ready and unassigned for dispatch on a healthy channel; preserve all work/evidence.
+Runtime disposition 2026-12-01: Coordinator reports Lane session died idle after the worker model file/mount disappeared; lane released with no messages. Keep this read-only diagnosis Ready and unassigned for dispatch on a healthy channel; preserve all work/evidence.
 
 Handoff 2400 verified and report published. PR #1877/#1876 are behind develop; #1877 Trusted Plan fails on uncataloged cmd/baha/app_workload.go and the selected-check rollup fails. No product/security finding. Keep both candidates held from merge pending 0428-388/common-head fix and then exact-head CI/review.

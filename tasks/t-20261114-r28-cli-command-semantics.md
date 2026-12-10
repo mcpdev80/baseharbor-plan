@@ -47,7 +47,7 @@ Make BaseHarbor's human CLI predictable for Linux developers before WSL2 and mac
 
 ## Split implementation coordination
 
-The owner requested five parallel workers, one coordinator and Codex/Owner-delegated Maintainer acceptance. The bounded `t-20261114-r28-cli2-*` cards hold the audit, contract, implementation and final acceptance chain. This umbrella cannot be accepted until `t-20261114-r28-cli2-final-acceptance` has actually completed; release startup remains mandatory. Owner decisions and still-proposed names are recorded in [the working brief](../evidence/cli-redesign-20261114/brief.md). Existing platform dependents continue to depend on this umbrella.
+The owner requested five parallel workers, one coordinator and review worker/Owner-delegated Maintainer acceptance. The bounded `t-20261114-r28-cli2-*` cards hold the audit, contract, implementation and final acceptance chain. This umbrella cannot be accepted until `t-20261114-r28-cli2-final-acceptance` has actually completed; release startup remains mandatory. Owner decisions and still-proposed names are recorded in [the working brief](../evidence/cli-redesign-20261114/brief.md). Existing platform dependents continue to depend on this umbrella.
 
 ## Scope and acceptance
 

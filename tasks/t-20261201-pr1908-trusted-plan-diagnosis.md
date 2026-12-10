@@ -55,7 +55,7 @@ Establish whether the known Trusted Plan failure on PR #1908 is still current at
 - Record timestamped PR state, exact candidate and base SHAs, changed paths, latest relevant run IDs and terminal outcomes, and the precise failing job/step with source evidence.
 - Distinguish current failure from stale or missing evidence; mark unavailable current data UNKNOWN and do not infer owner/worktree availability from missing sessions alone.
 - Recommend exactly one bounded next action and name the responsible task/owner plus any exact future write-set.
-- Save a redacted report in the worker handoff area and send Luna its path and conclusions via V2.
+- Save a redacted report in the worker handoff area and send Coordinator its path and conclusions via V2.
 
 ## Required checks
 

@@ -89,4 +89,4 @@ The accepted core-777 / v0.4.27 contract includes an authenticated remote develo
 
 Deferred Connector enrollment against remotely registered Core: v0.4.27 supports workstation->Core installed on VM, executing Docker/Podman on that VM; separate remote runtime Connector topology is v0.4.28. Do not weaken workstation onboarding security.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.

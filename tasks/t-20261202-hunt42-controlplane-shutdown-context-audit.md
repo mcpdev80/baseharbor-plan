@@ -79,6 +79,6 @@ Link the report, measured develop SHA, shutdown call ordering and aggregate boun
 Current develop's `serveControlPlaneServers` creates separate background-derived timeout contexts in its docs/server shutdown closures at `internal/controlplaneruntime/server_run.go:496,512`. The audit determines whether their sequential/parallel execution and final error collection preserve the intended shutdown contract.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Shutdown der Control-plane- und Docs-Server erfolgt bewusst sequenziell mit je frischem `shutdownTimeout()`-Context. Bei 10 s Standardwert beträgt der aggregierte Maximalverzug 20 s; Timeout-/Shutdownfehler werden zurückgegeben. Das ist begrenzt und erhält graceful drain nach Parent-Cancel. Quelle: `evidence/2026-12-02/0428-409-controlplane-shutdown-context-audit.md`.

@@ -60,9 +60,9 @@ Complete the serialized v0.4.26 CI qualification chain and integrate verified ca
 
 Marcel explicitly requested parallel completion of v0.4.26. The coordinator delegates disjoint slices within this closeout assignment; existing session-2/session-3 claims and commits remain preserved. Root remains the sole Core CI writer and product merger.
 
-- Native cleanup implementation: Codex /root/native_cleanup, existing Demo #121 only, owns scripts/failure-runtime-diagnostics.sh and its focused tests. Repair the observed Podman cleanup timeout from run 40110974339; no ownership bypass or speculative pins. Coordinate publication through root before changing the remote. This is an explicit bounded assignment alongside the existing native acceptance session, not takeover of its evidence claim.
-- Consumer preparation: Codex /root/consumer_freeze, read-only inventory and independently executable preparation; actual D/U/K pins wait for predecessor merges. No concurrent writes to session-2 files.
-- Independent source/evidence review: Codex /root/independent_review, read-only product review in separate trees; no implementation changes. Existing session-3 evidence stays authoritative for its exact reviewed sources.
+- Native cleanup implementation: review worker /root/native_cleanup, existing Demo #121 only, owns scripts/failure-runtime-diagnostics.sh and its focused tests. Repair the observed Podman cleanup timeout from run 40110974339; no ownership bypass or speculative pins. Coordinate publication through root before changing the remote. This is an explicit bounded assignment alongside the existing native acceptance session, not takeover of its evidence claim.
+- Consumer preparation: review worker /root/consumer_freeze, read-only inventory and independently executable preparation; actual D/U/K pins wait for predecessor merges. No concurrent writes to session-2 files.
+- Independent source/evidence review: review worker /root/independent_review, read-only product review in separate trees; no implementation changes. Existing session-3 evidence stays authoritative for its exact reviewed sources.
 
 ## Dependencies and file ownership
 

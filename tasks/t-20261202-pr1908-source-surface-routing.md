@@ -73,6 +73,6 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 
 - Current state, branch, PR and evidence links. Newest first.
 
-## Luna PO-Disposition — Handoff 2461
+## Coordinator PO-Disposition — Handoff 2461
 
 The read-only diagnosis is accepted as a diagnosis only. Both changed paths are host-side guards; no existing surface ID semantically fits. Keep the source class `other` and executable surface mapping UNKNOWN; do not map to Docker/Podman data-capabilities or invent a new ID without Planner semantics. Prefer the existing 0428-388 forward-registration route only after its current dependencies and same-PR behavior are verified. PR #1908 remains open and unaccepted; no CI rerun was authorized by this diagnosis.

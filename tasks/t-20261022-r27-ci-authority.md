@@ -81,10 +81,10 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
 
 ## Owner-Entscheid B1 2026-11-04 (PR #1354 comment 10:26Z): OPTION 1 genehmigt
 - 16-MB-budget UNVERAENDERT; im test aeltere gross-buchungen in terminal/finished state laufen lassen
-  (newest-per-id bleibt klein). Umsetzung: neue lane auf work/r27-ci-authority-ab, danach luna abschluss.
+  (newest-per-id bleibt klein). Umsetzung: neue lane auf work/r27-ci-authority-ab, danach Coordinator abschluss.
 
 
 ## Abschluss-Vermerk 2026-11-04 (coord f49a3303)
-- CODEX-REVIEW ABSCHLUSS verdict=ACCEPT open=none auf head 5a5f1b38 (evidence/r27-night-2026-11-02/review-1354h.md).
-- CODEX-MERGE: PR #1354 squash-merged, develop bb9bc0ef, post-merge checks 19 pass / 0 fail.
+- REVIEW ABSCHLUSS verdict=ACCEPT open=none auf head 5a5f1b38 (evidence/r27-night-2026-11-02/review-1354h.md).
+- MERGE: PR #1354 squash-merged, develop bb9bc0ef, post-merge checks 19 pass / 0 fail.
 - B1 nach Owner-Entscheid Option 1 (Budget 16 MiB unveraendert, aeltere Eintraege terminal im Test).

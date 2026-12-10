@@ -81,11 +81,11 @@ Link the report, measured develop SHA, caller-lifecycle trace, and bounded dispo
 H-V42 finding F5 identifies `context.WithTimeout(context.Background(), 5*time.Second)` in `internal/runtimeobservability/observer.go:250`. Card 0428-314 dispositioned the separate explicit-cancel leak hypothesis; this card examines only caller cancellation and probe lifecycle semantics.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Der Exporter-Context ist bewusst von der einzelnen Request-Cancellation unabhängig, damit asynchron eingereihte Trace-Events bis zu fünf Sekunden exportieren können. Die Queue ist begrenzt und dropt ohne Request-Blockierung; `server.Shutdown` wartet nicht auf den Exporter. Derzeitige Caller betreiben diese Observer pro CLI-Serverlauf, der nach Shutdown endet. Ein `Stop()`-Lifecycle für optionale Telemetrie wäre eine Verbesserung, aber kein belegter Nutzer-, Datenintegritäts- oder Shutdown-Defekt und bleibt außerhalb dieser Diagnose. Quelle: `evidence/2026-12-02/0428-402-observer-probe-context-audit.md`.
 
 
-## Luna-Disposition — 2026-12-02
+## Coordinator-Disposition — 2026-12-02
 
 Diagnose angenommen und geschlossen; keine Produktänderung und kein Folgeauftrag. Der Exporter-Context ist bewusst von der einzelnen Request-Cancellation unabhängig, damit asynchron eingereihte Trace-Events bis zu fünf Sekunden exportieren können. Die Queue ist begrenzt und dropt ohne Request-Blockierung; `server.Shutdown` wartet nicht auf den Exporter. Die aktuellen Caller betreiben diese Observer pro CLI-Serverlauf, der nach Shutdown endet. Ein `Stop()`-Lifecycle für optionale Telemetrie wäre eine Verbesserung, aber kein belegter Nutzer-, Datenintegritäts- oder Shutdown-Defekt und bleibt außerhalb dieser Diagnose. Quelle: `evidence/2026-12-02/0428-402-observer-probe-context-audit.md`.
