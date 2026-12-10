@@ -81,7 +81,7 @@ Run `baha app init` in original J-Commerce repository and compare Compose images
 
 ## Handoff
 
-- Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
+As of 2026-12-10, work continues on the existing [PR #1880](https://github.com/mcpdev80/baseharbor/pull/1880), at head `c9f611c9d87f6605fb9654bf656f64a491af2e17`. Its exact-head [CI run 48432471381](https://github.com/mcpdev80/baseharbor/actions/runs/48432471381) completed successfully, including `PR Selected Checks`. Fachliche review disposition is **REVISE**, so follow-up remains on this same PR. No acceptance or integration is recorded. Original source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
 2026-12-02 PO disposition from Flash 2854/2859/2860: w605 is END_DONE and released; product/test files are persisted. At that snapshot the card awaited an Owner-controlled MIGRATION_CONTROLLER correction and 0428-351 catalog release. The lane-created tmp-cov-fix branch is not an Owner-authored correction; preserve it but do not merge/integrate it. The controller-pin finding is superseded by the current-base ancestry/selector evidence below; the 0428-351 release is recorded below as completed.
 
