@@ -8,32 +8,39 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0428-313 · restore-identity regression
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1992"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
-kanban_followup_needed: "The current task scope and acceptance are placeholders. Establish concrete product scope and acceptance evidence before assigning implementation."
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1992"]
+kanban_followup_needed: ""
+kanban_scope: ["Bestehenden Restore-Regressionstest um Logout-Pfade, Scopes, Claims und passwortlose Anmeldung ergänzen."]
+kanban_acceptance: ["Der Pakettest weist nach, dass diese Werte den Backup-Restore-Roundtrip unverändert überstehen."]
+merge_heads: ["mcpdev80/baseharbor#1992@955584d5777f46064a9ceefad7ef85c0bc5e5236"]
 ---
 
-- [ ] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/planned #view/planned #kind/task
+- [x] t-20261125-hunt39-restore-identity-regression · 0428 hunt H-V39: restore-identity regression test (identity preserved across restore) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
+    **PR:** [baseharbor#1992](https://github.com/mcpdev80/baseharbor/pull/1992)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1992)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#1992](https://github.com/mcpdev80/baseharbor/pull/1992)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -78,3 +85,19 @@ One or two sentences: the observable outcome.
 ## Task
 
 Cast from hunt H-V39: F6 - no regression test proving identity survives a restore cycle; add test (create->backup->restore->identity check) on existing test scaffolding.
+
+<!-- public-workflow:begin -->
+
+## Aktueller Stand
+
+- PR #1992 nach unabhängiger Prüfung und grüner Pflicht-CI in develop integriert.
+
+<!-- public-workflow:end -->
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- PR #1992 merged at 8c235f8a; independent review and merge witness missing from records.json
+
+<!-- public-finding:end -->

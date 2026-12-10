@@ -15,21 +15,22 @@ kanban_title: 0428-423 · explicitly attach a checkout
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1969", "mcpdev80/baseharbor#1978"]
 sources: ["mcpdev80/baseharbor#777"]
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1388", "https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go", "https://github.com/mcpdev80/baseharbor/pull/1937"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1388", "https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go", "https://github.com/mcpdev80/baseharbor/pull/1937", "https://github.com/mcpdev80/baseharbor/pull/1969", "https://github.com/mcpdev80/baseharbor/pull/1978"]
 kanban_scope: [cmd/baha/app_repository_identity.go, cmd/baha/app_repository_identity_test.go, cmd/baha/application_adoption.go, cmd/baha/application_adoption_test.go, internal/application/identity_resolution.go, internal/application/app_binding_contract_test.go]
 kanban_acceptance: ["A second authorized checkout can explicitly attach to an existing application identity at the same installation, Target, and environment; it observes the canonical Core-assigned app ID and current revision without creating a per-checkout duplicate.", "Resolve the attachment by explicit installation + application ID + Target + environment. Names, paths, and Git URLs may aid discovery but never grant authorization; ambiguous or unauthorized cross-installation attachment fails closed.", "Add focused positive, negative, authorization, ambiguity, and concurrent attachment regressions; register contract tests through the existing Core REQUIRED_CLIENT_TESTS or package equivalent and prove the selected existing CI route executes them without skips.", "Keep implementation within BaseHarbor Core. Do not add a Demo fixture, new CI framework, credentials/secrets transfer, or broad multi-user/revocation semantics; card 0427-059 owns the Demo two-client fixture and its Docker/Podman qualification."]
-kanban_followup_needed: "Replace the retired candidate with an attachment contract that binds the requested Target and covers foreign-Target and concurrent attachment in the existing checks."
+kanban_followup_needed: "Integrate CI prerequisite #1978 first, then update product PR #1969 with its two valid candidate gates and rerun its existing required checks before acceptance."
 ---
 
 - [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/planned #view/planned #area/identity #kind/task
     <!-- generated:card -->
     **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1388), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1937)  
+    **PR:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1388), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1937), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1969), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1978)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -37,7 +38,7 @@ kanban_followup_needed: "Replace the retired candidate with an attachment contra
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
 <!-- /generated:links -->
 
@@ -77,3 +78,11 @@ An authorized second checkout can explicitly attach to the same installation's a
 ## Development reset disposition
 
 [#1937](https://github.com/mcpdev80/baseharbor/pull/1937) was closed unmerged at `846ceb8895d9836efe71e7c2c59622db511c538c`. Exact review found that target matching reused the stored record's Target where it should check the requested Target. The current checks did not qualify the candidate, and the focused foreign-Target and concurrent attachment cases required by this card were missing. The product card returns to Planned with no active candidate. The existing installation, application, Target and environment acceptance criteria remain the basis for the replacement.
+
+## Active product candidate and CI prerequisite
+
+**Product PR:** [#1969](https://github.com/mcpdev80/baseharbor/pull/1969) (open draft) implements the explicit checkout attachment path. It adds the attachment contract in `internal/application/identity_resolution.go` and focused regressions in `internal/application/app_binding_contract_test.go`. The PR binds the source/test pair to the existing Docker/Podman data-capabilities gates through the catalog. Head at dispatch: `9234990c0b25c99c66da6680d9655e2bca2a5a9a`.
+
+**CI prerequisite:** [#1978](https://github.com/mcpdev80/baseharbor/pull/1978) (open) qualifies the exact identity-attachment pair in the trusted planner. It maps only `internal/application/identity_resolution.go` together with `internal/application/app_binding_contract_test.go` to the existing application contract and Docker/Podman data-capabilities checks. This is the trusted-base prerequisite for #1969: after #1978 is integrated into `develop`, #1969 must be updated with its two valid candidate gates and its existing required checks rerun.
+
+Both PRs remain open. No merge, acceptance, or qualification is implied by their existence.

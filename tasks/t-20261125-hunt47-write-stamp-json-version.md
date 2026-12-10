@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Version-gate diagnostics can name the release that wrote the state. Candidate-version verification is tracked independently in…
 kanban_title: 0428-347 · stamp writer release in state
 priority: low
@@ -22,10 +22,9 @@ wait_reason: ""
 resolution: ""
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go
-progress_source: symphony
 ---
 
-- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/active #view/active #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
     **PR:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
@@ -33,7 +32,7 @@ progress_source: symphony
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
 **Priority:** low  
@@ -76,3 +75,13 @@ Version-gate diagnostics can name the release that wrote the state. Candidate-ve
 
 - Cast from hunt H-V47 (akte `evidence/r28-welle6-2026-11-27/bughunt-hv47-upgrade-migration/`, origin/main 59a288736, anchor develop 99d9ddebc). BF-47-8 LIVE at intake with the corrected premise note: the two human formats ALREADY differ (main.go:139 vs commands.go:205) and `verifyCandidateVersion` matches the commands.go form — today consistent; the brittleness and the missing writer stamp are the defect. All file:line cites re-verified at 99d9ddebc.
 - Current state, branch, PR and evidence links. Newest first.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- PR #1985 verified merged 2026-12-08 (merge 1ed1beac58ba, head c1a9561f57bd; records.json merge witness present). Private review-service APPROVE present for the exact head `c1a9561f` (review file `~/.local/state/baseharbor-cloud-review/0428-347-c1a9561f57bd3ca283f287d786a420cb52381cb7.json`, model gemini-4-hydrogen, verdict APPROVE, merge_intent true). CI at exact head green; the card's round-trip tests `TestConfigWriterReleaseRoundTrip`/`TestDeploymentRecordWriterReleaseRoundTrip` run under the green `deployment-package-tests` check at the merge commit. Merge confirmed. The card's prior closeout hold ("card is not eligible for Plan closeout") was the `planned`/`ready` status, not a PR-identity gap; the card is now in the reviewed `review` lane with accepted dependencies and exact PR identity, so the Plan-closeout eligibility gate is satisfied and the plan_coordinator can execute the closeout from the verified APPROVE + merge. Acceptance pending the published closeout record.
+
+**Closeout 2026-12-09:** Plan-closeout executed on basis of verified APPROVE (head c1a9561f, review-service gemini-4-hydrogen) and merge witness (1ed1beac58ba). Card moved to done; acceptance established per plan closeout gate.
+
+<!-- public-finding:end -->

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "J-Commerce has productdb (MongoDB), vectordb (pgvector Postgres), floci (local S3-compatible emulator); Wizard proposed six…"
 kanban_title: 0428-289 · Detect mixed Compose providers
 priority: high
@@ -20,19 +20,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46011641329", "https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json", "https://github.com/mcpdev80/baseharbor/pull/1880", "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b", "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349", "https://github.com/mcpdev80/baseharbor/actions/runs/47603703347"]
-kanban_followup_needed: "PR #1880 remains open at 8c7f54b679bc75a258040b5d38c6e84533add7f2. The earlier catalog reservation ended with 0428-351 and #1901. A local replay on Develop 357443fc5247e55429b0573f63aa488b64aafbe0 used the effective base controller and still left the three repositoryinspect source files and the regression test unresolved. The existing candidate rows cover Atomic Docker and Podman data-capabilities. Qualification requires the exact trusted source bindings and both intended Native selections, a normal update to current Develop, and the required Hosted regression evidence."
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46011641329", "https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json", "https://github.com/mcpdev80/baseharbor/pull/1880", "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b", "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349", "https://github.com/mcpdev80/baseharbor/actions/runs/47603703347", "https://github.com/mcpdev80/baseharbor/actions/runs/48432471381"]
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/planned #view/planned #area/wizard #kind/bug
+- [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/active #view/active #area/wizard #kind/bug
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329), [proof 2](https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0), [proof 3](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830), [proof 4](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1880), [proof 6](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47603703347)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329), [proof 2](https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0), [proof 3](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830), [proof 4](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1880), [proof 6](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47603703347), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/48432471381)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
@@ -81,7 +81,7 @@ Run `baha app init` in original J-Commerce repository and compare Compose images
 
 ## Handoff
 
-- Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
+As of 2026-12-10, work continues on the existing [PR #1880](https://github.com/mcpdev80/baseharbor/pull/1880), at head `c9f611c9d87f6605fb9654bf656f64a491af2e17`. Its exact-head [CI run 48432471381](https://github.com/mcpdev80/baseharbor/actions/runs/48432471381) completed successfully, including `PR Selected Checks`. Fachliche review disposition is **REVISE**, so follow-up remains on this same PR. No acceptance or integration is recorded. Original source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
 2026-12-02 PO disposition from Flash 2854/2859/2860: w605 is END_DONE and released; product/test files are persisted. At that snapshot the card awaited an Owner-controlled MIGRATION_CONTROLLER correction and 0428-351 catalog release. The lane-created tmp-cov-fix branch is not an Owner-authored correction; preserve it but do not merge/integrate it. The controller-pin finding is superseded by the current-base ancestry/selector evidence below; the 0428-351 release is recorded below as completed.
 

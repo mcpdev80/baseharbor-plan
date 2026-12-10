@@ -8,36 +8,34 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "TestTrustUninstallPromptEOFRejects, TestTrustUninstallPromptUnterminatedAffirmativeEOFRejects and…"
 kanban_title: 0428-213 · 0428-213 trust-uninstall EOF
 priority: high
 depends_on: [t-20261120-cli-operator-entrypoints]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1920]
+merge_heads: ["mcpdev80/baseharbor#1920@e66799ef668db3c0c3d7a4660d3cacca1801d9b5"]
 sources: []
-blocker: "Acceptance criterion 3 requires exact-candidate Hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the shard because cmd/baha/trust.go lacks source.cmd_baha_trust_go in the trusted catalog. Establish the matching trusted catalog and trigger route, then obtain the required evidence."
+blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md"]
-blocked_by: [t-20261201-diagnose-213-eof-test-sensitivity]
 ---
 
-- [ ] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
+- [x] t-20261121-trust-uninstall-false-green · trust-uninstall EOF tests are green on the auth gate error #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
-    **Blocker:** Acceptance criterion 3 requires exact-candidate Hosted failing-before and passing-after evidence. The bounded mutation attempt 46546104957 never reached the shard because cmd/baha/trust.go lacks source.cmd\_baha\_trust\_go in the trusted cata…  
-    **Needs:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-pr1920-handoff.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-213-codex-review-r1.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-366-mutation-run.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
-**Blocker follow-ups:** [t-20261201-diagnose-213-eof-test-sensitivity](t-20261201-diagnose-213-eof-test-sensitivity.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1920](https://github.com/mcpdev80/baseharbor/pull/1920)  
 **Source:** 
@@ -73,7 +71,7 @@ Forbidden: production code (if the prompt path cannot be reached from a test, re
 1. Each named test fails when the prompt handler returns an error, and passes only with the real EOF abort
    (`Host trust unchanged.` plus the ownership-file-unchanged checks enabled again).
 2. The auth precondition is satisfied in the positive setup, never by accepting any error as the expected result.
-3. Evidence quotes the failing run before and the passing run after at the exact candidate head.
+3. The Maintainer accepted the in-PR synthetic negative controls as the replacement for the historical Hosted fail-before witness (see the [0428-366 evidence](../evidence/2026-12-01/0428-366-mutation-run.md)). The final Hosted pass must cover the named CLI tests at the exact candidate. The skipped historical mutation run remains unverified.
 
 ## Test binding
 
@@ -134,3 +132,8 @@ Independent Codex review r1 returned **APPROVE** on the exact PR #1920 head. Rea
 ## Luna-Disposition nach Handoff 1328 — 2026-12-01
 
 Der Hosted-Mutationslauf `46546104957` scheiterte am Trusted-Plan-Katalogtor; Job `142297214575` für `cli-0` wurde übersprungen. Es gibt keinen Hosted-FAIL-Nachweis für die Zieltests. Die bereits dokumentierte Kartenakzeptanz verlangt diesen Nachweis, daher wird sie nicht auf Basis einer Inferenz geändert oder abgenommen. Eine Wiederholung braucht eine explizite Owner-Entscheidung zur katalogisierten Quelle `source.cmd_baha_trust_go` und zu den dadurch erforderlichen Gates; bis dahin bleibt die Karte blocked. #1920 und sein Kandidaten-Head bleiben unverändert.
+
+
+## Current ownership
+
+0428-213 is the sole product card for #1920. 0428-366 is the supporting evidence task, not a second implementation or merge lane. The original 0428-204 dependency remains in force.

@@ -8,34 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Align the baha app status --json Perses probe with the operator-context contract. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-266 · status probes without operator
 priority: high
 depends_on: [t-20261120-r28-perses-status-never-verified, t-20261124-r28-perses-witness-producer-cli]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1994"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1994"]
+merge_heads: ["mcpdev80/baseharbor#1994@e727f6f47f6e5fe1fcfdcb83fca1f3e6aac2cd1a"]
 ---
 
-- [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/cli #area/observability #kind/bug
+- [ ] t-20261124-r28-app-status-unauthorized-live-probe · baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. #task #release/v0-4-28 #status/active #view/active #area/cli #area/observability #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
+    **PR:** [baseharbor#1994](https://github.com/mcpdev80/baseharbor/pull/1994)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1994)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-r28-perses-status-never-verified](t-20261120-r28-perses-status-never-verified.md), [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1994](https://github.com/mcpdev80/baseharbor/pull/1994)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -72,3 +73,11 @@ The live Perses probe requires an authenticated, authorized operator. An unautho
 ## Ready preparation — 2026-12-02
 
 On the current develop commit, trace the live Perses HTTP call from both `app status --json` and `perses status`. Report file and line evidence for the authenticated operator check, its absence or presence at each entry point, and the narrowest regression test seam that proves no live probe is attempted for an unauthorized caller. Include the current focused `cmd/baha` check mapping. Read source and existing evidence only. The existing probe and witness prerequisites remain binding for implementation and acceptance.
+
+<!-- public-workflow:begin -->
+
+## Aktueller Stand
+
+- Beareditng begun: gate the app status Perses probe behind the operator-auth seam (fail-closed configured_unverified, no live HTTP for unauthorized callers).
+
+<!-- public-workflow:end -->

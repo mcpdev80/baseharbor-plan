@@ -135,3 +135,11 @@ PR #1883 remains unaccepted. At head `9bba29c6c6428152ce7183f978fb0d40f798c80e`,
 ## Development reset disposition
 
 PR #1883 needs a corrected Trusted Plan route and fresh qualification before acceptance review.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- Unabhängiger Review (privater Review-Dienst, exakter Head 76b28944) erteilt REVISE: 2x HIGH in composeChildEnvironment (Override wird verworfen; Engine-Binding fehlt bei leerer environment-Map), 2x MEDIUM im Podman-Pfad (Wert-Kollision leakt Klartext; Environment=KEY statt referenzierter Ambient-Variable). CI am Head grün (44 Checks). Korrektur zum früheren Stand: Die gemergte PR #1883 enthält den Docker-Compose-Sink-Fix auf dem Podman-FUND-A-Fix; Docker FUND-B bleibt offenes Separate-Feature (Kandidat w563-0428-316-dockerfundb, 0c4f1ada6, null CI).
+
+<!-- public-finding:end -->

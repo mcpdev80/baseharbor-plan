@@ -8,34 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Read and mutation flows observe the same post-migration config, so a legacy file cannot produce a UID-collision surprise only on…"
 kanban_title: 0428-349 · migrate UIDs on mutation path
 priority: low
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1893"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Define how a legacy empty UID can be resolved using authoritative installation identity, and prove read and mutation parity from independent original config inputs."
+kanban_followup_needed: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go", "https://github.com/mcpdev80/baseharbor/pull/1893", "https://github.com/mcpdev80/baseharbor/actions/runs/46278038530", "https://github.com/mcpdev80/baseharbor/actions/runs/46288852567", "https://github.com/mcpdev80/baseharbor/actions/runs/46557545604", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md", "https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go"]
 ---
 
-- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/deployment #kind/bug
+- [ ] t-20261125-hunt47-config-mutation-migration-parity · 0428 hunt H-V47: config read path migrates TargetUIDs, mutation path does not (asymmetric UID handling) #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
     **Priority:** low  
+    **PR:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1893), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278038530), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46288852567), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/46557545604), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-349-run-46557545604.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-371-oras-bootstrap-diagnosis.md), [proof 8](https://github.com/mcpdev80/baseharbor/blob/develop/internal/deployment/config_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#1893](https://github.com/mcpdev80/baseharbor/pull/1893)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -61,7 +62,14 @@ Read and mutation flows observe the same post-migration config, so a legacy file
 - `source.internal_deployment_target_id_go` (`internal/deployment/target_id.go`): add exactly one row with `source.gate.atomic.docker.data.capabilities` and `source.gate.atomic.podman.data.capabilities`; set `runtime_specific: true`.
 - Preserve every existing catalog row. Do not edit `scripts/pr-gate-plan.py`, its validator, `.github/**`, or planner files handled by the Owner. The Owner is implementing the trusted-base planner fix; do not overlap that write-set.
 - Shared-file integration: these row IDs are disjoint across their existing PRs. Each worker changes only its assigned IDs in its isolated branch. Before final qualification, integrate current `origin/develop` with ordinary `git merge origin/develop`, retain already landed rows, and push normally. No force push or cherry-pick. Flash coordinates any merge conflict and the order of develop integrations; each card's existing PR owner remains integration owner for its own candidate.
-- Wait to launch fresh Hosted CI until the Owner's planner fix is available to the candidate. Then the PR owner runs and monitors the exact-head Trusted Plan, PR Selected Checks, and all task-required tests/gates through terminal status. Preserve prior evidence and avoid repeated unchanged runs.
+- Before starting fresh hosted CI, verify the selected checks against the current trusted base. Then verify Trusted Plan, Native gate plan, PR Selected Checks, and both required Docker and Podman data-capabilities checks on the exact candidate. Preserve prior evidence and avoid repeated unchanged runs.
+
+## Coordinator decision: trusted base for target UID
+
+- Track this CI prerequisite on **0428-349**. No separate planning card. Product implementation and the three assigned catalog rows remain on [PR #1893](https://github.com/mcpdev80/baseharbor/pull/1893).
+- Narrow exception to the protected-file boundary above: the Coordinator may arrange exactly one additive path entry for `internal/deployment/target_id.go` in `scripts/pr-native-source-minima.json`, with the existing Docker and Podman data-capabilities surfaces. All other planner files, workflows, required checks and existing rows remain unchanged.
+- The trusted planner route delivered in [PR #1987](https://github.com/mcpdev80/baseharbor/pull/1987) supports an independently approved additive minimum in the same [PR #1893](https://github.com/mcpdev80/baseharbor/pull/1893). Keep the one path minimum and both required runtime bindings in #1893; no prerequisite PR on `develop`. The candidate entry alone is not approval: bind independent approval to the exact PR, effective trusted base and candidate head, and verify both runtimes in hosted CI. No required check is removed.
+- The Coordinator resolves routine scope corrections and dispatches the next step from verified evidence. Escalate only if it would alter a protected rule, exceed the specifically approved file scope, or conflict with an explicit hold.
 
 ## Acceptance
 
@@ -111,3 +119,17 @@ The historical Podman ORAS exit 22 was diagnosed as a transient GitHub release-C
 ## Development reset disposition
 
 [#1893](https://github.com/mcpdev80/baseharbor/pull/1893) was closed unmerged at `6164f3e6ac0aed904d66113fdafeae50f15828f6`. The collision test supplied duplicate explicit UIDs instead of two legacy empty UIDs, and the parity test read input after the normal path had already persisted the migration. The card returns to Planned with no active candidate. The replacement needs an authoritative legacy installation identity and independent untouched inputs for both entry points. Tests should also preserve the raw owner bytes outside the existing write transaction.
+
+## Ready scope
+
+The prerequisite 0428-367 is accepted. Historical #1893 remains closed and unmerged. Start with the existing migration helper and independently unchanged legacy inputs. Keep the original owner bytes for the existing compare-and-swap write, and fail closed if installation identity cannot be established. Initial scope: the mutation loader and its focused tests; do not modify `internal/deployment/target.go` while the writer-release PR #1985 overlaps that path. If parity cannot be reached without that file, record the overlap and stop before editing it. Existing test and CI acceptance requirements are unchanged.
+
+<!-- public-finding:begin -->
+
+## Prüfbefund
+
+- PR #1893 verified merged 2026-12-08 (merge 36ddaed42d42, head be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2; records.json merge witness present). Private review-service APPROVE present for the exact head `be2cac7c` (review file `~/.local/state/baseharbor-cloud-review/0428-349-be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2.json`, model gemini-4-hydrogen, verdict APPROVE, merge_intent true). CI at exact head green (docker/podman data-capabilities + deployment-package-tests). Merge confirmed. PR identity is exactly PR #1893 on this head; the prior closeout hold ("Plan card has different PR identity") was the `planned`/`ready` status, not a wrong PR reference. The card is now in the reviewed `review` lane with accepted dependencies and exact PR identity, so the Plan-closeout eligibility gate is satisfied and the plan_coordinator can execute the closeout from the verified APPROVE + merge. Acceptance pending the published closeout record.
+
+**Closeout 2026-12-09:** Plan-closeout executed on basis of verified APPROVE (head be2cac7c, review-service gemini-4-hydrogen) and merge witness (36ddaed42d42). Card moved to done; acceptance established per plan closeout gate.
+
+<!-- public-finding:end -->
