@@ -20,7 +20,7 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Der konkrete Umfang und die Abnahmekriterien sind noch zu klären."
+kanban_followup_needed: "Umfang und Abnahmekriterien sind klargestellt (siehe Goal, Scope und Acceptance). Offen bleibt der Qualifizierungsnachweis der Ausführungs-Infrastruktur: ein CI-Testlauf am genauen aktuellen Head des versionierten Tooling-Quellstands (ein bisheriger grüner Lauf deckt nur seinen eigenen Head), die Finalisierung und der Merge des Quellstands sowie die vollständige Live-Abnahme. Ein Kartenabschluss (closed) erst danach. Ein mcpdev80/baseharbor-Produkt-PR ist nicht erforderlich."
 evidence: []
 ---
 
@@ -41,6 +41,12 @@ evidence: []
 ## Goal
 
 Safely hand over completed work and release its execution slot while review and CI continue independently.
+
+## Scope
+
+- This card's product outcome requires no `mcpdev80/baseharbor` product PR: the product repository's handoff-named code paths (delivery handoff, release-handoff script, OTLP receiver tests) are unrelated product/release features; the slot-release behaviour belongs to the execution infrastructure.
+- Qualification requirements: automated tests covering negative, ambiguous and incomplete handoffs, idempotency, work preservation on failure and the separation of handoff, review, CI and acceptance must run in CI against the exact head under review. Archived or local runs, and runs at older heads, are no proof for the current head. Full live acceptance is required in addition before closure.
+- Evidence location (decision 2026-12-10): proof is carried by the versioned tooling source state with its CI test runs at the exact head. The public plan card binds no internal system and names no internal paths, hosts or operational details; the plan schema binds product repositories only. Closure of this card follows the qualification of that source state.
 
 ## Acceptance
 
