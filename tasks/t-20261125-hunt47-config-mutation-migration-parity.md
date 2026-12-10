@@ -16,6 +16,7 @@ priority: low
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1893"]
+merge_heads: ["mcpdev80/baseharbor#1893@be2cac7c3cfc0ff84aa8007b8e30d4ba3aa09dd2"]
 sources: []
 blocker: ""
 wait_reason: ""
