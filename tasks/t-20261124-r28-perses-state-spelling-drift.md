@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "One canonical spelling per state across every Perses status field. Witnessed on develop 3ebfb90d, all in the same JSON output…"
 kanban_title: 0428-267 · three spellings one state
 priority: normal
@@ -19,22 +19,23 @@ prs: ["mcpdev80/baseharbor#1995"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1995"]
 merge_heads: ["mcpdev80/baseharbor#1995@cf572b3bad429ed65463d2a72251bfa23e43445c"]
 ---
 
-- [ ] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/review #view/review #area/cli #area/docs #area/metrics #area/observability #kind/bug
+- [x] t-20261124-r28-perses-state-spelling-drift · The Perses three-state values appear as not_configured, not configured and not-configured in one JSON output family, and unreachable is a value no contract names. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/docs #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1995](https://github.com/mcpdev80/baseharbor/pull/1995)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1995)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-witness-producer-cli](t-20261124-r28-perses-witness-producer-cli.md), [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1995](https://github.com/mcpdev80/baseharbor/pull/1995)  
 **Source:** 
