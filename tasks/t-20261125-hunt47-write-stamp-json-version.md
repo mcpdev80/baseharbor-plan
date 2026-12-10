@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Version-gate diagnostics can name the release that wrote the state. Candidate-version verification is tracked independently in…
 kanban_title: 0428-347 · stamp writer release in state
 priority: low
@@ -20,22 +20,23 @@ merge_heads: ["mcpdev80/baseharbor#1985@c1a9561f57bd3ca283f287d786a420cb52381cb7
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go
 ---
 
-- [ ] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/review #view/review #area/cli #area/deployment #kind/bug
+- [x] t-20261125-hunt47-write-stamp-json-version · 0428 hunt H-V47: versioned state does not identify the release that wrote it #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/deployment #kind/bug
     <!-- generated:card -->
-    **Priority:** low  
+    **Owner:** unassigned · **Priority:** low  
     **PR:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/update_mutation.go)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt47-version-gate-error-surface](t-20261125-hunt47-version-gate-error-surface.md)  
+**Owner:** unassigned  
 **Priority:** low  
 **PRs:** [baseharbor#1985](https://github.com/mcpdev80/baseharbor/pull/1985)  
 **Source:** 
