@@ -8,14 +8,15 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-181 · identity catalog consumer
 priority: ""
 depends_on: [t-20261114-r28-perses-datasources, t-20261124-gate-catalog-baseline-1819]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1996"]
+merge_heads: ["mcpdev80/baseharbor#1996@9c3c8211b30da38a8312e2985811440a93053f32"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -24,14 +25,14 @@ kanban_followup_needed: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47271640153", "https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144835865785", "https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1819", "https://github.com/mcpdev80/baseharbor/pull/1820", "https://github.com/mcpdev80/baseharbor/actions/runs/46183163003", "https://github.com/mcpdev80/baseharbor/actions/runs/48426109217"]
 ---
 
-- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [ ] t-20261120-r28-identity-dashboard-catalog-consumer · Identity dashboard catalog has zero production consumers (P4 of review 1650) #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1996](https://github.com/mcpdev80/baseharbor/pull/1996)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144835865785), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47271640153/job/144836587009), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r7.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-24/w54-0428-181-export/0428-181-evidence.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1819), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1820), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46183163003), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/48426109217)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261124-gate-catalog-baseline-1819](t-20261124-gate-catalog-baseline-1819.md)  
 **Required by:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
@@ -130,10 +131,6 @@ The [required check](https://github.com/mcpdev80/baseharbor/actions/runs/4727164
 ## Ready lane return — 2026-12-10
 
 The recorded follow-up is resolved by the exact current candidate, with no acceptance claim: #1996 at head `9c3c8211b30da38a8312e2985811440a93053f32` sits directly on current develop `950760540` (MERGEABLE) and uses the accepted native datasource selector path. Terminal-green hosted run [48426109217](https://github.com/mcpdev80/baseharbor/actions/runs/48426109217) on that exact head: `TestPersesDashboardImportDockerIsolated` and `TestPersesRuntimeSmokeDockerIsolated` pass — the lifecycle-projected `keycloak-identity.json` now arrives after normal `EnsureRuntime` — and `internal/metrics` is ok in Affected Go packages. Next step: independent review and Owner exact-diff accept+merge of #1996 against the recorded acceptance; the card returns to the Ready lane for that qualification path.
-
-## Regular transition to In Progress — 2026-12-10
-
-Card moves from Ready to In Progress for the regular qualification path. The existing green CI on PR #1996 remains technical proof only and does not constitute business acceptance. This transition prepares the card for independent Cloud review without merging the product PR or the Plan PR. Next step: separate Cloud review performs independent qualification.
 
 <!-- public-workflow:begin -->
 
