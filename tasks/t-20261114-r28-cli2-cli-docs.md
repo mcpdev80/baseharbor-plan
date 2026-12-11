@@ -9,11 +9,11 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
-kanban_summary: "Document and test guided paths. Follow the owner working brief, command mapping and code entry index; revalidate current develop…"
+kanban_lane: ready
+kanban_summary: Document existing guided CLI paths in EN/DE. This slice is Ready for independent implementation and acceptance.
 kanban_title: 0428-070 · Document and test guided paths
 priority: high
-depends_on: [t-20261114-r28-cli2-cli-integration]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -21,21 +21,20 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["On current develop, map the EN/DE CLI reference, journeys, tutorials, completion/help snapshots, and existing documentation audit/tests relevant to guided CLI paths.", "Record the exact paths and current command behavior for local setup, team join, app source pull, environment protection, and deletion; map the existing validation/CI route and identify gaps without editing or running checks.", "Keep dependency on 0428-069 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_scope: [docs/cli/core.md, docs/de/cli/core.md, docs/cli/applications.md, docs/de/cli/applications.md, docs/cli/targets.md, docs/de/cli/targets.md, docs/tutorials/getting-started.md, docs/de/tutorials/getting-started.md, docs/how-to/local-remote-team-workflow.md, docs/de/how-to/local-remote-team-workflow.md, docs/how-to/remote-workstation.md, docs/de/how-to/remote-workstation.md, docs/how-to/environments.md, docs/de/how-to/environments.md]
+kanban_acceptance: ["Accept the EN/DE existing-command documentation and relevant examples independently after exact-candidate docs validation.", "Keep shared help, completion and the final command index open until 0428-069 registers the unified command tree."]
 ---
 
-- [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+**Depends on:** none  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Priority:** high  
 **PRs:** none  
@@ -44,31 +43,30 @@ kanban_acceptance: ["On current develop, map the EN/DE CLI reference, journeys, 
 
 ## Goal
 
-Document and test guided paths. Follow the [owner working brief](../evidence/cli-redesign-20261114/brief.md), [command mapping](../evidence/cli-redesign-20261114/command-map.md) and [code entry index](../evidence/cli-redesign-20261114/code-entry-index.md); revalidate current `develop` and the owner-approved contract. This task is a bounded slice of existing umbrella `t-20261114-r28-cli-command-semantics`, not a second independent product.
+Document existing guided CLI paths in EN/DE. This slice is Ready for independent implementation and acceptance.
 
 ## Scope
 
-Update EN/DE reference and journeys plus shell completion/help docs from shipped code; user-facing CLI itself stays English. Keep existing man page task and avoid duplicate sources of truth.
-
-## Entry points and ownership
-
-- Starting points: `docs/cli/; docs/de/cli/; relevant tutorials; help snapshots`. Verify exact current lines before changing files.
-- Own only this slice and its dedicated tests; coordinate shared file writes and interface changes through the coordinator. `cmd/baha/commands.go`, shared parser/machine registry, `.github/**`, release notes and generated indexes are reserved for their respective integration/CI owners. Do not edit another worker's reserved files concurrently.
-- One task/branch/PR per worker. Stop when dependency or safe behavior is undecided; do not guess or quietly weaken policy. No Console/Node Connector public repo implementation.
+- Local setup uses `baha new application`, `baha init`, `baha app init --quick`, `baha plan` and `baha up -e ENV`.
+- Team enrollment uses `baha onboard --invite`, `baha onboard --import FILE` and `baha workstation new`. Treat invitations as private.
+- App source updates use `baha app pull`. Describe the verified legacy `baha workspace update` only where its mapped Git fast-forward behavior is relevant.
+- Environment inspection and deletion use `baha env show` and `baha env destroy NAME [--keep-data|--delete-data --confirm-delete-data] [--yes]`. Explain the KEEP and DELETE scopes, separate data-deletion consent and the role of `--yes`. Distinguish application-scoped `baha app destroy NAME` from installation-wide `baha destroy`.
+- Limit writes to `docs/cli/{core,applications,targets}.md` and their `docs/de/cli/` counterparts, plus relevant existing code examples in the EN/DE pairs for `tutorials/getting-started.md` and `how-to/{local-remote-team-workflow,remote-workstation,environments}.md`.
 
 ## Acceptance
 
-Real commands tested against built CLI; docs audit passes; coverage for local, team join, app source pull, env protection and deletion; no unsupported claims.
+- Verify the updated examples and command semantics against the built CLI on the docs candidate. EN/DE instructions agree on command scope, protection and confirmation.
+- Keep command-index pages, shared help/parser/registration, completion and unreleased `env new`/`env edit` out of this slice. Shared help, completion and the final command index remain open until [0428-069](t-20261114-r28-cli2-cli-integration.md) registers the unified command tree. The full card stays open.
 
-- Preserve authorization, ownership, consent, plan/preflight/apply/verify and semantic parity across supported interfaces. Unimplemented/unverified capabilities must be explicit; no secret values in Git, logs, audit or normal machine output.
-- Use English CLI UX and actionable guided/noninteractive failures. Apply owner rule: as little as possible, as much as necessary.
+## Required checks
 
-## Required checks and handoff
+- **Test binding (normal, existing docs validation).** No test changes. The smallest existing check is `documentation-audit` (`bash scripts/documentation-audit.sh`). Product `docs/**/*.md` changes select the existing docs checks, including the audit and both strict MkDocs builds, through PR Validation. Record the selected docs results at the exact product candidate SHA. Product checks have yet to run for this slice.
 
-- Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
-- Map every added/changed test to an existing CI check or native gate and its trigger. If routing is missing, coordinate with the CI owner and block acceptance until actual execution is proven. No parallel CI framework or indiscriminate full matrix.
-- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. review worker/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
+<details>
+<summary>Interne Notiz</summary>
 
-## Handoff
+Quellenstand `b5c6d05663071ff0b00d053d6fa5e98e801ca1dd`. Registrierung und Hilfe bestätigen die Befehle einschließlich des alten Workspace-Updates. `env show` liest die gewählte Umgebung ohne Positionsargument. [Registrierung](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/cmd/baha/commands.go), [CLI-Hilfe](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/cmd/baha/testdata/cli-help-golden.txt#L4142), [Env-Dispatch](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/cmd/baha/env_destroy.go#L25), [Docs-Auswahl](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/scripts/pr-gate-plan.py#L1379).
 
-Planned and unassigned. No product implementation or acceptance yet.
+Der [Arbeitsauftrag](../evidence/cli-redesign-20261114/brief.md), die [Befehlszuordnung](../evidence/cli-redesign-20261114/command-map.md) und der [Code-Index](../evidence/cli-redesign-20261114/code-entry-index.md) gelten weiter für den [CLI-Umbau](t-20261114-r28-cli-command-semantics.md). 0428-069 sperrt nur den Restumfang.
+
+</details>
