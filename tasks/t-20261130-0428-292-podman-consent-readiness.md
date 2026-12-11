@@ -62,7 +62,7 @@ The scope, acceptance and check requirements below remain historical requirement
 - The PO expands this same-PR slice from test-only to the implicated production lifecycle path plus its test. Preserve exact candidate consent, digest binding, refusal/no-mutation, and bounded test-owned cleanup. `services=[]` is a symptom; do not treat it as the root cause without evidence.
 - Current correction round (authorized by PO 2026-12-02): change only `cmd/baha/app_remote_candidate_consent_linux_test.go` to attribute test-created units narrowly. Exclude host-owned Podman units such as `podman-user-wait-network-online.service`; use the test Quadlet directory/FragmentPath, DropInPaths, or this-run nonce/project identity. Keep cleanup bounded to resources created by this test. Exact-head run 46904885203 confirmed this host unit appears during the run but is not a test-created `bh-unit`.
 - Do not change `cmd/baha/app_remote_lifecycle.go`, connector/runtime/targetsession code, `scripts/**`, `.github/**`, runner/global state, or consent semantics in this phase. If the evidence identifies a production defect, return the exact logs and proposed minimal file scope to Coordinator before touching another path.
-- The Owner transferred this disjoint Podman test work between desktop sessions. PR #1884 is open, but its current remote file list does not include this test file. While this card is claimed, this file is an exclusive write-set; coordinate any later ownership transfer through the Owner.
+- The historical open PR #1884 did not include this test file in its remote file list.
 - Out of scope: other production files, all files shared with PR #1884, `scripts/**`, `.github/**`, runner/global runtime state, other tests, consent/auth behavior changes, and new runtime gates.
 
 ## Acceptance
@@ -87,11 +87,11 @@ The scope, acceptance and check requirements below remain historical requirement
 
 ## Parallel approval — 2026-12-02
 
-`parallel_with_cards: [0428-292]` is an explicit PO exception for the shared PR #1918. For this correction round, 0428-360 owns only `cmd/baha/app_remote_candidate_consent_linux_test.go`; 0428-292 must not edit that path and continues only on its other owned paths. Serialize pushes and qualify the common final head before either card is accepted. The parent owner and claim remain unchanged.
+`parallel_with_cards: [0428-292]` is an explicit PO exception for the shared PR #1918. For this correction round, 0428-360 owns only `cmd/baha/app_remote_candidate_consent_linux_test.go`; 0428-292 must not edit that path and continues only on its other owned paths. Serialize pushes and qualify the common final head before either card is accepted.
 
 ## PO disposition — latest exact-head result — 2026-12-02
 
-Run 46904885203 at `27318f37dd5bc3365f77f9907e719146868bd34c` completed FAILURE: `candidate_remote_consent_podman` reports the host-owned `podman-user-wait-network-online.service` as an unexpected test unit. This names an in-scope test attribution defect; continue on the existing PR and the single test-file write set. The former Lane claim ended blocked and is cleared. No acceptance or merge; serialize any push with the parent card and qualify the common exact head under the existing gates.
+Run 46904885203 at `27318f37dd5bc3365f77f9907e719146868bd34c` completed FAILURE: `candidate_remote_consent_podman` reports the host-owned `podman-user-wait-network-online.service` as an unexpected test unit. This names an in-scope test attribution defect; continue on the existing PR and the single test-file write set. No acceptance or merge; serialize any push with the parent card and qualify the common exact head under the existing gates.
 
 ## Dependencies and file ownership
 
@@ -102,31 +102,26 @@ Run 46904885203 at `27318f37dd5bc3365f77f9907e719146868bd34c` completed FAILURE:
 
 ## Handoff
 
-### PO correction after Coordinator Handoff 1019 — 2026-11-30
+### Baseline correction — 2026-11-30
 
 - Exact PR #1918 baseline is still OPEN at `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`. Verified Hosted run 46492820308, Podman job 142110751702, completed/failure: `Run candidate gate` and `Cleanup Podman runtime` both failed. The test log at 19:18:06Z reports `remote Application readiness failed: context deadline exceeded`, and observations are `[]`; cleanup at 19:18:17Z reports remaining entries under `/run/user/1001/containers/systemd`. The Docker candidate gate in this run succeeded.
 - The earlier Phase-1 statement that the baseline gates did not execute is withdrawn. The `if:null/skipped` observation belongs to older run 46486468193 on head `664ca58`, not this baseline.
-- Current `/api/sessions` and pool reservation inventory no longer contain a session for that lane. Its old diagnostic and preserved worktree are historical evidence only. Keep the worktree untouched; do not assume END or release from its disappearance.
-- Card is returned to planned/Ready with no owner so Coordinator can obtain a fresh CLAIM_READY in an isolated lane and repeat only the bounded read-only Phase 1 diagnosis on the same exact candidate. No edits or Phase-2 GO until Coordinator reviews the revised evidence.
-- Verification receipt: the handoff correction record.
+- Historical disposition: the card returned to planned/Ready for a bounded read-only Phase 1 diagnosis on the same exact candidate. Edits and Phase 2 required review of the revised evidence.
 
 - Baseline: PR #1918, head `bb65fbb4c9ecf19d5561731fa82107b7ac3a7199`, Run 46492820308 failed in `candidate_remote_consent_podman`; readiness timed out and cleanup found test-created Quadlet entries. Docker candidate gate passed.
-- This task contributes to the existing PR #1918; do not create a second integration PR. Coordinate the push against the parent Desktop owner's other disjoint PR work.
-- Coordinator dispatches only after the Plan card is published and a worker publishes a complete claim for the exclusive file. Coordinator publishes active owner before Coordinator GO. No edits before GO.
+- This task contributes to the existing PR #1918; do not create a second integration PR. Coordinate the push with the parent card's disjoint PR work.
 - Handoff must include exact new head, branch, changed-file list, test ID, terminal Podman/Docker candidate jobs, and run URLs. Parent PR acceptance remains tracked on 0428-292.
 
 
-## Coordinator disposition after Coordinator Handoff 1022 — 2026-11-30
+## Bounded cleanup disposition — 2026-11-30
 
-The v2 report corrects the baseline run and establishes a safe, test-owned cleanup defect. Once a fresh isolated lane publishes CLAIM_READY and Coordinator publishes the active owner, GO is authorized only for a bounded cleanup correction in `cmd/baha/app_remote_candidate_consent_linux_test.go`: remove entries only when the lane can prove they belong to this nonce-bound test invocation; preserve ambiguous/foreign entries and never recursively reset the shared root. The lane may continue read-only diagnosis of `restoreRemoteApplication -> requireCapability -> LiveCapabilities`; the three candidate explanations remain unproven, so no readiness edit is authorized. Do not commit/push or trigger Hosted CI for a cleanup-only candidate; wait for a separately reviewed readiness cause and one coherent final candidate. The former Lane session is absent from live API/pool; preserve its worktree and do not infer END or authorize cleanup.
+The v2 report corrects the baseline run and establishes a safe, test-owned cleanup defect. Historical authorization covers only a bounded cleanup correction in `cmd/baha/app_remote_candidate_consent_linux_test.go`: remove entries only when the evidence proves they belong to this nonce-bound test invocation; preserve ambiguous/foreign entries and never recursively reset the shared root. The scope also allows read-only diagnosis of `restoreRemoteApplication -> requireCapability -> LiveCapabilities`; the three candidate explanations remain unproven, so no readiness edit is authorized. Do not commit/push or trigger Hosted CI for a cleanup-only candidate; wait for a separately reviewed readiness cause and one coherent final candidate.
 
-## Coordinator-Disposition nach Lane Phase 1 — 2026-11-30
+## Disposition after Phase 1 — 2026-11-30
 
 Phase 1 als Diagnose angenommen; H1 ist nur plausibel, kein Root Cause bewiesen. Begrenztes Phase-2-GO read-only für vorhandene Run-Artefakte/Logs und die H1/H2/H3-Unterscheidung. Keine Produktänderung, Cleanup-Korrektur oder CI. Die Karte bleibt active bis Acceptance-Frage geklärt ist. Siehe [0428-360 Phase-1-Evidence](../evidence/2026-11-30/0428-360-diagnosis-v3.md).
 
-
-Phase-1 ist dokumentiert; mangels aktiver Lane steht die Karte wieder auf Ready für die begrenzte Phase-2-Read-only-Diagnose. Keine Produktänderung oder CI bis zu einem frischen Claim/GO.
-
+Die Karte wurde danach für die begrenzte Phase-2-Read-only-Diagnose auf Ready gesetzt. Produktänderungen und CI erforderten eine erneute Freigabe.
 
 ## Coordinator-Disposition nach Phase 2 — Owner-Scope-Entscheid offen
 
@@ -134,16 +129,16 @@ Phase 2 zeigt eine kodierte 2-s-Admit-Frist, aber keine Logs zur kausalen Trennu
 
 ## PO-Disposition — Scope-Erweiterung und Split — 2026-12-02
 
-Die production Apply/Readiness-Pfad-Erweiterung ist innerhalb des gemeinsamen Consent-Ziels autorisiert. 0428-360 besitzt künftig `cmd/baha/app_remote_lifecycle.go` und `cmd/baha/app_remote_candidate_consent_linux_test.go`; die Elternkarte 0428-292 darf diese beiden Pfade nicht mehr bearbeiten. Die Erweiterung löst den bisherigen Owner-Scope-Hold, aber nicht die bestehende Branch-/Owner-Kollision: beide Pfade sind bereits Teil des offenen PR #1918 unter der Elternzuweisung. Karte bleibt deshalb blockiert, bis der Elternowner die Übergabe bestätigt und Coordinator den isolierten Write-Set-Claim reserviert. Keine CI-Ausführung in dieser Handoff-Runde.
+Die production Apply/Readiness-Pfad-Erweiterung ist innerhalb des gemeinsamen Consent-Ziels autorisiert. 0428-360 besitzt künftig `cmd/baha/app_remote_lifecycle.go` und `cmd/baha/app_remote_candidate_consent_linux_test.go`; die Elternkarte 0428-292 darf diese beiden Pfade nicht mehr bearbeiten. Die Karte blieb wegen der Überschneidung mit dem offenen PR #1918 blockiert. Keine CI-Ausführung in dieser Runde.
 
-2026-12-02 PO decision after worker handoff 3167: exact PR #1918 remains OPEN at bb65fbb4c9ecf19d5561731fa82107b7ac3a7199. Coordinator verified the two owned paths have no overlap with the 11 other open product PRs or active worker lanes. Parent card 0428-292 is retained by its existing desktop owner on the remaining files; 0428-360 exclusively owns the two declared paths. Keep pushes serialized on the shared PR. Dispatch may start on those paths only; preserve existing consent guarantees and all hosted/review gates.
+2026-12-02 PO decision: exact PR #1918 remains OPEN at bb65fbb4c9ecf19d5561731fa82107b7ac3a7199. The two paths are reserved for 0428-360; 0428-292 retains the remaining files. Keep pushes serialized on the shared PR. Preserve existing consent guarantees and all hosted/review gates.
 
 
 ## PO-Disposition after STOP evidence — V2 3247 (2026-12-02)
 
 The STOP evidence proves the container is absent at the readiness timeout and that the Podman reset removes one test-owned network. It does not distinguish a failed/dropped request or Quadlet activation from a container that started and was immediately removed. The worker correctly made no speculative fix.
 
-I created read-only review 0428-419 to trace the existing Podman setup, hosted artifacts and activation call path, with no tests, CI, branch writes or runtime mutation. 0428-360 is unassigned and in `wait` on this review. After 0428-419 is accepted, Coordinator will set the smallest evidence-backed implementation scope; the current two-file 0428-360 write-set remains exclusive and unchanged until then. PR #1918 and the preserved worktree remain untouched.
+I created read-only review 0428-419 to trace the existing Podman setup, hosted artifacts and activation call path, with no tests, CI, branch writes or runtime mutation. 0428-360 is in `wait` on this review. After 0428-419 is accepted, Coordinator will set the smallest evidence-backed implementation scope; the current two-file 0428-360 write-set remains exclusive and unchanged until then. PR #1918 remains untouched.
 
 
 ## Coordinator-Disposition after accepted 0428-419 — V2 3262 (2026-12-02)
@@ -162,21 +157,21 @@ Ein sofortiger aussagekräftiger Abbruch ist nur zulässig, wenn eine exakt zuge
 
 Run `46899020963` auf PR-Head `77095487e6b173c776e2f77a3747a553bd16da4b` ist terminal FAILURE: `PR · Trusted Plan` und Docker bestanden, Podman-Job `143524155079`, `PR · Candidate-added checks` und `PR Selected Checks` schlugen fehl. Keine Abnahme. Das neue Signal zeigt eine Unit `bh-unit-<hash>.service`, die nicht selbst die Nonce trägt, während der exakte Nonce-Drop-in-Pfad im selben Lauf angelegt wurde. Das ist noch kein Beweis, dass die Unit fremd/alt ist.
 
-Test-only Nacharbeit bleibt in `cmd/baha/app_remote_candidate_consent_linux_test.go`: korreliere die opaque Unit read-only über `systemctl --user show` (`FragmentPath`, `DropInPaths`) mit den exakten, im Vorher/Nachher-Inventar neu angelegten Nonce-Drop-ins/Quadlet-Dateien. Eindeutige Zuordnung erlaubt gezielte Unit-Diagnose; fehlende oder mehrfache Zuordnung bleibt ausdrücklich ambiguous und darf weder als fremd behauptet noch gelöscht werden. Kein Produktions-/CI-Scope-Add. Erst nach Korrektur neuer exakter Lauf; Worker beobachtet ihn selbst bis terminal.
+Test-only Nacharbeit bleibt in `cmd/baha/app_remote_candidate_consent_linux_test.go`: korreliere die opaque Unit read-only über `systemctl --user show` (`FragmentPath`, `DropInPaths`) mit den exakten, im Vorher/Nachher-Inventar neu angelegten Nonce-Drop-ins/Quadlet-Dateien. Eindeutige Zuordnung erlaubt gezielte Unit-Diagnose; fehlende oder mehrfache Zuordnung bleibt ausdrücklich ambiguous und darf weder als fremd behauptet noch gelöscht werden. Kein Produktions-/CI-Scope-Add. Erst nach Korrektur neuer exakter Lauf mit dokumentiertem Terminalergebnis.
 
 ## PO-Klarstellung nach 3305 — Terminalmatrix 46899020963
 
-Coordinator bestätigt die vollständige Matrix am exakten Head `77095487e6b173c776e2f77a3747a553bd16da4b`: `PR · Trusted Plan` und Docker SUCCESS; `PR · Candidate-added checks`, `PR Selected Checks`, `PR · Validation · pr-planner-tests` sowie Podman FAILURE. Der Podman-Job meldet einen neu aufgetauchten `bh-unit-<hash>.service` ohne Nonce in Unitname/ExecStart, zugleich aber den exakten Nonce-Drop-in-Pfad. Worker soll diesen Befund über `FragmentPath`/`DropInPaths` korrelieren; bis zur eindeutigen Zuordnung bleibt er ambiguous, nicht als fremd oder alt etikettieren und nicht entfernen. Kein Accept und keine breite Matrix.
+Coordinator bestätigt die vollständige Matrix am exakten Head `77095487e6b173c776e2f77a3747a553bd16da4b`: `PR · Trusted Plan` und Docker SUCCESS; `PR · Candidate-added checks`, `PR Selected Checks`, `PR · Validation · pr-planner-tests` sowie Podman FAILURE. Der Podman-Job meldet einen neu aufgetauchten `bh-unit-<hash>.service` ohne Nonce in Unitname/ExecStart, zugleich aber den exakten Nonce-Drop-in-Pfad. Die Diagnose soll diesen Befund über `FragmentPath`/`DropInPaths` korrelieren; bis zur eindeutigen Zuordnung bleibt er ambiguous, nicht als fremd oder alt etikettieren und nicht entfernen. Kein Accept und keine breite Matrix.
 
 ## PO-Entscheidung nach 3321 — Unit-Zuordnung bleibt unbewiesen
 
 Run `46902167319` am exakten PR #1918 Head `7e6060ec2cb745f376c15371c1a5755ea1c480b4` ist terminal FAILURE. Trusted Plan, Candidate-added checks und Docker Candidate SUCCESS; Podman Job `143535523777` FAILURE mit der jetzt expliziten Ambiguity: die `bh-unit-<hash>.service` lässt sich weder per FragmentPath noch DropInPaths dem Nonce-Drop-in dieses Laufs zuordnen. `PR · Validation · pr-planner-tests` Job `143534618269` und `PR Selected Checks` Job `143539577584` sind ebenfalls FAILURE; zusätzlich schlagen drei ausgewählte Docker Runtime Jobs fehl. Kein Accept und kein dritter Push.
 
-Die freigegebene Testdatei hat die fehlende Zuordnung nun konkret belegt, kann sie im aktuellen Scope aber nicht herstellen. Nach w631s Abschluss bleibt 0428-360 offen/blockiert auf einen separaten Read-only-Check im gepinnten `baseharbor-node-connector`-Unit-Generator: festzustellen, welches minimale, nonce-sichere Signal eine opaque Unit exakt mit der Test-Invocation verbindet und ob dafür ein eigener Connector-Scope nötig ist. Keine Connector-/Produktänderung, CI oder neuer Push, bevor diese Evidence vorliegt und Coordinator neu dispositioniert.
+Die freigegebene Testdatei hat die fehlende Zuordnung nun konkret belegt, kann sie im aktuellen Scope aber nicht herstellen. Damit bleibt 0428-360 offen/blockiert auf einen separaten Read-only-Check im gepinnten `baseharbor-node-connector`-Unit-Generator: festzustellen, welches minimale, nonce-sichere Signal eine opaque Unit exakt mit der Test-Invocation verbindet und ob dafür ein eigener Connector-Scope nötig ist. Keine Connector-/Produktänderung, CI oder neuer Push, bevor diese Evidence vorliegt und Coordinator neu dispositioniert.
 
 ## PO-Klarstellung nach 3326 — Zeitfolge des dritten Pushs
 
-Remote PR #1918 steht auf `27318f37dd5bc3365f77f9907e719146868bd34c`; dessen Commit-Zeit ist 15:36:48 +01:00. Der spätere Plan-Halt `b722b26b` („kein dritter Push“) wurde um 15:37:33 +01:00 veröffentlicht. Ich klassifiziere den bereits erfolgten Push daher nicht rückwirkend als unautorisiert: er erfolgte unter der vorigen Korrektur-/Exakt-Head-Beobachtungsanweisung. Ab Veröffentlichung von `b722b26b` gilt jedoch strikt: kein weiterer Push, keine Korrektur, PR #1918 bleibt offen und nicht angenommen. Run `46904885203` auf exakt diesem Head war beim Nachweis in progress; der zuständige Worker muss ihn bis terminal beobachten und das Ergebnis sichern. Kein Abbruch oder Zurücksetzen des Remote-Kandidaten.
+Remote PR #1918 steht auf `27318f37dd5bc3365f77f9907e719146868bd34c`; dessen Commit-Zeit ist 15:36:48 +01:00. Der spätere Plan-Halt `b722b26b` („kein dritter Push“) wurde um 15:37:33 +01:00 veröffentlicht. Ich klassifiziere den bereits erfolgten Push daher nicht rückwirkend als unautorisiert: er erfolgte unter der vorigen Korrektur-/Exakt-Head-Beobachtungsanweisung. Ab Veröffentlichung von `b722b26b` gilt jedoch strikt: kein weiterer Push, keine Korrektur, PR #1918 bleibt offen und nicht angenommen. Run `46904885203` auf exakt diesem Head war beim Nachweis in progress; sein Terminalergebnis musste noch gesichert werden. Kein Abbruch oder Zurücksetzen des Remote-Kandidaten.
 
 ## PO-Entscheidung nach Run 46912053011 — 2026-12-02
 
@@ -185,14 +180,14 @@ Der exakte Head `d771b51674c43f65373d4797fcce350b9d4e4443` beseitigt den zuvor f
 Die spätere Scope-Disposition nach 0428-419 und die konkrete Testdiagnose-Disposition nach Evidence 3284 haben Vorrang vor der früheren „Scope-Erweiterung und Split“-Notiz: In dieser Phase ist ausschließlich `cmd/baha/app_remote_candidate_consent_linux_test.go` freigegeben. Der frühere Halt `b722b26b` gegen weitere Pushes bleibt verbindlich; Run 46912053011 wird nicht rückwirkend zurückgerollt, autorisiert aber keine weitere PR-Änderung oder CI. `cmd/baha/app_remote_lifecycle.go` bleibt gesperrt, bis eine getrennte, bereits vorhandene Read-only-Evidence die Produktionsursache belegt und Coordinator den Scope erneut entscheidet. Falls diese Evidence nicht vorliegt, bleibt die Karte blockiert und meldet die konkreten Datenlücken. Kein Merge oder Task-Acceptance; PR #1918 behält seine bestehenden Gates.
 
 
-## PO-Status nach END_BLOCKED — 2026-12-02
+## Blocked disposition — 2026-12-02
 
-Automation meldet Lane `w1796223620714-0428-360-autofill` freigegeben und blockiert übergeben. Der exakte Run 46912053011 auf `d771b51674c43f65373d4797fcce350b9d4e4443` ist terminal FAILURE; die Ursache ist damit weiterhin nicht isoliert. Karte auf `blocked` gesetzt und den Worker-Owner entfernt. Der Owner-Halt `b722b26b` gegen weitere #1918-Pushes/Reruns bleibt verbindlich. PR, Branch und Worktree bleiben erhalten; kein Accept/Merge.
-Run 46912053011 Check-Run-Korrektur nach Automation 3398: `PR · Trusted Plan`, `PR · Candidate-added checks` und Candidate Docker SUCCESS; Candidate Podman (143571077911), Planner-Tests (143570260100), `PR Selected Checks` (143575577821) sowie Selected Runtime Docker `data-capabilities` (143571342294), `lifecycle` (143571342377) und `guided` (143571342507) FAILURE. Damit ist die Gate-Matrix am exakten Head vollständig bekannt; keine Wiederholung autorisiert.
+Der exakte Run 46912053011 auf `d771b51674c43f65373d4797fcce350b9d4e4443` ist terminal FAILURE; die Ursache ist damit weiterhin nicht isoliert. Die Karte wurde auf `blocked` gesetzt. Der Owner-Halt `b722b26b` gegen weitere #1918-Pushes/Reruns bleibt verbindlich. PR und Branch bleiben erhalten. Kein Accept/Merge.
+Run 46912053011 Check-Run-Korrektur: `PR · Trusted Plan`, `PR · Candidate-added checks` und Candidate Docker SUCCESS; Candidate Podman (143571077911), Planner-Tests (143570260100), `PR Selected Checks` (143575577821) sowie Selected Runtime Docker `data-capabilities` (143571342294), `lifecycle` (143571342377) und `guided` (143571342507) FAILURE. Damit ist die Gate-Matrix am exakten Head vollständig bekannt; keine Wiederholung autorisiert.
 
 ## Ready — 2026-12-11
 
-Prepared for dispatch: all card dependencies accepted, no open product PR, no active work (verified 2026-12-11 against the published plan, GitHub and Orca worktree state). Remaining work, carried over from the resolved qualification note:
+All card dependencies were accepted and no product PR was open as of 2026-12-11. Remaining work, carried over from the resolved qualification note:
 
 > Run 46912053011 on exact head d771b51674c43f65373d4797fcce350b9d4e4443 failed. The readiness cause and remaining Quadlet residue are unresolved. Diagnose from the source evidence, then qualify the bounded correction on its exact candidate.
 
