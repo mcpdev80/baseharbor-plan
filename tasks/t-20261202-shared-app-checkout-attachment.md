@@ -8,8 +8,9 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
+progress_source: symphony
 kanban_summary: "An authorized second checkout can explicitly attach to the same installation's application as the first checkout. Both resolve…"
 kanban_title: 0428-423 · explicitly attach a checkout
 priority: normal
@@ -23,10 +24,10 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1388", "https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go", "https://github.com/mcpdev80/baseharbor/pull/1937", "https://github.com/mcpdev80/baseharbor/pull/1969", "https://github.com/mcpdev80/baseharbor/pull/1978"]
 kanban_scope: [cmd/baha/app_repository_identity.go, cmd/baha/app_repository_identity_test.go, cmd/baha/application_adoption.go, cmd/baha/application_adoption_test.go, internal/application/identity_resolution.go, internal/application/app_binding_contract_test.go]
 kanban_acceptance: ["A second authorized checkout can explicitly attach to an existing application identity at the same installation, Target, and environment; it observes the canonical Core-assigned app ID and current revision without creating a per-checkout duplicate.", "Resolve the attachment by explicit installation + application ID + Target + environment. Names, paths, and Git URLs may aid discovery but never grant authorization; ambiguous or unauthorized cross-installation attachment fails closed.", "Add focused positive, negative, authorization, ambiguity, and concurrent attachment regressions; register contract tests through the existing Core REQUIRED_CLIENT_TESTS or package equivalent and prove the selected existing CI route executes them without skips.", "Keep implementation within BaseHarbor Core. Do not add a Demo fixture, new CI framework, credentials/secrets transfer, or broad multi-user/revocation semantics; card 0427-059 owns the Demo two-client fixture and its Docker/Podman qualification."]
-kanban_followup_needed: "Integrate CI prerequisite #1978 first, then update product PR #1969 with its two valid candidate gates and rerun its existing required checks before acceptance."
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/planned #view/planned #area/identity #kind/task
+- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/active #view/active #area/identity #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
@@ -34,7 +35,7 @@ kanban_followup_needed: "Integrate CI prerequisite #1978 first, then update prod
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
@@ -86,3 +87,7 @@ An authorized second checkout can explicitly attach to the same installation's a
 **CI prerequisite:** [#1978](https://github.com/mcpdev80/baseharbor/pull/1978) (open) qualifies the exact identity-attachment pair in the trusted planner. It maps only `internal/application/identity_resolution.go` together with `internal/application/app_binding_contract_test.go` to the existing application contract and Docker/Podman data-capabilities checks. This is the trusted-base prerequisite for #1969: after #1978 is integrated into `develop`, #1969 must be updated with its two valid candidate gates and its existing required checks rerun.
 
 Both PRs remain open. No merge, acceptance, or qualification is implied by their existence.
+
+## In Progress — 2026-12-11
+
+Dispatched for implementation. Binding sequence: rebase and integrate CI prerequisite #1978 first, then update product PR #1969 with its two valid candidate gates and rerun its existing required checks before acceptance.
