@@ -8,8 +8,9 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
+progress_source: symphony
 kanban_summary: Deliver identity-provider panels only for verified current Keycloak metrics; do not rely on obsolete SPI assumptions.
 kanban_title: 0428-078 · Perses identity dashboard
 priority: normal
@@ -23,16 +24,15 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1650", "https://github.com/mcpdev80/baseharbor/pull/1818", "https://github.com/mcpdev80/baseharbor/pull/1867", "https://github.com/mcpdev80/baseharbor/commit/f36d29301e16845b5034a9c7103c053a6a869585"]
 ---
 
-- [ ] t-20261114-r28-perses-dashboard-identity · Perses identity dashboard #task #release/v0-4-28 #status/planned #view/ready #area/observability #kind/task
+- [ ] t-20261114-r28-perses-dashboard-identity · Perses identity dashboard #task #release/v0-4-28 #status/active #view/active #area/observability #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1855](https://github.com/mcpdev80/baseharbor/pull/1855)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1650), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1818), [proof 9](https://github.com/mcpdev80/baseharbor/pull/1867), [proof 10](https://github.com/mcpdev80/baseharbor/commit/f36d29301e16845b5034a9c7103c053a6a869585)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md), [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
 **Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md), [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md), [t-20261120-r28-registerprovider-signal-failclosed](t-20261120-r28-registerprovider-signal-failclosed.md), [t-20261120-r28-restart-persist-signal-dump](t-20261120-r28-restart-persist-signal-dump.md), [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md), [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md), [t-20261120-r28-signalregistry-race](t-20261120-r28-signalregistry-race.md)  
@@ -291,3 +291,17 @@ Identity dashboard delivery depends on the production consumer in 0428-181. That
 Open PR #1855 (`d18e4b367940ad5ee36862dbda1eea2d7a605db0`) remains this card's active dashboard candidate pending qualification. PR #1650 closed without merge at 03:09:44 UTC on 2026-12-04. Its original branch and head `37c4d847ca377d1555163ac4791c8ba08b85de77` remain available for review. PR #1818 (`20fc1cb7d49602dc7f8aa0004a7562a81311d78c`) remains open as an older candidate. PR #1867 merged the shared catalog row in `scripts/pr-gate-coverage.json` at `f36d29301e16845b5034a9c7103c053a6a869585`. This card waits for the 0428-181 consumer.
 
 This disposition supersedes the older paragraph above that said 0428-181 was held by 0428-271 on #1820. #1820 is not a valid accepted dashboard delivery; its current PR metadata calls it broker work while its actual four-file diff is byte-identical to closed-unmerged #1819's Perses consumer. 0428-181 now records this fidelity issue and waits in Planning for a selected, exact current-develop consumer candidate. The 0428-078 → 0428-181 dependency remains; the unrelated broker card is not a dashboard prerequisite.
+
+## Merge-conflict resolution and exact-head CI record — 2026-12-10
+
+The open merge conflict of PR #1855 against current develop (`799ba3b44`) is resolved on the same single PR branch: merge commit `9810119054ca5c7229b47bd3ff09b6f82b9b6e9d` (head of `w279-0428-078-pr1650-reissue`, PR reports MERGEABLE). The resolution keeps the 0428-078 identity-dashboard eligibility surface on develop's shared-probe foundation (`PersesStatusFaces` + runtime backend witness), keeps develop's ambient-environment isolation in the fail-closed CLI test, and routes the keycloak-identity panel query through develop's native Perses datasource selector path (golden `keycloak-identity.json` regenerated accordingly). No merge into develop and no release claim.
+
+Mandatory-check status at the new exact head: workflow-policy run [48647773949](https://github.com/mcpdev80/baseharbor/actions/runs/48647773949) (`pull_request`, head `981011905`) started on this exact head; `Workflow policy`, `PR · Trusted Plan`, `PR · Source format` and `PR · Focused Python` completed success, the selected Go/validation jobs were still running at record time. No passing CI is claimed here; the run outcome on this exact head is tracked in the PR's CI. Local prechecks on the exact candidate: `go build ./...`, `go vet ./...`, gofmt and `scripts/source-readability-audit.sh` pass.
+
+Known open item at this head (not a merge regression): the five `TestIdentityDashboardWitness*` unit tests in `internal/metrics` fail on this branch's witness seed/guard combination (shared-placement `SharingBoundary` axis) and fail identically at the pre-merge head `d18e4b367`; they must be reconciled before this card can reach Review. The remaining `cmd/baha` failures reproduce identically on current develop and are runtime-environment dependent (no container runtime on the recording environment).
+
+## Current exact-head CI record — 2026-12-11
+
+PR #1855 advanced to exact head `256157961172977f8bdfe12ff92ef8f158271e24` (branch `w279-0428-078-pr1650-reissue`, base `develop`): `test(identity): align the Keycloak signal attribution tests with the production runtime:// grammar`. The commit aligns three test-side expectations with the production runtime:// grammar (attribution via the state-root directory name; the witnessed placement registers the `SharingBoundary` the seed uses; the colliding-project case replaced by a genuinely foreign installation project). Per the commit, no production behavior changes. This reconciles the `TestIdentityDashboardWitness*` gate failures recorded above.
+
+Workflow run [48692905263](https://github.com/mcpdev80/baseharbor/actions/runs/48692905263) (`pull_request`, head `256157961`) completed **success** on this exact head: the full PR check set is 29 SUCCESS / 22 SKIPPED, none running and none failing at record time (2026-12-11 ~02:20 UTC); the PR reports MERGEABLE against `develop`. This is CI evidence only: no merge into develop, no acceptance and no release claim. The card stays active while the product work is delivered; the 0428-181 consumer dependency and owner exact-diff acceptance remain open.
