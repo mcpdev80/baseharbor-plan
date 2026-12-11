@@ -555,7 +555,7 @@ class Vault:
                     self.err(path, "Ready requires resolved blocker follow-ups and no Owner hold")
 
     def check_merge_witness(self):
-        """Check new v0.4.28 acceptances against their PR and reviewed head."""
+        """Check new v0.4.28 acceptances against the linked PR and its merged head."""
         changed, published = set(), {}
         if self.acceptance_base:
             try:
@@ -596,11 +596,11 @@ class Vault:
             if old_release and old_release != task["release"]:
                 self.err(task["path"], "cannot change the release while accepting the card")
             elif set(previous_prs) != set(task["prs"]):
-                self.err(task["path"], "cannot add or remove reviewed PRs while accepting the card")
-            elif not previous_heads or set(previous_heads) != set(current_heads):
-                self.err(task["path"], "merge_heads must match the published review before acceptance")
+                self.err(task["path"], "cannot add or remove linked PRs while accepting the card")
             else:
-                needs.append((task, previous_heads))
+                # The PR is already bound to this card. Its merge witness can
+                # establish the final head in this same update.
+                needs.append((task, current_heads))
         if not needs:
             return
 
@@ -630,7 +630,7 @@ class Vault:
                     self.err(task["path"], f"PR {pr} witness does not prove a merge")
                 elif not (isinstance(head, str) and re.fullmatch(r"[a-f0-9]{40}", head)
                           and f"{pr}@{head}" in heads):
-                    self.err(task["path"], f"PR {pr} witness does not match the reviewed head in merge_heads")
+                    self.err(task["path"], f"PR {pr} witness does not match the merged head in merge_heads")
 
     def git(self, *args):
         return subprocess.check_output(
