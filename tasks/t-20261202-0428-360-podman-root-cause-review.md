@@ -38,6 +38,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Required by:** [t-20261211-podman-unit-attribution-review](t-20261211-podman-unit-attribution-review.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  

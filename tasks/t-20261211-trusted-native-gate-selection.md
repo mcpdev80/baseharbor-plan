@@ -8,33 +8,36 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Replace the PR-head branch-name exception used to select the Compose service-ID qualification gates with an explicit selection…
 kanban_title: 0428-429 · trusted native gate selection
 priority: high
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1997"]
+merge_heads: ["mcpdev80/baseharbor#1997@1bcafa7d121c79324da8ee960ae951ebd58c8157"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1997", "https://github.com/mcpdev80/baseharbor/commit/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd", "https://github.com/mcpdev80/baseharbor/actions/runs/48840027760"]
 ---
 
-- [ ] t-20261211-trusted-native-gate-selection · 0428-429 · CI: trusted branch-independent native-gate selection #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
+- [x] t-20261211-trusted-native-gate-selection · 0428-429 · CI: trusted branch-independent native-gate selection #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
-    **Prerequisites accepted**  
+    **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#1997](https://github.com/mcpdev80/baseharbor/pull/1997)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1997), [proof 2](https://github.com/mcpdev80/baseharbor/commit/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/48840027760)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
+**Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1997](https://github.com/mcpdev80/baseharbor/pull/1997)  
 **Source:** 
 <!-- /generated:links -->
 
