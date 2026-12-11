@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-249 · light-runtime blob unknown
 priority: high
@@ -23,18 +23,19 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor-demo/pull/175", "https://github.com/mcpdev80/baseharbor/actions/runs/45944501306", "https://github.com/mcpdev80/baseharbor/actions/runs/46951656715", https://github.com/mcpdev80/baseharbor-demo/pull/179, https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380, https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685, https://github.com/mcpdev80/baseharbor/actions/runs/47239510691, https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097]
 kanban_scope: [.github/workflows/pre-release-runtime-suite.yml]
 kanban_acceptance: ["Continue only PR #1812 at its freshly observed head. Refresh develop and PR head before editing; preserve the one-file workflow boundary and the two approved runtime image archive reloads.", "Integrate current develop with a normal forward-only merge and push normally. Do not force-push, modify ci.yml, edit scripts, or add an optional-binary/build-from-source fallback.", "Run all 14 authorized Docker and Podman Light gates plus PR Selected Checks on the exact final PR head. Every required check must succeed on that head; skipped, failed, stale, or missing evidence blocks handoff.", "Record the exact head, base SHA, changed-file list, required-check results, and run URLs in the handoff. Do not merge or accept the PR."]
-kanban_followup_needed: "Run 47239510691 verified the new Demo pin. Policy, Connectivity, Reconciliation and Full Destroy failed on Docker and Podman. Diagnose these failures before repeating the 14 Light gates and PR Selected Checks."
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/bug
+- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46951656715), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/179), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-release-candidate-testonly-binary](t-20261124-r28-release-candidate-testonly-binary.md)  
 **Priority:** high  
@@ -235,3 +236,11 @@ No existing task is an exact, currently assignable resolver for all of these fai
 Demo #179 is MERGED: head `deb7f4ed20dfc8733d4a29c1bb33db2646d52353`, merge commit `2f84e0b6c1d2344e9a22e922e960b259020a96af`. Exact [run 47236135380](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380) and [Demo PR Selected Checks job 144715649685](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685) completed successfully. The live Core repository variable `BASEHARBOR_PR_DEMO_SOURCE_SHA` now equals the Demo merge `2f84e0b6c1d2344e9a22e922e960b259020a96af`. Core's v0.4.28 Demo pin remains `5ca92a7cd2f746934890cfd7096a48068bdf218e`; this fixture merge does not itself qualify the pinned Core/Demo candidate.
 
 Core #1812 is open at `20db7610bc3cc5f97d1a223ff110c0a3c24193fe`. [Run 47239510691](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691) ended in failure. The [Demo Pin job](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097) successfully checked out Demo `2f84e0b6c1d2344e9a22e922e960b259020a96af`. Policy, Connectivity, Reconciliation and Full Destroy failed on both Docker and Podman, and PR Selected Checks failed. The remaining work is to diagnose the actual gate failures on this Core candidate and requalify all 14 Light gates. The release qualification continues to use its separately recorded Demo pin `5ca92a7cd2f746934890cfd7096a48068bdf218e`.
+
+## Ready — 2026-12-11
+
+Prepared for dispatch: all card dependencies accepted, no open product PR, no active work (verified 2026-12-11 against the published plan, GitHub and Orca worktree state). Remaining work, carried over from the resolved qualification note:
+
+> Run 47239510691 verified the new Demo pin. Policy, Connectivity, Reconciliation and Full Destroy failed on Docker and Podman. Diagnose these failures before repeating the 14 Light gates and PR Selected Checks.
+
+Acceptance remains governed by this card's acceptance criteria; this note claims no acceptance.

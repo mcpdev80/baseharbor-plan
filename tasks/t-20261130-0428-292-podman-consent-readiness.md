@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
@@ -22,18 +22,19 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46904885203", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46912053011"]
-kanban_followup_needed: "Run 46912053011 on exact head d771b51674c43f65373d4797fcce350b9d4e4443 failed. The readiness cause and remaining Quadlet residue are unresolved. Diagnose from the source evidence, then qualify the bounded correction on its exact candidate."
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/planned #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** critical  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46904885203), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46912053011)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** critical  
@@ -179,3 +180,11 @@ Die spätere Scope-Disposition nach 0428-419 und die konkrete Testdiagnose-Dispo
 
 Automation meldet Lane `w1796223620714-0428-360-autofill` freigegeben und blockiert übergeben. Der exakte Run 46912053011 auf `d771b51674c43f65373d4797fcce350b9d4e4443` ist terminal FAILURE; die Ursache ist damit weiterhin nicht isoliert. Karte auf `blocked` gesetzt und den Worker-Owner entfernt. Der Owner-Halt `b722b26b` gegen weitere #1918-Pushes/Reruns bleibt verbindlich. PR, Branch und Worktree bleiben erhalten; kein Accept/Merge.
 Run 46912053011 Check-Run-Korrektur nach Automation 3398: `PR · Trusted Plan`, `PR · Candidate-added checks` und Candidate Docker SUCCESS; Candidate Podman (143571077911), Planner-Tests (143570260100), `PR Selected Checks` (143575577821) sowie Selected Runtime Docker `data-capabilities` (143571342294), `lifecycle` (143571342377) und `guided` (143571342507) FAILURE. Damit ist die Gate-Matrix am exakten Head vollständig bekannt; keine Wiederholung autorisiert.
+
+## Ready — 2026-12-11
+
+Prepared for dispatch: all card dependencies accepted, no open product PR, no active work (verified 2026-12-11 against the published plan, GitHub and Orca worktree state). Remaining work, carried over from the resolved qualification note:
+
+> Run 46912053011 on exact head d771b51674c43f65373d4797fcce350b9d4e4443 failed. The readiness cause and remaining Quadlet residue are unresolved. Diagnose from the source evidence, then qualify the bounded correction on its exact candidate.
+
+Acceptance remains governed by this card's acceptance criteria; this note claims no acceptance.
