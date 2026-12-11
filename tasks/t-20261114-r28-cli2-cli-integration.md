@@ -53,6 +53,12 @@ Start with the three destructive paths at the [verified Core baseline](https://g
 
 After the prerequisites and applicable contract decisions are settled, integrate the top-level `app`, `env`, `target`, `context`, `platform`, `access` and `system` tree with one shared-registration owner.
 
+## Routing inventory evidence
+
+The [completed read-only routing inventory](../evidence/0428-069-routing-inventory.md) records all 185 Core help paths at `b5c6d05663071ff0b00d053d6fa5e98e801ca1dd`, with shipped usage and flags, machine classification and proposed destinations. It details the scope, consent boundaries and existing check routes for installation, application and environment destroy.
+
+Six prerequisites are integrated. Product integration still requires acceptance of [0428-064](t-20261114-r28-cli2-app-data.md) and [0428-066](t-20261114-r28-cli2-wizard-env.md), plus recorded dispositions for semantic machine coverage and the command-map destination row for `baha env destroy`, and for the hard-coded `dev`, `test` and `prod` candidates in completion. Keep the compatibility aliases documented in the inventory through the agreed period.
+
 ## Entry points and ownership
 
 - Bound the later product diff to registration in `cmd/baha/commands.go` and `cmd/baha/app.go`, shared help/completion, their dedicated tests and generated help/command indexes. Coordinate any parser or `cmd/baha/machine_coverage.go` change with its owner on the exact candidate. Handler and domain implementations, workflow changes and release notes belong to their respective owners.
