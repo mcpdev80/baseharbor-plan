@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: closeout-pack (codeman 59c94cab)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/24a32c43/evidence/r
 
 - [x] t-20261119-coord-window-closeout-pack · Merge-window closeout-pack v0.4.28: karten-/PR-/run-inventar mit fernzeugen #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** closeout-pack (codeman 59c94cab)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/24a32c43/evidence/r28-welle4-2026-11-19/window-closeout/pack-1.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/24a32c43/evidence/r
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** closeout-pack (codeman 59c94cab)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

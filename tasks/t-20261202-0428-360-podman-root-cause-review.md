@@ -60,8 +60,8 @@ Determine why the rootless Podman `TestRemoteApplyCandidateConsentConnectorRunti
 
 - Evidence distinguishes which of these are proven, disproven, or still uncertain: request/admit timeout; Quadlet/systemd activation failure; successful start followed by premature removal.
 - Record exact source file/line and hosted artifact/log evidence for each conclusion; explicitly preserve unresolved alternatives where the evidence is insufficient.
-- Recommend one bounded next action with exact file paths. Any production write-set expansion returns to Luna for disposition before implementation.
-- Publish the report at `coordinator/evidence/2026-12-02/0428-419-podman-root-cause.md`; do not change PR #1918.
+- Recommend one bounded next action with exact file paths. Any production write-set expansion returns to Coordinator for disposition before implementation.
+- Publish the report; do not change PR #1918.
 
 ## Required checks
 
@@ -78,6 +78,6 @@ Determine why the rootless Podman `TestRemoteApplyCandidateConsentConnectorRunti
 Return the exact hypothesis-by-hypothesis evidence matrix, terminal run IDs, source line references, unresolved evidence gaps, and one narrowly scoped recommendation.
 
 
-## Luna disposition — V2 3262 (2026-12-02)
+## Coordinator disposition — V2 3262 (2026-12-02)
 
 Accepted the read-only review. It excludes H1 (the invoke chain returned success), finds H2 (Quadlet `enable=true` with a silent restart failure) plausible, and correctly leaves H2 versus H3 unresolved without unit journal/process history. No speculative product fix is authorized by this report. Durable worker evidence: `evidence/2026-12-02/0428-419-podman-root-cause.md`.

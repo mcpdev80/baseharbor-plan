@@ -11,7 +11,7 @@ kanban_summary: ""
 sources: []
 source_note: "hunt hunt-signals befund-1 (akte: evidence/r28-welle3-2026-11-16/hunt-signals/befund-1.md)"
 depends_on: [t-20261117-trace-probe-adapter-gap, t-20261117-docker-loki-ingestion-timeout]
-owner: Codex
+owner: ""
 blocker: ""
 wait_reason: ""
 resolution: accepted
@@ -27,7 +27,7 @@ Owner decision (2026-11-17): Unblock for implementation. Integrate the already m
 
 - [x] t-20261117-hunt-signals-102 · application-Klasse fehlt in der Signal-Registry #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1677](https://github.com/mcpdev80/baseharbor/pull/1677)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/hunt-signals/befund-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1677), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44031866829), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1679), [proof 5](https://github.com/mcpdev80/baseharbor/commit/0ec4706b12c8fa869a2c23db18b6cab4f91f2178), [proof 6](https://github.com/mcpdev80/baseharbor/commit/dd62b9d30d96ee988e6f914fe86c4d15bf762512), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/44427948182), [proof 8](https://github.com/mcpdev80/baseharbor/commit/97a840e54dd037949cea3e6ae2614621f637eefb), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/codex-welle3-review/1677.md)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ Owner decision (2026-11-17): Unblock for implementation. Integrate the already m
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261117-trace-probe-adapter-gap](t-20261117-trace-probe-adapter-gap.md), [t-20261117-docker-loki-ingestion-timeout](t-20261117-docker-loki-ingestion-timeout.md)  
 **Required by:** [t-20261117-hunt-signals-103](t-20261117-hunt-signals-103.md), [t-20261117-hunt-signals-104](t-20261117-hunt-signals-104.md)  
-**Owner:** Codex  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1677](https://github.com/mcpdev80/baseharbor/pull/1677)  
 **Source:** 
@@ -100,14 +100,14 @@ Einzelschritte in der referenzierten hunt-akte (befund-1.md); Umsetzung als norm
 - Additional local verification at `d144945af13641e5bdb1564f77b807b2d52b81cb`: `go vet ./...`, full `go test ./internal/application -count=1` (277s), and `go build ./...` passed. Runtime gate remains open pending diagnosis.
 
 
-## Handoff - 2026-11-17 — [SUPERSEDED 2026-11-19: prerequisites #1679/#1680 merged, Codex claim am band (active/Codex); der ZWEIFEL-stop gilt nicht mehr als arbeitsanweisung, review/refresh laeuft in der Codex-lane. Kein Worker editet/pusht #1677 — verifiziert: 4 laufende lanes gehören zu 118/120/117/119]
+## Handoff - 2026-11-17 — [SUPERSEDED 2026-11-19: prerequisites #1679/#1680 merged, review worker claim am band (active/review worker); der ZWEIFEL-stop gilt nicht mehr als arbeitsanweisung, review/refresh laeuft in der review worker-lane. Kein Worker editet/pusht #1677 — verifiziert: 4 laufende lanes gehören zu 118/120/117/119]
 
 **ZWEIFEL / not accepted.** The implementation and unit/build/vet checks are complete, but PR #1677 cannot be accepted while the selected Docker observability gate repeatedly times out querying Loki for prometheus/workload. Two executions at exact head d144945af13641e5bdb1564f77b807b2d52b81cb failed with context deadline exceeded after the metrics scrape passed; the expected negative-consent assertion is separate. See [0428-113](t-20261117-docker-loki-ingestion-timeout.md), [run 44049176474](https://github.com/mcpdev80/baseharbor/actions/runs/44049176474), and [candidate commit](https://github.com/mcpdev80/baseharbor/commit/d144945af13641e5bdb1564f77b807b2d52b81cb). PR #1677 remains open and unmerged. This lane stops work on 0428-102 and moves to next independent Ready card 0428-105; 0428-113 is queued for a separate lane to diagnose the gate failure.
 
-Prerequisites now satisfied: #1679 and #1680 merged. Codex claims exact-head diff/evidence review, non-force freshness merge to develop 9a37b4bc, and required targeted plus observability checks; no merge before all gates pass.
+Prerequisites now satisfied: #1679 and #1680 merged. review worker claims exact-head diff/evidence review, non-force freshness merge to develop 9a37b4bc, and required targeted plus observability checks; no merge before all gates pass.
 
-0428-102 accepted: exact PR head dd62b9d30 passed required run 44427948182; CODEX-MERGE acceptance recorded in PR comment 6995803623; merged to develop as 97a840e54.
+0428-102 accepted: exact PR head dd62b9d30 passed required run 44427948182; MERGE acceptance recorded in PR comment 6995803623; merged to develop as 97a840e54.
 
-MERGED: merge commit 97a840e54dd037949cea3e6ae2614621f637eefb auf develop; exakter PR-head dd62b9d30d96ee988e6f914fe86c4d15bf762512, exact-run 44427948182 SUCCESS, ACCEPT kommentar 6995803623 (CODEX in eigener lane-uebernahme, kein worker jemals auf 1677). Runtime-/ORAS-debt liegt ausdruecklich bei 0428-114, nicht hier
+MERGED: merge commit 97a840e54dd037949cea3e6ae2614621f637eefb auf develop; exakter PR-head dd62b9d30d96ee988e6f914fe86c4d15bf762512, exact-run 44427948182 SUCCESS, ACCEPT kommentar 6995803623 (Review in eigener lane-uebernahme, kein worker jemals auf 1677). Runtime-/ORAS-debt liegt ausdruecklich bei 0428-114, nicht hier
 
 END_DONE 0428-102: exact head dd62b9d30, run 44427948182 SUCCESS, squash merge 97a840e5; CI cost 34.75 hosted runner-minutes.

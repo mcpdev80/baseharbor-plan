@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Bind cmd/baha/test.go files to the existing cli-gofmt gate so baha test files receive the same formatting enforcement.
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1276/merge@55db9035"]
 
 - [x] t-20261102-ci-baha-test-gate-bind · ci(pr-gate-plan): bind cmd/baha/*_test.go to existing cli-gofmt gate #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1276](https://github.com/mcpdev80/baseharbor/pull/1276)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1276/merge@55db9035)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1276/merge@55db9035"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1276](https://github.com/mcpdev80/baseharbor/pull/1276)  
 **Source:** 

@@ -65,7 +65,6 @@ Document the baha process exit-code taxonomy at the user-facing surface: 0 succe
 - **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
 - **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
 
-
 - **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
 - Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
 - Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
@@ -82,13 +81,9 @@ Document the baha process exit-code taxonomy at the user-facing surface: 0 succe
 
 - Cast from bug hunt H-V45 (Funde->Karte-Pflicht), intake akte evidence/r28-welle6-2026-11-27/bughunt-hv45-cli-errors/intake-1.md, anchor develop 2a141387dbbaf24f52501a0f66f1abf61cf8fcda (verified live at intake). Unassigned; no branch or PR yet.
 
-## Handoff to Codeman (2026-11-29)
-
-PR #1866 is open at 5974c2d80df8396c6434ec511dcb719d18ba73e1, replacing the stale 3702c095 head previously listed. Docker and Podman data-capabilities selected runtime checks fail. Investigate current logs and qualify the corrected head.
-
 ## Historical Plan evidence reconciliation — 2026-11-30
 
-Independent Codex is reconciling existing Plan PR [#277](https://github.com/mcpdev80/baseharbor-plan/pull/277), which contains historical evidence for product PR #1866 at `5974c2d80df8396c6434ec511dcb719d18ba73e1` and failed run [46185490062](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062). Its provenance text incorrectly says Plan #273, which is a different PR; the existing #277 branch is being corrected without removing the historical record. This evidence-only work does not claim the product implementation or alter this card’s waiting dependency. #1884 remains open, so any fix claim must remain candidate-only until verified.
+Independent review worker is reconciling existing Plan PR [#277](https://github.com/mcpdev80/baseharbor-plan/pull/277), which contains historical evidence for product PR #1866 at `5974c2d80df8396c6434ec511dcb719d18ba73e1` and failed run [46185490062](https://github.com/mcpdev80/baseharbor/actions/runs/46185490062). Its provenance text incorrectly says Plan #273, which is a different PR; the existing #277 branch is being corrected without removing the historical record. This evidence-only work does not claim the product implementation or alter this card’s waiting dependency. #1884 remains open, so any fix claim must remain candidate-only until verified.
 
 ## Historical evidence merged — 2026-11-30
 
@@ -98,7 +93,6 @@ Plan [PR #277](https://github.com/mcpdev80/baseharbor-plan/pull/277) was indepen
 
 PR #1866 has failing runtime checks; correction and requalification remain.
 
-
 ## Historical dependency disposition — 2026-12-04 (superseded by the current exact-candidate status below)
 
 The former `depends_on` edge to 0428-284/#1812 is removed. The verified #1866 change documents CLI exit codes and tests/documentation coverage; it has no direct product dependency on #1812. The earlier serial wait remains historical, as do the older owner `REVIEW — HOLD` comments tied to heads `cdb6e4d…` and `03354deb…`; no hold was found on current PR head `5974c2d80df8396c6434ec511dcb719d18ba73e1`. No acceptance or check waiver follows from removing the planning edge.
@@ -107,11 +101,9 @@ Qualification remains open for real, separate reasons. #1866 is still OPEN and c
 
 The shared Demo runtime fixture source is Demo PR [#193](https://github.com/mcpdev80/baseharbor-demo/pull/193), which passed exact-head run [47274591554](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47274591554) at `ab4bf491a1af8cd8da84690f8133fc763e70ef17` and merged into Demo `develop` as `dae6f80de75dea0daeec98fe53e9488cfce70464` (tree `83640256c18aacc1d82ac11fc9745e3d43f97f91`; parents are prior Demo develop `3bd8fbe6abd4e5f41dc5d59ce214d30ce27284a9` and the exact PR head). The Demo shared fixture qualification is now complete. This does not resolve #1866’s failed selected Atomic runtime checks and does not qualify its Core candidate; keep both Atomic and both Native routes plus required exact-head checks in place. It is not a formal product dependency on Core #1812.
 
-
 ## Historical candidate snapshot — 2026-12-04
 
 Core #1866 advanced beyond exact head `d4609d35f2d654e2c14abef27cf718996b73c28c`; its recorded Hosted run [47278842171](https://github.com/mcpdev80/baseharbor/actions/runs/47278842171) is now completed. There is no active Hosted PR run represented by this card. Keep the existing PR and historical evidence linked above; this snapshot is not a current candidate or acceptance claim. The card remains Planned until fresh exact-current-Develop qualification and required checks are recorded.
-
 
 ## Historical exact candidate snapshot — 2026-12-04
 

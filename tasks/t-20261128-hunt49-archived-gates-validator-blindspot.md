@@ -55,7 +55,7 @@ Refresh the archived-gate validator diagnosis against the current `develop` SHA.
 
 - Exact current `develop` SHA and relevant `file:line` references; identify any differences from the prior report.
 - A compact table of catalog state, validator behavior, and whether stale/unknown IDs fail visibly or are ignored.
-- One narrowly scoped implementation/test recommendation, clearly marked as a proposal for Luna; no code changes.
+- One narrowly scoped implementation/test recommendation, clearly marked as a proposal for Coordinator; no code changes.
 
 ## Acceptance
 
@@ -71,13 +71,13 @@ Refresh the archived-gate validator diagnosis against the current `develop` SHA.
 ## Dependencies and file ownership
 
 - Owned files or areas: `scripts/release-requirements.json`, `scripts/pre-release-check-plan.py`, `scripts/pr-gate-plan.py`, `scripts/validate-pr-gate-coverage.py`, and directly relevant tests, read-only only.
-- Shared files: none; report any proposed follow-up to Luna before implementation.
+- Shared files: none; report any proposed follow-up to Coordinator before implementation.
 
 ## Handoff
 
 - Prior report: [2026-11-30 diagnosis](../evidence/2026-11-30/0428-340-w465-diagnostic.md), measured on develop `59205b274d004dc7c71bd6e114660e9c73440267`. Refresh against current develop and save to `evidence/2026-12-01/0428-340-refresh.md`; read-only, no tests/CI, implementation, or PR.
 
 
-## Luna-Disposition / Abnahme — 2026-12-01
+## Coordinator-Disposition / Abnahme — 2026-12-01
 
-Der aktuelle Refresh wurde inhaltlich gegengeprüft; Flash bestätigt die Messung am aktuellen develop-Stand. Die vier Commits seit `59205b274d` ändern nur die beiden Development-Guidelines, nicht die geprüften Gate-/Workflow-Dateien. Der w465-Befund bleibt damit gültig: Fail-loud-Pfade bestehen, unreferenzierte tote Katalog-IDs bleiben ohne eigenständigen Flag. Read-only-Akzeptanz des Diagnoseauftrags; keine Produktänderung, CI oder PR-Aktion erfolgt. Die vorgeschlagene Self-Check-Implementierung ist ein Vorschlag und wird nicht stillschweigend in diesen abgeschlossenen Scope aufgenommen.
+Der aktuelle Refresh wurde inhaltlich gegengeprüft; Coordinator bestätigt die Messung am aktuellen develop-Stand. Die vier Commits seit `59205b274d` ändern nur die beiden Development-Guidelines, nicht die geprüften Gate-/Workflow-Dateien. Der w465-Befund bleibt damit gültig: Fail-loud-Pfade bestehen, unreferenzierte tote Katalog-IDs bleiben ohne eigenständigen Flag. Read-only-Akzeptanz des Diagnoseauftrags; keine Produktänderung, CI oder PR-Aktion erfolgt. Die vorgeschlagene Self-Check-Implementierung ist ein Vorschlag und wird nicht stillschweigend in diesen abgeschlossenen Scope aufgenommen.

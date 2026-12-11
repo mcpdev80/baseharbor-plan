@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Coordinator (owner-merge ddddbed16) / 9b7683b5 + fecb delta-APPROVE
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -26,7 +26,7 @@ created: 2026-11-20
 
 - [x] t-20261120-workload-port-flag-ignored-locally · workload-port ignored locally #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** Coordinator (owner-merge ddddbed16) / 9b7683b5 + fecb delta-APPROVE  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1723](https://github.com/mcpdev80/baseharbor/pull/1723)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/44788134959), [proof 2](https://github.com/mcpdev80/baseharbor/pulls/1723), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/workload-port-0428-199/hop-develop-c463edf8-w17235.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44995050874), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44998829701), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1723)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ created: 2026-11-20
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261121-develop-full-suite-red](t-20261121-develop-full-suite-red.md), [t-20261122-footprint-show-not-admitted-in-data-capabilities-gate](t-20261122-footprint-show-not-admitted-in-data-capabilities-gate.md)  
-**Owner:** Coordinator (owner-merge ddddbed16) / 9b7683b5 + fecb delta-APPROVE  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1723](https://github.com/mcpdev80/baseharbor/pull/1723)  
 **Source:** 
@@ -81,10 +81,10 @@ So a documented option is either rejected or silently unread on the path most us
   Needing one of them: stop and report the single line (AGENTS 4.3).
 - No subagents (AGENTS 4.8), no `git add -A`, no merge, no force-push on develop/main.
 
-ARBEITET JETZT, kante gegen session gemessen (w199-0428-199-workloadport, ornith, worktree aus develop 40cb28c758b0): der dokumentierte '--workload-port NAME=PORT' soll auf dem LOKALEN apply/up-pfad dasselbe tun wie auf dem remote-pfad, oder die dokumentation darf ihn nicht mehr versprechen - stiller verlust ist in beide richtungen der fehler. regression pro kommando durch die echte kommando-oberflaeche. der beweis kommt durch das kleinste passende gate, weil die cli-shards seit #1594 am kaputten pruefeingang haengen (0428-198, andere lane).
+ARBEITET JETZT, kante gegen session gemessen (the lane, worker, worktree aus develop 40cb28c758b0): der dokumentierte '--workload-port NAME=PORT' soll auf dem LOKALEN apply/up-pfad dasselbe tun wie auf dem remote-pfad, oder die dokumentation darf ihn nicht mehr versprechen - stiller verlust ist in beide richtungen der fehler. regression pro kommando durch die echte kommando-oberflaeche. der beweis kommt durch das kleinste passende gate, weil die cli-shards seit #1594 am kaputten pruefeingang haengen (0428-198, andere lane).
 
 
-## Codex closeout continuation — 2026-11-21
+## review worker closeout continuation — 2026-11-21
 
 - Took over this started wait card under the Owner's instruction to complete every wait card except #1615. PR #1723 remains OPEN, non-draft, based on `develop`, exact head `26755fc1edfbde534986b501197a92f38842a0c1`; the current `develop` head is `40cb28c758b02960356434b630086a341ebe1738` and is an ancestor of the PR head.
 - On that exact PR head, `go test ./cmd/baha -run '^(TestParseRuntimeUpOptions|TestExtractLocalWorkloadPorts|TestAppApplyRunAcceptsWorkloadPort|TestUpRunAcceptsWorkloadPort)$' -count=1` passed (`ok .../cmd/baha 0.009s`). The two distinct command-surface regressions are present and executed: `TestAppApplyRunAcceptsWorkloadPort` and `TestUpRunAcceptsWorkloadPort`. Source trace confirms `app apply` and `up` attach the parsed map to context and the existing deployment path persists and applies it.
@@ -92,7 +92,7 @@ ARBEITET JETZT, kante gegen session gemessen (w199-0428-199-workloadport, ornith
 
 222
 
-ab heute von einer FRISCHEN Lane uebernommen (sitz ornith 2/2, session ffe7611b, lane-name-Regel erfuellt; die alte Lane pr1625-0428-065-export ist nach gelieferter H-V21-Akte und abgelieferter PR-census-triage freigegeben). Grund fuer die Lane: das census-triage hat gezeigt, dass PR #1723 nicht in develop enthalten ist (back=21 front=2, mergeable=MERGEABLE, mergeStateStatus=BEHIND) - kein superseded-Fall, also hop-noetig und danach ordinary merge. Auftrag erteilt (mission sha256 6c9d783517f7): fetch + reset --hard FETCH_HEAD vor jeder Aenderung (Lehre aus dem heutigen false-contamination-Befund), additiver merge-commit hop auf develop 42da7128e72, rev-list --count HEAD..42da7128e72 = 0, author==committer==0428-199-workloadport, dann der exakte head run selbst bis terminal plus der NAME des CI-jobs, der cmd/baha/workload_port_local_regression_test.go ausfuehrt (nicht skipped); findet sich kein job, ist das ein Befund mit file:line an mich, .github/scripts bleiben gesperrt. Akte: evidence/r28-welle5-2026-11-22/workload-port-hop/hop-develop-42da7128.md.
+ab heute von einer FRISCHEN Lane uebernommen (sitz worker 2/2, session ffe7611b, lane-name-Regel erfuellt; die alte Lane pr1625-0428-065-export ist nach gelieferter H-V21-Akte und abgelieferter PR-census-triage freigegeben). Grund fuer die Lane: das census-triage hat gezeigt, dass PR #1723 nicht in develop enthalten ist (back=21 front=2, mergeable=MERGEABLE, mergeStateStatus=BEHIND) - kein superseded-Fall, also hop-noetig und danach ordinary merge. Auftrag erteilt (mission sha256 6c9d783517f7): fetch + reset --hard FETCH_HEAD vor jeder Aenderung (Lehre aus dem heutigen false-contamination-Befund), additiver merge-commit hop auf develop 42da7128e72, rev-list --count HEAD..42da7128e72 = 0, author==committer==0428-199-workloadport, dann der exakte head run selbst bis terminal plus der NAME des CI-jobs, der cmd/baha/workload_port_local_regression_test.go ausfuehrt (nicht skipped); findet sich kein job, ist das ein Befund mit file:line an mich, .github/scripts bleiben gesperrt. Akte: evidence/r28-welle5-2026-11-22/workload-port-hop/hop-develop-42da7128.md.
 
 kandidat ist EXAKT und VOLLSTAENDIG GEGENUEBER develop: head 5c063c7f278 (additiver merge-commit hop, parents 71ac9ba51b7 + 42da7128e72, back=0 gemessen, akte evidence/r28-welle5-2026-11-22/workload-port-hop/hop-develop-42da7128.md). der exakte run 44961493271 ist completed/failure, und die zwei failed jobs sind NICHT der inhalt dieser karte: job 137021826770 'PR · Selected Runtime (atomic/docker/data-capabilities) / Executed docker · data-capabilities' bricht mit '::error::candidate ref is not a branch/tag; resolve to a ref or a full commit SHA before the gate checkout' plus 'Error: record deployment before mutation: candidate submission requires an explicit operator/automation consent (--confirm-candidate…)', job 137023663943 'PR Selected Checks' faellt daraufhin. VON MIR GEGENPRUEFT als VORBESTEHEND: der alte run 44934975722 auf 71ac9ba51b7 faellt auf denselben jobs 136939892711 und 136941785609 mit derselben ::error-zeile (18:21Z) - der hop hat nichts veraendert, und das diff-touches-liste dieser karte beruehrt die consent-/footprint-pfade nicht. IHR EIGENER NACHWEIS: die cli-3-shard hat workload_port_local_regression_test.go ausgefuehrt (CI-Aufnahmepflicht erfuellt), go unit/build/vet/gofmt gruen. DER AEUSSERE DEFEKT ist auf karte 0428-226 (t-20261122-impact-consent-after-preview-contract) gegossen, zusammen mit dem consent-falle aus #1627; .github/scripts bleiben owner-scope, keine ausnahme erteilt.
 
@@ -108,6 +108,6 @@ hop ist gelandet und der exact run 44998829701 ist FAILURE mit 2 jobs; am laufen
 
 hop gelandet, exact run 44998829701 FAILURE mit 2 jobs: 'PR . Selected Runtime (atomic/docker/data-capabilities)' 137136024513 failure, 'PR . Native gate plan' 137135625304 SUCCESS. Derselbe broker-readiness-blocker (0428-237), nicht der kartenschnitt: gegen develop acc34323968 bleiben 4 dateien eigenen inhalts. Diese karte ist die stufe VOR PR 1725, weil 1725 diesen inhalt als ahne traegt. Naechster trigger: broker-klarung, dann exact-head review, dann merge.
 
-stand: head 198f9bdad up-to-date mit develop c6a7138, katalog-diff 0 zeilen (dedup korrekt), product-diff = 4 dateien der karte (workload port apply/pfade + regression-test, base-row fuer die regression-datei vorhanden -> admission ok). full hosted CI laeuft; bei required-green: CODEX-REVIEW (1450c201 bereit).
+stand: head 198f9bdad up-to-date mit develop c6a7138, katalog-diff 0 zeilen (dedup korrekt), product-diff = 4 dateien der karte (workload port apply/pfade + regression-test, base-row fuer die regression-datei vorhanden -> admission ok). full hosted CI laeuft; bei required-green: REVIEW (1450c201 bereit).
 
 CLOSED: merged ddddbed16 (exact-base run 45163965244 23/0); post-merge delta APPROVE aab7661b — workload-port regressions via cli-1/cli-3 package receipts (1606-doctrine).

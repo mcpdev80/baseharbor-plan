@@ -5,7 +5,7 @@ areas: [ci]
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: Codex (session 1 CI implementation and integration)
+owner: ""
 kanban_lane: closed
 kanban_summary: Complete the serialized v0.4.26 CI qualification chain and integrate verified candidates without changing v0.4.27 or publishing…
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/40117429229", "h
 
 - [x] t-20261024-v0426-ci-integration-closeout · CI: finish serialized v0.4.26 qualification and integration #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (session 1 CI implementation and integration) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1064](https://github.com/mcpdev80/baseharbor/pull/1064), [baseharbor#1060](https://github.com/mcpdev80/baseharbor/pull/1060), [baseharbor#1056](https://github.com/mcpdev80/baseharbor/pull/1056), [baseharbor#1052](https://github.com/mcpdev80/baseharbor/pull/1052), [baseharbor#1046](https://github.com/mcpdev80/baseharbor/pull/1046)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/40117429229), [proof 2](https://github.com/mcpdev80/baseharbor/commit/64dbf1dfcb3397a14bdfc4f1e1d1f8203a936f5c), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/ci-integration-2026-10-24/HANDOFF.md)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/40117429229", "h
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Codex (session 1 CI implementation and integration)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1064](https://github.com/mcpdev80/baseharbor/pull/1064), [baseharbor#1060](https://github.com/mcpdev80/baseharbor/pull/1060), [baseharbor#1056](https://github.com/mcpdev80/baseharbor/pull/1056), [baseharbor#1052](https://github.com/mcpdev80/baseharbor/pull/1052), [baseharbor#1046](https://github.com/mcpdev80/baseharbor/pull/1046)  
 **Source:** 
@@ -40,7 +40,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/40117429229", "h
 
 ## Goal
 
-Complete the serialized v0.4.26 CI qualification chain and integrate verified candidates without changing v0.4.27 or publishing a release. Marcel assigned this session the implementation/integration role after the Codeman stop; two other sessions own native consumer acceptance and independent review.
+Complete the serialized v0.4.26 CI qualification chain and integrate verified candidates without changing v0.4.27 or publishing a release. Marcel assigned this session the implementation/integration role after the worker-pool stop; two other sessions own native consumer acceptance and independent review.
 
 ## Scope
 
@@ -60,9 +60,9 @@ Complete the serialized v0.4.26 CI qualification chain and integrate verified ca
 
 Marcel explicitly requested parallel completion of v0.4.26. The coordinator delegates disjoint slices within this closeout assignment; existing session-2/session-3 claims and commits remain preserved. Root remains the sole Core CI writer and product merger.
 
-- Native cleanup implementation: Codex /root/native_cleanup, existing Demo #121 only, owns scripts/failure-runtime-diagnostics.sh and its focused tests. Repair the observed Podman cleanup timeout from run 40110974339; no ownership bypass or speculative pins. Coordinate publication through root before changing the remote. This is an explicit bounded assignment alongside the existing native acceptance session, not takeover of its evidence claim.
-- Consumer preparation: Codex /root/consumer_freeze, read-only inventory and independently executable preparation; actual D/U/K pins wait for predecessor merges. No concurrent writes to session-2 files.
-- Independent source/evidence review: Codex /root/independent_review, read-only product review in separate trees; no implementation changes. Existing session-3 evidence stays authoritative for its exact reviewed sources.
+- Native cleanup implementation: review worker /root/native_cleanup, existing Demo #121 only, owns scripts/failure-runtime-diagnostics.sh and its focused tests. Repair the observed Podman cleanup timeout from run 40110974339; no ownership bypass or speculative pins. Coordinate publication through root before changing the remote. This is an explicit bounded assignment alongside the existing native acceptance session, not takeover of its evidence claim.
+- Consumer preparation: review worker /root/consumer_freeze, read-only inventory and independently executable preparation; actual D/U/K pins wait for predecessor merges. No concurrent writes to session-2 files.
+- Independent source/evidence review: review worker /root/independent_review, read-only product review in separate trees; no implementation changes. Existing session-3 evidence stays authoritative for its exact reviewed sources.
 
 ## Dependencies and file ownership
 

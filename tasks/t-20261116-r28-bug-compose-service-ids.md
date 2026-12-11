@@ -7,7 +7,7 @@ areas: [wizard]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "codex"
+owner: ""
 kanban_status: review
 kanban_lane: review
 kanban_summary: "docker compose config --services yields vectordb, but baha app init persisted vector-db in workload.components and Runtime API…"
@@ -74,10 +74,10 @@ Use J-Commerce docker-compose.yaml including `vector_db`, and run `baha app init
 
 ## Handoff
 
-- QUALIFIED (owner 2026-11-26): exact head a7b0a480 base f7540e59, hosted run 45513816046 TERMINAL SUCCESS (35/35 jobs terminal, 0 fail), mergeable/clean; old 45510613765 superseded-void. Independent Codex review dispatched (w136); merge on APPROVE.
+- QUALIFIED (owner 2026-11-26): exact head a7b0a480 base f7540e59, hosted run 45513816046 TERMINAL SUCCESS (35/35 jobs terminal, 0 fail), mergeable/clean; old 45510613765 superseded-void. Independent review dispatched (Lane); merge on APPROVE.
 
 
-- BASE REFRESH 2026-11-26: run 45510613765 terminal green AT b9d312b but base 9d7e229 behind develop f7540e591 -> not merge-ready; w128 re-dispatched for merge-develop + requal (two IDs on new exact head).
+- BASE REFRESH 2026-11-26: run 45510613765 terminal green AT b9d312b but base 9d7e229 behind develop f7540e591 -> not merge-ready; Lane re-dispatched for merge-develop + requal (two IDs on new exact head).
 
 
 - Planned only. No implementation, PR, merge or acceptance claimed. Source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
@@ -86,7 +86,7 @@ Use J-Commerce docker-compose.yaml including `vector_db`, and run `baha app init
 ## Historical W15 qualification requirement
 
 Before 0428-288 can qualify, hop PR #1833 onto current develop and obtain two distinct fresh `pull_request` runs on that exact same head, both attempt 1. Run 45513816046 is attempt 2 and is void as pair evidence. The sequencing dependency now points to successor card 0428-284 / PR #1856 rather than closed #1842.
-status_note: "#1870 MERGED into develop dff8c9e3 (w267 REVIEW+MERGE ACCEPT 7204947747, witness 7204956795). #1833 consumer: runtime_specific rows now on develop; runtime execution qualification still owed (fresh consumer exact-head CI dispatch when a seat frees)"
+status_note: "#1870 MERGED into develop dff8c9e3 (Lane REVIEW+MERGE ACCEPT 7204947747, witness 7204956795). #1833 consumer: runtime_specific rows now on develop; runtime execution qualification still owed (fresh consumer exact-head CI dispatch when a seat frees)"
 
 ## Current qualification handoff — 2026-12-04
 

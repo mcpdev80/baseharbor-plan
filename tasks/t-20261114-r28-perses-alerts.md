@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: Codex (Marcel Wait sweep 2026-11-21)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Provision alert rules through the existing supported Prometheus contract and have Prometheus evaluate them; persist the alert…
@@ -30,7 +30,7 @@ evidence:
 
 - [x] t-20261114-r28-perses-alerts · Define and provision alert rules #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Marcel Wait sweep 2026-11-21) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1613](https://github.com/mcpdev80/baseharbor/pull/1613), [baseharbor#1704](https://github.com/mcpdev80/baseharbor/pull/1704)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1704), [proof 2](https://github.com/mcpdev80/baseharbor/commit/dea88c8f2caa2db93c1216c619993e444080a9d2), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44908265726), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44908259476), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44908259346)  
     <!-- /generated:card -->
@@ -40,7 +40,7 @@ evidence:
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md)  
 **Required by:** [t-20261114-r28-perses-contact-routing](t-20261114-r28-perses-contact-routing.md), [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md), [t-20261117-alert-evaluator-persistence-missing](t-20261117-alert-evaluator-persistence-missing.md), [t-20261117-hunt-signals-105](t-20261117-hunt-signals-105.md)  
-**Owner:** Codex (Marcel Wait sweep 2026-11-21)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1613](https://github.com/mcpdev80/baseharbor/pull/1613), [baseharbor#1704](https://github.com/mcpdev80/baseharbor/pull/1704)  
 **Source:** 
@@ -78,7 +78,7 @@ Record exact candidate SHA and focused tests by name. Route every changed test t
 
 ## Dependencies and handoff
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. The rule-evaluation implementation was accepted and merged; this task does not authorize a release.
+Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. The rule-evaluation implementation was accepted and merged; this task does not authorize a release.
 
 Supersedes [t-20261113-r28-grafana-alerts](t-20261113-r28-grafana-alerts.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
@@ -90,7 +90,7 @@ EVIDENZ-LACKE GESCHLOSSEN, grund war draft-status (nicht die gate-map): PR #1613
 
 required-ci-zeug delivered und verifiziert (akte perses-alerts-hopf/ci-1.md, commit e611d271, ancestor origin/main): alle 30 zellen completed, 0 failure, 9 required zellen pass; skipped sind release-/draft-/native-targeted pfade. head d8838f622b551cdc8a7f8e8320c3f122b2ae5783, check_suite 120443180547. die lane hat dafuer einen FRISCHEN isolierten clone unter /var/tmp benutzt (filter=blob:none) statt der gemeinsam-genutzten kopie — praezedenz fuer alle zeugen-fahrten. karte bleibt review mit vollstaendiger exaktkopfiger evidenz
 
-CODEX-REVIEW welle 4 = REQUEST CHANGES auf dem gepueften kopf (urteil 1613-0428-073.md). korrekture-runde ist vorgemerkt und wartet auf einen freien sitz: die vier perses-karten und 083 teilen sich dateien mit den laufenden lanen, darum kein paralleler start ohne write-set-nachweis. 083: 'runtime provisioning absent' (datasource wird gebaut, aber nicht in Perses bereitgestellt); 073: 'alert rule nicht ausgefuehrt/nicht persistiert' (persesAlertRealEvaluation); 077: 'catalog-availability aus host provider-metrics allein'; 089: 'PersesComposeServices rendert keine config (--config=/etc/perses/config.yaml) + loopback upstream'
+REVIEW welle 4 = REQUEST CHANGES auf dem gepueften kopf (urteil 1613-0428-073.md). korrekture-runde ist vorgemerkt und wartet auf einen freien sitz: die vier perses-karten und 083 teilen sich dateien mit den laufenden lanen, darum kein paralleler start ohne write-set-nachweis. 083: 'runtime provisioning absent' (datasource wird gebaut, aber nicht in Perses bereitgestellt); 073: 'alert rule nicht ausgefuehrt/nicht persistiert' (persesAlertRealEvaluation); 077: 'catalog-availability aus host provider-metrics allein'; 089: 'PersesComposeServices rendert keine config (--config=/etc/perses/config.yaml) + loopback upstream'
 
 Independent read-only review of PR #1613 / 0428-073 (2026-11-19): exact run 44495425072 passed but is stale; PR is DIRTY/CONFLICTING against current develop and needs rebase/rerun. Evaluator remains hardcoded fail-closed; health verifier lacks selected-Perses gate if enabled later; secret contract test is vacuous. See [review evidence](../evidence/r28-welle4-2026-11-19/codex-review-wave/1613-0428-073-independent-review.md).
 
@@ -98,7 +98,7 @@ korrekturrunde aus der unabhaengigen review 1613: hopf (2 konflikte gemessen) + 
 
 #1613 ist closed (gemessen state=closed), #1704 ist der nachfolger auf LATEST BASE 6e87ddcb4 mit zwei eltern, konfliktfrei, run 44614171320 success am kopf 90e1f1417; zwei dateien internal/metrics/perses_prometheus_alerts{.go,_test.go}
 
-CODEX 1704 REQUEST CHANGES, ein blocker P1 (gemessen bestaetigbar im urteilstext): selected-pfad perses_prometheus_alerts.go:220-222 textet 'fails closed (not_enabled)' statt des verlangten 'unavailable (owner-gated evaluator contract)', test :332-350 haelt den wortlaut nicht fest; dazu kein produktions-callsite-Nachweis. Stub bleibt false (owner-freigabepunkt). Neue lane w073-pr1704-persesalerts-r3 auf ornith:2, uebergabe dokumentiert (c74a1fe2 entlassen)
+Review 1704 REQUEST CHANGES, ein blocker P1 (gemessen bestaetigbar im urteilstext): selected-pfad perses_prometheus_alerts.go:220-222 textet 'fails closed (not_enabled)' statt des verlangten 'unavailable (owner-gated evaluator contract)', test :332-350 haelt den wortlaut nicht fest; dazu kein produktions-callsite-Nachweis. Stub bleibt false (owner-freigabepunkt). Neue the lane-pr1704-persesalerts-r3 auf worker:2, uebergabe dokumentiert (c74a1fe2 entlassen)
 
 r3 VON MIR GEMESSEN: head f5dcf12885, base 28fb427f = aktuelle spitze, hopf ist ein ECHTER merge (vater 5763eb7fb mit zwei eltern), fix-commit darueber; ancestry 0, merge-tree konfliktfrei, draft=false; CI run 44621875256 event=pull_request completed success am exakten kopf. DER P1-BLOCKER IST HEILT: prometheus_alerts.go:221 traegt 'the alerting contract is unavailable (owner-gated evaluator contract)', test :365-367 asserts ihn UND :363-364 verbietet '(not_enabled)' ausdbruecklich; stub bleibt false. Offener punkt: unselected-zweig :202-204 sagt 'is not selected ...' statt 'not configured' — das urteil muss sagen, ob die acceptance das wort verlangt. Lane eskaliert correct: null production callers -> karte 0428-152 (angelegt, haengt an 0428-142, deren PR app_status_collect.go aendert)
 

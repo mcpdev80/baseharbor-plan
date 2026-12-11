@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: 1a678edb
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Specify optional Perses management/visualization through the existing provider and authorization boundaries; never falsely…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/6bb7a3b457796a16b06
 
 - [x] t-20261114-r28-perses-contract-seam · Define Perses provider seam #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** 1a678edb · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1575](https://github.com/mcpdev80/baseharbor/pull/1575)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/6bb7a3b457796a16b06b112ae3997e00fa83a4b4/evidence/r28-welle1-2026-11-14/perses-contract-seam/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/6bb7a3b457796a16b06b112ae3997e00fa83a4b4/evidence/r28-welle1-2026-11-14/perses-contract-seam/round-2.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/6bb7a3b457796a16b06b112ae3997e00fa83a4b4/evidence/r28-welle1-2026-11-14/perses-contract-seam/round-3.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1575), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/a55fcefd18d340fd3e3632412cfc9b88f0bd4af8/evidence/r28-welle3-2026-11-16/perses-seam/merge-1.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/6bb7a3b457796a16b06
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md), [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261114-r28-perses-lifecycle](t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-runtime](t-20261114-r28-perses-runtime.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
-**Owner:** 1a678edb  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1575](https://github.com/mcpdev80/baseharbor/pull/1575)  
 **Source:** 
@@ -86,13 +86,13 @@ Record exact candidate SHA and focused tests by name. Route every changed test t
 
 ## Dependencies and handoff
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
 
 Supersedes [t-20261113-r28-grafana-contract-seam](t-20261113-r28-grafana-contract-seam.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
-luna review-r1: REQUEST_CHANGES (act-luna-1575-r1.md @ b14a483e) — korrekturrunde laeuft
+Coordinator review-r1: REQUEST_CHANGES (act-luna-1575-r1.md @ b14a483e) — korrekturrunde laeuft
 
-r2 auf luna-recipe: head cb4367f347, exact-head ci dispatcht
+r2 auf Coordinator-recipe: head cb4367f347, exact-head ci dispatcht
 
 r2 head cb4367f347 (ancestry ok), exact-head ci dispatcht
 
@@ -102,16 +102,16 @@ r2 head cb4367f347; exact-head ci = nach rate-reset (owner-/coord-dispatch)
 
 exact-head rot: manifest_parse 821>800 zeilen + stale contract test — r3 laeuft
 
-r3 head 293e0e05ac0, exact-head CI SUCCESS (43768376429) — luna r3 laeuft
+r3 head 293e0e05ac0, exact-head CI SUCCESS (43768376429) — Coordinator r3 laeuft
 
-r4 head 492b8e8f994, exact-head CI SUCCESS 43771897861 — luna r4 laeuft
+r4 head 492b8e8f994, exact-head CI SUCCESS 43771897861 — Coordinator r4 laeuft
 
 r4 head 492b8e8f994 SUCCESS-run 43771897861
 
-LUNA-R4 APPROVE exakt 492b8e8f994 (act-luna-1575-r4.md) — bleibt review bis merge (frost; resolution=accepted erst mit close)
+REVIEW-R4 APPROVE exakt 492b8e8f994 (act-luna-1575-r4.md) — bleibt review bis merge (frost; resolution=accepted erst mit close)
 
 review->active: content-befund 6940077478 (fail-closed + verlustfreie serialisierung offen), korrektur-runde auf lane d4b113c7; kein merge von 87b28725
 
-CODEX-REVIEW APPROVE at 9fc771859415fa44145720ff5079851943b2c020; exact-head run 44029539129 SUCCESS; owner-authorized head-guarded squash merge verified as 4bab986dc65ae2bdbc6696328026d86fc2c57f9e. Evidence and CI cost note published in merge-1.md.
+REVIEW APPROVE at 9fc771859415fa44145720ff5079851943b2c020; exact-head run 44029539129 SUCCESS; owner-authorized head-guarded squash merge verified as 4bab986dc65ae2bdbc6696328026d86fc2c57f9e. Evidence and CI cost note published in merge-1.md.
 
 Accepted and closed after PR #1575 merge 4bab986dc65ae2bdbc6696328026d86fc2c57f9e; exact-head evidence, review verdict, cost note, and post-merge remote witness are in merge-1.md.

@@ -106,4 +106,4 @@ The selected v0.4.27 journey is the developer workstation connecting to Core on 
 
 - The published tag `v0.4.27` was published on 2026-11-17 and resolves to `6c40fab4de9a611bc8da2e834417427a83c01ca5`; the [GitHub Release](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27) is public. This stage's required accepted readiness dossier and exact release-window catalog/source/test record were not established before publication.
 - The later tag and published artifacts do not retroactively satisfy Prepare. No readiness PASS is claimed. Keep the card blocked for explicit Owner disposition of this historical gate gap; retain the published tag at the recorded commit and the existing downstream dependency on this stage.
-- Preserve the former ghost-claim demotion: this hold is not a worker assignment, and reactivation requires Codex/Owner direction.
+- Preserve the former ghost-claim demotion: this hold is not a worker assignment, and reactivation requires review worker/Owner direction.

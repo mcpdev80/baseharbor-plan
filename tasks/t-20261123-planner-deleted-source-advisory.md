@@ -18,7 +18,7 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "lane released; awaiting Codex/Owner content disposition under the 2026-11-27 sweep resume (per-card holds apply); ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs Codex/Owner per existing chain holds"
+wait_reason: "lane released; awaiting review/Owner content disposition under the 2026-11-27 sweep resume (per-card holds apply); ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence; re-activation needs review/Owner per existing chain holds"
 resolution: superseded
 superseded_by: t-20261123-promql-ci-capture-followup
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1789"]
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1789"]
 - [x] t-20261123-planner-deleted-source-advisory · CI: candidate planner mishandles deleted source rows (advisory job red) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting:** lane released; awaiting Codex/Owner content disposition under the 2026-11-27 sweep resume (per-card holds apply); ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence;…  
+    **Waiting:** lane released; awaiting review/Owner content disposition under the 2026-11-27 sweep resume (per-card holds apply); ghost-claim demoted 09:0xZ batch reconcile: implementing lane long released; content disposition stands on the card evidence…  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1789)  
     <!-- /generated:card -->
 
@@ -80,7 +80,7 @@ The candidate-added validation lane treats a DELETED product source with a remov
 
 - Current state, branch, PR and evidence links. Newest first.
 
-Erste zwei Übernahmen als gekürzte Identität der eigenen Bahn übernommen (w205 ≙ w205-0428-253), Eigentümer-Erkenntnis 25.11., keine Umschreibung.
+Erste zwei Übernahmen als gekürzte Identität der eigenen Bahn übernommen (the lane), Eigentümer-Erkenntnis 25.11., keine Umschreibung.
 
 ## Owner ruling
 

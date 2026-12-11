@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: pr1625-0428-065-export (active)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "App export and recovery UX. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/010db47dae0e0425f94891
 
 - [x] t-20261114-r28-cli2-app-export · CLI redesign: App export and recovery UX #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** pr1625-0428-065-export (active) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1625](https://github.com/mcpdev80/baseharbor/pull/1625)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/010db47dae0e0425f948914b3febc1ba86f41edc), [proof 2](https://github.com/mcpdev80/baseharbor/commit/42da7128e724a533349e93d3742cbd232ea48936), [proof 3](https://github.com/mcpdev80/baseharbor/commit/010db47dae0e0425f948914b3febc1ba86f41edc)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/010db47dae0e0425f94891
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-contract](t-20261114-r28-cli2-contract.md), [t-20261114-r28-cli2-identity-secrets](t-20261114-r28-cli2-identity-secrets.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
-**Owner:** pr1625-0428-065-export (active)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1625](https://github.com/mcpdev80/baseharbor/pull/1625)  
 **Source:** 
@@ -67,7 +67,7 @@ Selected scope only, encrypted archive, secrets consent, non-Git/OCI metadata, u
 
 - Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
 - Map every added/changed test to an existing CI check or native gate and its trigger. If routing is missing, coordinate with the CI owner and block acceptance until actual execution is proven. No parallel CI framework or indiscriminate full matrix.
-- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. Codex/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
+- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. review worker/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
 
 ## Independent review
 
@@ -77,7 +77,7 @@ Read-only findings: [PR #1625 / 0428-065](../evidence/r28-welle4-2026-11-19/code
 
 2026-11-20 — implementation complete on the existing PR branch; no acceptance/merge yet.
 
-- PR #1625 remains OPEN+DRAFT, based on `cli2-identity-secrets-head`. Remote branch advanced monotonically from exact reviewed head `da7a4e62cda17bcc167cd659c24f81bdff9f0d15` to `010db47dae0e0425f948914b3febc1ba86f41edc`; no force update. The live Codeman snapshot had no #1625 worker before the fast-forward.
+- PR #1625 remains OPEN+DRAFT, based on `cli2-identity-secrets-head`. Remote branch advanced monotonically from exact reviewed head `da7a4e62cda17bcc167cd659c24f81bdff9f0d15` to `010db47dae0e0425f948914b3febc1ba86f41edc`; no force update. The live worker snapshot had no worker for #1625 before the fast-forward.
 - In `cmd/baha/app_export.go`, managed-secret discovery now authorizes `secret.list` and inspects metadata through the app's managed secret service; selected values use `GetMany` only after explicit `--include secrets/openbao` consent or interactive selection plus `RequireHumanOperator`. List/read backend details are redacted, and temporary value buffers are cleared after encryption or error.
 - Tests added in `cmd/baha/app_export_command_test.go`: `TestAppExportManagedSecretsAuthorizedSelectionProducesEncryptedEntry` proves a verified operator can export/decrypt the selected managed secret while output and ciphertext do not expose it; `TestAppExportManagedSecretBackendErrorsAreRedacted` covers both list and read errors. Existing `TestAppExportManagedSecretWithoutOperatorFailsClosed` continues to prove denial.
 - Exact candidate `010db47dae0e0425f948914b3febc1ba86f41edc`: `go test ./cmd/baha -run '^TestAppExport' -count=1` PASS; `go vet ./cmd/baha` PASS; `git diff --check` PASS. Test binding: normal package discovery; hosted trigger is the selected `PR · Go unit · cli-*` shard for `cmd/baha`, on a non-draft PR whose base is `develop` or `lane-*`.
@@ -99,4 +99,4 @@ review -> active: round-2 verdict REQUEST CHANGES at f063d9788ab (akte review-2-
 
 lane END delivered round 5: the managed-secret deny test now asserts the fixed operator-auth denial string plus secret-safe stdout/stderr and no artifact, with the fail-first proof recorded; exact CI run 44947499669 completed/success on head 01578b334fc. The second RC point (per-case CI receipt) stays an owner-scope open item and does not block the candidate (AGENTS 3.8). Next: hop onto develop 1080986fe73 (back=4), then full verdict on the hopped head, then ordinary merge.
 
-CODEX-MERGE landed PR #1625 as merge-commit 42da7128e724a533349e93d3742cbd232ea48936; reviewed candidate 6585feaac37c8d634f6de6be1079a17caf89d107 is an exact ancestor of develop. Independent APPROVE: evidence/r28-welle4-2026-11-21/app-export/review-1-head6585feaa.md (plan 471d6462c), exact hosted run 44952948703 completed/success. Delivered: guided baha app export of selected local credentials with secret-safe stdout/stderr and an explicit operator-auth denial cause; fail-first proof recorded. The per-case CI receipt stays an owner-scope open item (AGENTS 3.8), not a blocker.
+MERGE landed PR #1625 as merge-commit 42da7128e724a533349e93d3742cbd232ea48936; reviewed candidate 6585feaac37c8d634f6de6be1079a17caf89d107 is an exact ancestor of develop. Independent APPROVE: evidence/r28-welle4-2026-11-21/app-export/review-1-head6585feaa.md (plan 471d6462c), exact hosted run 44952948703 completed/success. Delivered: guided baha app export of selected local credentials with secret-safe stdout/stderr and an explicit operator-auth denial cause; fail-first proof recorded. The per-case CI receipt stays an owner-scope open item (AGENTS 3.8), not a blocker.

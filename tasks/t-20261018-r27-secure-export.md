@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle5 (codex-worker, entlassen)
+owner: ""
 kanban_lane: closed
 kanban_summary: Opt-in local eligible credentials only; authenticated encryption/version/KDF using existing reviewed primitives. Password never…
 kanban_status: closed
@@ -27,7 +27,7 @@ blocker: ""
 
 - [x] t-20261018-r27-secure-export · Profiles: encrypt explicitly selected local credential export #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (codex-worker, entlassen) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1396](https://github.com/mcpdev80/baseharbor/pull/1396)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1396)  
     <!-- /generated:card -->
@@ -38,7 +38,7 @@ blocker: ""
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-profile-codec](t-20261018-r27-profile-codec.md), [t-20261018-r27-protected-credentials](t-20261018-r27-protected-credentials.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-onboarding-wizard](t-20261018-r27-onboarding-wizard.md)  
-**Owner:** coord-welle5 (codex-worker, entlassen)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1396](https://github.com/mcpdev80/baseharbor/pull/1396)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -68,7 +68,7 @@ Archive tamper/wrong-password/truncation/cleanup/destination-store round-trip te
 
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
 
-## Coordinator-scope-call 2026-11-06 (w204 QUESTION, praeszedenz registry-kette selben tags):
+## Coordinator-scope-call 2026-11-06 (Lane QUESTION, praeszedenz registry-kette selben tags):
 command-registrierung/dispatch in cmd/baha/commands.go erLAUBT als begrenzte ausnahme — nur anhaengen,
 fremde zeilen unangetastet, keine dritte datei. Begrundung: karten-outcome verlangt benutzbaren export;
 adapter ohne kommando = tote technik (1395a-lehre). E2E-zelle + anbindungs-mutante als nachweis.
@@ -82,7 +82,7 @@ echt (registrier-zeile, koord-freigabe B), mutante rot + gegenprobe gruen, race 
 nie rootCommand->secureProfileExportCommand; der registrier-mutant rot war ein doku-sync-Tor, kein
 zusammenbau-beweis. Rezept zeilen 74-101: echte befehlspfad-zelle die durch den mutant rot wird.
 
-## Stand r3 (w216): inhalt fertig, befehlspfad-zelle ECHT (rootCommand->...->entschluesseln),
+## Stand r3 (Lane): inhalt fertig, befehlspfad-zelle ECHT (rootCommand->...->entschluesseln),
 mutante ROT in der BEFEHLSZELLE + gegenprobe, base-0001ca02-lauf war success. Finaler lauf 42154778495
 TERMINAL FAILURE an EXAKT der kur-zeile (MutationAcked, internal/development byte-identical) —
-w207/w211-gleichbehandlung: parkt bis kur-r7 in develop, dann rebasis + EIN gruenlauf (mission w220).
+Lane/w211-gleichbehandlung: parkt bis kur-r7 in develop, dann rebasis + EIN gruenlauf (mission Lane).

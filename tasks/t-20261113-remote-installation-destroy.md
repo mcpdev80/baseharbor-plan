@@ -7,7 +7,7 @@ areas: [cli, lifecycle, runtime]
 release: v0.4.27
 version: ""
 parent: ""
-owner: cg-s3 (Codex)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: baha destroy invoked on a developer workstation must permanently remove the BaseHarbor-owned installation reached through its…
@@ -25,7 +25,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1532, https://github.com/
 
 - [x] t-20261113-remote-installation-destroy · Lifecycle: destroy remote Core installations from the workstation #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/cli #area/lifecycle #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** cg-s3 (Codex) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1532](https://github.com/mcpdev80/baseharbor/pull/1532)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1532), [proof 2](https://github.com/mcpdev80/baseharbor/commit/8c2595ae04fc6388d46593b1e725817518dee2e8), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/43552949871)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1532, https://github.com/
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** cg-s3 (Codex)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1532](https://github.com/mcpdev80/baseharbor/pull/1532)  
 **Source:** 

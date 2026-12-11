@@ -7,7 +7,7 @@ areas: [identity, dx]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: lane-w134-capkce7
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "baha login -e dev --init-tenant and baha node add complete on native podman/docker test hosts WITHOUT manual OS trust surgery:…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261108-bughunt-0427-ca-trust-pkce-gap · Bug Hunt v0.4.27: CA-Trust + PKCE blockieren Login #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/dx #area/identity #kind/bug
     <!-- generated:card -->
-    **Owner:** lane-w134-capkce7 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1457](https://github.com/mcpdev80/baseharbor/pull/1457)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-08/e2e-abnahme/podman2.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** lane-w134-capkce7  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1457](https://github.com/mcpdev80/baseharbor/pull/1457)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "BF-05 (daemon): corrupted config file is silently ignored. Found on develop 0e9ccb582 during H-D28."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261115-bughunt-d28-bad-config-quiet · BF-05 corrupted config file silently ignored #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1666](https://github.com/mcpdev80/baseharbor/pull/1666)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-14/vm-bughunt/h-d28.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1666)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1666](https://github.com/mcpdev80/baseharbor/pull/1666)  
 **Source:** 
@@ -71,6 +71,6 @@ BF-05 (daemon): corrupted config file is silently ignored. Found on develop 0e9c
 
 - Current state, branch, PR and evidence links. Newest first.
 
-merged 04:08:30Z als 8db0d9bdf (Luna CODEX-MERGE batch22, identity-check delta=develop-only)
+merged 04:08:30Z als 8db0d9bdf (Coordinator MERGE batch22, identity-check delta=develop-only)
 
-merged 04:08:30Z als 8db0d9bdf (Luna CODEX-MERGE batch22, identity-check delta=develop-only)
+merged 04:08:30Z als 8db0d9bdf (Coordinator MERGE batch22, identity-check delta=develop-only)

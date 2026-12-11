@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0847d100 (lane, messung) / coord (abgleich)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261120-r28-keycloak-producer-target-mismatch · Keycloak producer registers ID/target the identity witness can never match #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** 0847d100 (lane, messung) / coord (abgleich)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/keycloak-producer-0428-185/round-1.md)  
     <!-- /generated:card -->
 
@@ -33,13 +33,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0847d100 (lane, messung) / coord (abgleich)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
-## Found by the owner's Codex takeover of 0428-078 (2026-11-20, finding-to-card duty AGENTS 3.3.5)
+## Found by the owner's review worker takeover of 0428-078 (2026-11-20, finding-to-card duty AGENTS 3.3.5)
 
 Measured while the owner completed 0428-078: internal/identityprovider/keycloak_realization.go registers the signal with id 'keycloak:<files.Project>' and target 'keycloak:9000', while internal/metrics/perses_identity_witness.go looks for the name 'keycloak-metrics' with target = m.Name. The two spellings never coincide, so the witness rejects a genuine production record. This is the root cause behind the P3 blocker of review 1650-0428-078-r8.md: target isolation cannot be proven while the producer and the witness disagree about what a target is.
 

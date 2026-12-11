@@ -7,7 +7,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: ornith (rcptlink)
+owner: ""
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -20,7 +20,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board
 
 - [x] t-20261102-rcptlink-task · Receipt post-run writer: add single `Resolves #<issue>` link to merged PRs so tasklink auto-resolves green #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** ornith (rcptlink)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267), [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268), [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269), [baseharbor#1270](https://github.com/mcpdev80/baseharbor/pull/1270), [baseharbor#1271](https://github.com/mcpdev80/baseharbor/pull/1271), [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274), [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board-2026-11-02/rcptlink/evidence.md), [proof 2](https://github.com/mcpdev80/baseharbor/blob/fcb7299141d943df4ba0b0266049147ce526ba2e/docs/development/minimal-ci-receipts.md)  
     <!-- /generated:card -->
@@ -29,7 +29,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/board
 **State:** dropped  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** ornith (rcptlink)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1267](https://github.com/mcpdev80/baseharbor/pull/1267), [baseharbor#1268](https://github.com/mcpdev80/baseharbor/pull/1268), [baseharbor#1269](https://github.com/mcpdev80/baseharbor/pull/1269), [baseharbor#1270](https://github.com/mcpdev80/baseharbor/pull/1270), [baseharbor#1271](https://github.com/mcpdev80/baseharbor/pull/1271), [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274), [baseharbor#1275](https://github.com/mcpdev80/baseharbor/pull/1275)  
 **Source:** 

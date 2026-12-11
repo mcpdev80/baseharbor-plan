@@ -83,9 +83,9 @@ owner-direktive #5 + karte 'no open deps, build delivered' -> startup READY acce
 
 r1 END_DONE: Go+Python READY+SINGLE-default auf baha-docker belegt, regression keiner-neu. r2 laeuft (lane busy): QUARKUS-FIX 0d8639c3d (emit compose healthcheck /q/health -> baha up READY) GELIEFERT aber DRIFT (base 0c4e59cdad, develop 812c99c88 NICHT vorfahr) -> VOR REVIEW rebase. nextjs/quarkus JETZT auf baha-docker-2 (14GB avail, maschine bereitgestellt gem. owner-direktive, KEIN host-blocker). PODMAN-SEITE noch NICHT -> haengt an #110/#107 podman readiness. karte active bis alle 4 stacks x docker+podman READY.
 
-quarkus healthcheck fix PR#1429 (0743011c) drift-frei, delta nur quarkusadapter 2 dateien, CI 8pass. CODEX-REVIEW. REST der karte (podman-seite + alle 4 stacks) haengt an #110/#107 podman readiness -> karte bleibt active bis podman zellen durch.
+quarkus healthcheck fix PR#1429 (0743011c) drift-frei, delta nur quarkusadapter 2 dateien, CI 8pass. REVIEW. REST der karte (podman-seite + alle 4 stacks) haengt an #110/#107 podman readiness -> karte bleibt active bis podman zellen durch.
 
-DOCKER-SEITE + QUARKUS-FERTIG: Go/py/nextjs READY+single-default belegt, quarkus PR#1429 (0743011c) drift-frei CI terminal 8-pass -> CODEX-REVIEW. lane 9389395c PARKTE an shell (blind-spot) -> freigegeben (PR ist traeger). REST DER KARTE: PODMAN-SEITE aller 4 stacks + single-default noch NICHT belegt — haengt an #110/#107 podman runtime readiness (KEIN host-blocker; maschinen bereitgestellt). karte bleibt active bis podman-zellen durch. re-dispatch wenn #110 podman ready.
+DOCKER-SEITE + QUARKUS-FERTIG: Go/py/nextjs READY+single-default belegt, quarkus PR#1429 (0743011c) drift-frei CI terminal 8-pass -> REVIEW. lane 9389395c PARKTE an shell (blind-spot) -> freigegeben (PR ist traeger). REST DER KARTE: PODMAN-SEITE aller 4 stacks + single-default noch NICHT belegt — haengt an #110/#107 podman runtime readiness (KEIN host-blocker; maschinen bereitgestellt). karte bleibt active bis podman-zellen durch. re-dispatch wenn #110 podman ready.
 
 ## Owner CI wiring — 2026-11-07
 
@@ -107,9 +107,9 @@ DOCKER-SEITE + QUARKUS-FERTIG: Go/py/nextjs READY+single-default belegt, quarkus
 
 ## Mitarbeit / Assignment-Abgleich — 2026-11-07
 
-- **Mitwirkender:** ChatGPT (CI/Owner-Unterstützung). Implementiert PR [#1432](https://github.com/mcpdev80/baseharbor/pull/1432), Native Docker/Podman Matrix 8/8 auf SHA `6e06cb6a85ede34df5a0ea9fd23a825f49c8f03b` geprüft und Kanban/Evidence aktualisiert. Der bestehende `owner` bleibt die Implementierungs-Lane; ChatGPT betreut CI-Integration/Abnahme. Status **active** bis vollständiger SINGLE-/HA-Nachweis und Merge.
+- **Mitwirkender:** CI support (CI/Owner-Unterstützung). Implementiert PR [#1432](https://github.com/mcpdev80/baseharbor/pull/1432), Native Docker/Podman Matrix 8/8 auf SHA `6e06cb6a85ede34df5a0ea9fd23a825f49c8f03b` geprüft und Kanban/Evidence aktualisiert. Der bestehende `owner` bleibt die Implementierungs-Lane; CI support betreut CI-Integration/Abnahme. Status **active** bis vollständiger SINGLE-/HA-Nachweis und Merge.
 
-podman-seite: hand-festival auf baha-podman-2 (frisch rebuildet, w283) — gleiche direktive: greenfield/brownfield/wizards, KEIN HA, nur befundung. lane 486b2d02.
+podman-seite: hand-festival auf baha-podman-2 (frisch rebuildet, Lane) — gleiche direktive: greenfield/brownfield/wizards, KEIN HA, nur befundung. lane 486b2d02.
 
 
 ## PR-Lifecycle-Abgleich — 2026-11-08

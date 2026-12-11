@@ -57,7 +57,7 @@ Find an evidence-backed existing trusted source surface for the two prerequisite
 - Record exact PR head/base/develop SHAs, changed paths and source file:line caller/effect evidence.
 - Enumerate the relevant existing surface IDs and executable gate routes; justify any proposed mapping or explicitly state why none fits.
 - State whether 0428-294 can safely add rows without misclassifying the guards and identify any shared write-set coordination.
-- Save a redacted report under coordinator/evidence/handoff-2026-12-02/ and return its path to Luna through V2.
+- Save a redacted report and return its path for Plan publication.
 
 ## Required checks
 
@@ -73,6 +73,6 @@ Read-only inspection only. No tests, builds, CI dispatch/reruns, comments, revie
 
 - Current state, branch, PR and evidence links. Newest first.
 
-## Luna PO-Disposition — Handoff 2461
+## Coordinator PO-Disposition — Handoff 2461
 
 The read-only diagnosis is accepted as a diagnosis only. Both changed paths are host-side guards; no existing surface ID semantically fits. Keep the source class `other` and executable surface mapping UNKNOWN; do not map to Docker/Podman data-capabilities or invent a new ID without Planner semantics. Prefer the existing 0428-388 forward-registration route only after its current dependencies and same-PR behavior are verified. PR #1908 remains open and unaccepted; no CI rerun was authorized by this diagnosis.

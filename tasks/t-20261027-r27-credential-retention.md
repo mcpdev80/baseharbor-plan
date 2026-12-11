@@ -7,7 +7,7 @@ areas: [application]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: z3-lane
+owner: ""
 kanban_lane: closed
 kanban_summary: "Native credential retention with an explicit provenance decision on the switch-back path, so the retention work that only ever…"
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1096"]
 
 - [x] t-20261027-r27-credential-retention · Implement native credential retention + provenance (supersedes #1077 debt) #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/application #kind/task
     <!-- generated:card -->
-    **Owner:** z3-lane  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1077](https://github.com/mcpdev80/baseharbor/pull/1077)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1096)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1096"]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** z3-lane  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1077](https://github.com/mcpdev80/baseharbor/pull/1077)  
 **Source:** 
@@ -45,7 +45,7 @@ Native credential retention with an explicit provenance decision on the switch-b
 
 ## Context: cmf23 findings C1 and C2 (P1)
 
-Source: Codex review verdict cmf23 on `baseharbor#1077` (reviewed head `a39e6bf5`), where switch-back restores backend credential values without any provenance check (C1) and the resulting credential placement transitions leave impact-consent state stale against the credentials the runtime actually uses (C2). Both findings stay unaddressed today because develop carries no retention path at all.
+Source: Independent review verdict cmf23 on `baseharbor#1077` (reviewed head `a39e6bf5`), where switch-back restores backend credential values without any provenance check (C1) and the resulting credential placement transitions leave impact-consent state stale against the credentials the runtime actually uses (C2). Both findings stay unaddressed today because develop carries no retention path at all.
 
 ## Scope
 
@@ -77,7 +77,7 @@ Source: Codex review verdict cmf23 on `baseharbor#1077` (reviewed head `a39e6bf5
   MERGED into develop as squash `3431b22c94b068f15f9bd7b31b9f87e846200f0f`
   (mergedAt 2026-10-27T03:10:34Z), so the earlier review state resolves to
   accepted/closed. Evidence: root repo `evidence/board-2026-10-26/z3-credential-retention.md`
-  (implementation + green local checks), `z5-reviews-1096.md` (independent CODEX-REVIEW
+  (implementation + green local checks), `z5-reviews-1096.md` (independent REVIEW
   of head `b7b21dad`), `z7-covmap.md` (coverage mapping landed on the PR branch) and
   `z18-pr3-plan.md` (planning note). Resolution string "merged squash 3431b22c" is
   recorded here because the schema resolution field is the enum

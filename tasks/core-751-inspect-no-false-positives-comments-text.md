@@ -5,7 +5,7 @@ type: bug
 release: v0.4.x
 version: ""
 parent: v0.4.x
-owner: "ChatGPT (PR #984 source split implementation)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Capability import evidence comes only from real import/require/reference syntax, not from prose, comments, prompts, regexes or…"
 kanban_status: closed
@@ -23,7 +23,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/984#pullrequestreview-55
 
 - [x] core-751 · Inspect: avoid false positives from comments and text #task #release/v0-4-x #status/closed #view/closed #board/planned #area/inspect #kind/bug
     <!-- generated:card -->
-    **Owner:** ChatGPT (PR \#984 source split implementation)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#984](https://github.com/mcpdev80/baseharbor/pull/984)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/984#pullrequestreview-5562723714), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/39122640623), [proof 3](https://github.com/mcpdev80/baseharbor/commit/8e77b70496df7543d1bd6e9c02c2a31e6a7a256d)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/984#pullrequestreview-55
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** [core-893](core-893-ci-enforce-selected-pr-checks.md), [core-895](core-895-reviews-require-maintainer-approval.md), [core-896](core-896-runners-isolate-parallel-pr-checks.md), [t-20261017-inspect-import-ci-coverage](t-20261017-inspect-import-ci-coverage.md)  
-**Owner:** ChatGPT (PR #984 source split implementation)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#984](https://github.com/mcpdev80/baseharbor/pull/984)  
 **Source:** [baseharbor#751](https://github.com/mcpdev80/baseharbor/issues/751)

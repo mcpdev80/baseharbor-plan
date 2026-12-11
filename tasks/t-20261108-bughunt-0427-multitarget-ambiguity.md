@@ -56,18 +56,18 @@ the three commands either apply to all targets consistently or present an explic
 
 Depends only on the release umbrella. Write-set per repo rules; intake evidence carries the exact repro.
 
-## 2026-11-08 Takeover (ChatGPT)
+## 2026-11-08 Takeover (CI support)
 
 - Owner: `owner:chatgpt`; Lane: `active`.
 - Work order: a small, targeted product fix including regression and a mandatory PR CI. No simultaneous changes to other cards.
 - No product commit and no PASS/completion claimed yet; evidence/PR added after actual implementation.
 
-## 2026-11-08 Product Work (ChatGPT)
+## 2026-11-08 Product Work (CI support)
 
 - [PR #1441](https://github.com/mcpdev80/baseharbor/pull/1441), head `42f50099e5267dd31093b959828fbd3e21136a65`: with multiple configured targets, the error message now lists alphabetically all selectable names as well as the concrete selection via `baha target activate NAME` or `BASEHARBOR_TARGET=NAME`.
 - No implicit target selection (fail-closed remains); new typed-error regression test. PR CI still open, card `active`.
 
-## 2026-11-08 Acceptance (ChatGPT)
+## 2026-11-08 Acceptance (CI support)
 
 - [PR #1441](https://github.com/mcpdev80/baseharbor/pull/1441) **merged to develop**: `f7a49e6818efb269cc928ad550038b2bf94d333b`; checked head `42f50099e5267dd31093b959828fbd3e21136a65`.
 - [CI #42429449162](https://github.com/mcpdev80/baseharbor/actions/runs/42429449162) terminal `success`, all jobs successful, no errors; native cross-repo VM journey was not part of this small bug acceptance.

@@ -8,7 +8,7 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 priority: normal
-owner: ChatGPT (externe Übernahme 2026-11-04, Owner-Direktive)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Reconcile existing implementation, then close actual token/mTLS/CA overlap/revocation/reconnect gaps against immutable Core…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/commit/346e5ae
 
 - [x] t-20261018-r27-node-trust · Connector: qualify rotation revocation and session recovery #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/connector #kind/task
     <!-- generated:card -->
-    **Owner:** ChatGPT (externe Übernahme 2026-11-04, Owner-Direktive) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor-node-connector#20](https://github.com/mcpdev80/baseharbor-node-connector/pull/20)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-node-connector/commit/346e5ae77ffa929e771ecf1b1322b78fb65bc165), [proof 2](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41924876155), [proof 3](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41924886585)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/commit/346e5ae
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261018-r27-node-service](t-20261018-r27-node-service.md), [t-20261022-r27-ci-runtime](t-20261022-r27-ci-runtime.md)  
 **Required by:** [nc-3](nc-3-core-enrollment-remote-runtime-acceptance.md), [t-20261018-r27-node-cli](t-20261018-r27-node-cli.md), [t-20261018-r27-node-streams](t-20261018-r27-node-streams.md), [t-20261105-r27-test-wire-helper](t-20261105-r27-test-wire-helper.md)  
-**Owner:** ChatGPT (externe Übernahme 2026-11-04, Owner-Direktive)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor-node-connector#20](https://github.com/mcpdev80/baseharbor-node-connector/pull/20)  
 **Source:** [baseharbor-node-connector#3](https://github.com/mcpdev80/baseharbor-node-connector/issues/3)
@@ -67,11 +67,11 @@ Focused trust/session race tests and bounded real Core/Connector rotation+reconn
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
 
 ## Externe Übernahme — durch Coordinator nur markiert, nicht bearbeitet
-Implementierung, Review, CI, Merge und vollständiger Planning-Abschluss liegen bei ChatGPT. Keine Claims,
+Implementierung, Review, CI, Merge und vollständiger Planning-Abschluss liegen bei CI support. Keine Claims,
 keine Lanes, keine Prüfkapazität von dieser Seite; abhängige Karten (node-cli, node-streams, nc-3,
 release-0-4-27-updates) bleiben auf dieser Seite gesperrt bis bestätigter Merge + Planning-Abschluss.
 
-## ChatGPT implementation 2026-11-04
+## CI support implementation 2026-11-04
 
 - Draft [PR #20](https://github.com/mcpdev80/baseharbor-node-connector/pull/20) on `work/r27-node-trust-chatgpt`, currently bounded reconnect backoff handling with regression tests.
 - Task is actively being implemented; neither completed trust qualification nor final merge/acceptance is claimed.

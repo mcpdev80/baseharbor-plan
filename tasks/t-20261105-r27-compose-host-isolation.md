@@ -7,7 +7,7 @@ areas: [platform]
 release: v0.4.27
 version: ""
 parent: ""
-owner: cg-s2
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "TestRepositoryWorkflowRealLifecycle, TestRepositoryComposeWorkloadUsesBaseHarborBackendsInCI,…"
@@ -26,7 +26,7 @@ blocker: ""
 
 - [x] t-20261105-r27-compose-host-isolation · CI: composed InCI tests must run against an isolated runtime state, never a shared live daemon #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** cg-s2 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1383](https://github.com/mcpdev80/baseharbor/pull/1383)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1383), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/receipts/commits/812c99c8873df400348fbc8cc9be5e650b8966c4.json), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-folge-2026-11-07/compose-host-isolation/round-9.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ blocker: ""
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** cg-s2  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1383](https://github.com/mcpdev80/baseharbor/pull/1383)  
 **Source:** 
@@ -60,9 +60,9 @@ flips the runtime gate red for unrelated candidates).
 
 ## Measured provenance (2026-11-05)
 
-- Baseline matrix (lane w157): develop 512dcd72 and PR #1373 head 52e972fd behave byte-identically
+- Baseline matrix (the lane): develop 512dcd72 and PR #1373 head 52e972fd behave byte-identically
   (SKIP when env unset, FAIL at the runtime gate under shared live state) — cross-branch, not candidate-bound.
-- Corroborations: lane w145 hosted failure with identical signature on coreinstallation paths; lane w147
+- Corroborations: the lane hosted failure with identical signature on coreinstallation paths; the lane
   reported the same runner family twice (runs 41938947818, 41940701025).
 
 ## Acceptance
@@ -122,25 +122,21 @@ FALSCH-GRUEN (die tests liefen in keinem der laeufe). Zwei wege raus: (a) VM-IPA
 (aktueller blocker), (b) PR-plan-mapping korrigieren lassen (ci-impact hoheit des owners, befund notiert).
 Rueckwirkend zu pruefen: ob aehnliche test-only-ketten (streams? flake?) dieselbe skip-klischee traf.
 
-## Entsperrt 2026-11-05 (ohne owner-entscheidung): der ADRESSPOOL-Konflikt war keine Kapazitaets-
-grenze, sondern ORPHAN-netze toter lanes auf dem coordinator-host (baha-runner-docker-2 = codeman-server,
-wo Tests per Owner-Direktive verboten sind). Nach tilt (10 container + 57 volumes + netz-prune) ist der
-pool dort wieder frei; testausfuehrung liegt jetzt fest auf baha-docker/baha-podman per SSH (dispatch-
-klausel ergaenzt). Mission: gate auf baha-docker, design A1 (frische isolierte Core pro lebenszyklus-test).
+## Unblocked 2026-11-05 (without an Owner decision): the address-pool conflict was not a capacity limit but orphan networks from dead lanes on the coordinator host (where tests are prohibited by Owner directive). After cleanup (10 containers + 57 volumes + network prune) the pool was free again; test execution is pinned to the isolated test VMs (baha-docker / baha-podman) per SSH, with a fresh isolated Core per lifecycle test.
 
 ## Additional acceptance: real default SINGLE topology (Owner, 2026-11-06)
 
 - Governing contract: `t-20261106-r27-control-plane-single-default`. Compose isolation tests MUST NOT implicitly assume the existing HA ensemble is the default, nor conceal an incorrect default through explicitly enabled HA in fixtures.
 - Each of the four runtime test cells must additionally verify the actual selected profile, rendered Compose configuration, and isolated running container inventory. The default must be SINGLE; an HA ensemble may start only with recorded explicit opt-in.
 - Provide a red-first reproduction of the incorrect default on the unchanged prior template, a green-after result on the candidate, and an independent explicit HA positive test on Docker and Podman; record exact SHA and run transcripts. Green `PR Selected Checks` with skipped `validate`/runtime steps are NOT sufficient.
-- Existing acceptance criteria for per-test daemon, socket, and state isolation remain fully binding. Never run tests on the Codeman host `baha-runner-docker-2`.
+- Existing acceptance criteria for per-test daemon, socket, and state isolation remain fully binding. Never run tests on the coordinator host.
 
 ## Owner takeover: provider and target resolution fix (2026-11-06)
 
 - PR #1383 retains its existing branch `work/r27-compose-isolation`. Product commit `7e419c2280a4faa8ff3a582d1689f07ca738f9f7` adds a regression test and replaces the per-test hard-coded Docker target with the explicitly selected Docker/Podman runtime provider.
 - Each test now creates a collision-resistant target name and verifies the actually persisted target through `deployment.LoadConfig`, `selectedTargetName`, and `Config.ResolveTarget` (name, runtime provider, access provider). The former environment-only and synthetic network-name claims were removed.
 - **Not accepted yet:** configuration resolution does not prove daemon/socket-level isolation. Actual clean/polluted Docker+Podman cells, the omitted-isolation mutant, per-runtime single-default and explicit-HA checks, and final-SHA hosted CI still require recorded successful execution. No skipped runtime gate counts as success. Do not merge solely on PR Selected Checks.
-- No change to Docker daemon settings and no tests on `baha-runner-docker-2` (Codeman host). Use only approved isolated test VMs with owner coordination.
+- No change to Docker daemon settings and no tests on the coordinator host. Use only approved isolated test VMs with owner coordination.
 
 ## Owner implementation continuation (2026-11-06, exact PR #1383)
 
@@ -149,7 +145,7 @@ klausel ergaenzt). Mission: gate auf baha-docker, design A1 (frische isolierte C
 - The control-plane/bootstrap phase uses a separate bounded 10-minute context, while each lifecycle test starts its own shorter timeout only after bootstrap. This corrects the measured 2-/3-minute test budget versus 4-minute Identity readiness mismatch.
 - Missing runtime capability now FAILS rather than SKIPS the real repository lifecycle test. A unit regression covers the default Docker and explicit Podman provider selection. Go-format regression detected by GitHub was fixed.
 - **Still required before ACCEPT/merge**: exact-HEAD hosted success plus observed runtime four-cell matrix on Docker and Podman, clean and polluted ambient core, isolation omission mutant RED and restored GREEN, actual resolved socket/network/runtime checks, SINGLE default and explicit HA checks, cleanup and evidence publication. These are not claimed to have run. Test-only PR CI currently marks `validate` and Selected Runtime SKIPPED by policy; those are not substitutes for executed VM cells.
-- Only approved Docker and Podman test VMs may execute runtime workloads; `baha-runner-docker-2` is the Codeman server and is prohibited for these tests.
+- Only approved Docker and Podman test VMs may execute runtime workloads; the coordinator host is prohibited for these tests.
 
 ## Bootstrap target cleanup follow-up (2026-11-06)
 
@@ -169,24 +165,24 @@ klausel ergaenzt). Mission: gate auf baha-docker, design A1 (frische isolierte C
 
 **Unblocked; resume work now.** Do not keep this task in `blocked` merely because #1404 has not merged. Prepare and run independent isolation test cells now on approved test hosts, with actual clean/polluted Docker and Podman runtime observations, omitted-isolation mutation RED, restored GREEN, and exact-SHA evidence. Any final default-SINGLE integration cells that require #1404 must be executed against the merged product baseline before final acceptance. Do not claim a skipped runtime test as PASS. No reset of shared Podman hosts.
 
-head 61566c6805d, basis 3fa6f7b0 ist Vorfahr (merge-base-Zeuge + compare forward ahead_by:0), CI run 42326862499 SUCCESS am head. alle 8 zellen (docker+podman) ROT an ErrDeploymentOwnerMissing deployment_store.go:107 — isolation-bootstrap-tor ist weg, das ist der ehrliche naechste fehler; defekt liegt auf karte 0427-117 (w286). delta-abnahme laeuft (act-1383c).
+head 61566c6805d, basis 3fa6f7b0 ist Vorfahr (merge-base-Zeuge + compare forward ahead_by:0), CI run 42326862499 SUCCESS am head. alle 8 zellen (docker+podman) ROT an ErrDeploymentOwnerMissing deployment_store.go:107 — isolation-bootstrap-tor ist weg, das ist der ehrliche naechste fehler; defekt liegt auf karte 0427-117 (Lane). delta-abnahme laeuft (act-1383c).
 
 delta-abnahme laeuft
 
 head 61566c6805d, basis 3fa6f7b0 Vorfahr (merge-base + compare ahead_by:0), CI run 42326862499 SUCCESS am head; 8 zellen ROT an ErrDeploymentOwnerMissing (defekt auf karte 0427-117/w286); delta-abnahme act-1383c laeuft
 
-review-verdict act-1383c = REJECT am head 61566c6805d, aber NICHT wegen der änderung: die vier InCI-tests werden von der CI nie ausgefuehrt (skip ohne BASEHARBOR_CI_RUNTIME_INTEGRATION=1, cmd/baha/app_repository_integration_test.go:17-19) und der run 'PR · Selected Runtime' ist am kandidat skipped. zuordnung existiert schon in scripts/pr-gate-plan.py:1241-1248 (atomic/docker/lifecycle + atomic/podman/lifecycle) — es fehlt der ausfuehrende job (inhaber: owner/CI-arbeit heute nacht). zweiter grund: ErrDeploymentOwnerMissing wird erst mit karte 0427-117 (w286) behoben. deshalb zurueck auf active, keine weitere auffrischungsrunde auf diesem ast.
+review-verdict act-1383c = REJECT am head 61566c6805d, aber NICHT wegen der änderung: die vier InCI-tests werden von der CI nie ausgefuehrt (skip ohne BASEHARBOR_CI_RUNTIME_INTEGRATION=1, cmd/baha/app_repository_integration_test.go:17-19) und der run 'PR · Selected Runtime' ist am kandidat skipped. zuordnung existiert schon in scripts/pr-gate-plan.py:1241-1248 (atomic/docker/lifecycle + atomic/podman/lifecycle) — es fehlt der ausfuehrende job (inhaber: owner/CI-arbeit heute nacht). zweiter grund: ErrDeploymentOwnerMissing wird erst mit karte 0427-117 (Lane) behoben. deshalb zurueck auf active, keine weitere auffrischungsrunde auf diesem ast.
 
 verdict act-1383c eingetroffen und rueckgemeldet: REJECT am head 61566c6805d — grund ist NICHT die änderung, sondern dass die vier InCI-tests von der CI nie ausgefuehrt werden (skip ohne BASEHARBOR_CI_RUNTIME_INTEGRATION=1; job 'PR · Selected Runtime' am kandidat skipped) + der Besitzer-Fehler selbst (0427-117). keine weitere auffrischung auf diesem ast bis die CI-aufnahme (owner-arbeit) und 0427-117 gelandet sind.
 
-vormals active mit toter lane w282 (reboot); korrekt auf blocked gesetzt.
+vormals active mit toter the lane (reboot); korrekt auf blocked gesetzt.
 
 ## Owner-Abgleich — 2026-11-07
 
 - PR [#1383](https://github.com/mcpdev80/baseharbor/pull/1383) head `61566c6805d74a0966a8b096a596bb3bd6fb43b8` bleibt offen, GitHub meldet nicht mergeable. Gruener PR-run [42326862499](https://github.com/mcpdev80/baseharbor/actions/runs/42326862499) ist **kein** PASS der vier gezielten Native-Tests.
 - Fehlende echte Ausfuehrung sowie die spaetere rote Docker-/Podman-Abnahme bleiben Blocker. Der zwischenzeitliche Installation-Owner- und Consent-Fortschritt anderer PRs ersetzt die vier Test- und Isolationsbeweise nicht. Erneut gegen aktuellen develop rebasen und exakt-head native sauber/kontaminiert belegen; **blocked** bis dahin.
 
-owner-direktive 2026-11-07: 110 FERTIGSTELLEN. echter blocker war PR#1383 CONFLICTING + 4 native docker/podman lifecycle tests nie echt ausgefuehrt. VM-raeume frei (podman w169 strays removed).
+owner-direktive 2026-11-07: 110 FERTIGSTELLEN. echter blocker war PR#1383 CONFLICTING + 4 native docker/podman lifecycle tests nie echt ausgefuehrt. VM-raeume frei (podman Lane strays removed).
 
 ## Owner-Merge 2026-11-07
 
@@ -198,7 +194,7 @@ owner-direktive 2026-11-07: 110 FERTIGSTELLEN. echter blocker war PR#1383 CONFLI
 
 PR#1383 GEMERGT (develop 812c99c88). Owner-direktive: native CI-abnahme VOLLSTENDIG. lane 3a4d5d33 faehrt die 4 tests echt docker+podman × clean+kontaminiert + SINGLE-default+HA+isolation-mutante (red->green), behebt funde selbststaendig, dokumentiert sha. Karte->closed NUR bei voll erfolgreicher abnahme.
 
-**Mitwirkender (CI/Review):** ChatGPT — Merge #1383, Plan-Abgleich und Konfliktbereinigung; die native Acceptance verbleibt bei `lane-0427-110-compose-native-acceptance`. Kein vorzeitiges `closed` ohne exakte native Nachweise.
+**Mitwirkender (CI/Review):** CI support — Merge #1383, Plan-Abgleich und Konfliktbereinigung; die native Acceptance verbleibt bei `lane-0427-110-compose-native-acceptance`. Kein vorzeitiges `closed` ohne exakte native Nachweise.
 
 ## Native Acceptance Fortschritt — 2026-11-07 (18:xxZ → 20:xxZ, lane-0427-110)
 
@@ -362,7 +358,7 @@ Before/after `docker ps` + Cleanliness-Zeile in dieser Akte dokumentiert.
 
 Merged Core PR #1383 exists. Qualification only: correlate current actual Docker and rootless Podman isolated repository lifecycle test assertions, including foreign live Core/daemon and no SKIP; no duplicate implementation.
 
-Existing implementation PRs have been retained; do not dispatch development Workers solely on this card. Attach current real checks/proofs and close only after exact-source Owner/Codex acceptance; an unrelated green selector is not native evidence.
+Existing implementation PRs have been retained; do not dispatch development Workers solely on this card. Attach current real checks/proofs and close only after exact-source Owner/review worker acceptance; an unrelated green selector is not native evidence.
 
 
 ## Maintainer acceptance — 2026-11-13

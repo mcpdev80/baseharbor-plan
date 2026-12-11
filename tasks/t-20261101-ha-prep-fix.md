@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: "ha-prep-fix worker (ornith1.5)"
+owner: ""
 kanban_lane: closed
 kanban_summary: The Targeted runtime job of .github/workflows/targeted-integration.yml is the only heavy job without a Prepare verified rootless…
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1254", "https://github.c
 
 - [x] t-20261101-ha-prep-fix · targeted-integration: prepare rootless runtime context in Targeted runtime job (docker-leg parity fix) #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** ha-prep-fix worker (ornith1.5)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1254](https://github.com/mcpdev80/baseharbor/pull/1254)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1254), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/41321042904), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/41320875840), [proof 4](https://github.com/mcpdev80/baseharbor/commit/a6e79c768215b5a36a20e88f688d06aa46fe155c)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1254", "https://github.c
 **State:** superseded  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** ha-prep-fix worker (ornith1.5)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1254](https://github.com/mcpdev80/baseharbor/pull/1254)  
 **Source:** [baseharbor#1254](https://github.com/mcpdev80/baseharbor/issues/1254)

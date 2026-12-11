@@ -74,7 +74,7 @@ Assess the exact current develop delta for open PR #1912 at head `c1433ca2d86394
 - Baseline: PR #1912 is OPEN/BEHIND at `c1433ca2d8639480bbbd8792d0e112df6c2016f2`; develop last observed `59205b274d004dc7c71bd6e114660e9c73440267`; previous exact-head Hosted run 46432854870 was green. Re-measure at assignment.
 - Dispatch only as a read-only diagnosis after Plan publication and verified claim; no product changes or Hosted runs.
 
-## Luna-Disposition / Diagnose-Abschluss
+## Coordinator-Disposition / Diagnose-Abschluss
 
 Read-only Diagnose-Handoff abgeschlossen. Maßgebliche damalige Compare-Messung, Pfade und Run-Bindung stehen in [0428-363 Evidence](../evidence/2026-11-30/0428-363-develop-delta.md); der alte Merge-Base-Konfliktbericht ist überholt.
 

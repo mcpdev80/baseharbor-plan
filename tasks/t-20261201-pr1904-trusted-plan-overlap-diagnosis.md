@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: "Luna (PO disposition)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether the current changes in PRs #1904 and #1901 already provide the safe same-PR source coverage needed by #1860,…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 - [x] t-20261201-pr1904-trusted-plan-overlap-diagnosis · CI: assess active planner overlap and #1860 fix path #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/review
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901), [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-389-trusted-plan-overlap.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1904](https://github.com/mcpdev80/baseharbor/pull/1904), [baseharbor#1901](https://github.com/mcpdev80/baseharbor/pull/1901), [baseharbor#1860](https://github.com/mcpdev80/baseharbor/pull/1860)  
 **Source:** 
@@ -55,7 +55,7 @@ Determine whether the current changes in PRs #1904 and #1901 already provide the
 - Record exact PR heads, current base, relevant files and current check state for #1904, #1901 and #1860.
 - Explain whether either existing PR can safely resolve #1860's candidate-side source mapping while preserving every trusted-base gate; distinguish an implemented behavior from a possible follow-up.
 - Recommend whether 0428-388 should remain queued, be narrowed, be incorporated through its current owner after handoff, or be dropped as redundant. Identify exact conflicts and dependencies.
-- Save a redacted report in the worker handoff area and send Luna its path and conclusions via V2. No Plan writes by the worker.
+- Save a redacted report in the worker handoff area and send Coordinator its path and conclusions via V2. No Plan writes by the worker.
 
 ## Required checks
 

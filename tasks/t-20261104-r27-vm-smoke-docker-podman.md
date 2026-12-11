@@ -7,7 +7,7 @@ areas: [platform]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord-welle5 (Lane w227)
+owner: ""
 kanban_lane: closed
 kanban_summary: "A workstation enrolls once against a real BaseHarbor installation and the node service installs, starts, restarts and is removed…"
 kanban_status: closed
@@ -25,7 +25,7 @@ blocker: ""
 
 - [x] t-20261104-r27-vm-smoke-docker-podman · Operations: real-VM smoke test of enrollment and node service on Docker and Podman hosts #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (Lane w227) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle5-2026-11-06/vm-smoke/round-3.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ blocker: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261018-r27-device-enrollment](t-20261018-r27-device-enrollment.md), [t-20261018-r27-node-service](t-20261018-r27-node-service.md)  
-**Owner:** coord-welle5 (Lane w227)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

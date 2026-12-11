@@ -53,7 +53,7 @@ BASEHARBOR_CONNECTOR_ENROLLMENT_ENABLED=true \
   baha serve --listen 0.0.0.0:8443 --core-target local
 # effective target on this host resolves via remote binding ->
 # "Connector enrollment requires an explicit Core authority Target" / authority-target access-provider check fails
-baha node add dev-box --target app-node-01 --node mcp178 --core-address https://192.168.6.178:8443
+baha node add dev-box --target app-node-01 --node mcp178 --core-address https://<test-host>:8443
 # same enrollment grant path -> capability-missing, no grant issued
 ```
 
@@ -89,4 +89,4 @@ The accepted core-777 / v0.4.27 contract includes an authenticated remote develo
 
 Deferred Connector enrollment against remotely registered Core: v0.4.27 supports workstation->Core installed on VM, executing Docker/Podman on that VM; separate remote runtime Connector topology is v0.4.28. Do not weaken workstation onboarding security.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.

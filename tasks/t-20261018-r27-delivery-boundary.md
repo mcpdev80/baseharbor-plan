@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: critical
-owner: w2-delivery (lane)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Start from existing direct/delegated Selection, OwnerBaseHarbor/OwnerExternal, revision and provenance. Map OCI…"
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 
 - [x] t-20261018-r27-delivery-boundary · Delivery: map native standards and one reconciliation owner #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/architecture #kind/architecture
     <!-- generated:card -->
-    **Owner:** w2-delivery (lane) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1333](https://github.com/mcpdev80/baseharbor/pull/1333)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/review-1333q.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/review-1333r.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/merge-1333.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md)  
 **Required by:** [core-325](core-325-delivery-delegated-deployment-gitops.md), [t-20261018-r27-candidate-contract](t-20261018-r27-candidate-contract.md), [t-20261018-r27-delegated-handoff](t-20261018-r27-delegated-handoff.md), [t-20261018-r27-promote](t-20261018-r27-promote.md)  
-**Owner:** w2-delivery (lane)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1333](https://github.com/mcpdev80/baseharbor/pull/1333)  
 **Source:** 
@@ -92,6 +92,6 @@ internal/deployment edits.
 
 ### Coordinator acceptance note (2026-11-03, r1333q)
 
-CODEX-REVIEW verdict on head 337ed4ee: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1333q.md).
+REVIEW verdict on head 337ed4ee: **ACCEPT-WITH-DEFERRAL** (evidence/r27-night-2026-11-02/review-1333q.md).
 Deferral: live reconciler detection and cross-process runtime lock -> authority-contract + state-owner
-cards (recorded there as of 2026-11-02/03). Merge via CODEX-MERGE in flight; card closes on merge proof.
+cards (recorded there as of 2026-11-02/03). Merge via MERGE in flight; card closes on merge proof.

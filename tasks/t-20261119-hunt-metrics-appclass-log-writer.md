@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: 0428-122 r4 (codeman 0028c6d2, abnahme-gruen)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261119-hunt-metrics-appclass-log-writer · Klasse application hat keinen production writer fuer LOG-Quellen (silent-success zweifach) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-122 r4 (codeman 0028c6d2, abnahme-gruen)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1692](https://github.com/mcpdev80/baseharbor/pull/1692)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/appclass-writer/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1692), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1692.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44451374676), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/appclass-writer/fix-2.md), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/44473809584), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/44535325043), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/44536505959), [proof 9](https://github.com/mcpdev80/baseharbor/commit/fac01c77276ca2bf1e20cd0b7334bda5dd43e353)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** 0428-122 r4 (codeman 0028c6d2, abnahme-gruen)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1692](https://github.com/mcpdev80/baseharbor/pull/1692)  
 **Source:** 
@@ -83,7 +83,7 @@ Erlaubtes write-set (vorschlag, lane prueft): observability classes + schema/doc
 
 END akzeptiert: option (a) writer+ReconcileMatching, 6 regressionen, head 8956bf08e base-exakt ec592fd38, terminal 14 SUCCESS/0 FAILURE, akte 65520ba8. DATEI-OVERLAP mit 0428-121 (#1691: registry.go, logs/realization.go, runtime_observability.go) funktions-disjunkt — Integrationsreihenfolge folgt dem ersten gruenen review; der andere hopft danach monoton
 
-CODEX-REVIEW REQUEST CHANGES at 8956bf08e40e52b84a0dae55a9f1cb54db957636: current writer collapses service identity and overwrites sibling service sources. Recipe and exact-head evidence: https://github.com/mcpdev80/baseharbor/pull/1692#issuecomment-6998969728 and evidence/r28-welle4-2026-11-19/codex-welle3-review/1692.md.
+REVIEW REQUEST CHANGES at 8956bf08e40e52b84a0dae55a9f1cb54db957636: current writer collapses service identity and overwrites sibling service sources. Recipe and exact-head evidence: https://github.com/mcpdev80/baseharbor/pull/1692#issuecomment-6998969728 and evidence/r28-welle4-2026-11-19/codex-welle3-review/1692.md.
 
 REQUEST_CHANGES auf 8956bf08e (branch inzwischen base-exakt b7f245f10, run 44464979623 SUCCESS): service-dimension geht in source-id und reconcile-boundary verloren; render-time reconciliation muss den aktiven service-set registrieren und stale eintraege entfernen
 
@@ -91,7 +91,7 @@ korrektur-runde laeuft: service-dimension in source-id + reconcile-boundary, ren
 
 korrektur abgegeben: service-dimension in source-id UND reconcile-boundary zurueck, render-time reconciliation auf dem aktiven service-set (stale eintraege weg). rot auf b7f245f10 -> gruen auf 876329f73, monoton auf develop da76c5cf9 (enthaelt 21161b101), exact-head run 44473809584 TERMINAL SUCCESS 14/0 inkl. 'Go unit · packages'; akte appclass-writer/fix-2.md (origin/main 38832422). hinweis der lane: PR #1692 steht im auto-merge-queue-pfad, ein queue-push hat ihren laufenden job abgebrochen — dritter run fuer die abnahme nicht noetig, der terminal SUCCESS auf exaktem head liegt vor
 
-CODEX-REVIEW: REQUEST CHANGES at exact head 876329f733c7706a5a8dfb9a4227fb2c2698660c. Explicit Workload.Components service sets are fixed, but empty Components still maps to synthetic workload; MaterializeWorkload selects all available non-managed Compose services when requested is empty. Carry the actual selected set into reconciliation and add an implicit two-service Compose regression with stale cleanup. Exact-head run 44473809584 SUCCESS (20.38 runner-minutes); no merge. Owner correction lane must claim this card before work resumes.
+REVIEW: REQUEST CHANGES at exact head 876329f733c7706a5a8dfb9a4227fb2c2698660c. Explicit Workload.Components service sets are fixed, but empty Components still maps to synthetic workload; MaterializeWorkload selects all available non-managed Compose services when requested is empty. Carry the actual selected set into reconciliation and add an implicit two-service Compose regression with stale cleanup. Exact-head run 44473809584 SUCCESS (20.38 runner-minutes); no merge. Owner correction lane must claim this card before work resumes.
 
 abnahme-verdict auf exaktem head 876329f73 (CI 44473809584 SUCCESS) = REQUEST CHANGES, kommentar 7002202503 + akte codex-welle3-review/1692.md: leere Compose Workload.Components werden in selectWorkloadServices auf die TATSAECHLICH nicht-verwalteten services gemappt, der writer schreibt aber einen synthetischen workload — r3 muss den materialisierten service-set durch die reconciliation tragen und zwei regressionen bringen: impliziter fall mit zwei services + shrink-fall. karte bleibt active (nicht accepted, kein merge). REIHENFOLGE nach absprache mit der abnahme: erst 121/#1691 fixen+mergen, dann 122r3 — beide schreiben internal/application/runtime_observability.go, also kein paralleles arbeiten
 
@@ -101,7 +101,7 @@ Post-#1691 dependency check: #1692 changed files include internal/observability/
 
 STATUS VON MIR GEGEN DIE FERNZEUGE GELESEN (dein read-only-check, bestaetigt): PR #1692 open, draft=false, mergeable_state 'dirty', kopf 876329f733c7700f… (updated 07:01Z) — 'merge-base --is-ancestor e1dc2cf61 <kopf>' schlägt FEHL, 'git merge-tree --write-tree origin/develop <kopf>' = GENAU 1 content-conflict: internal/observability/registry.go, und genau den pfad hat #1691 bewegt (ueberschneidung der dateimengen da76c5cf9..e1dc2cf61 gegen den PR-diff). lauf 44473809584 (SUCCESS, created 06:39Z) ist UNTER diesem kopf gegenstandslos. MISSION mission-122-service-dimension.md ist um 'SCHRITT 0' ergaenzt: hopf auf e1dc2cf61, konflikt INHALTLICH loesen (environment-ableitung aus 121 UND service-dimension behalten, sonst STOP mit zwei datei:zeilen), ancestor- + merge-tree-0-zeug in die akte, draft=false, dann fokus-tests und neuer exact-head lauf. REIHENFOLGE: 122 ist der ERSTE auf dem naechsten freien sitz (124/#1695 bleibt weiter hinter seinen abhaengigkeiten), keine dublette, kein vorzeitiger start
 
-SITZ FREI GEWORDEN (121-aktenlane entlassen) und wie zugesagt sofort besetzt: start auf ORNITH (kein --flash-flag = default ornith). ERSTER schritt laut meinem nachtrag 'SCHRITT 0': hopf des kopfs 876329f733c7706a5a8dfb9a4227fb2c2698660c (refs/heads/lane-0428-appclass-writer) auf develop e1dc2cf61 — merge-tree zeigt GENAU EINEN content-conflict in internal/observability/registry.go, den genau #1691 bewegt hat; inhaltliche loesung (environment-ableitung aus 121 UND service-dimension behalten), sonst STOP mit zwei datei:zeilen. der SUCCESS-lauf 44473809584 von 06:39Z zaehlt nicht, exact-head-lauf kommt erst nach dem hopf
+SITZ FREI GEWORDEN (121-aktenlane entlassen) und wie zugesagt sofort besetzt: start auf Worker-Lane (kein --worker-flag = default worker). ERSTER schritt laut meinem nachtrag 'SCHRITT 0': hopf des kopfs 876329f733c7706a5a8dfb9a4227fb2c2698660c (refs/heads/lane-0428-appclass-writer) auf develop e1dc2cf61 — merge-tree zeigt GENAU EINEN content-conflict in internal/observability/registry.go, den genau #1691 bewegt hat; inhaltliche loesung (environment-ableitung aus 121 UND service-dimension behalten), sonst STOP mit zwei datei:zeilen. der SUCCESS-lauf 44473809584 von 06:39Z zaehlt nicht, exact-head-lauf kommt erst nach dem hopf
 
 status auf blocked nach des abnehmers dringender pruefung — ich hatte 'in_progress' gemeldet, der lauf ist completed FAILURE; das war mein lesefehler im letzten tick (status ohne conclusion), danke fuer die korrektur. vier befehle an die lane: (1) registry.go unter 800 zeilen durch echte extraktion, (2) develop 5a68196a1 als merge-commit hinein (monoton, kein force), (3) evidence-push NUR aus /var/tmp/m122-plan-wt gegen den GitHub-origin (fetch+rebase, kein push in die gemeinsame lokale kopie, die receive.denyCurrentBranch hat), (4) runtime-evidenz entweder als selektions-beleg (datei:zeile der CI-regel, geht als owner-draht weiter) oder als 'explicit CI coverage debt' markieren — entscheidung an mich melden, nicht allein waehlen
 

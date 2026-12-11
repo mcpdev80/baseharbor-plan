@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle3 (lane w38)
+owner: ""
 kanban_lane: closed
 kanban_summary: "TestExternalProviderRemoval (and any provider-registry ownership checks) pass or fail based on the code's ownership logic alone…"
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 
 - [x] t-20261023-appid-test-env-dep · Defect: external provider registry test unverifiable-ownership outside CI runners #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle3 (lane w38)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1351](https://github.com/mcpdev80/baseharbor/pull/1351)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/review-1351b.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-night-2026-11-02/merge-1351a.md)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-n
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-welle3 (lane w38)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1351](https://github.com/mcpdev80/baseharbor/pull/1351)  
 **Source:** 

@@ -8,7 +8,7 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 priority: normal
-owner: Codex team (current thread)
+owner: ""
 kanban_lane: closed
 wait_reason: ""
 kanban_summary: ""
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1589", "https://github.c
 
 - [x] t-20261018-r27-ci-consumption · Deferred CI consumption examples for accepted product APIs #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/docs #kind/task
     <!-- generated:card -->
-    **Owner:** Codex team (current thread) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1589](https://github.com/mcpdev80/baseharbor/pull/1589)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1589), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ab77e29d7c1cf981777e1069e51dfff82ffcf654), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44617085771)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1589", "https://github.c
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-docs](t-20261018-r27-docs.md), [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261022-r27-ci-delivery](t-20261022-r27-ci-delivery.md)  
 **Required by:** [t-20261018-r27-video-proof](t-20261018-r27-video-proof.md)  
-**Owner:** Codex team (current thread)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1589](https://github.com/mcpdev80/baseharbor/pull/1589)  
 **Source:** 
@@ -55,7 +55,7 @@ Parse/lint examples and exercise invocation/JSON/exit/timeout behavior on contro
 
 ## Governing order and preserved history
 
-The sole execution order is [CODEMAN-START.md](../evidence/r27-ci-replacement-2026-10-26/CODEMAN-START.md). Codeman is resumed by the Owner; the coordinator preserves claims and unpublished work and assigns small non-overlapping iterations under the current order. [Pre-reset task, scope and results](https://github.com/mcpdev80/baseharbor-plan/blob/5df54047097107808e92ba4fe1bb2a8197f8772a/tasks/t-20261018-r27-ci-consumption.md) remain immutable history, not competing operational instructions.
+[Pre-reset task, scope and results](https://github.com/mcpdev80/baseharbor-plan/blob/5df54047097107808e92ba4fe1bb2a8197f8772a/tasks/t-20261018-r27-ci-consumption.md) remain immutable history, not competing operational instructions.
 
 ## Current CI contract — 2026-11-03
 
@@ -65,11 +65,11 @@ The Owner retires the evidence and receipt approval chain. This task supplies on
 
 Deferred from v0.4.27 release: GitHub Actions/GitLab example consumption is optional developer integration documentation, not the VM CLI->Core acceptance gate.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
 
-## Codex continuation — 2026-11-19
+## review worker continuation — 2026-11-19
 
-The current thread took over the existing Codex-owned PR #1589 in an isolated product worktree while Codeman's worker pool remained occupied. No Codeman worker, coordinator, or shared Codeman checkout was changed.
+The current thread took over the existing PR #1589 in an isolated product worktree while the worker pool remained occupied. No worker-pool worker, coordinator, or shared checkout was changed.
 
 - Merged as `ab77e29d7c1cf981777e1069e51dfff82ffcf654` from candidate `c4a9e15fd90561e9c635b8dbd6ec8d7643147963`, based on `develop` `6e87ddcb4dc87c20876ae0045bf7ac5bbb5311d0` by a normal merge hop.
 - Replaced the old examples with manual-only GitHub Actions/GitLab flows and the shared `scripts/consumption-example.sh`; six controlled fake-CLI behavior tests run through `scripts/documentation-audit.sh`.

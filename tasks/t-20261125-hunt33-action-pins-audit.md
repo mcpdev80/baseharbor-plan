@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (Maintainer disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Deliver a current, evidence-backed inventory of third-party GitHub Actions references used by BaseHarbor workflows and identify…"
@@ -27,7 +27,7 @@ kanban_followup_needed: ""
 
 - [x] t-20261125-hunt33-action-pins-audit · 0428 hunt H-V33: hunt33-action-pins-audit #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (Maintainer disposition) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-298-actionpins.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-refresh.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-298-actionpins-inventory.tsv), [proof 4](https://github.com/mcpdev80/baseharbor/tree/df7b974c0a3c4dc67d7595465f27bc710509acb8/.github/workflows)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ kanban_followup_needed: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (Maintainer disposition)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -92,17 +92,17 @@ Deliver a current, evidence-backed inventory of third-party GitHub Actions refer
 Hunt H-V33 fund: consolidated action-pinning audit across workflows (which uses: are tag-only vs SHA). Produce the pinning table; fixes need owner scope.
 
 
-## Luna-Claim-Disposition — 2026-11-30
+## Coordinator-Claim-Disposition — 2026-11-30
 
-CLAIM_READY w462 geprüft: Read-only Inventar auf `develop` `59205b274d004dc7c71bd6e114660e9c73440267`, kein Write-Set, Session live. Active Owner ist `w462-0428-298-actionpins`; Flash kann nach Veröffentlichung das Read-only-GO erteilen.
+CLAIM_READY Lane geprüft: Read-only Inventar auf `develop` `59205b274d004dc7c71bd6e114660e9c73440267`, kein Write-Set, Session live. Active Owner ist `w462-0428-298-actionpins`; Coordinator kann nach Veröffentlichung das Read-only-GO erteilen.
 
 
-## Luna refresh dispatch — 2026-12-01
+## Coordinator refresh dispatch — 2026-12-01
 
 The previous inventory measured develop `59205b274d004dc7c71bd6e114660e9c73440267`; current develop has advanced to `96f18baafd6cf25705a6c6c13324ca5de06324a9`. The prior owner `w462-0428-298-actionpins` is no longer live. Ready this existing read-only audit for a refreshed inventory at the live develop SHA. Keep all workflow/action files read-only, no CI/tests/PR actions; publish complete table and counts at `evidence/2026-12-01/0428-298-actionpins-refresh.md`.
 
 
-## Luna-Disposition — refreshed inventory 2026-12-01
+## Coordinator-Disposition — refreshed inventory 2026-12-01
 
 The full read-only inventory and TSV are preserved at [report](../evidence/2026-12-01/0428-298-actionpins-refresh.md) and [line inventory](../evidence/2026-12-01/0428-298-actionpins-inventory.tsv). It contains 265 actual `uses:` references (248 full-SHA pins, 7 mutable version tags, 10 internal refs, 0 branches/unknown); the TSV also has one separator/comment row. The measured develop `96f18baafd6cf25705a6c6c13324ca5de06324a9` is a direct parent of current develop merge commit `64a16557d2a1493a15acbb8dffb464866c2471ee`. PR #1925 changed only `cmd/baha/app_perses_cli_test.go`, so the workflow inventory is unchanged at current develop. The seven mutable tags and corrected classification are reported as Owner-scope findings only; no workflow edit is authorized by this read-only card. Handoff is complete; await Maintainer acceptance/closure.
 

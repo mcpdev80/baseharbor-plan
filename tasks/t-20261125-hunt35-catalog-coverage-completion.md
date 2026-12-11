@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w166-0428-302-coverage-rows
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/commit/d3923d76b"]
 
 - [x] t-20261125-hunt35-catalog-coverage-completion · 0428 hunt H-V35: complete coverage rows for the 3 release-requirements gates #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w166-0428-302-coverage-rows  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/commit/d3923d76b)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/commit/d3923d76b"]
 **State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w166-0428-302-coverage-rows  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

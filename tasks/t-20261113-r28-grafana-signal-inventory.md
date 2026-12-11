@@ -58,7 +58,7 @@ Deliver matrix provider -> signal family -> metric names/labels -> actual produc
 
 docs/internal/v0.4.28-grafana-signal-matrix.md (new) and this card only; read internal/metrics/, internal/logs/, internal/traces/, internal/capability/reference.go, internal/application/runtime_telemetry.go and current tests.
 
-Read this card, named exact files, accepted predecessor contracts and relevant tests only. Do NOT load whole repo. Check current source HEAD. One narrow feature change and tests; no new runtime collector, no cross-Target data, no unverified dashboard import. Show positive and negative test, source-change CI route, actual run/check result, PR HEAD. Codex reviews/merges; Coordinator updates accepted Kanban, max five non-overlapping workers.
+Read this card, named exact files, accepted predecessor contracts and relevant tests only. Do NOT load whole repo. Check current source HEAD. One narrow feature change and tests; no new runtime collector, no cross-Target data, no unverified dashboard import. Show positive and negative test, source-change CI route, actual run/check result, PR HEAD. Independent reviews/merges; Coordinator updates accepted Kanban, max five non-overlapping workers.
 
 ## Handoff
 

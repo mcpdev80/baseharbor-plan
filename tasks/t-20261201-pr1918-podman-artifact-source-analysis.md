@@ -7,7 +7,7 @@ areas: [cli, runtime]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna (PO disposition)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Determine whether the exact-head Podman remote-Apply readiness failure on PR #1918 is explained by a test fixture/Quadlet timing…"
@@ -27,7 +27,7 @@ evidence:
 
 - [x] t-20261201-pr1918-podman-artifact-source-analysis · Runtime: analyze existing PR 1918 Podman readiness artifacts #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** Luna (PO disposition) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-373-w502-pr1918-ownership.md), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna (PO disposition)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
 **Source:** 
@@ -61,7 +61,7 @@ Determine whether the exact-head Podman remote-Apply readiness failure on PR #19
 - File:line map connecting readiness observations to the production path and the test fixture; explain the causal link only if existing artifacts prove it.
 - Clear disposition of the cleanup failure as causal or downstream, and a distinct comparison to the passing Docker candidate gate.
 - One bounded next-action recommendation with explicit stop condition and ownership boundary; no implementation or CI action.
-- Save the report at `evidence/2026-12-01/0428-374-pr1918-podman-source.md` in baseharbor-plan and hand the report path to Luna through V2.
+- Save the report at `evidence/2026-12-01/0428-374-pr1918-podman-source.md` in baseharbor-plan and hand the report path to Coordinator through V2.
 
 ## Required checks
 
@@ -81,6 +81,6 @@ Die Diagnose erfüllt ihren Vertrag, trennt These A (Quadlet/Fixture-Timing) und
 
 Refresh all remote witnesses first. If artifacts are unavailable, record UNKNOWN and stop at source-only correlation; do not trigger CI to replace missing evidence. Return one next-step recommendation and release the lane after report publication and handoff.
 
-## Luna-Abschluss — PO-Disposition 2026-12-01
+## Coordinator-Abschluss — PO-Disposition 2026-12-01
 
 Die Diagnose erfüllt ihren Vertrag mit UNKNOWN und benennt die fehlende Journal-Evidence; Folgeauftrag 0428-376 wurde erledigt. Diese Annahme schließt nur den Diagnoseauftrag, nicht PR #1918.

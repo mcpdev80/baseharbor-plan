@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle4 (Lane w151, freigegeben)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Adapt existing native build-context/source-acquisition mechanisms for one selected local checkout, including honest dirty-source…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/c762022e7596f90c529593
 
 - [x] t-20261018-r27-candidate-pack · Sources: package an exact bounded deployment snapshot #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/sources #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w151, freigegeben) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1381](https://github.com/mcpdev80/baseharbor/pull/1381)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/c762022e7596f90c529593538717d7413867a93b), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/41928560959)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/c762022e7596f90c529593
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-candidate-contract](t-20261018-r27-candidate-contract.md), [t-20261022-r27-ci-delivery](t-20261022-r27-ci-delivery.md)  
 **Required by:** [t-20261018-r27-candidate-ingress](t-20261018-r27-candidate-ingress.md), [t-20261105-r27-snapshot-change-guard-deterministic](t-20261105-r27-snapshot-change-guard-deterministic.md)  
-**Owner:** coord-welle4 (Lane w151, freigegeben)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1381](https://github.com/mcpdev80/baseharbor/pull/1381)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)

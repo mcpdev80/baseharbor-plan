@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Skip Docker-engine checks in the doctor for non-Docker runtime providers, preventing false-positive failures when the Docker…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1274/merge@9f61c162"]
 
 - [x] t-20261102-ci-doctor-skip-docker-engine · fix(doctor): skip Docker-engine check for non-Docker runtime providers #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1274/merge@9f61c162)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1274/merge@9f61c162"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1274](https://github.com/mcpdev80/baseharbor/pull/1274)  
 **Source:** 

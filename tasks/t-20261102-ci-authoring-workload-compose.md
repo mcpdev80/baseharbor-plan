@@ -5,7 +5,7 @@ areas: []
 release: v0.4.x
 version: ""
 parent: ""
-owner: "boardup (ci)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Make Workload.Compose optional in the MCP intent schema, relaxing a required field constraint that was too strict for some…"
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1272/merge@9a93865a"]
 
 - [x] t-20261102-ci-authoring-workload-compose · fix(authoring): Workload.Compose optional in MCP intent schema #task #release/v0-4-x #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** boardup (ci)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1272](https://github.com/mcpdev80/baseharbor/pull/1272)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1272/merge@9a93865a)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1272/merge@9a93865a"]
 **State:** accepted  
 **Release:** [v0.4.x](../releases/v0.4.x.md)  
 **Depends on:** none  
-**Owner:** boardup (ci)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1272](https://github.com/mcpdev80/baseharbor/pull/1272)  
 **Source:** 

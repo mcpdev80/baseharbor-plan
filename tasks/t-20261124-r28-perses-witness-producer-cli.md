@@ -77,7 +77,7 @@ Make the `configured` verdict of `PersesBackendWitness` reachable through real o
 
 ## Handoff
 
-Claimed by Codex (w118-0428-265) and published as Planning commit ac53222e9. A product candidate at `e8cf352e25e2d8c3ce2e34e29f2de6a3c753b74f` was briefly evaluated in PR #1829, then closed without merge and its branch deleted after Hosted CI showed that the implementation's test route was not operational. No product changes are retained.
+Claimed by review worker (the lane) and published as Planning commit ac53222e9. A product candidate at `e8cf352e25e2d8c3ce2e34e29f2de6a3c753b74f` was briefly evaluated in PR #1829, then closed without merge and its branch deleted after Hosted CI showed that the implementation's test route was not operational. No product changes are retained.
 
 
 

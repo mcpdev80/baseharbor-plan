@@ -110,17 +110,17 @@ Consistent, actionable machine error surface: every machine ErrorCode has one ca
 
 ## Candidate handoff — 2026-11-30
 
-PR #1905 is OPEN against develop at exact head 76ec44f87b2d309957c9ca59eacdc43344b93650. Hosted run 46323060446 is in_progress on the exact head; Flash owns observation through terminal status and will return the exact gate results and run evidence. The worker session is released with its worktree and PR preserved. This is a review candidate only; acceptance awaits terminal required checks and independent review.
+PR #1905 is OPEN against develop at exact head 76ec44f87b2d309957c9ca59eacdc43344b93650. Hosted run 46323060446 is in_progress on the exact head; Coordinator owns observation through terminal status and will return the exact gate results and run evidence. The worker session is released with its worktree and PR preserved. This is a review candidate only; acceptance awaits terminal required checks and independent review.
 
-## Luna disposition — 2026-11-30
+## Coordinator disposition — 2026-11-30
 
 Hosted run [46323060446](https://github.com/mcpdev80/baseharbor/actions/runs/46323060446) terminated `failure` on exact PR head `76ec44f87b2d309957c9ca59eacdc43344b93650`; PR #1905 remains OPEN and merge-blocked. `PR Selected Checks`, `PR · Candidate-added checks`, and `PR · Validation · ci-executor-tests` failed. The Plan output reports unresolved coverage for `cmd/baha/mcp.go`, `cmd/baha/mcp_tools.go`, `internal/repositoryinspect/compose_detection.go`, and legacy runtime impact without declared gate coverage for docs/errors plus the coverage catalog.
 
-The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership is reserved to w417 until #1901 lands, and contains `scripts/w421-add-coverage-rows.py`, a lane helper that does not belong in the product branch. No acceptance or merge. Correct the same PR on a verified isolated lane: remove the helper artifact from the product candidate; revert only unauthorized catalog edits; coordinate any required mapping with w417 without changing reserved rows; then run and observe the required Hosted CI on the changed exact head. Keep this card in review until a corrective live CLAIM_READY is verified; then Luna will publish active before GO.
+The candidate also changes `scripts/pr-gate-coverage.json`, whose row ownership is reserved to Lane until #1901 lands, and contains `scripts/w421-add-coverage-rows.py`, a lane helper that does not belong in the product branch. No acceptance or merge. Correct the same PR on a verified isolated lane: remove the helper artifact from the product candidate; revert only unauthorized catalog edits; coordinate any required mapping with Lane without changing reserved rows; then run and observe the required Hosted CI on the changed exact head. Keep this card in review until a corrective live CLAIM_READY is verified; then Coordinator will publish active before GO.
 
-2026-11-30: w428 CLAIM_READY v3 independently verified at worktree workers/w421-0428-323-errsurface-wt, branch lane-0428-323-errsurface, HEAD and ls-remote 76ec44f87b2d309957c9ca59eacdc43344b93650, worktree-only name/email identify w428. No tracked pre-GO changes; untracked runtime artifacts are preserved and outside correction paths. PR HEAD still contains the helper and unauthorized coverage edits by design; remove/reset them only after Flash GO, keeping the 49 product files unchanged.
+2026-11-30: Lane CLAIM_READY v3 independently verified at worktree workers/the lane, branch lane-0428-323-errsurface, HEAD and ls-remote 76ec44f87b2d309957c9ca59eacdc43344b93650, worktree-only name/email identify w428. No tracked pre-GO changes; untracked runtime artifacts are preserved and outside correction paths. PR HEAD still contains the helper and unauthorized coverage edits by design; remove/reset them only after Coordinator GO, keeping the 49 product files unchanged.
 
-2026-11-30 Luna disposition h554: choose wait path (c), preserving the no-self-edit coverage ownership rule. Verified #1905 exact head and failed Hosted run 46326951586; no acceptance. w428 remains read-only; no GO until blocker resolution.
+2026-11-30 Coordinator disposition h554: choose wait path (c), preserving the no-self-edit coverage ownership rule. Verified #1905 exact head and failed Hosted run 46326951586; no acceptance. Lane remains read-only; no GO until blocker resolution.
 
 ## Historical catalog hold — 2026-12-02 (superseded)
 

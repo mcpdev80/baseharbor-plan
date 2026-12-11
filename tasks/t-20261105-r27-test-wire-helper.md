@@ -7,7 +7,7 @@ areas: [platform]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coord-welle4 (Lane w155)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: internal/targetaccess exposes one small test-only helper package (or exported constructor) that yields a handshake-bearing mTLS…
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/pull/21", "htt
 
 - [x] t-20261105-r27-test-wire-helper · Testing: export a minimal real-handshake test wire for cross-package evidence #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w155) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-node-connector#21](https://github.com/mcpdev80/baseharbor-node-connector/pull/21)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-node-connector/pull/21), [proof 2](https://github.com/mcpdev80/baseharbor-node-connector/commit/0643d51cc8e934f174fdf6ba875624c112f69235), [proof 3](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41938178236), [proof 4](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41934807383), [proof 5](https://github.com/mcpdev80/baseharbor-node-connector/actions/runs/41934807440), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/node-streams/review-21a.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-node-connector/pull/21", "htt
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261018-r27-node-trust](t-20261018-r27-node-trust.md)  
 **Required by:** [t-20261018-r27-node-streams](t-20261018-r27-node-streams.md)  
-**Owner:** coord-welle4 (Lane w155)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-node-connector#21](https://github.com/mcpdev80/baseharbor-node-connector/pull/21)  
 **Source:** 
@@ -73,8 +73,8 @@ the connector package.
 
 ## Origin and sequencing handoff
 
-Born 2026-11-05 from lane w153's dialog escalation on t-20261018-r27-node-streams (case-b evidence path).
-Coordinator owns sequencing: w153 waits; helper lane delivers; w153 resumes with the import.
+Born 2026-11-05 from the lane's dialog escalation on t-20261018-r27-node-streams (case-b evidence path).
+Coordinator owns sequencing: Lane waits; helper lane delivers; Lane resumes with the import.
 
 ## Kandidat pruefbar 2026-11-05 (head e3afb49a8f2)
 - Genau zwei neue Dateien (exportierter Test-Draht + Smoke-Test), alle bestehenden Vertrauens-/Sitzungs-

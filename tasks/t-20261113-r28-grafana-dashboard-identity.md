@@ -53,7 +53,7 @@ If native metrics are actually scraped, show real request/login metrics that exi
 
 Only `internal/grafana/dashboards/keycloak*` assets/tests. Read `internal/identityprovider/`, `internal/capability/reference.go` and 0428-033 signal matrix; no Keycloak provider changes.
 
-Worker reads only named paths at exact current Core SHA, accepted predecessors and direct tests. One narrow PR; report test name -> selected CI job -> source trigger -> exact successful assertion, and denial/no-data case. Missing exporter is a legitimate unsupported state, not a license to expand scope. Coordinator assigns at most five disjoint workers; Codex independently reviews and merges.
+Worker reads only named paths at exact current Core SHA, accepted predecessors and direct tests. One narrow PR; report test name -> selected CI job -> source trigger -> exact successful assertion, and denial/no-data case. Missing exporter is a legitimate unsupported state, not a license to expand scope. Coordinator assigns at most five disjoint workers; review worker independently reviews and merges.
 
 ## Handoff
 

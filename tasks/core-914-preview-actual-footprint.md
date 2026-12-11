@@ -5,7 +5,7 @@ type: task
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: Coordinator (owner-delegierter merge) / 0847d100
+owner: ""
 kanban_lane: closed
 kanban_summary: "The New/Edit preview explains required services and incremental resource needs in a few lines. Lane: read-only presentation."
 kanban_status: closed
@@ -25,7 +25,7 @@ wait_reason: ""
 
 - [x] core-914 · Preview: present the actual footprint concisely #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/wizard #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (owner-delegierter merge) / 0847d100  
+    **Owner:** unassigned  
     **PR:** [baseharbor#962](https://github.com/mcpdev80/baseharbor/pull/962), [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/962), [proof 2](https://github.com/mcpdev80/baseharbor/commit/30d635b827e86d233030746abc65ce9475516ce0), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/38892885506), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1773)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ wait_reason: ""
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** [core-910](core-910-wizard-shared-read-only-editing-state.md), [t-20261016-wizard-task-ci-readiness](t-20261016-wizard-task-ci-readiness.md)  
 **Required by:** [core-916](core-916-wizard-back-cancel-eof-no-side-effects.md), [core-919](core-919-footprint-cli-json-one-projection.md), [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Coordinator (owner-delegierter merge) / 0847d100  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#962](https://github.com/mcpdev80/baseharbor/pull/962), [baseharbor#1773](https://github.com/mcpdev80/baseharbor/pull/1773)  
 **Source:** [baseharbor#914](https://github.com/mcpdev80/baseharbor/issues/914)

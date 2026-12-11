@@ -7,7 +7,7 @@ areas: [lifecycle, compose]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: owner-chatgpt-r27
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "An isolated greenfield run (BASEHARBORTARGET-selected second target, docker-2 style) completes bootstrap + core self-install +…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1503", "https://github.c
 
 - [x] t-20261108-bughunt-0427-greenfield-isolation · Bug Hunt v0.4.27: Greenfield-Isolation offen #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/compose #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** owner-chatgpt-r27 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1460](https://github.com/mcpdev80/baseharbor/pull/1460), [baseharbor#1503](https://github.com/mcpdev80/baseharbor/pull/1503)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1503), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/42704543118), [proof 3](https://github.com/mcpdev80/baseharbor/actions/jobs/129457862242), [proof 4](https://github.com/mcpdev80/baseharbor/actions/jobs/129457862319), [proof 5](https://github.com/mcpdev80/baseharbor/actions/jobs/129461596461)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1503", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-access-wizard](t-20261018-r27-access-wizard.md)  
-**Owner:** owner-chatgpt-r27  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1460](https://github.com/mcpdev80/baseharbor/pull/1460), [baseharbor#1503](https://github.com/mcpdev80/baseharbor/pull/1503)  
 **Source:** 

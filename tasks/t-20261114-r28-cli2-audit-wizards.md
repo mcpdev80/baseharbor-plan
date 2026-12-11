@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: lane-0428-048-r28
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Audit guided user journeys. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
@@ -26,7 +26,7 @@ evidence:
 
 - [x] t-20261114-r28-cli2-audit-wizards · CLI redesign: Audit guided user journeys #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** lane-0428-048-r28 · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/cli-redesign-20261114/audit-wizards.md)  
     <!-- /generated:card -->
 
@@ -35,7 +35,7 @@ evidence:
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261114-r28-cli2-contract](t-20261114-r28-cli2-contract.md)  
-**Owner:** lane-0428-048-r28  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -66,7 +66,7 @@ Report actual TTY/non-TTY behavior, missing guidance, parent-shell constraints a
 
 - Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
 - Map every added/changed test to an existing CI check or native gate and its trigger. If routing is missing, coordinate with the CI owner and block acceptance until actual execution is proven. No parallel CI framework or indiscriminate full matrix.
-- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. Codex/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
+- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. review worker/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
 
 ## Handoff
 

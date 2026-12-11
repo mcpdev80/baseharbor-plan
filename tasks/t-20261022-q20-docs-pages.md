@@ -5,7 +5,7 @@ areas: [docs, release]
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: "Codex (reviewer)"
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -21,7 +21,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1031", "https://github.c
 
 - [x] t-20261022-q20-docs-pages · Docs: verify release-note surface for v0.4.26 prepare card #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/docs #area/release #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (reviewer)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1031](https://github.com/mcpdev80/baseharbor/pull/1031), [baseharbor#1041](https://github.com/mcpdev80/baseharbor/pull/1041)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1031), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1041), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/40064756153)  
     <!-- /generated:card -->
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1031", "https://github.c
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** [core-922](core-922-docs-new-edit-provider-selection.md)  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Codex (reviewer)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1031](https://github.com/mcpdev80/baseharbor/pull/1031), [baseharbor#1041](https://github.com/mcpdev80/baseharbor/pull/1041)  
 **Source:** [baseharbor#873](https://github.com/mcpdev80/baseharbor/issues/873)

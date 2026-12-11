@@ -7,7 +7,7 @@ areas: [ci, testing]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: b90e4ba1 (#1777 + #1778 gemerged)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1778"]
 
 - [x] t-20261122-gate-catalog-completion-ci-executor · Complete the gate catalog by registering the three remaining changed paths in pr-gate-coverage.json so dependent gates execute #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/testing #kind/task
     <!-- generated:card -->
-    **Owner:** b90e4ba1 (\#1777 + \#1778 gemerged) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774), [baseharbor#1776](https://github.com/mcpdev80/baseharbor/pull/1776), [baseharbor#1777](https://github.com/mcpdev80/baseharbor/pull/1777), [baseharbor#1778](https://github.com/mcpdev80/baseharbor/pull/1778)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1778)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1778"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261122-gate-catalog-missing-app-broker-component](t-20261122-gate-catalog-missing-app-broker-component.md)  
-**Owner:** b90e4ba1 (#1777 + #1778 gemerged)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1774](https://github.com/mcpdev80/baseharbor/pull/1774), [baseharbor#1776](https://github.com/mcpdev80/baseharbor/pull/1776), [baseharbor#1777](https://github.com/mcpdev80/baseharbor/pull/1777), [baseharbor#1778](https://github.com/mcpdev80/baseharbor/pull/1778)  
 **Source:** 
@@ -50,7 +50,7 @@ PR #1768 merged the catalog with only `cmd/baha/app_broker.go`. Three changed pa
 
 ## Acceptance
 
-1. Add all three entries to scripts/pr-gate-coverage.json (Codeman/242 scope, no product code change), guardian semantics unchanged.
+1. Add all three entries to scripts/pr-gate-coverage.json (the 0428-242 scope, no product code change), guardian semantics unchanged.
 2. Exact Draft CI run 45029281024 (head acd57828) SUCCESS already (routing + all cli/package shards); before merge: owner acceptance -> promote draft->ready -> re-run NORMAL PR CI -> verify native/docker+podman/data-capabilities EXACT selected jobs run (not skipped).
 3. Do not treat skipped native cells as evidence.
 

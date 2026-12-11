@@ -7,7 +7,7 @@ areas: [cli, remote]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: ChatGPT (remote bootstrap safety)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Core bootstrap/install respects the effective or explicitly selected target; when the target cannot host the control plane, a…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/1492"]
 
 - [x] t-20261108-smoke-0427-up-ignores-target · Remote core: up installs local #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/cli #area/remote #kind/bug
     <!-- generated:card -->
-    **Owner:** ChatGPT (remote bootstrap safety) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1492](https://github.com/mcpdev80/baseharbor/pull/1492)  
     **Waiting:** Sicherheitsfix \#1492 gemergt; Remote-Happy-Path bleibt separater Folgeumfang. Ausstehende Remote-Client-/Connector-Integration wird parallel in \#1473 bearbeitet; diese Karte bis Scope-/Acceptance-Abgleich geparkt.  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/1492)  
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/1492"]
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261108-smoke-0427-serve-enrollment-authority](t-20261108-smoke-0427-serve-enrollment-authority.md)  
-**Owner:** ChatGPT (remote bootstrap safety)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1492](https://github.com/mcpdev80/baseharbor/pull/1492)  
 **Source:** 
@@ -57,7 +57,7 @@ baha up --control-plane-only --yes --plain
 
 Expected: Core is installed/reconciled against the effective (remote) target, or the CLI emits a clear "control plane install requires --target <name>" usage error.
 
-Actual: Core installs on the local docker daemon; no error mentions the active target. The remote host was never contacted (`docker ps` on 192.168.6.178 showed no baseharbor containers). This is distinct from closed 0427-124 (BASEHARBOR_TARGET env read) — here the `up --control-plane-only` install path itself has no target binding at all.
+Actual: Core installs on the local docker daemon; no error mentions the active target. The remote host was never contacted (`docker ps` on the remote Docker host showed no baseharbor containers). This is distinct from closed 0427-124 (BASEHARBOR_TARGET env read) — here the `up --control-plane-only` install path itself has no target binding at all.
 
 Impact on E2E flow: Step 2 ("Core auf Remote-Docker-Host") fails through the default path; only manual execution of the CLI on the host itself worked (`ssh host '~/dev/baha up --control-plane-only'`), which is not the documented route.
 
@@ -77,7 +77,7 @@ Core bootstrap/install respects the effective or explicitly selected target; whe
 
 ## Handoff
 
-- Found 2026-11-08 in E2E smoke-test (CLI 0.4.27-dev+b90a6e2f2, host 192.168.6.178). No fix attempted per smoke-test rules. Newest first.
+- Found 2026-11-08 in E2E smoke-test (CLI 0.4.27-dev+b90a6e2f2, on the remote Docker host). No fix attempted per smoke-test rules. Newest first.
 
 ## Implementation update 2026-11-08
 

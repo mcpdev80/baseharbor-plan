@@ -6,7 +6,7 @@ release: v0.4.26
 version: v0.4.26
 release_stage: publish
 parent: v0.4.26
-owner: Codex (Owner-authorized v0.4.26 publication)
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -24,7 +24,7 @@ superseded_by: t-20261026-v0426-owner-publication-closeout
 
 - [x] t-20261017-release-0-4-26-publish · v0.4.26 · Release: promote the approved candidate and deliver exact tagging commands #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** Codex (Owner-authorized v0.4.26 publication) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
     **Needs:** [t-20261017-release-0-4-26-qualify](t-20261017-release-0-4-26-qualify.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.26), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/6ea0e8dc08a9a8e335721fcd6982d36da8832ecb/releases/v0.4.26.md)  
@@ -35,7 +35,7 @@ superseded_by: t-20261026-v0426-owner-publication-closeout
 **Release:** [v0.4.26](../releases/v0.4.26.md) (v0.4.26)  
 **Depends on:** [t-20261017-release-0-4-26-qualify](t-20261017-release-0-4-26-qualify.md)  
 **Required by:** [t-20261017-release-0-4-26-verify](t-20261017-release-0-4-26-verify.md)  
-**Owner:** Codex (Owner-authorized v0.4.26 publication)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1089](https://github.com/mcpdev80/baseharbor/pull/1089)  
 **Source:** 

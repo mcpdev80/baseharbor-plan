@@ -84,9 +84,9 @@ Run `baha app init` in J-Commerce, select SQL/cache/queue/metrics, confirm candi
 
 - Rows-PR #1836 MERGED (9d7e22902) - trusted-base unblock for all catalog-blocked candidates.
 
-2026-12-01 Luna-PO-Entscheidung: Historischer Ghost-Claim/Reaktivierungsvorbehalt nach direkter Owner-Vorgabe zur Belegung freier Ready-Arbeit aufgehoben. Neue Lane w528-0428-286-applydest. PR #1834 bleibt geschlossen/unmerged und wird nicht wiederverwendet; Arbeit startet auf frischem isoliertem Branch.
+2026-12-01 Coordinator-PO-Entscheidung: Historischer Ghost-Claim/Reaktivierungsvorbehalt nach direkter Owner-Vorgabe zur Belegung freier Ready-Arbeit aufgehoben. Neue Lane the lane. PR #1834 bleibt geschlossen/unmerged und wird nicht wiederverwendet; Arbeit startet auf frischem isoliertem Branch.
 
-2026-12-01 Luna-PO-Korrektur: Der historische Handoff-Verweis auf #1835 ist überholt. #1834 bleibt CLOSED_UNMERGED; weder Alt-PR noch Alt-Branch werden fortgeführt. w528 implementiert auf dem frischen Branch aus der Mission.
+2026-12-01 Coordinator-PO-Korrektur: Der historische Handoff-Verweis auf #1835 ist überholt. #1834 bleibt CLOSED_UNMERGED; weder Alt-PR noch Alt-Branch werden fortgeführt. Lane implementiert auf dem frischen Branch aus der Mission.
 
 Historical worker handoff for PR #1929 at `f748037466ea0f98b0c60cafe085aacfc67f32f3` and run 46697287939 is retained as prior evidence only. The 0428-383 native-gate diagnosis also applied to that old head; it does not explain the current CLI-shard failures.
 

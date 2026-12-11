@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Coordinator (review-merge fecbada9) / 9b7683b5
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -26,7 +26,7 @@ tags: [status/promql, wave/r28-welle5]
 
 - [x] t-20261123-promql-ci-capture-followup · Promql CI-capture followup: remove dead parser test + rows, heal comments #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Coordinator (review-merge fecbada9) / 9b7683b5  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1789](https://github.com/mcpdev80/baseharbor/pull/1789)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1789)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ tags: [status/promql, wave/r28-welle5]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Coordinator (review-merge fecbada9) / 9b7683b5  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1789](https://github.com/mcpdev80/baseharbor/pull/1789)  
 **Source:** 

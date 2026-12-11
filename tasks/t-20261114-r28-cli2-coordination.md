@@ -54,7 +54,7 @@ Coordinate both v0.4.28 CLI redesign and Perses as one owner-requested programme
 - Assign the five audit slices to separate workers only after their prerequisite is accepted. Claim one card per worker through the planning protocol. Do not treat unowned Ready cards as dispatched work.
 - Preserve a single owner for the approved contract, registry/help integration, CI routing and other shared files. Resolve overlap before scheduling; workers must not edit another lane's files. Re-evaluate dependencies as findings and current state change, and preserve other agents' work.
 - Maintain short context-limited task packets: exact goal, bounded files, predecessor interface, negative cases, tests and CI routing. Do not assume proposed CLI names are agreed; request missing product decisions through the Owner rather than inventing them.
-- Collect exact-SHA PRs, real checks and handoffs. Send reviewable candidates to Codex acting under the Owner's maintainer delegation for actual review and, after required checks, authorized PR merge. Do not claim independent review, green tests, a merged PR, native execution or release merely because a worker reports it.
+- Collect exact-SHA PRs, real checks and handoffs. Send reviewable candidates to review worker acting under the Owner's maintainer delegation for actual review and, after required checks, authorized PR merge. Do not claim independent review, green tests, a merged PR, native execution or release merely because a worker reports it.
 - Keep max five workers active, track blockers, avoid unnecessary waiting/retries, and transition/claim cards using the plan tool and normal concurrency-safe direct-main workflow. No release or tag is authorized.
 
 ## Acceptance
@@ -79,12 +79,12 @@ This bounded audit/coordination may proceed while v0.4.27 remains unreleased. Pr
 karte haelt den vertrag der CLI2-familie; der zustand der kette steht auf 0428-057 (#1615).
 
 
-## Luna status reconciliation — 2026-11-30
+## Coordinator status reconciliation — 2026-11-30
 
 This PO-owned umbrella is parked as a coordination handoff while its specific candidate cards carry the active/review states. Next trigger is the CLI final-acceptance dossier after its open review and merge gates. This status does not pause independent Ready work.
 
 
-2026-12-02 PO-Hold: Die Karte bleibt Luna-Koordination ohne Worker-Write-Set; keine Dispatch-Eligible-Aufgabe.
+2026-12-02 PO-Hold: Die Karte bleibt Coordinator-Koordination ohne Worker-Write-Set; keine Dispatch-Eligible-Aufgabe.
 
 ## Preserved dependency record
 

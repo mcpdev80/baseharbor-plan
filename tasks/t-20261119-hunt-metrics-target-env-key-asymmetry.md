@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w99-0428-125 (hopf-handoff 045d7e8a-bundel)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261119-hunt-metrics-target-env-key-asymmetry · Runtime-metrics target-file-key fuehrt environment nicht, group-label schon — asymmetrische Zuordnung #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** w99-0428-125 (hopf-handoff 045d7e8a-bundel)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1694](https://github.com/mcpdev80/baseharbor/pull/1694)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/target-env-key/fix-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1694.md), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1694), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44465054273), [proof 5](https://github.com/mcpdev80/baseharbor/commit/21161b101)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w99-0428-125 (hopf-handoff 045d7e8a-bundel)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1694](https://github.com/mcpdev80/baseharbor/pull/1694)  
 **Source:** 
@@ -82,10 +82,10 @@ One or two sentences: the observable outcome.
 Befund 7 (MEDIUM): Der runtime-metrics target-file-key spaart den environment, das gespeicherte group-label fuehrt ihn — asymmetrisch, in multi-env collision. Akzeptanz: schluessel-formel ein documentarischer ort, test mit zwei envs.
 Erlaubtes write-set (vorschlag, lane prueft): file-key builder. Evidence-Quelle: https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/hunt-metrics/befund-1.md (17 probes, base 97a840e54).
 
-END akzeptiert: schluessel-formel an einer stelle mit environment, regression red/green (TestRuntimeSourceSeparatesTargetFilesPerEnvironment), head 4fcb2b35d base-exakt ec592fd38, run 44457185039 SUCCESS terminal, akte am band dd89401b. Routing an CODEX. registry.go-ueberschneidungsregel (erst-gruen-zuerst) gilt weiter
+END akzeptiert: schluessel-formel an einer stelle mit environment, regression red/green (TestRuntimeSourceSeparatesTargetFilesPerEnvironment), head 4fcb2b35d base-exakt ec592fd38, run 44457185039 SUCCESS terminal, akte am band dd89401b. Routing an Review. registry.go-ueberschneidungsregel (erst-gruen-zuerst) gilt weiter
 
-CODEX-REVIEW ACCEPT(content) steht auf 4fcb2b35d; der bundel-hopf hat den branch auf e1742275e gehoben (diff-vs-diff identisch, run 44465054273 SUCCESS). abnahme-instanz gebeten, das verdict auf den base-exakten head zu heben — danach merge nach §8
+REVIEW ACCEPT(content) steht auf 4fcb2b35d; der bundel-hopf hat den branch auf e1742275e gehoben (diff-vs-diff identisch, run 44465054273 SUCCESS). abnahme-instanz gebeten, das verdict auf den base-exakten head zu heben — danach merge nach §8
 
-CODEX-MERGE: ACCEPT on hopped exact head e1742275e984aebd4e0cef027a999aed6a6b7f97. Content diff SHA-256 d69d5aae5f0be64f58081723eed50da3b72185f653bb192e3a58a2ddca3766a1 matches accepted 4fcb2b35d1182e7b639a8dc18f5cccf33ea8564f; develop deeeb6477 is an ancestor. Exact-head run 44465054273 SUCCESS (21.17 runner-minutes). Squash merge 21161b101f66a47fb1a253ae17e87fe82567ba4d verified on develop.
+MERGE: ACCEPT on hopped exact head e1742275e984aebd4e0cef027a999aed6a6b7f97. Content diff SHA-256 d69d5aae5f0be64f58081723eed50da3b72185f653bb192e3a58a2ddca3766a1 matches accepted 4fcb2b35d1182e7b639a8dc18f5cccf33ea8564f; develop deeeb6477 is an ancestor. Exact-head run 44465054273 SUCCESS (21.17 runner-minutes). Squash merge 21161b101f66a47fb1a253ae17e87fe82567ba4d verified on develop.
 
 125 gemergt: #1694 head e1742275e (ACCEPT-inhalt auf 4fcb2b35d, abnahme auf den base-exakten gehopften head gehoben) -> develop 21161b101, runs 44465054273 SUCCESS + PR-checks gruen

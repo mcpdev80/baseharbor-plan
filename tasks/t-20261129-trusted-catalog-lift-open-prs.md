@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.28
 version: ""
 parent: ""
-owner: Luna
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Add trusted-base catalog rows on develop for the nine source paths currently blocking the Trusted Plan gate on open PRs #1868,…"
@@ -31,7 +31,7 @@ superseded_by: t-20261126-hunt46-never-delivered-proof-leak
 
 - [x] t-20261129-trusted-catalog-lift-open-prs · 0428-353 CI: lift trusted catalog for four open PRs #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Luna · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1868), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1890), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1891), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1868), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1890), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1891), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1892)  
     <!-- /generated:card -->
@@ -40,7 +40,7 @@ superseded_by: t-20261126-hunt46-never-delivered-proof-leak
 **State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Luna  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1868](https://github.com/mcpdev80/baseharbor/pull/1868), [baseharbor#1890](https://github.com/mcpdev80/baseharbor/pull/1890), [baseharbor#1891](https://github.com/mcpdev80/baseharbor/pull/1891), [baseharbor#1892](https://github.com/mcpdev80/baseharbor/pull/1892)  
 **Source:** 
@@ -59,8 +59,8 @@ Add trusted-base catalog rows on `develop` for the nine source paths currently b
 - #1890: `source.internal_deployment_collectable_orphans_test_go` (`internal/deployment/collectable_orphans_test.go`).
 - #1891: `source.internal_coreupdate_ha_spilo_compose_go` (`internal/coreupdate/ha_spilo_compose.go`); `source.internal_coreupdate_plan_go` (`internal/coreupdate/plan.go`); `source.internal_coreupdate_plan_test_go` (`internal/coreupdate/plan_test.go`).
 - #1892: `source.cmd_baha_shared_core_dedup_runtime_test_go` (`cmd/baha/shared_core_dedup_runtime_test.go`); `source.cmd_baha_test_environment_audit_test_go` (`cmd/baha/test_environment_audit_test.go`); `source.internal_telemetry_otlp_test_go` (`internal/telemetry/otlp_test.go`).
-- Use #1885 / 0428-310 as the catalog-row pattern. Shared-file integration plan: own only these nine IDs; preserve #1885's rows. After #1885 lands, integrate via `git merge origin/develop` and normal push, resolving both row sets. If rows overlap or cannot be reconciled, stop and report to Luna; no force push or cherry-pick.
-- If trusted-plan evidence identifies additional missing paths, stop and report them to Luna for a scope decision; do not silently expand this list.
+- Use #1885 / 0428-310 as the catalog-row pattern. Shared-file integration plan: own only these nine IDs; preserve #1885's rows. After #1885 lands, integrate via `git merge origin/develop` and normal push, resolving both row sets. If rows overlap or cannot be reconciled, stop and report to Coordinator; no force push or cherry-pick.
+- If trusted-plan evidence identifies additional missing paths, stop and report them to Coordinator for a scope decision; do not silently expand this list.
 
 ## Acceptance
 

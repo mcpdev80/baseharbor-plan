@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: 0428-088 fenster-hopf (END akzeptiert, sitz entlassen)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 prs: [mcpdev80/baseharbor#1592]
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261114-r28-perses-runtime · Launch optional Perses #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Owner:** 0428-088 fenster-hopf (END akzeptiert, sitz entlassen) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1592](https://github.com/mcpdev80/baseharbor/pull/1592)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1592-r3-runtime.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/perses-runtime/r4-1.md), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44467712113), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-welle3-review/1592-host-witness-review.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob//evidence/r28-welle4-2026-11-19/codex-review-wave/1592-0428-088.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1592), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/44526880434), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/codex-review-wave/1592-0428-088-r2.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/1121b53096bbc8a5077e78695f04e6d1261d40fd/evidence/r28-welle4-2026-11-19/codex-review-wave/1592-0428-088-r2.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-contract-seam](t-20261114-r28-perses-contract-seam.md)  
 **Required by:** [t-20261114-r28-perses-datasources](t-20261114-r28-perses-datasources.md), [t-20261114-r28-perses-lifecycle](t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
-**Owner:** 0428-088 fenster-hopf (END akzeptiert, sitz entlassen)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1592](https://github.com/mcpdev80/baseharbor/pull/1592)  
 **Source:** 
@@ -73,7 +73,7 @@ Record exact candidate SHA and focused tests by name. Route every changed test t
 
 ## Dependencies and handoff
 
-Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. Codex/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
 
 Supersedes [t-20261113-r28-grafana-runtime](t-20261113-r28-grafana-runtime.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
@@ -81,15 +81,15 @@ kandidat e264ca4b7, exact-head run 44403933672 SUCCESS, TLS material generiert+p
 
 r2 plugin-extract: kandidat 54fbe4771, exact-head run 44420115459 SUCCESS, /etc/perses/plugins writable tmpfs unter read_only:true, TestPersesRuntimeSmokeDockerIsolated verschaerft -> GET /api/v1/plugins meldet shipped UI plugin
 
-board-wahrheit: Codex haelt REQUEST CHANGES auf 54fbe4771 aufrecht (letzter recheck 00:01Z, comment am PR) — die 088-lane hat danach keinen neuen head gestellt und ist released. r3-mission wird beim naechsten END-freiraum aus dem PR-kommentar-rezept geschnitten und dispatched. review-status war damit nicht mehr zutreffend -> active
+board-wahrheit: review worker haelt REQUEST CHANGES auf 54fbe4771 aufrecht (letzter recheck 00:01Z, comment am PR) — die 088-lane hat danach keinen neuen head gestellt und ist released. r3-mission wird beim naechsten END-freiraum aus dem PR-kommentar-rezept geschnitten und dispatched. review-status war damit nicht mehr zutreffend -> active
 
-r3 END akzeptiert: runtime-zeug PASS (32/32 module via /api/v1/plugins, tmpfs+read_only beide koepfe), monotoner hopf c452f705c normal gepusht, exact-head run 44456253144 SUCCESS selbst beobachtet, akte 4b271bf9. OWNER-FIND: scripts/pr-gate-coverage.json:60-63 ohne perses-gate, kein workflow setzt BASEHARBOR_PERSES_RUNTIME_SMOKE — dauerloesung beim owner. Routing an CODEX (rezept-punkt 'nicht falsifiziert zur laufzeit' damit erfuellebt)
+r3 END akzeptiert: runtime-zeug PASS (32/32 module via /api/v1/plugins, tmpfs+read_only beide koepfe), monotoner hopf c452f705c normal gepusht, exact-head run 44456253144 SUCCESS selbst beobachtet, akte 4b271bf9. OWNER-FIND: scripts/pr-gate-coverage.json:60-63 ohne perses-gate, kein workflow setzt BASEHARBOR_PERSES_RUNTIME_SMOKE — dauerloesung beim owner. Routing an Review (rezept-punkt 'nicht falsifiziert zur laufzeit' damit erfuellebt)
 
 hopf-route berichtigt: rebase unbrauchbar, weil der branch develop-merge-commits traegt und der 075-seam-ahn (4bab986dc) schon auf develop liegt — rebase spielt integrierte history neu ab. merge-hopf angewiesen, PR-head bleibt bis zum neuen head c452f705c, karte bleibt review (basisarbeit, kein inhaltsschritt)
 
 base-exakt: merge-hopf auf develop 21161b101, head 76331c7d8, PR #1592 clean, inhalt byte-identisch (diff-vs-diff-belege in r4-1.md), CI-CP #5653 SUCCESS — abnahme kann auf diesem head urteilen
 
-CODEX-REVIEW current-head recheck: #1592 head 76331c7d8, base develop 21161b101; exact-head Source & Quality 44467712113 SUCCESS. r4-1 proves Perses content byte-identical across hopfs. Hold remains: no exact-current-head Docker witness and TestPersesRuntimeSmokeDockerIsolated has no mapped/selected CI/native gate (BASEHARBOR_PERSES_RUNTIME_SMOKE unset). 32/32 plugin witness was on c452f705c, so cannot stand in for current-head execution. No merge pending exact-head runtime witness and owner-approved gate mapping/disposition. GitHub review API rejected REQUEST_CHANGES because connected identity authored PR; equivalent finding posted as PR issue comment 7001328277.
+REVIEW current-head recheck: #1592 head 76331c7d8, base develop 21161b101; exact-head Source & Quality 44467712113 SUCCESS. r4-1 proves Perses content byte-identical across hopfs. Hold remains: no exact-current-head Docker witness and TestPersesRuntimeSmokeDockerIsolated has no mapped/selected CI/native gate (BASEHARBOR_PERSES_RUNTIME_SMOKE unset). 32/32 plugin witness was on c452f705c, so cannot stand in for current-head execution. No merge pending exact-head runtime witness and owner-approved gate mapping/disposition. GitHub review API rejected REQUEST_CHANGES because connected identity authored PR; equivalent finding posted as PR issue comment 7001328277.
 
 hopf-arbeit abgeschlossen (merge auf develop 21161b101, head 76331c7d8), abnahme hebt stale review — kein merge bis zelle gemapped ist
 
@@ -97,12 +97,12 @@ hopf-stand: 76331c7d8 = merge auf develop da76c5cf9 (inhalt byte-identisch, r4-1
 
 host witness beigebracht (exact head 76331c7d83055f821fa1e6ff21c1cc37d9a08ae9, branch-ref gezeugt): BASEHARBOR_PERSES_RUNTIME_SMOKE=1 go test ./internal/application -run '^TestPersesRuntimeSmokeDockerIsolated$' -> PASS, multiple runs 19.32/25.99/14.50/22.24/8.39s plus cross-check worktree 11.80s; develop da76c5cf9 meldet 'no tests to run' (der test existiert nur auf dem kandidaten, bestaetigt audit 0428-133 fund 2). akte perses-runtime/witness-1.md commit ebf15c9f (ancestor von origin/main). PR #1592 open behind (basis hat sich bewegt, inhalt unchanged, hopf r4-1.md). hosted smoke-zelle bleibt owner-scope 0428-114 — nach praezedenz 088-r3 gilt der host witness als zeuge, wenn genau dieser fehlende draht als owner-befund dokumentiert ist; das ist er. daher: review statt blocked
 
-CODEX-REVIEW welle 4 = ACCEPT (urteilsdatei 1592-0428-088.md): inhalt + running evidence auf exaktem kopf, KEIN merge in dieser welle. kopf: 088 76331c7d83055f821fa1e6ff21c1cc37d9a08ae9 (lauf 44467712113 SUCCESS + host-zeuge 5x), 086 7d6538b45cac40f4e8fa0de8aa97fcede7893e6c (lauf 44052892273 SUCCESS, mergeable 'behind'). karte bleibt review, weil der zustand 'accepted' in diesem schema nicht existiert — die abnahme ist durch die urteilsdatei belegt, der merge folgt im fenster, danach closed
+REVIEW welle 4 = ACCEPT (urteilsdatei 1592-0428-088.md): inhalt + running evidence auf exaktem kopf, KEIN merge in dieser welle. kopf: 088 76331c7d83055f821fa1e6ff21c1cc37d9a08ae9 (lauf 44467712113 SUCCESS + host-zeuge 5x), 086 7d6538b45cac40f4e8fa0de8aa97fcede7893e6c (lauf 44052892273 SUCCESS, mergeable 'behind'). karte bleibt review, weil der zustand 'accepted' in diesem schema nicht existiert — die abnahme ist durch die urteilsdatei belegt, der merge folgt im fenster, danach closed
 
 urteil ACCEPT galt 76331c7d83055f821fa1e6ff21c1cc37d9a08ae9; develop ist jetzt e1dc2cf61 (#1691 squash-merged), der ast ist 'behind' und 'merge-base --is-ancestor e1dc2cf61 <kopf>' fehlt — darum hopf + frischer exact-head-lauf + NEUES urteil auf dem neuen kopf (§5.2, urteil uebertraegt nicht). ZUSAMMENHANG, den ich dokumentiere: 0428-083 haengt an dieser karte, weil internal/application/perses_runtime.go NUR auf dem 088-ast existiert (cat-file -e fehlt fuer develop, e1dc2cf61, a9befb312, f0adef107) — 083 hat recht mit seiner scope-warnung und ich habe (b) befohlen: nicht forken, nach meinem 088-merge rebasen und dann aufruf-stelle + mounts + docker-runtime-test liefern
 
-END akzeptiert, kandidat steht auf dem AKTUELLEN develop: head 78c002ff5c99b00148451404bdbefbd7d3d40e0f, monoton auf f518e859d, der akzeptierte kopf 76331c7d8 IST ancestor (rein hopf, kein squash-verdacht), merge-tree 0 konflikte, PR open/draft=false/clean, exaktkopf-lauf 44526880434 completed SUCCESS (33 ausgefuehrte zellen, 0 fehljobs, 'PR Selected Checks' success). zusaetzlich von mir geprueft: internal/observability/environment.go ist zwischen develop und diesem kopf datei-hash-IDENTISCH, die 121-ableitung ist also unveraendert. CODEX-REVIEW + bei approve CODEX-MERGE beauftragt (1592-0428-088-r2.md). REIHENFOLGE-HINWEIS: dieser merge entblockt 0428-083, weil internal/application/perses_runtime.go nur auf diesem ast existiert
+END akzeptiert, kandidat steht auf dem AKTUELLEN develop: head 78c002ff5c99b00148451404bdbefbd7d3d40e0f, monoton auf f518e859d, der akzeptierte kopf 76331c7d8 IST ancestor (rein hopf, kein squash-verdacht), merge-tree 0 konflikte, PR open/draft=false/clean, exaktkopf-lauf 44526880434 completed SUCCESS (33 ausgefuehrte zellen, 0 fehljobs, 'PR Selected Checks' success). zusaetzlich von mir geprueft: internal/observability/environment.go ist zwischen develop und diesem kopf datei-hash-IDENTISCH, die 121-ableitung ist also unveraendert. REVIEW + bei approve MERGE beauftragt (1592-0428-088-r2.md). REIHENFOLGE-HINWEIS: dieser merge entblockt 0428-083, weil internal/application/perses_runtime.go nur auf diesem ast existiert
 
-CODEX-REVIEW approved candidate 78c002ff5c99b00148451404bdbefbd7d3d40e0f; CODEX-MERGE squash merge 3b634232f000cfe0a344f34de57e4c5d92a340b0. Exact-head run 44526880434 passed PR Selected Checks; host runtime witness accepted for byte-identical Perses source blobs. See SHA-specific review and merge receipt.
+REVIEW approved candidate 78c002ff5c99b00148451404bdbefbd7d3d40e0f; MERGE squash merge 3b634232f000cfe0a344f34de57e4c5d92a340b0. Exact-head run 44526880434 passed PR Selected Checks; host runtime witness accepted for byte-identical Perses source blobs. See SHA-specific review and merge receipt.
 
-GEMERGT: CODEX-REVIEW 'APPROVE — exact head 78c002ff5c99b00148451404bdbefbd7d3d40e0f' (fresh SHA-specific review) + merge 2026-11-19T12:58:23Z. squashed (ancestor schlaegt fehl), ALSO datei-hash-zeug: alle sieben Perses-runtime-dateien des diffs sind zwischen kandidat und develop identisch (0 abweichungen, von mir in einer schleife geprueft), und internal/application/perses_runtime.go ist JETZT in develop — damit ist 0428-083 entblockt. develop-kette: da76c5cf9 -> e1dc2cf61 (#1691) -> f518e859d (#1682) -> 3b634232f (#1592), linear
+GEMERGT: REVIEW 'APPROVE — exact head 78c002ff5c99b00148451404bdbefbd7d3d40e0f' (fresh SHA-specific review) + merge 2026-11-19T12:58:23Z. squashed (ancestor schlaegt fehl), ALSO datei-hash-zeug: alle sieben Perses-runtime-dateien des diffs sind zwischen kandidat und develop identisch (0 abweichungen, von mir in einer schleife geprueft), und internal/application/perses_runtime.go ist JETZT in develop — damit ist 0428-083 entblockt. develop-kette: da76c5cf9 -> e1dc2cf61 (#1691) -> f518e859d (#1682) -> 3b634232f (#1592), linear

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: Owner (#1761 MERGED; #1771 update-branch 04bc2e3e run 45074956259) / b90e4ba1 (#1765 hop) / f0f6c8b4 (#1738 hop) / ffe7611b (#1773 hop) / Coordinator
+owner: Owner
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1761", "https://github.c
 
 - [x] t-20261122-static-cells-operator-auth-helper · operator auth in static cells #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Owner (\#1761 MERGED; \#1771 update-branch 04bc2e3e run 45074956259) / b90e4ba1 (\#1765 hop) / f0f6c8b4 (\#1738 hop) / ffe7611b (\#1773 hop) / Coordinator  
+    **Owner:** Owner  
     **PR:** [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1784](https://github.com/mcpdev80/baseharbor/pull/1784), [baseharbor#1785](https://github.com/mcpdev80/baseharbor/pull/1785), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783), [baseharbor#1786](https://github.com/mcpdev80/baseharbor/pull/1786), [baseharbor#1762](https://github.com/mcpdev80/baseharbor/pull/1762), [baseharbor#1770](https://github.com/mcpdev80/baseharbor/pull/1770)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1761), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44994765677), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44998552411), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44999534797), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/45000121766), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/static-cells-operator-auth-helper/review-1761-head669d76ac447.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/static-gate-registration/hunt-operator-auth-static-cells-round-1.md), [proof 8](https://github.com/mcpdev80/baseharbor/commit/b48ac03ef75165c4e50a4a29d5ef0197af3444da)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1761", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261121-develop-full-suite-red](t-20261121-develop-full-suite-red.md)  
-**Owner:** Owner (#1761 MERGED; #1771 update-branch 04bc2e3e run 45074956259) / b90e4ba1 (#1765 hop) / f0f6c8b4 (#1738 hop) / ffe7611b (#1773 hop) / Coordinator  
+**Owner:** Owner  
 **Priority:** not set  
 **PRs:** [baseharbor#1761](https://github.com/mcpdev80/baseharbor/pull/1761), [baseharbor#1771](https://github.com/mcpdev80/baseharbor/pull/1771), [baseharbor#1746](https://github.com/mcpdev80/baseharbor/pull/1746), [baseharbor#1784](https://github.com/mcpdev80/baseharbor/pull/1784), [baseharbor#1785](https://github.com/mcpdev80/baseharbor/pull/1785), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783), [baseharbor#1786](https://github.com/mcpdev80/baseharbor/pull/1786), [baseharbor#1762](https://github.com/mcpdev80/baseharbor/pull/1762), [baseharbor#1770](https://github.com/mcpdev80/baseharbor/pull/1770)  
 **Source:** 
@@ -65,7 +65,7 @@ machine paths through the interactive operator path, so they fail regardless of 
   #1750 delivers for env destroy, so the guard is satisfied without a terminal.
 - Hosted CI shows the five jobs above green at one exact head; no local run counts.
 
-PR 1761 ist drafted (kein fertiger kandidat): branch lane-0428-231-static-auth-helper, head 5794874302f1, base 52a3c544 (back=0), gehosteter run 44994765677 SUCCESS/0 failed. Inhalt: ein exportierter helper in internal/operatorauth/test_operator.py -> test_operator.go plus die fan-out ueber die fnf gemessenen dateien (test_operator_context_test.go, app_env_test.go, app_export_command_test.go, installation_destroy_native_test.go, target_definition_change_test.go). Die Lane-Schreibsperre auf internal/operatorauth/** war fuer GENAU diese datei durch die owner-direktive zur helper-route gehoben. Naechster schritt: CODEX-REVIEW am exakten head, dann ready-schalten (entscheidung liegt beim owner, weil der PR draft ist) und fan-in von PR 1746 auf den helper.
+PR 1761 ist drafted (kein fertiger kandidat): branch lane-0428-231-static-auth-helper, head 5794874302f1, base 52a3c544 (back=0), gehosteter run 44994765677 SUCCESS/0 failed. Inhalt: ein exportierter helper in internal/operatorauth/test_operator.py -> test_operator.go plus die fan-out ueber die fnf gemessenen dateien (test_operator_context_test.go, app_env_test.go, app_export_command_test.go, installation_destroy_native_test.go, target_definition_change_test.go). Die Lane-Schreibsperre auf internal/operatorauth/** war fuer GENAU diese datei durch die owner-direktive zur helper-route gehoben. Naechster schritt: REVIEW am exakten head, dann ready-schalten (entscheidung liegt beim owner, weil der PR draft ist) und fan-in von PR 1746 auf den helper.
 
 helper ist fertig und gruener gelaufen (run 44998552411 SUCCESS am head d275e50c5ba, branch lane-0428-231-static-auth-helper). PR bleibt DRAFT: das ready-schalten ist des owners hand. Rueckstand: base-pointer 52a3c5446f4, develop ist acc34323968, mergeable_state BEHIND - der dritte hop ist der lane befohlen. Diese karte ist die vorgegebene sequenz-stufe vor PR 1746 (0428-208): erst 1761 rein, dann dessen statische zellen-beweise, dann 1746 hop und static suite.
 

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: gate-map-patch (codeman 1a8f8b70)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/7bc1ad15/evidence/r
 
 - [x] t-20261119-coord-gatemap-patch-draft · Gate-map-patchvorschlag: die vier audit-loecher als EINer owner- patch datei (kein .github-eingriff durch die lane) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** gate-map-patch (codeman 1a8f8b70)  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/7bc1ad15/evidence/r28-welle4-2026-11-19/gate-map/patch-2.md)  
     <!-- /generated:card -->
 
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/7bc1ad15/evidence/r
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** gate-map-patch (codeman 1a8f8b70)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

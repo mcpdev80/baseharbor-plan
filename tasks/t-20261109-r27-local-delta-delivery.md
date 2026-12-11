@@ -57,7 +57,7 @@ Implement the approved [local delta delivery](../decisions/2026-11-09-r27-local-
 
 Deferred from v0.4.27 release: local dirty/untracked delta transfer and repeat apply are separate unfinished enhancements. v0.4.27 release docs must not claim these as supported.
 
-Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; Codex independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
+Preserve original card ID/number, prior PR and test history. This is a release-scope move, not acceptance or implementation completion. The Coordinator must inspect current merged Core code, first-party provider contracts, real selected CI, and the existing task before dispatch; review worker independently reviews/merges. Release v0.4.27 cannot claim the deferred feature as complete.
 
 ## Public Connector scope correction (2026-11-14)
 

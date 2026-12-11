@@ -85,21 +85,21 @@ The apply/verify readiness probe either proves the runtime broker is the exact c
 - bughunt-hv26 F4 rated this low/medium: a documented by-design weakening rather than a crash or false-green in the normal path. It is filed as a card so the provenance-strength decision is explicit instead of a discarded parameter.
 - Source: bughunt-hv26 F4 dossier `evidence/r28-welle6-2026-11-24/bughunt-hv26-candidate-consent-gate/round-1.md` (develop 3ebfb90d).
 
-Dispatched w60 (ornith, dep-free). Fix verifyRuntimeBrokerBuildIdentity to prove exact candidate commit (currently drops both SHAs; wrong-commit broker passes on semver). Write-set disjoint check first; scripts/.github untouched (catalog owner-scope). Hosted, merge-frost. Card BLOCKED on 0428-274 catalog owner-baseline: the regression test file needs a coverage-catalog row (scripts/ = #1817 owner-scope); fix + regression + build/vet + PR #1820 (head f5e50f5a) complete. On 0428-274 landing: rebase fix/broker-build-identity onto develop, push, mark #1820 ready, re-run exact-head CI.
+Dispatched w60 (worker, dep-free). Fix verifyRuntimeBrokerBuildIdentity to prove exact candidate commit (currently drops both SHAs; wrong-commit broker passes on semver). Write-set disjoint check first; scripts/.github untouched (catalog owner-scope). Hosted, merge-frost. Card BLOCKED on 0428-274 catalog owner-baseline: the regression test file needs a coverage-catalog row (scripts/ = #1817 owner-scope); fix + regression + build/vet + PR #1820 (head f5e50f5a) complete. On 0428-274 landing: rebase fix/broker-build-identity onto develop, push, mark #1820 ready, re-run exact-head CI.
 
-head 514084f3c up-to-date on develop 05ef48536, 19 PASS/0 FAIL, MERGEABLE; routed to CODEX-REVIEW+MERGE.
+head 514084f3c up-to-date on develop 05ef48536, 19 PASS/0 FAIL, MERGEABLE; routed to REVIEW+MERGE.
 
-CODEX-REVIEW CHANGES: acceptance-criterion-2 regression (dev/edge + EMPTY commit together) missing; corrected write-set gate passes. w60->w69 handoff (same branch fix/broker-build-identity): add the combined case + rebase onto develop 05ef48536 + rerun. Fills freed ornith seat with real work.
+REVIEW CHANGES: acceptance-criterion-2 regression (dev/edge + EMPTY commit together) missing; corrected write-set gate passes. w60->w69 handoff (same branch fix/broker-build-identity): add the combined case + rebase onto develop 05ef48536 + rerun. Fills freed worker seat with real work.
 
 Status correction: this is a sequenced prerequisite wait, not an independent technical impossibility. Card 0428-274 remains wait; #1820 qualification is deferred until the #1812 sequence completes. Existing prior-head run 45710380590 remains historical evidence only.
 
 ## Historical evidence reconciliation — 2026-11-30
 
-The original w219 report from Plan #178/#182 is preserved at [this path](../evidence/2026-11-25/preserved-original/w219-0428-271-0428-286-1820hop.md). The pre-existing same-named file elsewhere contained a Git error, not the report. An independent review verified run [45698338888](https://github.com/mcpdev80/baseharbor/actions/runs/45698338888) failed Trusted Plan and PR Selected Checks (3 success / 2 failure / 24 skipped), rather than the later runtime gates; the two later reports now carry explicit historical corrections. This preserves evidence and does not accept or merge product PR #1820.
+The original Lane report from Plan #178/#182 is preserved at [this path](../evidence/2026-11-25/preserved-original/w219-0428-271-0428-286-1820hop.md). The pre-existing same-named file elsewhere contained a Git error, not the report. An independent review verified run [45698338888](https://github.com/mcpdev80/baseharbor/actions/runs/45698338888) failed Trusted Plan and PR Selected Checks (3 success / 2 failure / 24 skipped), rather than the later runtime gates; the two later reports now carry explicit historical corrections. This preserves evidence and does not accept or merge product PR #1820.
 
 ## Superseded evidence PR disposition — 2026-11-30
 
-Plan PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) and [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) were closed as superseded after preserving their shared w219 report and reconciling historical run attribution on main. PR heads and branch history remain available. This is not a merge or acceptance of product #1820.
+Plan PRs [#178](https://github.com/mcpdev80/baseharbor-plan/pull/178) and [#182](https://github.com/mcpdev80/baseharbor-plan/pull/182) were closed as superseded after preserving their shared Lane report and reconciling historical run attribution on main. PR heads and branch history remain available. This is not a merge or acceptance of product #1820.
 
 ## Current PR content mismatch — 2026-11-30
 
@@ -107,11 +107,11 @@ GitHub shows open [#1820](https://github.com/mcpdev80/baseharbor/pull/1820) head
 
 ## Owner-authorized desktop recovery — 2026-11-30
 
-Independent review located the historical broker implementation and tests at product commit `28803d11027197e7734fb3ec94bef9b34e224b0d`; current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` still discards both commit values. Current #1820 carries unrelated Perses content and must be preserved for 0428-181. The user-authorized visible Codex desktop review chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` takes 0428-271 as `codex-broker-desktop` for an isolated, forward-only recovery and its own appropriately scoped PR. Live Codeman session inventory showed no 0428-271 worker at claim time. No duplicate implementation should be dispatched while that chat is active. Review against current source, preserve the exact agreed empty-commit semantics, and independently qualify the correct code/tests and focused CI before merge; no large CI. This claim does not accept the task or authorize changes to the #1820 branch.
+Independent review located the historical broker implementation and tests at product commit `28803d11027197e7734fb3ec94bef9b34e224b0d`; current develop `00093abcedbbf7bb5992256bccfe9732d9ecf83f` still discards both commit values. Current #1820 carries unrelated Perses content and must be preserved for 0428-181. The user-authorized visible desktop review chat takes 0428-271 for an isolated, forward-only recovery and its own appropriately scoped PR. Live worker session inventory showed no 0428-271 worker at claim time. No duplicate implementation should be dispatched while that chat is active. Review against current source, preserve the exact agreed empty-commit semantics, and independently qualify the correct code/tests and focused CI before merge; no large CI. This claim does not accept the task or authorize changes to the #1820 branch.
 
 The current #1820 is retained only as a historical reference above; its present diff is a Perses consumer and therefore is no longer listed as this broker card’s PR. The recovered broker change needs its own accurately scoped PR before review and acceptance.
 
-PO Handoff 755: the prior owner-authorized desktop claim is preserved as assignment history, but current Codex TUI/live inventory cannot verify an active working session, and the required catalog baseline remains in wait. Set card to wait pending both dependency resolution and a fresh desktop CLAIM_READY/progress witness; no duplicate Codeman implementation is authorized.
+PO Handoff 755: the prior owner-authorized desktop claim is preserved as assignment history, but current worker/live inventory cannot verify an active working session, and the required catalog baseline remains in wait. Set card to wait pending both dependency resolution and a fresh desktop CLAIM_READY/progress witness; no duplicate worker-pool implementation is authorized.
 
 ## Local broker candidate under review — 2026-11-30
 
@@ -121,11 +121,11 @@ Independent follow-up found that current `/readyz` reports version and commit bu
 
 ## Desktop session witness — 2026-11-30
 
-The user-authorized desktop chat `01a22b7c-6e61-7b11-aeee-37cfdf4da812` is currently active, with live turn `01a22c10-ead5-7292-9ff8-d8bb347085e3` modifying the isolated broker worktree. It is outside the Codeman worker API and therefore cannot be inferred absent from that pool. The revision is in progress; the local previous candidate and review are recorded above. Supersede the recent no-witness wait disposition, retain this existing owner, and avoid duplicate dispatch. The old separate baseline dependency does not impose a blanket serial wait under the user's same-PR CI policy; exact required coverage remains mandatory before acceptance. No PR or merge is implied.
+The user-authorized desktop chat is currently active and modifying the isolated broker worktree. It is outside the worker-pool API and therefore cannot be inferred absent from that pool. The revision is in progress; the local previous candidate and review are recorded above. Supersede the recent no-witness wait disposition, retain this existing owner, and avoid duplicate dispatch. The old separate baseline dependency does not impose a blanket serial wait under the user's same-PR CI policy; exact required coverage remains mandatory before acceptance. No PR or merge is implied.
 
 ## Revised local broker candidate — 2026-11-30
 
-The desktop owner prepared `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` in `its isolated local worktree`, on top of `64ee2b59c58e9661fed710e21f206004ad17046a`. It replaces strict commit mismatch rejection with named non-blocking identity states, preserves version incompatibility errors and explicitly marks the Podman health-only path unverified. The author reports gofmt, diff-check and compilation without test execution passed. Independent read-only cross-review of the complete candidate and actual CI impact is underway in desktop chat `01a22b92-3ef2-7bc1-acb9-bcfbfeb4bc42`; this has not been pushed, run in CI, accepted or merged.
+The desktop owner prepared `b52cf13cb4060c9bcae4941e4c15bd87b6a0602c` in `its isolated local worktree`, on top of `64ee2b59c58e9661fed710e21f206004ad17046a`. It replaces strict commit mismatch rejection with named non-blocking identity states, preserves version incompatibility errors and explicitly marks the Podman health-only path unverified. The author reports gofmt, diff-check and compilation without test execution passed. Independent read-only cross-review of the complete candidate and actual CI impact is underway in a desktop chat; this has not been pushed, run in CI, accepted or merged.
 
 ## Independent review — 2026-11-30
 
@@ -141,7 +141,7 @@ A separate desktop review of exact local `0bc954ab29ef9a7b8f582d498998eb28e04928
 
 ## Focused CI selection assessment — 2026-11-30
 
-Read-only analysis of the full `00093abcedbbf7bb5992256bccfe9732d9ecf83f..0bc954ab29ef9a7b8f582d498998eb28e04928eb` diff found that the existing trusted `runtime_specific: true` mapping for `cmd/baha/app_broker_diagnostics_test.go` causes both Docker and Podman native selections; a prior Docker-only observation covered only the follow-up diff and was incomplete. The full PR plan also selects both data-capabilities Runtime gates, each with a 50-minute job limit. They cover broader secrets/lifecycle behavior and do not specifically exercise the new named identity warnings. Existing base mappings cannot be removed by same-PR additive coverage. A focused trusted route for both affected engine contracts is being investigated without modifying w441's isolated #1901 test-fix work; do not trigger broad runs, weaken existing requirements, or treat the candidate as CI-qualified.
+Read-only analysis of the full `00093abcedbbf7bb5992256bccfe9732d9ecf83f..0bc954ab29ef9a7b8f582d498998eb28e04928eb` diff found that the existing trusted `runtime_specific: true` mapping for `cmd/baha/app_broker_diagnostics_test.go` causes both Docker and Podman native selections; a prior Docker-only observation covered only the follow-up diff and was incomplete. The full PR plan also selects both data-capabilities Runtime gates, each with a 50-minute job limit. They cover broader secrets/lifecycle behavior and do not specifically exercise the new named identity warnings. Existing base mappings cannot be removed by same-PR additive coverage. A focused trusted route for both affected engine contracts is being investigated without modifying the lane's isolated #1901 test-fix work; do not trigger broad runs, weaken existing requirements, or treat the candidate as CI-qualified.
 
 ## Development reset disposition
 

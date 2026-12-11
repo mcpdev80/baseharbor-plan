@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: mcpdev80 CI/coverage owner (sweep-assigned apply; owner-scope scripts/**)
+owner: mcpdev80
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1813", "https://github.c
 
 - [x] t-20261123-gate-catalog-residual-unblock-prs · CI gate catalog: register residual uncataloged cmd/internal paths so the 0428-242 fail-loud guardian stops blocking Trusted Plan for PRs 1810/1809 #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** mcpdev80 CI/coverage owner (sweep-assigned apply; owner-scope scripts/\*\*)  
+    **Owner:** mcpdev80  
     **PR:** [baseharbor#1813](https://github.com/mcpdev80/baseharbor/pull/1813), [baseharbor#1814](https://github.com/mcpdev80/baseharbor/pull/1814)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1813), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/45265897355), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1814), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/45268937124)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1813", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** mcpdev80 CI/coverage owner (sweep-assigned apply; owner-scope scripts/**)  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** [baseharbor#1813](https://github.com/mcpdev80/baseharbor/pull/1813), [baseharbor#1814](https://github.com/mcpdev80/baseharbor/pull/1814)  
 **Source:** 

@@ -7,7 +7,7 @@ areas: [dx]
 release: v0.4.27
 version: ""
 parent: ""
-owner: codex-merge-1474
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: baha up NAME resolves the registered application NAME identically to baha app up NAME; the top-level alias exposes the full…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1474"]
 
 - [x] t-20261108-bughunt-0427-up-name-alias-parity · Bug Hunt v0.4.27: baha up NAME rejected although app up [NAME] documented #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/dx #kind/bug
     <!-- generated:card -->
-    **Owner:** codex-merge-1474 · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1459](https://github.com/mcpdev80/baseharbor/pull/1459), [baseharbor#1474](https://github.com/mcpdev80/baseharbor/pull/1474)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1474)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1474"]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** codex-merge-1474  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1459](https://github.com/mcpdev80/baseharbor/pull/1459), [baseharbor#1474](https://github.com/mcpdev80/baseharbor/pull/1474)  
 **Source:** 
@@ -65,7 +65,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1474"]
 
 ## Handoff
 
-- Found 2026-11-08 on develop 0fe53052d (build 0.4.11), test host 192.168.6.178.
+- Found 2026-11-08 on develop 0fe53052d (build 0.4.11), on the dedicated test host.
 - Report: ~/dev/Tests/Baha-Bug-09-up-name-vs-app-up-name.md
 
 

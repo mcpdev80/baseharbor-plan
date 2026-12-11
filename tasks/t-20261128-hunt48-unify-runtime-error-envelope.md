@@ -95,7 +95,7 @@ Fresh inspection of develop `939dc6a9c3e49a0530309facbd9360aff9e22ea1` confirms 
 
 ## Coverage dependency reconciliation — 2026-11-30
 
-At #1901 head `028c299f9798a7a9da9dcef19c25ff84a11791ea`, its candidate catalog does not contain exact rows for `internal/apierror/error.go` or `internal/runtimeresourceapi/handler.go`; therefore the earlier assumption above that these two rows will necessarily land through that current #1901 candidate is not supported. Merged #1894 permits additive coverage for changed unowned paths in the same PR. Coordinate the two path-specific rows and their actual focused surfaces with the current shared-catalog owner, while preserving #1914 and #1901 work; review completeness and run the applicable focused checks at the final exact head. This is not a waiver, qualification, ownership transfer or merge. Recheck current heads and catalog before any edit because Codeman is active.
+At #1901 head `028c299f9798a7a9da9dcef19c25ff84a11791ea`, its candidate catalog does not contain exact rows for `internal/apierror/error.go` or `internal/runtimeresourceapi/handler.go`; therefore the earlier assumption above that these two rows will necessarily land through that current #1901 candidate is not supported. Merged #1894 permits additive coverage for changed unowned paths in the same PR. Coordinate the two path-specific rows and their actual focused surfaces with the current shared-catalog owner, while preserving #1914 and #1901 work; review completeness and run the applicable focused checks at the final exact head. This is not a waiver, qualification, ownership transfer or merge. Recheck current heads and catalog before any edit because the worker pool is active.
 
 ## Coverage update — 2026-11-30
 

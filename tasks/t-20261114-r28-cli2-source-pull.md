@@ -7,7 +7,7 @@ areas: [cli, architecture]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: f0f6c8b4 (hop+run) / Owner auto-merge
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Implement guided source pull. Follow the owner working brief, command mapping and code entry index; revalidate current develop…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1752"]
 
 - [x] t-20261114-r28-cli2-source-pull · CLI redesign: Implement guided source pull #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** f0f6c8b4 (hop+run) / Owner auto-merge · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1752](https://github.com/mcpdev80/baseharbor/pull/1752)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1752)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1752"]
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-app-lifecycle](t-20261114-r28-cli2-app-lifecycle.md), [t-20261114-r28-cli2-source-model](t-20261114-r28-cli2-source-model.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
-**Owner:** f0f6c8b4 (hop+run) / Owner auto-merge  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1752](https://github.com/mcpdev80/baseharbor/pull/1752)  
 **Source:** 
@@ -66,7 +66,7 @@ Dirty/diverged refs, same repo across components/apps, no-git, partial failures 
 
 - Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
 - Map every added/changed test to an existing CI check or native gate and its trigger. If routing is missing, coordinate with the CI owner and block acceptance until actual execution is proven. No parallel CI framework or indiscriminate full matrix.
-- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. Codex/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
+- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. review worker/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
 
 ## Handoff
 
@@ -88,7 +88,7 @@ independent review REQUEST CHANGES at exact head 9140e0c8224 (evidence 5406131d0
 
 correction missions to w27: F1/F2/F3 (f6e8294fecda), draft rule (33b8d6833a5b), F2b buffer split (931e8b531eec), F2c/F4 approval enforcement (5caf75836375); reviewer confirmed F4 at evidence d1f4a357ed and holds until the new exact head
 
-corrections F1/F2/F2b/F2c(F4)/F3 pushed as exact head 719242df476 (back=0 against develop 6209874428f, additive on 9140e0c8224); PR stays Draft by Owner decision; exact hosted run 44971297170 queued; codex-rev-1747 reads the head now, verdict only after terminal green
+corrections F1/F2/F2b/F2c(F4)/F3 pushed as exact head 719242df476 (back=0 against develop 6209874428f, additive on 9140e0c8224); PR stays Draft by Owner decision; exact hosted run 44971297170 queued; an independent reviewer reads the head now, verdict only after terminal green
 
 review returned REQUEST CHANGES at 719242df476 (akte aada967193); exact run 44971782040 at head a4adc29a584 is terminal failure in two jobs: Draft Go packages 137052952860 (candidate: partial-failure test asserts wrong state) and Draft Go cli-3 137052952179 (environment: card 0428-229 missing zsh in the draft cell). correction missions 858bf3f62d9d + 5246d5ac2d5e ordered, PR stays draft
 

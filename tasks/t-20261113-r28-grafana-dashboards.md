@@ -63,7 +63,7 @@ One useful provisioned dashboard with working current metric series and explicit
 3. Add/adjust the smallest executable positive and negative regressions described here. **Test -> existing CI check -> file-change trigger -> actual result** is mandatory; no skipped assertion may count as pass.
 4. Run targeted source checks; native Docker/Podman/browser only where this card uniquely requires them. Reuse existing selected CI jobs and fixture owners; no shadow approval/evidence system.
 5. Open one limited product PR against the normal development branch and hand off exact commit SHA, changed files, commands/check IDs, actual passed assertions, gaps and rollback. No worker self-merges.
-6. **Codex reviews independently and merges** only after required tests on the exact PR HEAD. Coordinator updates this plan note/Obsidian state after acceptance; max five non-overlapping workers concurrently.
+6. **Independent reviews independently and merges** only after required tests on the exact PR HEAD. Coordinator updates this plan note/Obsidian state after acceptance; max five non-overlapping workers concurrently.
 
 ## Required checks and CI routing
 
@@ -77,7 +77,7 @@ Not claimed. Do not mark accepted from plan creation or a draft PR.
 
 Own only one native BaseHarbor infrastructure dashboard. Read `docs/spec/provider-contract-v1.md`, `internal/capability/integration_contract.go`, `internal/application/runtime_telemetry.go` and accepted signal matrix 0428-033. Only use tested real PromQL names/labels and real available signals. Community host/container and product-specific dashboards belong to 0428-035..037, NOT this card.
 
-Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. Codex checks exact source and CI selected gate before merge.
+Worker must quote current exact Core/Console commit, confirm entry points still exist, and stop with explicit blocker if changed. review worker checks exact source and CI selected gate before merge.
 
 ## Superseded by Owner decision (2026-11-14)
 

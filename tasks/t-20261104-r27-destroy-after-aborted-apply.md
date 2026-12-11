@@ -7,7 +7,7 @@ areas: [deployment]
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle4 (Lane w158, freigegeben)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: app destroy --yes ends with success and leaves no running instance and no project ownership when a provider-change apply aborted…
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-we
 
 - [x] t-20261104-r27-destroy-after-aborted-apply · Deployment: destroy must succeed when a provider-change apply aborted before runtime materialization #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/deployment #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w158, freigegeben) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1382](https://github.com/mcpdev80/baseharbor/pull/1382)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/vm-integration/rebuild-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1382), [proof 3](https://github.com/mcpdev80/baseharbor/commit/3b5974ca111bb73947ce51ecd3edf588301644ad), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/41951027459), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-05/destroy-aborted-apply/review-1382c.md)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: [https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-we
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261104-r27-consent-abort-leaves-undestroyable-state](t-20261104-r27-consent-abort-leaves-undestroyable-state.md)  
-**Owner:** coord-welle4 (Lane w158, freigegeben)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1382](https://github.com/mcpdev80/baseharbor/pull/1382)  
 **Source:** 
@@ -55,7 +55,7 @@ undestroyable through the normal path.
   the consent gate (blob-identical, fail-closed, unchanged); the never-delivered case already fixed by
   `t-20261104-r27-consent-abort-leaves-undestroyable-state` (that cell lacked deployment.json entirely).
 
-## Measured reproduction (2026-11-04, VM lane w150, host baha-docker rebuilt from develop ea3fb38e;
+## Measured reproduction (2026-11-04, VM the lane, host baha-docker rebuilt from develop ea3fb38e;
 full transcript: [rebuild-1.md](../evidence/r27-welle4-2026-11-04/vm-integration/rebuild-1.md))
 
 - `baha target create` → `app init --yes` rc=0 → `app apply --no-input` rc=1 with

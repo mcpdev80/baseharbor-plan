@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: w184-0428-184-shareddestroy (sitz freigegeben)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: ""
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261120-r28-shared-destroy-no-registry-cleanup · Shared destroy does not clean the signal registry (stale owners survive) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
-    **Owner:** w184-0428-184-shareddestroy (sitz freigegeben)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1715](https://github.com/mcpdev80/baseharbor/pull/1715)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/shared-destroy-registry/round-3.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w184-0428-184-shareddestroy (sitz freigegeben)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1715](https://github.com/mcpdev80/baseharbor/pull/1715)  
 **Source:** 

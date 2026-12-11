@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: critical
-owner: flash-coordinator + o145 (W5 independent)
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1151", "https://github.c
 
 - [x] t-20261022-r27-evidence-acceptance · Historical: Accept the automatic receipt chain, not partial jobs #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** flash-coordinator + o145 (W5 independent) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1151](https://github.com/mcpdev80/baseharbor/pull/1151)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1151), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/receipts/public-contracts/41021394575-1.json)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1151", "https://github.c
 **State:** superseded  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** flash-coordinator + o145 (W5 independent)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1151](https://github.com/mcpdev80/baseharbor/pull/1151)  
 **Source:** 

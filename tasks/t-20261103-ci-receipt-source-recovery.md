@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 version: ""
 parent: ""
-owner: "Codex (CI completion 2026-11-03)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Publish minimal commit receipts from the actual trusted default-branch writer and recover missed develop merges without…
 kanban_status: closed
@@ -24,7 +24,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1343, https://github.com/
 
 - [x] t-20261103-ci-receipt-source-recovery · CI: deploy receipt authentication on trusted main and recover missing records #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (CI completion 2026-11-03) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1343](https://github.com/mcpdev80/baseharbor/pull/1343), [baseharbor#1344](https://github.com/mcpdev80/baseharbor/pull/1344)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1343), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1344), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/41552421591), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/41552425121), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/41552839185)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: [https://github.com/mcpdev80/baseharbor/pull/1343, https://github.com/
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
 **Required by:** [t-20261103-ci-authority-package-coverage](t-20261103-ci-authority-package-coverage.md)  
-**Owner:** Codex (CI completion 2026-11-03)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1343](https://github.com/mcpdev80/baseharbor/pull/1343), [baseharbor#1344](https://github.com/mcpdev80/baseharbor/pull/1344)  
 **Source:** 
@@ -65,7 +65,7 @@ Publish minimal commit receipts from the actual trusted default-branch writer an
 
 - Own scripts/receipt_writer.py, scripts/test_receipt_writer.py, scripts/test_receipt_postrun.py and .github/workflows/receipt-post-run.yml for this correction.
 - Existing publisher implementation is closed. Current active product claims own other files; preserve them. Coordinator cutover card remains blocked and is not taken over as an implementation claim.
-- No access to local Codeman processes from this cloud workspace; remote published claims are the available authority.
+- No access to local worker processes from this cloud workspace; remote published claims are the available authority.
 
 ## Handoff
 

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.27
 version: ""
 parent: ""
-owner: coord-welle4 (Lane w166, freigegeben)
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "One or two sentences: the observable outcome."
@@ -24,7 +24,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1379"]
 
 - [x] t-20261104-r27-private-integration-path · Betrieb: ein privater Prüfstapel muss ohne geteilte Dienste auskommen #task #release/v0-4-27 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w166, freigegeben)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1379](https://github.com/mcpdev80/baseharbor/pull/1379)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1379)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1379"]
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-welle4 (Lane w166, freigegeben)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1379](https://github.com/mcpdev80/baseharbor/pull/1379)  
 **Source:** 
@@ -65,7 +65,7 @@ One or two sentences: the observable outcome.
 
 - Current state, branch, PR and evidence links. Newest first.
 
-## Befund 2026-11-04 (Koordinator, plattenfest, Lane w142 + eigene Gegenmessung)
+## Befund 2026-11-04 (Koordinator, plattenfest, The lane + eigene Gegenmessung)
 Der positive Anwendungs-Zyklus als Nachweis ist auf den Prüfrechnern derzeit NICHT herstellbar, ohne den
 gemeinsamen Stapel anzufassen. Zwei harte Stellen, beide nachgemessen:
 - Die Demo-Auslage verlangt ein Bild, das auf dem Rechner nicht beziehbar ist:
@@ -85,7 +85,7 @@ Bis dahin ist die Kartenlage "Integration auf den Rechnern" für den positiven N
 der negative Nachweis (Ablehnung ohne Wirkung, Zerstörbarkeit) bleibt gültig.
 
 ## Claim 2026-11-04
-- Aus dem Integrationslauf w142 entstanden und von mir auf dem Rechner nachgemessen (Bildabruf mit
+- Aus dem Integrationslauf Lane entstanden und von mir auf dem Rechner nachgemessen (Bildabruf mit
   Fehlerausgabe wiederholt). Kein Auftrag an eine laufende Lane: alle fünf Sitze belegt, erste freie lane
   erhält diese Arbeit.
 

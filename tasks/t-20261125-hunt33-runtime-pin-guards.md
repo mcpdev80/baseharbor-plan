@@ -80,7 +80,7 @@ The read-only report at `evidence/2026-11-30/0428-295-runtime-prerequisites.md` 
 - Evidence target: `evidence/2026-12-01/0428-295-runtime-pin-guards.md`. Commit the read-only report on baseharbor-plan and hand off the measured SHA and file:line evidence.
 
 
-## Luna-Disposition — 2026-12-01
+## Coordinator-Disposition — 2026-12-01
 
 The refreshed read-only report at develop `96f18baafd6cf25705a6c6c13324ca5de06324a9` confirms runtime/image-derived versions and no explicit Docker Compose prerequisite guard. This is an Owner-controlled workflow finding; the card authorizes no `.github/**` change, CI, or product edit. Block pending Owner disposition of the minimal compose guard / runner-image documentation proposal. See [current report](../evidence/2026-12-01/0428-295-runtime-pin-guards.md).
 

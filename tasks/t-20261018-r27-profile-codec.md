@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle4 (Lanes w90 bis cx06)
+owner: ""
 kanban_lane: closed
 kanban_summary: Validate version/trust/installation/scope before any writes; transactional import and explicit conflicts. Default export…
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 
 - [x] t-20261018-r27-profile-codec · Profiles: import and export non-secret connection metadata #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lanes w90 bis cx06) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1363](https://github.com/mcpdev80/baseharbor/pull/1363)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/profile-codec/review-1363e.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e444ae1171), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-welle4-2026-11-04/profile-codec/round-6.md)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-w
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-profile-contract](t-20261018-r27-profile-contract.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-connection-client](t-20261018-r27-connection-client.md), [t-20261018-r27-onboarding-wizard](t-20261018-r27-onboarding-wizard.md), [t-20261018-r27-secure-export](t-20261018-r27-secure-export.md)  
-**Owner:** coord-welle4 (Lanes w90 bis cx06)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1363](https://github.com/mcpdev80/baseharbor/pull/1363)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -67,10 +67,10 @@ Round-trip/tamper/wrong-installation/partial-write/secret-exclusion tests; no ru
 
 Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native run, merge or release authorized by this note. Product implementation starts after release startup prerequisites and Maintainer assignment. Preserve current v0.4.26 work and historical consumer PR commits.
 
-- 2026-11-04: base refreshed onto develop bb9bc0ef (lane w108), head 0eb8f231, gates terminal 2/0/14.
-  Codex final review r1363a dispatched on this exact head.
+- 2026-11-04: base refreshed onto develop bb9bc0ef (the lane), head 0eb8f231, gates terminal 2/0/14.
+  review worker final review r1363a dispatched on this exact head.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1363a, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1363a, verdict REJECT)
 - Store prüfte importierte/exportierte Datensätze nicht gegen Version, Schema und die erwartete Bindung
   (Installation/Empfänger/Umfang/Vertrauen); Secret-material in serialisierten Feldern wurde nicht abgewiesen,
   der Secret-Test war inhaltlich leer.
@@ -80,14 +80,14 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 - Import war nicht atomar (direktes os.WriteFile, Teildatei blieb bei Fehler), Konflikt-Ersetzen prüfte nur
   den Zähler statt des ersetzt-alten Datensatzes.
 - EN/DE-Spezifikation und Modell stimmten nicht exakt überein.
-- Korrekturrunde: Lane w113 auf demselben Zweig/PR #1363 (Kopf vorher 0eb8f231).
+- Korrekturrunde: The lane auf demselben Zweig/PR #1363 (Kopf vorher 0eb8f231).
 
-- 2026-11-04 round 2 (lane w113): the seven Codex probes pass locally on head f935fa18, but nothing reached the
+- 2026-11-04 round 2 (the lane): the seven review worker probes pass locally on head f935fa18, but nothing reached the
   remote — branch work/r27-profile-codec still points at 0eb8f231 and the lane had built a separate branch
   instead of continuing the candidate. Order given: merge current develop 2a43984a, push onto the candidate
   branch, record the ls-remote witness, keep the PR draft until the coordinator flips it with the review.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1363b, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1363b, verdict REJECT)
 - Secret-Prüfung deckt nicht alle serialisierten Felder: Export verwendet den Container-Scan, der ZielPfad und
   Empfänger sieht, aber nicht die übrigen Textfelder (store.go:405-411, 443-458, 783-790); der Test behauptet
   nur eine spätere Import-Ablehnung (store_test.go:291-312).
@@ -96,15 +96,14 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
 - Vertrauens-Selbstkonsistenz ist an eine Bedingung geknüpft und damit nicht erzwungen (store.go:76-79, 679-682).
 - Kanonischer Rundlauf vergleicht nur ausgewählte Felder statt vollständiger Datensätze plus Neukodierung.
 - Gehostete Gate auf diesem Kandidaten rot (Lauf 41849617084: Documentation-Audit und PR Selected Checks).
-- Korrekturrunde = Lane w123 auf demselben Zweig/PR #1363 (Kopf vorher e45e85ed5f).
+- Korrekturrunde = The lane auf demselben Zweig/PR #1363 (Kopf vorher e45e85ed5f).
 
 ## Handoff 2026-11-04 (Runde 4, Kandidatenstand)
 - Kopf 952299b5a7, develop ecbb8854 ist Vorfahr, Gatebild terminal 10 grün / 0 rot / 10 übersprungen
   (Documentation-Audit und ausgewählte Prüfungen nach der Spezifikationsangleichung grün).
-- Prüfauftrag für diesen Kopf ist geschrieben und läuft, sobald der Abnahmekanal frei ist
-  (coordinator/missions/codex-r1363c.txt).
+- The review assignment for this head is written and runs as soon as the acceptance channel is free.
 
-## Review-Rueckruf 2026-11-04 (Codex review-1363c, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1363c, verdict REJECT)
 - Kanonische Datensatzversion war nur an Aufruferargumente gekoppelt, nicht Pflicht in Export und Import.
 - Empfängersbindung war nicht zwingend; ein anderer gültiger SPIFFE-Empfänger konnte durchkommen.
 - Vertrauensselbstkonsistenz blieb schalterabhängig statt unbedingt.
@@ -112,7 +111,7 @@ Planning only, 2026-10-18. Unassigned; no product changes, acceptance, native ru
   Testnaht-Nachweis, Entfernenfehler ignoriert).
 - Canary-Prüfungen deckten nicht jede Kategorie, Rundlauf verglich Teilfelder, Ersetzen bewies nicht den
   Inhalt.
-- Korrekturrunde = Lane w129, frisch von develop geschnitten (der alte Zweig trägt fremde Historie).
+- Korrekturrunde = The lane, frisch von develop geschnitten (der alte Zweig trägt fremde Historie).
 - Konsumenten-Abgrenzung 2026-11-04: Punkt 7 des letzten Prüfauftrags (der Produktionsaufrufer der Schnittstelle)
   liegt nach plattenfestem Befund außerhalb der Schreibrechte dieser Karte und ist auf
   t-20261018-r27-public-surfaces vermerkt. Diese Karte liefert die Kodierung vollständig gegenprüfbar.

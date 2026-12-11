@@ -7,7 +7,7 @@ areas: [runtime, capability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
+owner: ""
 kanban_status: closed
 source_note: "hunt/live-verify akte: evidence/r28-welle2-2026-11-16/perses-dashboard-identity/on-resolver-round-2.md"
 kanban_lane: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1660"]
 
 - [x] t-20261116-keycloak-metrics-signal-unregistered · Runtime: register keycloak-metrics native signal in observability registry #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/capability #area/runtime #kind/task
     <!-- generated:card -->
-    **Owner:** coord · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1660](https://github.com/mcpdev80/baseharbor/pull/1660)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1660)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1660"]
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1660](https://github.com/mcpdev80/baseharbor/pull/1660)  
 **Source:** 
@@ -81,4 +81,4 @@ One or two sentences: the observable outcome.
 
 - Current state, branch, PR and evidence links. Newest first.
 
-merged 2026-11-17T03:30:15Z als 1df7c343 (Luna CODEX-MERGE welle1c, identity-check sauber)
+merged 2026-11-17T03:30:15Z als 1df7c343 (Coordinator MERGE welle1c, identity-check sauber)

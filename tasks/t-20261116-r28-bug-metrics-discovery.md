@@ -7,7 +7,7 @@ areas: [observability]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: w162-0428-290-pr1832-requal
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Wizard found /metrics from a Bruno file and defaulted to caddy; generated source caddy:8080/metrics is not supported by Compose…"
@@ -27,7 +27,7 @@ resolution: accepted
 
 - [x] t-20261116-r28-bug-metrics-discovery · Validate metrics source mapping #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** w162-0428-290-pr1832-requal · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1832](https://github.com/mcpdev80/baseharbor/pull/1832)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1832)  
     <!-- /generated:card -->
@@ -36,7 +36,7 @@ resolution: accepted
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w162-0428-290-pr1832-requal  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1832](https://github.com/mcpdev80/baseharbor/pull/1832)  
 **Source:** 
@@ -76,7 +76,7 @@ Init original J-Commerce, accept default metrics service and port 8080; inspect 
 
 ## Handoff
 
-- REVIEW FINDING (independent Codex, COMMENTED - no merge): endpoint tuple must be CARRIED from detection (service/source, port, HTTP path; /metrics hardcode in quick-init removed); fail-closed/ask on ambiguity; exact-path assertions (/q/metrics Quarkus, /actuator/prometheus Spring, /metrics conventional); module-service attribution exact with path boundaries (api vs api-old leak). Implementation re-routed to local worker w126; exact-head CI rerun + separate re-review required. (GitHub cannot record REQUEST_CHANGES: reviewer account == author account mcpdev80.)
+- REVIEW FINDING (independent review worker, COMMENTED - no merge): endpoint tuple must be CARRIED from detection (service/source, port, HTTP path; /metrics hardcode in quick-init removed); fail-closed/ask on ambiguity; exact-path assertions (/q/metrics Quarkus, /actuator/prometheus Spring, /metrics conventional); module-service attribution exact with path boundaries (api vs api-old leak). Implementation re-routed to local worker Lane; exact-head CI rerun + separate re-review required. (GitHub cannot record REQUEST_CHANGES: reviewer account == author account mcpdev80.)
 
 
 - Active implementation on product branch `lane-0428-290-metrics-discovery`, PR [#1832](https://github.com/mcpdev80/baseharbor/pull/1832). The current remote head is red-first test-only `a442738cb5600975662aed5440755a942b4bee3b`; do not merge it. After its terminal baseline run, the isolated worktree integrated `origin/develop` at `145b4a20f35179a0ac6bc0a66666a846c1ae35c0` with normal merge commit `07355c3e78a1355a5af265c835b439fc44400db2`. The fixed candidate will be pushed from that merge. Acceptance, independent review and merge remain open.

@@ -5,7 +5,7 @@ type: task
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: "Codex (Owner-authorized readiness documentation preparation)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Developers find a short, accurate New/Edit guide that needs no prior infrastructure product knowledge. Lane: EN/DE guide."
 kanban_status: closed
@@ -23,7 +23,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/v0.4.
 
 - [x] core-922 · Docs: explain New/Edit and provider selection concisely #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/docs #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (Owner-authorized readiness documentation preparation)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1031](https://github.com/mcpdev80/baseharbor/pull/1031)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/v0.4.27-2026-10-23/q46-accept922.md)  
     <!-- /generated:card -->
@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/v0.4.
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** [core-921](core-921-cli-mcp-register-new-interfaces.md), [core-900](core-900-gc-preserve-active-prs-candidates-evidence.md)  
 **Required by:** [core-923](core-923-acceptance-new-edit-journeys-consumers.md), [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md), [t-20261022-q20-docs-pages](t-20261022-q20-docs-pages.md)  
-**Owner:** Codex (Owner-authorized readiness documentation preparation)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1031](https://github.com/mcpdev80/baseharbor/pull/1031)  
 **Source:** [baseharbor#922](https://github.com/mcpdev80/baseharbor/issues/922)
@@ -73,10 +73,10 @@ Developers find a short, accurate New/Edit guide that needs no prior infrastruct
 
 ## Handoff
 
-### 2026-10-21 — OWNER STOP; Codeman handoff, not acceptance
+### 2026-10-21 — OWNER STOP; worker handoff, not acceptance
 
-- Owner explicitly requested stopping work and preparing a Codeman handoff. No new product changes, merges or CI starts after that instruction. This card is BLOCKED by that explicit Owner stop; unfinished release scope is not accepted. No implementation PR is invented for the documentation checkpoint. Preserve existing claims/history and coordinate resumption with the Owner.
-- Canonical [Codeman handoff and portable patch inventory](../evidence/codeman-2026-10-21/HANDOFF.md) records accepted develop30e11243, green but unmerged #1030/head446e, real native scopes, unpublished docs/Demo/consumer work, dirty SQL classification and missing final candidate evidence. No release or Pages publication occurred.
+- Owner explicitly requested stopping work and preparing a worker handoff. No new product changes, merges or CI starts after that instruction. This card is BLOCKED by that explicit Owner stop; unfinished release scope is not accepted. No implementation PR is invented for the documentation checkpoint. Preserve existing claims/history and coordinate resumption with the Owner.
+- The historical handoff and portable patch inventory records accepted develop 30e11243, green but unmerged #1030/head 446e, real native scopes, unpublished docs/Demo/consumer work, dirty SQL classification and missing final candidate evidence. No release or Pages publication occurred.
 
 
 ### 2026-10-21 — Current 16-file EN/DE draft validated; final Core dependency retained

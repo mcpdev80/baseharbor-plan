@@ -7,7 +7,7 @@ areas: [ci]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: "f60 (29879f0e, flash)"
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/a3750a8f6a26170fbe3995
 
 - [x] t-20261029-r27-ci-approval-pin · Historical: CI: repair approval trusted source pins #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** f60 (29879f0e, flash) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1200](https://github.com/mcpdev80/baseharbor/pull/1200)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/a3750a8f6a26170fbe3995f0c480e5929948a276), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/HEAD/evidence/r27-ci-replacement-2026-10-29/codex-merge-1200.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/a3750a8f6a26170fbe3995
 **State:** superseded  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** f60 (29879f0e, flash)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1200](https://github.com/mcpdev80/baseharbor/pull/1200)  
 **Source:** 

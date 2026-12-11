@@ -7,7 +7,7 @@ areas: [lifecycle]
 release: v0.4.27
 version: ""
 parent: v0.4.27
-owner: coord-board
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "develop's Runtime Docker Core and Podman Core push runs are green again;…"
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/42434076648", "h
 
 - [x] t-20261108-bughunt-0427-destroy-retry-regression · Bug Hunt v0.4.27: 1448 macht destroy-retry rot #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/lifecycle #kind/bug
     <!-- generated:card -->
-    **Owner:** coord-board · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1453](https://github.com/mcpdev80/baseharbor/pull/1453)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/42434076648), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/42476195799)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/42434076648", "h
 **State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coord-board  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1453](https://github.com/mcpdev80/baseharbor/pull/1453)  
 **Source:** 

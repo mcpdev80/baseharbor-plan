@@ -5,7 +5,7 @@ areas: [docs]
 release: v0.4.26
 version: ""
 parent: v0.4.26
-owner: "Codex (comment-guideline session)"
+owner: ""
 kanban_lane: closed
 kanban_summary: "Make code comments clear, concise and useful through the canonical development guidelines."
 kanban_status: closed
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/981","https://github.com
 
 - [x] t-20261017-concise-code-comments · Docs: require clear and concise code comments #task #release/v0-4-26 #status/closed #view/closed #board/planned #area/docs #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (comment-guideline session)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#981](https://github.com/mcpdev80/baseharbor/pull/981)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/981), [proof 2](https://github.com/mcpdev80/baseharbor/commit/c5581feb8ba313122f0022a16ad005a056a60804), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/39026276819), [proof 4](https://github.com/mcpdev80/baseharbor/commit/d54ac358fb6a6b256164ac2689a33e981c013baa)  
     <!-- /generated:card -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/981","https://github.com
 **Release:** [v0.4.26](../releases/v0.4.26.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-26-prepare](t-20261017-release-0-4-26-prepare.md)  
-**Owner:** Codex (comment-guideline session)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#981](https://github.com/mcpdev80/baseharbor/pull/981)  
 **Source:** 

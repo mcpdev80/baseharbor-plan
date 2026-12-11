@@ -8,7 +8,7 @@ release: v0.4.27
 status: closed
 parent: v0.4.27
 priority: critical
-owner: coordinator-lane (r27 board-up)
+owner: ""
 kanban_lane: closed
 kanban_summary: ""
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/41022064363", "h
 
 - [x] t-20261027-r27-shadow-run · Historical: Prove one automatic contributor receipt chain #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Owner:** coordinator-lane (r27 board-up) · **Priority:** critical  
+    **Owner:** unassigned · **Priority:** critical  
     **PR:** [baseharbor#1151](https://github.com/mcpdev80/baseharbor/pull/1151)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/41022064363), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r27-ci-replacement-2026-10-29/CUTOVER-NACHWEISBAND.md)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/41022064363", "h
 **State:** superseded  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** coordinator-lane (r27 board-up)  
+**Owner:** unassigned  
 **Priority:** critical  
 **PRs:** [baseharbor#1151](https://github.com/mcpdev80/baseharbor/pull/1151)  
 **Source:** 

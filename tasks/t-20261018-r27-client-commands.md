@@ -71,13 +71,13 @@ ready erreicht (alle 10 deps inkl management-host akzeptiert); bahn auf laptop d
 
 r2 geliefert+verifiziert: head 0c23adc56 auf eee11d50 (ancestor rc0), MERGEABLE, cli-package-tests+selected checks GRUEN, delta=NUR client_commands_behaviors_test.go (kein produktcode). root-cause der r1-CI-rote war ein os.Chdir-leak der lane (behoben mit t.Chdir), mein #1419-vs-#1420-zeugnis war richtig. 5 behaviours (3 cite existing, 2 neu) — review prueft echt-zwei-home-TLS + dass cites nicht luft sind. skipped docker/podman=owner ci-gate.
 
-CODEX act-1420a REJECT_LANE_FIX: die 5 tests sind SIMULIERT (application_core_authority_test.go no-TLS fixture + helper-direct calls), nicht echt-zwei-home-CLI->TLS. reviewer-akte 90d8441b. lane repariert r3: echter TLS-server + echtes CLI ueber zwei homes je behavior; CI-tauglich ueber in-prozess httptest TLS, vm-infra nur als befund. 117-r6 parallel busy.
+Review act-1420a REJECT_LANE_FIX: die 5 tests sind SIMULIERT (application_core_authority_test.go no-TLS fixture + helper-direct calls), nicht echt-zwei-home-CLI->TLS. reviewer-akte 90d8441b. lane repariert r3: echter TLS-server + echtes CLI ueber zwei homes je behavior; CI-tauglich ueber in-prozess httptest TLS, vm-infra nur als befund. 117-r6 parallel busy.
 
-head 4293b8803 delivered+hosted gruen (10 pass), war fuenf runden ohne abnahme liegen gelassen — coord-versehen, jetzt CODEX-REVIEW. prueft v.a. ob gated core-integration test vorhanden ist.
+head 4293b8803 delivered+hosted gruen (10 pass), war fuenf runden ohne abnahme liegen gelassen — coord-versehen, jetzt REVIEW. prueft v.a. ob gated core-integration test vorhanden ist.
 
-CODEX request-changes: nativer core-gegate start/consent/denial test + TLS status/restore proof FEHLEN. + CI-Aufnahme-blocker ci.yml:255-256 (pull_request excluded) & 342-349 (allowlist omits). korrektur in FRISCHE lane, .github-bedarf als BEFUND an owner.
+Review request-changes: nativer core-gegate start/consent/denial test + TLS status/restore proof FEHLEN. + CI-Aufnahme-blocker ci.yml:255-256 (pull_request excluded) & 342-349 (allowlist omits). korrektur in FRISCHE lane, .github-bedarf als BEFUND an owner.
 
-r2 fresh-lane delivered: native-gated core-integration test + in-process TLS roundtrip, CI 10 pass, develop ancestor. BEFUND runtime_integration .github:349 push-only (owner). CODEX-REVIEW dispatcht.
+r2 fresh-lane delivered: native-gated core-integration test + in-process TLS roundtrip, CI 10 pass, develop ancestor. BEFUND runtime_integration .github:349 push-only (owner). REVIEW dispatcht.
 
 r3: lane-side quality fixes (kein assumeVerifiedCore bypass, realer status/restore roundtrip) parallel; finale CI-gruen abhaengig von owner ci.yml-allowlist.
 

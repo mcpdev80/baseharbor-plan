@@ -7,7 +7,7 @@ areas: [release, documentation]
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 wait_reason: ""
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1577", "https://github.c
 
 - [x] t-20261114-r28-perses-release-boundary · Align release docs with Perses and archived projects #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/documentation #area/release #kind/task
     <!-- generated:card -->
-    **Owner:** coord · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1577](https://github.com/mcpdev80/baseharbor/pull/1577)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1577), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/d0ea1485ac6ed68d11dad843cfd693b12f4ad419/evidence/r28-welle3-2026-11-16/perses-release-boundary/merge-1.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1577", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1577](https://github.com/mcpdev80/baseharbor/pull/1577)  
 **Source:** 
@@ -53,7 +53,7 @@ Align current Core release/audit entry points with the accepted public scope: Co
 
 ## Acceptance and checks
 
-All live v0.4.28 Core entry points, documentation and selected gates consistently exclude archived repositories while honestly covering shipped supported functionality; Perses is optional and not asserted implemented. Exact impacted tests and docs audit map to actual existing CI triggers. Codex/Owner-delegated Maintainer reviews exact HEAD and merges only after required real checks.
+All live v0.4.28 Core entry points, documentation and selected gates consistently exclude archived repositories while honestly covering shipped supported functionality; Perses is optional and not asserted implemented. Exact impacted tests and docs audit map to actual existing CI triggers. review worker/Owner-delegated Maintainer reviews exact HEAD and merges only after required real checks.
 
 ## Owner decision 2026-11-15 (option 1)
 

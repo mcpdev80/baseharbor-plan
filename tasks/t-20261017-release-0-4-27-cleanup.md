@@ -8,7 +8,7 @@ release: v0.4.27
 version: v0.4.27
 release_stage: cleanup
 parent: v0.4.27
-owner: "o267-base (coordinator, owner-authorized)"
+owner: ""
 kanban_lane: closed
 kanban_summary: Reconcile previous-release leftovers before new development.
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/v0.4.
 
 - [x] t-20261017-release-0-4-27-cleanup · v0.4.27 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/release #kind/maintenance
     <!-- generated:card -->
-    **Owner:** o267-base (coordinator, owner-authorized) · **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/v0.4.27-2026-10-23/q42-v27cleanup.md)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/v0.4.
 **Release:** [v0.4.27](../releases/v0.4.27.md) (v0.4.27)  
 **Depends on:** [t-20261017-release-0-4-26-verify](t-20261017-release-0-4-26-verify.md)  
 **Required by:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** o267-base (coordinator, owner-authorized)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

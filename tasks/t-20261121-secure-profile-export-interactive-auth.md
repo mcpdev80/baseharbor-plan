@@ -7,7 +7,7 @@ areas: [cli]
 release: v0.4.28
 version: ""
 parent: ""
-owner: coordinator
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "TestSecureProfileExportCommandPathAssemblesProductionWiring passes in the hosted PR · Go unit · cli-0 shard, so the command tree…"
@@ -30,7 +30,7 @@ superseded_by: t-20261120-cli-operator-entrypoints
 
 - [x] t-20261121-secure-profile-export-interactive-auth · 0428-219 secure-profile export command path refuses with interactive setup in CI #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #kind/bug
     <!-- generated:card -->
-    **Owner:** coordinator · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e45430f2f1b7a76ee3743919a4559a4e1d1ff6c4), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md)  
     <!-- /generated:card -->
 
@@ -38,13 +38,13 @@ superseded_by: t-20261120-cli-operator-entrypoints
 **State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
-**Owner:** coordinator  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
-Source: CODEX-REVIEW `evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md` (P2, logged failure lines).
+Source: REVIEW `evidence/r28-welle4-2026-11-21/destroy-authority-stamp/review-1.md` (P2, logged failure lines).
 
 ## Goal
 
@@ -53,7 +53,7 @@ tree wiring it asserts is actually exercised on the runner instead of stopping a
 
 ## Why
 
-CODEX-REVIEW of PR #1738 counted exactly three first-level FAIL lines in run 44867319394 (903158 bytes of log) and states that
+REVIEW of PR #1738 counted exactly three first-level FAIL lines in run 44867319394 (903158 bytes of log) and states that
 none of them carries the inherited gate text `Managed-environment machine operations require an authenticated BaseHarbor
 operator`. One of the three is this test: `cmd/baha/secure_profile_export_command_test.go:125` reports
 `baha app secure-profile export through the command tree failed: operator authentication needs interactive setup`, raised in

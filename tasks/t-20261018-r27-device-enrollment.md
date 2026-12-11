@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: core-777
 priority: normal
-owner: coord-welle4 (Lane w146, freigegeben)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Explicit installation policy may issue recipient-bound, short-lived one-use workstation enrollment and separate device identity.…"
 kanban_status: closed
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/24c7d0492f34e58c2a6be5
 
 - [x] t-20261018-r27-device-enrollment · Devices: issue and validate scoped workstation enrollment #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/access #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle4 (Lane w146, freigegeben) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1371](https://github.com/mcpdev80/baseharbor/pull/1371)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/24c7d0492f34e58c2a6be505ba80b8bdfb151cb7), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/41964458878)  
     <!-- /generated:card -->
@@ -37,7 +37,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/commit/24c7d0492f34e58c2a6be5
 **Parent:** [core-777](../epics/core-777-developer-access-and-profiles.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-authority-contract](t-20261018-r27-authority-contract.md), [t-20261018-r27-profile-contract](t-20261018-r27-profile-contract.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Required by:** [t-20261018-r27-device-lifecycle](t-20261018-r27-device-lifecycle.md), [t-20261104-r27-vm-integration-runs](t-20261104-r27-vm-integration-runs.md), [t-20261104-r27-vm-smoke-docker-podman](t-20261104-r27-vm-smoke-docker-podman.md)  
-**Owner:** coord-welle4 (Lane w146, freigegeben)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1371](https://github.com/mcpdev80/baseharbor/pull/1371)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
@@ -87,7 +87,7 @@ its own namespace, distinct from node/connector enrollment (internal/targetenrol
   Draft CI 41800237126 terminal SUCCESS (Workflow policy + Source format).
 - Write-set: ONLY new files (1417 insertions, 0 deletions vs develop); no shared register/registration
   files touched (Owner scope decision — reported as none needed).
-- Awaiting Maintainer acceptance + CODEX-REVIEW against evidence; CODEX-MERGE only if it passes. No
+- Awaiting Maintainer acceptance + REVIEW against evidence; MERGE only if it passes. No
   release/tag/deploy authorized by this delivery.
 
 
@@ -114,21 +114,21 @@ ls-remote==head.
 - Neuer Kandidat: PR #1371 (draft) branch work/w96-production-wiring-f8ef4255 head fb701991;
   prototyp + produktionspfad-verdrahtung, 14 eigene dateien im namespace + store dauernd + policy-quelle.
 
-- Round 2 (lane w104) delivered head af05b198 on branch work/w96-production-wiring-f8ef4255 / PR #1371: all
+- Round 2 (the lane) delivered head af05b198 on branch work/w96-production-wiring-f8ef4255 / PR #1371: all
   four review-1371a recipes addressed (route suffix, policy-sourced station scope, fail-closed registry fact,
   PostgreSQL integration executed against a real database). Base refresh onto develop bb9bc0ef is in flight
-  (lane w108); Codex final review follows on the refreshed head only.
+  (the lane); review worker final review follows on the refreshed head only.
 
 - 2026-11-04 (CI): develop advanced to 2a43984a (self-contained PostgreSQL for selected PR Go unit tests).
   PR #1371 is red on go-unit-tests because its base predates that fix (station policy resolver integration
   test dials 127.0.0.1:5433). Task to bring #1371 onto 2a43984a and re-verify real PR CI is commissioned as
-  lane w115 (mission queued behind pool capacity: 4 lanes busy).
+  the lane (mission queued behind pool capacity: 4 lanes busy).
 - Umgebungsbefund 2026-11-04 (Koordinator, ursprüngliche Meldung aus der Klassifikation): Der
   Migrationsrückbau-Test blieb rot und wurde als eigenständiger Produktbefund dieser Karte eingeordnet.
 - Berichtigung 2026-11-04 (unabhängige Nachmessung, class-a-verification.md Zeile 1): In frischen isolierten
   Läufen ist der Fehlschlag auf Deiner Hauptlinie UND auf dem Anmelungszweig NICHT reproduzierbar; die
   Klassenentscheidung A war damit überhöht. Der Befund bleibt als offene Sequenz-/Zustandsfrage stehen,
-  Produktänderungen gibt es erst mit reproduziertem Fehler. Lane w132 trägt diese Klärung auf.
+  Produktänderungen gibt es erst mit reproduziertem Fehler. The lane trägt diese Klärung auf.
 
 ## Runde 2026-11-04 (Produktbefund Migrationsrückbau)
 - Die Umgebungsursache (fest kodierte Datenbankadresse) wird auf der Hebelkarte t-20261022-r27-ci-delivery
@@ -145,13 +145,13 @@ ls-remote==head.
   Frage, warum sie auf der Hauptlinie grün und auf dem Zweig rot war, beantwortet.
 - Beweissammlung auf der Platte (rollback-1.md).
 
-## Review-Rueckruf 2026-11-04 (Codex review-1371b, verdict REJECT trotz zwölf grüner Prüfpunkte)
+## Review-Rueckruf 2026-11-04 (Independent review-1371b, verdict REJECT trotz zwölf grüner Prüfpunkte)
 - Die Prüfung ist qualitätsseitig richtig, aber drei Datenbankprüfungen überspringen ohne gesetzte Verbindung
   noch statt zu fehl schlagen, und die Rückbaustufe wird namentlich festgeschrieben.
 - BERICHTIGUNG AN MIR SELBST: die Namensfestschreibung war mein eigener Auftragstext (höchste Stufe aus der
   Liste UND zusätzlich der Name). Die Namensprüfung ist genau die Schwäche, die das Urteil beanstandet; sie
   fliegt raus, die Regel ableitung bleibt.
-- Korrekturrunde = Lane w143 auf demselben Ast; die Überspringung in den drei Dateien gehört zu diesem Feld,
+- Korrekturrunde = The lane auf demselben Ast; die Überspringung in den drei Dateien gehört zu diesem Feld,
   alle anderen Überspringstellen bleiben bei der eigenen Karte (PR #1378), damit keine Doppelung entsteht.
 
 ## Handoff 2026-11-04 (Runde 4, plattenfest nachgemessen)
@@ -165,7 +165,7 @@ ls-remote==head.
   neuen Grundlage sowie auf dem Kandidaten ist dokumentiert.
 - Beweissammlung auf der Platte (rollback-2.md).
 
-## Review-Rueckruf 2026-11-04 (Codex review-1371c, verdict REJECT)
+## Review-Rueckruf 2026-11-04 (Independent review-1371c, verdict REJECT)
 - R1 Kaeltestart: eine erste Geratestation kann sich auf einer leeren安装 nicht anmelden — der Zulasser
   verlangt eine Registerzeile, die der Produktionspfad erst nach erfolgreicher Anmeldung schreibt. Die
   Prüferin hat das mit frischer Datenbank gemessen (vierhundertdrei, null Anlagevorgänge); der bestehende

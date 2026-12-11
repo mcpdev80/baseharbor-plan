@@ -42,7 +42,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-
 
 ## Goal
 
-Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide current, exact ancestry/path-overlap and Hosted-evidence facts so Luna can decide whether any synchronization is still needed.
+Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanced beyond the earlier 0428-363 review. Provide current, exact ancestry/path-overlap and Hosted-evidence facts so Coordinator can decide whether any synchronization is still needed.
 
 
 ## Scope
@@ -82,9 +82,9 @@ Refresh the read-only develop-delta diagnosis for PR #1912 after its head advanc
 
 
 
-## Luna-Disposition nach Handoff 1248 — 2026-12-01
+## Coordinator-Disposition nach Handoff 1248 — 2026-12-01
 
-Flash verifizierte END für w478; die Session ist idle. Die Diagnose ist im Plan-Evidence-Pfad gesichert. Sie belegt PR #1912 Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb`, develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`, Merge-Base `59205b274d004dc7c71bd6e114660e9c73440267`, 7/4 Ahead/Behind und keinen Git-Konflikt. Ein normaler Develop-Merge würde jedoch den gewünschten runnable-parent-Guard semantisch entfernen. 0428-325 wird deshalb bis zu einer gezielten Integrationslösung auf `wait` gesetzt; kein Merge, CI-Rerun oder PR-Edit aus dieser Diagnose. Flash soll den Evidence-Handoff sichern und w478 freigeben.
+Coordinator verifizierte END für Lane; die Session ist idle. Die Diagnose ist im Plan-Evidence-Pfad gesichert. Sie belegt PR #1912 Head `b5155cb7f4a98f434801b3a9e744e1765592e8fb`, develop `96f18baafd6cf25705a6c6c13324ca5de06324a9`, Merge-Base `59205b274d004dc7c71bd6e114660e9c73440267`, 7/4 Ahead/Behind und keinen Git-Konflikt. Ein normaler Develop-Merge würde jedoch den gewünschten runnable-parent-Guard semantisch entfernen. 0428-325 wird deshalb bis zu einer gezielten Integrationslösung auf `wait` gesetzt; kein Merge, CI-Rerun oder PR-Edit aus dieser Diagnose. Coordinator soll den Evidence-Handoff sichern und Lane freigeben.
 
 ## Ablösung — 2026-12-04
 

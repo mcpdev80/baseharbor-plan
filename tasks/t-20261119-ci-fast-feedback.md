@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: ""
-owner: "Codex (CI fast feedback, current chat)"
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: Make CI failures faster to diagnose and give developers a local fast-feedback path. Let a PR add and exercise its own checks…
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1698", "https://github.c
 
 - [x] t-20261119-ci-fast-feedback · CI: fast feedback with safe PR-owned checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** Codex (CI fast feedback, current chat)  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1698](https://github.com/mcpdev80/baseharbor/pull/1698), [baseharbor#1699](https://github.com/mcpdev80/baseharbor/pull/1699)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1698), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44533985742), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1699), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/44535138255), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1700), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/44536707791)  
     <!-- /generated:card -->
@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1698", "https://github.c
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** Codex (CI fast feedback, current chat)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1698](https://github.com/mcpdev80/baseharbor/pull/1698), [baseharbor#1699](https://github.com/mcpdev80/baseharbor/pull/1699)  
 **Source:** 
@@ -47,7 +47,7 @@ Make CI failures faster to diagnose and give developers a local fast-feedback pa
 ## Scope
 
 - In scope: truthful setup/dispatch/test failure reporting; a documented local fast-check command aligned with the quick PR checks; simplify path selection and reporting only where the acceptance criteria preserve existing proof; exact-head required aggregator behavior; same-PR evolution of optional/additional checks; old-base compatibility for lane stacks.
-- Out of scope: broad rewrite, blanket full PR matrix, removing existing required native/runtime proof, stopping Codeman, changing release qualification, or allowing candidate-defined checks to become required for that candidate.
+- Out of scope: broad rewrite, blanket full PR matrix, removing existing required native/runtime proof, stopping the worker pool, changing release qualification, or allowing candidate-defined checks to become required for that candidate.
 
 ## Acceptance
 
@@ -78,8 +78,8 @@ Make CI failures faster to diagnose and give developers a local fast-feedback pa
 
 ## Dependencies and file ownership
 
-- Owned files or areas: BaseHarbor CI planner, PR workflow selection/reporting and associated routing/compatibility tests. Owner: Codex (this chat, CI fast feedback).
-- Shared files: isolate edits in a dedicated worktree; do not modify a file while another active task owns it. The current Codeman work continues; no restart or interruption is needed.
+- Owned files or areas: BaseHarbor CI planner, PR workflow selection/reporting and associated routing/compatibility tests. Owner: review worker (this chat, CI fast feedback).
+- Shared files: isolate edits in a dedicated worktree; do not modify a file while another active task owns it. The current worker-pool work continues; no restart or interruption is needed.
 
 ## Handoff
 
@@ -89,4 +89,4 @@ Make CI failures faster to diagnose and give developers a local fast-feedback pa
 - **Routing and reporting:** tests cover unknown paths, new candidate checks, the trusted base-plan invariant, the old verifier CLI (`--plan`), lane target validation, stale runtime dispatch refs, and setup failures staying distinct from missing receipts. Candidate-added validation runs read-only as advisory and is excluded from `pr_selected_final.needs`. Docker, Podman, and targeted demo dispatches now default to their selected SHA; the Docker receipt verifier only runs after successful preflight and test steps. No native/runtime or release qualification gate was removed.
 - **Cost measurement:** CI-only baseline #1661 run `43929565615` used 5.08 successful runner-minutes across 10 successful jobs; PR #1698 run `44533985742` used 7.83 across 16. The 2.75-minute increase includes EN/DE documentation validations and the advisory job; no runner-time savings are claimed. The gain is local fast feedback, truthful failure causes, and safe same-PR CI evolution. Rulesets remain disabled, so technical merge protection is not claimed.
 - Start with the smallest diagnostic/false-blocker fix, then the local fast-check entry point, then planner/required-check simplification. Do not begin planner changes until both explicit Require invariants above have regression coverage.
-- Record exact changed files, SHA, required-check outcomes, old-base fallback proof, and comparable runner cost. Current baseline: CI audit and current PR checks discussed in Codex chat 2026-11-19; refresh live run/PR facts before editing.
+- Record exact changed files, SHA, required-check outcomes, old-base fallback proof, and comparable runner cost. Current baseline: CI audit and current PR checks discussed in review worker chat 2026-11-19; refresh live run/PR facts before editing.

@@ -7,7 +7,7 @@ areas: []
 release: v0.4.28
 version: ""
 parent: v0.4.28
-owner: coord
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 kanban_summary: "Before the fix, real EnsureRuntime deployment of a workload-only app left the shared Prometheus runtime-sources.json empty, so…"
@@ -26,7 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 
 - [x] t-20261117-workload-only-metrics-source-unregistered · Runtime: deploy of a workload-only app registers no metrics source in shared runtime-sources snapshot #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
-    **Owner:** coord  
+    **Owner:** unassigned  
     **PR:** [baseharbor#1676](https://github.com/mcpdev80/baseharbor/pull/1676)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/workload-only-registration/round-4.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/workload-only-registration/round-3.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/workload-only-registration/review-2.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1676), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/44022175082), [proof 6](https://github.com/mcpdev80/baseharbor/commit/bcae1e8c1261c9e44db03fe285a5d090c532dfcd), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle3-2026-11-16/workload-only-registration/review-3.md)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-w
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** coord  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1676](https://github.com/mcpdev80/baseharbor/pull/1676)  
 **Source:** 
@@ -84,13 +84,13 @@ One or two sentences: the observable outcome.
 ## Handoff
 
 - Current state, branch, PR and evidence links. Newest first.
-- r3-owner: codex (parallel-autorisiert 2026-11-17T04:17Z)
-- 2026-11-17 owner clarified the contract: workload-only runtime identity is logical snapshot metadata, with no invented scrape endpoint; real scrape sources retain normal verification. PR #1676 head `ecfccbb9bb897e3bcd1d4cad8f5559b3a6e23e6c` passed exact-head run [44018836577](https://github.com/mcpdev80/baseharbor/actions/runs/44018836577) and local build/vet/package tests. Review-1 `CHANGES_REQUESTED` is superseded by this explicit owner decision; Codex requested a sequential review-2 against the revised card acceptance. PR is not merged pending review-2.
+- r3-owner: review lane (parallel-autorisiert 2026-11-17T04:17Z)
+- 2026-11-17 owner clarified the contract: workload-only runtime identity is logical snapshot metadata, with no invented scrape endpoint; real scrape sources retain normal verification. PR #1676 head `ecfccbb9bb897e3bcd1d4cad8f5559b3a6e23e6c` passed exact-head run [44018836577](https://github.com/mcpdev80/baseharbor/actions/runs/44018836577) and local build/vet/package tests. Review-1 `CHANGES_REQUESTED` is superseded by this explicit owner decision; review worker requested a sequential review-2 against the revised card acceptance. PR is not merged pending review-2.
 ## contract-ruling (coord 04:5xZ)
 
 Snapshot-only registration ist der gebilligte contract fuer workload-only apps: source erscheint im snapshot-metadata, aber NICHT als scrape-target (file_sd/network/query) — ein erfundener endpoint waere der gemeldete perpetually-down-bug. Evidenz-pflicht: positiver absence-test im generierten file_sd + unveraenderte pruefung echter endpoints. Review hat gegen diesen contract zu pruefen.
 
-## round-4 progress (Codex + Codeman, 2026-11-17)
+## round-4 progress (2026-11-17)
 
 - Product commit `178b8a00aa72acd11c29499038834bdbcc0fb038` pushed to PR #1676 after merging current develop `2581000b5fdb78f4af577fc13ce1205ca32a84e8`.
 - Added Compose network absence coverage for workload-only registration, retained service-app network compatibility coverage, and added a query recorder proving the real endpoint source still reaches verification while the logical workload ID is not queried. Existing provider-network fixture now declares a real metrics source.
@@ -99,4 +99,4 @@ Snapshot-only registration ist der gebilligte contract fuer workload-only apps: 
 
 2026-11-17: snapshot-only contract reviewed; PR #1676 merged at bcae1e8c1261c9e44db03fe285a5d090c532dfcd after exact-head run 44022175082 and REVIEW-3 APPROVE. Full witness in review-3.md.
 
-review-3 APPROVE (akte) + merged 05:16:49Z als bcae1e8c1 (Codex, head-guard; contract: snapshot-only ruling)
+review-3 APPROVE (akte) + merged 05:16:49Z als bcae1e8c1 (review worker, head-guard; contract: snapshot-only ruling)

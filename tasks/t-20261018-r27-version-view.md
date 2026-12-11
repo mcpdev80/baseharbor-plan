@@ -8,7 +8,7 @@ release: v0.4.27
 version: ""
 parent: v0.4.27
 priority: normal
-owner: coord-welle5 (1403d entlassen)
+owner: ""
 kanban_lane: closed
 kanban_summary: "Readable release names/tags and component versions are the primary UI. Show each app/service image repository/tag, resolved…"
 kanban_status: closed
@@ -25,7 +25,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1403"]
 
 - [x] t-20261018-r27-version-view · Versions: show release components source and running state #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** coord-welle5 (1403d entlassen) · **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1403](https://github.com/mcpdev80/baseharbor/pull/1403)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1403)  
     <!-- /generated:card -->
@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1403"]
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-registry-access](t-20261018-r27-registry-access.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261022-r27-ci-delivery](t-20261022-r27-ci-delivery.md)  
 **Required by:** [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-video-proof](t-20261018-r27-video-proof.md)  
-**Owner:** coord-welle5 (1403d entlassen)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1403](https://github.com/mcpdev80/baseharbor/pull/1403)  
 **Source:** 

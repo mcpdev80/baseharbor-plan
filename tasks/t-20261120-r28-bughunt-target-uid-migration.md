@@ -12,7 +12,7 @@ parent: ""
 depends_on: []
 blocked_by: []
 superseded_by: []
-owner: w161-pr0428-161-tuidhunt
+owner: ""
 kanban_status: closed
 kanban_lane: closed
 blocker: ""
@@ -26,7 +26,7 @@ wait_reason: ""
 
 - [x] t-20261120-r28-bughunt-target-uid-migration · target-uid-migration gegen idempotenz pruefen #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/capability #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** w161-pr0428-161-tuidhunt  
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-19/bughunt-target-uid-migration/round-1.md)  
     <!-- /generated:card -->
 
@@ -34,7 +34,7 @@ wait_reason: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Owner:** w161-pr0428-161-tuidhunt  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
