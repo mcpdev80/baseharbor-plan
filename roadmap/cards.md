@@ -17,7 +17,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 331/437 · **Blocked:** 2 · **Waiting:** 20  
+    **Accepted tasks:** 331/437 · **Blocked:** 2 · **Waiting:** 19  
     **Blocker:** [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) — Await Core follow-up 0428-423 for the missing explicit cross-checkout application-attachment path; then continue this card's bounded Demo fixture and Docker/ro…  
     **Blocker:** [t-20261130-0428-292-podman-consent-readiness](../tasks/t-20261130-0428-292-podman-consent-readiness.md) — Existing evidence does not establish a nonce-safe attribution of the opaque Quadlet unit or isolate the readiness cause; the Owner hold prohibits further PR ch…  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
