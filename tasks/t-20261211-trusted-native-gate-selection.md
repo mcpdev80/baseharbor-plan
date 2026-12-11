@@ -15,7 +15,7 @@ kanban_title: 0428-429 · trusted native gate selection
 priority: high
 depends_on: [t-20261201-trusted-base-candidate-gate-routing]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1997"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261211-trusted-native-gate-selection · 0428-429 · CI: trusted branch-independent native-gate selection #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#1997](https://github.com/mcpdev80/baseharbor/pull/1997)  
     **Prerequisites accepted**  
     <!-- /generated:card -->
 
@@ -34,7 +35,7 @@ evidence: []
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261201-trusted-base-candidate-gate-routing](t-20261201-trusted-base-candidate-gate-routing.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#1997](https://github.com/mcpdev80/baseharbor/pull/1997)  
 **Source:** 
 <!-- /generated:links -->
 
