@@ -8,9 +8,9 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
-kanban_summary: Safely hand over completed work and release its execution slot while review and CI continue independently.
+kanban_status: closed
+kanban_lane: closed
+kanban_summary: Outside BaseHarbor product scope; not scheduled for this release
 kanban_title: 0428-354 · safe handoff-based lane
 priority: "high"
 depends_on: []
@@ -19,25 +19,30 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: dropped
 kanban_followup_needed: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/11c42acc9e609e4951a06ff7f39877cd78d58016/tasks/t-20261129-handoff-seat-release.md"]
 ---
 
-- [ ] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/planned #view/ready #area/coordination #area/tooling #kind/task
+- [x] t-20261129-handoff-seat-release · Coordinator: safe handoff-based lane release #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/coordination #area/tooling #kind/task
     <!-- generated:card -->
-    **Priority:** high  
-    **Prerequisites accepted**  
+    **Owner:** unassigned · **Priority:** high  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/11c42acc9e609e4951a06ff7f39877cd78d58016/tasks/t-20261129-handoff-seat-release.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
+
+## Summary
+
+Outside BaseHarbor product scope; not scheduled for this release
 
 ## Goal
 
