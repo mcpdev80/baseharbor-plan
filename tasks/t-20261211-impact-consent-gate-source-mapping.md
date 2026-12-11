@@ -45,33 +45,33 @@ Close the confirmed env-destroy coverage gap so changes to `cmd/baha/application
 
 ## Scope
 
-- In scope, and the complete write set:
-  - `scripts/pr-gate-coverage.json`: add source components for `cmd/baha/application_provider_authorization.go` and `internal/application/provider_preferences.go`, each with exactly the existing surfaces `source.gate.integration.docker.coreless.lifecycle` and `source.gate.integration.podman.coreless.lifecycle`. Existing entries stay untouched; nothing is removed, replaced, or weakened.
-  - Focused regression coverage for the new source rows through the existing CI validation route (`scripts/test_pr_gate_coverage.py`, `scripts/test_pr_gate_plan.py` or their equivalents), no new CI framework.
-  - One follow-up product PR supplements the existing routing structure with the same source-to-gate assignments, proves positive and negative planner selection, and executes its exact new PR-head runs on Docker and rootless Podman (see Required checks).
-- Out of scope: any change to the consent contract, the destroy authorization behavior, gate semantics or workflow definitions; new gate jobs; `.github/workflows/**`; the closed PR #1627; re-opening any accepted acceptance of 0428-226; production status changes (runtime stays retired).
-- `scripts/**` remains a shared owner-scope path: the regular exact-release review and shared-ownership review apply to modification and publication of native source minima (`scripts/pr-native-source-minima.json`) if required, but they do not block this plan card's acceptance or the start of the single product worker after the card is active.
+- The complete write set for one follow-up product PR is:
+  - `cmd/baha/application_provider_authorization.go` and `internal/application/provider_preferences.go` must both be real changed production paths in the qualifying diff. Keep the edits behavior-preserving and limited to the consent and provider-preference code covered by the new mappings. Synthetic paths and edits made solely to touch a file do not qualify.
+  - `scripts/pr-gate-coverage.json` may add one source component per path with exactly the existing surfaces `source.gate.integration.docker.coreless.lifecycle` and `source.gate.integration.podman.coreless.lifecycle`. Bind both components to the existing focused `native/docker/environment-destroy` and `native/podman/environment-destroy` checks through their `source_components` lists. Preserve all existing mappings and gate definitions.
+  - `scripts/pr-native-source-minima.json` may add the two exact path entries with those same surfaces. The existing independent exact PR/base/head approval, regular exact-release review and shared-owner review apply to those additions.
+  - `scripts/test_pr_gate_coverage.py` and `scripts/test_pr_gate_plan.py` are the permitted files for focused Planner regressions through the existing validation route.
+- The named script files are the only shared script paths in scope. Consent and destroy authorization behavior, the existing `TestEnvironmentDestroyNativeLifecycle` test and fixtures, gate jobs and semantics, workflow definitions, and the CI framework are outside the write set. Preserve merged PR #1627, 0428-226 acceptance evidence and production's runtime-retired status.
 
 ## Acceptance
 
-- The candidate diff contains exactly the catalog/coverage registration and its focused regression coverage and no other paths.
-- A change to either gap file resolves both existing coreless-lifecycle gate surfaces through the existing planner; an unrelated change does not newly select them (prove positive selection and negative non-selection).
+- The candidate diff contains both qualifying production changes, their narrowly scoped catalog and native-minimum registrations, and focused Planner regressions within the write set above.
+- Prove that a change to either qualifying source file independently resolves both existing coreless-lifecycle surfaces and selects both focused environment-destroy checks through the existing Planner. Prove that a catalog-only diff or an unrelated change does not newly select the pair.
 - The exact PR head SHA is recorded for every claimed run, with the actual run URL and outcome. The follow-up product PR's exact new head runs must really execute the Docker and rootless Podman coreless-lifecycle gates; for these gates `TestEnvironmentDestroyNativeLifecycle` must actually execute (not skip) and pass on that exact head, independently for both runtimes. Missing, skipped, failed, or head-mismatched execution blocks acceptance.
 - Existing 0428-226 acceptance artifacts (PR #1627 merge `acc343239681feb235a33cf00c8ea754c537291f`, its evidence, and the keeper #2 test-expectation resolution) remain preserved and untouched.
 
 ## Required checks
 
-- **Test binding (normal, auto-discovered):** the existing CI validation route owns the catalog regressions; changed `scripts/pr-*` inputs select the existing `scripts/test_pr_*.py` coverage/planner tests. No new test or check definition.
+- **Test binding (normal, auto-discovered):** the existing `pr-planner-tests` selected check runs the focused coverage and Planner regressions in the permitted test files when the changed Planner inputs or regression paths select that check. Record the exact regression IDs and prove the candidate's diff selects and executes them.
 - Run `scripts/ci-fast-check.sh` before publishing the candidate.
-- On the exact reviewed candidate head run the applicable selected checks, including `PR Selected Checks`; record SHA -> check -> run URL -> outcome. The native coreless-lifecycle evidence is part of the product candidate's head run, not claimed from the catalog-only tree.
-- Docker and rootless Podman each require independent live evidence at the same exact head; unit fakes do not replace native runtime evidence.
+- On the exact reviewed product candidate, run the applicable selected checks, including `PR Selected Checks`. Record the PR head SHA, any CI integration SHA, and test → check/gate → changed-path trigger → run URL and execution outcome. The two qualifying source paths must select the existing environment-destroy checks.
+- Require independent live evidence for `TestEnvironmentDestroyNativeLifecycle` in both the Docker and rootless Podman jobs on that same exact product head.
 
 ## Dependencies and scope
 
-- Precondition for dispatch: this plan card merged and active; then one product worker opens one new product PR. Ready/plan-merge comes before the product worker starts.
-- Trust boundary: the candidate cannot make its own source mapping trusted beyond the regular exact-release review; shared `scripts/**` ownership applies to modification and publication as usual.
-- First step: inspect the existing source rows in `scripts/pr-gate-coverage.json` for the env-destroy family (`source.cmd.baha.env.destroy*`) and mirror their shape for the two gap files, then add the regression cases in the existing validation tests.
+- Product implementation and product CI may start only after the corrected card is merged to Plan `main` and actively redistributed to a product worker under a separate dispatch. The Plan change and Plan PR authorize only publication of the corrected scope.
+- Use the existing trusted Planner and exact PR/base/head approval path for the two native-minimum additions. Review and approval of the product candidate remain separate from publishing this card.
 
 ## Public status history and evidence
 
 - 2026-12-11: Created as the follow-up disposition of 0428-226 after PR #1627 merged and keeper #2 was resolved in #1627 as a test-expectation fix. The remaining confirmed coverage gap is the missing source-to-gate mapping for `cmd/baha/application_provider_authorization.go` and `internal/application/provider_preferences.go` against the existing Docker and rootless Podman coreless-lifecycle gates.
+- 2026-12-11: Professor X approved both production paths as qualifying changes for the source mappings, together with the focused Planner regressions. Acceptance continues to require passing live Docker and rootless Podman executions on the same product candidate head.
