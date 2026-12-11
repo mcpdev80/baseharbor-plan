@@ -15,7 +15,7 @@ kanban_status: planned
 kanban_title: "0429-010 · reconcile old PRs, tasks and"
 priority: high
 depends_on: []
-repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
+repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
@@ -46,7 +46,8 @@ Reconcile previous-release leftovers before new development.
 
 ## Scope and acceptance
 
-- Read current remote PRs, task claims, branches, release evidence and running CI across BaseHarbor, Demo, Console, Connector and this plan repository.
+- Inventory current remote PRs, task claims, branches, release evidence and relevant CI across BaseHarbor, Demo and Plan, as applicable.
+- Preserve existing read-only Console and Node Connector reports as historical evidence. Exclude both archived repositories from active cleanup and release blockers.
 - Close or supersede obsolete PRs/tasks only with an integration or explicit-obsolescence reference. Preserve genuinely active/future work and owner claims; no blanket deletion of unmerged code.
 - Delete incorporated temporary branches. Preserve maintained tracks, immutable tags, approval/candidate refs and evidence still needed by release verifiers; apply existing artifact-GC retention rules.
 - Publish a concise kept/removed/deferred inventory with reasons on planning main. No product changes, release or task acceptance is implied by cleanup.
