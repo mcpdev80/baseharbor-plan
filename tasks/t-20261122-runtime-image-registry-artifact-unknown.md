@@ -8,8 +8,9 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
+superseded_by: t-20261211-0428-249-postmerge-qualification
 kanban_summary: ""
 kanban_title: 0428-249 · light-runtime blob unknown
 priority: high
@@ -19,25 +20,25 @@ prs: ["mcpdev80/baseharbor#1812", "mcpdev80/baseharbor#1837", "mcpdev80/baseharb
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor-demo/pull/175", "https://github.com/mcpdev80/baseharbor/actions/runs/45944501306", "https://github.com/mcpdev80/baseharbor/actions/runs/46951656715", https://github.com/mcpdev80/baseharbor-demo/pull/179, https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380, https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685, https://github.com/mcpdev80/baseharbor/actions/runs/47239510691, https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097]
+resolution: superseded
+evidence: [https://github.com/mcpdev80/baseharbor/pull/1812, https://github.com/mcpdev80/baseharbor/commit/050379070fe8bebccbad4a3528e2b2e7078a7742, https://github.com/mcpdev80/baseharbor/pull/1837, https://github.com/mcpdev80/baseharbor/commit/f7540e591609e0db6453e9b690fbb5d6686448a2, https://github.com/mcpdev80/baseharbor/actions/runs/47239510691, "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md", "https://github.com/mcpdev80/baseharbor-demo/pull/175", "https://github.com/mcpdev80/baseharbor/actions/runs/45944501306", "https://github.com/mcpdev80/baseharbor/actions/runs/46951656715", https://github.com/mcpdev80/baseharbor-demo/pull/179, https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380, https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685, https://github.com/mcpdev80/baseharbor/actions/runs/47239510691, https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097]
 kanban_scope: [.github/workflows/pre-release-runtime-suite.yml]
 kanban_acceptance: ["Continue only PR #1812 at its freshly observed head. Refresh develop and PR head before editing; preserve the one-file workflow boundary and the two approved runtime image archive reloads.", "Integrate current develop with a normal forward-only merge and push normally. Do not force-push, modify ci.yml, edit scripts, or add an optional-binary/build-from-source fallback.", "Run all 14 authorized Docker and Podman Light gates plus PR Selected Checks on the exact final PR head. Every required check must succeed on that head; skipped, failed, stale, or missing evidence blocks handoff.", "Record the exact head, base SHA, changed-file list, required-check results, and run URLs in the handoff. Do not merge or accept the PR."]
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/planned #view/ready #area/ci #area/testing #kind/bug
+- [x] t-20261122-runtime-image-registry-artifact-unknown · Light-runtime blob/manifest unknown root cause is not a scripts publish gap, it is .github workflow ordering plus a dangling acceptance.sh reference (owner decision) #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/testing #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46951656715), [proof 5](https://github.com/mcpdev80/baseharbor-demo/pull/179), [proof 6](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380), [proof 7](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1812), [proof 2](https://github.com/mcpdev80/baseharbor/commit/050379070fe8bebccbad4a3528e2b2e7078a7742), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1837), [proof 4](https://github.com/mcpdev80/baseharbor/commit/f7540e591609e0db6453e9b690fbb5d6686448a2), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/planpr-backlog-disposition.md), [proof 7](https://github.com/mcpdev80/baseharbor-demo/pull/175), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/45944501306), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/46951656715), [proof 10](https://github.com/mcpdev80/baseharbor-demo/pull/179), [proof 11](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380), [proof 12](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47236135380/job/144715649685), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691/job/144727321097)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** superseded  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-release-candidate-testonly-binary](t-20261124-r28-release-candidate-testonly-binary.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837), [baseharbor-plan#182](https://github.com/mcpdev80/baseharbor-plan/pull/182)  
 **Source:** 
@@ -244,3 +245,8 @@ Prepared for dispatch: all card dependencies accepted, no open product PR, no ac
 > Run 47239510691 verified the new Demo pin. Policy, Connectivity, Reconciliation and Full Destroy failed on Docker and Podman. Diagnose these failures before repeating the 14 Light gates and PR Selected Checks.
 
 Acceptance remains governed by this card's acceptance criteria; this note claims no acceptance.
+
+
+## Superseded after product PR merges — 2026-12-11
+
+PR #1812 merged at head `635ef638a286ce3862b3d431053ed6fa942c3f81` (merge commit `050379070fe8bebccbad4a3528e2b2e7078a7742`); its final listed product diff is `.github/workflows/pre-release-runtime-suite.yml` (+20/-0). PR #1837, which adds the fourteen v0.4.28 Docker/Podman Light gates to the required catalog, merged at `d57a8253b478f461e616d5058c42331d50c4662e` (merge commit `f7540e591609e0db6453e9b690fbb5d6686448a2`). The original acceptance required all fourteen gates and PR Selected Checks to pass on the exact final #1812 head and explicitly prohibited merging/accepting that PR. The historical exact-head qualification report [47239510691](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691) records failures; GitHub currently returns no workflow runs or checks for merged head `635ef638a286ce3862b3d431053ed6fa942c3f81`. Therefore this card is closed as superseded, not accepted. The follow-up 0428-432 is held pending owner authorization for post-merge qualification; no product worker or CI is authorized.
