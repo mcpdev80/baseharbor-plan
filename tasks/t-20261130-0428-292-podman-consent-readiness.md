@@ -8,43 +8,52 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: blocked
+kanban_lane: blocked
 kanban_summary: The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test.…
 kanban_title: 0428-360 · diagnose Podman consent
 priority: critical
 depends_on: []
-parallel_with_cards: [0428-292]
+blocked_by: [t-20261211-podman-unit-attribution-review]
+kanban_owner_hold: true
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1918]
+prs: []
 sources: []
-blocker: ""
+blocker: "Existing evidence does not establish a nonce-safe attribution of the opaque Quadlet unit or isolate the readiness cause; the Owner hold prohibits further PR changes and CI pending a concrete evidence-backed disposition."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46904885203", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46912053011"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46492820308", "https://github.com/mcpdev80/baseharbor/actions/runs/46904885203", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md", "https://github.com/mcpdev80/baseharbor/pull/1918", "https://github.com/mcpdev80/baseharbor/actions/runs/46912053011"]
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [ ] t-20261130-0428-292-podman-consent-readiness · 0428-292: diagnose Podman consent readiness #task #release/v0-4-28 #status/blocked #view/blocked #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** critical  
-    **PR:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46904885203), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1918,https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46912053011)  
+    **Blocker:** Existing evidence does not establish a nonce-safe attribution of the opaque Quadlet unit or isolate the readiness cause; the Owner hold prohibits further PR changes and CI pending a concrete evidence-backed disposition.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46492820308), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46904885203), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v3.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-360-diagnosis-v4.md), [proof 6](https://github.com/mcpdev80/baseharbor/pull/1918), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/46912053011)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** blocked  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Blocker follow-ups:** [t-20261211-podman-unit-attribution-review](t-20261211-podman-unit-attribution-review.md)  
 **Priority:** critical  
-**PRs:** [baseharbor#1918](https://github.com/mcpdev80/baseharbor/pull/1918)  
+**PRs:** none  
 **Source:** 
 <!-- /generated:links -->
 
 ## Goal
 
 The focused rootless Podman remote-consent test reaches application readiness and cleans up only resources created by that test. The candidate digest confirmation, actual remote apply and refusal/no-mutation guarantees remain intact.
+
+## Current disposition — 2026-12-11
+
+[PR #1918](https://github.com/mcpdev80/baseharbor/pull/1918) closed unmerged on 2026-12-06 at `d771b51674c43f65373d4797fcce350b9d4e4443`; it is historical evidence, not an active candidate. The accepted 0428-292 integration does not establish the missing Podman diagnosis for this historical candidate. The Ready note below was premature and is superseded. The Owner hold against further PR changes and CI remains in force, including for any replacement PR; creating one does not lift it.
+
+The next required step is [0428-431](t-20261211-podman-unit-attribution-review.md), a separate read-only examination of the pinned Connector unit generator and existing run artifacts: identify whether an opaque unit can be associated uniquely with the test invocation using a nonce-safe signal, and identify the existing journal or container-history evidence needed to distinguish failed activation from a started-then-removed container. Cite exact source revision and evidence; explicitly report unavailable signals. The accepted [0428-419 review](../evidence/2026-12-02/0428-419-podman-root-cause.md) and subsequent exact-head results already establish the current gap and must not be repeated as fresh work. If existing evidence cannot resolve it, an explicit Owner decision must authorize the precise additional diagnostic signal, write scope and CI execution before any implementation or run. A separate evidence-backed scope decision is required before editing `cmd/baha/app_remote_lifecycle.go` or Connector code. No executable correction is currently authorized.
+
+The scope, acceptance and check requirements below remain historical requirements for a future authorized candidate; references to the open PR, push instructions, ownership and earlier permissions are superseded by this disposition and the later Owner hold.
 
 ## Scope
 
