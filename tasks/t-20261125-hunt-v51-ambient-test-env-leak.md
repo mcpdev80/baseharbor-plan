@@ -8,14 +8,15 @@ release: v0.4.27
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
+progress_source: symphony
 kanban_summary: "Every raw os.Setenv call in a test.go file carries a paired restore (t.Setenv, defer os.Setenv, or os.Unsetenv), so no ambient…"
 kanban_title: 0428-331 · Ambient os.Setenv leaks
 priority: normal
 depends_on: [t-20261017-release-0-4-27-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#1968"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,10 +24,10 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/47284034704", "https://github.com/mcpdev80/baseharbor/actions/runs/47288120835", "https://github.com/mcpdev80/baseharbor/actions/runs/47292137473"]
 ---
 
-- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/planned #view/ready #area/lifecycle #area/test-isolation #kind/task
+- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/active #view/active #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Priority:** normal  
+    **PR:** [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47292137473)  
     <!-- /generated:card -->
 
@@ -36,12 +37,11 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.c
 <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
-**Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -125,3 +125,7 @@ The revised public head is `85a8e7906acc56e7965a4c8459363a621f547c33`, based on 
 ## Development reset disposition
 
 [#1892](https://github.com/mcpdev80/baseharbor/pull/1892) was closed unmerged at `e67f86d6270962be6f035a19cf587bf380f20f95`. Six test files included an almost 2,000-line AST audit. [Exact run 47292137473](https://github.com/mcpdev80/baseharbor/actions/runs/47292137473) failed the aggregate, both Core-less lifecycle jobs and the Native OTLP handoff. The repeat-destroy fixture expected retired wording and the OTLP failure has no proven connection to the environment-isolation change. The card returns to Planned without an owner or candidate. Keep the environment restoration and asynchronous-write regressions as the basis of a focused replacement.
+
+## In Progress — 2026-12-11
+
+Public status moves from Planned to In Progress: implementation has begun against this card's public scope in product PR [mcpdev80/baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) (open; all PR checks green at head `13721b5f06d2f2795c5eec888eabc5125a7080f6`). The PR branch currently carries a merge conflict against the base branch; resolving it is part of the ongoing implementation work. No review completion, acceptance or integration is claimed.
