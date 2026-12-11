@@ -10,7 +10,7 @@ parent: v0.4.28
 owner: ""
 kanban_status: planned
 kanban_lane: planned
-kanban_summary: "Register unified command tree. Follow the owner working brief, command mapping and code entry index; revalidate current develop…"
+kanban_summary: Register the unified CLI tree and preserve the behavior of legacy invocations through the agreed compatibility period. Reconcile…
 kanban_title: 0428-069 · Register unified command tree
 priority: high
 depends_on: [t-20261114-r28-cli2-app-data, t-20261114-r28-cli2-app-export, t-20261114-r28-cli2-app-interact, t-20261114-r28-cli2-app-status, t-20261114-r28-cli2-context-shell, t-20261114-r28-cli2-source-pull, t-20261114-r28-cli2-wizard-env, t-20261114-r28-cli2-wizard-platform]
@@ -22,7 +22,7 @@ wait_reason: ""
 resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
-kanban_acceptance: ["On current develop, map the unified command-tree registration and legacy routing seams in cmd/baha/commands.go and related shared help/parser registration without editing them.", "Inventory existing help, completion, CLI/JSON/MCP parity tests relevant to the integration card; record exact paths and the existing CI route/trigger, plus conflicts reserved to this card or other owners.", "Keep all dependencies, including 0428-064 and 0428-066, unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_acceptance: ["Pin Core develop and map the existing legacy command paths and flags to their handlers, safety boundaries, proposed destinations, and existing check routes.", "Keep app-data and environment-wizard entries pending until 0428-064 and 0428-066 are accepted. Require a reviewed candidate for shared registration, help, completion, command indexes, and machine parity."]
 ---
 
 - [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
@@ -43,31 +43,38 @@ kanban_acceptance: ["On current develop, map the unified command-tree registrati
 
 ## Goal
 
-Register unified command tree. Follow the [owner working brief](../evidence/cli-redesign-20261114/brief.md), [command mapping](../evidence/cli-redesign-20261114/command-map.md) and [code entry index](../evidence/cli-redesign-20261114/code-entry-index.md); revalidate current `develop` and the owner-approved contract. This task is a bounded slice of existing umbrella `t-20261114-r28-cli-command-semantics`, not a second independent product.
+Register the unified CLI tree and preserve the behavior of legacy invocations through the agreed compatibility period. Reconcile current Core `develop` with the [owner working brief](../evidence/cli-redesign-20261114/brief.md), [command mapping](../evidence/cli-redesign-20261114/command-map.md), [code entry index](../evidence/cli-redesign-20261114/code-entry-index.md) and [reviewed contract](../evidence/cli-redesign-20261114/contract/cli-command-contract-v1.md). This is the shared-registration slice of the [CLI redesign](t-20261114-r28-cli-command-semantics.md).
 
 ## Scope
 
-Single owner integrates top-level app/env/target/context/platform/access/system tree and all old command routing; no unannounced semantic remap. Include compat and deprecation agreed in contract.
+The independently startable step is a read-only routing baseline. Keep its written results in this planning card. Pin Core `develop` and inventory the currently shipped command paths and flags from `cmd/baha/testdata/cli-help-golden.txt`, `cmd/baha/commands.go` and `cmd/baha/completion.go`. Use `cmd/baha/machine_coverage.go` to distinguish machine operations from CLI-only presentation. Record the current handler, target or environment selection, mutation and consent boundary, proposed destination, and source or check for each entry. Mark pending handlers and unresolved compatibility or deprecation decisions explicitly.
+
+Start with the three destructive paths at the [verified Core baseline](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/cmd/baha/commands.go). Root `baha destroy` calls `runtimeDestroyCommand` for the whole installation. `baha app destroy` is registered by `configuredApplicationCommand` and dispatches to `appDestroyCommand` for a single application. `baha env destroy` is registered by `envDestroyCommand`, scopes impact to the selected environment, defaults to keeping data, and requires separate consent for deletion. Use these as the first entries in the baseline before expanding to the remaining legacy routes.
+
+After the prerequisites and applicable contract decisions are settled, integrate the top-level `app`, `env`, `target`, `context`, `platform`, `access` and `system` tree with one shared-registration owner.
 
 ## Entry points and ownership
 
-- Starting points: `cmd/baha/commands.go; CLI shared registration/help; machine registry only via coordination`. Verify exact current lines before changing files.
-- Own only this slice and its dedicated tests; coordinate shared file writes and interface changes through the coordinator. `cmd/baha/commands.go`, shared parser/machine registry, `.github/**`, release notes and generated indexes are reserved for their respective integration/CI owners. Do not edit another worker's reserved files concurrently.
-- One task/branch/PR per worker. Stop when dependency or safe behavior is undecided; do not guess or quietly weaken policy. No Console/Node Connector public repo implementation.
+- Bound the later product diff to registration in `cmd/baha/commands.go` and `cmd/baha/app.go`, shared help/completion, their dedicated tests and generated help/command indexes. Coordinate any parser or `cmd/baha/machine_coverage.go` change with its owner on the exact candidate. Handler and domain implementations, workflow changes and release notes belong to their respective owners.
+- [0428-064](t-20261114-r28-cli2-app-data.md) owns the app-data and TLS behavior. Core currently registers `app env`, `app creds`, `app secret` and `app tls` separately. The accepted app-data handlers and their coverage are required before wiring those destinations.
+- [0428-066](t-20261114-r28-cli2-wizard-env.md) owns environment wizard and app setup behavior. [Core PR #1999](https://github.com/mcpdev80/baseharbor/pull/1999) changes `cmd/baha/commands.go`, `cmd/baha/app.go` and `cmd/baha/machine_coverage.go`. At head `207685a88c211f2c991bcacb569e38ca8d33bdb8`, [PR · Trusted Plan](https://github.com/mcpdev80/baseharbor/actions/runs/48875179658/job/150301866598) failed because the native minima changes require independent exact PR/base/head approval. Selected native checks were skipped. Use the accepted integration commit to settle the shared registrations.
+- [0428-070](t-20261114-r28-cli2-cli-docs.md) owns its EN/DE existing-command guidance and examples independently. Defer shared help, completion and the final command indexes to the integrated tree.
 
 ## Acceptance
 
-Enumerate every old help path and flag; new grammar and guided entry, CLI/JSON/MCP parity and noninteractively exact behavior, no destructive misrouting; completion and help tests.
+The baseline identifies verified existing behavior, candidate-only destinations and unresolved decisions with sources. The full integration remains waiting on the eight prerequisites above. Six are accepted and integrated. The app-data and environment-wizard entries require their accepted handlers before full command-tree acceptance.
+
+For final acceptance, every legacy help path and flag has an explicit disposition. Verify the unified grammar, guided entry, completions, generated help/indexes and parity of supported CLI/JSON/MCP operations on the exact candidate. Exercise the destructive paths with scope and consent assertions, including actionable noninteractive errors and unchanged state on denial. Record any intentionally CLI-only behavior in the command coverage inventory. Any compatibility change with an unresolved disposition requires a recorded decision before wiring it.
 
 - Preserve authorization, ownership, consent, plan/preflight/apply/verify and semantic parity across supported interfaces. Unimplemented/unverified capabilities must be explicit; no secret values in Git, logs, audit or normal machine output.
 - Use English CLI UX and actionable guided/noninteractive failures. Apply owner rule: as little as possible, as much as necessary.
 
 ## Required checks and handoff
 
-- Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
-- Map every added/changed test to an existing CI check or native gate and its trigger. If routing is missing, coordinate with the CI owner and block acceptance until actual execution is proven. No parallel CI framework or indiscriminate full matrix.
-- Handoff exact branch/PR/commit, tests → check/gate → trigger → actual result, remaining gaps, dependencies and shared-file conflicts. review worker/Owner-delegated Maintainer reviews and merges only after actual checks; never claim an independent review that did not occur. No release/tag authorized.
+- **Test binding (contract/REQUIRED-set).** Put any added or changed Go contract tests that protect this card's acceptance invariants in `REQUIRED_CLIENT_TESTS` in `scripts/pr-go-unit-shard.py` in the same product PR. Ordinary unit tests use package discovery. The read-only baseline introduces no tests and runs no product checks.
+- Existing `./cmd/baha` seams include `TestCLIHelpGoldenMatchesEveryExecutableHelpInvocation` (`help_golden_invocation_test.go`, checked-in golden file), `TestCompletionAfterSubcommandSpaceReturnsChildren` (`completion_test.go`), `TestMachineDocumentationTracksRegistryAndCommandTree` (`machine_documentation_test.go`, checked-in generated reference), and `TestCorelessPlanCLIJSONMCPParityAndStableIdentity` (`app_coreless_machine_test.go`, local Core-less fixture). Verify that the trusted plan for a non-draft develop PR selects `PR · Go unit` for these command-tree changes. The generic `cli-guided-tests` route only runs `^TestGuided`. The [trusted selector](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/scripts/pr-gate-plan.py#L1352) treats shared registration/execution changes as mixed source requiring independent diff review.
+- Preserve the [existing native mappings](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/scripts/pr-gate-coverage.json). Help golden source changes select both data-capabilities gates. The environment destroy registration seam has both Core-less lifecycle integration gates and `TestEnvironmentDestroyNativeLifecycle`. Recheck the exact changed paths and triggers against the trusted plan, including any affected native behavior or cross-repository qualification. Record test → check/gate → trigger → actual execution result at the exact candidate SHA before acceptance.
 
 ## Handoff
 
-Planned and unassigned. No product implementation or acceptance yet.
+The read-only baseline can advance while integration waits. Use reviewed heads, successful mandatory checks and verified merge witnesses to record prerequisite and integration acceptance.
