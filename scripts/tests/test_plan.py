@@ -213,9 +213,9 @@ class PlanTests(unittest.TestCase):
         f.finish()
         self.assertCheckFails(f, "witness does not prove a merge")
 
-    def _published_review(self, *, bind_head=True):
+    def _published_review(self, *, bind_head=True, status="review"):
         f = self._witness_fixture()
-        note = self._pending_review_note()
+        note = self._pending_review_note().replace("kanban_status: review", f"kanban_status: {status}")
         if bind_head:
             note = note.replace('prs: ["mcpdev80/baseharbor#930"]',
                                 'prs: ["mcpdev80/baseharbor#930"]\n'
@@ -228,13 +228,13 @@ class PlanTests(unittest.TestCase):
                         "-c", "user.email=test@example.invalid", "commit", "-qm", "base"], check=True)
         return f
 
-    def test_direct_closed_transition_requires_matching_reviewed_head(self):
+    def test_direct_closed_transition_requires_matching_merged_head(self):
         f = self._published_review()
         (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note())
         records = self._witness_records("merged")
         records["mcpdev80/baseharbor#930"]["head_sha"] = "c" * 40
         self._write_witness_store(f, records)
-        self.assertCheckFails(f, "witness does not match the reviewed head")
+        self.assertCheckFails(f, "witness does not match the merged head")
         self._write_witness_store(f, self._witness_records("merged"))
         code, out = f.checked()
         self.assertEqual(code, 0, out)
@@ -243,13 +243,26 @@ class PlanTests(unittest.TestCase):
         f = self._published_review()
         (f.dir / "tasks/core-1-x.md").write_text(
             self._historical_accepted_note().replace('prs: ["mcpdev80/baseharbor#930"]', "prs: []"))
-        self.assertCheckFails(f, "cannot add or remove reviewed PRs")
+        self.assertCheckFails(f, "cannot add or remove linked PRs")
 
-    def test_acceptance_cannot_bind_reviewed_head_for_the_first_time(self):
-        f = self._published_review(bind_head=False)
+    def test_acceptance_can_record_merged_head_without_prior_review_state(self):
+        f = self._published_review(bind_head=False, status="active")
         (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note())
         self._write_witness_store(f, self._witness_records("merged"))
-        self.assertCheckFails(f, "merge_heads must match the published review")
+        code, out = f.checked()
+        self.assertEqual(code, 0, out)
+
+    def test_acceptance_without_prior_review_still_rejects_unmerged_pr(self):
+        f = self._published_review(bind_head=False, status="active")
+        (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note())
+        self._write_witness_store(f, self._witness_records("unmerged-closed"))
+        self.assertCheckFails(f, "witness does not prove a merge")
+
+    def test_acceptance_cannot_substitute_another_merged_pr(self):
+        f = self._published_review(bind_head=False, status="active")
+        (f.dir / "tasks/core-1-x.md").write_text(self._historical_accepted_note(number=931))
+        self._write_witness_store(f, self._witness_records("merged", number=931))
+        self.assertCheckFails(f, "cannot add or remove linked PRs")
 
     def test_acceptance_cannot_move_a_scoped_card_out_of_the_release(self):
         f = self._published_review()

@@ -14,7 +14,7 @@ sessions or temporary execution failures.
 | **In Progress** (`active`) | Implementation of the public product outcome has begun. |
 | **Review** (`review`) | The complete public outcome is ready for acceptance and its required review/checks are running or complete. A linked PR is required. |
 | **Blocked** (`blocked`) | A relevant product blocker prevents progress and has a concrete linked product follow-up or an explicit Owner decision. Internal retries, worker changes, runner capacity and temporary technical failures do not qualify. |
-| **Done** (`closed`) | Acceptance criteria and mandatory checks passed, acceptance was authorized, and the reviewed change was integrated. A merge witness and HTTPS evidence are required. |
+| **Done** (`closed`) | The reviewer completes the review and required checks, merges the linked product PR, and records Done with merge evidence. No second review or separately published Review state is required after merge. |
 
 For a public card represented by multiple Symphony work packages, publish the
 aggregate product milestone: Planned until required implementation has begun;
