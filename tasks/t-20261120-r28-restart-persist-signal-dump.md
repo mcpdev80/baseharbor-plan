@@ -53,21 +53,32 @@ This is the first implementation card for the restart-persistence slice. Its
 single outcome is to preserve `MetricsSource` metadata through persistence and
 prove that a fresh process reloads the same persisted signals.
 
+The historical diagnosis was made against develop `f5284f4b`; do not carry its
+line numbers, state assumptions or findings forward as current facts. Before
+source work, reconcile the current `develop` checkout with merged PR #1855 and
+re-trace registration, persistence, reload/filter and key behavior. Rebuild the
+fixture from that current source while retaining the post-0428-078 schema
+witness below.
+
 ## Acceptance
 
-1. One product PR contains both the fix and its focused regression. A
+1. Start by reconciling current `develop` with merged PR #1855 at head
+   `71a770f270ae0359f8597f22d3d5d26801154205` (merge
+   `8141ea8f3096624db2027826f10b4f3c66863442`) and re-confirm the persistence
+   path. Do not reuse historical `f5284f4b` facts as current evidence.
+2. One product PR contains both the fix and its focused regression. A
    `MetricsSource` round-trip retains `Kind`, `Protocol`, `Mode` and
    `SemanticConvention`.
-2. A parent test registers/persists signals, starts a fresh subprocess with the
+3. A parent test registers/persists signals, starts a fresh subprocess with the
    same `BASEHARBOR_STATE_DIR`, and compares the persisted/reloaded
    `(id, kind, provider, class, scope, target)` multiset for exact equality,
    with no missing or duplicate entries.
-3. The fixture uses the post-0428-078 schema pinned to product head
+4. The fixture uses the post-0428-078 schema pinned to product head
    `71a770f270ae0359f8597f22d3d5d26801154205` (merge
    `8141ea8f3096624db2027826f10b4f3c66863442`). It does not rely on in-memory
    state or sleeps. Include a negative or otherwise discriminating regression
    that fails on the current lossy round-trip.
-4. Record each required test as test → check/gate → trigger → execution result
+5. Record each required test as test → check/gate → trigger → execution result
    at the exact candidate SHA. Missing, skipped or failing mandatory coverage is
    not acceptance.
 
@@ -97,6 +108,14 @@ remain narrowly in that test file. No other product files are in scope.
 schema. Complete 0428-189 before any 0428-190/191/193/194 source work because
 those cards overlap `internal/observability/registry.go`. Do not change their
 cards, holds or stops. 0428-192 is already closed/accepted and remains unchanged.
+
+After this card is accepted, serialize the remaining overlapping source slices
+in this order: 0428-190 (empty or foreign target acceptance), then 0428-191
+(partial provider registration), then 0428-193 (divergent Update and
+UpdateSignal write paths), then 0428-194 (prune key too coarse). Each depends
+on the merged post-078 schema and must wait for the previous slice to be
+accepted; rebase onto current `develop` before starting each one. This note
+does not change those cards or authorize their source work in this PR.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
