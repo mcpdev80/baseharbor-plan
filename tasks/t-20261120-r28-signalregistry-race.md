@@ -15,19 +15,22 @@ kanban_title: 0428-192 · concurrent writes survive
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2002"]
+merge_heads: ["mcpdev80/baseharbor#2002@920d2f079b6cf57d37ee8a8a2ed6406129af2961"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2002", "https://github.com/mcpdev80/baseharbor/commit/5d7cbe35e16f909d0e8f27b830db0b0d104ef9c6", "https://github.com/mcpdev80/baseharbor/actions/runs/49017041453"]
 kanban_scope: ["internal/observability/registry_test.go"]
 kanban_acceptance: ["Coordinate concurrent UpdateSignal and ReconcileMatching calls against one temporary registry, writing distinct sources with disjoint ownership.", "Every write returns nil. After all writers finish, ListAll returns nil error and contains every written source exactly once, independent of write order.", "TestConcurrentSignalRegistryWritesPreserveDistinctSources runs under the existing affected Go package selection for ./internal/observability."]
 ---
 
 - [ ] t-20261120-r28-signalregistry-race · Prove that concurrent signal registry writes preserve distinct sources. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
+    **PR:** [baseharbor#2002](https://github.com/mcpdev80/baseharbor/pull/2002)  
     **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2002), [proof 2](https://github.com/mcpdev80/baseharbor/commit/5d7cbe35e16f909d0e8f27b830db0b0d104ef9c6), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49017041453)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +38,7 @@ kanban_acceptance: ["Coordinate concurrent UpdateSignal and ReconcileMatching ca
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2002](https://github.com/mcpdev80/baseharbor/pull/2002)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -81,6 +84,25 @@ The gap is test coverage for survival of concurrent writes. [Shared writer and g
   executed pass at the exact Core candidate SHA.
   [PR · Affected Go packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/.github/workflows/ci.yml#L1633-L1665)
   [PR · Go unit · packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/scripts/pr-go-unit-shard.py#L143-L157)
+
+## Acceptance and integration evidence
+
+The product change was accepted on reviewed head
+`920d2f079b6cf57d37ee8a8a2ed6406129af2961`.
+Core PR #2002 merged that head into `develop` at
+`5d7cbe35e16f909d0e8f27b830db0b0d104ef9c6`.
+[Core PR #2002](https://github.com/mcpdev80/baseharbor/pull/2002)
+[Merge commit](https://github.com/mcpdev80/baseharbor/commit/5d7cbe35e16f909d0e8f27b830db0b0d104ef9c6)
+
+`TestConcurrentSignalRegistryWritesPreserveDistinctSources` uses a shared
+temporary `BASEHARBOR_STATE_DIR` on Linux. The change to
+`internal/observability/registry_test.go` on the non-draft PR against
+`develop` selected `./internal/observability` in **PR · Affected Go packages**.
+The check ran the full package with `-count=1` and passed at the exact
+reviewed head. The test is auto-discovered and contains no skip path.
+**PR Selected Checks** also passed on that run.
+[Affected Go packages job](https://github.com/mcpdev80/baseharbor/actions/runs/49017041453/job/150769572250)
+[Product CI run](https://github.com/mcpdev80/baseharbor/actions/runs/49017041453)
 
 ## Boundaries
 
