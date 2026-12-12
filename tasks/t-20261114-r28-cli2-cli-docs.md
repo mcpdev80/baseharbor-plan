@@ -8,35 +8,37 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Document existing guided CLI paths in EN/DE. This slice is Ready for independent implementation and acceptance.
 kanban_title: 0428-070 · Document and test guided paths
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2000"]
+merge_heads: ["mcpdev80/baseharbor#2000@318067ec2e41551f0708f28fabffec0048601a42"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2000", "https://github.com/mcpdev80/baseharbor/commit/5348f2b8977d5444d4caaba2c5547ff4340192b3", "https://github.com/mcpdev80/baseharbor/actions/runs/48899601235"]
 kanban_scope: [docs/cli/core.md, docs/de/cli/core.md, docs/cli/applications.md, docs/de/cli/applications.md, docs/cli/targets.md, docs/de/cli/targets.md, docs/tutorials/getting-started.md, docs/de/tutorials/getting-started.md, docs/how-to/local-remote-team-workflow.md, docs/de/how-to/local-remote-team-workflow.md, docs/how-to/remote-workstation.md, docs/de/how-to/remote-workstation.md, docs/how-to/environments.md, docs/de/how-to/environments.md]
 kanban_acceptance: ["Accept the EN/DE existing-command documentation and relevant examples independently after exact-candidate docs validation.", "Keep shared help, completion and the final command index open until 0428-069 registers the unified command tree."]
 ---
 
-- [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [x] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2000](https://github.com/mcpdev80/baseharbor/pull/2000)  
-    **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2000), [proof 2](https://github.com/mcpdev80/baseharbor/commit/5348f2b8977d5444d4caaba2c5547ff4340192b3), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/48899601235)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2000](https://github.com/mcpdev80/baseharbor/pull/2000)  
 **Source:** 
