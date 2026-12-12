@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 progress_source: symphony
 kanban_summary: Deliver identity-provider panels only for verified current Keycloak metrics; do not rely on obsolete SPI assumptions.
 kanban_title: 0428-078 · Perses identity dashboard
@@ -17,25 +17,26 @@ priority: normal
 depends_on: [t-20261114-r28-perses-dashboard-selection, t-20261120-r28-identity-dashboard-catalog-consumer]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1855"]
+merge_heads: ["mcpdev80/baseharbor#1855@71a770f270ae0359f8597f22d3d5d26801154205"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1650", "https://github.com/mcpdev80/baseharbor/pull/1818", "https://github.com/mcpdev80/baseharbor/pull/1867", "https://github.com/mcpdev80/baseharbor/commit/f36d29301e16845b5034a9c7103c053a6a869585"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1855", "https://github.com/mcpdev80/baseharbor/commit/71a770f270ae0359f8597f22d3d5d26801154205", "https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442", "https://github.com/mcpdev80/baseharbor/actions/runs/49018264313", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md", "https://github.com/mcpdev80/baseharbor/pull/1650", "https://github.com/mcpdev80/baseharbor/pull/1818", "https://github.com/mcpdev80/baseharbor/pull/1867", "https://github.com/mcpdev80/baseharbor/commit/f36d29301e16845b5034a9c7103c053a6a869585"]
 ---
 
-- [ ] t-20261114-r28-perses-dashboard-identity · Perses identity dashboard #task #release/v0-4-28 #status/active #view/active #area/observability #kind/task
+- [x] t-20261114-r28-perses-dashboard-identity · Perses identity dashboard #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1855](https://github.com/mcpdev80/baseharbor/pull/1855)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1650), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1818), [proof 9](https://github.com/mcpdev80/baseharbor/pull/1867), [proof 10](https://github.com/mcpdev80/baseharbor/commit/f36d29301e16845b5034a9c7103c053a6a869585)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1855), [proof 2](https://github.com/mcpdev80/baseharbor/commit/71a770f270ae0359f8597f22d3d5d26801154205), [proof 3](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49018264313), [proof 5](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-27/w385-0428-078-pr1855-checkpoint/akte.md), [proof 6](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-18/perses-dashboard-identity/rebase-window-1.md), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r2.md), [proof 8](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/appstatus-integration/round-4.md), [proof 9](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/codex-review-wave/1650-0428-078-r3.md), [proof 10](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/luna-wait-reconcile.md), [proof 11](https://github.com/mcpdev80/baseharbor/pull/1650), [proof 12](https://github.com/mcpdev80/baseharbor/pull/1818), [proof 13](https://github.com/mcpdev80/baseharbor/pull/1867), [proof 14](https://github.com/mcpdev80/baseharbor/commit/f36d29301e16845b5034a9c7103c053a6a869585)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-selection](t-20261114-r28-perses-dashboard-selection.md), [t-20261120-r28-identity-dashboard-catalog-consumer](t-20261120-r28-identity-dashboard-catalog-consumer.md)  
-**Required by:** [t-20261114-r28-perses-native-proof](t-20261114-r28-perses-native-proof.md), [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md), [t-20261120-r28-registerprovider-signal-failclosed](t-20261120-r28-registerprovider-signal-failclosed.md), [t-20261120-r28-restart-persist-signal-dump](t-20261120-r28-restart-persist-signal-dump.md), [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md), [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md), [t-20261120-r28-signalregistry-race](t-20261120-r28-signalregistry-race.md)  
+**Required by:** [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md), [t-20261120-r28-registerprovider-signal-failclosed](t-20261120-r28-registerprovider-signal-failclosed.md), [t-20261120-r28-restart-persist-signal-dump](t-20261120-r28-restart-persist-signal-dump.md), [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md), [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md)  
 **Priority:** normal  
 **PRs:** [baseharbor#1855](https://github.com/mcpdev80/baseharbor/pull/1855)  
 **Source:** 
@@ -73,6 +74,10 @@ Record exact candidate SHA and focused tests by name. Route every changed test t
 ## Dependencies and handoff
 
 Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no concurrent writes to shared files. review worker/Owner-delegated Maintainer reviews and merges only after real checks; no independent-review claim. Archive Console/Node Connector repos are excluded. No implementation or release has occurred.
+
+## Acceptance record — 2026-12-12
+
+Owner-authorized independent review accepted PR [baseharbor#1855](https://github.com/mcpdev80/baseharbor/pull/1855) at exact head `71a770f270ae0359f8597f22d3d5d26801154205`. The candidate delivered native current Keycloak metrics evidence, target-bound and fail-closed identity selection, verified-only Perses status/provisioning, and negative/queried regression coverage. The required `PR Selected Checks` and five selected Docker/Podman runtime jobs succeeded in run [49018264313](https://github.com/mcpdev80/baseharbor/actions/runs/49018264313); skipped jobs were not counted. GitHub merged the exact head with merge commit [`8141ea8f3096624db2027826f10b4f3c66863442`](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442). Local focused Metrics, Identity Provider and Observability tests passed; broader CLI tests requiring an unavailable local container runtime were not used as acceptance evidence.
 
 Supersedes [t-20261113-r28-grafana-dashboard-identity](t-20261113-r28-grafana-dashboard-identity.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 

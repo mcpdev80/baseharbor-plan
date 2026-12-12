@@ -16,7 +16,7 @@ kanban_title: "0428-004 · promote the validated"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-qualify]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: []
+prs: ["mcpdev80/baseharbor-plan#359"]
 sources: []
 blocker: ""
 resolution: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261017-release-0-4-28-publish · v0.4.28 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
     **Priority:** normal  
+    **PR:** [baseharbor-plan#359](https://github.com/mcpdev80/baseharbor-plan/pull/359)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
     <!-- /generated:card -->
@@ -36,7 +37,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
 **Required by:** [t-20261017-release-0-4-28-verify](t-20261017-release-0-4-28-verify.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor-plan#359](https://github.com/mcpdev80/baseharbor-plan/pull/359)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -60,8 +61,9 @@ Direct Git candidate/published-tree checks, normal required jobs and immutable m
 ## Dependencies and file ownership
 
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#publish). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
+- Read-only preparation: [promotion workflow and delta checklist](../evidence/0428-004-promotion-workflow-delta-checklist.md) (protection rules, approvals, candidate/Main tree comparison, Main-only delta disposition, open tag block). The checklist authorizes no execution.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
 ## Handoff
 
-Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation. Read-only preparation completed: the qualified [promotion workflow and delta checklist](../evidence/0428-004-promotion-workflow-delta-checklist.md) is published with this card's Plan PR; execution remains blocked on accepted 0428-005 and separate explicit Maintainer authorization.

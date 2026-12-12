@@ -9,11 +9,11 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Qualify the exact integrated Perses candidate using real verified metric/log/trace signals, secured access, real Prometheus…"
 kanban_title: 0428-087 · Prove Perses native monitoring
 priority: normal
-depends_on: [t-20261114-r28-perses-alerts, t-20261114-r28-perses-dashboard-databases, t-20261114-r28-perses-dashboard-hosts, t-20261114-r28-perses-dashboard-identity, t-20261114-r28-perses-dashboard-messaging, t-20261114-r28-perses-dashboard-valkey, t-20261114-r28-perses-dashboards, t-20261114-r28-perses-lifecycle, t-20261114-r28-perses-log-trace-dash, t-20261114-r28-perses-loki-source, t-20261114-r28-perses-secure-access, t-20261114-r28-perses-tempo-source]
+depends_on: [t-20261114-r28-perses-alerts, t-20261114-r28-perses-dashboard-databases, t-20261114-r28-perses-dashboard-hosts, t-20261114-r28-perses-dashboard-messaging, t-20261114-r28-perses-dashboard-valkey, t-20261114-r28-perses-dashboards, t-20261114-r28-perses-lifecycle, t-20261114-r28-perses-loki-source, t-20261114-r28-perses-secure-access, t-20261114-r28-perses-tempo-source]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -21,21 +21,20 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["At one current develop SHA, inventory existing observability Docker and rootless-Podman workflows, tests, selectors, and release-gate routes for real Prometheus/Loki/Tempo signals, dashboards, access/tenant isolation, Prometheus rule evaluation, absent-route notification behavior, lifecycle, and retention.", "Map each 0428-087 acceptance area to existing executable tests and triggers or an evidence gap; distinguish source/unit coverage from native runtime proof and record shared-file ownership boundaries. A delivery test cannot pass without an implemented route.", "Preserve all other dependencies, including 0428-078 and 0428-085. This inventory phase is read-only: do not edit Core files, run tests or CI, accept, or merge. Native qualification remains required after the inventory."]
+kanban_scope: [internal/metrics/prometheus_render.go, internal/metrics/prometheus_test.go, cmd/baha/app_observability_acceptance_test.go, scripts/pr-gate-coverage.json]
+kanban_acceptance: ["Render the explicit Prometheus flag --storage.tsdb.retention.time=15d and assert it in the existing renderer/configuration test.", "On the exact candidate, prove that a real firing rule has no configured notification route and emits no external notification during a bounded receiver or outbound observation. Verify effective 15-day retention and query samples written before a Prometheus restart after it comes back. Run both assertions on isolated Docker and rootless Podman/Quadlet.", "Register coverage in scripts/pr-gate-coverage.json under the existing atomic/docker/observability and atomic/podman/observability selectors. Record exact test, trigger and execution for both jobs in Acceptance · Observability Full Stack with all_runtimes=true. Notification routing and delivery are excluded."]
 ---
 
-- [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/observability #kind/task
+- [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/planned #view/ready #area/observability #kind/task
     <!-- generated:card -->
     **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-dashboard-databases](t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261114-r28-perses-dashboard-messaging](t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-log-trace-dash](t-20261114-r28-perses-log-trace-dash.md), [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
+**Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-dashboard-databases](t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-messaging](t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -48,6 +47,14 @@ Qualify the exact integrated Perses candidate using real verified metric/log/tra
 ## Scope and file ownership
 
 Independent integration evidence, no fake data claimed as production, no archived external repos. Inspect the current Core source before implementing; use existing provider/capability, ownership, TLS and lifecycle contracts. Coordinate shared registry, CLI, CI and generated docs with their owners. Preserve unrelated work.
+
+The authorized implementation slice is limited to the explicit Prometheus retention flag `--storage.tsdb.retention.time=15d`, its renderer/configuration regression, and the two native assertions below. One product writer owns one product PR and one product CI flow. Notification routing and delivery remain excluded. The wider card acceptance and existing holds still apply.
+
+- In `internal/metrics`, extend `TestProviderFilesUsePinnedPrometheusAndHardenedSharedNetwork` in `prometheus_test.go` to assert the rendered flag. The changed Go files select `PR · Affected Go packages` in `CI · Source & Quality`, using ordinary package discovery. This is source/configuration coverage.
+- In `cmd/baha`, extend `TestObservabilityFullStackAcceptanceInCI` in `app_observability_acceptance_test.go` on both isolated native runtimes. Observe a real firing Prometheus rule and inspect the effective route configuration. Record the observation window and zero external deliveries using a bounded test receiver or equivalent outbound capture. Verify the effective 15-day retention setting and query the same pre-restart samples after restarting Prometheus against its persisted TSDB. Both runtime assertions must execute.
+- Register coverage for the changed paths and native assertions in `scripts/pr-gate-coverage.json`. The existing planner rule for `cmd/baha/app_observability_acceptance_test.go` selects `atomic/docker/observability` and `atomic/podman/observability`. Verify both selector matches for the product PR. [Core planner at the qualified baseline](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/scripts/pr-gate-plan.py#L1493-L1506)
+- For native execution, dispatch one run of `Acceptance · Observability Full Stack` (`.github/workflows/observability-acceptance.yml`) with `develop` as the workflow branch. Pass the exact product candidate SHA as the `workflow_dispatch` input `ref` and set `all_runtimes=true`. The `docker` and rootless Quadlet `podman` jobs each check out the candidate SHA, set `BASEHARBOR_OBSERVABILITY_ACCEPTANCE=1`, and invoke `TestObservabilityFullStackAcceptanceInCI`. Record both job results and evidence that each new assertion actually ran at that SHA. [Standalone workflow at the qualified baseline](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/.github/workflows/observability-acceptance.yml)
+- In the separate `Release · Pre-Release Validation` route, the `Atomic Acceptance Gate` (`.github/workflows/pre-release-runtime-suite.yml`) invokes the full-stack test only for the observability gate with a follow-up base and a diff to `internal/logs/render.go`. That file is outside this slice. Use the atomic results for their existing gate requirements and the standalone jobs above for this slice's native acceptance. [Atomic follow-up at the qualified baseline](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/.github/workflows/pre-release-runtime-suite.yml#L489-L512)
 
 ## Verified starting points and bounded implementation
 
@@ -71,6 +78,8 @@ After all remaining predecessors, run exact-SHA isolated native Docker and rootl
 
 **Test binding (select exactly one):** ☒ new check/catalog — register each new native Docker and rootless Podman case with the existing observability/native gate catalog and prove its selector, trigger and exact-candidate execution. This does not create a parallel pipeline.
 
+The checks below govern full-card acceptance. The implementation authorized here is limited to the slice in **Scope and file ownership**.
+
 - **New native E2E coverage:** Implement and register new Perses-specific opt-in/install, readiness, authorization denial, tenant isolation, real Prometheus/Loki/Tempo signal, dashboard provisioning/readback, real Prometheus rule evaluation, absent-route negative notification, restart, removal, persistence/retention and foreign-owner safeguard tests, where the approved contract supports each feature. Update existing affected tests. No fixture-only substitute for required native checks. Do not register or report a notification delivery test as passed without an implemented route.
 - **Native CI and mapping:** Wire all new Docker and rootless Podman tests into the existing observability/native acceptance checks, selectors and release gates. With CI owner review, update `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and affected workflow trigger/path mapping as required. Prove positive selection on affected paths and exact integrated-candidate SHA execution for both runtimes.
 - **Blocking acceptance:** Missing test, test-to-gate mapping, trigger, required native execution, or real signal is a BLOCKER, never PASS. A previously green legacy suite or manual-only release run does not replace new registered CI coverage.
@@ -84,4 +93,4 @@ Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no con
 
 Supersedes [t-20261113-r28-grafana-native-proof](t-20261113-r28-grafana-native-proof.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
-The [notification scope decision](../decisions/2026-12-07-perses-notification-scope-v0428.md) drops 0428-074 from v0.4.28 and removes it as a prerequisite. All other listed product dependencies and the native runtime requirement remain. The current read-only inventory phase does not itself satisfy this card's native acceptance.
+The [notification scope decision](../decisions/2026-12-07-perses-notification-scope-v0428.md) drops 0428-074 from v0.4.28 and removes it as a prerequisite. The published Plan records accepted integration for [0428-078](t-20261114-r28-perses-dashboard-identity.md) and [0428-085](t-20261114-r28-perses-log-trace-dash.md). The ten other product dependencies and the native runtime requirement remain. The completed read-only inventory identified the gaps for this slice. Native acceptance remains pending.
