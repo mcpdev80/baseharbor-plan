@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: "Once the v0.4.28 CLI consolidation and final command ordering/hierarchy are complete and approved, deliver an installable,…"
 kanban_title: 0431-008 · CLI man page after cleanup
 priority: normal
-depends_on: [t-20261114-r28-cli2-cli-docs]
+depends_on: [t-20261114-r28-cli2-cli-docs, t-20261114-r28-cli2-cli-integration]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -27,13 +27,13 @@ evidence: []
     <!-- generated:card -->
     **Priority:** normal  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md)  
+    **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md)  
+**Depends on:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Required by:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Priority:** normal  
 **PRs:** none  
@@ -47,6 +47,7 @@ Once the v0.4.28 CLI consolidation and final command ordering/hierarchy are comp
 ## Sequencing
 
 - **Start only after the final human CLI surface is accepted**, including the consolidated command names/groups, help output and task-oriented wizard routes (source scope core #603 / #846 and the v0.4.28 CLI contract acceptance).
+- [0428-070](t-20261114-r28-cli2-cli-docs.md) accepted the existing-command documentation. [0428-069](t-20261114-r28-cli2-cli-integration.md) must still integrate the unified command tree and verify its help and wizard routes. Its app-data/TLS prerequisite [0428-064](t-20261114-r28-cli2-app-data.md) and environment-wizard prerequisite [0428-066](t-20261114-r28-cli2-wizard-env.md) remain Planned.
 - This card is `planned`, not `wait`: no work has started and no active worker is assigned.
 - Finish before v0.4.28 release qualification/publication; coordinate documentation and packaging with the release owner.
 

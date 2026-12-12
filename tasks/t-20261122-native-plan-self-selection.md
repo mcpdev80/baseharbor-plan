@@ -8,7 +8,7 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-tags: [#task, #release/v0.4-28]
+tags: ["#task", "#release/v0.4-28"]
 kanban_status: planned
 kanban_lane: planned
 kanban_summary: "After 0428-355 reaches a stable terminal Plan state, determine whether edits to the native gate catalog/planner select the…"
