@@ -8,34 +8,37 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Prove that env destroy rejects preview consent when the resolved target changes before apply.
 kanban_title: 0428-226 · Stale consent on target change
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2001", "mcpdev80/baseharbor#1627"]
+merge_heads: ["mcpdev80/baseharbor#2001@516acb0ddfdbf111a0e6188d2ee4d883f716082e", "mcpdev80/baseharbor#1627@fe4027f7986502a825b2c701fb53725f39434435"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627", "https://github.com/mcpdev80/baseharbor/pull/2001/checks"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627", "https://github.com/mcpdev80/baseharbor/pull/2001", "https://github.com/mcpdev80/baseharbor/commit/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3", "https://github.com/mcpdev80/baseharbor/actions/runs/48969254822"]
 kanban_followup_needed: ""
 kanban_scope: [cmd/baha/env_destroy_integration_test.go, cmd/baha/app_coreless_runtime_test.go]
 kanban_acceptance: ["Add one deterministic target-rebinding stale-consent regression to the existing native lifecycle test.", "In TestCorelessFreshWorkloadRuntimeLifecycle, assert that the old digest is rejected as stale, the current digest is nonempty and differs from the old digest, and the exact emitted hint is ‘To proceed, re-run with --confirm-candidate <hash> to acknowledge this exact submission.’ with <hash> replaced by the current digest. Preserve the existing checks.", "Prove the assertions execute and pass on the exact candidate in both existing coreless-lifecycle gates."]
 ---
 
-- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: reject stale consent after target rebinding #task #release/v0-4-28 #status/active #view/active #kind/task
+- [x] t-20261122-impact-consent-after-preview-contract · Env destroy: reject stale consent after target rebinding #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#2001](https://github.com/mcpdev80/baseharbor/pull/2001), [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2001/checks)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2001), [proof 3](https://github.com/mcpdev80/baseharbor/commit/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/48969254822)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#2001](https://github.com/mcpdev80/baseharbor/pull/2001), [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
 **Source:** 
@@ -63,9 +66,12 @@ Prove that `env destroy` rejects preview consent when the resolved target change
 
 ## Public status history and evidence
 
-- [BaseHarbor #2001](https://github.com/mcpdev80/baseharbor/pull/2001) implements the follow-up regression and is open, non-draft and mergeable at head `d5c57eafc356c314ca7da00c8eed7bba365e4271`. Merged PR #1627 records the prior consent fix.
-- At that exact head, `PR Selected Checks` and the selected Docker and rootless Podman `environment-destroy` / `coreless-lifecycle` targets reported `SUCCESS`. The PR description identifies `TestEnvironmentDestroyNativeLifecycle` as the test those targets run. The available results are at selected-target level. [PR checks](https://github.com/mcpdev80/baseharbor/pull/2001/checks)
-- GitHub reported 106 checks, with 28 `SUCCESS` and 78 `SKIPPED`. All candidate gates were `SKIPPED` and provide no passing or runtime execution evidence. [PR checks](https://github.com/mcpdev80/baseharbor/pull/2001/checks)
+- Accepted and merged via [BaseHarbor #2001](https://github.com/mcpdev80/baseharbor/pull/2001) into `develop`: reviewed exact head `516acb0ddfdbf111a0e6188d2ee4d883f716082e`, merge commit [`f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3`](https://github.com/mcpdev80/baseharbor/commit/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3) (`2026-12-12T11:57:08Z`). Prior consent fix remains preserved in merged [BaseHarbor #1627](https://github.com/mcpdev80/baseharbor/pull/1627) (`fe4027f7986502a825b2c701fb53725f39434435`, merge [`acc343239681feb235a33cf00c8ea754c537291f`](https://github.com/mcpdev80/baseharbor/commit/acc343239681feb235a33cf00c8ea754c537291f)).
+- Re-resolved preview-consent bindings at apply time (`cmd/baha/env_destroy.go`, `cmd/baha/app_runtime_retirement.go`, `cmd/baha/application_stop_impact.go`): target definition and protected config owner bytes (`configPath`), exact deployment UUID (`--uuid`), stop plan/mode (`applicationStopModeKey` / `authorizeApplicationStop`), and retirement scope (`buildApplicationRuntimeRetirementPlan` / `retirementPlanID`). Rebinding the target's `DeploymentPolicy` after preview deterministically rejects the captured preview consent with `stale-impact-consent` before destructive effects, leaving the environment identity and running workload intact; restoring the original config bytes allows the real KEEP destroy to succeed with the original preview consent.
+- Exact-candidate CI evidence on head `516acb0ddfdbf111a0e6188d2ee4d883f716082e` (integration merge `3a6e5b96` against `develop` `5348f2b8977d5444d4caaba2c5547ff4340192b3`) in [CI · PR #2001 run 48969254822](https://github.com/mcpdev80/baseharbor/actions/runs/48969254822) (trigger: PR diff touching `cmd/baha/env_destroy_integration_test.go` and `cmd/baha/app_coreless_runtime_test.go`):
+  - `PR Selected Checks`: [PASS](https://github.com/mcpdev80/baseharbor/actions/runs/48969254822/job/150620083311) (28 executed jobs `SUCCESS`; 78 unselected/candidate jobs `SKIPPED` and not counted as passed evidence).
+  - `./cmd/baha` → `TestEnvironmentDestroyNativeLifecycle` (`BASEHARBOR_ENV_DESTROY_ACCEPTANCE=1`): non-skipped `PASS` in Docker [`native/docker/environment-destroy`](https://github.com/mcpdev80/baseharbor/actions/runs/48969254822/job/150616209773) (`17.56s`) and rootless Podman [`native/podman/environment-destroy`](https://github.com/mcpdev80/baseharbor/actions/runs/48969254822/job/150616209829) (`20.91s`).
+  - `./cmd/baha` → `TestCorelessFreshWorkloadRuntimeLifecycle` (`BASEHARBOR_CORELESS_ACCEPTANCE=1`, exact confirmation sentence assertion preserved with stale refusal and unchanged record check): non-skipped `PASS` in Docker [`integration/docker/coreless-lifecycle · foundation`](https://github.com/mcpdev80/baseharbor/actions/runs/48969254822/job/150616216141) (`62.59s`) and rootless Podman [`integration/podman/coreless-lifecycle · foundation`](https://github.com/mcpdev80/baseharbor/actions/runs/48969254822/job/150616216171) (`75.89s`).
 
 <details>
 <summary>Interne Notiz</summary>
