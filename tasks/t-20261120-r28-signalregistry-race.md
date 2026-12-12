@@ -1,7 +1,7 @@
 ---
 id: t-20261120-r28-signalregistry-race
 card_number: 0428-192
-card_short_title: registry has no lock
+card_short_title: concurrent writes survive
 type: bug
 areas: []
 release: v0.4.28
@@ -9,11 +9,11 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
-kanban_summary: ""
-kanban_title: 0428-192 · registry has no lock
+kanban_lane: ready
+kanban_summary: Prove that concurrent writes to the signal registry preserve every distinct source.
+kanban_title: 0428-192 · concurrent writes survive
 priority: ""
-depends_on: [t-20261114-r28-perses-dashboard-identity]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -21,24 +21,27 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["The read-only diagnosis may start independently of 0428-078. Trace the registry read-modify-write paths, callers and tests on develop. Check for locking, atomic rename and serialization, and identify a deterministic two-writer regression that asserts both writes survive or a writer returns a named error.", "Return source references, findings that depend on the 0428-078 target/state-root schema, and the minimal regression and existing CI route, including the test package, fixture and selecting path or event. Limit this slice to inspection and reporting. File and branch edits, test and CI runs, acceptance and merges are outside its scope.", "0428-078 must merge before any internal/observability/registry.go source edit. All six cards (0428-189–194) overlap in that file. Serialize their source edits after the merge."]
+kanban_scope: ["internal/observability/registry_test.go"]
+kanban_acceptance: ["Coordinate concurrent UpdateSignal and ReconcileMatching calls against one temporary registry, writing distinct sources with disjoint ownership.", "Every write returns nil. After all writers finish, ListAll returns nil error and contains every written source exactly once, independent of write order.", "TestConcurrentSignalRegistryWritesPreserveDistinctSources runs under the existing affected Go package selection for ./internal/observability."]
 ---
 
-- [ ] t-20261120-r28-signalregistry-race · The signal registry has no cross-process guard, so two concurrent writers overwrite each other. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-signalregistry-race · Prove that concurrent signal registry writes preserve distinct sources. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+**Depends on:** none  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
 <!-- /generated:links -->
+
+## Goal
+
+Prove that concurrent writes to the signal registry preserve every distinct source.
 
 ## Found by bug hunt H-V17 (2026-11-20, develop f5ce95afce1c)
 
@@ -49,35 +52,45 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 ## Read-only reconciliation
 
-At Core `f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3`, registry mutations
-already share an exclusive file lock across the read, mutation and write.
-The writer replaces the registry atomically so concurrent readers see a
-complete snapshot. The remaining gap is a regression that proves concurrent
-mutations survive. [Shared writer and guards](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/internal/observability/registry.go#L627-L696)
+The completed read-only diagnosis at Core
+`f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3` found that all registry mutations
+use `mutate` or `mutateChanged`. The shared writer holds an exclusive
+`flock` across the read, mutation and write, then publishes the snapshot
+by writing a temporary file and atomically renaming it over the registry.
+The gap is test coverage for survival of concurrent writes. [Shared writer and guards](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/internal/observability/registry.go#L627-L696)
 
 ## Acceptance
 
-1. Preserve and document the existing guards at the shared writer. The file lock serializes read-modify-write operations, and atomic replacement preserves complete snapshots for readers.
-2. A regression that runs two concurrent mutations against the same file and asserts both survive (or the loser fails with a named error): red without the guard.
-3. Keep the test deterministic and inside the CI time budget; name the job that runs it.
+1. In `TestConcurrentSignalRegistryWritesPreserveDistinctSources`, point
+   `BASEHARBOR_STATE_DIR` at one `t.TempDir()` shared by all writers. Use
+   valid sources with distinct `(Kind, ID)` keys. Run `UpdateSignal` and
+   `ReconcileMatching` concurrently, with the reconcile predicate matching
+   only its own source. Coordinate the writers explicitly so the test
+   exercises overlapping calls without sleep-based ordering.
+2. Collect the result of every write and require each to return nil. After
+   all writers finish, require `ListAll` to return nil error and expose
+   every written source exactly once with its written values, regardless of
+   which writer finished first.
 
-- **Test binding (normal auto-discovery).** Place the two-writer regression in `internal/observability/registry_test.go`. Use a registry file in a temporary directory shared by both writers on the Linux runner. On a non-draft Core PR against `develop`, a diff touching that test or `internal/observability/registry.go` selects the package in [PR · Affected Go packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/.github/workflows/ci.yml#L1633-L1665). If the PR selects the full Go suite, [PR · Go unit · packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/scripts/pr-go-unit-shard.py#L143-L157) runs the package. Record the test name and its executed result at the future Core candidate SHA.
+- **Test binding (normal auto-discovery).** On a non-draft Core PR against
+  `develop`, a diff touching `internal/observability/registry_test.go`
+  selects `./internal/observability` through the existing affected-package
+  selection on a Linux runner. The fixture uses only the local temporary
+  registry. If selected, the existing Go package shard also discovers and
+  runs the test. Record the test, selected check, selecting change and
+  executed pass at the exact Core candidate SHA.
+  [PR · Affected Go packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/.github/workflows/ci.yml#L1633-L1665)
+  [PR · Go unit · packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/scripts/pr-go-unit-shard.py#L143-L157)
 
 ## Boundaries
 
-internal/observability/registry.go plus test. If a helper file is needed for the lock, keep it inside internal/observability/.
-
-## Read-only start and source-edit gate
-
-The read-only diagnosis described above may start independently of
-[0428-078](t-20261114-r28-perses-dashboard-identity.md). The dependency shown
-on this card governs product work. The diagnosis ends with source findings,
-schema questions and the minimal regression and CI route.
-
-0428-078 must merge before any source edit to `internal/observability/registry.go`.
-All six cards (0428-189–194) overlap in that file. Serialize their source edits
-after the merge, one card at a time.
-
+The product write scope is limited to `internal/observability/registry_test.go`.
+Edits to `internal/observability/registry.go`, work on
+[0428-078](t-20261114-r28-perses-dashboard-identity.md), and CI configuration
+changes are out of scope. The 0428-078 prerequisite covered shared
+`registry.go` edits, so this test-only slice can start independently.
+Plan PRs use the standard [Plan · validate](../.github/workflows/validate.yml)
+check.
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
 
