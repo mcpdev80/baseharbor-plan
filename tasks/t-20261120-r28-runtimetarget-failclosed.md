@@ -34,6 +34,7 @@ kanban_acceptance: ["Validate runtime:// ownership in registration context. Requ
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+**Required by:** [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md)  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
