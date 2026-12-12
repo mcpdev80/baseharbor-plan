@@ -58,7 +58,17 @@ After the prerequisites and applicable contract decisions are settled, integrate
 
 The [completed read-only routing inventory](../evidence/0428-069-routing-inventory.md) records all 185 Core help paths at `b5c6d05663071ff0b00d053d6fa5e98e801ca1dd`, with shipped usage and flags, machine classification and proposed destinations. It details the scope, consent boundaries and existing check routes for installation, application and environment destroy.
 
-Six prerequisites are integrated. Product integration still requires acceptance of [0428-064](t-20261114-r28-cli2-app-data.md) and [0428-066](t-20261114-r28-cli2-wizard-env.md), plus recorded dispositions for semantic machine coverage and the command-map destination row for `baha env destroy`, and for the hard-coded `dev`, `test` and `prod` candidates in completion. Keep the compatibility aliases documented in the inventory through the agreed period.
+Six prerequisites are integrated. Product integration still requires acceptance of [0428-064](t-20261114-r28-cli2-app-data.md) and [0428-066](t-20261114-r28-cli2-wizard-env.md). Keep the compatibility aliases documented in the inventory through the agreed period.
+
+## Compatibility dispositions
+
+Professor X's decisions from 2026-12-12 resolve the three questions raised by the [routing inventory published in Plan PR #342](https://github.com/mcpdev80/baseharbor-plan/pull/342). Publish these dispositions before integration or wiring.
+
+> 1. Semantic machine coverage: classify baha env destroy as semantic operation env.destroy and expose the same operation through CLI/JSON/MCP, following plan → preflight → apply → verify. JSON preview alone does not count as semantic coverage. Preserve ownership checks, fail-closed handling of ambiguous impact, the KEEP default, and distinct explicit consent for deleting data.
+>
+> 2. Command map: map the legacy baha env destroy to canonical baha env destroy, retaining the existing top-level env group and leaf. It is an environment lifecycle operation, not app setup or platform. Preserve current environment selection and consent behavior.
+>
+> 3. Completion: remove hard-coded dev/test/prod candidates. Complete from the selected target’s configured environment names; when target/config is unavailable, return no synthetic environment candidates. This follows the contract’s name-independent policy/authorization model.
 
 ## Entry points and ownership
 
