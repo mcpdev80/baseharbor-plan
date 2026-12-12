@@ -791,6 +791,16 @@
       "repo": "mcpdev80/baseharbor-plan",
       "state": "closed",
       "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#2002": {
+      "base_ref": "develop",
+      "head_sha": "920d2f079b6cf57d37ee8a8a2ed6406129af2961",
+      "merge_commit": "5d7cbe35e16f909d0e8f27b830db0b0d104ef9c6",
+      "merged_at": "2026-12-12T19:41:44Z",
+      "number": 2002,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
     }
   }
 }
