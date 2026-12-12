@@ -21,9 +21,9 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/actions/runs/44853938826"]
-kanban_followup_needed: "PR #1714 is merged, but exact-head hosted Go-unit evidence and an independent Quality review are absent. Keep acceptance open; the Loki-verification and CLI-shard dependencies remain unresolved. No product reimplementation is needed."
+kanban_followup_needed: "Read-only reconciliation may start now. Acceptance remains open until all existing criteria are met, the Loki verification and CLI-shard evidence are reconciled, exact-head hosted Go-unit execution passes, and independent Quality gives affirmative acceptance."
 kanban_scope: ["@read-only"]
-kanban_acceptance: ["Reconcile exact PR #1714 head 67495fde96837846d9d2b26e8db5ad93b7b7c988 and merge commit 5ca8420c1814f25bea6404e55fd054c60746eae5 against 0428-183 acceptance. Verify from the merged diff whether Valkey dashboard availability has a real configured-and-verified producer; compare existing exact-head CI and independent-review evidence with the required three-state behavior.", "Return the smallest factual follow-up for Planning, including unresolved review findings or missing evidence. Preserve dependencies and open acceptance. Read-only Plan/Git/GitHub queries only; do not edit branches, start tests or CI, accept, or merge."]
+kanban_acceptance: ["Start read-only reconciliation independently of the Loki verification and CLI-shard evidence. Reconcile verified PR #1714 head 67495fde96837846d9d2b26e8db5ad93b7b7c988 and merge commit 5ca8420c1814f25bea6404e55fd054c60746eae5 against 0428-183 acceptance. Determine whether production can reach the configured-and-verified state and distinguish production evidence from injected test inputs.", "Return a factual Plan disposition with unresolved findings and missing evidence. Limit the slice to read-only Plan, Git and GitHub queries. Keep acceptance open until all existing acceptance criteria are met, the Loki verification and CLI-shard evidence are reconciled, the required hosted Go-unit tests execute and pass at the exact PR head, and independent Quality gives affirmative acceptance for that head and verified merge."]
 ---
 
 - [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/planned #view/planned #kind/bug
@@ -50,6 +50,39 @@ F2 of hunt round-1, measured at develop 96f2ae11a25a: internal/metrics/valkey.go
 1. An availability path that returns a real dashboard (not DashboardUnavailable) when the backend signal is configured AND verified, mirroring the identity-dashboard predicate that 0428-078 hardened.
 2. Tests for all three states (not_configured, configured_unverified, verified) on the Valkey face named by the finding (internal/metrics/valkey.go:187/195/226/265); configured_unverified must be false.
 3. Mutation both directions (predicate reverted, availability branch forced) with separate isolated tests, and the CI job name in the evidence.
+
+## Read-only reconciliation and completion evidence
+
+The read-only reconciliation may start now. Determine whether the production
+path can reach the configured-and-verified state. Compare the three required
+states and any unresolved review findings with the merged diff and existing
+evidence. This slice is limited to Plan, Git and GitHub queries.
+
+GitHub confirms that [PR #1714](https://github.com/mcpdev80/baseharbor/pull/1714)
+merged on 2026-11-22 at 05:40:26 UTC. The verified PR head is
+`67495fde96837846d9d2b26e8db5ad93b7b7c988` and the
+[merge commit](https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5)
+is `5ca8420c1814f25bea6404e55fd054c60746eae5`.
+
+At that merge, the shipped Valkey metrics descriptor is
+`ObservabilityUnsupported` with `ObservabilityVerifyNone`. The production
+resolver test asserts `unavailable`. The positive test passes
+`ObservabilitySupported` and `ObservabilityVerifyBackend` directly to the
+availability function, so it only demonstrates how the gate behaves with
+injected inputs. The merged production path is unavailable on this evidence,
+and production reachability remains an open acceptance criterion.
+[Valkey descriptor](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/capability/reference.go#L58-L60),
+[production resolver test](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/metrics/perses_dashboards_valkey_test.go#L101-L115),
+[injected positive test](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/metrics/perses_dashboards_valkey_test.go#L228-L242).
+
+The linked cards apply at completion. Reconcile the accepted Loki verification
+from [0428-212](t-20261121-loki-verify-probe.md) and the CLI-shard evidence
+from [0428-198](t-20261120-r28-cli-shard-operator-env.md), which was superseded
+by [0428-223](t-20261121-develop-full-suite-red.md). Keep acceptance open until
+all existing acceptance criteria are met, those evidence inputs are reconciled,
+a hosted Go-unit check shows that the required Valkey tests executed and passed
+on the exact PR head above, and independent Quality gives affirmative acceptance
+for that head and its verified merge.
 
 ## Boundaries
 
@@ -104,4 +137,4 @@ status_note: "linked PR #1714 MERGED on develop - close-disposition (resolution+
 
 ## Stale Ready disposition (2026-12-02)
 
-GitHub confirms PR #1714 merged at 2026-11-22T05:40:26Z; merge commit `5ca8420c1814f25bea6404e55fd054c60746eae5`, PR head `67495fde96837846d9d2b26e8db5ad93b7b7c988`. This card is no longer worker work and has been removed from Ready. Merge alone does not establish acceptance: The task history records REQUEST CHANGES on the then-current head and explicitly reserved close-disposition; current GitHub review is PENDING and merge-commit status has no checks. No accepted/closed status is asserted.
+GitHub confirms PR #1714 merged at 2026-11-22T05:40:26Z; merge commit `5ca8420c1814f25bea6404e55fd054c60746eae5`, PR head `67495fde96837846d9d2b26e8db5ad93b7b7c988`. The merged PR was removed from Ready for implementation. Merge alone does not establish acceptance: The task history records REQUEST CHANGES on the then-current head and explicitly reserved close-disposition; current GitHub review is PENDING and merge-commit status has no checks. No accepted/closed status is asserted.

@@ -22,7 +22,7 @@ wait_reason: ""
 resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
-kanban_acceptance: ["Independent prework for 0428-191 only: inspect provider registration and cleanup behavior plus current tests on develop. Trace a failed partial registration and determine whether any registry entry can survive; map the exact decision/error site and narrow regression fixture for the card’s reject-versus-skip acceptance.", "Keep dependency on 0428-078 unchanged and do not alter its shared registry schema. Report an evidence-based implementation plan, explicitly flagging questions that require the owner schema. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_acceptance: ["The read-only diagnosis may start independently of 0428-078. Trace RegisterProviderSignals, its callers, validation and cleanup on develop. Locate the reject-or-skip decision and identify the existing tests and smallest fixture that detects a surviving partial registration.", "Return source references, findings that depend on the 0428-078 target/state-root schema, and the minimal regression and existing CI route, including the test package, fixture and selecting path or event. Limit this slice to inspection and reporting. File and branch edits, test and CI runs, acceptance and merges are outside its scope.", "0428-078 must merge before any internal/observability/registry.go source edit. All six cards (0428-189–194) overlap in that file. Serialize their source edits after the merge."]
 ---
 
 - [ ] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
@@ -57,11 +57,16 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 internal/observability/registry.go, and provider_registration.go only if the refusal is decided there, plus tests.
 
-## Sequel note
+## Read-only start and source-edit gate
 
-This card declares `t-20261114-r28-perses-dashboard-identity` (0428-078) on purpose: the owner's takeover of that card
-currently holds `internal/observability/registry.go` for the target / state-root schema. Start this card only after that
-write is merged, otherwise the two changes collide in the same file (AGENTS 4.3).
+The read-only diagnosis described above may start independently of
+[0428-078](t-20261114-r28-perses-dashboard-identity.md). The dependency shown
+on this card governs product work. The diagnosis ends with source findings,
+schema questions and the minimal regression and CI route.
+
+0428-078 must merge before any source edit to `internal/observability/registry.go`.
+All six cards (0428-189–194) overlap in that file. Serialize their source edits
+after the merge, one card at a time.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
