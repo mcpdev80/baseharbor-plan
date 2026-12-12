@@ -90,12 +90,16 @@ Steps:
    with each line dispositioned.
 4. **Release metadata present on the tagged tree.** The release workflow on
    Core `develop` (`.github/workflows/release.yml`, tag-resolution job)
-   requires, at the tagged SHA: a `CHANGELOG.md` entry `## [v0.4.28]`,
+   requires, at the tagged SHA: a `CHANGELOG.md` entry `## [0.4.28]`,
    `docs/releases/v0.4.28.md`, and a valid
    `docs/releases/v0.4.28.demo-ref` (40-hex; already present on Core
    `develop` as of the 2026-12-12 observation). *Source:* the actual workflow
-   file. *Future input:* the promotion PR must carry any missing metadata.
-   *Evidence:* file-existence/CHANGELOG grep output at the exact SHA.
+   file: the tag-resolution job runs
+   `git show "$sha:CHANGELOG.md" | grep -Fq "## [${tag#v}]"`, which strips the
+   `v` prefix from the tag, so the heading is `## [0.4.28]` while the tag and
+   release-document filenames keep their `v` prefix. *Future input:* the
+   promotion PR must carry any missing metadata. *Evidence:* file-existence/
+   CHANGELOG grep output at the exact SHA.
 
 ## 4. Disposition of Main-only deltas
 
