@@ -60,7 +60,7 @@ Registration must fail closed when the target is empty or when the registering s
 
 ## Boundaries
 
-internal/observability/registry.go plus its test. Do NOT restructure registryPath and do NOT add target-uid/root fields - that schema work is the owner 0428-078 card (see sequel note).
+internal/observability/registry.go plus its test. Do NOT restructure registryPath and do NOT add target-uid/root fields - that schema work is the owner 0428-078 card (see [Read-only start and source-edit gate](#read-only-start-and-source-edit-gate)).
 
 ## Read-only start and source-edit gate
 

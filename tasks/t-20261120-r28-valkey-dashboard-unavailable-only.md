@@ -21,9 +21,9 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/actions/runs/44853938826"]
-kanban_followup_needed: "Read-only reconciliation may start now. Completion requires the Loki verification and CLI-shard evidence, exact-head hosted Go-unit evidence for merged PR #1714, and an independent Quality review."
+kanban_followup_needed: "Read-only reconciliation may start now. Acceptance remains open until all existing criteria are met, the Loki verification and CLI-shard evidence are reconciled, exact-head hosted Go-unit execution passes, and independent Quality gives affirmative acceptance."
 kanban_scope: ["@read-only"]
-kanban_acceptance: ["Start read-only reconciliation independently of the Loki verification and CLI-shard evidence. Reconcile verified PR #1714 head 67495fde96837846d9d2b26e8db5ad93b7b7c988 and merge commit 5ca8420c1814f25bea6404e55fd054c60746eae5 against 0428-183 acceptance. Trace the configured-and-verified Valkey dashboard producer in the merged diff and compare the existing CI and review evidence with the required three-state behavior.", "Return a factual Plan disposition with unresolved findings and missing evidence. Limit the slice to read-only Plan, Git and GitHub queries. Keep acceptance open until the Loki verification and CLI-shard evidence are reconciled and exact-head hosted Go-unit execution and independent Quality review are documented."]
+kanban_acceptance: ["Start read-only reconciliation independently of the Loki verification and CLI-shard evidence. Reconcile verified PR #1714 head 67495fde96837846d9d2b26e8db5ad93b7b7c988 and merge commit 5ca8420c1814f25bea6404e55fd054c60746eae5 against 0428-183 acceptance. Determine whether production can reach the configured-and-verified state and distinguish production evidence from injected test inputs.", "Return a factual Plan disposition with unresolved findings and missing evidence. Limit the slice to read-only Plan, Git and GitHub queries. Keep acceptance open until all existing acceptance criteria are met, the Loki verification and CLI-shard evidence are reconciled, the required hosted Go-unit tests execute and pass at the exact PR head, and independent Quality gives affirmative acceptance for that head and verified merge."]
 ---
 
 - [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/planned #view/planned #kind/bug
@@ -53,11 +53,10 @@ F2 of hunt round-1, measured at develop 96f2ae11a25a: internal/metrics/valkey.go
 
 ## Read-only reconciliation and completion evidence
 
-The read-only reconciliation may start now. Inspect the merged diff and existing
-evidence for the configured-and-verified Valkey producer, the three required
-states and any unresolved review findings. This slice is limited to Plan, Git
-and GitHub queries. Product changes, test and CI runs, acceptance and merges
-are outside its scope.
+The read-only reconciliation may start now. Determine whether the production
+path can reach the configured-and-verified state. Compare the three required
+states and any unresolved review findings with the merged diff and existing
+evidence. This slice is limited to Plan, Git and GitHub queries.
 
 GitHub confirms that [PR #1714](https://github.com/mcpdev80/baseharbor/pull/1714)
 merged on 2026-11-22 at 05:40:26 UTC. The verified PR head is
@@ -65,13 +64,25 @@ merged on 2026-11-22 at 05:40:26 UTC. The verified PR head is
 [merge commit](https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5)
 is `5ca8420c1814f25bea6404e55fd054c60746eae5`.
 
+At that merge, the shipped Valkey metrics descriptor is
+`ObservabilityUnsupported` with `ObservabilityVerifyNone`. The production
+resolver test asserts `unavailable`. The positive test passes
+`ObservabilitySupported` and `ObservabilityVerifyBackend` directly to the
+availability function, so it only demonstrates how the gate behaves with
+injected inputs. The merged production path is unavailable on this evidence,
+and production reachability remains an open acceptance criterion.
+[Valkey descriptor](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/capability/reference.go#L58-L60),
+[production resolver test](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/metrics/perses_dashboards_valkey_test.go#L101-L115),
+[injected positive test](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/metrics/perses_dashboards_valkey_test.go#L228-L242).
+
 The linked cards apply at completion. Reconcile the accepted Loki verification
 from [0428-212](t-20261121-loki-verify-probe.md) and the CLI-shard evidence
 from [0428-198](t-20261120-r28-cli-shard-operator-env.md), which was superseded
 by [0428-223](t-20261121-develop-full-suite-red.md). Keep acceptance open until
-a hosted Go-unit check shows that the required Valkey tests executed and
-passed on the exact PR head above, and an independent Quality review covers
-that head and its verified merge.
+all existing acceptance criteria are met, those evidence inputs are reconciled,
+a hosted Go-unit check shows that the required Valkey tests executed and passed
+on the exact PR head above, and independent Quality gives affirmative acceptance
+for that head and its verified merge.
 
 ## Boundaries
 
