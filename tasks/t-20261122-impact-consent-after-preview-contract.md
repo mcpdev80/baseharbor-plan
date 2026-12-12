@@ -8,37 +8,36 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: Prove that env destroy rejects preview consent when the resolved target changes before apply.
 kanban_title: 0428-226 · Stale consent on target change
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1627"]
+prs: ["mcpdev80/baseharbor#2001", "mcpdev80/baseharbor#1627"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627", "https://github.com/mcpdev80/baseharbor/pull/2001/checks"]
 kanban_followup_needed: ""
 kanban_scope: [cmd/baha/env_destroy_integration_test.go]
 kanban_acceptance: ["Add one deterministic target-rebinding stale-consent regression to the existing native lifecycle test.", "Prove the assertion executes and passes on the exact candidate in both existing coreless-lifecycle gates."]
 ---
 
-- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: reject stale consent after target rebinding #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: reject stale consent after target rebinding #task #release/v0-4-28 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **PR:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627)  
+    **PR:** [baseharbor#2001](https://github.com/mcpdev80/baseharbor/pull/2001), [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2001/checks)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
-**PRs:** [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
+**PRs:** [baseharbor#2001](https://github.com/mcpdev80/baseharbor/pull/2001), [baseharbor#1627](https://github.com/mcpdev80/baseharbor/pull/1627)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -60,6 +59,12 @@ Prove that `env destroy` rejects preview consent when the resolved target change
 ## Required checks
 
 - **Test binding (contract, existing required native test).** Add the case inside `./cmd/baha` → `TestEnvironmentDestroyNativeLifecycle`, already named in the native catalog’s `required_test_names`. The existing test-file mapping from #1627 selects both `native/docker/environment-destroy` and `native/podman/environment-destroy` when this path changes, with the corresponding `integration/docker/coreless-lifecycle` and `integration/podman/coreless-lifecycle` runtime coverage. Prove selection and actual execution in both isolated runtimes with `BASEHARBOR_ENV_DESTROY_ACCEPTANCE=1`. Record the assertion result and parent test PASS per runtime. Missing, skipped, failing or head-mismatched execution blocks acceptance.
+
+## Public status history and evidence
+
+- [BaseHarbor #2001](https://github.com/mcpdev80/baseharbor/pull/2001) implements the follow-up regression and is open, non-draft and mergeable at head `d5c57eafc356c314ca7da00c8eed7bba365e4271`. Merged PR #1627 records the prior consent fix.
+- At that exact head, `PR Selected Checks` and the selected Docker and rootless Podman `environment-destroy` / `coreless-lifecycle` targets reported `SUCCESS`. The PR description identifies `TestEnvironmentDestroyNativeLifecycle` as the test those targets run. The available results are at selected-target level. [PR checks](https://github.com/mcpdev80/baseharbor/pull/2001/checks)
+- GitHub reported 106 checks, with 28 `SUCCESS` and 78 `SKIPPED`. All candidate gates were `SKIPPED` and provide no passing or runtime execution evidence. [PR checks](https://github.com/mcpdev80/baseharbor/pull/2001/checks)
 
 <details>
 <summary>Interne Notiz</summary>
