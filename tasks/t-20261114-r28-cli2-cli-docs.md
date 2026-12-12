@@ -15,7 +15,7 @@ kanban_title: 0428-070 · Document and test guided paths
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2000"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -28,6 +28,7 @@ kanban_acceptance: ["Accept the EN/DE existing-command documentation and relevan
 - [ ] t-20261114-r28-cli2-cli-docs · CLI redesign: Document and test guided paths #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#2000](https://github.com/mcpdev80/baseharbor/pull/2000)  
     **Prerequisites accepted**  
     <!-- /generated:card -->
 
@@ -37,7 +38,7 @@ kanban_acceptance: ["Accept the EN/DE existing-command documentation and relevan
 **Depends on:** none  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2000](https://github.com/mcpdev80/baseharbor/pull/2000)  
 **Source:** 
 <!-- /generated:links -->
 
