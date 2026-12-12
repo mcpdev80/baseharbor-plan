@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Verify the exact Docker path/config issue named by H-V43 from its original evidence and the current source, or report that the…"
 kanban_title: 0428-317 · hunt43-docker-path-config
 priority: "normal"
@@ -19,21 +19,22 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md"]
-kanban_followup_needed: "The original H-V43 source record and the referenced evidence directory are unavailable. Current develop evidence shows no reproducible defect. Restore the source provenance or reconcile the historical references before assigning implementation."
+resolution: dropped
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-12/0428-317-disposition.md"]
+kanban_followup_needed: ""
 ---
 
-- [ ] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/runtime #kind/task
+- [x] t-20261125-hunt43-docker-path-config · 0428 hunt H-V43: hunt43-docker-path-config #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #area/runtime #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md)  
+    **Owner:** unassigned · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-11-30/0428-317-dockpath.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-01/0428-317-docker-path-config.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/2026-12-12/0428-317-disposition.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -68,6 +69,10 @@ Verify the exact Docker path/config issue named by H-V43 from its original evide
 
 ## Handoff
 Read-only provenance and current-source check of the H-V43 Docker path/config finding; stop if its distinct source cannot be established.
+
+## Disposition — 2026-12-12
+
+Closed as dropped. The original 2026-11-27 H-V43 source record is absent and cannot be reconstructed. Item 80 established no concrete live defect at BaseHarbor develop `5348f2b8977d5444dcaaba2c5547ff4340192b3`. Anonymous single-token volume detection remains an untested latent gap, and any work on it requires a separate Maintainer disposition. [Item 80 evidence](../evidence/2026-12-12/0428-317-disposition.md)
 
 
 ## Coordinator disposition — diagnostic handoff, 2026-11-30
