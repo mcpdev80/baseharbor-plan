@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-193 · two write paths one signal
 priority: ""
@@ -25,14 +25,13 @@ kanban_scope: ["@read-only"]
 kanban_acceptance: ["The read-only diagnosis may start independently of 0428-078. Trace Update and UpdateSignal, their callers, validators and tests on develop. Locate where validation diverges and identify the smallest shared writer and regression that compares errors and stored records for the same mutation.", "Return source references, findings that depend on the 0428-078 target/state-root schema, and the minimal regression and existing CI route, including the test package, fixture and selecting path or event. Limit this slice to inspection and reporting. File and branch edits, test and CI runs, acceptance and merges are outside its scope.", "0428-078 must merge before any internal/observability/registry.go source edit. All six cards (0428-189–194) overlap in that file. Serialize their source edits after the merge."]
 ---
 
-- [ ] t-20261120-r28-signal-one-active-write-path · Update and UpdateSignal are two live paths that write the same signal with different guarantees. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-signal-one-active-write-path · Update and UpdateSignal are two live paths that write the same signal with different guarantees. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Priority:** not set  
