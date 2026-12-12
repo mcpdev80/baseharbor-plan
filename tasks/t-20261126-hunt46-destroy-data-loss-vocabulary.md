@@ -9,11 +9,11 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
-kanban_summary: "Two differently-named destructive scopes both delete owned volumes, but the data-loss severity wording is split across…"
+kanban_lane: ready
+kanban_summary: Use the same permanent data-loss warning in both destroy previews. The baha destroy --all and baha control-plane destroy…
 kanban_title: 0428-330 · unify destroy data-loss words
 priority: ""
-depends_on: [t-20261129-trusted-plan-additive-coverage]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -23,17 +23,16 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1888", "https://github.com/mcpdev80/baseharbor/actions/runs/47265456883"]
 ---
 
-- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/task
+- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/planned #view/ready #kind/task
     <!-- generated:card -->
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1888), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47265456883)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
+**Depends on:** none  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -41,47 +40,41 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1888", "https://github.c
 
 ## Goal
 
-Two differently-named destructive scopes both delete owned volumes, but the data-loss severity wording is split across `full-destroy` (installation) and `delete-data` (Core), so an operator (and the MCP/JSON surfaces) can conflate them. This card unifies the "delete owned volumes permanently" warning so it is surfaced identically for both scopes, or explicitly documents that they are distinct scopes.
+Use the same permanent data-loss warning in both destroy previews. The `baha destroy --all` and `baha control-plane destroy --delete-data` previews each explain their own deletion and preservation boundaries to operators and JSON/MCP consumers.
 
 ## Scope
 
 - In scope:
-  - Review the "after" consequence text in `cmd/baha/control_plane_destroy.go` (`buildSelectedCoreDestroyPlan`, DeleteData branch) and the `full-destroy` discovery/reporting surface (`cmd/baha/runtime_destroy_discovery.go`), and surface the "owned volumes permanently lost" consequence identically, or add an explicit shared "DESTRUCTIVE DATA LOSS" tag in one place.
-  - Low severity: intended behavior; risk is operator conflation. Scope the change to wording/consent surface, not to what either scope deletes.
+  - Share the permanent data-loss warning in `cmd/baha/control_plane_destroy.go` (`buildSelectedCoreDestroyPlan`, `DeleteData` branch) and `cmd/baha/runtime_destroy_impact.go` (`buildRuntimeDestroyImpact`, `--all` preview).
+  - Cover the warning and the existing scope boundaries in `cmd/baha/control_plane_destroy_test.go` and `cmd/baha/runtime_destroy_impact_test.go`.
 - Out of scope:
+  - Changes to resource selection, deletion execution, authorization, consent validation or the JSON/MCP schema.
+  - `internal/application/provider_change_consent.go`, `scripts/pr-gate-plan.py` and coverage mapping.
   - The recovery/backup volume provenance heuristic: 0428-329.
   - The never-delivered proof leak: 0428-326.
 
 ## Acceptance
 
-- Both destructive scopes surface the owned-volumes-permanently-lost consequence with identical wording (or an explicit shared tag), with no silent divergence.
-- The actual deletion scope of each command is unchanged (full-destroy deletes all owned; selected-core --delete-data deletes only canonical Core volumes).
-- No product behavior delta beyond the consequence/consent wording.
-- Every required test is reachable by a real CI check in the same PR where the change warrants a regression (consent-surface/JSON contract path). Docker/Podman: n/a.
-- Exact source SHA -> test ID -> mapped CI gate -> trigger -> actual run recorded in handoff.
+- Both destructive previews use the same permanent data-loss warning, including in the effect text exposed to JSON/MCP consumers. The selected-Core preview without `--delete-data` omits that warning.
+- Installation-wide destroy covers the displayed owned resources, application deployments and selected installation state and configuration. Selected-Core destroy limits volume deletion to explicitly selected canonical owned Core volumes. Preserve external application-owned data and operator-held recovery material under the existing rules. Explain that retained credentials and keys cannot recover deleted volume contents.
+- Use the existing preview and consent-denial fixtures to assert warning text and scope boundaries without executing deletion.
+- **Test binding (normal auto-discovery).** Run the focused `./cmd/baha` preview wording regressions in the existing PR Go CLI shards. They use local fixtures without a native runtime. Verify that the four scoped paths select the checks and record each exact test ID, fixture, check, trigger, and passing execution at the product candidate SHA. Record the results of any additional checks selected by the existing coverage.
 
 ## Dependencies and file ownership
 
-- Owned files or areas: consequence/consent wording in the destroy surface.
-- Shared files: n/a.
+- The four scoped source and test files already have coverage mappings. The earlier dependency on [0428-355](t-20261129-trusted-plan-additive-coverage.md) applied to the broader candidate in PR #1888. The wording-only scope has no start prerequisite on that card.
 
 ## Handoff
 
-- Current state, branch, PR and evidence links. Newest first.
+The card is Planned and unassigned after the wording scope correction. Record the product candidate and its exact verification evidence here when it reaches review under the normal workflow.
 
 ## Task
 
-Cast from hunt H-V46 (akte evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lifecycle/ on origin/main 62de9bb74, anchor develop 2a141387d; re-verified against develop 384d857b5 at intake). BF-46-1 LIVE. The whole-installation `destroy --all` path is discovered/reported as `full-destroy` (runtime_destroy_discovery.go: discoverFullDestroyTargets, discoverFullDestroyDeployments, fullDestroyResult). The single Core module path, `control-plane destroy`, is gated by a different context key `selectedCoreDataDeletionKey` / `DeleteData` flag, not by `full-destroy` (control_plane_destroy.go:19, 39, 70-72). Vocabulary gap: the "after" consequence text is built conditionally on `p.DeleteData`; full-destroy names "continuing to preserve application-owned workload data volumes" (CHANGELOG.md:473) while the selected-core `--delete-data` path (line 71) says "Volume contents are permanently lost". Neither surfaces a shared "DESTRUCTIVE DATA LOSS" tag in one place. Fix: unify the data-loss consequence vocabulary, or explicitly document that they are distinct scopes.
+Hunt H-V46 finding BF-46-1 identified the split warning vocabulary at intake. The finding was rechecked against develop `384d857b5`. See the [original hunt evidence](../evidence/r28-welle6-2026-11-27/bughunt-hv46-state-lifecycle/README.md).
 
-## Coordinator-PO-Entscheidung (2026-12-01)
+## Historical candidate and dependency decision
 
-- PR #1888 behält seine fünf geänderten Source-Zeilen und zwei nativen Gate-Zuordnungen in `scripts/pr-gate-coverage.json`; sie gehören zur Regression dieses Tasks und werden nicht als separates Baseline-PR nach `develop` gehoppt.
-- Den 0428-330-spezifischen Hardcode-Hunk in `scripts/pr-gate-plan.py` entfernen: Karte 0428-355 besitzt diese Datei und die generische Same-PR-Trusted-Coverage-Arbeit. Der Fehler in Run 46668958071 ist `coverage_status=unresolved` für `internal/application/provider_change_consent.go`; keine Abnahme, bis 0428-355 integriert ist und #1888 auf dem exakten neuen Head alle Pflichtchecks erfüllt.
-- Abhängigkeit zu 0428-355 ist erfasst. Karte bleibt aktiv bis Lane den korrigierten Stand und Handoff gesichert hat; danach auf `wait` setzen.
-
-## Preserved dependency record
-
-Abhaengigkeit t-20261129-trusted-plan-additive-coverage (0428-355) ist unaccepted. Live-Pool enthaelt Lane nicht; PR #1888 steht auf 91b56c86b22016f84f3f0f4db1dd79ea0a4a8e2a, base develop 64a16557d2a1493a15acbb8dffb464866c2471ee, mergeState BLOCKED. Erst nach bestaetigter 355-Akzeptanz aktuelle PR-Basis, Write-Set und Pflichtchecks neu pruefen; Arbeitsstaende erhalten.
+The 2026-12-01 decision tied PR #1888 to 0428-355 for trusted-plan coverage. The old PR included five source entries and two native gate mappings in the coverage catalog, as well as a task-specific planner edit slated for removal. The preserved blocker snapshot recorded head `91b56c86b22016f84f3f0f4db1dd79ea0a4a8e2a` with develop base `64a16557d2a1493a15acbb8dffb464866c2471ee`. CI reported unresolved coverage for `internal/application/provider_change_consent.go`. [Run 46668958071](https://github.com/mcpdev80/baseharbor/actions/runs/46668958071)
 
 ## Development reset disposition
 
