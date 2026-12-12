@@ -22,7 +22,7 @@ wait_reason: ""
 resolution: ""
 evidence: []
 kanban_scope: ["@read-only"]
-kanban_acceptance: ["Independent prework for 0428-194 only: inspect PruneOwnedPlatformSources and its callers/tests on develop. Map the current prune key to the ownership boundary and product, verify with source-level evidence whether a same-provider/class foreign row can match, and identify the narrow foreign-row-survival regression needed by the acceptance.", "Keep dependency on 0428-078 unchanged and account for its shared registry schema before recommending any later edit. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_acceptance: ["The read-only diagnosis may start independently of 0428-078. Trace PruneOwnedPlatformSources, its callers and tests on develop. Check whether the provider, class and scope key can match a row owned by another boundary or product, and identify the smallest foreign-row-survival regression and its widened-key mutation.", "Return source references, findings that depend on the 0428-078 target/state-root schema, and the minimal regression and existing CI route, including the test package, fixture and selecting path or event. Limit this slice to inspection and reporting. File and branch edits, test and CI runs, acceptance and merges are outside its scope.", "0428-078 must merge before any internal/observability/registry.go source edit. All six cards (0428-189–194) overlap in that file. Serialize their source edits after the merge."]
 ---
 
 - [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
@@ -57,11 +57,16 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 internal/observability/registry.go (the PruneOwnedPlatformSources site added by #1715) plus tests. #1715 (0428-184) is in review while this card is written: rebase onto develop after it merges.
 
-## Sequel note
+## Read-only start and source-edit gate
 
-This card declares `t-20261114-r28-perses-dashboard-identity` (0428-078) on purpose: the owner's takeover of that card
-currently holds `internal/observability/registry.go` for the target / state-root schema. Start this card only after that
-write is merged, otherwise the two changes collide in the same file (AGENTS 4.3).
+The read-only diagnosis described above may start independently of
+[0428-078](t-20261114-r28-perses-dashboard-identity.md). The dependency shown
+on this card governs product work. The diagnosis ends with source findings,
+schema questions and the minimal regression and CI route.
+
+0428-078 must merge before any source edit to `internal/observability/registry.go`.
+All six cards (0428-189–194) overlap in that file. Serialize their source edits
+after the merge, one card at a time.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
