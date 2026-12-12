@@ -36,6 +36,7 @@ kanban_acceptance: ["Pin Core develop and map the existing legacy command paths 
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](t-20261114-r28-cli2-wizard-platform.md)  
+**Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -52,6 +53,12 @@ The independently startable step is a read-only routing baseline. Keep its writt
 Start with the three destructive paths at the [verified Core baseline](https://github.com/mcpdev80/baseharbor/blob/b5c6d05663071ff0b00d053d6fa5e98e801ca1dd/cmd/baha/commands.go). Root `baha destroy` calls `runtimeDestroyCommand` for the whole installation. `baha app destroy` is registered by `configuredApplicationCommand` and dispatches to `appDestroyCommand` for a single application. `baha env destroy` is registered by `envDestroyCommand`, scopes impact to the selected environment, defaults to keeping data, and requires separate consent for deletion. Use these as the first entries in the baseline before expanding to the remaining legacy routes.
 
 After the prerequisites and applicable contract decisions are settled, integrate the top-level `app`, `env`, `target`, `context`, `platform`, `access` and `system` tree with one shared-registration owner.
+
+## Routing inventory evidence
+
+The [completed read-only routing inventory](../evidence/0428-069-routing-inventory.md) records all 185 Core help paths at `b5c6d05663071ff0b00d053d6fa5e98e801ca1dd`, with shipped usage and flags, machine classification and proposed destinations. It details the scope, consent boundaries and existing check routes for installation, application and environment destroy.
+
+Six prerequisites are integrated. Product integration still requires acceptance of [0428-064](t-20261114-r28-cli2-app-data.md) and [0428-066](t-20261114-r28-cli2-wizard-env.md), plus recorded dispositions for semantic machine coverage and the command-map destination row for `baha env destroy`, and for the hard-coded `dev`, `test` and `prod` candidates in completion. Keep the compatibility aliases documented in the inventory through the agreed period.
 
 ## Entry points and ownership
 
