@@ -21,7 +21,13 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 kanban_followup_needed: "Finding 1 blocks assignment pending an independently justified gate minimum and a same-path regression proving that candidate omission or narrowing cannot drop the Native obligation, with independent review bound to merged #1894."
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1894", "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md", "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846", "https://github.com/mcpdev80/baseharbor/pull/1915", "https://github.com/mcpdev80/baseharbor/actions/runs/46416613010"]
+evidence:
+  - "https://github.com/mcpdev80/baseharbor/pull/1894"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
+  - "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/46311565846"
+  - "https://github.com/mcpdev80/baseharbor/pull/1915"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/46416613010"
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
