@@ -13,29 +13,29 @@ kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-183 · valkey dashboards gate
 priority: ""
-depends_on: [t-20261121-loki-verify-probe, t-20261120-r28-cli-shard-operator-env]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1714"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/actions/runs/44853938826"]
-kanban_followup_needed: "Read-only reconciliation may start now. Acceptance remains open until all existing criteria are met, the Loki verification and CLI-shard evidence are reconciled, exact-head hosted Go-unit execution passes, and independent Quality gives affirmative acceptance."
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["Start read-only reconciliation independently of the Loki verification and CLI-shard evidence. Reconcile verified PR #1714 head 67495fde96837846d9d2b26e8db5ad93b7b7c988 and merge commit 5ca8420c1814f25bea6404e55fd054c60746eae5 against 0428-183 acceptance. Determine whether production can reach the configured-and-verified state and distinguish production evidence from injected test inputs.", "Return a factual Plan disposition with unresolved findings and missing evidence. Limit the slice to read-only Plan, Git and GitHub queries. Keep acceptance open until all existing acceptance criteria are met, the Loki verification and CLI-shard evidence are reconciled, the required hosted Go-unit tests execute and pass at the exact PR head, and independent Quality gives affirmative acceptance for that head and verified merge."]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5"]
+kanban_followup_needed: "One bounded implementation follow-up must make the real Valkey backend verification path reachable through runtime configuration. Product acceptance remains open pending durable hosted Go-unit evidence and independent Quality acceptance on the exact new product PR head."
+kanban_scope: ["Valkey metrics support predicate, backend verification, runtime configuration, and the Perses availability gate and regression"]
+kanban_acceptance: ["Only a configured Valkey metrics source with a supported collection path and fresh backend-query evidence for that same source can expose the real Perses dashboard. Missing or invalid evidence keeps DashboardUnavailable.", "Exercise the production runtime configuration and catalog path in the not_configured, configured_unverified, and verified states. Prove the tests reject both a reverted predicate and forced availability.", "Record the tests, CI checks or native gates, triggers, and passing execution against the exact resulting product PR head. Retain the hosted Go-unit result with a durable run link or retained result, obtain affirmative independent Quality acceptance for that head, and verify integration before closure."]
 ---
 
 - [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/planned #view/planned #kind/bug
     <!-- generated:card -->
     **PR:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/44853938826)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734), [proof 3](https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261121-loki-verify-probe](t-20261121-loki-verify-probe.md), [t-20261120-r28-cli-shard-operator-env](t-20261120-r28-cli-shard-operator-env.md)  
+**Depends on:** none  
 **Priority:** not set  
 **PRs:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714)  
 **Source:** 
@@ -45,50 +45,100 @@ kanban_acceptance: ["Start read-only reconciliation independently of the Loki ve
 
 F2 of hunt round-1, measured at develop 96f2ae11a25a: internal/metrics/valkey.go:187, :195, :226, :265 return DashboardUnavailable on every path the hunt could reach, so availability is never true even when the backend is configured and verified.
 
+## Bounded implementation follow-up
+
+Use the normal runtime configuration to resolve the Valkey metrics source and
+the Prometheus datasource used by the Perses Valkey catalog. The support
+predicate requires an enabled Valkey metrics source with an explicitly configured
+Valkey-compatible metrics endpoint for the selected runtime target and a
+configured datasource that can query its output. Scope this to the Valkey
+availability path and the minimum capability, runtime configuration, and metrics
+wiring needed to make that path reachable.
+
+`ObservabilityVerifyBackend` requires a successful query against that
+configured Prometheus backend. Require a fresh, successful scrape sample
+(`up == 1`) and a fresh backend health sample reporting that the same Valkey
+instance is reachable. Bind both samples to the resolved source and target
+using labels the runtime actually emits. Declare the supported health metric,
+expected labels, and freshness window in the product implementation and
+cover them in the regression. A configured service, a descriptor's
+verification mode, or a successful scrape alone cannot establish backend
+verification.
+
+A disabled or absent source is `not_configured`. An enabled source with an
+unsupported collection path, missing datasource, missing, stale or mismatched
+sample, unsuccessful scrape, or query error is `configured_unverified`. Both
+states return `DashboardUnavailable` with no live panel. For `verified`, return
+the real Perses dashboard with a runnable Valkey query scoped to the verified
+source and target through that datasource. Loss of verification returns the
+catalog to `DashboardUnavailable`.
+
 ## Acceptance
 
-1. An availability path that returns a real dashboard (not DashboardUnavailable) when the backend signal is configured AND verified, mirroring the identity-dashboard predicate that 0428-078 hardened.
-2. Tests for all three states (not_configured, configured_unverified, verified) on the Valkey face named by the finding (internal/metrics/valkey.go:187/195/226/265); configured_unverified must be false.
-3. Mutation both directions (predicate reverted, availability branch forced) with separate isolated tests, and the CI job name in the evidence.
+1. Drive all three states through the normal runtime configuration and the
+   production Valkey catalog resolver. A test may supply a controlled backend
+   response through the actual query path. Keep the positive assertion on the
+   realized dashboard and runnable query. Negative cases cover expired or
+   mismatched evidence and a healthy scrape with an unreachable Valkey instance.
+2. Run isolated mutations that revert the support/verification predicate and
+   force the availability branch. Show that the regression detects both.
+3. Record the exact test names and packages, fixtures, CI check or native gate,
+   triggering changes or integration event, and execution result at the exact
+   resulting product PR head. Hosted Go-unit evidence must show the regression
+   actually ran and passed, with a durable run link or a retained result that
+   identifies the PR head, job and executed tests. If the hosted job checks out
+   a PR merge candidate, preserve the tested SHA and its association with the
+   PR head.
+4. Obtain affirmative independent Quality acceptance for that same product PR
+   head and record the verified merge witness before closing this card.
 
-## Read-only reconciliation and completion evidence
+- **Test binding (contract/REQUIRED-set).** Add
+  `TestPersesValkeyDashboardRuntimeVerification` in `./internal/application`
+  to the owning package's equivalent required test set. Exercise the normal
+  runtime configuration with an isolated state directory and a controlled
+  Prometheus query endpoint. Use the existing hosted
+  `PR · Affected Go packages` check (`pr_affected_go`) and show that the
+  candidate's Go changes select the owning package and execute the contract
+  without skips. Use the existing Docker and rootless Podman observability
+  gates for the real Valkey scrape and query on both supported runtimes.
+  Include any missing test selection or routing in the same product PR.
 
-The read-only reconciliation may start now. Determine whether the production
-path can reach the configured-and-verified state. Compare the three required
-states and any unresolved review findings with the merged diff and existing
-evidence. This slice is limited to Plan, Git and GitHub queries.
+## Completed read-only reconciliation
 
-GitHub confirms that [PR #1714](https://github.com/mcpdev80/baseharbor/pull/1714)
-merged on 2026-11-22 at 05:40:26 UTC. The verified PR head is
+[PR #1714](https://github.com/mcpdev80/baseharbor/pull/1714) merged on
+2026-11-22 at 05:40:26 UTC. The verified PR head is
 `67495fde96837846d9d2b26e8db5ad93b7b7c988` and the
 [merge commit](https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5)
 is `5ca8420c1814f25bea6404e55fd054c60746eae5`.
 
-At that merge, the shipped Valkey metrics descriptor is
-`ObservabilityUnsupported` with `ObservabilityVerifyNone`. The production
-resolver test asserts `unavailable`. The positive test passes
-`ObservabilitySupported` and `ObservabilityVerifyBackend` directly to the
-availability function, so it only demonstrates how the gate behaves with
-injected inputs. The merged production path is unavailable on this evidence,
-and production reachability remains an open acceptance criterion.
+At that merge the shipped Valkey metrics descriptor is
+`ObservabilityUnsupported` with `ObservabilityVerifyNone`. The runtime workload
+metrics registration also uses `ObservabilityVerifyNone`. The production
+resolver test asserts unavailable. The positive test supplies supported and
+verified inputs directly to the gate. Production reachability remains open.
 [Valkey descriptor](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/capability/reference.go#L58-L60),
+[runtime registration](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/application/runtime_observability.go#L238-L255),
 [production resolver test](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/metrics/perses_dashboards_valkey_test.go#L101-L115),
 [injected positive test](https://github.com/mcpdev80/baseharbor/blob/5ca8420c1814f25bea6404e55fd054c60746eae5/internal/metrics/perses_dashboards_valkey_test.go#L228-L242).
 
-The linked cards apply at completion. Reconcile the accepted Loki verification
-from [0428-212](t-20261121-loki-verify-probe.md) and the CLI-shard evidence
-from [0428-198](t-20261120-r28-cli-shard-operator-env.md), which was superseded
-by [0428-223](t-20261121-develop-full-suite-red.md). Keep acceptance open until
-all existing acceptance criteria are met, those evidence inputs are reconciled,
-a hosted Go-unit check shows that the required Valkey tests executed and passed
-on the exact PR head above, and independent Quality gives affirmative acceptance
-for that head and its verified merge.
+The historical GitHub Actions runs `44989324573` and `44853938826` are no
+longer retrievable. Acceptance requires hosted evidence from the follow-up.
+
+## Accepted dependency evidence
+
+[0428-212](t-20261121-loki-verify-probe.md) accepted Loki backend verification
+in [Core PR #1734](https://github.com/mcpdev80/baseharbor/pull/1734).
+[0428-223](t-20261121-develop-full-suite-red.md) accepted the successor CLI-shard
+work in [Core PR #1750](https://github.com/mcpdev80/baseharbor/pull/1750).
+These accepted outcomes provide completion context for the Valkey follow-up.
 
 ## Boundaries
 
-internal/metrics/** plus the dashboard catalog. No .github/**, no gate changes. Coordinate with 0428-078 (identity dashboard) so the same availability semantics are not implemented twice differently.
-
-hunt-fund F2 (akte hunt-signals-103/round-1.md) auf freiem sitz besetzt: valkey.go:187/195/226/265 liefert nur DashboardUnavailable, eine gesunde deployment-umgebung erreicht die dashboards nie. akzeptanz: echter verfuegbarkeits-pfad bei konfiguriert UND verifiziert (dieselbe verified-only-semantik wie 0428-078), tests fuer alle drei zustaende auf DB- und Valkey-seite, mutationen als ISOLIERTE tests, CI-jobname in der akte. SCHREIBFELD-ABGRENZUNG: perses_prometheus_datasource.go und perses_datasource_lifecycle.go (#1684) sowie perses_tempo_* / internal/capability/perses.go (#1645) sind ausdruecklich verschlossen, meldung statt doppelter schreiber (§4.3).
+Keep the existing Valkey catalog key and reuse the verified-only semantics
+from [0428-078](t-20261114-r28-perses-dashboard-identity.md). Automatic exporter
+installation, PostgreSQL and MongoDB dashboards, datasource lifecycle changes,
+Tempo, and shared registry ownership or reconciliation changes are outside this
+slice. Use existing checks and native gates.
 
 ## Acceptance wording corrected by the coordinator (2026-11-20)
 
