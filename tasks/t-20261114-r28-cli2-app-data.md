@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_owner_hold: true
+kanban_followup_needed: "Further inspection or implementation awaits separate Plan authorization to resolve the candidate deviation."
 kanban_lane: planned
 kanban_summary: "Unify app data and TLS. Follow the owner working brief, command mapping and code entry index; revalidate current develop and the…"
 kanban_title: 0428-064 · Unify app data and TLS
