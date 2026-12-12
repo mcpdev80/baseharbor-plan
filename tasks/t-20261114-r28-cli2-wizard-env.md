@@ -9,7 +9,8 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_owner_hold: true
+kanban_lane: planned
 kanban_summary: "Environment setup wizards. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
 kanban_title: 0428-066 · Env setup wizards
 priority: high
@@ -20,19 +21,19 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442"]
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On the current develop commit, map environment setup wizard entry points and focused existing tests, including env new/edit/delete, app setup choices, context resolution, and safe no-input behavior.", "Record exact file paths, test names, and the existing CI route/trigger; identify gaps without running CI or changing code.", "Return a concise read-only handoff. Preserve all prerequisites, including 0428-058, for implementation and acceptance."]
 ---
 
-- [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/planned #view/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
@@ -70,4 +71,9 @@ TTY choice/cancel, existing organization env and auto UID, local no-user, protec
 
 ## Handoff
 
-Planned and unassigned. No product implementation or acceptance yet.
+Read-only mapping is complete. Implementation remains on explicit Owner hold. [Core develop `8141ea8f`](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)
+
+- `baha env` exposes only `show` and `destroy`. `envDestroyShow` resolves target and `BASEHARBOR_ENVIRONMENT` before reading the durable identity via `GetEnvironment`. The CLI has no focused `env show` test or `new`, `edit` and `delete` leaves. Go has environment creation, `RenameEnvironment` and association operations, with rename and association still unwired to this CLI. [env_destroy.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha/env_destroy.go) · [environment.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/internal/environment/environment.go) · [environment_identity.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/internal/deployment/environment_identity.go) · [environment_association.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/internal/deployment/environment_association.go)
+- App setup prompts for an environment with `dev` as the default. `resolveApplicationEnvironment` handles app context, and `noInput` reads the CLI input policy. Existing focused tests include `TestAppNewWizardEOFCancelsEarlyPromptsWithoutWriting`, `TestAppWizardControllerNonTTYNoInputAndInitiallyCancelled` and `TestRenamePreservesEnvironmentAssociations`. [app_init_selection.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha/app_init_selection.go#L56) · [app_context.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha/app_context.go#L99-L110) · [ux.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha/ux.go#L51) · [app_new_eof_matrix_test.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha/app_new_eof_matrix_test.go) · [app_wizard_controller_test.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha/app_wizard_controller_test.go) · [environment_identity_test.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/internal/deployment/environment_identity_test.go)
+- `TestCLIEnvDestroyPreviewWithoutYesStopsWithoutMutation`, `TestCLIEnvDestroyDeleteDataRequiresExplicitConsent` and `TestCLIEnvDestroyDeleteDataNoInputRequiresSeparateFlag` cover preview, consent and no-input behavior. `TestEnvironmentDestroyNativeLifecycle` requires `BASEHARBOR_ENV_DESTROY_ACCEPTANCE=1`, set by the Docker and Podman environment-destroy native gates. [env_destroy_integration_test.go](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha/env_destroy_integration_test.go) · [native gate runner](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/scripts/ci-native-pr-gate.sh#L139-L142)
+- On PRs to `develop`, changes to `env_destroy.go` map to Docker and Podman coreless-lifecycle. The planner also has an environment-destroy scope route, deployment and CLI package checks, and exact wizard component routes. `internal/environment` lacks planner routing and `app_context.go` falls to the unresolved CLI source rule. [CI workflow](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/.github/workflows/ci.yml) · [PR planner](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/scripts/pr-gate-plan.py) · [coverage catalog](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/scripts/pr-gate-coverage.json)
