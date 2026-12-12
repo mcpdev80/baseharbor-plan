@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Prove that concurrent writes to the signal registry preserve every distinct source.
 kanban_title: 0428-192 · concurrent writes survive
 priority: ""
@@ -20,23 +20,24 @@ merge_heads: ["mcpdev80/baseharbor#2002@920d2f079b6cf57d37ee8a8a2ed6406129af2961
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/2002", "https://github.com/mcpdev80/baseharbor/commit/5d7cbe35e16f909d0e8f27b830db0b0d104ef9c6", "https://github.com/mcpdev80/baseharbor/actions/runs/49017041453"]
 kanban_scope: ["internal/observability/registry_test.go"]
 kanban_acceptance: ["Coordinate concurrent UpdateSignal and ReconcileMatching calls against one temporary registry, writing distinct sources with disjoint ownership.", "Every write returns nil. After all writers finish, ListAll returns nil error and contains every written source exactly once, independent of write order.", "TestConcurrentSignalRegistryWritesPreserveDistinctSources runs under the existing affected Go package selection for ./internal/observability."]
 ---
 
-- [ ] t-20261120-r28-signalregistry-race · Prove that concurrent signal registry writes preserve distinct sources. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [x] t-20261120-r28-signalregistry-race · Prove that concurrent signal registry writes preserve distinct sources. #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#2002](https://github.com/mcpdev80/baseharbor/pull/2002)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2002), [proof 2](https://github.com/mcpdev80/baseharbor/commit/5d7cbe35e16f909d0e8f27b830db0b0d104ef9c6), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49017041453)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#2002](https://github.com/mcpdev80/baseharbor/pull/2002)  
 **Source:** 
