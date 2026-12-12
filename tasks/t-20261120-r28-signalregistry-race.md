@@ -47,11 +47,21 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 `internal/observability/registry.go:472-513,515-530`: read-modify-write without a lock or an atomic rename. Two processes (two baha invocations, or the connector racing the CLI) that register at the same time can lose one registration completely while both report success.
 
+## Read-only reconciliation
+
+At Core `f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3`, registry mutations
+already share an exclusive file lock across the read, mutation and write.
+The writer replaces the registry atomically so concurrent readers see a
+complete snapshot. The remaining gap is a regression that proves concurrent
+mutations survive. [Shared writer and guards](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/internal/observability/registry.go#L627-L696)
+
 ## Acceptance
 
-1. Choose one guard (file lock or rewrite-then-atomic-rename) and state at the site why the other was not needed.
+1. Preserve and document the existing guards at the shared writer. The file lock serializes read-modify-write operations, and atomic replacement preserves complete snapshots for readers.
 2. A regression that runs two concurrent mutations against the same file and asserts both survive (or the loser fails with a named error): red without the guard.
 3. Keep the test deterministic and inside the CI time budget; name the job that runs it.
+
+- **Test binding (normal auto-discovery).** Place the two-writer regression in `internal/observability/registry_test.go`. Use a registry file in a temporary directory shared by both writers on the Linux runner. On a non-draft Core PR against `develop`, a diff touching that test or `internal/observability/registry.go` selects the package in [PR · Affected Go packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/.github/workflows/ci.yml#L1633-L1665). If the PR selects the full Go suite, [PR · Go unit · packages](https://github.com/mcpdev80/baseharbor/blob/f5284f4b12302e30e4a2a938ee1b08fa64bf8bb3/scripts/pr-go-unit-shard.py#L143-L157) runs the package. Record the test name and its executed result at the future Core candidate SHA.
 
 ## Boundaries
 
