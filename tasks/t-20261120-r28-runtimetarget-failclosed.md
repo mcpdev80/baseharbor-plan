@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["The read-only diagnosis may start independently of 0428-078. Trace registration callers, target ownership proof and validators on develop. Identify the empty-target and foreign-target rejection points, their error conventions, existing tests and the smallest regressions for valid, empty and foreign targets.", "Return source references, findings that depend on the 0428-078 target/state-root schema, and the minimal regression and existing CI route, including the test package, fixture and selecting path or event. Limit this slice to inspection and reporting. File and branch edits, test and CI runs, acceptance and merges are outside its scope.", "0428-078 must merge before any internal/observability/registry.go source edit. All six cards (0428-189–194) overlap in that file. Serialize their source edits after the merge."]
+kanban_scope: ["internal/observability/registry.go", "internal/observability/provider_registration.go"]
+kanban_acceptance: ["Validate runtime:// ownership in registration context. Require the parsed owner to equal OwnerApplication exactly. Reject empty targets and runtime targets with a missing owner, malformed format or foreign owner.", "Cover a valid owned runtime target, missing owner, malformed runtime target, foreign owner and bare host:port compatibility for Telemetry, Logs and Tempo. Bare host:port is an external endpoint only.", "Use the existing PR · Affected Go packages check for ./internal/observability. With 0428-078 merged, keep source edits serialized across 0428-189–194 and confirm ownership before starting 0428-190 source edits while 0428-194 is active."]
 ---
 
 - [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
@@ -48,29 +48,55 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 ## Acceptance
 
-1. Fail closed on an empty target and on a target the registering scope does not own, with an error string that says which of the two it is.
-2. Regression in both directions: valid target registers; empty target and foreign target each produce the named error.
-3. Name the CI job that runs the test.
+1. Reject an empty target. In provider registration, apply
+   `ParseRuntimeTarget` only to `runtime://` targets and require the parsed
+   owner to equal the registration context's `OwnerApplication` exactly.
+   Reject a missing owner, malformed runtime target or foreign owner.
+   Return an error that identifies the rejection reason.
+2. Accept bare `host:port` for existing Telemetry, Logs and Tempo
+   registrations as an external endpoint only. Runtime ownership proof
+   comes from matching the parsed runtime owner to `OwnerApplication`.
+3. Focused registration regressions cover successful registration of an
+   owned runtime target, rejection of a missing owner, malformed runtime
+   target and foreign owner, and bare `host:port` compatibility for
+   Telemetry, Logs and Tempo.
+
+- **Test binding (normal auto-discovery).** On a non-draft Core PR against
+  `develop`, a diff touching the scoped files or focused tests in
+  `internal/observability/` selects `./internal/observability` through
+  **PR · Affected Go packages** (`pr_affected_go`), which runs
+  `scripts/pr-unit-database.sh affected`. Use the existing route without CI
+  workflow changes. Record the focused test names, selecting diff and
+  executed results at the exact Core candidate SHA.
 
 
 ## Owner decision — 2026-11-25
 
-Registration must fail closed when the target is empty or when the registering scope cannot prove ownership of that target. The registry may mutate only targets proven to belong to the registering scope; no implicit foreign-target access or ownership bypass is allowed.
+Registration must fail closed when the target is empty or when the
+registering scope cannot prove ownership of a runtime target. The registry
+may mutate only runtime targets proven to belong to the registering scope.
+Keep that proof in registration context using the existing `SignalSource`
+schema.
 
 ## Boundaries
 
-internal/observability/registry.go plus its test. Do NOT restructure registryPath and do NOT add target-uid/root fields - that schema work is the owner 0428-078 card (see [Read-only start and source-edit gate](#read-only-start-and-source-edit-gate)).
+`internal/observability/registry.go`,
+`internal/observability/provider_registration.go` and their focused tests.
+Do NOT restructure registryPath and do NOT add target-uid/root fields - that
+schema work is the owner 0428-078 card (see [Read-only start and source-edit gate](#read-only-start-and-source-edit-gate)).
 
 ## Read-only start and source-edit gate
 
-The read-only diagnosis described above may start independently of
-[0428-078](t-20261114-r28-perses-dashboard-identity.md). The dependency shown
-on this card governs product work. The diagnosis ends with source findings,
-schema questions and the minimal regression and CI route.
+The read-only diagnosis could start independently of
+[0428-078](t-20261114-r28-perses-dashboard-identity.md). It traces registration
+callers, ownership proof and validators, and reports source references,
+schema questions and the minimal regressions and CI route.
 
-0428-078 must merge before any source edit to `internal/observability/registry.go`.
-All six cards (0428-189–194) overlap in that file. Serialize their source edits
-after the merge, one card at a time.
+The prerequisite merge of 0428-078 is recorded on that card. Cards
+0428-189–194 share the source-edit gate and proceed one writer at a time.
+With [0428-194](t-20261120-r28-prune-key-too-coarse.md) active, 0428-190 stays
+read-only until ownership of the source-edit lane is clear and 0428-190 has
+the lane.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
