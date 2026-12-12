@@ -22,8 +22,8 @@ wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627", "https://github.com/mcpdev80/baseharbor/pull/2001/checks"]
 kanban_followup_needed: ""
-kanban_scope: [cmd/baha/env_destroy_integration_test.go]
-kanban_acceptance: ["Add one deterministic target-rebinding stale-consent regression to the existing native lifecycle test.", "Prove the assertion executes and passes on the exact candidate in both existing coreless-lifecycle gates."]
+kanban_scope: [cmd/baha/env_destroy_integration_test.go, cmd/baha/app_coreless_runtime_test.go]
+kanban_acceptance: ["Add one deterministic target-rebinding stale-consent regression to the existing native lifecycle test.", "In TestCorelessFreshWorkloadRuntimeLifecycle, assert that the old digest is rejected as stale, the current digest is nonempty and differs from the old digest, and the exact emitted hint is ‘To proceed, re-run with --confirm-candidate <hash> to acknowledge this exact submission.’ with <hash> replaced by the current digest. Preserve the existing checks.", "Prove the assertions execute and pass on the exact candidate in both existing coreless-lifecycle gates."]
 ---
 
 - [ ] t-20261122-impact-consent-after-preview-contract · Env destroy: reject stale consent after target rebinding #task #release/v0-4-28 #status/active #view/active #kind/task
@@ -48,17 +48,18 @@ Prove that `env destroy` rejects preview consent when the resolved target change
 ## Scope
 
 - The consent fix merged in [BaseHarbor #1627](https://github.com/mcpdev80/baseharbor/pull/1627), merged PR head `fe4027f7986502a825b2c701fb53725f39434435`, merge `acc343239681feb235a33cf00c8ea754c537291f`. Keeper #2 already expects a `runtime-retired` deployment owner and a reported `stopped` status. Production status behavior stays as merged.
-- The complete write set is `cmd/baha/env_destroy_integration_test.go`. Add one deterministic target-rebinding case under `TestEnvironmentDestroyNativeLifecycle`. Preserve the production consent contract and merged PR.
-- The slice has no dependency on 0428-064. The verified 0428-064, 0428-066 and 0428-430 file sets do not include this test file. [0428-430](t-20261211-impact-consent-gate-source-mapping.md) is required only for candidates that change `cmd/baha/application_provider_authorization.go` or `internal/application/provider_preferences.go`. Those files belong outside this slice. Changes to protected native source minima still require independent approval for the exact PR, base and head.
+- The complete write set is `cmd/baha/env_destroy_integration_test.go` and `cmd/baha/app_coreless_runtime_test.go`. Add one deterministic target-rebinding case under `TestEnvironmentDestroyNativeLifecycle` and update the confirmation hint assertion in `TestCorelessFreshWorkloadRuntimeLifecycle`. Preserve the production consent contract and merged PR.
+- The slice has no dependency on 0428-064. The verified 0428-064, 0428-066 and 0428-430 file sets do not include either test file. [0428-430](t-20261211-impact-consent-gate-source-mapping.md) is required only for candidates that change `cmd/baha/application_provider_authorization.go` or `internal/application/provider_preferences.go`. Those files belong outside this slice. Changes to protected native source minima still require independent approval for the exact PR, base and head.
 
 ## Acceptance
 
 - State which preview-consent bindings are re-resolved at apply time, including target, deployment UUID, stop plan/mode and retirement scope. Demonstrate that changing the resolved target after preview deterministically rejects the captured consent with `stale-impact-consent` before destructive effects.
+- In `TestCorelessFreshWorkloadRuntimeLifecycle`, preserve all existing checks, including the check that the refusal leaves the configured deployment record unchanged. Assert that the old digest is still rejected as stale, that the current digest is nonempty and differs from the old digest, and that the emitted confirmation hint is exactly `To proceed, re-run with --confirm-candidate <hash> to acknowledge this exact submission.`, with `<hash>` replaced by the current digest.
 - Record passing, non-skipped execution of the new case on the same exact product head in both Docker and rootless Podman. Include the integration SHA if distinct, gate trigger, run URLs and outcomes. Historical #1627 results do not qualify the new case.
 
 ## Required checks
 
-- **Test binding (contract, existing required native test).** Add the case inside `./cmd/baha` → `TestEnvironmentDestroyNativeLifecycle`, already named in the native catalog’s `required_test_names`. The existing test-file mapping from #1627 selects both `native/docker/environment-destroy` and `native/podman/environment-destroy` when this path changes, with the corresponding `integration/docker/coreless-lifecycle` and `integration/podman/coreless-lifecycle` runtime coverage. Prove selection and actual execution in both isolated runtimes with `BASEHARBOR_ENV_DESTROY_ACCEPTANCE=1`. Record the assertion result and parent test PASS per runtime. Missing, skipped, failing or head-mismatched execution blocks acceptance.
+- **Test binding (contract, native required tests).** Add the case inside `./cmd/baha` → `TestEnvironmentDestroyNativeLifecycle`, already named in the native catalog’s `required_test_names`. The existing test-file mapping from #1627 selects both `native/docker/environment-destroy` and `native/podman/environment-destroy` when this path changes, with the corresponding `integration/docker/coreless-lifecycle` and `integration/podman/coreless-lifecycle` runtime coverage. Prove selection and actual execution in both isolated runtimes with `BASEHARBOR_ENV_DESTROY_ACCEPTANCE=1`. For the `cmd/baha/app_coreless_runtime_test.go` change, prove selection and actual execution of `./cmd/baha` → `TestCorelessFreshWorkloadRuntimeLifecycle` through the existing Docker and rootless Podman coreless-lifecycle gates with `BASEHARBOR_CORELESS_ACCEPTANCE=1`. Record the assertion results and parent test PASS for each test per runtime on the same exact candidate. Missing, skipped, failing or head-mismatched execution blocks acceptance.
 
 ## Public status history and evidence
 
