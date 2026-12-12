@@ -20,14 +20,15 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["The read-only diagnosis may start independently of 0428-078. Trace the dump and reload callers, the persisted id, target, class and scope, and their reconstruction order on develop. Identify existing coverage and the smallest fresh-process fixture that catches a lost or duplicated entry.", "Return source references, findings that depend on the 0428-078 target/state-root schema, and the minimal regression and existing CI route, including the test package, fixture and selecting path or event. Limit this slice to inspection and reporting. File and branch edits, test and CI runs, acceptance and merges are outside its scope.", "0428-078 must merge before any internal/observability/registry.go source edit. All six cards (0428-189–194) overlap in that file. Serialize their source edits after the merge."]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1855", "https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442"]
+kanban_scope: ["internal/observability/registry.go", "internal/observability/registry_test.go"]
+kanban_acceptance: ["One product PR contains the persistence fix and its focused regression; it changes only internal/observability/registry.go and internal/observability/registry_test.go, with any subprocess helper narrowly in that test file. A MetricsSource round-trip retains Kind, Protocol, Mode and SemanticConvention.", "A parent test registers/persists signals, starts a fresh subprocess with the same BASEHARBOR_STATE_DIR, and compares the persisted/reloaded (id, kind, provider, class, scope, target) multiset for exact equality, with no missing or duplicate entries. The fixture uses the post-0428-078 schema at product head 71a770f270ae0359f8597f22d3d5d26801154205 (merge 8141ea8f3096624db2027826f10b4f3c66863442), does not rely on in-memory state or sleeps, and includes a negative/discriminating regression that fails on the current lossy round-trip.", "The required focused tests run through existing PR · Affected Go packages for ./internal/observability via .github/workflows/ci.yml pr_affected_go and scripts/pr-unit-database.sh affected; record test → check/gate → trigger → exact-head execution result. No CI workflow change is authorized. Complete this card before any 0428-190/191/193/194 source work because those cards overlap internal/observability/registry.go; do not change their cards, holds or stops."]
 ---
 
 - [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
     **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1855), [proof 2](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -46,26 +47,56 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 `internal/observability/registry.go:306-312`: persistence writes a dump of the in-memory list, and on a second start not every entry the first run registered is re-established through the same path. After a restart a signal that was live before can be missing or duplicated, with no error anywhere.
 
+## Implementation outcome
+
+This is the first implementation card for the restart-persistence slice. Its
+single outcome is to preserve `MetricsSource` metadata through persistence and
+prove that a fresh process reloads the same persisted signals.
+
 ## Acceptance
 
-1. State the persistence contract in a comment at the dump site: what survives a restart, in which order, and which fields are reconstructed.
-2. A regression that registers sources, persists, reloads the same file in a fresh process state and asserts the SAME set (id, target, class, scope): red when an entry is lost or duplicated.
-3. Name the CI job that executes the test in the evidence; a test that only runs in a VM is not evidence (AGENTS 5.3).
+1. One product PR contains both the fix and its focused regression. A
+   `MetricsSource` round-trip retains `Kind`, `Protocol`, `Mode` and
+   `SemanticConvention`.
+2. A parent test registers/persists signals, starts a fresh subprocess with the
+   same `BASEHARBOR_STATE_DIR`, and compares the persisted/reloaded
+   `(id, kind, provider, class, scope, target)` multiset for exact equality,
+   with no missing or duplicate entries.
+3. The fixture uses the post-0428-078 schema pinned to product head
+   `71a770f270ae0359f8597f22d3d5d26801154205` (merge
+   `8141ea8f3096624db2027826f10b4f3c66863442`). It does not rely on in-memory
+   state or sleeps. Include a negative or otherwise discriminating regression
+   that fails on the current lossy round-trip.
+4. Record each required test as test → check/gate → trigger → execution result
+   at the exact candidate SHA. Missing, skipped or failing mandatory coverage is
+   not acceptance.
+
+## Test binding and existing CI route
+
+- **Test binding (select exactly one):** ☒ normal (Go package auto-discovery in
+  `./internal/observability`) · ☐ contract → `REQUIRED_CLIENT_TESTS` or package
+  equivalent · ☐ new check/catalog.
+- The focused tests use only the shared temporary state root and a fresh
+  subprocess; no Docker, Podman, real database, remote Connector or
+  cross-repository journey is added.
+- Existing route: **PR · Affected Go packages** selects
+  `./internal/observability` through `.github/workflows/ci.yml` `pr_affected_go`
+  and `scripts/pr-unit-database.sh affected`. State this route in the product PR;
+  do not add or change a CI workflow.
 
 ## Boundaries
 
-internal/observability/registry.go plus its test. No .github/** unless the gate route of the new test is missing - then the route belongs in this same PR (Owner guidance 2026-11-20, baseharbor-plan 51d95b99).
+The product PR may change only `internal/observability/registry.go` and focused
+tests in `internal/observability/registry_test.go`; any subprocess helper must
+remain narrowly in that test file. No other product files are in scope.
 
-## Read-only start and source-edit gate
+## Serialization gate
 
-The read-only diagnosis described above may start independently of
-[0428-078](t-20261114-r28-perses-dashboard-identity.md). The dependency shown
-on this card governs product work. The diagnosis ends with source findings,
-schema questions and the minimal regression and CI route.
-
-0428-078 must merge before any source edit to `internal/observability/registry.go`.
-All six cards (0428-189–194) overlap in that file. Serialize their source edits
-after the merge, one card at a time.
+0428-078 is merged at head `71a770f270ae0359f8597f22d3d5d26801154205`, merge
+`8141ea8f3096624db2027826f10b4f3c66863442`; the fixture must use that post-078
+schema. Complete 0428-189 before any 0428-190/191/193/194 source work because
+those cards overlap `internal/observability/registry.go`. Do not change their
+cards, holds or stops. 0428-192 is already closed/accepted and remains unchanged.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
