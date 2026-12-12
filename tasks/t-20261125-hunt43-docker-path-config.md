@@ -72,7 +72,7 @@ Read-only provenance and current-source check of the H-V43 Docker path/config fi
 
 ## Disposition — 2026-12-12
 
-Closed as dropped. The original 2026-11-27 H-V43 source record is absent and cannot be reconstructed. Item 80 established no concrete live defect at BaseHarbor develop `5348f2b8977d5444dcaaba2c5547ff4340192b3`. Anonymous single-token volume detection remains an untested latent gap, and any work on it requires a separate Maintainer disposition. [Item 80 evidence](../evidence/2026-12-12/0428-317-disposition.md)
+Closed as dropped. The original 2026-11-27 H-V43 source record is absent, and the available reports establish no concrete live defect. Item 80 recorded a local inspection at BaseHarbor develop `5348f2b8977d5444dcaaba2c5547ff4340192b3`, which is unavailable in the published product repository. Any test for the anonymous-volume case requires a separate Maintainer disposition. [Item 80 evidence](../evidence/2026-12-12/0428-317-disposition.md)
 
 
 ## Coordinator disposition — diagnostic handoff, 2026-11-30
