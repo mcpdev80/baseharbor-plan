@@ -23,7 +23,7 @@ card_number: 0428-430
 card_short_title: impact-consent env-destroy
 ---
 
-- [ ] t-20261211-impact-consent-gate-source-mapping · 0428-226 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
+- [ ] t-20261211-impact-consent-gate-source-mapping · 0428-430 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
     **Prerequisites accepted**  
