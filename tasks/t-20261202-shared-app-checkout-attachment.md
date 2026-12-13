@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 progress_source: symphony
 kanban_summary: "An authorized second checkout can explicitly attach to the same installation's application as the first checkout. Both resolve…"
 kanban_title: 0428-423 · explicitly attach a checkout
@@ -27,7 +27,7 @@ kanban_acceptance: ["A second authorized checkout can explicitly attach to an ex
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/active #view/active #area/identity #kind/task
+- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/review #view/review #area/identity #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
