@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: active
+kanban_lane: active
 progress_source: symphony
 kanban_summary: "An authorized second checkout can explicitly attach to the same installation's application as the first checkout. Both resolve…"
 kanban_title: 0428-423 · explicitly attach a checkout
@@ -17,6 +17,7 @@ priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1969", "mcpdev80/baseharbor#1978"]
+merge_heads: ["mcpdev80/baseharbor#1978@1e21cd163e28ecfa89dc5820f0fcc9a2fb67f39a"]
 sources: ["mcpdev80/baseharbor#777"]
 blocker: ""
 wait_reason: ""
@@ -27,7 +28,7 @@ kanban_acceptance: ["A second authorized checkout can explicitly attach to an ex
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/review #view/review #area/identity #kind/task
+- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/active #view/active #area/identity #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
@@ -35,7 +36,7 @@ kanban_followup_needed: ""
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** normal  
@@ -91,3 +92,9 @@ Both PRs remain open. No merge, acceptance, or qualification is implied by their
 ## In Progress — 2026-12-11
 
 Dispatched for implementation. Binding sequence: rebase and integrate CI prerequisite #1978 first, then update product PR #1969 with its two valid candidate gates and rerun its existing required checks before acceptance.
+
+## Independent review and integration of CI prerequisite #1978
+
+The independent review of the trusted-planner prerequisite PR [#1978](https://github.com/mcpdev80/baseharbor/pull/1978) completed with APPROVE at exact head `1e21cd163e28ecfa89dc5820f0fcc9a2fb67f39a`, and the PR merged into `develop` as merge commit [d8454d9b7a07587effda9adabc5ae57b90f40960](https://github.com/mcpdev80/baseharbor/commit/d8454d9b7a07587effda9adabc5ae57b90f40960). Green exact-head CI run: [49177067419](https://github.com/mcpdev80/baseharbor/actions/runs/49177067419). The trusted planner now qualifies only the exact pair `internal/application/identity_resolution.go` with `internal/application/app_binding_contract_test.go` through the existing application contract checks and the Docker/Podman data-capabilities gates; incomplete pairs stay fail-closed.
+
+Product PR [#1969](https://github.com/mcpdev80/baseharbor/pull/1969) remains the open product work for this card and must be updated with its two valid candidate gates and its existing required checks rerun before acceptance. This card therefore stays In Progress until #1969 is integrated and accepted.
