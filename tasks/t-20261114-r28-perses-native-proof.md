@@ -8,33 +8,36 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Qualify the exact integrated Perses candidate using real verified metric/log/trace signals, secured access, real Prometheus…"
 kanban_title: 0428-087 · Prove Perses native monitoring
 priority: normal
 depends_on: [t-20261114-r28-perses-alerts, t-20261114-r28-perses-dashboard-databases, t-20261114-r28-perses-dashboard-hosts, t-20261114-r28-perses-dashboard-messaging, t-20261114-r28-perses-dashboard-valkey, t-20261114-r28-perses-dashboards, t-20261114-r28-perses-lifecycle, t-20261114-r28-perses-loki-source, t-20261114-r28-perses-secure-access, t-20261114-r28-perses-tempo-source]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2007"]
+merge_heads: ["mcpdev80/baseharbor#2007@a2bac63be01f60eaa20a062b6ae3ab36f258098d"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2007", "https://github.com/mcpdev80/baseharbor/commit/a66de6942e28b6c303a07570510c3c2a46737239", "https://github.com/mcpdev80/baseharbor/actions/runs/49084247890"]
 kanban_scope: [internal/metrics/prometheus_render.go, internal/metrics/prometheus_test.go, cmd/baha/app_observability_acceptance_test.go, scripts/pr-gate-coverage.json]
 kanban_acceptance: ["Render the explicit Prometheus flag --storage.tsdb.retention.time=15d and assert it in the existing renderer/configuration test.", "On the exact candidate, prove that a real firing rule has no configured notification route and emits no external notification during a bounded receiver or outbound observation. Verify effective 15-day retention and query samples written before a Prometheus restart after it comes back. Run both assertions on isolated Docker and rootless Podman/Quadlet.", "Register coverage in scripts/pr-gate-coverage.json under the existing atomic/docker/observability and atomic/podman/observability selectors. Record exact test, trigger and execution for both jobs in Acceptance · Observability Full Stack with all_runtimes=true. Notification routing and delivery are excluded."]
 ---
 
-- [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/active #view/active #area/observability #kind/task
+- [x] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/observability #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#2007](https://github.com/mcpdev80/baseharbor/pull/2007)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2007), [proof 2](https://github.com/mcpdev80/baseharbor/commit/a66de6942e28b6c303a07570510c3c2a46737239), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49084247890)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-dashboard-databases](t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-messaging](t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#2007](https://github.com/mcpdev80/baseharbor/pull/2007)  
 **Source:** 
@@ -99,3 +102,13 @@ The [notification scope decision](../decisions/2026-12-07-perses-notification-sc
 ## Public status update — 2026-12-13
 
 Implementation is underway in [BaseHarbor PR #2007](https://github.com/mcpdev80/baseharbor/pull/2007). Regular PR CI is green; required Docker and rootless Podman acceptance remains pending after a failed run and is being corrected.
+
+## Accepted (2026-12-13)
+
+- **Product PR & merge witness:** [PR #2007](https://github.com/mcpdev80/baseharbor/pull/2007) (`mcpdev80/card-0428-087-prove-perses-native-monitoring` → `develop`) passed independent review (`APPROVE`, no findings) at exact head `a2bac63be01f60eaa20a062b6ae3ab36f258098d` and merged normally on 2026-12-13T08:24:15Z with merge commit [`a66de6942e28b6c303a07570510c3c2a46737239`](https://github.com/mcpdev80/baseharbor/commit/a66de6942e28b6c303a07570510c3c2a46737239) (base `develop` `99fb1b15007d886d98b54c46b47b577106fa50df`).
+- **Hosted CI & native acceptance at exact head `a2bac63be01f60eaa20a062b6ae3ab36f258098d`:** [CI run 49081544151](https://github.com/mcpdev80/baseharbor/actions/runs/49081544151) `success` (all required checks `pass`) and [Acceptance · Observability Full Stack run 49084247890](https://github.com/mcpdev80/baseharbor/actions/runs/49084247890) `success` with both jobs green: isolated Docker [job 150985945404](https://github.com/mcpdev80/baseharbor/actions/runs/49084247890/job/150985945404) (273.07s) and rootless Podman/Quadlet [job 150985945664](https://github.com/mcpdev80/baseharbor/actions/runs/49084247890/job/150985945664) (255.73s). No acceptance assertions were skipped.
+- **Executed native assertions** (`TestObservabilityFullStackAcceptanceInCI` on both runtimes, each job recording all three proofs):
+  - Effective rendered retention `--storage.tsdb.retention.time=15d` for the managed Prometheus member.
+  - A real firing rule with no configured notification route emitted no external notification during the bounded outbound observation; missing or skipped observations fail closed.
+  - Pre-restart samples remained queryable after the Prometheus restart against the persisted TSDB at the exact recorded instant.
+- **Coverage registration:** the changed Prometheus sources are registered under the existing `atomic/docker/observability` and `atomic/podman/observability` selectors in `scripts/pr-gate-coverage.json` with `required_test_names` anchors for `TestObservabilityFullStackAcceptanceInCI`, `TestObservabilityPrometheusProbeObservationRunsAndFailsClosed` and `TestProviderFilesUsePinnedPrometheusAndHardenedSharedNetwork`. No new gate and no parallel pipeline.
