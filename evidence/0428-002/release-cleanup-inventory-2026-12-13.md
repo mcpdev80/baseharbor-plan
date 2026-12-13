@@ -25,7 +25,7 @@ Live-worker pushes moved some refs between the 2026-12-11 inventory and this sna
 Two PR observations at different times, kept separate:
 
 - **Execution-time inventory (2026-12-13, before this PR existed):** baseharbor 9 open (#2008, #2003, #1999, #1978, #1969 draft, #1968, #1963, #1880, #1818), demo 0, plan 0. This is the count the PR-reconciliation decision was made against.
-- **Frozen snapshot (2026-12-13T13:08:06Z):** baseharbor **11** open (the 9 above plus #2010 `mcpdev80/card-0428-316-docker-engine-binding` created 2026-12-13T12:11:09Z and #2011 `mcpdev80/card-0428-264-perses-status-faces-followup` created 2026-12-13T12:35:44Z — both open at the snapshot time), demo **0**, plan **1** (#393, this cleanup PR, created 2026-12-13T12:06:26Z).
+- **Frozen snapshot (2026-12-13T13:08:06Z):** baseharbor **11** open (the 9 above plus #2010 `mcpdev80/card-0428-316-docker-engine-binding` created 2026-12-12 and #2011 `mcpdev80/card-0428-264-perses-status-faces-followup` created 2026-12-13T12:35:44Z — both open at the snapshot time), demo **0**, plan **1** (#393, this cleanup PR, created 2026-12-13T12:06:26Z).
 
 No PR was closed. No open PR was obsolete; all 11 baseharbor and the 1 plan open PR declare live work and are retained.
 
