@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-189 · restart drops signal state
 priority: ""
-depends_on: []
+depends_on: [t-20261114-r28-perses-dashboard-identity]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -33,7 +33,7 @@ kanban_followup_needed: "The original MetricsSource premise was not reproduced i
 <!-- generated:links -->
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -56,18 +56,14 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 internal/observability/registry.go plus its test. No .github/** unless the gate route of the new test is missing - then the route belongs in this same PR (Owner guidance 2026-11-20, baseharbor-plan 51d95b99).
 
-## Read-only start and source-edit gate
+## Current disposition
 
-The read-only diagnosis described above may start independently of
-[0428-078](t-20261114-r28-perses-dashboard-identity.md). The dependency shown
-on this card governs product work. The diagnosis ends with source findings,
-schema questions and the minimal regression and CI route.
-
-Post-078 verification on develop `8141ea8f3096624db2027826f10b4f3c66863442`
-did not reproduce the original MetricsSource premise. This evidence is the
-reason the card is out of Ready; it does not claim that the original behavior
-was fixed or independently prove a regression. Do not start implementation or
-rewrite the acceptance contract without a new independent reproducer.
+The original read-only diagnosis is complete. Post-078 verification on develop
+`8141ea8f3096624db2027826f10b4f3c66863442` did not reproduce the original
+MetricsSource premise. This evidence is why the card is out of Ready; it does
+not claim the original behavior was fixed or independently prove a regression.
+Do not start implementation or rewrite the acceptance contract without a new
+independent reproducer.
 
 If a reproducer restores the implementation case, 0428-190 must merge before
 any source edit to `internal/observability/registry.go`. All six cards
