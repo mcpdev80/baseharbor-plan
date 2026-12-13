@@ -13,7 +13,7 @@ kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-191 · provider signal not closed
 priority: ""
-depends_on: [t-20261114-r28-perses-dashboard-identity]
+depends_on: [t-20261114-r28-perses-dashboard-identity, t-20261120-r28-prune-key-too-coarse]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -21,19 +21,20 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["The read-only diagnosis may start independently of 0428-078. Trace RegisterProviderSignals, its callers, validation and cleanup on develop. Locate the reject-or-skip decision and identify the existing tests and smallest fixture that detects a surviving partial registration.", "Return source references, findings that depend on the 0428-078 target/state-root schema, and the minimal regression and existing CI route, including the test package, fixture and selecting path or event. Limit this slice to inspection and reporting. File and branch edits, test and CI runs, acceptance and merges are outside its scope.", "0428-078 must merge before any internal/observability/registry.go source edit. All six cards (0428-189–194) overlap in that file. Serialize their source edits after the merge."]
+kanban_scope: ["internal/observability/provider_registration.go", "internal/observability/registry.go", "internal/observability/registry_test.go"]
+kanban_acceptance: ["Reject a same-(ID, provider) registration whose existing non-empty OwnerApplication differs from the incoming owner, returning an error; do not silently skip it.", "Make the registration mutation atomic on that owner conflict: if legacy or pre-target rebooking ran before the conflict, leave the persisted registry byte-for-byte unchanged. Add a regression that seeds a rebookable legacy entry and a conflicting owner entry, invokes registration, and asserts both the error and unchanged registry contents.", "The registry.go edits are serialized after 0428-190, 0428-193, and 0428-194, in that order. Keep the 0428-078 target/state-root schema unchanged.", "The registry package test is selected by the Release Source Preflight job in .github/workflows/ci.yml through go test ./internal/...; the repository validation job also runs go test ./...."]
 ---
 
 - [ ] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Prerequisites accepted**  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+**Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -48,24 +49,34 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
 ## Acceptance
 
-1. Decide and document at the site what "unwanted" means: (a) reject with an error, or (b) skip with a recorded reason - and make the code do exactly that one thing.
-2. A regression proving a partial provider registration leaves NO entry behind (or leaves the documented skipped set), red when a silent half-entry survives.
-3. Name the CI job that runs the test.
+1. Reject a same-(ID, provider) registration whose existing non-empty `OwnerApplication` differs from the incoming owner, returning an error. Do not silently skip an ownership conflict.
+2. Make the registration mutation atomic on that conflict. A regression prepares a rebookable legacy entry and a conflicting owner entry, invokes registration, and asserts both the error and unchanged persisted registry contents.
+3. The registry package test is selected by the `Release Source Preflight` job in `.github/workflows/ci.yml` via `go test ./internal/...`; the repository validation job also runs `go test ./...`.
 
 ## Boundaries
 
-internal/observability/registry.go, and provider_registration.go only if the refusal is decided there, plus tests.
+internal/observability/provider_registration.go, internal/observability/registry.go, and internal/observability/registry_test.go. Keep the 0428-078 target/state-root schema unchanged. Serialize registry writes after 0428-190, 0428-193, and 0428-194, in that order.
 
-## Read-only start and source-edit gate
+## Current post-078 reconciliation (2026-12-13)
 
-The read-only diagnosis described above may start independently of
-[0428-078](t-20261114-r28-perses-dashboard-identity.md). The dependency shown
-on this card governs product work. The diagnosis ends with source findings,
-schema questions and the minimal regression and CI route.
+At develop `99fb1b15007d886d98b54c46b47b577106fa50df`,
+`internal/observability/provider_registration.go` rebooks legacy and pre-target
+sources inside `mutate` before checking for an owner collision. The collision
+sets an error and returns the already-rebooked sources with a nil callback
+error; `mutateChanged` therefore persists those changes before
+`RegisterProviderSignals` returns the collision error. The rejection behavior
+is already error-based, but its side effects are not atomic.
 
-0428-078 must merge before any source edit to `internal/observability/registry.go`.
-All six cards (0428-189–194) overlap in that file. Serialize their source edits
-after the merge, one card at a time.
+An architecture decision on 2026-12-13 confirms fail-closed rejection with an
+error and requires all mutations from a conflicting registration to roll back.
+The focused regression prepares a rebookable entry plus a conflicting owner,
+then asserts the error and unchanged registry contents. The existing CI route
+is Release Source Preflight (`go test ./internal/...`); the validation job also
+runs `go test ./...`.
+
+The registry.go writer sequence remains 0428-190 → 0428-193 → 0428-194 →
+0428-191. This card depends on 0428-194, which in turn remains downstream of
+0428-078. No change to the 0428-078 registry schema is in scope.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)

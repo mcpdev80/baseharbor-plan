@@ -35,6 +35,7 @@ kanban_acceptance: ["Start 0428-194 after 0428-193 is accepted and merged into d
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md)  
+**Required by:** [t-20261120-r28-registerprovider-signal-failclosed](t-20261120-r28-registerprovider-signal-failclosed.md)  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
