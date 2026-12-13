@@ -1,0 +1,257 @@
+branch	0427-165-r3	2026-11-09	mcpdev80
+branch	0427-178-listscale	2026-11-09	Marcel Pfingstgräf
+branch	0428-288-coreless-lifecycle-validation	2026-12-06	mcpdev80
+branch	134-r3-ca-pkce	2026-11-08	mcpdev80
+branch	_tmp-verify	2026-11-01	o1240-worker
+branch	carrier-1650-ancestry	2026-11-25	w181-0428-doclink-sweep
+branch	classifier-logs-map	2026-11-02	worker@baseharbor.invalid
+branch	clean-delivery	2026-11-04	w86-worker
+branch	cli2-org-env-head	2026-11-15	worker-0427-020-ci-consumption
+branch	codex/broker-acceptance-consent	2026-11-02	Marcel Pfingstgräf
+branch	codex/broker-docs-url	2026-11-02	Marcel Pfingstgräf
+branch	codex/broker-partial-inventory	2026-11-02	Marcel Pfingstgräf
+branch	codex/ci-union-canary-20261129	2026-11-29	w397-0428-307-idfallback
+branch	codex/diagnostic-podman-reconciliation-20261204	2026-12-04	Codex
+branch	codex/fix-pre-release-source-db-v0427	2026-11-14	Marcel Pfingstgräf
+branch	codex/fix-remote-stop-provider-consent	2026-11-13	Marcel Pfingstgräf
+branch	codex/handoff-mcp279-20261207	2026-12-07	mcpdev80
+branch	codex/handoff-mcp35-ci-20261207	2026-12-07	Codex
+branch	codex/m2-consent-on-m1	2026-12-02	w1796223620714-0428-360-autofill
+branch	codex/minimal-receipt-controller	2026-11-02	Marcel Pfingstgräf
+branch	codex/pr-actual-base-unqualified	2026-11-02	Marcel Pfingstgräf
+branch	codex/pr-ci-canary-20261129	2026-11-29	w397-0428-307-idfallback
+branch	codex/pr-ci-wip-validation-20261129	2026-11-29	w397-0428-307-idfallback
+branch	codex/receipt-evidence-hardening	2026-11-02	Marcel Pfingstgräf
+branch	codex/receipt-forward-base-proof-unqualified-v1	2026-11-02	Marcel Pfingstgräf
+branch	codex/receipt-forward-controller-proof-unqualified-v1	2026-11-02	Marcel Pfingstgräf
+branch	codex/receipt-machine-evidence	2026-11-02	Marcel Pfingstgräf
+branch	codex/receipt-merge-minimal	2026-11-02	Marcel Pfingstgräf
+branch	codex/receipt-v2-controller	2026-11-02	Marcel Pfingstgräf
+branch	codex/receipt-workflow-recovery-unqualified	2026-11-02	Marcel Pfingstgräf
+branch	docs/ci-minimum-sufficient-verification	2026-10-16	Marcel Pfingstgräf
+branch	docs/v0426-new-edit	2026-10-21	Marcel Pfingstgräf
+branch	evidence-0428-366-mutation-w480	2026-12-01	w480-0428-366-eofmutproof
+branch	evidence-0428-366-mutation-w481	2026-12-08	Marcel Pfingstgräf
+branch	evidence-0428-366-mutation-w482	2026-12-08	Marcel Pfingstgräf
+branch	feat/0427-116-initial-operator-tenant	2026-11-07	Marcel Pfingstgräf
+branch	feature/kubernetes-runtime-foundation	2026-09-24	Marcel Pfingstgräf
+branch	finalhop-1650	2026-11-23	w078
+branch	fix/0427-136-appinit-owner-seam	2026-11-08	0427-maintenance-r3
+branch	fix/0427-154-openbao-stale-manager-cred	2026-11-08	0427-maintenance-r3
+branch	fix/0428-098-consent-rootless-bootstrap	2026-11-16	Marcel Pfingstgräf
+branch	fix/0428-098-sudo-tty-stdin	2026-11-16	Marcel Pfingstgräf
+branch	fix/0428-329-heuristic-corrected	2026-12-07	mcpdev80
+branch	fix/750-ci-gate-qualify	2026-11-01	o1240-worker
+branch	fix/app-provider-switch-develop	2026-11-16	Marcel Pfingstgräf
+branch	fix/atomic-bare-sha-dispatch	2026-10-23	Codeman
+branch	fix/broker-build-identity	2026-12-09	Marcel Pfingstgräf
+branch	fix/broker-build-identity-rebased	2026-12-08	Marcel Pfingstgräf
+branch	fix/ci-pr-integration-stage-separation-20261104	2026-11-04	Marcel Pfingstgräf
+branch	fix/coreless-lifecycle-registry-baseline	2026-11-16	Marcel Pfingstgräf
+branch	fix/docker-runtime-authoring-fixture-source	2026-10-21	Marcel Pfingstgräf
+branch	fix/edit-provider-automatic-input	2026-10-21	Marcel Pfingstgräf
+branch	fix/mcp-336-podman-readiness-polling	2026-12-07	mcpdev80
+branch	fix/podman-backup-owned-services-source	2026-10-21	Marcel Pfingstgräf
+branch	fix/podman-batched-retirement-plan	2026-11-16	Marcel Pfingstgräf
+branch	fix/podman-quadlet-retirement-name	2026-11-15	Marcel Pfingstgräf
+branch	fix/release-publish-actions-read	2026-11-17	Marcel Pfingstgräf
+branch	fix/retirement-preferences-reviewed-source	2026-10-21	Marcel Pfingstgräf
+branch	fix/rv1219-producer-failclosed	2026-10-30	o249
+branch	fix/t-20261017-podman-backup-guided-runtime	2026-10-20	mcpdev80
+branch	fix/t-20261018-podman-recovery-core-state-owner	2026-10-20	mcpdev80
+branch	fix/up-confirm-candidate-propagation	2026-11-16	Marcel Pfingstgräf
+branch	fix/v0.4.26-edit-preview-ci	2026-10-25	Marcel Pfingstgräf
+branch	fix/v0.4.26-edit-preview-error	2026-10-26	Codeman Worker
+branch	fix/v0.4x-core-750-ci-gate-qualify	2026-10-30	o249
+branch	fix/v0426-ecosystem-complete-source	2026-10-21	Marcel Pfingstgräf
+branch	fix/v0426-ecosystem-resolver	2026-10-21	Marcel Pfingstgräf
+branch	fix/v0427-coreless-identity-fixture	2026-11-15	Marcel Pfingstgräf
+branch	hunt47-uidparity-clean	2026-12-07	Marcel Pfingstgräf
+branch	integrate-1225-ci	2026-11-01	o1240-worker
+branch	integrate-1225-minimal	2026-11-01	o1240-worker
+branch	integrate-o90	2026-10-23	Codeman Worker
+branch	l4-profile-r2-fix	2026-11-03	l4-profile-r2
+branch	lane-0428-063-index-carrier	2026-11-22	0428-061-sourcepull
+branch	lane-0428-076-hop2	2026-11-21	0428-076-nativeshape
+branch	lane-0428-078-appstatus-integration	2026-11-18	mission-078
+branch	lane-0428-078-perses-identity	2026-11-16	worker
+branch	lane-0428-078-perses-identity-on-resolver	2026-11-26	w165-0428-078-pr1650-basehop
+branch	lane-0428-078-perses-identity-on-resolver-r3	2026-11-16	worker-078-r3
+branch	lane-0428-083-preserve-1665	2026-11-21	Marcel Pfingstgräf
+branch	lane-0428-085-perses-log-trace-dash	2026-11-16	w091-0428-091
+branch	lane-0428-142-perses-status-backend-witness	2026-11-21	lv4-verify
+branch	lane-0428-149-orgconfig-error-redaction	2026-11-19	mcpdev80
+branch	lane-0428-198-cli-shard-operator-env	2026-11-21	Marcel Pfingstgräf
+branch	lane-0428-202-lokifix	2026-11-20	worker
+branch	lane-0428-208-static-release-gate	2026-11-23	w076-flash
+branch	lane-0428-209-native-cell-operator-recut	2026-11-22	Marcel Pfingstgräf
+branch	lane-0428-209-native-cell-operator-seam	2026-11-21	Marcel Pfingstgräf
+branch	lane-0428-212-loki-verify-probe-r2	2026-11-21	Worker w206
+branch	lane-0428-213-trust-uninstall-false-green	2026-11-21	0428-213-compilefix
+branch	lane-0428-214-destroystamp-recut	2026-11-22	w21-pr1702-0428-246-footprint
+branch	lane-0428-218-mcp-operator-seam	2026-11-21	0428-218-msgassert
+branch	lane-0428-222-hopdev	2026-11-21	0428-222-childenv
+branch	lane-0428-223-testcontext-target	2026-11-22	0428-061-sourcepull
+branch	lane-0428-227-footprint-gate-admission-rh2	2026-11-22	0428-227-footprintgate
+branch	lane-0428-228-operator-seam-gate-mapping	2026-11-23	0428-061-sourcepull
+branch	lane-0428-244-core-network-owner-assertion	2026-11-22	w27-pr1627-0428-061-pull
+branch	lane-0428-286-failed-apply-destroy	2026-11-24	w53-0428-152-alertfix
+branch	lane-0428-287-install-reset-recovery	2026-11-25	w185-0428-287-pr1835-podman
+branch	lane-0428-287-install-reset-recovery-2	2026-11-25	w185-0428-287-pr1835-podman
+branch	lane-0428-289-provider-discovery	2026-11-26	w335-0428-318-lowpair
+branch	lane-0428-292-consent-ux	2026-11-28	w405-0428-292-consentreader
+branch	lane-0428-293-diag-w545	2026-12-01	w424-0428-324-scrubfresh
+branch	lane-0428-307-ci-catalog	2026-12-03	Marcel Pfingstgräf
+branch	lane-0428-308-xpermdup-fix	2026-12-01	w424-0428-324-scrubfresh
+branch	lane-0428-309-gobasepin	2026-11-29	w414-0428-309-gobasepin
+branch	lane-0428-310-1881heal-cataloglift	2026-11-28	w402-0428-310-1881heal
+branch	lane-0428-322-appexecexit	2026-11-29	w418-0428-322-appexecexit
+branch	lane-0428-322-exitdoc-w482	2026-12-01	w500-0428-372-1922requal
+branch	lane-0428-324-scrubfresh	2026-11-30	w424-0428-324-scrubfresh
+branch	lane-0428-324-scrubstderr	2026-11-29	w397-0428-307-idfallback
+branch	lane-0428-327-reservedskip	2026-12-03	Marcel Pfingstgräf
+branch	lane-0428-329-volheur2-w508	2026-12-01	w508-0428-329-volheuristic
+branch	lane-0428-330-destroy-vocab	2026-12-04	Codex
+branch	lane-0428-331-damagedstate	2026-11-26	w342-0428-331-damagedstate
+branch	lane-0428-331-envleak	2026-12-04	Codex
+branch	lane-0428-356-unionexec	2026-11-29	w397-0428-307-idfallback
+branch	lane-0428-357-candidategates	2026-11-29	w397-0428-307-idfallback
+branch	lane-0428-efilter-r2w	2026-11-19	worker-ornith1.5
+branch	lane-0428-fix-bf01	2026-11-15	Marcel Pfingstgräf
+branch	lane-ci-candidate-canary-20261129	2026-11-29	w397-0428-307-idfallback
+branch	lane-ci-union-canary-20261129	2026-11-29	w397-0428-307-idfallback
+branch	lane-ci-wip-validation-20261129	2026-11-29	w397-0428-307-idfallback
+branch	lane-hop-5ca8420c-1725c	2026-11-22	0428-222-childenv
+branch	lane-hop-5ca8420c-dev	2026-11-22	0428-222-childenv
+branch	lane-red-pilot-w545	2026-12-02	w424-0428-324-scrubfresh
+branch	lane/0427-003-greenfield-stacks	2026-11-07	Worker 0427-003-greenfield-stacks
+branch	lane/0427-162-r2-verify	2026-11-08	baseharbor worker
+branch	lane/0427-162-r2-verify	2026-11-08	baseharbor worker
+branch	lane/0427-186-target-policy-presets	2026-11-21	Marcel Pfingstgräf
+branch	lane/0427-maintenance-client-r4	2026-11-07	0427-034-maintenance-r4
+branch	lane/0427-maintenance-r3	2026-11-07	0427-node-cli
+branch	lane/0427-onboarding-r3	2026-11-07	mcpdev80
+branch	lane/0427-onboarding-wizard	2026-11-07	0427-node-cli
+branch	lane/0428-322-exitstatus-cleanup	2026-12-01	w424-0428-324-scrubfresh
+branch	logsmap-ci-integrate	2026-11-02	worker@baseharbor.invalid
+branch	master	2026-10-30	mcpdev80
+branch	merge1254v2	2026-11-02	ha-prep-fix-worker
+branch	mission-1577-077	2026-11-15	mcpdev80
+branch	o102-ci-binding-akte	2026-10-24	Codeman Worker
+branch	o114-pins-data	2026-10-24	Codeman (o114)
+branch	o14-test-form3	2026-10-22	Codeman
+branch	o90-planner-pr-rebase	2026-10-24	Codeman Worker
+branch	work/obslok2	2026-11-02	worker@baseharbor.invalid
+branch	parity-1257	2026-11-02	ha-prep-fix-worker
+branch	pilot/core-752-953-policy-proof	2026-10-16	Marcel Pfingstgräf
+branch	pilot/core-893-event-refresh-base	2026-10-16	Marcel Pfingstgräf
+branch	pilot/core-893-policy-exact-verification	2026-10-16	Marcel Pfingstgräf
+branch	pilot/core-893-public-owner-base	2026-10-15	Marcel Pfingstgräf
+branch	pilot/core-893-public-owner-contract	2026-10-15	Marcel Pfingstgräf
+branch	pilot/core-893-trusted-base	2026-10-15	Marcel Pfingstgräf
+branch	pilot/core-893-unresolved-negative	2026-10-15	Marcel Pfingstgräf
+branch	pilot/core-893-validation-only	2026-10-15	Marcel Pfingstgräf
+branch	pilot/core-895-green-review	2026-10-16	Marcel Pfingstgräf
+branch	pilot/core-895-missing-check	2026-10-16	Marcel Pfingstgräf
+branch	pilot/pr-impact-924	2026-10-15	Marcel Pfingstgräf
+branch	pilot/registration-ci-hosted-qualification	2026-10-16	Marcel Pfingstgräf
+branch	pilot/wizard-ci-first-wave-qualification	2026-10-16	Marcel Pfingstgräf
+branch	policy/core921-trusted-planner-activation	2026-10-21	Marcel Pfingstgräf
+branch	pr-1273	2026-11-02	worker@baseharbor.invalid
+branch	preserve/superseded-0428-210-a	2026-11-21	0428-210-authzkeep
+branch	preserve/superseded-0428-210-b	2026-11-21	0428-210-hopfix3
+branch	q114-fix1060	2026-10-24	Codeman Worker
+branch	q54-docsfix	2026-10-23	Codeman
+branch	qualification/core921-ci-1007-fresh-base	2026-10-21	Marcel Pfingstgräf
+branch	r27-authority-contract	2026-11-02	Marcel Pfingstgräf
+branch	rcptverfix	2026-11-02	ornith-worker
+branch	release-publish/v0.4.26-owner-20261026	2026-10-26	Marcel Pfingstgräf
+branch	review-source/edit-refusal-result-v0426	2026-10-21	Marcel Pfingstgräf
+branch	review-source/new-terminal-cancellable-input-v0426	2026-10-21	Marcel Pfingstgräf
+branch	work/0428-354	2026-12-11	Marcel Pfingstgräf
+branch	s1273-map-ci-integration	2026-11-02	worker@baseharbor.invalid
+branch	smoke/native-ha-binding	2026-10-30	o249
+branch	task/r27-compose-host-isolation-wip	2026-11-08	mcpdev80
+branch	test/0427-wizard-eof-matrix	2026-11-08	Marcel Pfingstgräf
+branch	test/kubernetes-adoption-contract-demo	2026-10-12	Marcel Pfingstgräf
+branch	test/r27-access-wizard-person-boundary	2026-11-07	Marcel Pfingstgräf
+branch	tmp-cov-fix	2026-12-02	w605-0428-289-1880provdisco
+branch	validation-source/docker-healthchecks-reviewed	2026-10-21	Marcel Pfingstgräf
+branch	vn/4aa10cb0-f9ef-4ae6-b78b-13bb98baf971	2026-12-02	vn-card-0428-325
+branch	w542-0428-322-exitcode-wt	2026-12-02	Codeman Worker vn-4b9f21af
+branch	vn/b0a7d886-ffb3-408d-b8f2-8a08edba9ee5	2026-12-03	vn-card-0428-325
+branch	w0428-257-0428-257-edit-toggle	2026-11-23	w21-pr1702-0428-246-footprint
+branch	w081-pr1804-develop-fix	2026-11-23	0428-076-nativeshape
+branch	w081-pr1804-receipt-final	2026-11-23	0428-076-nativeshape
+branch	w083-perses-datasources	2026-11-17	Marcel Pfingstgräf
+branch	w1-slice-archive	2026-10-26	Codeman Worker
+branch	w111-ci-fix-appedit-pki-preflight-fixture	2026-11-04	w86-worker
+branch	w111-ci-fix-appedit-pki-preflight-fixture-carry	2026-11-04	mcpdev80
+branch	w111-ci-fix-appedit-pki-preflight-fixture-carry-v2	2026-11-04	mcpdev80
+branch	w200-0428-200-verrmask	2026-11-20	lv4-verify
+branch	w219-0428-271-0428-286-1820hop-evidence	2026-11-26	w245-0428-284-1842alt
+branch	w230-0428-284-1812hop2	2026-11-25	w198-0428-284-demo-parser
+branch	w250-1842-fix	2026-11-26	w198-0428-284-demo-parser
+branch	w268-0428-284-demo-pin-1812-clean	2026-11-26	w268-0428-284-1842impl
+branch	w334-0428-329-recoveryheuristic	2026-11-27	w367-0428-329-1861hop
+branch	w356-plan-evidence	2026-11-26	w356-0428-288-1870hop
+branch	w397-0428-307-idfallback	2026-11-27	w358-0428-291-1864hop
+branch	w54-0428-181-export	2026-11-25	w54-0428-181-export
+branch	w542-0428-322-exitcode-wt	2026-12-02	Codeman Worker vn-4b9f21af
+branch	w545-anchor0	2026-12-02	w424-0428-324-scrubfresh
+branch	w545-perses	2026-12-02	Marcel Pfingstgräf
+branch	w545-redproven	2026-12-02	w424-0428-324-scrubfresh
+branch	w554-0428-308-plannercorr	2026-12-02	w529-0428-384-diag
+branch	w563-0428-316-dockerfundb	2026-12-02	w362-0428-249-1812rebase
+branch	w71-openbao-fix	2026-11-03	w71-worker
+branch	wip/0427-134-ca-pkce-persist	2026-11-08	coord-persist
+branch	work.r27-codex-f457b	2026-10-27	Codeman Worker
+branch	work/0427-133-r3-ca-issuer	2026-11-08	0427-maintenance-r3
+branch	work/0428-354	2026-12-11	Marcel Pfingstgräf
+branch	work/1055-rebased-20261024	2026-10-24	Marcel Pfingstgräf
+branch	work/acc-podman	2026-11-01	o1240-worker
+branch	work/broker-ready2-startperiod-fix	2026-11-02	ornith-worker
+branch	work/broker-ready3-startperiod-grace	2026-11-02	worker@baseharbor.invalid
+branch	work/core921-binding-corrected-frozen	2026-10-21	Marcel Pfingstgräf
+branch	work/ci-explicit-candidate-trigger-20261024	2026-10-24	Marcel Pfingstgräf
+branch	work/core-921-central-cli-mcp-registration	2026-10-20	mcpdev80
+branch	work/core921-binding-corrected-frozen	2026-10-21	Marcel Pfingstgräf
+branch	work/core921-native-proof-correction	2026-10-21	Marcel Pfingstgräf
+branch	work/docker-endpoint-context-ornith	2026-11-01	o1240-worker
+branch	work/gatemap-r2	2026-11-01	Marcel Pfingstgräf
+branch	work/gh-acc-suite	2026-10-31	o1240-worker
+branch	work/gh-ci-core	2026-11-01	o1240-worker
+branch	work/gh-dispatch-runtime	2026-10-31	o1240-worker
+branch	work/gh-dispatch2	2026-11-01	o1240-worker
+branch	work/ha-prep-fix	2026-11-01	ha-prep-fix-worker
+branch	work/o1249-openbao-pgauth	2026-10-31	o1240-worker
+branch	work/o1249b-openbao-cauth	2026-11-01	o1240-worker
+branch	work/obslok2	2026-11-02	worker@baseharbor.invalid
+branch	work/p1241-ornith	2026-11-01	o1240-worker
+branch	work/podman-gh	2026-11-01	o1240-worker
+branch	work/podman-quadlet-engine-probe-o265	2026-10-31	o249
+branch	work/podman-quadlet-engine-probe-q1242	2026-10-31	o1242-worker
+branch	work/promote-r27-main3	2026-10-28	Codeman Worker
+branch	work/r27-authority-contract	2026-11-02	worker@baseharbor.invalid
+branch	work/r27-authority-fix	2026-11-03	worker@baseharbor.invalid
+branch	work/r27-authority-fix	2026-11-03	worker@baseharbor.invalid
+branch	work/r27-candidate-contract-w61	2026-11-03	w61-candidate-f
+branch	work/r27-ci-access-r12-fix	2026-11-04	mcpdev80
+branch	work/r27-mutation-lock	2026-11-05	w129-codec-r5
+branch	work/r27-node-cli	2026-11-08	Worker w280
+branch	work/r27-node-cli-r3	2026-11-08	Marcel Pfingstgräf
+branch	work/r27-postrun-producer-gate	2026-10-30	o249
+branch	work/r27-receipt-enforcement	2026-10-30	o249
+branch	work/r27-state-owner-2	2026-11-03	worker@baseharbor.invalid
+branch	work/r27-workstation-enrollment	2026-11-04	w86-worker
+branch	work/r283-ca-pkce	2026-11-08	Worker w280
+branch	work/shadow-probe3	2026-10-29	Codeman Worker
+branch	work/shared-pg-fix-correction	2026-11-02	mcpdev80
+branch	work/v0.4.26-consumerpins-develop	2026-10-24	Codeman
+branch	work/v0.4.26-gateplan-pins	2026-10-23	Codeman Worker
+branch	work/v0.4.26-pinevidence	2026-10-23	Codeman
+branch	work/v0.4.26-restfix	2026-10-23	Codeman
+branch	work/v0.4x-core-750-inspect-findings	2026-10-30	mcpdev80
+branch	work/v0.4x-core-750-r1240	2026-10-31	o1240-worker
+branch	work/v0.4x-core-766-cleanup-orphaned-owned-runtime-resources	2026-10-30	o249
+branch	y1/shadow-probe	2026-10-27	mcpdev80
