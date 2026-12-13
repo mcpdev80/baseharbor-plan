@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Self-consistency of the two Perses faces in the same baha app status --json render. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-264 · two status faces disagree
 priority: ""
@@ -19,23 +19,25 @@ prs: [mcpdev80/baseharbor#1971]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1971", "https://github.com/mcpdev80/baseharbor/commit/e89cefe2ada6b28327bf8ce2d49f35025b50b31c", "https://github.com/mcpdev80/baseharbor/actions/runs/47848993213"]
-merge_heads: ["mcpdev80/baseharbor#1971@d8e196508f0a40673cd8234feef5a088f428a8d8"]
-kanban_followup_needed: "Follow up the merged #1971 implementation: use a scripted partial-panel gap regression in cmd/baha, derive both faces from one PersesStatusFaces probe result, and align the code comment with the implementation. Keep the existing 0428-263 dependency. Do not reopen #1971."
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1971", "https://github.com/mcpdev80/baseharbor/commit/e89cefe2ada6b28327bf8ce2d49f35025b50b31c", "https://github.com/mcpdev80/baseharbor/actions/runs/47848993213", "https://github.com/mcpdev80/baseharbor/pull/2011", "https://github.com/mcpdev80/baseharbor/commit/2bc738744bf548bebcebe9455d7cbeb10ca0b3ce", "https://github.com/mcpdev80/baseharbor/actions/runs/49117466220"]
+merge_heads: ["mcpdev80/baseharbor#1971@d8e196508f0a40673cd8234feef5a088f428a8d8", "mcpdev80/baseharbor#2011@5e8a02927f765fc2cfaf351150a09838808693b4"]
+kanban_followup_needed: ""
 kanban_acceptance: ["A scripted partial-panel probe regression in cmd/baha proves the two faces agree for a single render; do not use the Co-Fill helper as a substitute.", "Both faces derive from one PersesStatusFaces probe result in a render, with no second HTTP probe path.", "Update the documentation comment to match the shared-probe behavior. Keep the existing 0428-263 dependency unchanged."]
 ---
 
-- [ ] t-20261124-r28-perses-two-status-faces-disagree · perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/metrics #area/observability #kind/bug
+- [x] t-20261124-r28-perses-two-status-faces-disagree · perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1971](https://github.com/mcpdev80/baseharbor/pull/1971)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1971), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e89cefe2ada6b28327bf8ce2d49f35025b50b31c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47848993213)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1971), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e89cefe2ada6b28327bf8ce2d49f35025b50b31c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47848993213), [proof 4](https://github.com/mcpdev80/baseharbor/pull/2011), [proof 5](https://github.com/mcpdev80/baseharbor/commit/2bc738744bf548bebcebe9455d7cbeb10ca0b3ce), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49117466220)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1971](https://github.com/mcpdev80/baseharbor/pull/1971)  
 **Source:** 
@@ -70,12 +72,12 @@ The render path in `cmd/baha/app_status_result.go` and the two entry points' sha
 
 ## Current disposition
 
-Product PR #1971 merged at head `d8e196508f0a40673cd8234feef5a088f428a8d8` with merge commit `e89cefe2ada6b28327bf8ce2d49f35025b50b31c`; its selected CI run `47848993213` passed. The merged implementation is preserved, but the card remains planned because the acceptance gaps below are still open. Do not reopen #1971; any correction belongs in a follow-up PR on this card.
+Product PR #1971 merged at head `d8e196508f0a40673cd8234feef5a088f428a8d8` (merge commit `e89cefe2ada6b28327bf8ce2d49f35025b50b31c`, CI run `47848993213`) and remains merged. Follow-up PR #2011 merged into `develop` at exact head `5e8a02927f765fc2cfaf351150a09838808693b4` (merge commit `2bc738744bf548bebcebe9455d7cbeb10ca0b3ce`) with green `PR Selected Checks` in CI run `49117466220` (`pull_request` trigger; `PR · Go unit · cli-1`, `PR · Go unit · cli-2`, and `PR · Affected Go packages` all passed). All three follow-up acceptance points are resolved and the card is closed as `accepted`.
 
 <!-- public-finding:begin -->
 
 ## Prüfbefund
 
-- An independent review of exact merged head `d8e196508f0a40673cd8234feef5a088f428a8d8` found three unresolved acceptance gaps: the `cmd/baha` test uses a Co-Fill helper instead of a scripted partial-gap probe; the metrics test calls `derivePersesStatusFaces` rather than `PersesStatusFaces`, so it does not prove single-probe behavior; and a documentation comment contradicts the implementation. The passing CI run does not resolve these findings.
+- Resolved by merged follow-up PR #2011 at exact head `5e8a02927f765fc2cfaf351150a09838808693b4` (merge commit `2bc738744bf548bebcebe9455d7cbeb10ca0b3ce`, CI run `49117466220`): `cmd/baha/app_status_perses_status_faces_0428_264_test.go` drives `baha app status --json` against a scripted partial panel gap with single-probe consult counting (replacing the removed Co-Fill test); `internal/metrics/perses_status_faces.go` and `internal/metrics/perses_status_faces_0428-264_test.go` derive both faces through `PersesStatusFaces` with consult counting; and the documentation comments match the shared-probe implementation while keeping the `0428-263` dependency unchanged.
 
 <!-- public-finding:end -->
