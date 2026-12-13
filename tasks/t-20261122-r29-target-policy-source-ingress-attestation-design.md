@@ -1,7 +1,7 @@
 ---
 id: t-20261122-r29-target-policy-source-ingress-attestation-design
 card_number: "0429-016"
-card_short_title: "Policy source/artifact design"
+card_short_title: "Policy source and artifact"
 type: architecture
 areas: [remote, deployment]
 release: v0.4.29
@@ -10,8 +10,8 @@ parent: v0.4.29
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-kanban_summary: Define the source-ingress and artifact-confirmation contracts needed before editable Target policy presets can be safely…
-kanban_title: "0429-016 · Policy source/artifact design"
+kanban_summary: Record a reviewed design for trustworthy policy source and artifact facts without implementing the feature.
+kanban_title: 0429-016 · Policy source and artifact
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -24,7 +24,7 @@ evidence: []
 early: true
 ---
 
-- [ ] t-20261122-r29-target-policy-source-ingress-attestation-design · 0429-016 · Policy source/artifact design #task #release/v0-4-29 #status/planned #view/ready #area/deployment #area/remote #kind/architecture
+- [ ] t-20261122-r29-target-policy-source-ingress-attestation-design · Policy source and artifact design #task #release/v0-4-29 #status/planned #view/ready #area/deployment #area/remote #kind/architecture
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **Ready to assign** · prerequisites accepted  
@@ -40,36 +40,22 @@ early: true
 **Source:** 
 <!-- /generated:links -->
 
-# 0427-186-Nachfolge · Design: Richtlinien-Voreinstellungs-Quellzufluss & Artefakt-Bestätigung
-
 ## Goal
 
-Define the source-ingress and artifact-confirmation contracts needed before editable Target policy presets can be safely implemented. This is a design-only task for v0.4.29.
+Record a reviewed design for trustworthy policy source and artifact facts without implementing the feature.
 
-## Requirements
+## Scope and ownership
 
-1. Define how the apply path obtains and passes verifiable facts for the current candidate's target branch, remote and image digest. The application path must pass proven facts to policy evaluation; `EvaluateDeploymentAdmission(policy, nil)` is not an acceptable contract.
-2. Define the evidence and confirmation boundary in the source model, including the encryption and access scope through which policy presets may read and write.
-3. Use the preserved implementation branch head `28842990d8fe86cc9090b1867c6b503b57adccdc` on `lane/0427-186-target-policy-presets` as a design influence; do not rewrite or delete that branch.
-
-## Out of scope
-
-- Implementation or product code.
-- CI workflow wiring.
-- UI.
+Own only the design. Keep the preserved source branch as a design input: [28842990](https://github.com/mcpdev80/baseharbor/commit/28842990d8fe86cc9090b1867c6b503b57adccdc). No product, UI or CI implementation.
 
 ## Acceptance
 
-- The design specifies authoritative sources, freshness/current-candidate binding, and verification behavior for target branch, remote and image digest facts.
-- The design states the source model's evidence/confirmation boundary and read/write encryption and access scope for presets.
-- The preserved branch head is linked as design input; the task does not claim the deferred feature is implemented.
-- The card remains planned and waits for the v0.4.29 release-start intake prerequisite; early=true records Owner intent to pull this design forward after that prerequisite. It has no code, CI or UI acceptance criteria.
+Define how the apply path passes verified facts for target branch, remote and image digest to policy evaluation; a nil facts input is not an acceptable contract. State freshness, candidate binding, confirmation and read/write encryption/access boundaries. Preserve the referenced branch; do not rewrite or delete it. This does not claim delivery of editable presets.
 
 ## Required checks
 
-- Planning validation only: `python3 scripts/plan.py render` and `python3 scripts/plan.py check`.
+Plan validation only.
 
 ## Handoff
 
-- Created as the design-only v0.4.29 successor to the deferred 0427-186 scope.
-- Source branch retained: [28842990d8fe86cc9090b1867c6b503b57adccdc](https://github.com/mcpdev80/baseharbor/commit/28842990d8fe86cc9090b1867c6b503b57adccdc).
+Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

@@ -62,6 +62,10 @@ Normal required-job result checks and actual Docker/rootless Podman/consumer tes
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#qualify). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
+## Increment delivery
+
+Run the one existing full candidate qualification only once for a frozen candidate. Use its actual job outcomes; use targeted diagnosis for affected failures, never another helper PR. Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).
+
 ## Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
