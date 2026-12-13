@@ -19,7 +19,7 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-wait_reason: "The previously suspected source-binding gap is resolved by round-2 evidence: GitHub-signed SLSA attestation binds the published OCI index digest to the runtime-image workflow, and both embedded BuildKit platform provenance statements bind their subject manifests and `vcs.revision`/`build-arg:COMMIT` to tag source `6c40fab4de9a611bc8da2e834417427a83c01ca5`. However, the published OCI `org.opencontainers.image.revision` label is `c000c5db2560c471fe84842136e03d6e54d96779` (the workflow source), not the packaged source revision defined by OCI. Keep the published v0.4.27 tag at its recorded commit; reconcile the label through an explicitly versioned follow-up or owner-approved exception. 0427-189 was accepted via PR #1585 and is not a blocker."
+wait_reason: Await accepted v0.4.28 runtime image correction evidence under 0428-005. The published v0.4.27 OCI revision label identifies the workflow commit instead of the packaged source. Keep the v0.4.27 tag unchanged.
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https://github.com/mcpdev80/baseharbor/tree/v0.4.27", "https://github.com/mcpdev80/baseharbor/actions/workflows/runtime-image.yml", "https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime", "https://github.com/mcpdev80/baseharbor/blob/9805f259044f00843f787fea3874c2a1f0009d25/.github/workflows/pre-release.yml#L642-L658", "https://github.com/mcpdev80/baseharbor/blob/9805f259044f00843f787fea3874c2a1f0009d25/.github/workflows/release.yml#L173-L194", "https://github.com/mcpdev80/baseharbor/blob/c000c5db2560c471fe84842136e03d6e54d96779/.github/workflows/runtime-image.yml#L106-L112"]
 ---
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https
 - [ ] t-20261017-release-0-4-27-verify · v0.4.27 · Release: verify publication, artifacts, Pages and closeout #task #release/v0-4-27 #status/wait #view/wait #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting:** The previously suspected source-binding gap is resolved by round-2 evidence: GitHub-signed SLSA attestation binds the published OCI index digest to the runtime-image workflow, and both embedded BuildKit platform provenance statements bind…  
+    **Waiting:** Await accepted v0.4.28 runtime image correction evidence under 0428-005. The published v0.4.27 OCI revision label identifies the workflow commit instead of the packaged source. Keep the v0.4.27 tag unchanged.  
     **Needs:** [t-20261017-release-0-4-27-publish](t-20261017-release-0-4-27-publish.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27), [proof 2](https://github.com/mcpdev80/baseharbor/tree/v0.4.27), [proof 3](https://github.com/mcpdev80/baseharbor/actions/workflows/runtime-image.yml), [proof 4](https://github.com/mcpdev80/baseharbor/pkgs/container/baseharbor-runtime), [proof 5](https://github.com/mcpdev80/baseharbor/blob/9805f259044f00843f787fea3874c2a1f0009d25/.github/workflows/pre-release.yml#L642-L658), [proof 6](https://github.com/mcpdev80/baseharbor/blob/9805f259044f00843f787fea3874c2a1f0009d25/.github/workflows/release.yml#L173-L194), [proof 7](https://github.com/mcpdev80/baseharbor/blob/c000c5db2560c471fe84842136e03d6e54d96779/.github/workflows/runtime-image.yml#L106-L112)  
     <!-- /generated:card -->
@@ -36,7 +36,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.27", "https
 **State:** wait  
 **Release:** [v0.4.27](../releases/v0.4.27.md) (v0.4.27)  
 **Depends on:** [t-20261017-release-0-4-27-publish](t-20261017-release-0-4-27-publish.md)  
-**Required by:** [t-20261017-release-0-4-28-cleanup](t-20261017-release-0-4-28-cleanup.md)  
 **Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
@@ -54,6 +53,7 @@ Prove the published release is usable and close the release cycle.
 - Verify the actual post-promotion Pages workflow and published EN/DE release notes, navigation, roadmap and changed references. A candidate build is not published-site verification. Review release-mode Demo/consumer dispatch when required.
 - Reconcile audit/evidence and task acceptance, release status/evidence, roadmap/current-version messaging and next-release handoff. Tag push alone is never release completion.
 - Close superseded PRs, remove incorporated temporary branches and preserve historical records and required build artifacts. Record actual verification results and explicit remaining blockers.
+- Keep this verification open until the versioned correction evidence defined in [0428-005](t-20261017-release-0-4-28-qualify.md) is accepted. Complete the other v0.4.27 closeout criteria before closing this card and preserve the published v0.4.27 tag at `6c40fab4de9a611bc8da2e834417427a83c01ca5`.
 
 ## Required checks
 
@@ -91,7 +91,7 @@ Canonical audit sections 10–13 and existing release-only/artifact/checksum/pro
 
 - Re-fetched `ghcr.io/mcpdev80/baseharbor-runtime:0.4.27`. The version tag currently resolves to index `sha256:5ea2febbab28933588bb87e7b6a0c4edb5a61375c828de0b695952eb7a9c480b`, with Linux amd64 manifest `sha256:a0d2fd23b365268d3848ba305376c9ded9c7ab11ca19a2e1c99feb1ce21c7021` and arm64 manifest `sha256:dd9e1c06cc1b271ecfc0335dd6a0e7df1ce531db6d6d11bf836e07c98c1d896d`.
 - Read each platform config directly from the registry. Both report version `0.4.27` and `org.opencontainers.image.revision=c000c5db2560c471fe84842136e03d6e54d96779`; the released binary/source commit is `6c40fab4de9a611bc8da2e834417427a83c01ca5`. The signed SLSA statement's resolved source is `c000c5db...` on `refs/heads/main`, while existing BuildKit evidence records the platform source/build-arg as the tag commit. These are separate provenance claims; the attestation does not make the OCI config label accurate.
-- The signed OCI attestation (publication run 43991839986) verifies the index subject. Keep the genuine Owner decision: either publish a separately versioned corrected image or explicitly accept the metadata discrepancy. Preserve the existing 0428-002 dependency on this Verify card until that decision and the remaining closeout criteria are resolved.
+- The signed OCI attestation (publication run 43991839986) verifies the index subject. At this point the decision between a separately versioned correction and acceptance of the metadata discrepancy was still pending, and 0428-002 depended on this Verify card.
 
 
 ## Versioned correction path prepared — 2026-12-04
@@ -102,4 +102,4 @@ This is a concrete technical path for a separately authorized, newly versioned c
 
 ## Versioned correction target
 
-The Owner selected v0.4.28 on `release/v0.4.28` for the separately versioned correction, using the commit behind the unchanged `refs/tags/v0.4.27` as the branch point. [0428-433](t-20261213-r28-oci-revision-label.md) records the planned Core work and its separate authorization requirements. Closeout still requires resolution of the v0.4.27 discrepancy and the remaining verification criteria. The 0428-002 cleanup prerequisite remains this Verify card.
+The Owner selected v0.4.28 on `release/v0.4.28` for the separately versioned correction, based on the exact commit behind the unchanged `refs/tags/v0.4.27`. [0428-433](t-20261213-r28-oci-revision-label.md) records the accepted Core implementation. [0428-002 cleanup](t-20261017-release-0-4-28-cleanup.md) may proceed while this verification remains open. Branch creation, product work, pre-release qualification, promotion, tagging and publication take their own authorizations.
