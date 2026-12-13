@@ -52,11 +52,11 @@ Own the WSL2 local integration and EN/DE walkthrough. Reuse Linux engines and ca
 
 ## Acceptance
 
-Real WSL2 install/update and init/plan/up/status/doctor/logs/sql/cache/owned destroy pass. Include actionable negatives for missing runtime, unsafe ownership and mounted paths. Independent walkthrough uses public docs.
+A short GitHub Actions job proves the candidate runs inside genuine WSL2, uses the selected real Docker or Podman engine, starts a tiny pinned container and cleans up. Exercise one minimal BaseHarbor path only if its WSL2 integration changes. Prove mounted-path, missing runtime/systemd, capacity and ownership negatives in focused tests; the broad suite stays on Linux. Document EN/DE commands without requiring a manual walkthrough.
 
 ## Required checks
 
-Existing WSL2 Dev Local route on one candidate; hosted native Windows is not runtime proof.
+Existing GitHub Actions WSL2 Dev Local route with a ten-minute maximum and a real engine; use a proven compatible hosted image or approved VM-capable runner. Native Windows compilation is not WSL2 proof.
 
 ## Handoff
 

@@ -48,7 +48,7 @@ Own the shared conformance harness and its exact-source lane routing in existing
 
 ## Acceptance
 
-Report Darwin cross-build, native Darwin, Linux/arm64 container stack and trusted real-Mac runtime separately. Native Windows conformance cannot satisfy real WSL2. Missing required proof stays missing. No second CI flow.
+Run only targeted Mac/Windows host-specific conformance on GitHub Actions. Prove Linux cross-platform fixtures cannot satisfy a real runtime lane, and skip or missing evidence cannot yield PASS. Add an explicit ten-minute maximum to costly platform jobs. Scope selection must not launch the full matrix per PR.
 
 ## Required checks
 

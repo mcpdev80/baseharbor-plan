@@ -52,11 +52,11 @@ Own the matrix, Doctor support claims and EN/DE qualification notes. Aggregate e
 
 ## Acceptance
 
-Record exact source and actual OS/arch/engine/runner for Linux Docker/rootless Podman, genuine WSL2 Local/Remote, both Darwin arm64 engines, and required Darwin artifacts. Match independent walkthroughs and distinguish PORTABILITY-VERIFIED, TESTED and SUPPORTED. Do not grant amd64 or untested-engine support from arm64 proof.
+Record the exact candidate, OS, architecture, engine, runner, job URL and elapsed time. Require broad Linux coverage, genuine WSL2 smoke and the applicable remote connection, short Mac arm64 Docker Desktop and Podman Machine smokes and verified Darwin artifacts. Never mark skipped or unavailable evidence green. Keep support claims limited to checks actually exercised.
 
 ## Required checks
 
-Existing one release qualification flow on the frozen candidate; targeted rechecks only for affected failures.
+One existing GitHub Actions release-qualification flow on the frozen candidate. Broad Linux suite; Mac/Windows targeted jobs only, ten-minute cap each. No separate manual acceptance, duplicate matrix or helper CI PR.
 
 ## Handoff
 

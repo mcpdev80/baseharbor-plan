@@ -52,11 +52,11 @@ Own Docker Desktop local integration and its EN/DE walkthrough. Podman Machine, 
 
 ## Acceptance
 
-Real arm64 init/plan/up/status/doctor/logs/sql/cache/owned destroy pass. Browser and curl reach canonical HTTPS with manual trust including applicable IPv4/IPv6 behavior. Show stopped VM, insufficient memory and unshared path diagnostics.
+On GitHub Actions, verify the Darwin Docker Desktop adapter can discover its own running engine and run/stop one small workload with owned cleanup. Check one canonical HTTPS route only when that host integration changes. Cover stopped VM, capacity, path and trust negatives with targeted fixtures; run the broad lifecycle elsewhere on Linux. No independent manual walkthrough.
 
 ## Required checks
 
-Existing trusted real-Mac Docker Desktop route, not a hosted build-only lane.
+Existing trusted Mac GitHub Actions route, changed path only on PRs and one short candidate smoke. Ten-minute job cap; no full BaseHarbor suite.
 
 ## Handoff
 

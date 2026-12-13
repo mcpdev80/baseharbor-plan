@@ -48,11 +48,11 @@ Own Darwin selection in the updater and its tests; installer and packaging are s
 
 ## Acceptance
 
-Test arm64/amd64 selection, checksum and provenance handling via the existing trust path, failure leaving the current binary usable, and clean Mac candidate update.
+Test arm64/amd64 selection, checksum and provenance handling via the existing trust path, failure leaving the current binary usable, and one scoped GitHub Actions candidate update on a clean compatible runner under the ten-minute job cap.
 
 ## Required checks
 
-Existing updater tests and clean Mac candidate update; no publication.
+Existing updater tests and one scoped GitHub Actions candidate update on a clean compatible runner under the ten-minute job cap; no publication.
 
 ## Handoff
 

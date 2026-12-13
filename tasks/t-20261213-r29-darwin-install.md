@@ -48,11 +48,11 @@ Own scripts/install.sh, its tests and the Darwin installation section. Do not ed
 
 ## Acceptance
 
-Test arm64/amd64 selection, checksum rejection and clean Mac install. Record quarantine/Gatekeeper behavior without claiming a bypass.
+Test arm64/amd64 selection, checksum rejection and one clean install on a compatible GitHub Actions runner. Record quarantine/Gatekeeper behavior without claiming a bypass.
 
 ## Required checks
 
-Existing installer checks and clean Mac candidate install; published artifacts checked only after publication.
+Existing installer checks and one scoped GitHub Actions candidate install on a clean compatible runner under the ten-minute job cap; published artifacts checked only after publication.
 
 ## Handoff
 

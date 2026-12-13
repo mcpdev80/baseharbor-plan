@@ -48,11 +48,11 @@ Own WSL2-specific target/profile glue and the remote walkthrough; reuse establis
 
 ## Acceptance
 
-Prove import/enrollment, session reuse, separate browser/host trust, reconnect, rotation, offboarding and expired-credential diagnosis. Preserve non-interactive CLI/JSON/MCP semantics.
+In genuine WSL2 on GitHub Actions, run one short unattended profile import and scoped connection against a prepared test target, with confirmation of session reuse. Cover rotation, offboarding and expired credentials in targeted client/contract tests and the Linux integration suite; no full remote stack provisioned on Windows.
 
 ## Required checks
 
-Existing targeted genuine WSL2 remote route plus affected client contract tests.
+Existing targeted GitHub Actions WSL2 remote route, ten-minute maximum, plus affected Linux/client contract checks.
 
 ## Handoff
 

@@ -34,7 +34,7 @@ Platforms: Linux is the reference host, migrated without regression. **Windows i
 
 Use the release task graph and [delivery rules](../releases/v0.4.29.md#delivery-rules). Shared contracts precede their consumers; Linux, WSL2, Darwin packages and the two Mac runtimes progress independently where their actual prerequisites and file ownership allow. Signing/notarization, automatic Keychain trust and macOS Dev Remote remain outside v0.4.29.
 
-Notes from the supplement: macOS needs **both** Docker Desktop and Podman Machine on darwin/arm64 (the older "one reliable path" prioritization is extended); effective resource evidence moves to the runtime engine observation (D2) and is no longer a Host Platform capability; hosted macOS runners give native build/unit/conformance only, runtime E2E comes from core-884 (no nested virtualization on hosted Apple Silicon); macOS Dev Remote moves to core-886, WSL2 Dev Remote is unchanged.
+Runtime evidence follows the [GitHub Actions test budget](../releases/v0.4.29.md#github-actions-test-budget): Linux runs the broad suite; Mac and WSL2 use small automated checks on capable runners. Both Mac arm64 engines require real, distinct smoke evidence without needing a personal Mac.
 
 The 2026-10-10 "two sessions" release assignment and the shared release PR of the source are superseded by the task-PR model ([decision](../decisions/2026-10-15-task-prs-supersede-shared-release-prs.md)); the platform scope itself is current per [v0.4.29](../releases/v0.4.29.md).
 

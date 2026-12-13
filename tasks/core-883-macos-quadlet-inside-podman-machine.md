@@ -52,11 +52,11 @@ Own only the Podman Machine adapter and its integration. Use the existing Quadle
 
 ## Acceptance
 
-Real init/plan/up/status/doctor/logs/sql/cache/owned destroy pass. Units match the local executor. Prove stopped/missing machine, mismatched endpoint/owner, insufficient capacity and unsafe file sharing produce actionable diagnostics. Canonical HTTPS and manual trust work.
+On GitHub Actions, prove the same Quadlet realization reaches the selected running Podman Machine and starts/removes one tiny workload. Verify Linux parity and stopped/missing machine, mismatched ownership, capacity and unsafe sharing with focused provider tests. Check canonical HTTPS only when the host binding changes. No full Mac lifecycle matrix.
 
 ## Required checks
 
-Existing trusted real-Mac Podman Machine route plus affected Linux Quadlet regression.
+Existing trusted Mac Podman Machine smoke under the ten-minute job cap and affected Linux Quadlet regression.
 
 ## Handoff
 

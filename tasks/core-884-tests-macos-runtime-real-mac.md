@@ -9,7 +9,7 @@ version: ""
 parent: core-818
 owner: ""
 kanban_lane: queued
-kanban_summary: "A dedicated Apple Silicon runner proves both selected engines can start, report capacity and clean up."
+kanban_summary: Register a managed bare-metal Apple Silicon runner with GitHub Actions and prove each engine with a short unattended smoke; a…
 kanban_status: planned
 kanban_title: 0429-009 · Real Mac runner smoke
 depends_on: []
@@ -43,19 +43,19 @@ evidence: []
 
 ## Goal
 
-A dedicated Apple Silicon runner proves both selected engines can start, report capacity and clean up.
+Register a managed bare-metal Apple Silicon runner with GitHub Actions and prove each engine with a short unattended smoke; a personal Mac is not required.
 
 ## Scope and ownership
 
-Own runner registration and a minimal trusted-trigger smoke using the existing workflow surface. Coordinate its workflow write after any overlapping Darwin build workflow edit. No fork PR execution, shared personal credentials or full product journey.
+Own runner registration and a minimal trusted-trigger smoke in the existing workflow. Verify host availability, engine licensing and reproducible setup before scheduling; no hosted macOS VM runtime substitute, personal credentials, fork PR execution, or hardware purchase authorization. A missing runner blocks only real Mac evidence.
 
 ## Acceptance
 
-Record hardware availability, Docker Desktop licensing decision, trusted trigger, engine/OS versions and effective VM allocation. Smoke cleanup passes for both Docker Desktop and Podman Machine. A missing Mac is a real blocker for this lane only.
+On the exact candidate, prove Docker Desktop and Podman Machine each start and answer, run one tiny pinned container with checked output and remove owned resources. Record runner, OS, engine, VM allocation, duration and cleanup. Target five minutes; enforce ten minutes per job. Missing engine or check is not PASS.
 
 ## Required checks
 
-Existing trusted smoke lane, not fork PR CI. Where configuration is needed, use one PR and the same smoke route.
+Existing trusted GitHub Actions smoke per engine; reuse prepared runner tooling. Coordinate the shared workflow with its current owner and use one PR/CI flow.
 
 ## Handoff
 
