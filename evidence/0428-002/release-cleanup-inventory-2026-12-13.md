@@ -1,13 +1,13 @@
-# 0428-002 release cleanup inventory — reconciliation (2026-12-13, rev. 3)
+# 0428-002 release cleanup inventory — reconciliation (2026-12-13)
 
 **Lane / scope:** 0428-002 · reconcile previous-release leftovers · executed against the card acceptance criteria.
-**Executed:** 2026-12-13 UTC. **Revision 3** resolves the re-review findings with one frozen, internally consistent named-ref snapshot per repository (2026-12-13T13:08:06Z, `evidence/0428-002/snapshot-2026-12-13T130806Z/`), reconciles every count to named refs, lists the Core additions/removals outside the deletion log, lists Demo's 31 remaining refs, and separates pre-delete OID classification from post-delete absence. No further refs were deleted while the inventory was being reconciled.
+**Executed:** 2026-12-13 UTC. This revision resolves the review findings with one frozen, internally consistent named-ref snapshot per repository (2026-12-13T13:08:06Z, `evidence/0428-002/snapshot-2026-12-13T130806Z/`), reconciles every count to named refs, lists the Core additions/removals outside the deletion log, lists Demo's 31 remaining refs, and separates pre-delete OID classification from post-delete absence. No further refs were deleted while the inventory was being reconciled.
 
 > This is the reconciliation outcome of card 0428-002 (v0.4.28 cleanup stage). No product, release, or task acceptance is implied by this cleanup.
 
 ---
 
-## 1. Snapshot method (rev. 3)
+## 1. Snapshot method
 
 All counts in this revision come from one frozen snapshot taken 2026-12-13T13:08:06Z:
 
@@ -25,13 +25,13 @@ Live-worker pushes moved some refs between the 2026-12-11 inventory and this sna
 Two PR observations at different times, kept separate:
 
 - **Execution-time inventory (2026-12-13, before this PR existed):** baseharbor 9 open (#2008, #2003, #1999, #1978, #1969 draft, #1968, #1963, #1880, #1818), demo 0, plan 0. This is the count the PR-reconciliation decision was made against.
-- **Frozen snapshot (2026-12-13T13:08:06Z):** baseharbor **11** open (the 9 above plus #2010 `mcpdev80/card-0428-316-docker-engine-binding` created 2026-12-12 and #2011 `mcpdev80/card-0428-264-perses-status-faces-followup` created 2026-12-13T12:35:44Z — both open at the snapshot time), demo **0**, plan **1** (#393, this cleanup PR, created 2026-12-13T12:06:26Z).
+- **Frozen snapshot (2026-12-13T13:08:06Z):** baseharbor **11** open (the 9 above plus #2010 `mcpdev80/card-0428-316-docker-engine-binding` created 2026-12-13T12:11:09Z and #2011 `mcpdev80/card-0428-264-perses-status-faces-followup` created 2026-12-13T12:35:44Z — both open at the snapshot time), demo **0**, plan **1** (#393, this cleanup PR, created 2026-12-13T12:06:26Z).
 
 No PR was closed. No open PR was obsolete; all 11 baseharbor and the 1 plan open PR declare live work and are retained.
 
 ---
 
-## 3. Deletions — pre-delete classification vs post-delete absence (rev. 3)
+## 3. Deletions — pre-delete classification vs post-delete absence
 
 **What was done before deleting (classification observation).** For each of the 23 refs below, the pre-delete classification recorded the head name and OID from the 2026-12-11 inventory snapshot (`evidence/0428-002/{bh,demo,plan}-heads.txt`) and re-verified on 2026-12-13 that the OID was unchanged (0 mismatches of 23) and incorporated: ancestor of a pinned base (merge witness in `deletion-log.tsv`) or head OID of a merged PR. This classification is the decision basis.
 
@@ -56,7 +56,7 @@ The 23 deleted refs, with witnesses in `deletion-log.tsv` (columns: repo, branch
 
 | delta | refs | attribution |
 |---|---|---|
-| removed (5) | `lane-0428-293-diag-w545`, `lane-0428-308-xpermdup-fix`, `vn/b0a7d886-…` | **this cleanup** (§3) |
+| removed (3) | `lane-0428-293-diag-w545`, `lane-0428-308-xpermdup-fix`, `vn/b0a7d886-…` | **this cleanup** (§3) |
 | removed (2, external) | `runtime-validation/source-preflight/0428-354-qualification` (head 12ff722b6d, never merged, no PR ever opened with this head — externally removed, not by this cleanup); `w279-0428-078-pr1650-reissue` (PR #1855 merged 2026-12-12T20:17:04Z, head removed with the merge) | external |
 | added (4) | `codex/0428-430-source-mapping` (PR #2003), `mcpdev80/card-0428-190-runtime-target-validation` (PR #2008), `mcpdev80/card-0428-264-perses-status-faces-followup` (PR #2011), `mcpdev80/card-0428-316-docker-engine-binding` (PR #2010) | new open-PR heads since 2026-12-11 |
 
@@ -78,14 +78,14 @@ Equation: 163 − 6 = **157**. Snapshot incorporation: 24 ancestor-incorporated 
 | removed (15) | 14 refs in §3 (**this cleanup**) + `plan/0428-431-review-evidence` (PR #334 merged 2026-12-12T23:21:12Z, head removed with the merge — **external**, not in the deletion log) | — |
 | added (2) | `mcpdev80/card-0428-002-release-cleanup-inventory` (this PR's branch); `mcpdev80/plan-0428-189-implementation-slice` (pushed 2026-12-13 by the 0428-189 workstream; not by this cleanup) | new heads |
 
-Equation: 126 − 14 (cleanup) − 1 (external) + 2 (new) = **113**. Snapshot incorporation: 1 ancestor-incorporated (`main`), **1 merged-PR-only** (`w253-demo170179-census`, OID 465d6adcb8 — the exact merged head of PR #57 under branch name `w253-demo170179-census-pr`, merged 2026-11-26; retained), **111 unincorporated** (all retained; listed in `baseharbor-plan-unincorporated.txt`). Rev. 1's "112 remaining" conflated the unincorporated count with the total; rev. 2's equation omitted `mcpdev80/plan-0428-189-implementation-slice`; rev. 3 misclassified `w253-demo170179-census` because its OID is a merged head under a different branch name. All three are corrected here.
+Equation: 126 − 14 (cleanup) − 1 (external) + 2 (new) = **113**. Snapshot incorporation: 1 ancestor-incorporated (`main`), **1 merged-PR-only** (`w253-demo170179-census`, OID 465d6adcb8 — the exact merged head of PR #57 under branch name `w253-demo170179-census-pr`, merged 2026-11-26; retained), **111 unincorporated** (all retained; listed in `baseharbor-plan-unincorporated.txt`). Earlier drafts conflated the unincorporated count with the total, omitted `mcpdev80/plan-0428-189-implementation-slice`, and misclassified `w253-demo170179-census` because its OID is a merged head under a different branch name. All three are corrected here.
 
 ---
 
 ## 5. Retained (Keep)
 
 - **Protected bases and release tracks**: `main`, `develop`, `release/*`, immutable tags — never touched.
-- **Open PR heads** (§2) and heads checked out in local/Orca worktrees.
+- **Open PR heads** (§2) and heads checked out in local worker worktrees.
 - **Merged-PR-incorporated heads** (102 in demo, 1 in plan — `w253-demo170179-census`) retained as evidence/owner references.
 - **Unincorporated heads** (248 baseharbor, 31 demo, 111 plan) retained: per "no blanket deletion of unmerged code", none is deleted without a confirmed incorporation or obsolescence reference. Named lists are in the snapshot directory.
 - **Evidence SHA references**: kept heads whose OID is referenced in plan evidence were retained.
@@ -95,4 +95,4 @@ Equation: 126 − 14 (cleanup) − 1 (external) + 2 (new) = **113**. Snapshot in
 
 ## 6. Scope confirmation
 
-Executed against the card acceptance criteria. No product, release, tag, or task-acceptance change. The v0.4.27 tag, the published v0.4.28 evidence, and the 0427-010/v0.4.28 decoupling disposition (Plan PR #391 @ f81ae290) are untouched. Deletions are the 23 confirmed-incorporated temporary remote heads of §3 only; no further refs were deleted during the rev. 3 reconciliation. Maintained tracks, immutable tags, open PRs, merged-PR heads, and live worktrees are preserved.
+Executed against the card acceptance criteria. No product, release, tag, or task-acceptance change. The v0.4.27 tag, the published v0.4.28 evidence, and the 0427-010/v0.4.28 decoupling disposition (Plan PR #391 @ f81ae290) are untouched. Deletions are the 23 confirmed-incorporated temporary remote heads of §3 only; no further refs were deleted during the reconciliation. Maintained tracks, immutable tags, open PRs, merged-PR heads, and live worktrees are preserved.

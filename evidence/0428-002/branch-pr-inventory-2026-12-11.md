@@ -68,7 +68,7 @@ No branch in §3 was marked for deletion. Unclear branches are held for Check/La
 ## 4. Prior evidence carried forward / refreshed
 
 - **baseharbor inventory (main cddc81b3 / develop b5c6d056)**: 9 open PR heads / 267 non-protected branches was a prior snapshot. **Refreshed:** currently **8 open PR heads** and **267 non-protected heads** (268 total − main). Counts reconcile to the current live state.
-- **demo inventory (main 2618b39 / develop 1424693 / merge-base f23b6e0)**: carried forward **verified** — `compare develop…main` = `ahead_by:10, behind_by:55, merge_base_commit:f23b6e09be34, 10 main-only commits` (matches "10 main-only commits must be integrated before later branch disposition"). 161 non-protected heads; 93/3/67 split and Professor-X wording are prior phrasing and **not** re-derived here. No integration/deletion authorized.
+- **demo inventory (main 2618b39 / develop 1424693 / merge-base f23b6e0)**: carried forward **verified** — `compare develop…main` = `ahead_by:10, behind_by:55, merge_base_commit:f23b6e09be34, 10 main-only commits` (matches "10 main-only commits must be integrated before later branch disposition"). 161 non-protected heads; 93/3/67 split and the internal decision-reference wording are prior phrasing and **not** re-derived here. No integration/deletion authorized.
 - **plan inventory (was c141746, superseded by eba87e8d after merged PR #338)**: **refreshed** — plan main has since moved. `eba87e8d53a3` is now 6 commits behind current main `76537518f384` (ahead_by:6, behind_by:0, base eba87e8d). Current plan main = `76537518` (merge #341, 2026-12-11). PR #334 (`plan/0428-431-review-evidence`) is still OPEN, base main, mergeable behind.
 
 ---
