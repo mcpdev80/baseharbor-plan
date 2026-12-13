@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: ""
 kanban_title: 0428-190 · empty target accepted
 priority: ""
 depends_on: [t-20261114-r28-perses-dashboard-identity]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2008"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -25,18 +25,18 @@ kanban_scope: ["internal/observability/registry.go", "internal/observability/pro
 kanban_acceptance: ["Validate runtime:// ownership in registration context. Require the parsed owner to equal OwnerApplication exactly. Reject empty targets and runtime targets with a missing owner, malformed format or foreign owner.", "Cover a valid owned runtime target, missing owner, malformed runtime target, foreign owner and bare host:port compatibility for Telemetry, Logs and Tempo. Bare host:port is an external endpoint only.", "Use the existing PR · Affected Go packages check for ./internal/observability. With 0428-078 merged, keep source edits serialized across 0428-189–194 and confirm ownership before starting 0428-190 source edits while 0428-194 is active."]
 ---
 
-- [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/active #view/active #kind/bug
     <!-- generated:card -->
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2008](https://github.com/mcpdev80/baseharbor/pull/2008)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
 **Required by:** [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md)  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2008](https://github.com/mcpdev80/baseharbor/pull/2008)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -109,3 +109,7 @@ CLI/`up`/remote/MCP all routed through the one context override (`app_candidate_
 `cmd/baha/mcp_tools.go:486`). Managed-app create uses a non-repository source and is excluded by design.
 This card stays the owner of its own consent surface; see dossier
 `evidence/r28-welle6-2026-11-24/bughunt-hv26-candidate-consent-gate/round-1.md` (develop 3ebfb90d).
+
+## Public status update — 2026-12-13
+
+[BaseHarbor PR #2008](https://github.com/mcpdev80/baseharbor/pull/2008) is open and the Trusted Plan check is blocked.
