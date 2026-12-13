@@ -8,37 +8,43 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: review
+kanban_lane: review
 kanban_summary: ""
 kanban_title: 0428-193 · provider-scoped replacement
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2014]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2014", "https://github.com/mcpdev80/baseharbor/commit/efce8890c14c27122003b93eaaf2f05a54351c58", "https://github.com/mcpdev80/baseharbor/actions/runs/49147373584"]
+merge_heads: [mcpdev80/baseharbor#2014@80dce47ad1da9e8a33751fa6a0220da251548276]
 kanban_scope: ["internal/observability/registry.go", "internal/observability/registry_update_entrypoint_test.go"]
 kanban_acceptance: ["In UpdateSignal's replacement predicate, match ID, Provider and Kind so updating one provider cannot remove another provider's same-ID, same-kind signal.", "Add TestUpdateSignalReplacementIsProviderScoped in internal/observability/registry_update_entrypoint_test.go. Seed same-ID, same-kind rows for two providers independently of the replacement path, update one provider through each public entrypoint, and assert the intended row is replaced exactly once while the other provider's row survives.", "Keep 0428-193 the only active writer to internal/observability/registry.go in the 0428-189–194 sequence. PR #2008 changes provider registration and registry_test.go but not registry.go; use the dedicated test file to avoid a test-file collision.", "Normal package discovery must select internal/observability through PR · Affected Go packages and execute the regression at the exact Core candidate SHA."]
 ---
 
-- [ ] t-20261120-r28-signal-one-active-write-path · Provider-scoped replacement keeps same-ID signals owned by other providers. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-signal-one-active-write-path · Provider-scoped replacement keeps same-ID signals owned by other providers. #task #release/v0-4-28 #status/review #view/review #kind/bug
     <!-- generated:card -->
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2014](https://github.com/mcpdev80/baseharbor/pull/2014)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2014), [proof 2](https://github.com/mcpdev80/baseharbor/commit/efce8890c14c27122003b93eaaf2f05a54351c58), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49147373584)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2014](https://github.com/mcpdev80/baseharbor/pull/2014)  
 **Source:** 
 <!-- /generated:links -->
+
+## Integration evidence
+
+Product PR [#2014](https://github.com/mcpdev80/baseharbor/pull/2014) was merged to `develop` at exact head `80dce47ad1da9e8a33751fa6a0220da251548276`. Merge commit: [efce8890c14c27122003b93eaaf2f05a54351c58](https://github.com/mcpdev80/baseharbor/commit/efce8890c14c27122003b93eaaf2f05a54351c58), merged at 2026-12-13T19:05:43Z. CI run [49147373584](https://github.com/mcpdev80/baseharbor/actions/runs/49147373584) passed at that exact head, including PR Selected Checks and PR · Affected Go packages.
 
 ## Found by bug hunt H-V17 (2026-11-20, develop f5ce95afce1c)
 
