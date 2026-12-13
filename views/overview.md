@@ -11,10 +11,10 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 4 |
-| review | 1 |
+| review | 2 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 4 |
+| ready | 3 |
 | queued | 25 |
 | waiting | 169 |
 | backlog | 9 |
@@ -33,6 +33,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261017-release-0-4-28-cleanup](../tasks/t-20261017-release-0-4-28-cleanup.md) | v0.4.28 · Release start: reconcile old PRs, tasks and branches | review | high | — | — | [baseharbor-plan#393](https://github.com/mcpdev80/baseharbor-plan/pull/393) |
 | [t-20261116-r28-bug-compose-service-ids](../tasks/t-20261116-r28-bug-compose-service-ids.md) | Preserve Compose service IDs | review | high | — | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963) |
 
 ## Waiting for resources
@@ -55,7 +56,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-28-cleanup](../tasks/t-20261017-release-0-4-28-cleanup.md) | v0.4.28 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
 | [t-20261121-destroy-authority-stamp](../tasks/t-20261121-destroy-authority-stamp.md) | installation.destroy authorization assertion runs on a stamped context | ready | high | — | [t-20261120-cli-operator-entrypoints](../tasks/t-20261120-cli-operator-entrypoints.md) | [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783) |
 | [t-20261125-hunt43-env-leak-disk](../tasks/t-20261125-hunt43-env-leak-disk.md) | Bind Docker Compose environment to selected engine | ready | high | — | — | — |
 | [t-20261211-impact-consent-gate-source-mapping](../tasks/t-20261211-impact-consent-gate-source-mapping.md) | 0428-430 · CI: impact-consent env-destroy source-to-gate mapping | ready | high | — | — | — |

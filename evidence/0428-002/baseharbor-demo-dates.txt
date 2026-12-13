@@ -1,0 +1,161 @@
+branch	backup/release-v0.4.20-pre-rebase	2026-10-02	Marcel Pfingstgräf
+branch	chore/remove-demo-ci	2026-09-25	Marcel Pfingstgräf
+branch	chore/v0426-core-pin	2026-10-22	Flash
+branch	ci-target/split-demo-acceptance-smoke	2026-09-22	Marcel Pfingstgräf
+branch	ci-target/split-demo-acceptance-smoke-2	2026-09-22	Marcel Pfingstgräf
+branch	ci-target/v0414-lifecycle	2026-09-21	Marcel Pfingstgräf
+branch	ci-target/v0415-managed-tls-bindings	2026-09-24	Marcel Pfingstgräf
+branch	ci/add-targeted-lifecycle-runner	2026-09-21	Marcel Pfingstgräf
+branch	ci/align-connectivity-with-guided-flow	2026-09-24	Marcel Pfingstgräf
+branch	ci/atomic-pre-release-gates	2026-10-01	Marcel Pfingstgräf
+branch	ci/candidate-and-release-acceptance	2026-09-21	Marcel Pfingstgräf
+branch	ci/cheap-debug-gates-v0418	2026-09-30	Marcel Pfingstgräf
+branch	ci/debug-keycloak-runtime-minimal	2026-09-30	Marcel Pfingstgräf
+branch	ci/debug-recovery-evidence-zero-stack	2026-09-30	Marcel Pfingstgräf
+branch	ci/gate-registry	2026-09-22	Marcel Pfingstgräf
+branch	ci/run-json-diagnostics	2026-09-22	Marcel Pfingstgräf
+branch	ci/runtime-neutral-acceptance	2026-09-22	Marcel Pfingstgräf
+branch	ci/split-demo-acceptance	2026-09-22	Marcel Pfingstgräf
+branch	ci/v0418-pre-release-suites	2026-09-30	Marcel Pfingstgräf
+branch	ci/v0418-pre-release-suites-v2	2026-09-30	Marcel Pfingstgräf
+branch	ci/v0419-provider-atomic-gates	2026-10-01	Marcel Pfingstgräf
+branch	ci/v0419-release-proof-gates	2026-10-01	Marcel Pfingstgräf
+branch	codex/ci-plain-checks	2026-11-03	Marcel Pfingstgräf
+branch	codex/demo-1812-fixture-compatible	2026-12-04	Marcel Pfingstgräf
+branch	codex/demo-185-plain-consent-develop	2026-12-03	Codex
+branch	codex/demo-candidate-connectivity-membership-20261204	2026-12-04	Codex
+branch	codex/demo-openbao-owner-diagnostic-20261204	2026-12-04	Codex
+branch	codex/demo-openbao-owner-passwd-20261204	2026-12-04	Codex
+branch	codex/demo-ready-fixture-both-commands	2026-12-03	mcpdev80
+branch	codex/demo-required-check-20261203	2026-12-03	Marcel Pfingstgräf
+branch	codex/demo-reset-isolate-selected-checks	2026-12-03	Codex
+branch	codex/demo-runtime-fixture-contract-20261204	2026-12-04	Codex
+branch	debug/v0418-minimal-operations-sequence	2026-09-30	Marcel Pfingstgräf
+branch	debug/v0418-podman-postgres-exec	2026-10-01	Marcel Pfingstgräf
+branch	diag/v0419-data-object-response	2026-10-01	Marcel Pfingstgräf
+branch	docs/agent-planning-entrypoints	2026-10-15	Marcel Pfingstgräf
+branch	docs/planning-cutover-entrypoints	2026-10-15	Marcel Pfingstgräf
+branch	docs/v0.4.23-core-setup	2026-10-06	Marcel Pfingstgräf
+branch	docs/v0415-contexts	2026-09-24	Marcel Pfingstgräf
+branch	feat/full-acceptance-collect-failures	2026-09-24	Marcel Pfingstgräf
+branch	feat/guided-happy-path	2026-09-24	Marcel Pfingstgräf
+branch	feat/interactive-capability-picker	2026-09-23	Marcel Pfingstgräf
+branch	feat/v0415-managed-tls-bindings	2026-09-24	Marcel Pfingstgräf
+branch	feature/initial-reference-demo	2026-09-21	Marcel Pfingstgräf
+branch	feature/v0.4.16-recovery-demo	2026-09-26	Marcel Pfingstgräf
+branch	feature/v0.4.16-recovery-evidence-demo	2026-09-26	Marcel Pfingstgräf
+branch	feature/v0.4.23-core-first-release	2026-10-07	Marcel Pfingstgräf
+branch	work/v0.4.24-ecosystem-release	2026-10-22	Flash
+branch	fix/553-matrix-probe-workload	2026-09-30	Marcel Pfingstgräf
+branch	fix/553-reduced-matrix-http	2026-09-30	Marcel Pfingstgräf
+branch	fix/553-runtime-matrix-fixture	2026-09-30	Marcel Pfingstgräf
+branch	fix/553-secret-safe-env-assertion	2026-09-30	Marcel Pfingstgräf
+branch	fix/acceptance-install-script-shell	2026-09-21	Marcel Pfingstgräf
+branch	fix/atomic-identity-profile-scope	2026-10-01	Marcel Pfingstgräf
+branch	fix/centered-history-dashboard	2026-09-23	Marcel Pfingstgräf
+branch	fix/current-app-init-flow	2026-09-21	Marcel Pfingstgräf
+branch	fix/declare-demo-workload	2026-09-21	Marcel Pfingstgräf
+branch	fix/demo-interaction-and-secure-exposure	2026-09-22	Marcel Pfingstgräf
+branch	fix/fixture-consent-nested-up-error	2026-11-14	Marcel Pfingstgräf
+branch	fix/guided-capability-checkbox	2026-09-23	Marcel Pfingstgräf
+branch	fix/guided-capability-enter	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-compose-selection	2026-09-23	Marcel Pfingstgräf
+branch	fix/guided-configure-secret-prompt	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-control-plane-prompts	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-control-plane-up-rules	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-core-bootstrap-after-destroy	2026-11-14	Marcel Pfingstgräf
+branch	fix/guided-deployment-input-prompts	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-edit-apply-provider-replay	2026-11-16	Marcel Pfingstgräf
+branch	fix/guided-instance-prompts	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-openbao-shell-prompt	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-optional-tls-prompt	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-otlp-picker-drive	2026-11-14	Marcel Pfingstgräf
+branch	fix/guided-pty-key-sequencing	2026-09-24	Marcel Pfingstgräf
+branch	fix/guided-yesno-prompts	2026-09-24	Marcel Pfingstgräf
+branch	fix/init-quick-suggested-assertions	2026-09-24	Marcel Pfingstgräf
+branch	fix/podman-volume-metadata-compare	2026-10-26	Flash
+branch	fix/quick-init-ambiguity-acceptance	2026-09-21	Marcel Pfingstgräf
+branch	fix/recomputed-consent-after-plan	2026-11-14	Marcel Pfingstgräf
+branch	fix/recovery-canonical-init	2026-09-24	Marcel Pfingstgräf
+branch	fix/recovery-explicit-workload	2026-09-24	Marcel Pfingstgräf
+branch	fix/required-secret-first-apply	2026-09-21	Marcel Pfingstgräf
+branch	fix/stable-demo-application-identities	2026-09-24	Marcel Pfingstgräf
+branch	fix/target-aware-acceptance	2026-09-25	Marcel Pfingstgräf
+branch	fix/v0.4.15-mcp-tool-contract	2026-09-25	Marcel Pfingstgräf
+branch	work/v0.4.26-ecosystem-release	2026-10-24	Marcel Pfingstgräf
+branch	fix/v0.4.26-retained-sql-selection	2026-10-25	Marcel Pfingstgräf
+branch	fix/v0.4.26-sql-removal-workload	2026-10-25	Marcel Pfingstgräf
+branch	fix/v0414-control-plane-bootstrap	2026-09-21	Marcel Pfingstgräf
+branch	fix/v0414-declare-logs-intent	2026-09-21	Marcel Pfingstgräf
+branch	fix/v0414-failure-placement-apply	2026-09-22	Marcel Pfingstgräf
+branch	fix/v0414-independent-companion-repo	2026-09-22	Marcel Pfingstgräf
+branch	fix/v0414-openbao-bootstrap	2026-09-21	Marcel Pfingstgräf
+branch	fix/v0414-policy-environment-readonly	2026-09-22	Marcel Pfingstgräf
+branch	fix/v0417-dynamic-dev-gateway-port	2026-09-29	Marcel Pfingstgräf
+branch	fix/v0417-effective-gateway-port	2026-09-29	Marcel Pfingstgräf
+branch	fix/v0417-immutable-runtime-candidate	2026-09-29	Marcel Pfingstgräf
+branch	fix/v0418-focused-ops-gates	2026-09-30	Marcel Pfingstgräf
+branch	fix/v0418-guided-human-assertions	2026-09-30	Marcel Pfingstgräf
+branch	fix/v0418-guided-single-status	2026-09-30	Marcel Pfingstgräf
+branch	fix/v0418-lifecycle-readonly-stability	2026-09-30	Marcel Pfingstgräf
+branch	fix/v0418-podman-operations-final	2026-09-30	Marcel Pfingstgräf
+branch	fix/v0418-podman-operations-isolated	2026-09-30	Marcel Pfingstgräf
+branch	fix/v0418-recovery-evidence-schema	2026-09-30	Marcel Pfingstgräf
+branch	fix/v0419-atomic-guided-contract	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-backup-restore-gateway-setup	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-backup-restore-resume-up	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-config-matrix-app-id	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-config-matrix-resource-prefixes	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-connectivity-detected-app-id	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-connectivity-deterministic-init	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-connectivity-init-no-positional	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-connectivity-isolated-companion-repo	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-connectivity-up-adoption	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-demo-contract-parity	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-demo-final-alignment	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-final-gate-convergence	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-guided-cache-prompt	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-identity-readiness-retry	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-identity-security-readiness-contract	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-identity-status-convergence	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-mcp-tool-catalog	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-recovery-exposure-contract	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-recovery-generated-secret	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-recovery-https-exposure	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-security-status-contract	2026-10-02	Marcel Pfingstgräf
+branch	fix/v0419-shell-ux-static	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0419-shell-ux-static-r2	2026-10-01	Marcel Pfingstgräf
+branch	fix/v0422-mcp-contract	2026-10-05	Marcel Pfingstgräf
+branch	fix/v0426-cleanup-provenance-order	2026-10-23	Flash
+branch	fix/v0426-reconciliation-impact-consent	2026-10-24	Marcel Pfingstgräf
+branch	integrated/v0426-new-edit-native	2026-10-22	Flash
+branch	lane-0428-099-demo-warning-match	2026-11-22	Flash
+branch	lane-0428-250-config-matrix-workflow	2026-11-25	lane-0428-250-config-matrix-workflow
+branch	lane-0428-250-demo-operator-root	2026-12-03	Codex
+branch	lane-0428-279-mcpcontract-fix	2026-11-24	w80-0428-279-mcpcontract
+branch	lane-0428-284-testcert	2026-11-24	Flash
+branch	lane-0428-284-testcert-login	2026-11-24	Flash
+branch	lane-0428-358-consent	2026-11-29	w392-0428-284-demo183fix5
+branch	lane-0428-demo-drive-matcher	2026-11-19	lv4-verify
+branch	lane-w313-0428-078-democonsent	2026-11-26	w313-0428-078-democonsent
+branch	o56/fix/podman-cleanup-provenance	2026-10-23	mcpdev80
+branch	release/v0.4.21	2026-10-02	Marcel Pfingstgräf
+branch	test/553-config-matrix	2026-09-30	Marcel Pfingstgräf
+branch	test/553-config-matrix-v2	2026-09-30	Marcel Pfingstgräf
+branch	test/553-runtime-diagnostics	2026-09-30	Marcel Pfingstgräf
+branch	test/recovery-podman-diagnostics	2026-09-24	Marcel Pfingstgräf
+branch	test/v0414-print-apply-failure	2026-09-21	Marcel Pfingstgräf
+branch	test/v0415-full-destroy	2026-09-25	Marcel Pfingstgräf
+branch	w136-demo-prgate-availability	2026-11-26	w198-0428-284-demo-parser
+branch	w152-0428-249-demo-reconsent-fix	2026-11-25	w170-0428-249-demo-pr175-fixup
+branch	w198-0428-284-demo-parser	2026-11-25	w198-0428-284-demo-parser
+branch	w198-1842-demo-fixture-fix-forward	2026-12-04	mcpdev80
+branch	w366-0428-284-democonsent	2026-11-27	w392-0428-284-demo183fix5
+branch	w373-0428-284-demo183fix	2026-11-27	w373-0428-284-demo183fix
+branch	w85-demo-guided-consent	2026-11-04	Marcel Pfingstgräf
+branch	work/v0.4.24-ecosystem-release	2026-10-22	Flash
+branch	work/v0.4.25-ecosystem-release	2026-10-15	Marcel Pfingstgräf
+branch	work/v0.4.26-demo-freezepins	2026-10-24	Flash
+branch	work/v0.4.26-demo-repin	2026-10-24	Marcel Pfingstgräf
+branch	work/v0.4.26-ecosystem-release	2026-10-24	Marcel Pfingstgräf
+branch	work/v0426-d2-pin	2026-10-23	Flash
