@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-189 · restart drops signal state
 priority: ""
@@ -19,21 +19,22 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: dropped
 evidence: [https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442]
 kanban_scope: ["@read-only"]
-kanban_followup_needed: "The original MetricsSource premise was not reproduced in post-078 verification on develop 8141ea8f (evidence linked). Keep this card out of Ready; only reconsider after a new independent reproducer establishes the behavior."
 ---
 
-- [ ] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/planned #view/planned #kind/bug
+- [x] t-20261120-r28-restart-persist-signal-dump · Persisted signal state is written as a dump that a restart does not fully re-establish. #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** dropped  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
@@ -60,10 +61,10 @@ internal/observability/registry.go plus its test. No .github/** unless the gate 
 
 The original read-only diagnosis is complete. Post-078 verification on develop
 `8141ea8f3096624db2027826f10b4f3c66863442` did not reproduce the original
-MetricsSource premise. This evidence is why the card is out of Ready; it does
-not claim the original behavior was fixed or independently prove a regression.
-Do not start implementation or rewrite the acceptance contract without a new
-independent reproducer.
+MetricsSource premise. This card is closed as not reproduced; it does not claim
+the original behavior was fixed or independently prove a regression. Reopen
+only if a new independent reproducer establishes the behavior. Preserve this
+finding and its evidence if the card is reconsidered.
 
 If a reproducer restores the implementation case, 0428-190 must merge before
 any source edit to `internal/observability/registry.go`. All six cards
