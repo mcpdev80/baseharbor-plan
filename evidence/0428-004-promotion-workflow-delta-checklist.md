@@ -4,7 +4,7 @@ Status: **checklist only.** No promotion, merge, tag, publication or release
 execution is authorized or performed by this document. Card 0428-004 execution
 still waits for accepted [0428-005](../tasks/t-20261017-release-0-4-28-qualify.md)
 (complete pre-release validation) and a separate, explicit Maintainer
-authorization. This checklist was qualified by Dr. Strange as independently
+authorization. This checklist was qualified by planning review as independently
 startable at published Plan revision
 `5be57b8c6050268ec3a3b106275f6f65e31b2926` (internal handoff, 2026-12-12).
 

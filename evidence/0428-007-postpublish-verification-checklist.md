@@ -1,7 +1,7 @@
 # 0428-007 · v0.4.28 post-publication verification checklist
 
 Independent, read-only checklist for card [0428-007](../tasks/t-20261017-release-0-4-28-verify.md),
-qualified by Dr. Strange at Plan revision
+qualified by planning review at Plan revision
 [`5be57b8c6050268ec3a3b106275f6f65e31b2926`](https://github.com/mcpdev80/baseharbor-plan/commit/5be57b8c6050268ec3a3b106275f6f65e31b2926).
 This is a checklist only: **no item below has been verified**; no tag, publication,
 deployment or verification was performed by producing it. Execution waits for the
