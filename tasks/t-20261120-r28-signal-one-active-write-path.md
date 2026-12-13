@@ -1,7 +1,7 @@
 ---
 id: t-20261120-r28-signal-one-active-write-path
 card_number: 0428-193
-card_short_title: two write paths one signal
+card_short_title: provider-scoped replacement
 type: bug
 areas: []
 release: v0.4.28
@@ -9,11 +9,11 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
-kanban_title: 0428-193 · two write paths one signal
+kanban_title: 0428-193 · provider-scoped replacement
 priority: ""
-depends_on: [t-20261120-r28-runtimetarget-failclosed]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -21,20 +21,19 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["internal/observability/registry.go", "internal/observability/registry_test.go"]
-kanban_acceptance: ["Start 0428-193 writes to internal/observability/registry.go only after 0428-190 has merged into develop. Allow one active writer across 0428-189–194.", "Keep Update delegating to UpdateSignal. Match ID, Provider and Kind for replacement so another provider's same-ID, same-kind signal survives.", "Exercise both entry points in TestUpdateSignalReplacementIsProviderScoped through normal package discovery and record execution in the existing affected Go package route at the Core candidate SHA."]
+kanban_scope: ["internal/observability/registry.go", "internal/observability/registry_update_entrypoint_test.go"]
+kanban_acceptance: ["In UpdateSignal's replacement predicate, match ID, Provider and Kind so updating one provider cannot remove another provider's same-ID, same-kind signal.", "Add TestUpdateSignalReplacementIsProviderScoped in internal/observability/registry_update_entrypoint_test.go. Seed same-ID, same-kind rows for two providers independently of the replacement path, update one provider through each public entrypoint, and assert the intended row is replaced exactly once while the other provider's row survives.", "Keep 0428-193 the only active writer to internal/observability/registry.go in the 0428-189–194 sequence. PR #2008 changes provider registration and registry_test.go but not registry.go; use the dedicated test file to avoid a test-file collision.", "Normal package discovery must select internal/observability through PR · Affected Go packages and execute the regression at the exact Core candidate SHA."]
 ---
 
-- [ ] t-20261120-r28-signal-one-active-write-path · Update and UpdateSignal are two live paths that write the same signal with different guarantees. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-signal-one-active-write-path · Provider-scoped replacement keeps same-ID signals owned by other providers. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md)  
+**Depends on:** none  
 **Required by:** [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
 **Priority:** not set  
 **PRs:** none  
@@ -46,35 +45,31 @@ kanban_acceptance: ["Start 0428-193 writes to internal/observability/registry.go
 Hunt akte: `evidence/r28-welle4-2026-11-20/bughunt-hv17-restart-desk/round-1.md`, slice "restart / persistence desk",
 base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 
-`internal/observability/registry.go:180-255,314-336`: both paths create or update one signal but validate differently, so which guarantees hold depends on the CALLER. A card that hardens one path therefore leaves the other open - the pattern behind 0428-166 and behind today 0428-184.
+The original finding was that the two update entrypoints could have different guarantees. On current develop `2bc738744bf548bebcebe9455d7cbeb10ca0b3ce`, `Update` already delegates to `UpdateSignal`; however, the shared replacement predicate matches `ID` and `Kind` without matching `Provider`. Registry IDs are unique per provider, so updating one provider can discard another provider's same-ID, same-kind signal.
 
-## Read-only findings
+## Current source evidence
 
-On Core `8141ea8f3096624db2027826f10b4f3c66863442`, `Update` already
-adapts its metrics input and delegates to `UpdateSignal`. The shared writer's
-replacement predicate matches `ID` and `Kind`, so an update can remove a
-same-ID, same-kind row belonging to another provider. Registry IDs are unique
-per provider. `PruneProviderSignals` and `ReconcileProviderSignals` already
-include provider ownership in their selection.
-[Shared writer](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/internal/observability/registry.go#L268)
-[Provider-scoped prune](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/internal/observability/registry.go#L189)
+On current develop `2bc738744bf548bebcebe9455d7cbeb10ca0b3ce`, `Update` adapts its metrics input and delegates to `UpdateSignal`, while `UpdateSignal` replaces rows whose ID and kind match but whose provider is not considered. The smallest code change is to include provider in that replacement predicate. `PruneProviderSignals` and `ReconcileProviderSignals` already include provider ownership in their selection.
+[Shared writer and replacement predicate](https://github.com/mcpdev80/baseharbor/blob/2bc738744bf548bebcebe9455d7cbeb10ca0b3ce/internal/observability/registry.go#L268-L286)
+[Provider-scoped prune](https://github.com/mcpdev80/baseharbor/blob/2bc738744bf548bebcebe9455d7cbeb10ca0b3ce/internal/observability/registry.go#L189-L204)
 
 ## Acceptance
 
-1. Start 0428-193 writes to `internal/observability/registry.go` only after
-   0428-190 has merged into `develop`, with one active writer across cards
-   0428-189–194.
-2. Keep `Update` delegating to `UpdateSignal`. Add `Provider` to the
+1. Keep `Update` delegating to `UpdateSignal`. Add `Provider` to the
    replacement predicate so only the matching `(ID, Provider, Kind)` row
    is replaced.
-3. Add `TestUpdateSignalReplacementIsProviderScoped` in `registry_test.go`.
-   In isolated cases for both entry points, seed two valid metrics rows
-   with the same ID and kind under different providers. Apply the same
-   update to one provider through each entry point. Require both calls to
-   succeed and produce the same stored records, with the intended row
-   replaced exactly once and the other provider's row unchanged. Seed the
-   rows independently of the replacement path under test so the regression
-   detects the missing provider comparison on update.
+2. Add `TestUpdateSignalReplacementIsProviderScoped` in
+   `registry_update_entrypoint_test.go`. In isolated cases for both entry
+   points, seed two valid metrics rows with the same ID and kind under
+   different providers. Apply the same update to one provider through each
+   entry point. Require both calls to succeed and produce the same stored
+   records, with the intended row replaced exactly once and the other
+   provider's row unchanged. Seed the rows independently of the replacement
+   path under test so the regression detects the missing provider comparison
+   on update.
+3. Keep 0428-193 the only active writer to `registry.go` in the 0428-189–194
+   sequence. The current 0428-190 PR #2008 does not edit `registry.go`; this
+   card uses a separate test file because #2008 edits `registry_test.go`.
 
 - **Test binding (normal auto-discovery).** Package
   `github.com/mcpdev80/baseharbor/internal/observability` uses
@@ -91,17 +86,21 @@ include provider ownership in their selection.
 
 Limit the implementation to the replacement predicate in
 `internal/observability/registry.go` and its regression in
-`internal/observability/registry_test.go`. Preserve the existing conversion,
-validation, registry schema and CI routes.
+`internal/observability/registry_update_entrypoint_test.go`. Preserve the
+existing conversion, validation, registry schema and CI routes. The open
+0428-190 PR #2008 changes `provider_registration.go` and `registry_test.go`,
+not `registry.go`; the independent test file avoids overlap with that work.
 
-## Read-only start and source-edit gate
+## Start boundary
 
-The read-only diagnosis could start independently of
-[0428-078](t-20261114-r28-perses-dashboard-identity.md), whose prerequisite
-merge is recorded on that card. No 0428-193 writer may start editing
-`internal/observability/registry.go` until
-[0428-190](t-20261120-r28-runtimetarget-failclosed.md) has merged into
-`develop`. Keep one active writer across `registry.go` for 0428-189–194.
+The earlier read-only diagnosis is complete; its source findings remain
+recorded above. The prerequisite 0428-078 is closed and accepted. This
+independent slice is the only active writer to `registry.go` in the
+0428-189–194 sequence. PR #2008 is the active 0428-190 writer, but its diff
+does not touch `registry.go`; its `registry_test.go` edits are avoided by the
+dedicated test file. A later base update, if required by normal merge
+protection, is a merge condition and does not prevent this implementation
+and package test from starting.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
