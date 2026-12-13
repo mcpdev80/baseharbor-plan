@@ -61,6 +61,12 @@ Finish every prerequisite for complete-ecosystem pre-release readiness.
 - Check the candidate's actual Qualify and Publish workflow contract before any full run. The proposed path is one promotion PR with one full qualification; publication must consume the exact tree-bound outputs, not repeat the matrix or use older evidence. If the workflow lacks either per-platform BuildKit provenance or the required signed index evidence, repair and prove the candidate build/verification route first using targeted checks. Do not change previously published tags or relax required provenance.
 - Handoff: candidate tree and ordered remaining prerequisites with their actual owners. No promotion, tag, public image push or release publication belongs to Prepare.
 
+## Observed pre-freeze blockers
+
+- The current [Core requirements](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/scripts/release-requirements.json) give v0.4.28 its own gates and inherit affected coverage from v0.4.27. A label-only rollover fails catalog validation. Preserve the inherited affected gates and prove both validation and selection for the version pair; do not erase entries merely to make validation green.
+- The [runtime archive build](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/.github/workflows/pre-release.yml#L658-L674) disables BuildKit provenance; the [index signature](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/.github/workflows/release.yml#L221-L242) is created in publication. Neither satisfies pre-promotion evidence. Before full qualification, use a small representative OCI rehearsal to verify both platform subject digests, `vcs:revision`, BuildKit's `COMMIT` and the candidate-bound signed index digest. The targeted rehearsal is not a full release qualification.
+- Demo [#189](https://github.com/mcpdev80/baseharbor-demo/pull/189) has a merged candidate SHA `7b6e5a0de6e59b0c7a0b693f87e9e83114bcddd3`, ahead of the recorded pin. Verify it with the selected Core candidate and the regular Docker/rootless Podman route before changing the released pin; a Git ancestry comparison alone is not consent acceptance.
+
 ## Required checks
 
 Existing canonical documentation audit, strict EN/DE MkDocs, source/contracts/build/security and affected native/consumer gates. Run the actual affected checks directly; no CI evidence verifier or manifest reuse.
