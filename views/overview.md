@@ -14,10 +14,10 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 1 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 6 |
+| ready | 5 |
 | queued | 26 |
-| waiting | 163 |
-| backlog | 9 |
+| waiting | 178 |
+| backlog | 10 |
 | closed | 648 |
 
 ## Active
@@ -55,11 +55,10 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | macOS: fix Darwin builds and verify build/vet | ready | not set | — | — | — |
 | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | v0.4.28 · Release start: integrate Renovate updates before feature work | ready | high | — | [t-20261017-release-0-4-28-cleanup](../tasks/t-20261017-release-0-4-28-cleanup.md) | — |
 | [t-20261120-r28-prune-key-too-coarse](../tasks/t-20261120-r28-prune-key-too-coarse.md) | Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. | ready | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-signal-one-active-write-path](../tasks/t-20261120-r28-signal-one-active-write-path.md) | — |
 | [t-20261121-destroy-authority-stamp](../tasks/t-20261121-destroy-authority-stamp.md) | installation.destroy authorization assertion runs on a stamped context | ready | high | — | [t-20261120-cli-operator-entrypoints](../tasks/t-20261120-cli-operator-entrypoints.md) | [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783) |
-| [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | 0429-016 · Policy source/artifact design | ready | normal | — | — | — |
+| [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
 | [t-20261211-impact-consent-gate-source-mapping](../tasks/t-20261211-impact-consent-gate-source-mapping.md) | 0428-430 · CI: impact-consent env-destroy source-to-gate mapping | ready | high | — | — | — |
 
 ## By release
@@ -67,13 +66,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 23 open, 414 closed ([view](releases/v0.4.28.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 0 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))
 - [v0.7.x](../releases/v0.7.x.md): Kubernetes runtime — 63 open, 0 closed ([view](releases/v0.7.x.md))
 - [v0.8.x](../releases/v0.8.x.md): Complete Kubernetes support — 56 open, 0 closed ([view](releases/v0.8.x.md))
-- [backlog](../releases/backlog.md): Explicitly unscheduled work — 8 open, 1 closed ([view](releases/backlog.md))
+- [backlog](../releases/backlog.md): Explicitly unscheduled work — 9 open, 1 closed ([view](releases/backlog.md))
 - [maintenance](../releases/maintenance.md): Repository maintenance outside releases — 0 open, 1 closed ([view](releases/maintenance.md))
 - [triage](../releases/triage.md): Open work without a release decision — 1 open, 1 closed ([view](releases/triage.md))

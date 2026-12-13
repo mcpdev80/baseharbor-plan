@@ -1,17 +1,17 @@
 ---
 id: core-884
 card_number: "0429-009"
-card_short_title: "verify the macOS runtime on a"
+card_short_title: "Real Mac runner smoke"
 areas: [testing]
 type: acceptance
-release: v0.4.29
+release: backlog
 version: ""
-parent: core-818
+parent: backlog
 owner: ""
-kanban_lane: queued
-kanban_summary: Real macOS runtime evidence comes from a dedicated self-hosted Apple Silicon Mac registered as a GitHub Actions runner (decision…
-kanban_status: planned
-kanban_title: "0429-009 · verify the macOS runtime on a"
+kanban_lane: backlog
+kanban_summary: Deferred out of v0.4.29 because hosted Darwin CI is the available verification path. Keep this as the separate real Apple…
+kanban_status: backlog
+kanban_title: 0429-009 · Real Mac runner smoke
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -23,18 +23,15 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-884 · Tests: verify the macOS runtime on a real Mac #task #release/v0-4-29 #status/planned #view/queued #area/testing #kind/acceptance
+- [ ] core-884 · Real Mac runner smoke #task #release/backlog #status/backlog #view/backlog #area/testing #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
-**Release:** [v0.4.29](../releases/v0.4.29.md)  
-**Parent:** [core-818](../epics/core-818-host-platforms.md)  
+**State:** backlog  
+**Release:** [backlog](../releases/backlog.md)  
 **Depends on:** none  
-**Required by:** [core-822](core-822-macos-darwin-adapters.md), [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
@@ -43,36 +40,22 @@ evidence: []
 
 ## Goal
 
-Real macOS runtime evidence comes from a dedicated self-hosted Apple Silicon Mac registered as a GitHub Actions runner (decision 2026-10-14). Manual developer-machine receipts are not the release gate. Consumed by core-822 and core-823.
+Deferred out of v0.4.29 because hosted Darwin CI is the available verification path. Keep this as the separate real Apple Silicon runtime qualification once a capable runner is available. It is not a release gate for v0.4.29 and does not authorize hardware or paid CI.
 
-## Scope
+Register a managed bare-metal Apple Silicon runner with GitHub Actions and prove each engine with a short unattended smoke; a personal Mac is not required.
 
-- Why: hosted Apple Silicon runners lack the nested virtualization needed for Docker Desktop/Podman Machine journeys; Intel/native-build results are not Apple Silicon runtime evidence.
-- Machine: dedicated Apple Silicon Mac, current macOS, Docker Desktop and Podman (`podman machine`); own macOS user account; no personal data or credentials.
-- Registration: repository-scoped runner with labels such as `self-hosted, macOS, ARM64, baha-macos-runtime`; jobs select it only through these labels.
-- Hardening: never run untrusted code — `workflow_dispatch`/protected-branch triggers only, never fork `pull_request`, gated by a protected GitHub environment; ephemeral or cleaned workspace per job; clean owned containers, volumes, networks, Podman Machine state and BaseHarbor state after every job and keep the cleanup evidence; no secrets on the host beyond the runner registration.
-- Runtime state control: jobs set and record the VM allocation (Docker Desktop resources, `podman machine` CPUs/memory); jobs start/stop both engines so stopped-VM negatives are possible.
-- Licensing: confirm Docker Desktop subscription terms for this CI use and record the decision.
-- Inventory per run: macOS version, architecture, Docker Desktop version, Podman version and machine image, matching the exact-SHA evidence receipts.
-- Wire lanes into the existing workflow surface (core-823); change `scripts/ci-workflow-policy.sh` only if a new workflow file is unavoidable.
+## Scope and ownership
+
+Own runner registration and a minimal trusted-trigger smoke in the existing workflow. Verify host availability, engine licensing and reproducible setup before scheduling; no hosted macOS VM runtime substitute, personal credentials, fork PR execution, or hardware purchase authorization. A missing runner blocks only real Mac evidence.
 
 ## Acceptance
 
-- Runner registered, labelled and restricted to trusted triggers.
-- A smoke job proves Docker Desktop and Podman Machine start, report their VM capacity and clean up.
-- Licensing decision recorded.
-- Per-run environment inventory captured in evidence receipts.
+On the exact candidate, prove Docker Desktop and Podman Machine each start and answer, run one tiny pinned container with checked output and remove owned resources. Record runner, OS, engine, VM allocation, duration and cleanup. Target five minutes; enforce ten minutes per job. Missing engine or check is not PASS.
 
 ## Required checks
 
-- Smoke job on the runner; cleanup evidence.
-
-## Dependencies and file ownership
-
-- No task dependencies (infrastructure). Needs hardware and a licensing decision from the Maintainer.
+Existing trusted GitHub Actions smoke per engine; reuse prepared runner tooling. Coordinate the shared workflow with its current owner and use one PR/CI flow.
 
 ## Handoff
 
-- Not started.
-
-The 2026-10-10 "two sessions" release assignment and the shared release PR of the source are superseded by the task-PR model ([decision](../decisions/2026-10-15-task-prs-supersede-shared-release-prs.md)); the platform scope itself is current per [v0.4.29](../releases/v0.4.29.md).
+Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

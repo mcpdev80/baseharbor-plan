@@ -1,0 +1,59 @@
+---
+id: t-20261213-r29-docker-desktop-probe
+card_number: "0429-025"
+areas: [platform]
+type: feature
+release: v0.4.29
+version: ""
+parent: core-818
+owner: ""
+kanban_status: planned
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+blocker: ""
+resolution: ""
+evidence: []
+card_short_title: "Docker Desktop VM proof"
+depends_on: [t-20261213-r29-darwin-host]
+kanban_title: 0429-025 · Docker Desktop VM proof
+---
+
+- [ ] t-20261213-r29-docker-desktop-probe · Docker Desktop VM proof #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+    <!-- generated:card -->
+    **Owner:** unassigned  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.29](../releases/v0.4.29.md)  
+**Parent:** [core-818](../epics/core-818-host-platforms.md)  
+**Depends on:** [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md)  
+**Required by:** [core-822](core-822-macos-darwin-adapters.md)  
+**Owner:** unassigned  
+**Priority:** not set  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Docker Desktop is classified as vm-isolated only when its endpoint, owner and effective VM capacity are verified.
+
+## Scope and ownership
+
+Own Docker Desktop provider discovery and observation; do not edit shared host APIs or Podman internals.
+
+## Acceptance
+
+D1/D2 tests reject mismatched or stopped VM, unsafe host path/socket access and unknown resource budget. Never infer safety from context names or physical RAM.
+
+## Required checks
+
+Existing provider conformance and targeted trusted Docker Desktop smoke.
+
+## Handoff
+
+Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

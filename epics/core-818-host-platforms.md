@@ -32,9 +32,9 @@ Platforms: Linux is the reference host, migrated without regression. **Windows i
 
 ## Order (macOS supplement 2026-10-14)
 
-core-882 (ahead) → core-819 (+ D1/D2 review) → core-820 → (core-821 WSL2 ∥ core-822 macOS + core-883 Podman Machine) → core-823 (+ core-884 runtime lane) → core-817 audit. Follow-ups outside v0.4.29: core-885 signing/notarization, core-886 Keychain trust and macOS Dev Remote.
+Use the release task graph and [delivery rules](../releases/v0.4.29.md#delivery-rules). Shared contracts precede their consumers; Linux, WSL2, Darwin packages and the two Mac runtimes progress independently where their actual prerequisites and file ownership allow. Signing/notarization, automatic Keychain trust and macOS Dev Remote remain outside v0.4.29.
 
-Notes from the supplement: macOS needs **both** Docker Desktop and Podman Machine on darwin/arm64 (the older "one reliable path" prioritization is extended); effective resource evidence moves to the runtime engine observation (D2) and is no longer a Host Platform capability; hosted macOS runners give native build/unit/conformance only, runtime E2E comes from core-884 (no nested virtualization on hosted Apple Silicon); macOS Dev Remote moves to core-886, WSL2 Dev Remote is unchanged.
+Runtime evidence follows the [GitHub Actions test budget](../releases/v0.4.29.md#github-actions-test-budget). Linux runs the broad suite, genuine WSL2 uses targeted runtime evidence, and hosted Darwin verifies portability only. Live Apple Silicon Docker Desktop and Podman Machine proof is deferred to [core-884](../tasks/core-884-tests-macos-runtime-real-mac.md); it does not block v0.4.29.
 
 The 2026-10-10 "two sessions" release assignment and the shared release PR of the source are superseded by the task-PR model ([decision](../decisions/2026-10-15-task-prs-supersede-shared-release-prs.md)); the platform scope itself is current per [v0.4.29](../releases/v0.4.29.md).
 
