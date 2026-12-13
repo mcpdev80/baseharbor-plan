@@ -4,13 +4,13 @@ card_number: "0428-432"
 card_short_title: "post-merge qualification"
 type: review
 areas: [ci, testing]
-release: v0.4.28
+release: backlog
 version: ""
-parent: v0.4.28
+parent: backlog
 owner: ""
 kanban_owner_hold: true
-kanban_status: planned
-kanban_lane: planned
+kanban_status: backlog
+kanban_lane: backlog
 kanban_summary: "Determine whether the merged 0428-249 implementation can satisfy its original exact-head qualification on the final #1812…"
 kanban_title: 0428-432 · post-merge qualification
 priority: high
@@ -27,17 +27,18 @@ kanban_acceptance: []
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261211-0428-249-postmerge-qualification · 0428-249: qualify merged runtime image fix #task #release/v0-4-28 #status/planned #view/planned #area/ci #area/testing #kind/review
+- [ ] t-20261211-0428-249-postmerge-qualification · 0428-249: qualify merged runtime image fix #task #release/backlog #status/backlog #view/backlog #area/ci #area/testing #kind/review
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1812), [proof 2](https://github.com/mcpdev80/baseharbor/commit/050379070fe8bebccbad4a3528e2b2e7078a7742), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1837), [proof 4](https://github.com/mcpdev80/baseharbor/commit/f7540e591609e0db6453e9b690fbb5d6686448a2), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47239510691)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
-**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**State:** backlog  
+**Release:** [backlog](../releases/backlog.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1812](https://github.com/mcpdev80/baseharbor/pull/1812), [baseharbor#1837](https://github.com/mcpdev80/baseharbor/pull/1837)  
 **Source:** 

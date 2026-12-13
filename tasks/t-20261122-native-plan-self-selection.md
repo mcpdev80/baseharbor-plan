@@ -4,13 +4,13 @@ card_number: "0428-235"
 card_short_title: "catalog and planner"
 type: task
 areas: [ci]
-release: v0.4.28
+release: backlog
 version: ""
-parent: ""
+parent: backlog
 owner: ""
-tags: ["#task", "#release/v0.4-28"]
-kanban_status: planned
-kanban_lane: planned
+tags: ["#task", "#release/backlog"]
+kanban_status: backlog
+kanban_lane: backlog
 kanban_summary: "After 0428-355 reaches a stable terminal Plan state, determine whether edits to the native gate catalog/planner select the…"
 kanban_title: 0428-235 · catalog and planner
 priority: "high"
@@ -24,17 +24,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261122-native-plan-self-selection · CI: catalog and planner self-change selects zero gates #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/ci #kind/task
+- [ ] t-20261122-native-plan-self-selection · CI: catalog and planner self-change selects zero gates #task #release/backlog #status/backlog #view/backlog #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
-    **Waiting for prerequisites**  
+    **Owner:** unassigned · **Priority:** high  
     **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**State:** backlog  
+**Release:** [backlog](../releases/backlog.md)  
 **Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
