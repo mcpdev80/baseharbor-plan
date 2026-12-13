@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 6 |
+| active | 7 |
 | review | 1 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 7 |
+| ready | 6 |
 | queued | 25 |
 | waiting | 170 |
 | backlog | 7 |
@@ -24,6 +24,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261114-r28-perses-native-proof](../tasks/t-20261114-r28-perses-native-proof.md) | Prove Perses native monitoring | active | normal | — | [t-20261114-r28-perses-alerts](../tasks/t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-dashboard-databases](../tasks/t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](../tasks/t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-messaging](../tasks/t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](../tasks/t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](../tasks/t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](../tasks/t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-loki-source](../tasks/t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](../tasks/t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](../tasks/t-20261114-r28-perses-tempo-source.md) | [baseharbor#2007](https://github.com/mcpdev80/baseharbor/pull/2007) |
 | [t-20261116-r28-bug-provider-discovery](../tasks/t-20261116-r28-bug-provider-discovery.md) | Detect mixed Compose providers | active | high | — | — | [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880) |
 | [t-20261124-r28-app-status-unauthorized-live-probe](../tasks/t-20261124-r28-app-status-unauthorized-live-probe.md) | baha app status --json runs the live Perses HTTP probe with no operator authorization while perses status gates it. | active | high | — | [t-20261120-r28-perses-status-never-verified](../tasks/t-20261120-r28-perses-status-never-verified.md), [t-20261124-r28-perses-witness-producer-cli](../tasks/t-20261124-r28-perses-witness-producer-cli.md) | [baseharbor#1994](https://github.com/mcpdev80/baseharbor/pull/1994) |
 | [t-20261124-r28-perses-two-status-faces-disagree](../tasks/t-20261124-r28-perses-two-status-faces-disagree.md) | perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. | active | not set | — | [t-20261124-r28-perses-backend-status-real-probe](../tasks/t-20261124-r28-perses-backend-status-real-probe.md) | [baseharbor#1971](https://github.com/mcpdev80/baseharbor/pull/1971) |
@@ -57,7 +58,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261114-r28-perses-native-proof](../tasks/t-20261114-r28-perses-native-proof.md) | Prove Perses native monitoring | ready | normal | — | [t-20261114-r28-perses-alerts](../tasks/t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-dashboard-databases](../tasks/t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](../tasks/t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-messaging](../tasks/t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](../tasks/t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](../tasks/t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](../tasks/t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-loki-source](../tasks/t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](../tasks/t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](../tasks/t-20261114-r28-perses-tempo-source.md) | — |
 | [t-20261120-r28-registerprovider-signal-failclosed](../tasks/t-20261120-r28-registerprovider-signal-failclosed.md) | RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. | ready | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md) | — |
 | [t-20261120-r28-restart-persist-signal-dump](../tasks/t-20261120-r28-restart-persist-signal-dump.md) | Persisted signal state is written as a dump that a restart does not fully re-establish. | ready | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md) | — |
 | [t-20261120-r28-runtimetarget-failclosed](../tasks/t-20261120-r28-runtimetarget-failclosed.md) | An empty or foreign runtime target is accepted instead of failing closed. | ready | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md) | — |

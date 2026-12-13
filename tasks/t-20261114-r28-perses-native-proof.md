@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Qualify the exact integrated Perses candidate using real verified metric/log/trace signals, secured access, real Prometheus…"
 kanban_title: 0428-087 · Prove Perses native monitoring
 priority: normal
 depends_on: [t-20261114-r28-perses-alerts, t-20261114-r28-perses-dashboard-databases, t-20261114-r28-perses-dashboard-hosts, t-20261114-r28-perses-dashboard-messaging, t-20261114-r28-perses-dashboard-valkey, t-20261114-r28-perses-dashboards, t-20261114-r28-perses-lifecycle, t-20261114-r28-perses-loki-source, t-20261114-r28-perses-secure-access, t-20261114-r28-perses-tempo-source]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2007"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -25,18 +25,18 @@ kanban_scope: [internal/metrics/prometheus_render.go, internal/metrics/prometheu
 kanban_acceptance: ["Render the explicit Prometheus flag --storage.tsdb.retention.time=15d and assert it in the existing renderer/configuration test.", "On the exact candidate, prove that a real firing rule has no configured notification route and emits no external notification during a bounded receiver or outbound observation. Verify effective 15-day retention and query samples written before a Prometheus restart after it comes back. Run both assertions on isolated Docker and rootless Podman/Quadlet.", "Register coverage in scripts/pr-gate-coverage.json under the existing atomic/docker/observability and atomic/podman/observability selectors. Record exact test, trigger and execution for both jobs in Acceptance · Observability Full Stack with all_runtimes=true. Notification routing and delivery are excluded."]
 ---
 
-- [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/planned #view/ready #area/observability #kind/task
+- [ ] t-20261114-r28-perses-native-proof · Prove Perses native monitoring #task #release/v0-4-28 #status/active #view/active #area/observability #kind/task
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2007](https://github.com/mcpdev80/baseharbor/pull/2007)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-alerts](t-20261114-r28-perses-alerts.md), [t-20261114-r28-perses-dashboard-databases](t-20261114-r28-perses-dashboard-databases.md), [t-20261114-r28-perses-dashboard-hosts](t-20261114-r28-perses-dashboard-hosts.md), [t-20261114-r28-perses-dashboard-messaging](t-20261114-r28-perses-dashboard-messaging.md), [t-20261114-r28-perses-dashboard-valkey](t-20261114-r28-perses-dashboard-valkey.md), [t-20261114-r28-perses-dashboards](t-20261114-r28-perses-dashboards.md), [t-20261114-r28-perses-lifecycle](t-20261114-r28-perses-lifecycle.md), [t-20261114-r28-perses-loki-source](t-20261114-r28-perses-loki-source.md), [t-20261114-r28-perses-secure-access](t-20261114-r28-perses-secure-access.md), [t-20261114-r28-perses-tempo-source](t-20261114-r28-perses-tempo-source.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2007](https://github.com/mcpdev80/baseharbor/pull/2007)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -94,3 +94,8 @@ Prerequisites are encoded in `depends_on`. One worker per card/branch/PR, no con
 Supersedes [t-20261113-r28-grafana-native-proof](t-20261113-r28-grafana-native-proof.md) under the [Owner decision](../decisions/2026-11-14-perses-replaces-grafana-v0428.md).
 
 The [notification scope decision](../decisions/2026-12-07-perses-notification-scope-v0428.md) drops 0428-074 from v0.4.28 and removes it as a prerequisite. The published Plan records accepted integration for [0428-078](t-20261114-r28-perses-dashboard-identity.md) and [0428-085](t-20261114-r28-perses-log-trace-dash.md). The ten other product dependencies and the native runtime requirement remain. The completed read-only inventory identified the gaps for this slice. Native acceptance remains pending.
+
+
+## Public status update — 2026-12-13
+
+Implementation is underway in [BaseHarbor PR #2007](https://github.com/mcpdev80/baseharbor/pull/2007). Regular PR CI is green; required Docker and rootless Podman acceptance remains pending after a failed run and is being corrected.
