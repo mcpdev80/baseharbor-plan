@@ -51,12 +51,12 @@ Promote only approved content and provide the complete exact tagging command to 
 - Use one reviewed release/promotion PR and the reviewed immutable candidate handoff. Reconcile main-only hotfixes and ongoing develop safely. Promote the approved tree rather than accidentally including later unqualified develop work.
 - Verify the resulting main SHA/tree against the intended candidate directly using Git. No CI evidence verifier or inferred SHA equivalence.
 - Before declaring this card complete, hand the Maintainer one complete ready-to-paste command block with the ACTUAL version, full approved main SHA and verified repository/remote. Include clean-state/identity checks, fetch, local+remote tag-absence guards, annotated tag on that exact SHA and explicit push of that tag only. No placeholders or moving target in the final handoff.
-- Tag only after explicit authorization (or let the Maintainer run the delivered block). Never move an existing version tag. The normal release workflow executes the required reusable pre-release jobs on the exact tag, then handles images, binaries, checksums, release notes and provenance.
+- Tag only after explicit authorization. Never move an existing version tag. Before the tag, verify the resulting main tree is exactly the qualified tree and that the promotion PR, head, target, Demo pin, checksum files, OCI archive and required provenance match. The frozen candidate must contain the selected v0.4.28 `.github/workflows/release.yml` and reusable `.github/workflows/pre-release.yml` blobs; do not identify the candidate by a moving `develop` ref. Qualification must have passed on the exact promotion-PR head with `PR · Main release checks` and produced `qualified-release-v0.4.28/qualified-release.json`, binding the tag, candidate commit/tree, Demo SHA, PR/target, and archive/runtime digests. The tag workflow verifies that manifest and promotes those same artifacts without a duplicate full run. A mismatch is a stop, not permission to rebuild or substitute older artifacts.
 - Record release PR/main SHA, exact delivered command, tag/ref and publish run if authorized. A prepared tagging command is not proof the tag was pushed; publication verification belongs to the next card.
 
 ## Required checks
 
-Direct Git candidate/published-tree checks, normal required jobs and immutable main/tag checks. No manifest or run-history re-verification.
+Direct Git candidate/published-tree and selected-workflow-blob checks, the exact successful promotion-PR qualification and its `qualified-release.json` bindings, normal required jobs, and immutable main/tag checks.
 
 ## Dependencies and file ownership
 
