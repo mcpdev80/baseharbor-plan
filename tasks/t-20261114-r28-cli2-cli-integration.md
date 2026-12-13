@@ -72,7 +72,7 @@ Six prerequisites are integrated. Product integration still requires acceptance 
 
 ## Compatibility dispositions
 
-Professor X's decisions from 2026-12-12 resolve the three questions raised by the [routing inventory published in Plan PR #342](https://github.com/mcpdev80/baseharbor-plan/pull/342). Publish these dispositions before integration or wiring.
+The technical decisions from 2026-12-12 resolve the three questions raised by the [routing inventory published in Plan PR #342](https://github.com/mcpdev80/baseharbor-plan/pull/342). Publish these dispositions before integration or wiring.
 
 > 1. Semantic machine coverage: classify baha env destroy as semantic operation env.destroy and expose the same operation through CLI/JSON/MCP, following plan → preflight → apply → verify. JSON preview alone does not count as semantic coverage. Preserve ownership checks, fail-closed handling of ambiguous impact, the KEEP default, and distinct explicit consent for deleting data.
 >

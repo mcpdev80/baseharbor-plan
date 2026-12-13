@@ -57,7 +57,7 @@ Canonical audit sections 10–13 and existing release-only/artifact/checksum/pro
 
 ## Dependencies and file ownership
 
-- Read-only verification checklist (prepared 2026-12-12 at Plan revision 5be57b8c6050268ec3a3b106275f6f65e31b2926, qualified by Dr. Strange): [evidence/0428-007-postpublish-verification-checklist.md](../evidence/0428-007-postpublish-verification-checklist.md). It is a checklist only; no item is verified and execution waits for the authorized publication under 0428-004.
+- Read-only verification checklist (prepared 2026-12-12 at Plan revision 5be57b8c6050268ec3a3b106275f6f65e31b2926, qualified by planning review): [evidence/0428-007-postpublish-verification-checklist.md](../evidence/0428-007-postpublish-verification-checklist.md). It is a checklist only; no item is verified and execution waits for the authorized publication under 0428-004.
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#verify). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 

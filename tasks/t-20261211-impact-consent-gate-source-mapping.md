@@ -75,4 +75,4 @@ Close the confirmed env-destroy coverage gap so changes to `cmd/baha/application
 ## Public status history and evidence
 
 - 2026-12-11: Created as the follow-up disposition of 0428-226 after PR #1627 merged and keeper #2 was resolved in #1627 as a test-expectation fix. The remaining confirmed coverage gap is the missing source-to-gate mapping for `cmd/baha/application_provider_authorization.go` and `internal/application/provider_preferences.go` against the existing Docker and rootless Podman coreless-lifecycle gates.
-- 2026-12-11: Professor X approved both production paths as qualifying changes for the source mappings, together with the focused Planner regressions. Acceptance continues to require passing live Docker and rootless Podman executions on the same product candidate head.
+- 2026-12-11: Technical review approved both production paths as qualifying changes for the source mappings, together with the focused Planner regressions. Acceptance continues to require passing live Docker and rootless Podman executions on the same product candidate head.
