@@ -8,34 +8,37 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-183 · valkey dashboards gate
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1714", "mcpdev80/baseharbor#2006"]
+merge_heads: ["mcpdev80/baseharbor#1714@67495fde96837846d9d2b26e8db5ad93b7b7c988", "mcpdev80/baseharbor#2006@412b8a71cfd6973317c78e3820d5946d6cb039bc"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md", "https://github.com/mcpdev80/baseharbor/pull/1734", "https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5", "https://github.com/mcpdev80/baseharbor/pull/2006", "https://github.com/mcpdev80/baseharbor/commit/99fb1b15007d886d98b54c46b47b577106fa50df", "https://github.com/mcpdev80/baseharbor/actions/runs/49066775716"]
 kanban_followup_needed: ""
 kanban_scope: ["Valkey metrics support predicate, backend verification, runtime configuration, and the Perses availability gate and regression"]
 kanban_acceptance: ["Only a configured Valkey metrics source with a supported collection path and fresh backend-query evidence for that same source can expose the real Perses dashboard. Missing or invalid evidence keeps DashboardUnavailable.", "Exercise the production runtime configuration and catalog path in the not_configured, configured_unverified, and verified states. Prove the tests reject both a reverted predicate and forced availability.", "Record the tests, CI checks or native gates, triggers, and passing execution against the exact resulting product PR head. Retain the hosted Go-unit result with a durable run link or retained result, obtain affirmative independent Quality acceptance for that head, and verify integration before closure."]
 ---
 
-- [ ] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [x] t-20261120-r28-valkey-dashboard-unavailable-only · Perses: new DB/Valkey dashboards reachable only as DashboardUnavailable #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714), [baseharbor#2006](https://github.com/mcpdev80/baseharbor/pull/2006)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734), [proof 3](https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-20/hunt-signals-103/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1734), [proof 3](https://github.com/mcpdev80/baseharbor/commit/5ca8420c1814f25bea6404e55fd054c60746eae5), [proof 4](https://github.com/mcpdev80/baseharbor/pull/2006), [proof 5](https://github.com/mcpdev80/baseharbor/commit/99fb1b15007d886d98b54c46b47b577106fa50df), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49066775716)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1714](https://github.com/mcpdev80/baseharbor/pull/1714), [baseharbor#2006](https://github.com/mcpdev80/baseharbor/pull/2006)  
 **Source:** 
@@ -192,3 +195,17 @@ GitHub confirms PR #1714 merged at 2026-11-22T05:40:26Z; merge commit `5ca8420c1
 ## In Progress (2026-12-13)
 
 The bounded implementation follow-up named in `kanban_followup_needed` is now the open product PR [#2006](https://github.com/mcpdev80/baseharbor/pull/2006) (head `412b8a71cfd6973317c78e3820d5946d6cb039bc`, base `develop`), so that stale follow-up field is cleared while the implementation is underway. The card moves to the In Progress public milestone; acceptance remains open and unresolved pending durable hosted Go-unit evidence, affirmative independent Quality acceptance on the exact resulting product PR head, and verified integration. Do not mark Done, Review, or accepted on the strength of this status transition. Historical merged PR [#1714](https://github.com/mcpdev80/baseharbor/pull/1714) stays linked for its merge witness.
+
+## Accepted (2026-12-13)
+
+- **Product PR & merge witness:** [PR #2006](https://github.com/mcpdev80/baseharbor/pull/2006) (`mcpdev80/card-0428-183-valkey-backend-verification` -> `develop`) passed independent Quality review (`APPROVE`, no findings) at exact head `412b8a71cfd6973317c78e3820d5946d6cb039bc` and merged normally on 2026-12-13T04:48:51Z with merge commit [`99fb1b15007d886d98b54c46b47b577106fa50df`](https://github.com/mcpdev80/baseharbor/commit/99fb1b15007d886d98b54c46b47b577106fa50df) (base `develop` `f964c536e6607e696529d74120b2a54cb221b830`).
+- **Hosted CI & native gates at exact head `412b8a71cfd6973317c78e3820d5946d6cb039bc`:** [Run `49066775716`](https://github.com/mcpdev80/baseharbor/actions/runs/49066775716) completed `success`:
+  - `PR Selected Checks` (`150933777895`): `success`
+  - `PR · Affected Go packages` (`150930908450`, checked out PR merge candidate `5a5636b279e350d236cb4ce566a3c53c80204777`): executed `github.com/mcpdev80/baseharbor/internal/application` (`ok 2.002s`) and `github.com/mcpdev80/baseharbor/internal/metrics` (`ok 0.554s`)
+  - `PR · Selected Runtime (atomic/docker/observability, docker, observability) / Executed docker · observability` (`150931244161`): `success`
+  - `PR · Selected Runtime (atomic/podman/observability, podman, observability) / Executed podman · observability` (`150931244063`): `success`
+  - `PR · Native · native/docker/perses-runtime-smoke` (`150930953539`): `success`
+- **Executed regression & mutation tests:**
+  - `internal/application`: `TestPersesValkeyDashboardRuntimeVerification`, `TestPersesValkeyDashboardRuntimeVerificationMutantPredicateRevertedIsolated`, `TestPersesValkeyDashboardRuntimeVerificationMutantAvailabilityForcedIsolated`, `TestValkeyMetricsEndpointsSharedValkeyRegistersNoUnreclaimableEndpoint`
+  - `internal/metrics`: `TestPersesValkeyDashboardRuntimeCatalogIsUnavailableWithoutBinding`, `TestPersesValkeyDashboardRuntimeVerificationResolvesEveryState`, `TestPersesValkeyDashboardRuntimeCatalogUsesEmittedLabels`, `TestPersesValkeyDashboardDescriptorStaysUnsupported`, `TestPersesValkeyDashboardRuntimeVerificationMutantPredicateRevertedThroughResolver`, `TestPersesValkeyDashboardRuntimeVerificationMutantAvailabilityForcedThroughResolver`
+
