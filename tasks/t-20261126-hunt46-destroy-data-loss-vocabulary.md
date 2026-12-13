@@ -8,33 +8,33 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: review
+kanban_lane: review
 kanban_summary: Use the same permanent data-loss warning in both destroy previews. The baha destroy --all and baha control-plane destroy…
 kanban_title: 0428-330 · unify destroy data-loss words
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2004"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1888", "https://github.com/mcpdev80/baseharbor/actions/runs/47265456883"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2004", "https://github.com/mcpdev80/baseharbor/commit/60ad2b568ac994c1c167e2639e23cd2f87fadc9a", "https://github.com/mcpdev80/baseharbor/actions/runs/49044469375"]
 ---
 
-- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/planned #view/ready #kind/task
+- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/review #view/review #kind/task
     <!-- generated:card -->
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1888), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/47265456883)  
+    **PR:** [baseharbor#2004](https://github.com/mcpdev80/baseharbor/pull/2004)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2004), [proof 2](https://github.com/mcpdev80/baseharbor/commit/60ad2b568ac994c1c167e2639e23cd2f87fadc9a), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49044469375)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2004](https://github.com/mcpdev80/baseharbor/pull/2004)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -66,7 +66,7 @@ Use the same permanent data-loss warning in both destroy previews. The `baha des
 
 ## Handoff
 
-The card is Planned and unassigned after the wording scope correction. Record the product candidate and its exact verification evidence here when it reaches review under the normal workflow.
+Merged in [PR #2004](https://github.com/mcpdev80/baseharbor/pull/2004) on `develop` at merge commit [`60ad2b568ac994c1c167e2639e23cd2f87fadc9a`](https://github.com/mcpdev80/baseharbor/commit/60ad2b568ac994c1c167e2639e23cd2f87fadc9a) from reviewed candidate head `b6a786f53716c6fc3cc317d9d84a253a406ab68a`. Hosted CI [run 49044469375](https://github.com/mcpdev80/baseharbor/actions/runs/49044469375) passed all 43 executed checks (23 conditional skips, 0 failures), including `PR · Go unit · cli-0/1/2/3`, `PR · Affected Go packages`, `PR · Validation · cli-build/cli-gofmt/cli-vet/source-contracts`, `atomic/docker/full-destroy`, `atomic/podman/full-destroy`, and `PR Selected Checks`.
 
 ## Task
 
