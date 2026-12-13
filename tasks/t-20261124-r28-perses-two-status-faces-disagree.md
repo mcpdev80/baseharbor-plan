@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: closed
-kanban_lane: closed
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Self-consistency of the two Perses faces in the same baha app status --json render. Witnessed on develop 3ebfb90d:"
 kanban_title: 0428-264 · two status faces disagree
 priority: ""
@@ -19,25 +19,23 @@ prs: [mcpdev80/baseharbor#1971]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: accepted
+resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1971", "https://github.com/mcpdev80/baseharbor/commit/e89cefe2ada6b28327bf8ce2d49f35025b50b31c", "https://github.com/mcpdev80/baseharbor/actions/runs/47848993213"]
 merge_heads: ["mcpdev80/baseharbor#1971@d8e196508f0a40673cd8234feef5a088f428a8d8"]
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["On current develop, trace both Perses status faces in one app status JSON render and record where they invoke distinct probe paths and how their verdicts can diverge.", "Map the focused existing cmd/baha tests and the narrowest scripted partial-panel regression for one shared probe result, including the existing CI job and trigger.", "Keep dependency on 0428-263 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
+kanban_followup_needed: "Follow up the merged #1971 implementation: use a scripted partial-panel gap regression in cmd/baha, derive both faces from one PersesStatusFaces probe result, and align the code comment with the implementation. Keep the existing 0428-263 dependency. Do not reopen #1971."
+kanban_acceptance: ["A scripted partial-panel probe regression in cmd/baha proves the two faces agree for a single render; do not use the Co-Fill helper as a substitute.", "Both faces derive from one PersesStatusFaces probe result in a render, with no second HTTP probe path.", "Update the documentation comment to match the shared-probe behavior. Keep the existing 0428-263 dependency unchanged."]
 ---
 
-- [x] t-20261124-r28-perses-two-status-faces-disagree · perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/metrics #area/observability #kind/bug
+- [ ] t-20261124-r28-perses-two-status-faces-disagree · perses.status and infrastructure_dashboards can report verified vs all-unavailable for one manifest because the two faces derive from different probe paths. #task #release/v0-4-28 #status/planned #view/planned #area/cli #area/metrics #area/observability #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
     **PR:** [baseharbor#1971](https://github.com/mcpdev80/baseharbor/pull/1971)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1971), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e89cefe2ada6b28327bf8ce2d49f35025b50b31c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47848993213)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261124-r28-perses-backend-status-real-probe](t-20261124-r28-perses-backend-status-real-probe.md)  
-**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#1971](https://github.com/mcpdev80/baseharbor/pull/1971)  
 **Source:** 
@@ -70,14 +68,14 @@ The render path in `cmd/baha/app_status_result.go` and the two entry points' sha
 - F2 verified real on develop 3ebfb90d (see goal).
 - F1 (probe definition) is card [0428-263](t-20261124-r28-perses-backend-status-real-probe.md); this card is its self-consistency sequel.
 
-## Public status
+## Current disposition
 
-The merged PR reference alone does not establish acceptance. Record the reviewed merge head, mandatory check results, and independent acceptance evidence before moving this card to Done.
+Product PR #1971 merged at head `d8e196508f0a40673cd8234feef5a088f428a8d8` with merge commit `e89cefe2ada6b28327bf8ce2d49f35025b50b31c`; its selected CI run `47848993213` passed. The merged implementation is preserved, but the card remains planned because the acceptance gaps below are still open. Do not reopen #1971; any correction belongs in a follow-up PR on this card.
 
 <!-- public-finding:begin -->
 
 ## Prüfbefund
 
-- Unabhängiger Review (privater Review-Dienst, exakter Head d8e19650) erteilt REVISE: cmd/baha-Test nutzt Co-Fill-Helfer statt gescripteter Partial-Gap-Probe (Anforderung 1), metrics-Test ruft derivePersesStatusFaces direkt statt PersesStatusFaces (Einzel-Probe-Nachweis fehlt); Doku-Kommentar widerspricht Code. CI am Head grün (43 Checks).
+- An independent review of exact merged head `d8e196508f0a40673cd8234feef5a088f428a8d8` found three unresolved acceptance gaps: the `cmd/baha` test uses a Co-Fill helper instead of a scripted partial-gap probe; the metrics test calls `derivePersesStatusFaces` rather than `PersesStatusFaces`, so it does not prove single-probe behavior; and a documentation comment contradicts the implementation. The passing CI run does not resolve these findings.
 
 <!-- public-finding:end -->
