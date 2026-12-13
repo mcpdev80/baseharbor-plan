@@ -61,7 +61,7 @@ Bind Docker Compose child environments to the explicitly selected engine while p
 
 - In `internal/runtime/docker_engine.go`, apply selected-engine binding when the application environment map is empty.
 - Preserve an explicit supported application value when the same key is already present in the filtered ambient environment.
-- Add focused regressions in `internal/runtime/docker_engine_test.go` and `internal/runtime/command_env_test.go` for the empty-map selected-engine case and the ambient-key/explicit-override collision.
+- Add focused regressions in `internal/runtime/command_env_test.go` for the empty-map selected-engine case and the ambient-key/explicit-override collision.
 - Keep the merged historical PR #1883 unchanged; the completed Docker slice is the separate PR #2010.
 
 ## Acceptance evidence

@@ -55,7 +55,7 @@ Prevent ambient environment values from being written as clear text to generated
 
 ## Acceptance
 
-- For an ambient value that collides with an explicit service value, generated `.env` output does not contain the ambient value in clear text and retains the intended reference behavior.
+- When two or more ambient variables contain the same value, generated `.env` output does not serialize that shared value in clear text; it preserves only unambiguous supported references or fails closed on an ambiguous mapping.
 - A generated unit header contains the referenced ambient variable name, not the service key.
 - Focused regression tests cover both findings at the affected renderer paths and pass in the existing Podman runtime Go package test route.
 - The affected package is selected by the normal PR check planner; rootless Podman/Quadlet evidence is recorded at release acceptance when required by the existing gate mapping.
