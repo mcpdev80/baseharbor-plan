@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Use the same permanent data-loss warning in both destroy previews. The baha destroy --all and baha control-plane destroy…
 kanban_title: 0428-330 · unify destroy data-loss words
 priority: ""
@@ -19,20 +19,23 @@ prs: ["mcpdev80/baseharbor#2004"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/2004", "https://github.com/mcpdev80/baseharbor/commit/60ad2b568ac994c1c167e2639e23cd2f87fadc9a", "https://github.com/mcpdev80/baseharbor/actions/runs/49044469375"]
+merge_heads: [mcpdev80/baseharbor#2004@b6a786f53716c6fc3cc317d9d84a253a406ab68a]
 ---
 
-- [ ] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/review #view/review #kind/task
+- [x] t-20261126-hunt46-destroy-data-loss-vocabulary · 0428 hunt H-V46: destroy --all and control-plane destroy --delete-data use split data-loss consequence vocabulary (low) #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#2004](https://github.com/mcpdev80/baseharbor/pull/2004)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2004), [proof 2](https://github.com/mcpdev80/baseharbor/commit/60ad2b568ac994c1c167e2639e23cd2f87fadc9a), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49044469375)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#2004](https://github.com/mcpdev80/baseharbor/pull/2004)  
 **Source:** 
