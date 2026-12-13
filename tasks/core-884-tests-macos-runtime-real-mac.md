@@ -4,13 +4,13 @@ card_number: "0429-009"
 card_short_title: "Real Mac runner smoke"
 areas: [testing]
 type: acceptance
-release: v0.4.29
+release: backlog
 version: ""
-parent: core-818
+parent: backlog
 owner: ""
-kanban_lane: queued
-kanban_summary: Register a managed bare-metal Apple Silicon runner with GitHub Actions and prove each engine with a short unattended smoke; a…
-kanban_status: planned
+kanban_lane: backlog
+kanban_summary: Deferred out of v0.4.29 because hosted Darwin CI is the available verification path. Keep this as the separate real Apple…
+kanban_status: backlog
 kanban_title: 0429-009 · Real Mac runner smoke
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -23,18 +23,15 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-884 · Real Mac runner smoke #task #release/v0-4-29 #status/planned #view/queued #area/testing #kind/acceptance
+- [ ] core-884 · Real Mac runner smoke #task #release/backlog #status/backlog #view/backlog #area/testing #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
-**Release:** [v0.4.29](../releases/v0.4.29.md)  
-**Parent:** [core-818](../epics/core-818-host-platforms.md)  
+**State:** backlog  
+**Release:** [backlog](../releases/backlog.md)  
 **Depends on:** none  
-**Required by:** [core-822](core-822-macos-darwin-adapters.md), [core-883](core-883-macos-quadlet-inside-podman-machine.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
@@ -42,6 +39,8 @@ evidence: []
 <!-- /generated:links -->
 
 ## Goal
+
+Deferred out of v0.4.29 because hosted Darwin CI is the available verification path. Keep this as the separate real Apple Silicon runtime qualification once a capable runner is available. It is not a release gate for v0.4.29 and does not authorize hardware or paid CI.
 
 Register a managed bare-metal Apple Silicon runner with GitHub Actions and prove each engine with a short unattended smoke; a personal Mac is not required.
 

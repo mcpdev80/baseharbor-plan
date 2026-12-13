@@ -15,9 +15,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | wait | 3 |
 | blocked | 3 |
 | ready | 6 |
-| queued | 26 |
+| queued | 25 |
 | waiting | 173 |
-| backlog | 9 |
+| backlog | 10 |
 | closed | 648 |
 
 ## Active
@@ -67,13 +67,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 23 open, 414 closed ([view](releases/v0.4.28.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 26 open, 0 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 25 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))
 - [v0.7.x](../releases/v0.7.x.md): Kubernetes runtime — 63 open, 0 closed ([view](releases/v0.7.x.md))
 - [v0.8.x](../releases/v0.8.x.md): Complete Kubernetes support — 56 open, 0 closed ([view](releases/v0.8.x.md))
-- [backlog](../releases/backlog.md): Explicitly unscheduled work — 8 open, 1 closed ([view](releases/backlog.md))
+- [backlog](../releases/backlog.md): Explicitly unscheduled work — 9 open, 1 closed ([view](releases/backlog.md))
 - [maintenance](../releases/maintenance.md): Repository maintenance outside releases — 0 open, 1 closed ([view](releases/maintenance.md))
 - [triage](../releases/triage.md): Open work without a release decision — 1 open, 1 closed ([view](releases/triage.md))

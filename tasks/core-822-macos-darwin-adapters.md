@@ -9,10 +9,10 @@ version: ""
 parent: core-818
 owner: ""
 kanban_lane: planned
-kanban_summary: A Mac arm64 user can run and clean up one Dev Local application with Docker Desktop.
+kanban_summary: Qualify the Darwin Docker Desktop adapter behavior that hosted macOS CI can exercise without starting a runtime VM.
 kanban_status: planned
 kanban_title: 0429-005 · Mac Docker Desktop Dev Local
-depends_on: [t-20261213-r29-docker-desktop-probe, core-884, t-20261114-r28-cli-command-semantics]
+depends_on: [t-20261213-r29-docker-desktop-probe, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: ["mcpdev80/baseharbor#822"]
@@ -27,14 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [core-884](core-884-tests-macos-runtime-real-mac.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
+    **Needs:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [core-884](core-884-tests-macos-runtime-real-mac.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
+**Depends on:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** unassigned  
 **Priority:** not set  
@@ -44,19 +44,19 @@ evidence: []
 
 ## Goal
 
-A Mac arm64 user can run and clean up one Dev Local application with Docker Desktop.
+Qualify the Darwin Docker Desktop adapter behavior that hosted macOS CI can exercise without starting a runtime VM.
 
 ## Scope and ownership
 
-Own Docker Desktop local integration and its EN/DE walkthrough. Podman Machine, packaging, automatic trust, and Mac Dev Remote are outside this card.
+Own Docker Desktop local integration and EN/DE guidance with explicit verification limits. Podman Machine, distribution, automatic trust and Mac Dev Remote are separate. Do not advertise Dev Local runtime support from hosted tests.
 
 ## Acceptance
 
-On GitHub Actions, verify the Darwin Docker Desktop adapter can discover its own running engine and run/stop one small workload with owned cleanup. Check one canonical HTTPS route only when that host integration changes. Cover stopped VM, capacity, path and trust negatives with targeted fixtures; run the broad lifecycle elsewhere on Linux. No independent manual walkthrough.
+On hosted macOS Actions, exercise Darwin-side command selection, endpoint parsing, fail-closed ownership and unavailable/insufficient VM diagnostics with deterministic fixtures. No real engine or end-to-end startup claim. Live engine smoke and actual HTTPS/owned cleanup are deferred to core-884.
 
 ## Required checks
 
-Existing trusted Mac GitHub Actions route, changed path only on PRs and one short candidate smoke. Ten-minute job cap; no full BaseHarbor suite.
+Existing targeted GitHub-hosted Darwin adapter/conformance job; five-minute target, ten-minute cap. No runtime VM or full suite.
 
 ## Handoff
 

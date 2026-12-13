@@ -50,7 +50,7 @@ Own the final audit record, not another runtime or implementation PR. Verify eve
 
 ## Acceptance
 
-No host-specific policy leaks into Application Intent, Target/Access, provider contracts or result semantics. Negative coverage, ownership, manual trust, isolated runtime and effective capacity claims match evidence. Signing/notarization, automatic trust and Mac Dev Remote stay deferred.
+No host-specific policy leaks into Application Intent, Target/Access, provider contracts or result semantics. Negative coverage, ownership, manual trust, isolated runtime and effective capacity claims match evidence. Signing/notarization, automatic trust and Mac Dev Remote stay deferred. Verify hosted macOS evidence is reported as portability only, with live engine checks deferred to core-884.
 
 ## Required checks
 

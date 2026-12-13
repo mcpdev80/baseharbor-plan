@@ -52,11 +52,11 @@ Own the matrix, Doctor support claims and EN/DE qualification notes. Aggregate e
 
 ## Acceptance
 
-Record the exact candidate, OS, architecture, engine, runner, job URL and elapsed time. Require broad Linux coverage, genuine WSL2 smoke and the applicable remote connection, short Mac arm64 Docker Desktop and Podman Machine smokes and verified Darwin artifacts. Never mark skipped or unavailable evidence green. Keep support claims limited to checks actually exercised.
+Record the exact candidate, OS, architecture, engine where available, runner, job URL and elapsed time. Require broad Linux coverage, genuine WSL2 scope, hosted Darwin cross-build/native affected checks, and verified Darwin artifacts. Mark macOS Docker Desktop and Podman Machine runtime evidence NOT RUN / deferred under core-884; neither a mock nor a build earns TESTED or SUPPORTED.
 
 ## Required checks
 
-One existing GitHub Actions release-qualification flow on the frozen candidate. Broad Linux suite; Mac/Windows targeted jobs only, ten-minute cap each. No separate manual acceptance, duplicate matrix or helper CI PR.
+One existing GitHub Actions qualification flow on the frozen candidate. Broad Linux suite; Mac/Windows targeted jobs only, ten-minute cap each. No dedicated Mac runner job required for v0.4.29.
 
 ## Handoff
 
