@@ -9,34 +9,36 @@ version: v0.4.28
 release_stage: cleanup
 parent: v0.4.28
 owner: ""
-kanban_lane: review
+kanban_lane: closed
 kanban_summary: Reconcile previous-release leftovers before new development.
-kanban_status: review
+kanban_status: closed
 kanban_title: "0428-002 · reconcile old PRs, tasks and"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: ["mcpdev80/baseharbor-plan#393"]
+merge_heads: ["mcpdev80/baseharbor-plan#393@663e3e74aa321c35c70290ff31d6d88dc8d560e2"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/commit/2ab26e5f", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/0428-002/release-cleanup-inventory-2026-12-13.md"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/commit/2ab26e5f", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/0428-002/release-cleanup-inventory-2026-12-13.md", "https://github.com/mcpdev80/baseharbor-plan/pull/393", "https://github.com/mcpdev80/baseharbor-plan/commit/f2251309ab77a0850dca815b97f0e2b89951d69a", "https://github.com/mcpdev80/baseharbor-plan/actions/runs/49119141728"]
 early: true
 ---
 
-- [ ] t-20261017-release-0-4-28-cleanup · v0.4.28 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-28 #status/review #view/review #area/release #kind/maintenance
+- [x] t-20261017-release-0-4-28-cleanup · v0.4.28 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/maintenance
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-plan#393](https://github.com/mcpdev80/baseharbor-plan/pull/393)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/commit/2ab26e5f), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/0428-002/release-cleanup-inventory-2026-12-13.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/commit/2ab26e5f), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/0428-002/release-cleanup-inventory-2026-12-13.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/393), [proof 4](https://github.com/mcpdev80/baseharbor-plan/commit/f2251309ab77a0850dca815b97f0e2b89951d69a), [proof 5](https://github.com/mcpdev80/baseharbor-plan/actions/runs/49119141728)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-plan#393](https://github.com/mcpdev80/baseharbor-plan/pull/393)  
 **Source:** 
@@ -88,3 +90,9 @@ Executed against the card acceptance criteria using the read-only inventory alre
 - **Published.** Reconciliation inventory with keep/removed/defer counts and reasons on planning main: `evidence/0428-002/release-cleanup-inventory-2026-12-13.md`.
 
 Acceptance (card Move to Review) is met: remote PRs reconciled, incorporated temporary branches removed with verified merge state, keep/deferred inventory published. Acceptance (`accepted`) with final evidence review remains the Maintainer's per AGENTS.md.
+
+## Acceptance — 2026-12-13
+
+- Independent Reviewer approved [mcpdev80/baseharbor-plan#393](https://github.com/mcpdev80/baseharbor-plan/pull/393) at exact head `663e3e74aa321c35c70290ff31d6d88dc8d560e2` with green required check `Plan · validate` ([run 49119141728](https://github.com/mcpdev80/baseharbor-plan/actions/runs/49119141728)).
+- Merged normally to `main` on `2026-12-13T14:12:41Z` at merge commit [`f2251309ab77a0850dca815b97f0e2b89951d69a`](https://github.com/mcpdev80/baseharbor-plan/commit/f2251309ab77a0850dca815b97f0e2b89951d69a) (recorded in `migration/witness/records.json`).
+- Card `0428-002` is closed/accepted with the published cleanup inventory (`evidence/0428-002/release-cleanup-inventory-2026-12-13.md`) and frozen snapshot (`evidence/0428-002/snapshot-2026-12-13T130806Z/`). No product change, release acceptance, or other task acceptance is implied.
