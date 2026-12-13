@@ -54,6 +54,7 @@ Obtain complete release-boundary validation for the frozen candidate.
 
 ### Versioned runtime image correction
 
+- Before qualification, the responsible Core release workflow owner must provide evidence in the regular Core release PR that the pre-release candidate build produces BuildKit provenance for each platform, bound to its manifest digest, and a signed SLSA attestation bound to the candidate OCI index digest. Use evidence from the immutable candidate build itself, before the separately authorized publication and package tagging.
 - Record the immutable v0.4.28 candidate's full Core source SHA and runtime OCI index digest. Resolve the `linux/amd64` and `linux/arm64` manifests from that index and record their digests.
 - Verify that both platforms' `org.opencontainers.image.revision` labels and packaged `baha` commits equal the candidate source SHA.
 - Verify the signed SLSA attestation against the expected Core runtime workflow identity for the candidate, including its signer, issuer and ref. The attestation's subject digest must equal the candidate OCI index digest.
