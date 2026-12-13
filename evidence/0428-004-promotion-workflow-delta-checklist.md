@@ -43,7 +43,7 @@ the rulesets below are the current observed state, not a frozen promise.
 
 | Approval | Required before | Source | Future input | Expected evidence |
 | --- | --- | --- | --- | --- |
-| Complete pre-release validation on the frozen candidate | any promotion | [0428-005 card](../tasks/t-20261017-release-0-4-28-qualify.md); [RELEASE_WORKFLOW.md#qualify](../RELEASE_WORKFLOW.md#qualify) | accepted 0428-005 card state with exact candidate/ecosystem SHAs and normal required-job results | card handoff record with exact source SHAs, run results, no manifest/reuse |
+| Complete pre-release validation on the frozen candidate | any promotion | [0428-005 card](../tasks/t-20261017-release-0-4-28-qualify.md); [RELEASE_WORKFLOW.md#qualify](../RELEASE_WORKFLOW.md#qualify) | accepted 0428-005 card state with exact candidate/ecosystem SHAs and normal required-job results | successful exact-head promotion-PR run with `PR · Main release checks` and the matching `qualified-release-v0.4.28/qualified-release.json`; the manifest binds candidate/tree/Demo/PR/target and artifact digests, but is not authorization |
 | Separate Maintainer authorization for promotion/merge/publication | the promotion PR and any tag | [card 0428-004 scope](../tasks/t-20261017-release-0-4-28-publish.md); [RELEASE_WORKFLOW.md#publish](../RELEASE_WORKFLOW.md#publish) | explicit Maintainer/Owner instruction naming the frozen candidate | recorded authorization text/date in the card handoff; a green CI receipt alone never authorizes promotion |
 | Reviewed release/promotion PR | main merge | [RELEASE_WORKFLOW.md#publish](../RELEASE_WORKFLOW.md#publish): "one release/promotion PR"; ruleset above (squash, thread resolution, extra approval for unattributed changes) | one PR against `main` carrying the approved tree and release metadata | PR link, review state, green `PR · Main release checks`, merge witness commit |
 | Explicit Owner disposition for release-relevant unresolved triage entries | the tag | [RELEASE_WORKFLOW.md#publish](../RELEASE_WORKFLOW.md#publish) (TRIAGE-QUEUE reconciliation) | per-entry resolution or Owner disposition | see section 5 |
@@ -65,10 +65,18 @@ Steps:
 
 1. **Freeze reference.** Take the reviewed immutable candidate handoff: exact
    candidate SHA and full 40-hex tree of `mcpdev80/baseharbor` (and the pinned
-   Demo SHA if the release pins one). *Source:* card 0428-004 scope ("reviewed
-   immutable candidate handoff"). *Future input:* the frozen candidate recorded
-   by accepted 0428-005. *Evidence:* candidate SHA + `git rev-parse <sha>^{tree}`
-   output.
+   Demo SHA if the release pins one). Record the exact `.github/workflows/release.yml`
+   and `.github/workflows/pre-release.yml` blob SHAs in that candidate. The
+   current selected contract is release blob
+   `5ed710314add7ddf2d9df7ee2781d14cb8470b6d` and reusable pre-release blob
+   `fbbc1799a3341405ce2752425b7244313cd32d67`, verified at Core commit
+   `4a0b85fbfcc27014275c48a0a9ca171b834c7d60`; the older main release blob
+   `a4e231b22a13255606e79dcf34d58df4396595b2` has a different direct-call
+   contract. `develop` is moving and is not a candidate SHA. If either selected
+   workflow blob changes, refresh the evidence and qualify the resulting exact
+   candidate. *Source:* card 0428-004 scope ("reviewed immutable candidate
+   handoff"). *Future input:* the frozen candidate recorded by accepted 0428-005.
+   *Evidence:* candidate SHA/tree and both workflow blob SHAs.
 2. **Direct tree comparison.** After the authorized promotion lands on `main`,
    compare `git rev-parse origin/main^{tree}` against the candidate tree (or
    `git diff --stat <candidate> origin/main`) and record the exact result.
@@ -169,12 +177,18 @@ git ls-remote origin refs/tags/v0.4.28 | grep . && echo "REMOTE TAG EXISTS - STO
 # git cat-file -e <MAIN_SHA> && git tag -a v0.4.28 <MAIN_SHA> -m "BaseHarbor v0.4.28" && git push origin v0.4.28
 ```
 
-After the tag: the normal Release workflow on Core
-(`.github/workflows/release.yml`) validates the tag, re-runs the required
-reusable pre-release jobs on that exact source, and publishes images,
-binaries, checksums, release notes and provenance. It consumes no approval
-artifact and queries no earlier CI runs. A prepared command is not a pushed
-tag; publication verification belongs to [0428-007](../tasks/t-20261017-release-0-4-28-verify.md).
+After the tag, the selected Core `.github/workflows/release.yml` validates the
+tag and identifies exactly one merged same-repository `release/v0.4.28` →
+`main` promotion PR. It requires a successful CI run on that exact PR head with
+`PR · Main release checks`, downloads that run's
+`qualified-release-v0.4.28/qualified-release.json`, and verifies its tag,
+candidate commit/tree, Demo SHA, PR number, target and archive/runtime digests
+against the tagged commit. It then downloads and checksum-verifies the
+archives from that same successful qualification and publishes them; it does
+not rerun a duplicate full pre-release matrix after the tag. The manifest is
+candidate-bound evidence, not approval for promotion or publication. A
+prepared command is not a pushed tag; publication verification belongs to
+[0428-007](../tasks/t-20261017-release-0-4-28-verify.md).
 *Expected evidence after execution (out of scope here):* recorded release PR/
 main SHA, exact delivered command, tag/ref and publish run in the card
 handoff.
