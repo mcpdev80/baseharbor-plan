@@ -1,7 +1,7 @@
 ---
 id: core-883
 card_number: "0429-008"
-card_short_title: "Mac Podman Machine Dev Local"
+card_short_title: "Darwin Podman Machine adapter"
 areas: [platform]
 type: feature
 release: v0.4.29
@@ -11,7 +11,7 @@ owner: ""
 kanban_lane: planned
 kanban_summary: Verify the provider-internal Podman Machine adapter contract on hosted Darwin while preserving the existing Linux Quadlet…
 kanban_status: planned
-kanban_title: 0429-008 · Mac Podman Machine Dev Local
+kanban_title: 0429-008 · Darwin Podman Machine adapter
 depends_on: [t-20261213-r29-podman-local-executor, t-20261213-r29-darwin-host, t-20261114-r28-cli-command-semantics, t-20261213-r29-podman-machine-discovery]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -23,7 +23,7 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-883 · Mac Podman Machine Dev Local #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [ ] core-883 · Darwin Podman Machine adapter #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  

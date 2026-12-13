@@ -1,7 +1,7 @@
 ---
 id: core-822
 card_number: "0429-005"
-card_short_title: "Mac Docker Desktop Dev Local"
+card_short_title: "Darwin Docker Desktop adapter"
 areas: [platform]
 type: feature
 release: v0.4.29
@@ -11,7 +11,7 @@ owner: ""
 kanban_lane: planned
 kanban_summary: Qualify the Darwin Docker Desktop adapter behavior that hosted macOS CI can exercise without starting a runtime VM.
 kanban_status: planned
-kanban_title: 0429-005 · Mac Docker Desktop Dev Local
+kanban_title: 0429-005 · Darwin Docker Desktop adapter
 depends_on: [t-20261213-r29-docker-desktop-probe, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -23,7 +23,7 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-822 · Mac Docker Desktop Dev Local #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [ ] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  

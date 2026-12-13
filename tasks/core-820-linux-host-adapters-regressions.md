@@ -1,7 +1,7 @@
 ---
 id: core-820
 card_number: "0429-003"
-card_short_title: "Linux host paths and trust"
+card_short_title: "Linux paths and browser"
 areas: [platform]
 type: feature
 release: v0.4.29
@@ -11,7 +11,7 @@ owner: ""
 kanban_lane: planned
 kanban_summary: Native Linux state paths and browser launching use the shared host boundary with unchanged outcomes.
 kanban_status: planned
-kanban_title: 0429-003 · Linux host paths and trust
+kanban_title: 0429-003 · Linux paths and browser
 depends_on: [core-819]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -23,7 +23,7 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-820 · Linux host paths and trust #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [ ] core-820 · Linux paths and browser #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
