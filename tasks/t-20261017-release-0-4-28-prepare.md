@@ -54,6 +54,13 @@ Finish every prerequisite for complete-ecosystem pre-release readiness.
 - Freeze actual immutable ecosystem SHAs, candidate tree, gate requirements and required test inputs. Verify all required targeted checks, runtime/platform gates and consumer test execution; missing/failed/skipped/unverified requirements block readiness.
 - Deliver a reviewable readiness dossier and exact authorized-run plan. Preparation does not authorize full pre-release, promotion, tag, publication or public Pages deployment.
 
+## Candidate handoff
+
+- Reconcile open scoped cards with their current merged heads and evidence. Close already accepted work without reopening a product PR. A still-open task may leave the release only with a documented disposition, intact evidence and no loss of a required product guarantee. Never report a deferred or failed check as passed.
+- Verify that the exact Core candidate declares v0.4.28 in the gate map **and** coverage catalog, agrees with the canonical release requirements, contains the intended Demo pin and has no unresolved shared-file owner conflict. Record the full Core and Demo SHAs. A newer Demo commit is not acceptance without compatibility evidence.
+- Check the candidate's actual Qualify and Publish workflow contract before any full run. The proposed path is one promotion PR with one full qualification; publication must consume the exact tree-bound outputs, not repeat the matrix or use older evidence. If the workflow lacks either per-platform BuildKit provenance or the required signed index evidence, repair and prove the candidate build/verification route first using targeted checks. Do not change previously published tags or relax required provenance.
+- Handoff: candidate tree and ordered remaining prerequisites with their actual owners. No promotion, tag, public image push or release publication belongs to Prepare.
+
 ## Required checks
 
 Existing canonical documentation audit, strict EN/DE MkDocs, source/contracts/build/security and affected native/consumer gates. Run the actual affected checks directly; no CI evidence verifier or manifest reuse.

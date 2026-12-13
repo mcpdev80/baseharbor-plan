@@ -47,9 +47,9 @@ Obtain complete release-boundary validation for the frozen candidate.
 ## Scope and acceptance
 
 - Require accepted preparation and explicit Maintainer authorization for the complete pre-release. Record that authorization and exact candidate/ecosystem matrix before dispatch.
-- Use the existing pre-release workflow, canonical release requirements and original test owners. Inspect queued/running equivalent runs first; do not create a duplicate full run or a new proof system.
-- Fix demonstrated failures and rerun only the failed or affected checks during diagnosis. Normal job results determine success; no manifests, evidence reuse or completed-run/job re-verification.
-- Targeted/selected runs cover only their chosen scope. Complete validation executes every required test on the frozen ecosystem sources through normal workflow dependencies. No release-approved.json or other approval payload is required.
+- Use one regular `release/v0.4.28` → `main` promotion PR. A draft can hold the frozen candidate; only make it ready after explicit full-run authorization. The existing `PR · Main release checks` job must pass on its exact head. Inspect existing runs; do not dispatch a second full run beside that PR.
+- Diagnose actual failures with affected checks only. The final qualification proves all required checks for one frozen candidate. Retain the output bundle the selected workflow already produces: archives, OCI archive and the same-run identity containing the tag, PR, head, target, tree, Demo SHA and archive hashes. This proves artifact identity, not authorization, and cannot substitute for missing CI or provenance.
+- Targeted/selected runs cover only their chosen scope. Complete validation executes every required test on the frozen ecosystem sources through normal workflow dependencies; no separate approval payload is generated. A changed candidate, pin or tree invalidates the previous handoff; retest affected work before submitting the newly frozen candidate.
 - Deliver exact approval origin, candidate/consumer SHAs, complete coverage, accepted exceptions if any and remaining failures. Do not claim release-ready with required coverage missing. No promotion or tagging under this card.
 
 ### Versioned runtime image correction

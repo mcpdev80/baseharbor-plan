@@ -31,6 +31,14 @@ Process all pending applicable Renovate updates first: dependency dashboard, gro
 
 **v0.4.29:** Cleanup and Updates remain in order, and Prepare still requires completed Updates. Scoped development can run in parallel with intake; only a task with a concrete technical dependency should declare an explicit prerequisite. Do not copy the default all-features startup edge into new v0.4.29 tasks. The existing v0.4.28 exception remains unchanged.
 
+## v0.4.28: one qualified promotion candidate
+
+For v0.4.28 only, the candidate workflow qualifies the existing promotion PR before merge. Publish consumes only the verified build outputs of that same successful qualification, not an earlier targeted run and not an independent authorization receipt. This version-specific procedure replaces the general tag-time rerun wording below only for v0.4.28. The unchanged v0.4.27 tag and published artifacts are outside scope.
+
+Prepare freezes the Core candidate tree, the Demo source and the actual workflow to be carried by the candidate. Confirm the v0.4.28 gate catalog and both required platform provenance records before starting the full qualification. Qualification uses the one regular release PR `release/v0.4.28` → `main`: keep it draft until the exact candidate and the full-run authorization are recorded, then use `PR · Main release checks` on that head. Do not start a parallel manual full run.
+
+Before tagging, the publication workflow must match the merged promotion PR, its successfully qualified head, the exact tagged tree and the pinned Demo SHA. It verifies checksums before promoting those same archives and the OCI archive; an artifact cannot authorize merge, tagging or publication. Record both the qualified source commit embedded in the binary/image and the resulting main commit when they differ, and verify exact tree equality. Publish and verify only with their existing maintainer authorization and evidence.
+
 ## Prepare
 
 Apply audit sections 1–8 and section 9 atomic-first prerequisites. The Prepare card depends on the completed Updates stage (no retroactive startup cards for v0.4.26), not on every feature card. It can track release-readiness preparation while development proceeds. CardBoard feature cards and epics remain the authoritative progress view. **Qualification**, not Prepare, requires all scoped implementation, CI, docs and consumer tasks to be accepted. Preparation does not grant permission to qualify, publish, or tag. Newly added scope must also be complete before qualification or any later accepted release stage; the release-cycle validator enforces this even after scope changes. Also inspect release/epic requirements that have no leaf task yet, and any explicitly deferred acceptance/test debt. Zero children is not completed scope.
