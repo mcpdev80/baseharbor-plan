@@ -61,6 +61,10 @@ Inspect actual remote state; verify required changes are incorporated before del
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#cleanup). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
+## Increment delivery
+
+Reconcile active ownership and existing PR/worktree bindings first. Do not close an independent ready increment because another track is waiting. Cleanup is not product acceptance. Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).
+
 ## Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.

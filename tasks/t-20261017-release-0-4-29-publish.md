@@ -15,7 +15,7 @@ kanban_status: planned
 kanban_title: "0429-012 · promote the validated"
 priority: normal
 depends_on: [t-20261017-release-0-4-29-qualify]
-repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
+repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
@@ -62,6 +62,10 @@ Direct Git candidate/published-tree checks, normal required jobs and immutable m
 
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#publish). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
+
+## Increment delivery
+
+Use the single promotion PR and its normal checks. Do not merge from a chat summary or repeat an already accepted product review; promotion is a separate release decision. Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).
 
 ## Handoff
 

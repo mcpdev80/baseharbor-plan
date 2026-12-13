@@ -15,7 +15,7 @@ kanban_status: planned
 kanban_title: "0429-014 · integrate Renovate updates"
 priority: high
 depends_on: [t-20261017-release-0-4-29-cleanup]
-repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
+repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
@@ -47,7 +47,7 @@ Complete dependency intake before feature development.
 
 ## Scope and acceptance
 
-- Immediately inventory all open Renovate PRs, dependency-dashboard entries, grouped updates and lockfile/container/action/toolchain pins in all four product repositories; include this plan repository when applicable.
+- Immediately inventory all open Renovate PRs, dependency-dashboard entries, grouped updates and lockfile/container/action/toolchain pins in the active BaseHarbor and Demo repositories; include this plan repository when applicable.
 - Process and integrate all applicable pending updates before Prepare through product PR review and sufficient targeted checks. Resolve stale bases, conflicts, grouped/superseded PRs and actual failures; then freeze the post-update baseline.
 - Never merge unverified or incompatible updates blindly. An update that cannot safely land blocks Prepare until fixed or deliberately excluded by the Maintainer. It blocks individual development only where there is a concrete technical dependency. Unresolved updates do not silently count as done.
 - Record PRs, merged SHAs, exact checks and any explicit exclusion. Keep subsequent Renovate arrivals in the normal intake; candidate-time changes go back through affected qualification.
@@ -60,6 +60,10 @@ Existing trusted dependency/lockfile/build/security/compatibility checks by impa
 
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#updates). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
+
+## Increment delivery
+
+Record the exact affected card and dependency when an update prevents development. Independent increments remain available; the release baseline must still be reviewed before Prepare. Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).
 
 ## Handoff
 
