@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Prevent ambient environment values from being written as clear text to generated Podman .env output, and preserve the referenced…"
 kanban_title: 0428-434 · Podman Quadlet env fixes
 priority: high
@@ -19,7 +19,7 @@ prs: [mcpdev80/baseharbor#2013]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence:
   - https://github.com/mcpdev80/baseharbor/blob/c1818faec99691c8e97a78def121d05657142aa5/internal/providers/runtime/podman/quadlet_render.go#L288-L332
   - https://github.com/mcpdev80/baseharbor/blob/c1818faec99691c8e97a78def121d05657142aa5/internal/providers/runtime/podman/quadlet_render.go#L385-L392
@@ -30,17 +30,18 @@ evidence:
 merge_heads: [mcpdev80/baseharbor#2013@dd19c7c05628b04ce2a335a2be53f55ec96cfb31]
 ---
 
-- [ ] t-20261213-podman-quadlet-ambient-environment · Protect ambient values in Podman Quadlet output #task #release/v0-4-28 #status/review #view/review #area/runtime #kind/task
+- [x] t-20261213-podman-quadlet-ambient-environment · Protect ambient values in Podman Quadlet output #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/runtime #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2013](https://github.com/mcpdev80/baseharbor/pull/2013)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/blob/c1818faec99691c8e97a78def121d05657142aa5/internal/providers/runtime/podman/quadlet_render.go#L288-L332), [proof 2](https://github.com/mcpdev80/baseharbor/blob/c1818faec99691c8e97a78def121d05657142aa5/internal/providers/runtime/podman/quadlet_render.go#L385-L392), [proof 3](https://github.com/mcpdev80/baseharbor/pull/2013), [proof 4](https://github.com/mcpdev80/baseharbor/commit/dd19c7c05628b04ce2a335a2be53f55ec96cfb31), [proof 5](https://github.com/mcpdev80/baseharbor/commit/4a0b85fbfcc27014275c48a0a9ca171b834c7d60), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49153384378)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-hunt43-env-leak-disk](t-20261125-hunt43-env-leak-disk.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2013](https://github.com/mcpdev80/baseharbor/pull/2013)  
 **Source:** 
