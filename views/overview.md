@@ -11,10 +11,10 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 6 |
-| review | 1 |
+| review | 2 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 8 |
+| ready | 7 |
 | queued | 25 |
 | waiting | 170 |
 | backlog | 7 |
@@ -36,6 +36,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261116-r28-bug-compose-service-ids](../tasks/t-20261116-r28-bug-compose-service-ids.md) | Preserve Compose service IDs | review | high | — | [t-20261125-0428-284-1812-postretry-gate-failure](../tasks/t-20261125-0428-284-1812-postretry-gate-failure.md) | [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963) |
+| [t-20261213-r28-oci-revision-label](../tasks/t-20261213-r28-oci-revision-label.md) | Release: bind the OCI revision label to packaged source | review | not set | — | — | [baseharbor#2005](https://github.com/mcpdev80/baseharbor/pull/2005) |
 
 ## Waiting for resources
 
@@ -64,7 +65,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261121-destroy-authority-stamp](../tasks/t-20261121-destroy-authority-stamp.md) | installation.destroy authorization assertion runs on a stamped context | ready | high | — | [t-20261120-cli-operator-entrypoints](../tasks/t-20261120-cli-operator-entrypoints.md) | [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783) |
 | [t-20261129-full-destroy-candidate-consent](../tasks/t-20261129-full-destroy-candidate-consent.md) | Demo: preserve explicit candidate consent in lifecycle gates | ready | high | — | — | [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189) |
 | [t-20261211-impact-consent-gate-source-mapping](../tasks/t-20261211-impact-consent-gate-source-mapping.md) | 0428-226 · CI: impact-consent env-destroy source-to-gate mapping | ready | high | — | — | — |
-| [t-20261213-r28-oci-revision-label](../tasks/t-20261213-r28-oci-revision-label.md) | Release: bind the OCI revision label to packaged source | ready | not set | — | — | — |
 
 ## By release
 

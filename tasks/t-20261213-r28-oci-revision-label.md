@@ -8,32 +8,33 @@ release: v0.4.28
 version: v0.4.28
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Bind the Core runtime image's OCI revision label to its packaged source SHA. The v0.4.27 image reported the workflow SHA in this…"
 kanban_title: 0428-433 · bind OCI revision to source
 priority: ""
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2005"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2005", "https://github.com/mcpdev80/baseharbor/commit/f964c536e6607e696529d74120b2a54cb221b830", "https://github.com/mcpdev80/baseharbor/actions/runs/49051176465"]
 ---
 
-- [ ] t-20261213-r28-oci-revision-label · Release: bind the OCI revision label to packaged source #task #release/v0-4-28 #status/planned #view/ready #area/release #kind/bug
+- [ ] t-20261213-r28-oci-revision-label · Release: bind the OCI revision label to packaged source #task #release/v0-4-28 #status/review #view/review #area/release #kind/bug
     <!-- generated:card -->
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2005](https://github.com/mcpdev80/baseharbor/pull/2005)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2005), [proof 2](https://github.com/mcpdev80/baseharbor/commit/f964c536e6607e696529d74120b2a54cb221b830), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49051176465)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** none  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2005](https://github.com/mcpdev80/baseharbor/pull/2005)  
 **Source:** 
 <!-- /generated:links -->
 
