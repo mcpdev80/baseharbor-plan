@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: ""
 kanban_title: 0428-194 · prune key too coarse
 priority: ""
@@ -25,14 +25,13 @@ kanban_scope: ["internal/observability/registry.go", "internal/application/share
 kanban_acceptance: ["Start 0428-194 after 0428-193 is accepted and merged into develop. Keep one active writer to internal/observability/registry.go across 0428-189–194.", "Use environment:<env> solely as the sharing boundary. PruneOwnedPlatformSources must match canonical registered OwnerApplication/product identity from 0428-078 as well as provider, class, scope and sharing boundary. Fail closed on missing or ambiguous identity. keepIDs protects explicit IDs within that owner scope.", "Destroy product A on environment:core and prove its matching non-kept PostgreSQL and Valkey sources are removed, kept IDs survive, and equivalent product B sources on the same boundary are unchanged. Remove the owner match temporarily and archive the regression failure verbatim.", "Run the regression through normal Go package discovery in ci.yml via PR · Affected Go packages (go-unit-tests also discovers it when selected). Record the test, job, trigger and executed result at the exact Core candidate SHA."]
 ---
 
-- [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
+- [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
     <!-- generated:card -->
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md)  
 **Required by:** [t-20261120-r28-registerprovider-signal-failclosed](t-20261120-r28-registerprovider-signal-failclosed.md)  
