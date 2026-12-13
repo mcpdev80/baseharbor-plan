@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-193 · two write paths one signal
 priority: ""
-depends_on: [t-20261114-r28-perses-dashboard-identity, t-20261120-r28-runtimetarget-failclosed]
+depends_on: [t-20261120-r28-runtimetarget-failclosed]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -34,7 +34,7 @@ kanban_acceptance: ["Start 0428-193 writes to internal/observability/registry.go
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md)  
+**Depends on:** [t-20261120-r28-runtimetarget-failclosed](t-20261120-r28-runtimetarget-failclosed.md)  
 **Required by:** [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
 **Priority:** not set  
 **PRs:** none  
