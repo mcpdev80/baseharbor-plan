@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: The Demo lifecycle suites execute full-destroy and observability scenarios with explicit candidate consent accepted by the…
 kanban_title: 0428-358 · preserve explicit candidate
 priority: high
@@ -21,19 +21,18 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/pull/189", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384"]
-kanban_followup_needed: ""
+kanban_followup_needed: "Await an authorized Core integration SHA and run authorization for the Docker full-destroy and Podman observability gates; keep this planned until both exact-run results are available."
 ---
 
-- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/ready #area/demo #kind/task
+- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/planned #area/demo #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
