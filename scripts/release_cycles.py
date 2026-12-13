@@ -102,7 +102,7 @@ def problems(vault):
         # No retroactive startup requirement for the already-running release.
         if version != 'v0.4.26':
             for task in scope_tasks(vault, version, release):
-                if startup not in task['depends_on'] and not ci_bootstrap_exception(task) and not parallel_r28_audit_exception(task):
+                if startup not in task['depends_on'] and not ci_bootstrap_exception(task) and not parallel_intake(task, version):
                     errors.append((task['path'], f'release-start intake prerequisite missing: {startup}'))
     return errors
 
@@ -127,9 +127,11 @@ def ci_bootstrap_exception(task):
     }
 
 
-def parallel_r28_audit_exception(task):
-    """Owner authorizes 0.4.28 feature work parallel to release startup."""
-    return task['release'] == 'v0.4.28'
+def parallel_intake(task, version):
+    """Development may run alongside intake; Prepare still requires Updates."""
+    return task['release'] == 'v0.4.28' or (
+        version == 'v0.4.29' and task['release'] == version
+    )
 
 
 def sync(root):
@@ -168,7 +170,7 @@ def sync(root):
             set_dependencies(task['path'], deps + expected_dependencies(vault, version, release, stage))
         if version != 'v0.4.26':
             for task in scope_tasks(vault, version, release):
-                if not ci_bootstrap_exception(task) and not parallel_r28_audit_exception(task):
+                if not ci_bootstrap_exception(task) and not parallel_intake(task, version):
                     set_dependencies(task['path'], task['depends_on'] + [stage_id(version, 'updates')])
     return len(planned)
 

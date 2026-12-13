@@ -9,11 +9,11 @@ version: ""
 parent: v0.4.29
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Define the source-ingress and artifact-confirmation contracts needed before editable Target policy presets can be safely…
 kanban_title: "0429-016 · Policy source/artifact design"
 priority: normal
-depends_on: [t-20261017-release-0-4-29-updates]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -24,17 +24,16 @@ evidence: []
 early: true
 ---
 
-- [ ] t-20261122-r29-target-policy-source-ingress-attestation-design · 0429-016 · Policy source/artifact design #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/deployment #area/remote #kind/architecture
+- [ ] t-20261122-r29-target-policy-source-ingress-attestation-design · 0429-016 · Policy source/artifact design #task #release/v0-4-29 #status/planned #view/ready #area/deployment #area/remote #kind/architecture
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
-**Depends on:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Depends on:** none  
 **Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  

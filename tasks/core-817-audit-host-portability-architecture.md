@@ -12,7 +12,7 @@ kanban_lane: planned
 kanban_summary: "Audit the actual v0.4.29 host-platform implementations before final contract acceptance in v0.4.31 (#174). Passing the audit…"
 kanban_status: planned
 kanban_title: "0429-001 · verify host portability and"
-depends_on: [core-823, t-20261017-release-0-4-29-updates]
+depends_on: [core-823]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: ["mcpdev80/baseharbor#817"]
@@ -27,13 +27,13 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [core-823](core-823-tests-platform-conformance-support.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Needs:** [core-823](core-823-tests-platform-conformance-support.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
-**Depends on:** [core-823](core-823-tests-platform-conformance-support.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Depends on:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  

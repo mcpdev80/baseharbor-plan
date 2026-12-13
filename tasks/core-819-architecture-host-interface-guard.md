@@ -12,7 +12,7 @@ kanban_lane: planned
 kanban_summary: Inventory every real host-dependent call site and define the smallest Host Platform Contract that isolates platform mechanics…
 kanban_status: planned
 kanban_title: "0429-002 · define the host interface and"
-depends_on: [core-882, t-20261017-release-0-4-29-updates]
+depends_on: [core-882]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: ["mcpdev80/baseharbor#819"]
@@ -27,14 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Needs:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
 **Required by:** [core-820](core-820-linux-host-adapters-regressions.md)  
 **Owner:** unassigned  
 **Priority:** not set  

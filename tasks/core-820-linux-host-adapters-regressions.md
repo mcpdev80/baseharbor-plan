@@ -12,7 +12,7 @@ kanban_lane: planned
 kanban_summary: Move current Linux host behavior behind the Host Platform Contract; Linux stays the fully qualified reference with no regression.
 kanban_status: planned
 kanban_title: "0429-003 · integrate host adapters and"
-depends_on: [core-819, t-20261017-release-0-4-29-updates]
+depends_on: [core-819]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: ["mcpdev80/baseharbor#820"]
@@ -27,14 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [core-819](core-819-architecture-host-interface-guard.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Needs:** [core-819](core-819-architecture-host-interface-guard.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** [core-819](core-819-architecture-host-interface-guard.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md), [core-883](core-883-macos-quadlet-inside-podman-machine.md)  
 **Owner:** unassigned  
 **Priority:** not set  

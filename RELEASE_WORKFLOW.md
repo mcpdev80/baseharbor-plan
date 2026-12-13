@@ -5,7 +5,7 @@ Every future concrete release has six visible task cards. The already-running v0
 | Stage | Result | Boundary |
 | --- | --- | --- |
 | Cleanup | Previous leftovers reconciled | Before new development |
-| Updates | Renovate intake integrated and baseline recorded | Before feature development |
+| Updates | Renovate intake integrated and baseline recorded | Required before Prepare; feature startup follows the version policy below |
 | Prepare | Complete ecosystem pre-release readiness | No complete pre-release yet |
 | Qualify | Complete authenticated pre-release approval | Explicit Maintainer run authorization |
 | Publish | Approved promotion and exact tagging command | Separate merge/tag/publication authorization |
@@ -28,6 +28,8 @@ Inventory all relevant product/consumer/planning PRs, task claims, branches and 
 ## Updates
 
 Process all pending applicable Renovate updates first: dependency dashboard, grouped/superseded PRs, manifests/locks, action/toolchain/container pins across active BaseHarbor and Demo repositories (and plan tooling if present); archived Console and Node Connector are excluded. Review, integrate and run sufficient impact-based checks through existing product PRs before feature development. Fix actual conflicts/failures. Incompatible/unverified updates remain an explicit blocker until corrected or the Maintainer records a deliberate exclusion; no blind auto-merge or silent omission. Record the resulting immutable baseline. Later arrivals remain normal dependency intake; candidate changes re-enter affected qualification.
+
+**v0.4.29:** Cleanup and Updates remain in order, and Prepare still requires completed Updates. Scoped development can run in parallel with intake; only a task with a concrete technical dependency should declare an explicit prerequisite. Do not copy the default all-features startup edge into new v0.4.29 tasks. The existing v0.4.28 exception remains unchanged.
 
 ## Prepare
 
@@ -71,8 +73,8 @@ python3 scripts/plan.py check
 python3 -m unittest discover -s scripts/tests
 ```
 
-The synchronizer creates missing cards from `templates/release-cycle/`, preserves existing IDs/owners/status/evidence/handoffs, clears obsolete per-feature Prepare dependencies, and refreshes required stage dependencies and views. The validator rejects missing/duplicate stages, missing preparation prerequisites and future feature tasks lacking startup intake. It does not mark any stage accepted. New scope requires another sync; closed readiness must be reopened/requalified when scope changes, never silently grandfathered.
+The synchronizer creates missing cards from `templates/release-cycle/`, preserves existing IDs/owners/status/evidence/handoffs, clears obsolete per-feature Prepare dependencies, and refreshes required stage dependencies and views. The validator rejects missing/duplicate stages, missing preparation prerequisites and feature tasks lacking startup intake when required by their version policy. It does not mark any stage accepted. New scope requires another sync; closed readiness must be reopened/requalified when scope changes, never silently grandfathered.
 
 Concrete versions come from numeric `kind: release` notes, explicit task `version` fields and optional `cycle_versions` lists in series notes (v0.5.0 is explicitly scheduled in v0.5.x). Backlog, triage, maintenance and unspecified `x` versions do not invent releases or tags. The six stages also apply to subsequently scheduled hotfixes.
 
-v0.4.26 was already in development when this policy was added. Its two mistakenly introduced startup cards were removed by explicit Maintainer instruction; their IDs remain reserved in Git history and must not be recreated or reused. Its four preparation/qualification/publication/verification cards remain. Future release implementation depends on accepted startup cleanup/updates; no active or accepted v0.4.26 product task is rewritten. No production run, merge, tag or publication was authorized by this planning change.
+v0.4.26 was already in development when this policy was added. Its two mistakenly introduced startup cards were removed by explicit Maintainer instruction; their IDs remain reserved in Git history and must not be recreated or reused. Its four preparation/qualification/publication/verification cards remain. Unless a version has an explicit parallel-intake rule, future release implementation depends on accepted startup cleanup/updates; no active or accepted v0.4.26 product task is rewritten. No production run, merge, tag or publication was authorized by this planning change.
