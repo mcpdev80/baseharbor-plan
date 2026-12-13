@@ -9,7 +9,7 @@ version: ""
 parent: core-818
 owner: ""
 kanban_lane: planned
-kanban_summary: "Native Linux state paths, browser and trust behavior use the shared host boundary with unchanged outcomes."
+kanban_summary: Native Linux state paths and browser launching use the shared host boundary with unchanged outcomes.
 kanban_status: planned
 kanban_title: 0429-003 · Linux host paths and trust
 depends_on: [core-819]
@@ -44,19 +44,19 @@ evidence: []
 
 ## Goal
 
-Native Linux state paths, browser and trust behavior use the shared host boundary with unchanged outcomes.
+Native Linux state paths and browser launching use the shared host boundary with unchanged outcomes.
 
 ## Scope and ownership
 
-Own Linux paths, browser and host trust adapters and their callers. Resource logic belongs to Linux capacity observation; Podman executor belongs to its own card. Do not require the future Mac executor for Linux acceptance.
+Own XDG/home and Linux browser-launch paths and tests, not CA/browser certificate stores, login trust, resources, Podman or global Doctor assembly. Host trust has its own increment.
 
 ## Acceptance
 
-XDG/home, CA handling and browser/client behavior remain compatible. Docker and rootless Podman smoke execute on the changed Linux path; generic errors do not acquire Linux-specific policy.
+XDG/home precedence and browser-open failure guidance stay compatible. Focused Linux tests cover current defaults and user overrides. No separate full lifecycle run for this path-only change.
 
 ## Required checks
 
-Existing PR CI: host/trust unit tests and selected Linux runtime smoke on Docker and rootless Podman.
+Existing targeted Linux host/path and browser tests in the PR flow; broader Docker/Podman continuity is verified in Linux qualification.
 
 ## Handoff
 

@@ -35,7 +35,7 @@ evidence: []
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
-**Required by:** [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261213-r29-platform-conformance](t-20261213-r29-platform-conformance.md), [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md)  
+**Required by:** [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](t-20261213-r29-linux-host-trust.md), [t-20261213-r29-platform-conformance](t-20261213-r29-platform-conformance.md), [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md)  
 **Owner:** unassigned  
 **Priority:** not set  
 **PRs:** none  
