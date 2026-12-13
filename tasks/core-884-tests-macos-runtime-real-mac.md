@@ -8,11 +8,11 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: ""
-kanban_lane: planned
+kanban_lane: queued
 kanban_summary: Real macOS runtime evidence comes from a dedicated self-hosted Apple Silicon Mac registered as a GitHub Actions runner (decision…
 kanban_status: planned
 kanban_title: "0429-009 · verify the macOS runtime on a"
-depends_on: [t-20261017-release-0-4-29-updates]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: ["mcpdev80/baseharbor#884"]
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-884 · Tests: verify the macOS runtime on a real Mac #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/testing #kind/acceptance
+- [ ] core-884 · Tests: verify the macOS runtime on a real Mac #task #release/v0-4-29 #status/planned #view/queued #area/testing #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Depends on:** none  
 **Required by:** [core-822](core-822-macos-darwin-adapters.md), [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** unassigned  
 **Priority:** not set  

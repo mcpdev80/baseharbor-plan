@@ -12,7 +12,7 @@ kanban_lane: planned
 kanban_summary: "Podman Machine on macOS reuses the existing Podman Quadlet realization, executed inside the Podman Machine Linux VM (decision…"
 kanban_status: planned
 kanban_title: "0429-008 · run Quadlet inside Podman"
-depends_on: [core-820, t-20261017-release-0-4-29-updates]
+depends_on: [core-820]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: ["mcpdev80/baseharbor#883"]
@@ -27,14 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [core-820](core-820-linux-host-adapters-regressions.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Needs:** [core-820](core-820-linux-host-adapters-regressions.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** [core-820](core-820-linux-host-adapters-regressions.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Depends on:** [core-820](core-820-linux-host-adapters-regressions.md)  
 **Required by:** [core-822](core-822-macos-darwin-adapters.md)  
 **Owner:** unassigned  
 **Priority:** not set  

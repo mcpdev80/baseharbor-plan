@@ -12,7 +12,7 @@ kanban_lane: planned
 kanban_summary: "A reusable conformance suite, CI matrix and support/evidence rules keep platform claims aligned with what BaseHarbor actually…"
 kanban_status: planned
 kanban_title: "0429-006 · verify platform conformance"
-depends_on: [core-821, core-822, core-884, t-20261017-release-0-4-29-updates]
+depends_on: [core-821, core-822, core-884]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: ["mcpdev80/baseharbor#823"]
@@ -27,14 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md), [core-884](core-884-tests-macos-runtime-real-mac.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Needs:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md), [core-884](core-884-tests-macos-runtime-real-mac.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md), [core-884](core-884-tests-macos-runtime-real-mac.md), [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Depends on:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md), [core-884](core-884-tests-macos-runtime-real-mac.md)  
 **Required by:** [core-817](core-817-audit-host-portability-architecture.md)  
 **Owner:** unassigned  
 **Priority:** not set  
