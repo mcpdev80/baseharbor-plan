@@ -22,13 +22,12 @@ Live-worker pushes moved some refs between the 2026-12-11 inventory and this sna
 
 ## 2. PR reconciliation
 
-| repo | open PRs (snapshot) | disposition |
-|---|---|---|
-| baseharbor | 9 | **Keep** — all declare live feature/fix work (§5.1). |
-| baseharbor-demo | 0 | None. |
-| baseharbor-plan | 0 | None. |
+Two PR observations at different times, kept separate:
 
-No PR was closed. No open PR was obsolete. The 9 baseharbor open PRs: #2008, #2003, #1999, #1978, #1969 (draft), #1968, #1963, #1880, #1818.
+- **Execution-time inventory (2026-12-13, before this PR existed):** baseharbor 9 open (#2008, #2003, #1999, #1978, #1969 draft, #1968, #1963, #1880, #1818), demo 0, plan 0. This is the count the PR-reconciliation decision was made against.
+- **Frozen snapshot (2026-12-13T13:08:06Z):** baseharbor **11** open (the 9 above plus #2010 `mcpdev80/card-0428-316-docker-engine-binding` created 2026-12-12 and #2011 `mcpdev80/card-0428-264-perses-status-faces-followup` created 2026-12-13T12:35:44Z — both open at the snapshot time), demo **0**, plan **1** (#393, this cleanup PR, created 2026-12-13T12:06:26Z).
+
+No PR was closed. No open PR was obsolete; all 11 baseharbor and the 1 plan open PR declare live work and are retained.
 
 ---
 
@@ -79,7 +78,7 @@ Equation: 163 − 6 = **157**. Snapshot incorporation: 24 ancestor-incorporated 
 | removed (15) | 14 refs in §3 (**this cleanup**) + `plan/0428-431-review-evidence` (PR #334 merged 2026-12-12T23:21:12Z, head removed with the merge — **external**, not in the deletion log) | — |
 | added (2) | `mcpdev80/card-0428-002-release-cleanup-inventory` (this PR's branch); `mcpdev80/plan-0428-189-implementation-slice` (pushed 2026-12-13 by the 0428-189 workstream; not by this cleanup) | new heads |
 
-Equation: 126 − 14 (cleanup) − 1 (external) + 2 (new) = **113**. Snapshot incorporation: 1 ancestor-incorporated (`main`), 0 merged-PR-only, **112 unincorporated** (all retained; listed in `baseharbor-plan-unincorporated.txt`). Rev. 1's "112 remaining" conflated the unincorporated count with the total; rev. 2's equation omitted `mcpdev80/plan-0428-189-implementation-slice`; both are corrected here.
+Equation: 126 − 14 (cleanup) − 1 (external) + 2 (new) = **113**. Snapshot incorporation: 1 ancestor-incorporated (`main`), **1 merged-PR-only** (`w253-demo170179-census`, OID 465d6adcb8 — the exact merged head of PR #57 under branch name `w253-demo170179-census-pr`, merged 2026-11-26; retained), **111 unincorporated** (all retained; listed in `baseharbor-plan-unincorporated.txt`). Rev. 1's "112 remaining" conflated the unincorporated count with the total; rev. 2's equation omitted `mcpdev80/plan-0428-189-implementation-slice`; rev. 3 misclassified `w253-demo170179-census` because its OID is a merged head under a different branch name. All three are corrected here.
 
 ---
 
@@ -87,8 +86,8 @@ Equation: 126 − 14 (cleanup) − 1 (external) + 2 (new) = **113**. Snapshot in
 
 - **Protected bases and release tracks**: `main`, `develop`, `release/*`, immutable tags — never touched.
 - **Open PR heads** (§2) and heads checked out in local/Orca worktrees.
-- **Merged-PR-incorporated heads** (102 in demo) retained as evidence/owner references.
-- **Unincorporated heads** (248 baseharbor, 31 demo, 112 plan) retained: per "no blanket deletion of unmerged code", none is deleted without a confirmed incorporation or obsolescence reference. Named lists are in the snapshot directory.
+- **Merged-PR-incorporated heads** (102 in demo, 1 in plan — `w253-demo170179-census`) retained as evidence/owner references.
+- **Unincorporated heads** (248 baseharbor, 31 demo, 111 plan) retained: per "no blanket deletion of unmerged code", none is deleted without a confirmed incorporation or obsolescence reference. Named lists are in the snapshot directory.
 - **Evidence SHA references**: kept heads whose OID is referenced in plan evidence were retained.
 - **Retention name patterns** (leading `release/`, `candidate`, `approv`, `evidence`, `protected`, `tag` segment).
 
