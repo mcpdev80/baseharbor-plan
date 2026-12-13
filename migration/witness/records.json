@@ -852,6 +852,16 @@
       "state": "closed",
       "verdict": "merged"
     },
+    "mcpdev80/baseharbor#2013": {
+      "base_ref": "develop",
+      "head_sha": "dd19c7c05628b04ce2a335a2be53f55ec96cfb31",
+      "merge_commit": "4a0b85fbfcc27014275c48a0a9ca171b834c7d60",
+      "merged_at": "2026-12-13T20:04:56Z",
+      "number": 2013,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
     "mcpdev80/baseharbor#2014": {
       "base_ref": "develop",
       "head_sha": "80dce47ad1da9e8a33751fa6a0220da251548276",
