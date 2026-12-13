@@ -52,6 +52,14 @@ Obtain complete release-boundary validation for the frozen candidate.
 - Targeted/selected runs cover only their chosen scope. Complete validation executes every required test on the frozen ecosystem sources through normal workflow dependencies. No release-approved.json or other approval payload is required.
 - Deliver exact approval origin, candidate/consumer SHAs, complete coverage, accepted exceptions if any and remaining failures. Do not claim release-ready with required coverage missing. No promotion or tagging under this card.
 
+### Versioned runtime image correction
+
+- Record the immutable v0.4.28 candidate's full Core source SHA and runtime OCI index digest. Resolve the `linux/amd64` and `linux/arm64` manifests from that index and record their digests.
+- Verify that both platforms' `org.opencontainers.image.revision` labels and packaged `baha` commits equal the candidate source SHA.
+- Verify the signed SLSA attestation against the expected Core runtime workflow identity for the candidate, including its signer, issuer and ref. The attestation's subject digest must equal the candidate OCI index digest.
+- Verify each platform's BuildKit provenance. Its subject digest must equal that platform's manifest digest from the index, and its source revision must equal the same candidate source SHA.
+- Fail qualification if any required identity, digest or source value is missing, ambiguous or mismatched. Record the results against the immutable candidate for [0427-010 closeout](t-20261017-release-0-4-27-verify.md). Promotion, tagging and publication require separate authorization.
+
 ## Required checks
 
 Normal required-job result checks and actual Docker/rootless Podman/consumer test execution. Not-required is justified, never synthetic PASS; no repeat whole matrix merely because one gate failed.
