@@ -26,7 +26,7 @@ early: true
 - [x] t-20261113-r28-console-docs-closeout · Finish monitoring Console docs #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/documentation #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261113-r28-console-native-journey](t-20261113-r28-console-native-journey.md), [t-20261113-r28-grafana-native-proof](t-20261113-r28-grafana-native-proof.md)  
+    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261113-r28-console-native-journey](t-20261113-r28-console-native-journey.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/decisions/2026-11-14-public-console-connector-scope.md)  
     <!-- /generated:card -->
 

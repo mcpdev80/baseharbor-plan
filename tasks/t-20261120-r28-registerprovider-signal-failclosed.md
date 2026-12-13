@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: ready
+kanban_lane: planned
 kanban_summary: ""
 kanban_title: 0428-191 · provider signal not closed
 priority: ""
@@ -25,14 +25,14 @@ kanban_scope: ["internal/observability/provider_registration.go", "internal/obse
 kanban_acceptance: ["Reject a same-(ID, provider) registration whose existing non-empty OwnerApplication differs from the incoming owner, returning an error; do not silently skip it.", "Make the registration mutation atomic on that owner conflict: if legacy or pre-target rebooking ran before the conflict, leave the persisted registry byte-for-byte unchanged. Add TestRegisterProviderSignalsOwnerConflictRollsBackRebooking in registry_test.go; seed a rebookable legacy entry and a conflicting owner entry, invoke registration, and assert both the error and unchanged registry contents.", "Test binding (normal auto-discovery): package github.com/mcpdev80/baseharbor/internal/observability; isolate BASEHARBOR_STATE_DIR with t.TempDir(). Go changes on pull_request events opened, synchronize, reopened, ready_for_review, or converted_to_draft against develop select PR · Affected Go packages (pr_affected_go), which runs scripts/pr-unit-database.sh affected. Record the selected check and actual result at the exact Core candidate SHA. No per-test catalog or new check is needed.", "The registry.go edits are serialized after 0428-190, 0428-193, and 0428-194, in that order. Keep the 0428-078 target/state-root schema unchanged."]
 ---
 
-- [ ] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/planned #view/ready #kind/bug
+- [ ] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/planned #view/waiting #board/planned #kind/bug
     <!-- generated:card -->
     **Waiting for prerequisites**  
     **Needs:** [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
 **Priority:** not set  
