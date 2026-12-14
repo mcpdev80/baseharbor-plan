@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 2 |
+| active | 3 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 5 |
+| ready | 4 |
 | queued | 26 |
 | waiting | 174 |
 | backlog | 10 |
@@ -26,6 +26,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
+| [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) | Authenticate Config Matrix fixtures | active | high | — | [t-20261214-static-fixture-exact-routing](../tasks/t-20261214-static-fixture-exact-routing.md) | [baseharbor#2037](https://github.com/mcpdev80/baseharbor/pull/2037) |
 
 ## Ready for review
 
@@ -52,7 +53,6 @@ None.
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261109-r31-cli-manpage-after-consolidation](../tasks/t-20261109-r31-cli-manpage-after-consolidation.md) | CLI: provide a man page after the final command organization | ready | normal | — | [t-20261114-r28-cli2-cli-docs](../tasks/t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md), [t-20261214-cli-manual-check-routing](../tasks/t-20261214-cli-manual-check-routing.md) | — |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
-| [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) | Authenticate Config Matrix fixtures | ready | high | — | [t-20261214-static-fixture-exact-routing](../tasks/t-20261214-static-fixture-exact-routing.md) | — |
 | [t-20261214-demo-unified-cli-fixture](../tasks/t-20261214-demo-unified-cli-fixture.md) | Pair Demo with the unified CLI | ready | high | — | [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md), [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) (open) | — |
 | [t-20261214-remote-checkout-attachment](../tasks/t-20261214-remote-checkout-attachment.md) | Resolve an explicit attachment over authenticated Core transport | ready | high | — | [t-20261202-shared-app-checkout-attachment](../tasks/t-20261202-shared-app-checkout-attachment.md) | — |
 
