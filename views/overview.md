@@ -26,7 +26,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261214-pre-admission-catalog-test-fixtures](../tasks/t-20261214-pre-admission-catalog-test-fixtures.md) | CI isolates pre-admission test fixtures from registered sources | active | high | — | [t-20261214-app-secret-native-qualification](../tasks/t-20261214-app-secret-native-qualification.md), [t-20261214-environment-wizard-native-admission](../tasks/t-20261214-environment-wizard-native-admission.md) | — |
+| [t-20261214-pre-admission-catalog-test-fixtures](../tasks/t-20261214-pre-admission-catalog-test-fixtures.md) | CI isolates pre-admission test fixtures from registered sources | active | high | — | [t-20261214-app-secret-native-qualification](../tasks/t-20261214-app-secret-native-qualification.md), [t-20261214-environment-wizard-native-admission](../tasks/t-20261214-environment-wizard-native-admission.md) | [baseharbor#2025](https://github.com/mcpdev80/baseharbor/pull/2025) |
 
 ## Ready for review
 
