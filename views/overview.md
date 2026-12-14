@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 5 |
+| ready | 4 |
 | queued | 26 |
 | waiting | 176 |
 | backlog | 10 |
@@ -52,7 +52,6 @@ None.
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) | Acceptance: prove two workstations share one authoritative deployment | ready | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md), [t-20261018-r27-maintenance-client](../tasks/t-20261018-r27-maintenance-client.md), [t-20261018-r27-public-surfaces](../tasks/t-20261018-r27-public-surfaces.md), [t-20261018-r27-stage-versions](../tasks/t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](../tasks/t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-access](../tasks/t-20261022-r27-ci-access.md) | — |
 | [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md) | CLI redesign: Environment setup wizards | ready | high | — | [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](../tasks/t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](../tasks/t-20261114-r28-cli2-org-env.md), [t-20261214-environment-wizard-native-admission](../tasks/t-20261214-environment-wizard-native-admission.md), [t-20261214-pre-admission-catalog-test-fixtures](../tasks/t-20261214-pre-admission-catalog-test-fixtures.md) | [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999) |
-| [t-20261116-r28-bug-provider-discovery](../tasks/t-20261116-r28-bug-provider-discovery.md) | Detect mixed Compose providers | ready | high | — | [t-20261214-native-minima-candidate-replay](../tasks/t-20261214-native-minima-candidate-replay.md) | [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880) |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
 | [t-20261211-impact-consent-gate-source-mapping](../tasks/t-20261211-impact-consent-gate-source-mapping.md) | 0428-430 · CI: impact-consent env-destroy source-to-gate mapping | ready | high | — | [t-20261214-native-minima-candidate-replay](../tasks/t-20261214-native-minima-candidate-replay.md) | [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003) |
 
