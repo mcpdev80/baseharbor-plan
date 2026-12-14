@@ -64,7 +64,7 @@ Finish every prerequisite for complete-ecosystem pre-release readiness.
 
 - The current [Core requirements](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/scripts/release-requirements.json) give v0.4.28 its own gates and inherit affected coverage from v0.4.27. A label-only rollover fails catalog validation. Preserve the inherited affected gates and prove both validation and selection for the version pair; do not erase entries merely to make validation green.
 - The [runtime archive build](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/.github/workflows/pre-release.yml#L658-L674) disables BuildKit provenance; the [index signature](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/.github/workflows/release.yml#L221-L242) is created in publication. Neither satisfies pre-promotion evidence. Before full qualification, use a small representative OCI rehearsal to verify both platform subject digests, `vcs:revision`, BuildKit's `COMMIT` and the candidate-bound signed index digest. The targeted rehearsal is not a full release qualification.
-- Demo [#189](https://github.com/mcpdev80/baseharbor-demo/pull/189) has a merged candidate SHA `7b6e5a0de6e59b0c7a0b693f87e9e83114bcddd3`, ahead of the recorded pin. Verify it with the selected Core candidate and the regular Docker/rootless Podman route before changing the released pin; a Git ancestry comparison alone is not consent acceptance.
+- The Core development Demo pin [`1424693feab626a2f9ad813a90054e5014558bbd`](https://github.com/mcpdev80/baseharbor-demo/commit/1424693feab626a2f9ad813a90054e5014558bbd) contains the consent fix from [Demo #189](https://github.com/mcpdev80/baseharbor-demo/pull/189). The [Demo acceptance card](t-20261129-full-destroy-candidate-consent.md) records the historical Docker result, the missing Podman result and the execution hold. The development pin and its historical run do not establish the final release pairing.
 
 ## Required checks
 
@@ -96,17 +96,19 @@ on six uncataloged production or runtime paths. The accepted update
 baseline remains Core #2017. The newer proposal has no integration or
 release evidence.
 
-Finish [checkout attachment](https://github.com/mcpdev80/baseharbor/pull/1969),
-[mixed provider detection](https://github.com/mcpdev80/baseharbor/pull/1880)
-and [consent gate binding](https://github.com/mcpdev80/baseharbor/pull/2003)
-through their existing checks. Resolve the recorded
-[app-data authorization](t-20261114-r28-cli2-app-data.md),
-[environment wizard hold](t-20261114-r28-cli2-wizard-env.md),
-[Podman diagnostic hold](t-20261130-0428-292-podman-consent-readiness.md)
-and [Demo pin and execution scope](t-20261129-full-destroy-candidate-consent.md)
-before freezing the release input.
+The [local checkout attachment](t-20261202-shared-app-checkout-attachment.md),
+[app-data changes](t-20261114-r28-cli2-app-data.md),
+[environment wizards](t-20261114-r28-cli2-wizard-env.md),
+[consent gate binding](t-20261211-impact-consent-gate-source-mapping.md),
+and [trusted unified CLI admission](t-20261214-unified-cli-trusted-admission.md)
+are accepted and merged into Develop. [Mixed provider detection](t-20261116-r28-bug-provider-discovery.md)
+is also merged and retains its exact release candidate runtime check.
 
-The dependent [two-client acceptance](t-20261018-r27-team-proof.md)
-and [final CLI integration](t-20261114-r28-cli2-cli-integration.md) retain
-their task requirements. [0428-355](t-20261129-trusted-plan-additive-coverage.md)
-still requires trusted native path evidence and a matching negative regression.
+Before freezing the release input, resolve the [Demo execution scope](t-20261129-full-destroy-candidate-consent.md)
+and the separate [Podman diagnostic hold](t-20261130-0428-292-podman-consent-readiness.md).
+Complete the [unified CLI integration](t-20261114-r28-cli2-cli-integration.md)
+and its dependent acceptance, semantics and documentation tasks. Complete
+the [trusted HA registration](t-20261214-trusted-ha-native-registration.md)
+and [exact HA path coverage](t-20261129-trusted-plan-additive-coverage.md),
+then record the remaining [remote checkout attachment](t-20261214-remote-checkout-attachment.md)
+and [two-client acceptance](t-20261018-r27-team-proof.md) evidence through their existing routes.
