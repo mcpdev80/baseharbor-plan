@@ -26,7 +26,6 @@ early: true
 - [x] t-20261113-r28-current-contract-inventory · Audit Core Console gaps #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/decisions/2026-11-14-public-console-connector-scope.md)  
     <!-- /generated:card -->
 
