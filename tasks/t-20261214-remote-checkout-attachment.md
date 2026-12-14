@@ -11,7 +11,7 @@ priority: high
 owner: ""
 kanban_status: planned
 kanban_lane: ready
-depends_on: [t-20261202-shared-app-checkout-attachment]
+depends_on: [t-20261202-shared-app-checkout-attachment, t-20261214-remote-attachment-check-routing]
 repos: [mcpdev80/baseharbor]
 prs: []
 blocker: ""
@@ -24,13 +24,14 @@ kanban_title: 0428-441 · Attach from a workstation
 - [ ] t-20261214-remote-checkout-attachment · Resolve an explicit attachment over authenticated Core transport #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-remote-attachment-check-routing](t-20261214-remote-attachment-check-routing.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md)  
+**Depends on:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md), [t-20261214-remote-attachment-check-routing](t-20261214-remote-attachment-check-routing.md)  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
