@@ -8,19 +8,18 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 kanban_summary: Allow a product PR to register coverage for the exact source paths it changes. The Trusted Plan must require every focused gate…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
 depends_on: [t-20261214-trusted-ha-native-registration]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910, mcpdev80/baseharbor#1915]
+prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910, mcpdev80/baseharbor#1915, mcpdev80/baseharbor#2030]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-kanban_followup_needed: "Finding 1 blocks assignment pending an independently justified gate minimum and a same-path regression proving that candidate omission or narrowing cannot drop the Native obligation, with independent review bound to merged #1894."
 evidence:
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
@@ -32,20 +31,20 @@ evidence:
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/planned #view/planned #area/ci #kind/task
+- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
+    **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915), [baseharbor#2030](https://github.com/mcpdev80/baseharbor/pull/2030)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1915), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-trusted-ha-native-registration](t-20261214-trusted-ha-native-registration.md)  
 **Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md)  
 **Priority:** high  
-**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
+**PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915), [baseharbor#2030](https://github.com/mcpdev80/baseharbor/pull/2030)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -72,6 +71,8 @@ Allow a product PR to register coverage for the exact source paths it changes. T
 - Verify `PR · Trusted Plan`, the applicable Native plan and the required `PR Selected Checks` using the exact expected gate IDs and blocking job results. Use the existing focused jobs selected by the paths.
 
 ## Public status history and evidence
+
+[0428-442](t-20261214-trusted-ha-native-registration.md) now records the accepted trusted gate registration and same-path planner regression. [BaseHarbor #2030](https://github.com/mcpdev80/baseharbor/pull/2030) associates the changed recovery fixture with the two trusted gates. It exercises switchover and physical SQL rollback through `TestCoreHACutoverRollbackRuntimeAcceptance`. The [selected PR run](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635) is bound to head `3202ad34ef5e879a3b790aa7ede87e5b870281cf` and Develop `710a78192bdd4bfa0a2616c49387aa652132c1bf`. Runtime results and the required aggregate remain pending.
 
 Finding 1 was raised on head `1662f4a3e70d236dba1994f054bae90d2c571844`, where the required final check passed with no Native gate selected. The read-only comparison traced it to final head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`, merged into `develop` as `5d7386ffed4531afe264a4195271cd19f9c5cb73`. [Earlier independent review](../evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md) · [BaseHarbor PR #1894](https://github.com/mcpdev80/baseharbor/pull/1894)
 
