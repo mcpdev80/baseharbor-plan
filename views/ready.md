@@ -6,4 +6,5 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261017-release-0-4-28-qualify](../tasks/t-20261017-release-0-4-28-qualify.md) | v0.4.28 · Pre-release: complete required candidate checks | ready | normal | — | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | — |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
