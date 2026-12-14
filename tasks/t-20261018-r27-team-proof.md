@@ -9,40 +9,41 @@ version: ""
 parent: v0.4.28
 priority: normal
 owner: ""
-kanban_lane: ready
+kanban_lane: review
 wait_reason: ""
 kanban_summary: "Two isolated homes/checkouts attach one app on Docker VM; A changes, B sees same IDs and current revision. Race same…"
-kanban_status: planned
+kanban_status: review
 kanban_title: 0427-059 · prove two workstations share
 depends_on: [t-20261017-release-0-4-27-updates, t-20261018-r27-maintenance-client, t-20261018-r27-public-surfaces, t-20261018-r27-stage-versions, t-20261018-r27-state-recovery, t-20261022-r27-ci-access]
 repos: [mcpdev80/baseharbor-demo]
-prs: []
+prs: [mcpdev80/baseharbor-demo#198]
 sources: ["mcpdev80/baseharbor#777"]
 aliases: []
 early: true
 blocker: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md"]
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49404518163/job/152062988635", "https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152078557811", "https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152078557706", "https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152084749955", "https://github.com/mcpdev80/baseharbor-demo/commit/803b6acab2f3365ba4ab944d37db27e18d2b32bc"]
 kanban_scope: [tests/team-authority, scripts/acceptance.sh, tests/gates.json, tests/gate-resources.json, .github/workflows/pr-config-matrix.yml]
 kanban_acceptance: ["Implement the callable shared-deployment path and a bounded two-client fixture for two isolated homes/checkouts attaching the same application. After A changes it, B observes the same server-assigned IDs and current revision.", "Cover concurrent mutation serialization, stale approval rejection, lost response and management restart without duplicate mutation, revoking A while preserving B, private target secrets never reaching clients, and cross-installation/equal-alias denial.", Name every exact test and fixture in the PR. Register the team-authority gate in the existing Demo gate/resource selectors and make tests/team-authority path changes select it through pr-config-matrix; the gate must execute real assertions without skips., Run the Demo PR gate on the exact Demo PR head with Docker. Then run the existing targeted-demo-acceptance workflow with runtime=both and demo_ref set to that same exact PR head; require successful Docker and rootless Podman/Quadlet evidence for the applicable gate., "Record exact Demo and Core SHAs, test IDs, selector route, trigger, and run URLs in the handoff. Preserve accepted predecessor interfaces and do not self-review or claim acceptance."]
 blocked_by: [t-20261202-shared-app-checkout-attachment, t-20261214-remote-checkout-attachment, t-20261214-targeted-team-authority-routing, t-20261214-first-workstation-target-enrollment]
+merge_heads: ["mcpdev80/baseharbor-demo#198@c141630c28bcba885508baf287990d6d5f66ad4e"]
 ---
 
-- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/planned #view/ready #area/acceptance #kind/acceptance
+- [ ] t-20261018-r27-team-proof · Acceptance: prove two workstations share one authoritative deployment #task #release/v0-4-28 #status/review #view/review #area/acceptance #kind/acceptance
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md)  
+    **PR:** [baseharbor-demo#198](https://github.com/mcpdev80/baseharbor-demo/pull/198)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/team-proof/round-1.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle1-2026-11-15/mission-rev-relay/act-059-review-r1.md), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49404518163/job/152062988635), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152078557811), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152078557706), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152084749955), [proof 7](https://github.com/mcpdev80/baseharbor-demo/commit/803b6acab2f3365ba4ab944d37db27e18d2b32bc)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** review  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md), [t-20261018-r27-maintenance-client](t-20261018-r27-maintenance-client.md), [t-20261018-r27-public-surfaces](t-20261018-r27-public-surfaces.md), [t-20261018-r27-stage-versions](t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-access](t-20261022-r27-ci-access.md)  
 **Blocker follow-ups:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md), [t-20261214-remote-checkout-attachment](t-20261214-remote-checkout-attachment.md), [t-20261214-targeted-team-authority-routing](t-20261214-targeted-team-authority-routing.md), [t-20261214-first-workstation-target-enrollment](t-20261214-first-workstation-target-enrollment.md)  
 **Required by:** [console-2](console-2-live-core-adapter-workflow-proofs.md), [t-20261018-r27-video-proof](t-20261018-r27-video-proof.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor-demo#198](https://github.com/mcpdev80/baseharbor-demo/pull/198)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
 <!-- /generated:links -->
 
@@ -112,3 +113,13 @@ A technical handoff claim confirmed that current Core `develop` `df7b974c0a3c4dc
 [0428-452](t-20261214-targeted-team-authority-routing.md) owns the Core workflow route for one scoped Docker and rootless Podman run. Both jobs must execute the same exact Demo PR head and Core revision. The Demo card retains the fixture and its assertions.
 
 The real team fixture found that first-workstation registration required an operator login before the local Target existed. [0428-454](t-20261214-first-workstation-target-enrollment.md) addresses that production prerequisite.
+
+## Exact-head evidence
+
+The Demo fixture in [Demo #198](https://github.com/mcpdev80/baseharbor-demo/pull/198) independently enrolls two workstation homes and checkouts to one Core, attaches both to the same application and checks canonical revision visibility. It covers stale candidate consent, competing authenticated mutations, durable replay after losing the response and restarting management, private service-key containment, single-device revocation, and cross-installation denial at an equal Target alias.
+
+The selected runtime route is `tests/team-authority/run.sh`. The assertions are `first_deployment`, `prepare_mutation`, `race_deployment`, `response_loss_and_replay`, `secret_privacy_and_revocation`, and `verify_foreign_alias` in `tests/team-authority/scenario.py`. The exact Demo head was `c141630c28bcba885508baf287990d6d5f66ad4e`; the pinned Core was `e607b94b98f4b894646a9b950ceb70e18c32b0b0`. The technical review was recorded as a self-review.
+
+The [ordinary Docker PR check](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49404518163/job/152062988635) executed Config Matrix, Full Destroy, and Team Authority. After that pass, the targeted Team Authority dispatch used the same immutable Core and Demo revisions with runtime `both`. The [Docker job](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152078557811), [rootless Podman and Quadlet job](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152078557706), and [required paired result](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078/job/152084749955) all passed. Their logs record all fixture assertions and both scoped teardowns.
+
+The protected squash merge [803b6ac](https://github.com/mcpdev80/baseharbor-demo/commit/803b6acab2f3365ba4ab944d37db27e18d2b32bc) matches the tested Demo tree `7b51d179b42b5f01ed73bb34d4279095b96a32a4`. Its target was Demo Develop. Release qualification remains on the final promotion candidate.
