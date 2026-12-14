@@ -13,7 +13,7 @@ kanban_lane: ready
 kanban_summary: "Once the v0.4.28 CLI consolidation and final command ordering/hierarchy are complete and approved, deliver an installable,…"
 kanban_title: 0431-008 · CLI man page after cleanup
 priority: normal
-depends_on: [t-20261114-r28-cli2-cli-docs, t-20261114-r28-cli2-cli-integration]
+depends_on: [t-20261114-r28-cli2-cli-docs, t-20261114-r28-cli2-cli-integration, t-20261214-cli-manual-check-routing]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -26,13 +26,14 @@ evidence: []
 - [ ] t-20261109-r31-cli-manpage-after-consolidation · CLI: provide a man page after the final command organization #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/docs #kind/task
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-cli-manual-check-routing](t-20261214-cli-manual-check-routing.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+**Depends on:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md), [t-20261214-cli-manual-check-routing](t-20261214-cli-manual-check-routing.md)  
 **Required by:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Priority:** normal  
 **PRs:** none  
