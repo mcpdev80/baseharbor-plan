@@ -35,6 +35,7 @@ kanban_title: 0428-441 · Attach from a workstation
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md), [t-20261214-remote-attachment-check-routing](t-20261214-remote-attachment-check-routing.md)  
 **Blocker follow-ups:** [t-20261214-remote-attachment-discovery-routing](t-20261214-remote-attachment-discovery-routing.md)  
+**Required by:** [t-20261214-first-workstation-target-enrollment](t-20261214-first-workstation-target-enrollment.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2040](https://github.com/mcpdev80/baseharbor/pull/2040)  
