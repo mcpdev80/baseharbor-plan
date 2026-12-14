@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 progress_source: symphony
 kanban_summary: "An authorized second checkout can explicitly attach to the same installation's application as the first checkout. Both resolve…"
 kanban_title: 0428-423 · explicitly attach a checkout
@@ -17,18 +17,18 @@ priority: normal
 depends_on: [t-20261214-cli-attachment-required-checks]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1969", "mcpdev80/baseharbor#1978"]
-merge_heads: ["mcpdev80/baseharbor#1978@1e21cd163e28ecfa89dc5820f0fcc9a2fb67f39a"]
+merge_heads: ["mcpdev80/baseharbor#1978@1e21cd163e28ecfa89dc5820f0fcc9a2fb67f39a", "mcpdev80/baseharbor#1969@621ee82b6df6d9b2413f0a49a5d177d2e8bbc0d5"]
 sources: ["mcpdev80/baseharbor#777"]
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1388", "https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go", "https://github.com/mcpdev80/baseharbor/pull/1937", "https://github.com/mcpdev80/baseharbor/pull/1969", "https://github.com/mcpdev80/baseharbor/pull/1978"]
 kanban_scope: [cmd/baha/app_repository_identity.go, cmd/baha/app_repository_identity_test.go, cmd/baha/application_adoption.go, cmd/baha/application_adoption_test.go, cmd/baha/mcp_adoption_tools.go, internal/application/identity_resolution.go, internal/application/app_binding_contract_test.go]
 kanban_acceptance: ["A second authorized checkout can explicitly attach to an existing application identity at the same installation, Target, and environment; it observes the canonical Core-assigned app ID and current revision without creating a per-checkout duplicate.", "Resolve the attachment by explicit installation + application ID + Target + environment. Names, paths, and Git URLs may aid discovery but never grant authorization; ambiguous or unauthorized cross-installation attachment fails closed.", "Add focused positive, negative, authorization, ambiguity, and concurrent attachment regressions; register contract tests through the existing Core REQUIRED_CLIENT_TESTS or package equivalent and prove the selected existing CI route executes them without skips.", "Keep implementation within BaseHarbor Core. Do not add a Demo fixture, new CI framework, credentials/secrets transfer, or broad multi-user/revocation semantics; card 0427-059 owns the Demo two-client fixture and its Docker/Podman qualification."]
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/planned #view/planned #area/identity #kind/task
+- [x] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/identity #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
@@ -36,7 +36,7 @@ kanban_followup_needed: ""
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-cli-attachment-required-checks](t-20261214-cli-attachment-required-checks.md)  
 **Priority:** normal  
@@ -98,3 +98,9 @@ Dispatched for implementation. Binding sequence: rebase and integrate CI prerequ
 The independent review of the trusted-planner prerequisite PR [#1978](https://github.com/mcpdev80/baseharbor/pull/1978) completed with APPROVE at exact head `1e21cd163e28ecfa89dc5820f0fcc9a2fb67f39a`, and the PR merged into `develop` as merge commit [d8454d9b7a07587effda9adabc5ae57b90f40960](https://github.com/mcpdev80/baseharbor/commit/d8454d9b7a07587effda9adabc5ae57b90f40960). Green exact-head CI run: [49177067419](https://github.com/mcpdev80/baseharbor/actions/runs/49177067419). The trusted planner now qualifies only the exact pair `internal/application/identity_resolution.go` with `internal/application/app_binding_contract_test.go` through the existing application contract checks and the Docker/Podman data-capabilities gates; incomplete pairs stay fail-closed.
 
 Product PR [#1969](https://github.com/mcpdev80/baseharbor/pull/1969) remains the open product work for this card and must be updated with its two valid candidate gates and its existing required checks rerun before acceptance. This card therefore stays In Progress until #1969 is integrated and accepted.
+
+## Verified integration
+
+[BaseHarbor #1969](https://github.com/mcpdev80/baseharbor/pull/1969) passed the [selected PR run](https://github.com/mcpdev80/baseharbor/actions/runs/49272904829) at head `621ee82b6df6d9b2413f0a49a5d177d2e8bbc0d5` on Develop `0749be14cd1a242ea4b2e8971ee7c999935f6773`. The updated CLI and MCP source paths selected the required Go unit shards. Shard 0 passed `TestExplicitRepositoryAttachmentRejectsAmbiguousCoreRegistry` and `TestMCPAppAdoptExplicitAttachmentAcrossClients`. Shard 2 passed `TestExplicitRepositoryAttachmentReadsCurrentCoreRevision` and `TestMCPAppAdoptAttachmentChecksTheOwningAuthority`. The operator-authorization change selected both [Docker lifecycle](https://github.com/mcpdev80/baseharbor/actions/runs/49272904829/job/151596634968) and [Podman lifecycle](https://github.com/mcpdev80/baseharbor/actions/runs/49272904829/job/151596635031), which passed along with [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/49272904829/job/151601645740).
+
+The delegated Maintainer accepted the exact checked head and merged it as [Develop commit b5d7c138](https://github.com/mcpdev80/baseharbor/commit/b5d7c13885f7091118714fa8e205f3da6380ca0e). The merged tree matches the tested integration tree. The Demo acceptance remains on its separate card.
