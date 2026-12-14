@@ -19,7 +19,7 @@ Report timeouts, observation errors and truncation explicitly. Collect only the 
 ## Interpretation and release gate
 
 - An attributable activation error with evidence that execution did not start supports activation failure. An unset start time in an incomplete snapshot leaves the start unverified.
-- Attributable start and exit times, or a retained container whose state records an exit, establish that execution started. A missing row or unit cannot exclude a transient container after cleanup or removal.
+- Attributable unit start and exit times establish unit execution. Evidence that the workload container started must come from an attributable container record. A missing row or unit leaves a transient container possible.
 - Ambiguous attribution, unavailable evidence or timing gaps leave the diagnosis open. Keep the readiness failure and the capture result together in the existing test output.
 
 The [implementation card](../../tasks/t-20261130-0428-292-podman-consent-readiness.md) remains held. The next Owner decision must name the active Core candidate and authorize the test-only capture at its readiness failure. If existing Connector interfaces expose insufficient evidence, that decision must also include a separate Connector scope. A later run requires authorization for the exact Core and Connector revisions on the existing rootless Podman route.
