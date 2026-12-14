@@ -29,7 +29,6 @@ kanban_acceptance: ["Use the completed routing inventory and accepted app-data a
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028)  
-    **Needs:** [t-20261214-unified-cli-access-test-admission](t-20261214-unified-cli-access-test-admission.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
