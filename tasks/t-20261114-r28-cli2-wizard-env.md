@@ -89,7 +89,8 @@ authorization boundary before writing. Audit policy is independent of
 authorization. A missing authorization decision cannot be reported as
 an allowed action.
 
-The current candidate has gaps in its native bindings and it touches
-shared registration under 0428-069. Reconcile those paths with their owner
-before publication. The existing independent source review, protected
-admission and required CI remain applicable.
+## Authorization and integration order
+
+PR #1999 owns the authorization identities and policy checks for creating or renaming an environment and attaching or detaching an application. Include the exact authorization registrations and focused tests needed to exercise these handlers in #1999. [0428-069](t-20261114-r28-cli2-cli-integration.md) follows acceptance of this card and owns the unified command tree, aliases, completion, generated help and machine-interface integration. The environment destroy alias continues to delegate to the existing destructive lifecycle. [BaseHarbor machine operation registry](https://github.com/mcpdev80/baseharbor/blob/49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49/internal/machine/contract.go)
+
+Bind each write to the selected Target, environment and application identity where applicable. A rename must preserve the configured protection when the selector changes. Reuse verified host-local authority when explicit policy permits account-free operation. Exercise authenticated allow and denial, host-local allow and denial, and target and environment mismatches before mutation. Keep the existing independent source review, protected admission and native runtime checks.
