@@ -65,6 +65,10 @@ Secret single/all selection, categories optional, invalid TLS denial, protected/
 - Preserve authorization, ownership, consent, plan/preflight/apply/verify and semantic parity across supported interfaces. Unimplemented/unverified capabilities must be explicit; no secret values in Git, logs, audit or normal machine output.
 - Use English CLI UX and actionable guided/noninteractive failures. Apply owner rule: as little as possible, as much as necessary.
 
+## Generated help for the existing secret commands
+
+PR #2024 updates two existing help rows for `baha app secret list` and `baha app secret set` in the generated English and German command indexes. The registration check fails when these rows no longer match the shipped help, so the two generated rows belong with the behavior they describe. Shared command registration, new command entries, completions and all other generated CLI material remain with [0428-069](t-20261114-r28-cli2-cli-integration.md).
+
 ## Required checks and handoff
 
 - Before coding list exact test IDs/packages and fixture/runtime requirements for this slice; execute appropriate focused tests and record actual results at exact candidate SHA. If native Docker/Podman, real TLS or cross-repo proof is required by changed risk, unit fakes are not a substitute.
