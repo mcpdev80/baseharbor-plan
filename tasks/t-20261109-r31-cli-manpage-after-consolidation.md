@@ -26,8 +26,7 @@ evidence: []
 - [ ] t-20261109-r31-cli-manpage-after-consolidation · CLI: provide a man page after the final command organization #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/docs #kind/task
     <!-- generated:card -->
     **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-cli-manual-check-routing](t-20261214-cli-manual-check-routing.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
