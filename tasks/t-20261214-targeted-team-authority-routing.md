@@ -1,0 +1,46 @@
+---
+id: t-20261214-targeted-team-authority-routing
+card_number: "0428-452"
+card_short_title: Route team acceptance
+type: task
+areas: [ci]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: active
+kanban_lane: active
+priority: high
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+kanban_title: 0428-452 · Route team acceptance
+---
+
+- [ ] t-20261214-targeted-team-authority-routing · Route the two-runtime team acceptance #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+    <!-- generated:card -->
+    **Priority:** high  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** active  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Priority:** high  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal and scope
+
+The existing Targeted Atomic Gate accepts `runtime=both` for lifecycle and requires four repository revisions. Team acceptance needs the same existing workflow with `gate=team-authority` and exact Core and Demo revisions. Extend the targeted dispatch to build one exact candidate and require both native fixture jobs. Preserve the existing lifecycle route and its four-repository preflight.
+
+## Required checks and acceptance
+
+- **Test binding** — Existing targeted-ref workflow tests. `WorkflowWiring.test_team_authority_dispatch_binds_two_native_jobs_to_exact_sources` executes the resolver with exact input fixtures, asserts the two-job matrix, and rejects incompatible runtime and consumer inputs.
+- Require the selected Core workflow and executor checks and a verified merge tree. Execute the real fixture through the separate [team acceptance card](t-20261018-r27-team-proof.md) on its exact Demo PR head.
