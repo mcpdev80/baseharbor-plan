@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: The Demo lifecycle suites execute full-destroy and observability scenarios with explicit candidate consent accepted by the…
 kanban_title: 0428-358 · preserve explicit candidate
 priority: high
-depends_on: []
+depends_on: [t-20261214-targeted-full-destroy-runtime]
 repos: [mcpdev80/baseharbor-demo]
 prs: [mcpdev80/baseharbor-demo#189]
 sources: []
@@ -28,13 +28,15 @@ kanban_followup_needed: "Await an authorized Core integration SHA and run author
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-targeted-full-destroy-runtime](t-20261214-targeted-full-destroy-runtime.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261214-targeted-full-destroy-runtime](t-20261214-targeted-full-destroy-runtime.md)  
 **Priority:** high  
 **PRs:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
 **Source:** 
