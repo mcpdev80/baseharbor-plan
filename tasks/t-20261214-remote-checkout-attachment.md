@@ -1,0 +1,56 @@
+---
+id: t-20261214-remote-checkout-attachment
+card_number: "0428-441"
+card_short_title: Attach from a workstation
+type: task
+areas: [architecture, cli]
+release: v0.4.28
+version: ""
+parent: v0.4.28
+priority: high
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+depends_on: [t-20261202-shared-app-checkout-attachment]
+repos: [mcpdev80/baseharbor]
+prs: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+kanban_title: 0428-441 · Attach from a workstation
+---
+
+- [ ] t-20261214-remote-checkout-attachment · Resolve an explicit attachment over authenticated Core transport #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+    <!-- generated:card -->
+    **Priority:** high  
+    **Prerequisites accepted**  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md)  
+**Priority:** high  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+An enrolled workstation can explicitly attach a checkout to an existing application on its owning Core. It receives the canonical application ID and current applied revision through the authenticated transport. A second enrolled workstation selecting the same installation, Target, environment and application ID receives the same result.
+
+## Verified gap
+
+Core Develop `d6791cebb85cc4319e60b5f51afb12c29a0f3ce5` registers explicit attachment through the [local MCP adoption tool](https://github.com/mcpdev80/baseharbor/blob/d6791cebb85cc4319e60b5f51afb12c29a0f3ce5/cmd/baha/mcp_adoption_tools.go). The [HTTP execution inventory](https://github.com/mcpdev80/baseharbor/blob/d6791cebb85cc4319e60b5f51afb12c29a0f3ce5/cmd/baha/machine_http_operations.go) has no explicit attachment route. This is the Core prerequisite for the [two-workstation Demo acceptance](t-20261018-r27-team-proof.md).
+
+## Scope and acceptance
+
+- Reuse the canonical attachment resolver and the existing authenticated Core transport. Bind the request to the enrolled session's installation and the explicitly authorized Target, environment and application ID before resolving the deployment. Checkout paths and display aliases cannot authorize the request.
+- Return the applied revision and canonical identity without creating a deployment, modifying the checkout or exposing private Target credentials. Preserve the existing local MCP and application authoring contracts.
+- Exercise the remote transport through separate authorized sessions. Verify equal IDs and current revision and reject unauthorized, stale or foreign-installation selection without state changes.
+- Keep the concurrent mutation, retry, revocation and runtime assertions in 0427-059.
+
+## Required checks
+
+- **Test binding** — Contract. Register focused transport, identity and authorization regressions in the existing required test set for their packages. Execute the current required Core checks on the exact candidate, including the public contract checks if discovery or the wire contract changes.
