@@ -29,8 +29,7 @@ kanban_acceptance: ["Verify and complete the existing environment wizard and app
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
