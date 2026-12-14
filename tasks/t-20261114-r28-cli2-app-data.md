@@ -66,7 +66,7 @@ Secret single/all selection, categories optional, invalid TLS denial, protected/
 
 ## Generated help for the existing secret commands
 
-PR #2024 updates two existing help rows for `baha app secret list` and `baha app secret set` in the generated English and German command indexes. The registration check fails when these rows no longer match the shipped help, so the two generated rows belong with the behavior they describe. Shared command registration, new command entries, completions and all other generated CLI material remain with [0428-069](t-20261114-r28-cli2-cli-integration.md).
+PR #2024 updates the existing `baha app secret list` and `baha app secret set` rows in the generated English and German command indexes. It also refreshes the same two commands and their parent command list in the CLI help snapshot. The [hosted CLI shard](https://github.com/mcpdev80/baseharbor/actions/runs/49281690295/job/151626016619) and [help snapshot check](https://github.com/mcpdev80/baseharbor/actions/runs/49281690295/job/151626016649) identified the mismatch. Shared registration, new command entries, completions and the remaining generated CLI material belong to [0428-069](t-20261114-r28-cli2-cli-integration.md).
 
 ## Required checks and handoff
 
@@ -95,4 +95,6 @@ existing reveal authorization and audit paths. Preserve shared registration
 and generated inventories for 0428-069 and keep ongoing work on one
 product PR when the reconciled candidate is ready.
 
-The reconciled product is open as [BaseHarbor #2024](https://github.com/mcpdev80/baseharbor/pull/2024). The [focused OpenBao backup witness](https://github.com/mcpdev80/baseharbor/actions/runs/49276822261) was requested on integration `a0f63ea5558122005fab248837fc5fb13fe870cd`. The draft remains pending exact protected admission and complete qualification.
+The [first OpenBao backup and restore run](https://github.com/mcpdev80/baseharbor/actions/runs/49276822261) passed on integration `a0f63ea5558122005fab248837fc5fb13fe870cd`. The [next OpenBao run](https://github.com/mcpdev80/baseharbor/actions/runs/49281720845/job/151625997266) passed on integration `23e7400e7e9f83ddfd897b7c5b0042cfab4aa46a`. Its accompanying PR run found the help snapshot, authorization fixture and documentation build failures.
+
+[BaseHarbor #2026](https://github.com/mcpdev80/baseharbor/pull/2026) integrated the trusted documentation dependency route as `d4e7a9ee24c5f6b1fd4c2e590d70984908dd1966`. The corrected [BaseHarbor #2024](https://github.com/mcpdev80/baseharbor/pull/2024) head `3336a29ae5593e6d64ce65274a05a15cc0aa6faf` includes the generated help, isolated authorization fixtures and compatible documentation dependencies. Its [selected PR checks](https://github.com/mcpdev80/baseharbor/actions/runs/49283310108) and [OpenBao backup and restore run](https://github.com/mcpdev80/baseharbor/actions/runs/49283316740) are in qualification.
