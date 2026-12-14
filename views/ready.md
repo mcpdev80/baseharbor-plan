@@ -6,7 +6,6 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261109-r31-cli-manpage-after-consolidation](../tasks/t-20261109-r31-cli-manpage-after-consolidation.md) | CLI: provide a man page after the final command organization | ready | normal | — | [t-20261114-r28-cli2-cli-docs](../tasks/t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md), [t-20261214-cli-manual-check-routing](../tasks/t-20261214-cli-manual-check-routing.md) | — |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
 | [t-20261214-demo-unified-cli-fixture](../tasks/t-20261214-demo-unified-cli-fixture.md) | Pair Demo with the unified CLI | ready | high | — | [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md), [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) (open) | — |
 | [t-20261214-remote-checkout-attachment](../tasks/t-20261214-remote-checkout-attachment.md) | Resolve an explicit attachment over authenticated Core transport | ready | high | — | [t-20261202-shared-app-checkout-attachment](../tasks/t-20261202-shared-app-checkout-attachment.md) | — |

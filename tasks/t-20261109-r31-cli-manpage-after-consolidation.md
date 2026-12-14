@@ -8,14 +8,14 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Once the v0.4.28 CLI consolidation and final command ordering/hierarchy are complete and approved, deliver an installable,…"
 kanban_title: 0431-008 · CLI man page after cleanup
 priority: normal
 depends_on: [t-20261114-r28-cli2-cli-docs, t-20261114-r28-cli2-cli-integration, t-20261214-cli-manual-check-routing]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2038]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,19 +23,19 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261109-r31-cli-manpage-after-consolidation · CLI: provide a man page after the final command organization #task #release/v0-4-28 #status/planned #view/ready #area/cli #area/docs #kind/task
+- [ ] t-20261109-r31-cli-manpage-after-consolidation · CLI: provide a man page after the final command organization #task #release/v0-4-28 #status/active #view/active #area/cli #area/docs #kind/task
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2038](https://github.com/mcpdev80/baseharbor/pull/2038)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md), [t-20261214-cli-manual-check-routing](t-20261214-cli-manual-check-routing.md)  
 **Required by:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2038](https://github.com/mcpdev80/baseharbor/pull/2038)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -46,8 +46,7 @@ Once the v0.4.28 CLI consolidation and final command ordering/hierarchy are comp
 ## Sequencing
 
 - **Start only after the final human CLI surface is accepted**, including the consolidated command names/groups, help output and task-oriented wizard routes (source scope core #603 / #846 and the v0.4.28 CLI contract acceptance).
-- [0428-070](t-20261114-r28-cli2-cli-docs.md) accepted the existing-command documentation. [0428-069](t-20261114-r28-cli2-cli-integration.md) must still integrate the unified command tree and verify its help and wizard routes. Its app-data/TLS prerequisite [0428-064](t-20261114-r28-cli2-app-data.md) and environment-wizard prerequisite [0428-066](t-20261114-r28-cli2-wizard-env.md) remain Planned.
-- This card is `planned`, not `wait`: no work has started and no active worker is assigned.
+- [0428-070](t-20261114-r28-cli2-cli-docs.md) accepted the existing-command documentation. [0428-069](t-20261114-r28-cli2-cli-integration.md) accepted the unified command tree and its verified help. [0428-448](t-20261214-cli-manual-check-routing.md) established the required planner route for the manual and archive configuration.
 - Finish before v0.4.28 release qualification/publication; coordinate documentation and packaging with the release owner.
 
 ## Scope
@@ -74,3 +73,7 @@ CLI command taxonomy and its tests belong to the CLI consolidation scope. This t
 ## Scope move (2026-11-14)
 
 Owner moved CLI implementation and its installable manual into v0.4.28. Existing card ID and 0431-008 number are retained for traceability; v0.4.31 retains cross-release semantic acceptance, not a duplicate manual implementation. This is a planned move, not proof of delivery.
+
+## Test binding
+
+`TestCLIManPageMatchesHelp` is part of the existing CLI required-test set and checks the versioned manual against the public command tree. The release archive preparation uses the same manual for each Linux architecture. Verify the archive contents, checksum, installation and the documented CLI help with the expected candidate build.
