@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-191 · provider signal not closed
 priority: ""
@@ -19,21 +19,25 @@ prs: ["mcpdev80/baseharbor#2018"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2018@e4c8cc8b96f3c99f78dbac8dd9ba8e41b029281a"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49201991607"]
 kanban_scope: ["internal/observability/provider_registration.go", "internal/observability/registry.go", "internal/observability/registry_test.go", "internal/identityprovider/keycloak_legacy_migration_integration_test.go"]
 kanban_acceptance: ["Reject a same-(ID, provider) registration whose existing non-empty OwnerApplication differs from the incoming owner, returning an error; do not silently skip it.", "Make the registration mutation atomic on that owner conflict: if legacy or pre-target rebooking ran before the conflict, leave the persisted registry byte-for-byte unchanged. Add TestRegisterProviderSignalsOwnerConflictRollsBackRebooking in registry_test.go; seed a rebookable legacy entry and a conflicting owner entry, invoke registration, and assert both the error and unchanged registry contents.", "Test binding (normal auto-discovery): package github.com/mcpdev80/baseharbor/internal/observability; isolate BASEHARBOR_STATE_DIR with t.TempDir(). Go changes on pull_request events opened, synchronize, reopened, ready_for_review, or converted_to_draft against develop select PR · Affected Go packages (pr_affected_go), which runs scripts/pr-unit-database.sh affected. Record the selected check and actual result at the exact Core candidate SHA. No per-test catalog or new check is needed.", "The registry.go edits are serialized after 0428-190, 0428-193, and 0428-194, in that order. Keep the 0428-078 target/state-root schema unchanged."]
 ---
 
-- [ ] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [x] t-20261120-r28-registerprovider-signal-failclosed · RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#2018](https://github.com/mcpdev80/baseharbor/pull/2018)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49201991607)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-prune-key-too-coarse](t-20261120-r28-prune-key-too-coarse.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#2018](https://github.com/mcpdev80/baseharbor/pull/2018)  
 **Source:** 
@@ -97,3 +101,20 @@ CLI/`up`/remote/MCP all routed through the one context override (`app_candidate_
 `cmd/baha/mcp_tools.go:486`). Managed-app create uses a non-repository source and is excluded by design.
 This card stays the owner of its own consent surface; see dossier
 `evidence/r28-welle6-2026-11-24/bughunt-hv26-candidate-consent-gate/round-1.md` (develop 3ebfb90d).
+
+
+## Acceptance evidence — 2026-12-14
+
+Core [PR #2018](https://github.com/mcpdev80/baseharbor/pull/2018) merged into
+`develop` as `49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49`. Its integrated
+tree matches tested head `e4c8cc8b96f3c99f78dbac8dd9ba8e41b029281a` at
+base `34f6fd98304d2152b28f2f08aa3d1f92c88f7bdc`.
+
+`TestRegisterProviderSignalsOwnerConflictRollsBackRebooking` and
+`TestRegisterKeycloakSignalsRollsBackLegacyRebookOnCollision` both detected
+the persisted-byte change on the base tree and passed with the fix. The
+Keycloak test also verifies successful rebooking, listing and removal
+after a subsequent accepted registration. The exact
+[Selected CI run](https://github.com/mcpdev80/baseharbor/actions/runs/49201991607)
+passed the affected Go packages, identity provider package validation,
+Docker identity and the required PR Selected Checks.
