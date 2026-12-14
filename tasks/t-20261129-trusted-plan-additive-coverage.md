@@ -36,8 +36,6 @@ evidence:
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-trusted-ha-native-registration](t-20261214-trusted-ha-native-registration.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1915), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
