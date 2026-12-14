@@ -6,35 +6,36 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Close the confirmed env-destroy coverage gap so changes to cmd/baha/applicationproviderauthorization.go and…
 kanban_title: 0428-430 · impact-consent env-destroy
 priority: high
 depends_on: [t-20261214-native-minima-candidate-replay]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2003]
+merge_heads: ["mcpdev80/baseharbor#2003@ea620f3b2d3213a9cf52883a8c41c9c313e82408"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/1627", "https://github.com/mcpdev80/baseharbor/actions/runs/44961334018"]
 card_number: 0428-430
 card_short_title: impact-consent env-destroy
 ---
 
-- [ ] t-20261211-impact-consent-gate-source-mapping · 0428-430 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
+- [x] t-20261211-impact-consent-gate-source-mapping · 0428-430 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/maintenance
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44961334018)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003)  
 **Source:** 
@@ -78,3 +79,9 @@ Close the confirmed env-destroy coverage gap so changes to `cmd/baha/application
 - 2026-12-11: Created as the follow-up disposition of 0428-226 after PR #1627 merged and keeper #2 was resolved in #1627 as a test-expectation fix. The remaining confirmed coverage gap is the missing source-to-gate mapping for `cmd/baha/application_provider_authorization.go` and `internal/application/provider_preferences.go` against the existing Docker and rootless Podman coreless-lifecycle gates.
 - 2026-12-11: Technical review approved both production paths as qualifying changes for the source mappings, together with the focused Planner regressions. Acceptance continues to require passing live Docker and rootless Podman executions on the same product candidate head.
 - 2026-12-14: [Core #2003](https://github.com/mcpdev80/baseharbor/pull/2003) is the existing product PR. A [candidate for review](https://github.com/mcpdev80/baseharbor/commit/3dc201507e57e7200a4267fb3c5d4965b9a1c91b) was prepared against the earlier develop base `d8454d9b7a07587effda9adabc5ae57b90f40960`. Its focused Planner tests passed locally. The product PR continues to await reconciliation with current develop and the required approval for that exact base and head. No Docker or Podman acceptance is claimed for the review candidate.
+
+## Verified integration
+
+[Core #2003](https://github.com/mcpdev80/baseharbor/pull/2003) merged into Develop as [`1b05df0af70efbdb9cd9faa05e220e2ce632dc8b`](https://github.com/mcpdev80/baseharbor/commit/1b05df0af70efbdb9cd9faa05e220e2ce632dc8b). Its tree matches the tested integration `3ab8c0a26556270a0028e2e3d6cad078edc59389` for head `ea620f3b2d3213a9cf52883a8c41c9c313e82408` against base `13ca2400227d3b686c0bb84951750b7c10f1658e`.
+
+The [selected Planner tests](https://github.com/mcpdev80/baseharbor/actions/runs/49291877387/job/151661346453) passed on that integration. The coverage and Planner regressions verified both affected source paths, refusal for missing approval and for rename or deletion, and selection behavior for unrelated and catalog-only changes. Both native environment-destroy jobs actually ran and passed `TestEnvironmentDestroyNativeLifecycle` on [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49291877387/job/151661520503) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49291877387/job/151661520600). Both full native Core-less lifecycle jobs passed on [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49291877387/job/151661520490) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49291877387/job/151661520548). The [second attempt](https://github.com/mcpdev80/baseharbor/actions/runs/49291877387/attempts/2) reran the failed Docker identity/backend job after runner setup failed. The repeated job passed all three tests, and [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/49291877387/job/151684067890) passed.
