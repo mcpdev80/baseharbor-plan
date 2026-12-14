@@ -15,17 +15,20 @@ kanban_title: "0428-437 · bind admitted wizard sources"
 priority: high
 depends_on: [t-20261214-native-minima-candidate-replay]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2022]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+merge_heads: ["mcpdev80/baseharbor#2022@4bf66e9788203cad7b2801616479d9a831a1ef11"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49275031610", "https://github.com/mcpdev80/baseharbor/commit/ad3b11eaed08c5935bb2942ba8fccc6bc8426993"]
 ---
 
 - [ ] t-20261214-environment-wizard-native-admission · CI binds exact admitted wizard sources to Docker and Podman data checks #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#2022](https://github.com/mcpdev80/baseharbor/pull/2022)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49275031610), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ad3b11eaed08c5935bb2942ba8fccc6bc8426993)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -34,7 +37,7 @@ evidence: []
 **Depends on:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
 **Required by:** [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2022](https://github.com/mcpdev80/baseharbor/pull/2022)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -57,3 +60,7 @@ The Trusted Plan resolves the three new environment wizard sources in [BaseHarbo
 
 - **Test binding** — Existing required planner suite. `ApprovedNativeMinimaLifecycleResolutionTests.test_environment_wizard_admissions_require_both_exact_data_capability_checks` in `scripts/test_pr_gate_plan.py` runs in `PR · Validation · pr-planner-tests` when the planner or its tests change on a ready PR.
 - Verify `PR · Trusted Plan`, the existing candidate checks and `PR Selected Checks` for the exact CI correction head. Verify the four selected native jobs and exact product evidence on #1999.
+
+## Integration evidence
+
+[BaseHarbor #2022](https://github.com/mcpdev80/baseharbor/pull/2022) passed its [existing required checks](https://github.com/mcpdev80/baseharbor/actions/runs/49275031610) at head `4bf66e9788203cad7b2801616479d9a831a1ef11`. The delegated Maintainer merged it as [Develop commit ad3b11ea](https://github.com/mcpdev80/baseharbor/commit/ad3b11eaed08c5935bb2942ba8fccc6bc8426993), with the same tree as the tested integration. [BaseHarbor #1999](https://github.com/mcpdev80/baseharbor/pull/1999) retains its own protected admission and qualification.
