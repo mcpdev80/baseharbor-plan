@@ -8,12 +8,12 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 priority: high
 depends_on: [t-20261114-r28-cli2-cli-integration, t-20261214-config-matrix-fixture-authorization]
 repos: [mcpdev80/baseharbor-demo]
-prs: []
+prs: [mcpdev80/baseharbor-demo#197]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -22,19 +22,18 @@ evidence: []
 kanban_title: 0428-447 · Pair Demo with the unified CLI
 ---
 
-- [ ] t-20261214-demo-unified-cli-fixture · Pair Demo with the unified CLI #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
+- [ ] t-20261214-demo-unified-cli-fixture · Pair Demo with the unified CLI #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-config-matrix-fixture-authorization](t-20261214-config-matrix-fixture-authorization.md)  
+    **PR:** [baseharbor-demo#197](https://github.com/mcpdev80/baseharbor-demo/pull/197)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md), [t-20261214-config-matrix-fixture-authorization](t-20261214-config-matrix-fixture-authorization.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor-demo#197](https://github.com/mcpdev80/baseharbor-demo/pull/197)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -47,3 +46,7 @@ Make the Demo compatibility checks executable against the accepted unified Core 
 - **Test binding** — Existing Demo PR Selected Checks. Changes to `tests/mcp/` select the static MCP contract, and changes to the immutable Core reference, workflow, or configuration matrix select the real Docker Config Matrix. Verify the selected checks on the actual Demo PR head with the pinned Core revision.
 - Require the complete MCP inventory and invocation safeguards, successful OCI candidate resolution, and both real configuration matrix profiles. Record the exact Demo head, Core input, selected execution results, and verified merge tree.
 - The release candidate qualifies the accepted Demo revision through the existing release workflow. The Demo PR does not change the Core release pin.
+
+## Exact PR input
+
+[Demo #197](https://github.com/mcpdev80/baseharbor-demo/pull/197) pins the accepted Core fixture source `19ac5258f214aff71fad834b198983f0ab9b3b74`. The required Demo PR check covers the Docker Config Matrix and static MCP contract. The release pin is recorded during Prepare after the required evidence is available.

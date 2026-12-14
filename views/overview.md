@@ -14,11 +14,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 3 |
+| ready | 2 |
 | queued | 26 |
 | waiting | 174 |
 | backlog | 10 |
-| closed | 675 |
+| closed | 676 |
 
 ## Active
 
@@ -27,7 +27,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261109-r31-cli-manpage-after-consolidation](../tasks/t-20261109-r31-cli-manpage-after-consolidation.md) | CLI: provide a man page after the final command organization | active | normal | — | [t-20261114-r28-cli2-cli-docs](../tasks/t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md), [t-20261214-cli-manual-check-routing](../tasks/t-20261214-cli-manual-check-routing.md) | [baseharbor#2038](https://github.com/mcpdev80/baseharbor/pull/2038) |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) | Authenticate Config Matrix fixtures | active | high | — | [t-20261214-static-fixture-exact-routing](../tasks/t-20261214-static-fixture-exact-routing.md) | [baseharbor#2037](https://github.com/mcpdev80/baseharbor/pull/2037) |
+| [t-20261214-demo-unified-cli-fixture](../tasks/t-20261214-demo-unified-cli-fixture.md) | Pair Demo with the unified CLI | active | high | — | [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md), [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) | [baseharbor-demo#197](https://github.com/mcpdev80/baseharbor-demo/pull/197) |
 | [t-20261214-remote-attachment-check-routing](../tasks/t-20261214-remote-attachment-check-routing.md) | Route remote attachment checks | active | high | — | — | [baseharbor#2039](https://github.com/mcpdev80/baseharbor/pull/2039) |
 
 ## Ready for review
@@ -54,14 +54,13 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
-| [t-20261214-demo-unified-cli-fixture](../tasks/t-20261214-demo-unified-cli-fixture.md) | Pair Demo with the unified CLI | ready | high | — | [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md), [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) (open) | — |
 | [t-20261214-remote-checkout-attachment](../tasks/t-20261214-remote-checkout-attachment.md) | Resolve an explicit attachment over authenticated Core transport | ready | high | — | [t-20261202-shared-app-checkout-attachment](../tasks/t-20261202-shared-app-checkout-attachment.md), [t-20261214-remote-attachment-check-routing](../tasks/t-20261214-remote-attachment-check-routing.md) (open) | — |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 13 open, 441 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 12 open, 442 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
