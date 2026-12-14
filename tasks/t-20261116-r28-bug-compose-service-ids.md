@@ -15,7 +15,7 @@ kanban_title: 0428-288 · Preserve Compose service IDs
 priority: high
 depends_on: [t-20261125-0428-284-1812-postretry-gate-failure]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#1870", "mcpdev80/baseharbor#1833", "mcpdev80/baseharbor#1965", "mcpdev80/baseharbor#1966", "mcpdev80/baseharbor#1963"]
+prs: ["mcpdev80/baseharbor#1870", "mcpdev80/baseharbor#1833", "mcpdev80/baseharbor#1965", "mcpdev80/baseharbor#1966"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47627612498", "h
 - [ ] t-20261116-r28-bug-compose-service-ids · Preserve Compose service IDs #task #release/v0-4-28 #status/review #view/review #area/wizard #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963)  
+    **PR:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47627612498), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1963), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47536306316), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47537924541), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47799823762), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47799715357), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47799432005)  
     <!-- /generated:card -->
 
@@ -36,7 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47627612498", "h
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
 **Priority:** high  
-**PRs:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966), [baseharbor#1963](https://github.com/mcpdev80/baseharbor/pull/1963)  
+**PRs:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -95,3 +95,9 @@ The 0428-284 prerequisite is accepted. Product PR [#1833](https://github.com/mcp
 ## Review evidence — 2026-12-07
 
 The W15 qualification pair consists of pull-request runs 47536306316 and 47537924541, each successful on attempt 1 at the same #1963 qualification head `57f0f3f0265549620f84cfe669ddec274be0215f`, with executed Docker and rootless Podman native checks. PR #1963 is retained as a qualification evidence link; it is not an authorized product merge. The separate vector_db journey in #1965 was independently reviewed at head `113becd4b22de52756235a7505c686e865448650`, after its required PR checks and actual Docker/Podman Compose tests passed. Podman attempt 1 failed a separate application-readiness assertion; attempt 2 passed, and the initial failure is retained in the linked run. The readiness discrepancy is not claimed to be fixed.
+
+## Verified merge and runtime evidence — 2026-12-14
+
+- The red-first regression `TestSelectWorkloadServicesMatchesUnderscoreComposeKeysToHyphenComponents` reproduced the missing `vector-db` Compose service on the parent of the product merge, `6d237ccdf3a5db19c5814ad5b76d01be6c38c35c`. On Core develop `438dabc9233cb88d73e9439318853203aa6ea173` the same test and four focused assertions for mixed graphs, generated override keys, missing services, and ambiguous aliases passed. The product fix, catalog, journey regression, and fixture follow-up are all ancestors of that develop commit. [Product merge](https://github.com/mcpdev80/baseharbor/commit/ea5218d72e263f21e79853b679af50074dab8c25)
+- On exact #1965 head `113becd4b22de52756235a7505c686e865448650`, the PR’s required checks passed. The existing Compose isolation push route also passed `TestRepositoryComposeWorkloadOnlyLifecycleInCI` on Docker and rootless Podman. Both logs confirm execution of the test that initializes, applies, probes and destroys the `vector_db` fixture. The Podman result is attempt 2 for the journey run. The attempt-1 W15 pair on #1963 remains documented separately above. [Required checks](https://github.com/mcpdev80/baseharbor/actions/runs/47799823762) · [Docker execution](https://github.com/mcpdev80/baseharbor/actions/runs/47799715357/job/146571488643) · [Podman execution](https://github.com/mcpdev80/baseharbor/actions/runs/47799715357/job/146571418428)
+- [#1965](https://github.com/mcpdev80/baseharbor/pull/1965) merged to develop as `fa5f729651bedb291333312a92c46ded94e36a0f`. [#1963](https://github.com/mcpdev80/baseharbor/pull/1963) remains linked in the evidence field for its historical qualification runs.
