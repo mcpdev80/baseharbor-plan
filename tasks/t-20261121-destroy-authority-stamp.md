@@ -8,35 +8,35 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: "TestCoreBootstrapFixtureCleanupContextIsBoundToItsLocalTarget shows which authority mode admitted installation.destroy, instead…"
 kanban_title: 0428-214 · 0428-214 destroy stamp
 priority: high
 depends_on: [t-20261120-cli-operator-entrypoints]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#1738, mcpdev80/baseharbor#1781, mcpdev80/baseharbor#1783]
+prs: [mcpdev80/baseharbor#1738, mcpdev80/baseharbor#1781]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1738", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/round-5-rebase.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md"]
+merge_heads: ["mcpdev80/baseharbor#1738@6dde499a9d571b0d3d1d42624f26c15cd4b0130f", "mcpdev80/baseharbor#1781@f271ebde70ddc342d700f811f9250cf93e863794"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1738", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/round-5-rebase.md", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md", "https://github.com/mcpdev80/baseharbor/pull/1783"]
 ---
 
-- [ ] t-20261121-destroy-authority-stamp · installation.destroy authorization assertion runs on a stamped context #task #release/v0-4-28 #status/planned #view/ready #area/cli #kind/bug
+- [ ] t-20261121-destroy-authority-stamp · installation.destroy authorization assertion runs on a stamped context #task #release/v0-4-28 #status/active #view/active #area/cli #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **PR:** [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
-    **Prerequisites accepted**  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1738), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/round-5-rebase.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md)  
+    **PR:** [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1738), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle4-2026-11-21/destroy-authority-stamp/round-5-rebase.md), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle5-2026-11-22/operator-auth-helper/carrier-census-1737-1738-1740-1741.md), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1783)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261120-cli-operator-entrypoints](t-20261120-cli-operator-entrypoints.md)  
 **Priority:** high  
-**PRs:** [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783)  
+**PRs:** [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -140,3 +140,8 @@ run 45043343935 cli-2 137272473729 failt core_installation_runtime_test.go:375 '
 #1738 frischer additiver head 1a1e5db4 = EXAKT develop b27b2ebe (ancestry bestaetigt, kein recut-duplet von #1750). Hosted run 45047625743 AKTIV ohne fail; data-caps cells laufen (shared #1783/237 gate). Independent REVIEW auf 1450c201 gepolst, verdict bei terminal. class-C destroy auth-context (:375) test-only im diff.
 
 #1738 run 45047625743 TERMINAL rot: native docker 137285628372 + podman 137285628347 (:edge broker = #1770 prereq) + selected docker 137286054786 + podman 137286054823 (footprint record-dep/parity = #1783 prereq). ALLE reds = SHARED prereqs, NICHT #1738. Own change (core_installation_runtime_test.go operator-context :375, CLI shard) ist getrennt zu reviewen. Kein merge auf CLI-shard alone; merge NACH #1770+#1783 in develop + own review. develop b27b2ebe.
+
+## Merge and verification reconciliation — 2026-12-14
+
+- The authority test and its catalog binding are already on develop through [Core #1738](https://github.com/mcpdev80/baseharbor/pull/1738) at merge `ef73b50b6aee3dea8d4badf347c264daefa3d064` and [Core #1781](https://github.com/mcpdev80/baseharbor/pull/1781) at merge `6930872c540df0ce482194cf4fa8ce1b58a5c9a1`. Both merges are ancestors of current develop. The operator allowlist work in [Core #1783](https://github.com/mcpdev80/baseharbor/pull/1783) merged into its historical integration branch and remains linked as evidence.
+- Focused local tests on Core head `d08a35885041f3fc0c570b12b403a501d54df4f6` passed. The cleanup test reached the production authorization boundary and reported the explicit `authenticated` admitting mode. The destruction-planner test admitted the confirmed scope and rejected missing consent with `impact-confirmation-required`. The card remains open while the final hosted acceptance evidence is reconciled. The earlier red runs remain part of the record.
