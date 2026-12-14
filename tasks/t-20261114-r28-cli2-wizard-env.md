@@ -8,12 +8,12 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: planned
 kanban_summary: "Environment setup wizards. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
 kanban_title: 0428-066 · Env setup wizards
 priority: high
-depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-env-delete, t-20261114-r28-cli2-org-env]
+depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-env-delete, t-20261114-r28-cli2-org-env, t-20261214-environment-wizard-native-admission]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1999"]
 sources: []
@@ -25,17 +25,19 @@ kanban_scope: ["Environment wizard and app setup behavior in the existing Core P
 kanban_acceptance: ["Verify and complete the existing environment wizard and app setup candidate. Require authorization consistent with the configured target and environment before any mutation, independent audit policy, stable environment identity, safe cancellation, and explicit delete-data consent.", "Keep shared command registration, machine coverage, and generated CLI material under 0428-069 ownership.", "Use the existing required Go and Docker/rootless Podman routes with exact candidate evidence. Preserve independent review and protected same-PR admission."]
 ---
 
-- [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999)  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-environment-wizard-native-admission](t-20261214-environment-wizard-native-admission.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** waiting  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md)  
+**Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md), [t-20261214-environment-wizard-native-admission](t-20261214-environment-wizard-native-admission.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Priority:** high  
 **PRs:** [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999)  
