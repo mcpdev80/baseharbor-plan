@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "The Trusted Plan resolves the three new environment wizard sources in BaseHarbor #1999 when their exact candidate is…"
 kanban_title: "0428-437 · bind admitted wizard sources"
 priority: high
@@ -19,23 +19,24 @@ prs: [mcpdev80/baseharbor#2022]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#2022@4bf66e9788203cad7b2801616479d9a831a1ef11"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49275031610", "https://github.com/mcpdev80/baseharbor/commit/ad3b11eaed08c5935bb2942ba8fccc6bc8426993"]
 ---
 
-- [ ] t-20261214-environment-wizard-native-admission · CI binds exact admitted wizard sources to Docker and Podman data checks #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261214-environment-wizard-native-admission · CI binds exact admitted wizard sources to Docker and Podman data checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2022](https://github.com/mcpdev80/baseharbor/pull/2022)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49275031610), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ad3b11eaed08c5935bb2942ba8fccc6bc8426993)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
 **Required by:** [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2022](https://github.com/mcpdev80/baseharbor/pull/2022)  
 **Source:** 
