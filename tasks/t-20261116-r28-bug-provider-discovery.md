@@ -28,8 +28,7 @@ kanban_followup_needed: ""
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329), [proof 2](https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0), [proof 3](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830), [proof 4](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1880), [proof 6](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47603703347), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/48432471381)  
     <!-- /generated:card -->
 
