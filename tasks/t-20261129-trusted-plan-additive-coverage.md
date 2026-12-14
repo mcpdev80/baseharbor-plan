@@ -47,7 +47,7 @@ evidence:
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-trusted-ha-native-registration](t-20261214-trusted-ha-native-registration.md)  
-**Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md)  
+**Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md), [t-20261214-unified-cli-ha-catalog-admission](t-20261214-unified-cli-ha-catalog-admission.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915), [baseharbor#2030](https://github.com/mcpdev80/baseharbor/pull/2030)  

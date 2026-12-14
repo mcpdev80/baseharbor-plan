@@ -11,7 +11,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 3 |
-| review | 0 |
+| review | 1 |
 | wait | 3 |
 | blocked | 2 |
 | ready | 2 |
@@ -25,12 +25,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
-| [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md) | CLI redesign: Register unified command tree | active | high | — | [t-20261114-r28-cli2-app-data](../tasks/t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](../tasks/t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](../tasks/t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](../tasks/t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](../tasks/t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](../tasks/t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](../tasks/t-20261114-r28-cli2-wizard-platform.md), [t-20261214-unified-cli-trusted-admission](../tasks/t-20261214-unified-cli-trusted-admission.md) | [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028) |
+| [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md) | CLI redesign: Register unified command tree | active | high | — | [t-20261114-r28-cli2-app-data](../tasks/t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](../tasks/t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](../tasks/t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](../tasks/t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](../tasks/t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](../tasks/t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](../tasks/t-20261114-r28-cli2-wizard-platform.md), [t-20261214-unified-cli-trusted-admission](../tasks/t-20261214-unified-cli-trusted-admission.md), [t-20261214-unified-cli-ha-catalog-admission](../tasks/t-20261214-unified-cli-ha-catalog-admission.md) (open) | [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028) |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261214-unified-cli-ha-catalog-admission](../tasks/t-20261214-unified-cli-ha-catalog-admission.md) | Bind CLI admission to the trusted HA catalog | review | high | — | [t-20261129-trusted-plan-additive-coverage](../tasks/t-20261129-trusted-plan-additive-coverage.md), [t-20261214-unified-cli-trusted-admission](../tasks/t-20261214-unified-cli-trusted-admission.md) | [baseharbor#2031](https://github.com/mcpdev80/baseharbor/pull/2031) |
 
 ## Waiting for resources
 
@@ -58,7 +60,7 @@ None.
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 12 open, 433 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 13 open, 433 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
