@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: Allow a product PR to register coverage for the exact source paths it changes. The Trusted Plan must require every focused gate…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
-depends_on: []
+depends_on: [t-20261214-trusted-ha-native-registration]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910, mcpdev80/baseharbor#1915]
 sources: []
@@ -36,13 +36,15 @@ evidence:
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-trusted-ha-native-registration](t-20261214-trusted-ha-native-registration.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1915), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261214-trusted-ha-native-registration](t-20261214-trusted-ha-native-registration.md)  
 **Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md)  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915)  
