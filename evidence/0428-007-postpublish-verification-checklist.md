@@ -28,6 +28,9 @@ links below are the contract sources consulted for this checklist.
 - Post-publication-only input: the actual pushed tag name/object and the resolved
   full commit SHA on the remote, plus the remote `main` history after promotion.
   None of these exist before 0428-004 executes.
+- Record the qualified promotion PR head and the tagged `main` commit separately.
+  A squash merge may produce different commit SHAs. Verify equality of their
+  source trees using the successful exact-head qualification manifest.
 
 ## 2. GitHub Release and artifacts
 
@@ -46,11 +49,13 @@ links below are the contract sources consulted for this checklist.
 
 - Source: audit §13; releases.md "Release artifacts" (verification commands);
   release.yml (`sha256sum --strict -c checksums.txt`, re-download `cmp`).
-- Expected evidence: `sha256sum -c checksums.txt --ignore-missing` passes for both
-  downloaded archives; `baha version` of the extracted binary reports the expected
-  version/commit matching the tag SHA; release notes identify the intended
-  immutable source inputs (candidate SHA and `docs/releases/v0.4.28.demo-ref`
-  Demo SHA when that file exists at the tag).
+- Expected evidence: download both Linux archives and `checksums.txt`. The
+  checksum file must match the one from the successful qualification run, and
+  `sha256sum --strict -c checksums.txt` must pass for both archives. The extracted
+  binary must report version `0.4.28` and the qualified promotion PR head SHA
+  recorded in `qualified-release.json` when run with `baha version -o json`.
+  Record the tagged commit from step 1 and the exact Demo SHA from
+  `docs/releases/v0.4.28.demo-ref` alongside that source SHA.
 - Post-publication-only input: the actual downloaded archive bytes and their
   checksums; the binary's embedded version/commit output.
 
@@ -69,6 +74,10 @@ links below are the contract sources consulted for this checklist.
   ([0427-010 card](../tasks/t-20261017-release-0-4-27-verify.md),
   round-2 evidence) requires any label/source mismatch to be recorded as a genuine
   Owner decision, not silently accepted.
+- Compare the published runtime index digest to the digest in the qualification
+  manifest and verify the revision of each Linux platform image against the
+  qualified promotion PR head. Verify the publication attestation against the
+  tagged commit and the release workflow selected from that tag.
 - Post-publication-only input: the actual GHCR digests/manifests for the new
   version tag and its attestations, available only after the release workflow runs.
 
