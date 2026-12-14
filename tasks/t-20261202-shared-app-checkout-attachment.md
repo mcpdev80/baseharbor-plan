@@ -39,6 +39,7 @@ kanban_followup_needed: ""
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-cli-attachment-required-checks](t-20261214-cli-attachment-required-checks.md)  
+**Required by:** [t-20261214-remote-checkout-attachment](t-20261214-remote-checkout-attachment.md)  
 **Priority:** normal  
 **PRs:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
