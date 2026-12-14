@@ -6,14 +6,14 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: Close the confirmed env-destroy coverage gap so changes to cmd/baha/applicationproviderauthorization.go and…
 kanban_title: 0428-430 · impact-consent env-destroy
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2003]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,19 +23,19 @@ card_number: 0428-430
 card_short_title: impact-consent env-destroy
 ---
 
-- [ ] t-20261211-impact-consent-gate-source-mapping · 0428-430 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
+- [ ] t-20261211-impact-consent-gate-source-mapping · 0428-430 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44961334018)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -76,3 +76,4 @@ Close the confirmed env-destroy coverage gap so changes to `cmd/baha/application
 
 - 2026-12-11: Created as the follow-up disposition of 0428-226 after PR #1627 merged and keeper #2 was resolved in #1627 as a test-expectation fix. The remaining confirmed coverage gap is the missing source-to-gate mapping for `cmd/baha/application_provider_authorization.go` and `internal/application/provider_preferences.go` against the existing Docker and rootless Podman coreless-lifecycle gates.
 - 2026-12-11: Technical review approved both production paths as qualifying changes for the source mappings, together with the focused Planner regressions. Acceptance continues to require passing live Docker and rootless Podman executions on the same product candidate head.
+- 2026-12-14: [Core #2003](https://github.com/mcpdev80/baseharbor/pull/2003) is the existing product PR. A [candidate for review](https://github.com/mcpdev80/baseharbor/commit/3dc201507e57e7200a4267fb3c5d4965b9a1c91b) was prepared against the earlier develop base `d8454d9b7a07587effda9adabc5ae57b90f40960`. Its focused Planner tests passed locally. The product PR continues to await reconciliation with current develop and the required approval for that exact base and head. No Docker or Podman acceptance is claimed for the review candidate.
