@@ -32,8 +32,6 @@ kanban_followup_needed: ""
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-cli-attachment-required-checks](t-20261214-cli-attachment-required-checks.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1388), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1937), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1969), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1978)  
     <!-- /generated:card -->
 
