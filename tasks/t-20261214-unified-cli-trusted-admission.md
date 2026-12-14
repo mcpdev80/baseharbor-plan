@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 priority: high
 depends_on: [t-20261214-pre-admission-catalog-test-fixtures]
 repos: [mcpdev80/baseharbor]
@@ -17,23 +17,25 @@ prs: [mcpdev80/baseharbor#2027]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2027@adeab8be90289a4c9c6b0fc86cefbbe30734a42f"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49325076726/job/151780446661", "https://github.com/mcpdev80/baseharbor/commit/d6791cebb85cc4319e60b5f51afb12c29a0f3ce5"]
 kanban_title: 0428-440 · Qualify unified CLI changes
 ---
 
-- [ ] t-20261214-unified-cli-trusted-admission · Qualify the exact unified CLI change #task #release/v0-4-28 #status/review #view/review #area/ci #kind/task
+- [x] t-20261214-unified-cli-trusted-admission · Qualify the exact unified CLI change #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2027](https://github.com/mcpdev80/baseharbor/pull/2027)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49325076726/job/151780446661), [proof 2](https://github.com/mcpdev80/baseharbor/commit/d6791cebb85cc4319e60b5f51afb12c29a0f3ce5)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2027](https://github.com/mcpdev80/baseharbor/pull/2027)  
 **Source:** 
