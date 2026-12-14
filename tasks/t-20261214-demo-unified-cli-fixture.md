@@ -9,7 +9,7 @@ version: ""
 parent: ""
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 priority: high
 depends_on: [t-20261114-r28-cli2-cli-integration]
 repos: [mcpdev80/baseharbor-demo]
@@ -22,15 +22,14 @@ evidence: []
 kanban_title: 0428-447 · Pair Demo with the unified CLI
 ---
 
-- [ ] t-20261214-demo-unified-cli-fixture · Pair Demo with the unified CLI #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/ci #kind/bug
+- [ ] t-20261214-demo-unified-cli-fixture · Pair Demo with the unified CLI #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Priority:** high  
