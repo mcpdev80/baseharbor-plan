@@ -14,11 +14,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 4 |
+| ready | 3 |
 | queued | 26 |
 | waiting | 176 |
 | backlog | 10 |
-| closed | 661 |
+| closed | 662 |
 
 ## Active
 
@@ -53,13 +53,12 @@ None.
 | [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) | Acceptance: prove two workstations share one authoritative deployment | ready | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md), [t-20261018-r27-maintenance-client](../tasks/t-20261018-r27-maintenance-client.md), [t-20261018-r27-public-surfaces](../tasks/t-20261018-r27-public-surfaces.md), [t-20261018-r27-stage-versions](../tasks/t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](../tasks/t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-access](../tasks/t-20261022-r27-ci-access.md) | — |
 | [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md) | CLI redesign: Environment setup wizards | ready | high | — | [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](../tasks/t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](../tasks/t-20261114-r28-cli2-org-env.md), [t-20261214-environment-wizard-native-admission](../tasks/t-20261214-environment-wizard-native-admission.md), [t-20261214-pre-admission-catalog-test-fixtures](../tasks/t-20261214-pre-admission-catalog-test-fixtures.md) | [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999) |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
-| [t-20261211-impact-consent-gate-source-mapping](../tasks/t-20261211-impact-consent-gate-source-mapping.md) | 0428-430 · CI: impact-consent env-destroy source-to-gate mapping | ready | high | — | [t-20261214-native-minima-candidate-replay](../tasks/t-20261214-native-minima-candidate-replay.md) | [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003) |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 15 open, 427 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 14 open, 428 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
