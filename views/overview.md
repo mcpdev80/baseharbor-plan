@@ -10,13 +10,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 4 |
+| active | 3 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
 | ready | 4 |
 | queued | 26 |
-| waiting | 174 |
+| waiting | 175 |
 | backlog | 10 |
 | closed | 674 |
 
@@ -26,7 +26,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) | Authenticate Config Matrix fixtures | active | high | — | [t-20261214-static-fixture-exact-routing](../tasks/t-20261214-static-fixture-exact-routing.md) (open) | — |
 | [t-20261214-static-fixture-exact-routing](../tasks/t-20261214-static-fixture-exact-routing.md) | Route static fixture changes | active | high | — | — | [baseharbor#2036](https://github.com/mcpdev80/baseharbor/pull/2036) |
 
 ## Ready for review
