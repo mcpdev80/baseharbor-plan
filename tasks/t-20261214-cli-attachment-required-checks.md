@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "The Trusted Plan resolves the exact checkout attachment patch in BaseHarbor #1969 and selects its required Go CLI contract…"
 kanban_title: "0428-436 · bind CLI attachment tests"
 priority: high
@@ -19,23 +19,24 @@ prs: [mcpdev80/baseharbor#2021]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#2021@30c5d3ddc9ca2b82555a1b7d076f94b910319214"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49272213945", "https://github.com/mcpdev80/baseharbor/commit/0749be14cd1a242ea4b2e8971ee7c999935f6773"]
 ---
 
-- [ ] t-20261214-cli-attachment-required-checks · CI binds exact checkout attachment to its required CLI tests #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261214-cli-attachment-required-checks · CI binds exact checkout attachment to its required CLI tests #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2021](https://github.com/mcpdev80/baseharbor/pull/2021)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49272213945), [proof 2](https://github.com/mcpdev80/baseharbor/commit/0749be14cd1a242ea4b2e8971ee7c999935f6773)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2021](https://github.com/mcpdev80/baseharbor/pull/2021)  
 **Source:** 
