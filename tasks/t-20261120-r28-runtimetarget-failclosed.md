@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["internal/observability/registry.go", "internal/observability/provider_registration.go"]
-kanban_acceptance: ["Validate runtime:// ownership in registration context. Require the parsed owner to equal OwnerApplication exactly. Reject empty targets and runtime targets with a missing owner, malformed format or foreign owner.", "Cover a valid owned runtime target, missing owner, malformed runtime target, foreign owner and bare host:port compatibility for Telemetry, Logs and Tempo. Bare host:port is an external endpoint only.", "Use the existing PR · Affected Go packages check for ./internal/observability. With 0428-078 merged, keep source edits serialized across 0428-189–194 and confirm ownership before starting 0428-190 source edits while 0428-194 is active."]
+kanban_scope: ["internal/observability/registry.go", "internal/observability/provider_registration.go", "internal/application/runtime_observability.go", "internal/identityprovider/keycloak_realization.go", "cmd/baha/app_identity_dashboard_status_test.go"]
+kanban_acceptance: ["Validate runtime:// ownership in registration context. Compare the parsed runtime project to the verified project bound to the exact OwnerApplication. Reject empty targets and runtime targets with a missing owner, malformed format or foreign owner.", "Cover a valid owned runtime target, missing owner, malformed runtime target, foreign owner and bare host:port compatibility for Telemetry, Logs and Tempo. Bare host:port is an external endpoint only.", "Use the existing PR · Affected Go packages and any existing gates selected by the two production callers. Keep registry edits serialized across 0428-189–194."]
 ---
 
 - [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/active #view/active #kind/bug
@@ -49,13 +49,13 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 ## Acceptance
 
 1. Reject an empty target. In provider registration, apply
-   `ParseRuntimeTarget` only to `runtime://` targets and require the parsed
-   owner to equal the registration context's `OwnerApplication` exactly.
+   `ParseRuntimeTarget` only to `runtime://` targets. Require its project to
+   match the project's runtime evidence and require the owner in that evidence
+   to equal the registration context's `OwnerApplication` exactly.
    Reject a missing owner, malformed runtime target or foreign owner.
    Return an error that identifies the rejection reason.
 2. Accept bare `host:port` for existing Telemetry, Logs and Tempo
-   registrations as an external endpoint only. Runtime ownership proof
-   comes from matching the parsed runtime owner to `OwnerApplication`.
+   registrations as an external endpoint only.
 3. Focused registration regressions cover successful registration of an
    owned runtime target, rejection of a missing owner, malformed runtime
    target and foreign owner, and bare `host:port` compatibility for
@@ -82,6 +82,11 @@ schema.
 
 `internal/observability/registry.go`,
 `internal/observability/provider_registration.go` and their focused tests.
+`internal/application/runtime_observability.go` and
+`internal/identityprovider/keycloak_realization.go` supply the verified owner
+and project at their existing registration calls.
+`cmd/baha/app_identity_dashboard_status_test.go` supplies the same proof in
+its two existing dashboard fixtures.
 Do NOT restructure registryPath and do NOT add target-uid/root fields - that
 schema work is the owner 0428-078 card (see [Read-only start and source-edit gate](#read-only-start-and-source-edit-gate)).
 
@@ -94,9 +99,11 @@ schema questions and the minimal regressions and CI route.
 
 The prerequisite merge of 0428-078 is recorded on that card. Cards
 0428-189–194 share the source-edit gate and proceed one writer at a time.
-With [0428-194](t-20261120-r28-prune-key-too-coarse.md) active, 0428-190 stays
-read-only until ownership of the source-edit lane is clear and 0428-190 has
-the lane.
+With [0428-194](t-20261120-r28-prune-key-too-coarse.md) accepted and integrated
+through Core [#2016](https://github.com/mcpdev80/baseharbor/pull/2016), this
+card owns the next registry edit. The two production callers and the existing
+CLI fixture supply transient proof through the registration context. The
+`SignalSource` schema and registry path remain governed by 0428-078.
 
 
 ## Cross-reference (bughunt-hv26 F2, by-design, no new card)
