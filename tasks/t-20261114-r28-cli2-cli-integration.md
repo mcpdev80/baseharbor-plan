@@ -21,8 +21,8 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["@read-only"]
-kanban_acceptance: ["Pin Core develop and map the existing legacy command paths and flags to their handlers, safety boundaries, proposed destinations, and existing check routes.", "Keep app-data and environment-wizard entries pending until 0428-064 and 0428-066 are accepted. Require a reviewed candidate for shared registration, help, completion, command indexes, and machine parity."]
+kanban_scope: ["Shared Core command tree and compatibility registration", "Help, completion, generated command indexes and dedicated CLI and machine parity tests", "Existing source and test selection for the changed registrations"]
+kanban_acceptance: ["Use the completed routing inventory and accepted app-data and environment-wizard handlers to register the unified command tree.", "Preserve the behavior, authorization, consent, and structured results of supported legacy invocations. Give every registered command and flag an explicit disposition.", "Verify canonical and compatibility routes, CLI and machine parity, completion, generated help and indexes, and the existing required Go and selected native runtime checks on one exact candidate."]
 ---
 
 - [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
@@ -68,6 +68,14 @@ The read-only CLI routing baseline was completed on Core `8141ea8f3096624db20278
 - **Registration mismatches.** `app maintenance` is implemented in `cmd/baha/app_maintenance_client.go:31` but is not registered in `cmd/baha/commands.go`, `cmd/baha/app.go`, the 185-path golden surface or the 187-row generated reference; it is therefore an unresolved owner-reserved registration mismatch, not a current integrated command. Completion still hard-codes `dev/test/prod` at `cmd/baha/completion.go:84-89`, and the completed audit also records that `baha use` and `baha target activate` persist the same selection while the proposed `context use` routing collides with that existing behavior. These are audit findings for the later integration, not authorization to edit shared registration now.
 
 Seven prerequisites are integrated. [0428-064](t-20261114-r28-cli2-app-data.md) is accepted on Core [`1491aabd45c4336e396576c2109c78074858ef3c`](https://github.com/mcpdev80/baseharbor/commit/1491aabd45c4336e396576c2109c78074858ef3c). Comparing its integrated help snapshot with the routing baseline leaves the same 185 command paths. Only the existing `baha app secret`, `baha app secret list`, and `baha app secret set` help sections changed. The command registration, completion, and machine coverage source files are identical to the routing baseline. Product integration still requires acceptance of [0428-066](t-20261114-r28-cli2-wizard-env.md). Keep the compatibility aliases documented in the inventory through the agreed period.
+
+## Verified prerequisites and implementation scope
+
+[Core #2024](https://github.com/mcpdev80/baseharbor/pull/2024) supplies the accepted app-data and TLS work. [Core #1999](https://github.com/mcpdev80/baseharbor/pull/1999) supplies the accepted environment wizard and application association handlers at [Develop `c2685fef`](https://github.com/mcpdev80/baseharbor/commit/c2685fef3ece40b99f0b004effa91f983ca39fa6). The read-only routing inventory remains the baseline for the product work.
+
+Use the existing command and operation implementations for canonical paths and their compatibility routes. Preserve the existing structured result and authorization semantics where multiple legacy routes share a proposed destination. The local workload and consent classification must follow the actual operation when its command path changes. The per-terminal context and the persisted Target selection retain their separate behavior during compatibility.
+
+Keep this product change in one Core PR for the shared CLI and machine registration, completion, help, generated indexes and tests. The approved environment-destroy disposition in this card owns its semantic command registration and selected parity checks. The already accepted handler behavior and release workflows stay with their existing owners.
 
 ## Compatibility dispositions
 
