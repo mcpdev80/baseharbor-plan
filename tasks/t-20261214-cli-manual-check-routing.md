@@ -1,0 +1,47 @@
+---
+id: t-20261214-cli-manual-check-routing
+card_number: "0428-448"
+card_short_title: Route CLI manual checks
+type: task
+areas: [ci]
+release: v0.4.28
+version: ""
+parent: ""
+owner: ""
+kanban_status: active
+kanban_lane: active
+priority: normal
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+kanban_title: 0428-448 · Route CLI manual checks
+---
+
+- [ ] t-20261214-cli-manual-check-routing · Route CLI manual checks #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+    <!-- generated:card -->
+    **Priority:** normal  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** active  
+**Release:** [v0.4.28](../releases/v0.4.28.md)  
+**Depends on:** none  
+**Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md)  
+**Priority:** normal  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal and scope
+
+Route the manual page and GoReleaser snapshot configuration through the existing CLI package and documentation checks. The trusted base currently leaves both paths unresolved. Scope the rule to the two exact files and preserve rejection of unrelated unclassified paths.
+
+## Required checks and acceptance
+
+- **Test binding** — Existing PR planner validation. `MappingTests.test_manual_and_snapshot_packaging_select_docs_and_cli_checks` checks both exact paths. `MappingTests.test_unrelated_manpage_does_not_inherit_manual_routing` proves that other unknown files remain unresolved.
+- Require the selected planner and policy checks, the aggregate required check, and a verified merge tree. The manual implementation separately verifies both Linux archive contents and the installed manual.
