@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
-kanban_scope: ["internal/observability/provider_registration.go", "internal/observability/registry.go", "internal/observability/registry_test.go"]
+kanban_scope: ["internal/observability/provider_registration.go", "internal/observability/registry.go", "internal/observability/registry_test.go", "internal/identityprovider/keycloak_legacy_migration_integration_test.go"]
 kanban_acceptance: ["Reject a same-(ID, provider) registration whose existing non-empty OwnerApplication differs from the incoming owner, returning an error; do not silently skip it.", "Make the registration mutation atomic on that owner conflict: if legacy or pre-target rebooking ran before the conflict, leave the persisted registry byte-for-byte unchanged. Add TestRegisterProviderSignalsOwnerConflictRollsBackRebooking in registry_test.go; seed a rebookable legacy entry and a conflicting owner entry, invoke registration, and assert both the error and unchanged registry contents.", "Test binding (normal auto-discovery): package github.com/mcpdev80/baseharbor/internal/observability; isolate BASEHARBOR_STATE_DIR with t.TempDir(). Go changes on pull_request events opened, synchronize, reopened, ready_for_review, or converted_to_draft against develop select PR · Affected Go packages (pr_affected_go), which runs scripts/pr-unit-database.sh affected. Record the selected check and actual result at the exact Core candidate SHA. No per-test catalog or new check is needed.", "The registry.go edits are serialized after 0428-190, 0428-193, and 0428-194, in that order. Keep the 0428-078 target/state-root schema unchanged."]
 ---
 
@@ -56,6 +56,14 @@ base witnessed against develop `f5ce95afce1cfec053dd7717ed05e89bfe153535`.
 ## Boundaries
 
 internal/observability/provider_registration.go, internal/observability/registry.go, and internal/observability/registry_test.go. Keep the 0428-078 target/state-root schema unchanged. Serialize registry writes after 0428-190, 0428-193, and 0428-194, in that order.
+
+The existing caller regression in
+`internal/identityprovider/keycloak_legacy_migration_integration_test.go`
+expected a rejected registration to persist the legacy rebooking. Update
+that one test for the rollback decision. Verify the unchanged persisted
+registry on collision and retain the successful rebooking, listing and
+removal assertions under a successful registration. The same affected Go
+check covers both the observability and identity provider packages.
 
 ## Current post-078 reconciliation (2026-12-13)
 
