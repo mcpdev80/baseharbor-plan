@@ -28,8 +28,6 @@ kanban_followup_needed: "Await an authorized Core integration SHA and run author
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-targeted-full-destroy-runtime](t-20261214-targeted-full-destroy-runtime.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384)  
     <!-- /generated:card -->
 
