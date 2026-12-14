@@ -23,7 +23,7 @@ kanban_title: 0429-020 · WSL2 Dev Remote journey
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
+    **Needs:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

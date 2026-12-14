@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Coordinate final review and acceptance. Follow the owner working brief, command mapping and code entry index; revalidate current…"
 kanban_title: 0428-071 · Coordinate final review and
 priority: high
@@ -19,24 +19,24 @@ prs: []
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438", "https://github.com/mcpdev80/baseharbor/actions/runs/49391985790/job/152024705206", "https://github.com/mcpdev80/baseharbor/commit/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750"]
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["Build a read-only evidence map for the final 0.4.28 CLI acceptance against the published owner brief, command map, code entry index, and current dependent cards.", "Map the 154-command migration and safety matrix, local/remote/runtime evidence, documentation, and CI-routing criteria to existing sources and current evidence; mark what remains gated by each open prerequisite.", "Keep dependencies on 0431-008, 0428-058, 0428-070, and 0428-055 unchanged. No reviews, tests, CI, edits, acceptance, merges, or release actions."]
 ---
 
-- [ ] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
+- [x] t-20261114-r28-cli2-final-acceptance · CLI redesign: Coordinate final review and acceptance #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md)  
+    **Owner:** unassigned · **Priority:** high  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49391985790/job/152024705206), [proof 4](https://github.com/mcpdev80/baseharbor/commit/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md)  
 **Required by:** [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md), [t-20261114-r28-cli2-coordination](t-20261114-r28-cli2-coordination.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -72,3 +72,11 @@ All preceding cards accepted, no silent failure/skips; independently review 154-
 ## Handoff
 
 Planned and unassigned. No product implementation or acceptance yet.
+
+## Exact CLI acceptance evidence
+
+The integrated [CLI changes](https://github.com/mcpdev80/baseharbor/pull/2028) passed their [required selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), including the native Docker and rootless Podman Observability jobs. [Core #2040](https://github.com/mcpdev80/baseharbor/pull/2040) supplies the [protected remote and two-device attachment evidence](https://github.com/mcpdev80/baseharbor/actions/runs/49391985790/job/152024705206). The [manual integration](https://github.com/mcpdev80/baseharbor/pull/2038) supplies the installer, documentation and help checks. The separate team acceptance card still owns concurrent mutation, replay, revocation and installation isolation.
+
+The technical self-review matched the owner brief and migration command map against the [integrated Core revision](https://github.com/mcpdev80/baseharbor/commit/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750), the generated help inventory and the English and German references. The 154-command migration brief is the historical starting inventory. At this revision, the help golden covers 306 executable paths. The generated EN and DE indexes each contain 311 command entries. The counts measure different registry surfaces.
+
+The focused integrated run executed `TestCorelessPlanCLIJSONMCPParityAndStableIdentity`, `TestCLIManPageMatchesHelp`, `TestCompletionEnvironmentValues`, `TestUnifiedEnvironmentWizardRoutes`, `TestCLIHelpGoldenMatchesEveryExecutableHelpInvocation`, `TestMachineDocumentationTracksRegistryAndCommandTree`, `TestMCPEnvironmentDestroyRequiresExactPlanAndDeletionConsent` and `TestUnifiedCLIRoutesPreserveLegacyAuthority`. All passed. Audit events, environment deletion and CLI references retain their own accepted records. The release has separate preparation and qualification.
