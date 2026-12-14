@@ -9,13 +9,13 @@ version: ""
 parent: v0.4.28
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Unify app data and TLS. Follow the owner working brief, command mapping and code entry index; revalidate current develop and the…"
 kanban_title: 0428-064 · Unify app data and TLS
 priority: high
 depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-identity-secrets, t-20261214-app-secret-native-qualification]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2024]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -25,21 +25,21 @@ kanban_scope: ["Existing app-data and TLS handlers and focused regression tests"
 kanban_acceptance: ["Reconcile the existing candidate with the approved app-data contract. Persist optional arbitrary secret types in managed storage and verify their actual readback. Keep selection and default masking compatible, and require the existing human reveal authorization for value output.", "Verify invalid TLS inputs fail before writes and a failed private-key write restores the previous pair.", "Preserve the shared CLI registration and generated inventory under 0428-069. Route changed behavior and focused regressions through existing checks."]
 ---
 
-- [ ] t-20261114-r28-cli2-app-data · CLI redesign: Unify app data and TLS #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-app-data · CLI redesign: Unify app data and TLS #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-app-secret-native-qualification](t-20261214-app-secret-native-qualification.md)  
+    **PR:** [baseharbor#2024](https://github.com/mcpdev80/baseharbor/pull/2024)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-identity-secrets](t-20261114-r28-cli2-identity-secrets.md), [t-20261214-app-secret-native-qualification](t-20261214-app-secret-native-qualification.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2024](https://github.com/mcpdev80/baseharbor/pull/2024)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -90,3 +90,5 @@ does not satisfy that requirement. Reuse managed TLS validation and the
 existing reveal authorization and audit paths. Preserve shared registration
 and generated inventories for 0428-069 and keep ongoing work on one
 product PR when the reconciled candidate is ready.
+
+The reconciled product is open as [BaseHarbor #2024](https://github.com/mcpdev80/baseharbor/pull/2024). The [focused OpenBao backup witness](https://github.com/mcpdev80/baseharbor/actions/runs/49276822261) was requested on integration `a0f63ea5558122005fab248837fc5fb13fe870cd`. The draft remains pending exact protected admission and complete qualification.
