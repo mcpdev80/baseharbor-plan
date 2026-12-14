@@ -81,6 +81,32 @@ Preparation is in progress on the accepted [dependency baseline](https://github.
 
 A local release rehearsal validates both v0.4.28 gate labels and resolves the historical changed paths through existing checks. It shows the v0.4.27 release-tree comparison and preservation of the Main-only evidence files. A representative local OCI archive verified the source revision and platform subjects for `linux/amd64` and `linux/arm64`. Both interactive shell wrapper tests executed locally with the shell packages used by the hosted PR job. The frozen candidate still needs its exact Demo input, hosted provenance and complete qualification.
 
-Finish the outstanding [runtime signal registration](https://github.com/mcpdev80/baseharbor/pull/2008), [checkout attachment](https://github.com/mcpdev80/baseharbor/pull/1969), [mixed provider detection](https://github.com/mcpdev80/baseharbor/pull/1880) and [consent gate binding](https://github.com/mcpdev80/baseharbor/pull/2003) through their existing checks. Resolve the recorded [app-data authorization](t-20261114-r28-cli2-app-data.md), [environment wizard hold](t-20261114-r28-cli2-wizard-env.md), [Podman diagnostic hold](t-20261130-0428-292-podman-consent-readiness.md) and [Demo pin and execution scope](t-20261129-full-destroy-candidate-consent.md) before freezing the release input.
+The [runtime target ownership](t-20261120-r28-runtimetarget-failclosed.md)
+and [signal rollback](t-20261120-r28-registerprovider-signal-failclosed.md)
+cards are accepted. Both integrations are in
+[Core Develop](https://github.com/mcpdev80/baseharbor/commit/49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49).
+A refreshed local comparison against the published v0.4.27 baseline
+retained both Main-only historical evidence files. Gate selection agreed
+on 45 checks with the historical Demo input. Final qualification still
+requires the actual paired Demo input.
 
-The dependent [signal rollback](t-20261120-r28-registerprovider-signal-failclosed.md), [two-client acceptance](t-20261018-r27-team-proof.md) and [final CLI integration](t-20261114-r28-cli2-cli-integration.md) retain their task requirements. [0428-355](t-20261129-trusted-plan-additive-coverage.md) still requires trusted native path evidence and a matching negative regression.
+The next scheduled [dependency proposal](https://github.com/mcpdev80/baseharbor/pull/2019)
+failed the [required Trusted Plan](https://github.com/mcpdev80/baseharbor/actions/runs/49206269011/job/151375276479)
+on six uncataloged production or runtime paths. The accepted update
+baseline remains Core #2017. The newer proposal has no integration or
+release evidence.
+
+Finish [checkout attachment](https://github.com/mcpdev80/baseharbor/pull/1969),
+[mixed provider detection](https://github.com/mcpdev80/baseharbor/pull/1880)
+and [consent gate binding](https://github.com/mcpdev80/baseharbor/pull/2003)
+through their existing checks. Resolve the recorded
+[app-data authorization](t-20261114-r28-cli2-app-data.md),
+[environment wizard hold](t-20261114-r28-cli2-wizard-env.md),
+[Podman diagnostic hold](t-20261130-0428-292-podman-consent-readiness.md)
+and [Demo pin and execution scope](t-20261129-full-destroy-candidate-consent.md)
+before freezing the release input.
+
+The dependent [two-client acceptance](t-20261018-r27-team-proof.md)
+and [final CLI integration](t-20261114-r28-cli2-cli-integration.md) retain
+their task requirements. [0428-355](t-20261129-trusted-plan-additive-coverage.md)
+still requires trusted native path evidence and a matching negative regression.
