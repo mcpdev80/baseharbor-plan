@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "J-Commerce has productdb (MongoDB), vectordb (pgvector Postgres), floci (local S3-compatible emulator); Wizard proposed six…"
 kanban_title: 0428-289 · Detect mixed Compose providers
 priority: high
@@ -19,23 +19,23 @@ prs: [mcpdev80/baseharbor#1880]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46011641329", "https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json", "https://github.com/mcpdev80/baseharbor/pull/1880", "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b", "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349", "https://github.com/mcpdev80/baseharbor/actions/runs/47603703347", "https://github.com/mcpdev80/baseharbor/actions/runs/48432471381"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/46011641329", "https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830", "https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json", "https://github.com/mcpdev80/baseharbor/pull/1880", "https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b", "https://github.com/mcpdev80/baseharbor/actions/runs/47264268349", "https://github.com/mcpdev80/baseharbor/actions/runs/47603703347", "https://github.com/mcpdev80/baseharbor/actions/runs/48432471381", "https://github.com/mcpdev80/baseharbor/actions/runs/49288031595/job/151660306761", "https://github.com/mcpdev80/baseharbor/actions/runs/49288031595/job/151647947518", "https://github.com/mcpdev80/baseharbor/actions/runs/49288031595/job/151648046171", "https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697884297"]
 merge_heads: ["mcpdev80/baseharbor#1880@b33ad31a404c4d8f36fc977481e98204f03ac11e"]
-kanban_followup_needed: "Record actual rootless Podman lifecycle execution through the existing release qualification."
 ---
 
-- [ ] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/planned #view/planned #area/wizard #kind/bug
+- [x] t-20261116-r28-bug-provider-discovery · Detect mixed Compose providers #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/wizard #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329), [proof 2](https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0), [proof 3](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830), [proof 4](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1880), [proof 6](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47603703347), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/48432471381)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/46011641329), [proof 2](https://github.com/mcpdev80/baseharbor/commit/357443fc5247e55429b0573f63aa488b64aafbe0), [proof 3](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/.github/workflows/ci.yml#L798-L830), [proof 4](https://github.com/mcpdev80/baseharbor/blob/357443fc5247e55429b0573f63aa488b64aafbe0/scripts/pr-gate-coverage.json), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1880), [proof 6](https://github.com/mcpdev80/baseharbor/commit/e2d6abec6ee343a7acb40c553b129eba4c58620b), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47264268349), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/47603703347), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/48432471381), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/49288031595/job/151660306761), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/49288031595/job/151647947518), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/49288031595/job/151648046171), [proof 13](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697884297)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880)  
 **Source:** 
@@ -87,6 +87,14 @@ Run `baha app init` in original J-Commerce repository and compare Compose images
 The [Develop Podman workflow](https://github.com/mcpdev80/baseharbor/actions/runs/49291724578) selected no runtime jobs for this merge. A later integration in [BaseHarbor #1999](https://github.com/mcpdev80/baseharbor/pull/1999) descended from the #1880 merge and carried the same eight changed product and Go test files. On integration [`f62f77f8db3d788860049f627352c99d38c1bed3`](https://github.com/mcpdev80/baseharbor/commit/f62f77f8db3d788860049f627352c99d38c1bed3), the [native rootless Podman data-capabilities job](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697884297) passed `TestApplicationCapabilityLifecycleExistingCore`, `TestApplicationCapabilityLifecycleFootprintShowDigestConsent`, and `TestDestroyRealRecoveryVolumes`. The [selected Atomic Podman lifecycle job](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151699041000) also passed on that integration.
 
 A focused local run on `f62f77f8db3d788860049f627352c99d38c1bed3` passed `TestComposeDetectionDistinguishesMixedJCommerceProviders`, `TestComposeDetectionSeparatesMongoProvidersFromScrapers`, `TestNormalizeComposeSourceKeepsMixedProvidersAndConsumers`, `TestComposeDetectionKeepsScraperContradictionAmbiguous`, `TestGuidedWorkloadSelectionKeepsMixedProviderConsumers`, and `TestDetectAppProjectFiltersAmbiguousFromWorkload`. These tests check Compose classification and guided selection. The hosted jobs provide representative lifecycle coverage, while the mixed-provider fixture exercises discovery without deploying its MongoDB or S3-compatible services. Rootless Podman execution on the frozen promotion candidate remains part of release qualification.
+
+## Acceptance evidence
+
+`TestComposeDetectionDistinguishesMixedJCommerceProviders` failed on the Develop base `1491aabd45c4336e396576c2109c78074858ef3c` because the pgvector service was absent from the SQL suggestions. It passed on the accepted descendant with the pgvector, MongoDB and S3-compatible services classified separately and both scrapers kept as workloads. The [repository inspection job](https://github.com/mcpdev80/baseharbor/actions/runs/49288031595/job/151647947518) ran the uncached package suite on the #1880 integration. The previous green-test gap was the missing mixed-provider fixture.
+
+The paired native evidence uses the same three lifecycle cases. Docker executed them on the tested #1880 integration. Rootless Podman executed them on the verified #1999 descendant with identical discovery and guided-selection product and test files. This satisfies the card's integration evidence. The promotion candidate retains its existing release qualification requirements.
+
+## Earlier investigation
 
 As of 2026-12-10, work continues on the existing [PR #1880](https://github.com/mcpdev80/baseharbor/pull/1880), at head `c9f611c9d87f6605fb9654bf656f64a491af2e17`. Its exact-head [CI run 48432471381](https://github.com/mcpdev80/baseharbor/actions/runs/48432471381) completed successfully, including `PR Selected Checks`. Fachliche review disposition is **REVISE**, so follow-up remains on this same PR. No acceptance or integration is recorded. Original source: 2026-11-16 J-Commerce guided-init/apply/destroy/reset transcript supplied by Owner.
 
