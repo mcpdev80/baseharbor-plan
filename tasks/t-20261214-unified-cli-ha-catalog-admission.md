@@ -34,7 +34,7 @@ kanban_title: 0428-443 · Bind CLI to the HA catalog
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md), [t-20261214-unified-cli-trusted-admission](t-20261214-unified-cli-trusted-admission.md)  
-**Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+**Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md), [t-20261214-unified-cli-access-test-admission](t-20261214-unified-cli-access-test-admission.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2031](https://github.com/mcpdev80/baseharbor/pull/2031)  
