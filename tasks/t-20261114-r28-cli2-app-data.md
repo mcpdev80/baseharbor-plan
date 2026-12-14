@@ -13,7 +13,7 @@ kanban_lane: ready
 kanban_summary: "Unify app data and TLS. Follow the owner working brief, command mapping and code entry index; revalidate current develop and the…"
 kanban_title: 0428-064 · Unify app data and TLS
 priority: high
-depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-identity-secrets, t-20261214-app-secret-native-qualification]
+depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-identity-secrets, t-20261214-app-secret-native-qualification, t-20261214-pre-admission-catalog-test-fixtures]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2024]
 sources: []
@@ -29,14 +29,15 @@ kanban_acceptance: ["Reconcile the existing candidate with the approved app-data
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#2024](https://github.com/mcpdev80/baseharbor/pull/2024)  
-    **Prerequisites accepted**  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-identity-secrets](t-20261114-r28-cli2-identity-secrets.md), [t-20261214-app-secret-native-qualification](t-20261214-app-secret-native-qualification.md)  
+**Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-identity-secrets](t-20261114-r28-cli2-identity-secrets.md), [t-20261214-app-secret-native-qualification](t-20261214-app-secret-native-qualification.md), [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Priority:** high  
 **PRs:** [baseharbor#2024](https://github.com/mcpdev80/baseharbor/pull/2024)  
