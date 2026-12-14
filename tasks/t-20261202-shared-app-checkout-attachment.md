@@ -8,13 +8,13 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: planned
 progress_source: symphony
 kanban_summary: "An authorized second checkout can explicitly attach to the same installation's application as the first checkout. Both resolve…"
 kanban_title: 0428-423 · explicitly attach a checkout
 priority: normal
-depends_on: []
+depends_on: [t-20261214-cli-attachment-required-checks]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1969", "mcpdev80/baseharbor#1978"]
 merge_heads: ["mcpdev80/baseharbor#1978@1e21cd163e28ecfa89dc5820f0fcc9a2fb67f39a"]
@@ -28,17 +28,19 @@ kanban_acceptance: ["A second authorized checkout can explicitly attach to an ex
 kanban_followup_needed: ""
 ---
 
-- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/active #view/active #area/identity #kind/task
+- [ ] t-20261202-shared-app-checkout-attachment · Identity: explicitly attach a checkout to an existing application #task #release/v0-4-28 #status/planned #view/planned #area/identity #kind/task
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-cli-attachment-required-checks](t-20261214-cli-attachment-required-checks.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1388), [proof 2](https://github.com/mcpdev80/baseharbor/blob/develop/cmd/baha/app_repository_identity.go), [proof 3](https://github.com/mcpdev80/baseharbor/pull/1937), [proof 4](https://github.com/mcpdev80/baseharbor/pull/1969), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1978)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** planned  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261214-cli-attachment-required-checks](t-20261214-cli-attachment-required-checks.md)  
 **Priority:** normal  
 **PRs:** [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978)  
 **Source:** [baseharbor#777](https://github.com/mcpdev80/baseharbor/issues/777)
