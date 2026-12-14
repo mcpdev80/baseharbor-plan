@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: The Demo lifecycle suites execute full-destroy and observability scenarios with explicit candidate consent accepted by the…
 kanban_title: 0428-358 · preserve explicit candidate
 priority: high
@@ -19,22 +19,23 @@ prs: [mcpdev80/baseharbor-demo#189]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/pull/189", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384"]
-kanban_followup_needed: "Await an authorized Core integration SHA and run authorization for the Docker full-destroy and Podman observability gates; keep this planned until both exact-run results are available."
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor-demo#189@684fe31021e0eab69f07cb48ecde0551f2d967d1"]
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/185", "https://github.com/mcpdev80/baseharbor-demo/pull/189", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551", "https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384", "https://github.com/mcpdev80/baseharbor/actions/runs/49372365623/job/151949756549", "https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151944987534"]
 ---
 
-- [ ] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/planned #view/planned #area/demo #kind/task
+- [x] t-20261129-full-destroy-candidate-consent · Demo: preserve explicit candidate consent in lifecycle gates #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/demo #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/185), [proof 2](https://github.com/mcpdev80/baseharbor-demo/pull/189), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/47217653523), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144912817551), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47295135200/job/144913582384), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49372365623/job/151949756549), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151944987534)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** planned  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-targeted-full-destroy-runtime](t-20261214-targeted-full-destroy-runtime.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-demo#189](https://github.com/mcpdev80/baseharbor-demo/pull/189)  
 **Source:** 
@@ -98,3 +99,11 @@ Prepared for dispatch: all card dependencies accepted, no open product PR, no ac
 > The Core development pin contains the merged Demo fix. Verify Docker Full Destroy and Podman Observability on the approved Core integration with the same exact Demo pin.
 
 Acceptance remains governed by this card's acceptance criteria; this note claims no acceptance.
+
+## Exact paired runtime evidence
+
+Core integration `da87aa510b5b337284b99e00004bdf6bfe285adf` ran both affected gates with Demo `1424693feab626a2f9ad813a90054e5014558bbd`, which contains Demo #189. The Docker Full Destroy run used the verified OCI runtime candidate and passed the full fixture. Rootless Podman Observability passed as part of the selected checks for the same Core integration and Demo pin. [Docker Full Destroy](https://github.com/mcpdev80/baseharbor/actions/runs/49372365623/job/151949756549) · [Podman Observability](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151944987534) · [Demo pin verification](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151944008854)
+
+Both suites depend on the shared Guided and Lifecycle phases. Guided submits an explicit candidate and handles the exact challenge. Lifecycle uses `run_consented` for `app down`, the subsequent `up`, and the repeat `up`. Full Destroy uses it for `destroy --all --yes` and asserts installation teardown, state removal, and source and operator-held recovery preservation. Observability consumes the resulting running fixture through its own checks. The Docker log records an unconfirmed submission refused before mutation and a subsequent exact-candidate confirmation. The shared helper obtains the digest from the current invocation and passes it through `--confirm-candidate`.
+
+The current paired runtime evidence satisfies the pending verification recorded above. The release candidate still qualifies its own immutable Demo revision through the release workflow.
