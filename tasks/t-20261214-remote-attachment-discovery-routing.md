@@ -32,7 +32,6 @@ kanban_title: 0428-453 · Route discovery correction
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-remote-attachment-check-routing](t-20261214-remote-attachment-check-routing.md)  
-**Required by:** [t-20261214-remote-checkout-attachment](t-20261214-remote-checkout-attachment.md)  
 **Priority:** high  
 **PRs:** [baseharbor#2041](https://github.com/mcpdev80/baseharbor/pull/2041)  
 **Source:** 
