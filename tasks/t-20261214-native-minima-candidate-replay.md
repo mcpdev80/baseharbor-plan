@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49270521887", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
-**Required by:** [t-20261116-r28-bug-provider-discovery](t-20261116-r28-bug-provider-discovery.md), [t-20261211-impact-consent-gate-source-mapping](t-20261211-impact-consent-gate-source-mapping.md)  
+**Required by:** [t-20261116-r28-bug-provider-discovery](t-20261116-r28-bug-provider-discovery.md), [t-20261211-impact-consent-gate-source-mapping](t-20261211-impact-consent-gate-source-mapping.md), [t-20261214-environment-wizard-native-admission](t-20261214-environment-wizard-native-admission.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2020](https://github.com/mcpdev80/baseharbor/pull/2020)  

@@ -16,7 +16,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | blocked | 3 |
 | ready | 3 |
 | queued | 26 |
-| waiting | 176 |
+| waiting | 177 |
 | backlog | 10 |
 | closed | 656 |
 
@@ -26,8 +26,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261114-r28-cli2-app-data](../tasks/t-20261114-r28-cli2-app-data.md) | CLI redesign: Unify app data and TLS | active | high | — | [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-identity-secrets](../tasks/t-20261114-r28-cli2-identity-secrets.md) | — |
-| [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md) | CLI redesign: Environment setup wizards | active | high | — | [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](../tasks/t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](../tasks/t-20261114-r28-cli2-org-env.md) | [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999) |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
+| [t-20261214-environment-wizard-native-admission](../tasks/t-20261214-environment-wizard-native-admission.md) | CI binds exact admitted wizard sources to Docker and Podman data checks | active | high | — | [t-20261214-native-minima-candidate-replay](../tasks/t-20261214-native-minima-candidate-replay.md) | — |
 
 ## Ready for review
 
@@ -61,7 +61,7 @@ None.
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 17 open, 422 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 18 open, 422 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
