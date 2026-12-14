@@ -17,7 +17,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 369/447 · **Blocked:** 1 · **Waiting:** 6  
+    **Accepted tasks:** 369/448 · **Blocked:** 1 · **Waiting:** 6  
     **Blocker:** [t-20261130-0428-292-podman-consent-readiness](../tasks/t-20261130-0428-292-podman-consent-readiness.md) — Existing evidence does not establish a nonce-safe attribution of the opaque Quadlet unit or isolate the readiness cause; the Owner hold prohibits further PR ch…  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
