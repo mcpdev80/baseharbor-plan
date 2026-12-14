@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-190 · empty target accepted
 priority: ""
@@ -19,21 +19,25 @@ prs: ["mcpdev80/baseharbor#2008"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2008@c511963f4d9f842db33cf3f0f3b4ead35478d2c6"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49197931428"]
 kanban_scope: ["internal/observability/registry.go", "internal/observability/provider_registration.go", "internal/application/runtime_observability.go", "internal/identityprovider/keycloak_realization.go", "cmd/baha/app_identity_dashboard_status_test.go"]
 kanban_acceptance: ["Validate runtime:// ownership in registration context. Compare the parsed runtime project to the verified project bound to the exact OwnerApplication. Reject empty targets and runtime targets with a missing owner, malformed format or foreign owner.", "Cover a valid owned runtime target, missing owner, malformed runtime target, foreign owner and bare host:port compatibility for Telemetry, Logs and Tempo. Bare host:port is an external endpoint only.", "Use the existing PR · Affected Go packages and any existing gates selected by the two production callers. Keep registry edits serialized across 0428-189–194."]
 ---
 
-- [ ] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [x] t-20261120-r28-runtimetarget-failclosed · An empty or foreign runtime target is accepted instead of failing closed. #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#2008](https://github.com/mcpdev80/baseharbor/pull/2008)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49197931428)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#2008](https://github.com/mcpdev80/baseharbor/pull/2008)  
 **Source:** 
@@ -116,6 +120,20 @@ CLI/`up`/remote/MCP all routed through the one context override (`app_candidate_
 This card stays the owner of its own consent surface; see dossier
 `evidence/r28-welle6-2026-11-24/bughunt-hv26-candidate-consent-gate/round-1.md` (develop 3ebfb90d).
 
-## Public status update — 2026-12-13
+## Acceptance evidence — 2026-12-14
 
-[BaseHarbor PR #2008](https://github.com/mcpdev80/baseharbor/pull/2008) is open and the Trusted Plan check is blocked.
+Core [PR #2008](https://github.com/mcpdev80/baseharbor/pull/2008) merged into
+`develop` as `34f6fd98304d2152b28f2f08aa3d1f92c88f7bdc`. The integrated
+tree matches tested head `c511963f4d9f842db33cf3f0f3b4ead35478d2c6` at
+base `7442787753fd82a58a8f89968e1cc47c68eec6bb`.
+
+`TestRegisterProviderSignalsRequiresOwnershipOfTheSelectedRuntimeProject`
+covers an owned runtime target and fail-closed rejection of an empty,
+malformed or foreign target or missing ownership proof, with external
+host-and-port compatibility for Telemetry, Logs and Tempo. Verified
+application and Keycloak callers supply the proof at registration time.
+The observability production diff selected the affected Go package check,
+and the caller changes selected the runtime checks. The exact
+[Selected CI run](https://github.com/mcpdev80/baseharbor/actions/runs/49197931428)
+passed affected Go packages, Docker identity, Docker data capabilities,
+Docker and Podman observability, and the required PR Selected Checks.
