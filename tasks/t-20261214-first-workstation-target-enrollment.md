@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 priority: high
 depends_on: [t-20261214-remote-checkout-attachment]
 repos: [mcpdev80/baseharbor]
@@ -17,21 +17,24 @@ prs: [mcpdev80/baseharbor#2043]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2043@b6dd1ec2118b327fb8698131fa5029fcf5f6b88d"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49398225335/job/152045098216", "https://github.com/mcpdev80/baseharbor/commit/e607b94b98f4b894646a9b950ceb70e18c32b0b0"]
 kanban_title: 0428-454 · Register first enrolled Target
 ---
 
-- [ ] t-20261214-first-workstation-target-enrollment · Register first enrolled Target #task #release/v0-4-28 #status/active #view/active #area/cli #area/security #kind/bug
+- [x] t-20261214-first-workstation-target-enrollment · Register first enrolled Target #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/security #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2043](https://github.com/mcpdev80/baseharbor/pull/2043)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49398225335/job/152045098216), [proof 2](https://github.com/mcpdev80/baseharbor/commit/e607b94b98f4b894646a9b950ceb70e18c32b0b0)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-remote-checkout-attachment](t-20261214-remote-checkout-attachment.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2043](https://github.com/mcpdev80/baseharbor/pull/2043)  
 **Source:** 
@@ -46,3 +49,7 @@ A real invitation import on a fresh workstation verifies its owning Core, then f
 - Run the existing native workstation onboarding test with an unprivileged import context on Docker and rootless Podman. Check both separate enrolled devices, deployment, peer attachment and remote destroy.
 - Preserve the existing unauthorized and non-member Target-creation regressions and foreign-installation enrollment rejection.
 - Require the selected Core checks and verify the exact merge tree. Shared team mutation, replay, revocation and isolation remain tracked separately.
+
+## Exact integration evidence
+
+Core [#2043](https://github.com/mcpdev80/baseharbor/pull/2043) at head `b6dd1ec2118b327fb8698131fa5029fcf5f6b88d` passed the [required selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49398225335/job/152045098216), including unauthenticated first-Target import in both native workstation onboarding jobs. The protected [merge](https://github.com/mcpdev80/baseharbor/commit/e607b94b98f4b894646a9b950ceb70e18c32b0b0) has the tested tree `92009e337a0ee23a6e297043118831b5a02e27a9`. The separate team fixture remains open.
