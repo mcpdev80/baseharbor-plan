@@ -27,8 +27,7 @@ card_short_title: impact-consent env-destroy
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
+    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44961334018)  
     <!-- /generated:card -->
 

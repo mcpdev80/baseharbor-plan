@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Candidate validation uses the exact native coverage additions already admitted by the Trusted Plan. The required candidate check…
 kanban_title: "0428-435 · retain exact native minima"
 priority: high
@@ -19,21 +19,24 @@ prs: [mcpdev80/baseharbor#2020]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2020@deb52a1b6a401476590c82df63b5f05c3d74bafb"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49270521887", "https://github.com/mcpdev80/baseharbor/commit/d5219321ddc8c42a6155e0c10b7f00bb74306b9f"]
 ---
 
-- [ ] t-20261214-native-minima-candidate-replay · CI retains exact native minima in candidate validation #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261214-native-minima-candidate-replay · CI retains exact native minima in candidate validation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2020](https://github.com/mcpdev80/baseharbor/pull/2020)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49270521887), [proof 2](https://github.com/mcpdev80/baseharbor/commit/d5219321ddc8c42a6155e0c10b7f00bb74306b9f)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-provider-discovery](t-20261116-r28-bug-provider-discovery.md), [t-20261211-impact-consent-gate-source-mapping](t-20261211-impact-consent-gate-source-mapping.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2020](https://github.com/mcpdev80/baseharbor/pull/2020)  
 **Source:** 
@@ -66,3 +69,5 @@ Candidate validation uses the exact native coverage additions already admitted b
 The candidate validation failure was reproduced locally on the current Develop planner after replaying the inputs both product PRs would have following exact admission. The reproduction is planning evidence. Each product PR still requires its own live admission, CI and review.
 
 The correction in [BaseHarbor #2020](https://github.com/mcpdev80/baseharbor/pull/2020) passed the [selected PR run](https://github.com/mcpdev80/baseharbor/actions/runs/49270521887) at exact head `deb52a1b6a401476590c82df63b5f05c3d74bafb` against Develop `49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49`. Acceptance follows the [Core development process](https://github.com/mcpdev80/baseharbor/blob/49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49/docs/DEVELOPMENT_GUIDELINES.md#development-process).
+
+The delegated Maintainer accepted the green correction and merged it as [Develop commit d5219321](https://github.com/mcpdev80/baseharbor/commit/d5219321ddc8c42a6155e0c10b7f00bb74306b9f). The merge tree matches the tested integration tree. The two consuming PRs continue through their own exact-candidate checks and admissions.
