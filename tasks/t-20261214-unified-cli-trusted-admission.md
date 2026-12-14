@@ -34,7 +34,7 @@ kanban_title: 0428-440 · Qualify unified CLI changes
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
-**Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+**Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md), [t-20261214-unified-cli-ha-catalog-admission](t-20261214-unified-cli-ha-catalog-admission.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2027](https://github.com/mcpdev80/baseharbor/pull/2027)  
