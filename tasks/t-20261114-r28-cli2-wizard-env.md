@@ -8,36 +8,37 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Environment setup wizards. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
 kanban_title: 0428-066 · Env setup wizards
 priority: high
 depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-env-delete, t-20261114-r28-cli2-org-env, t-20261214-environment-wizard-native-admission, t-20261214-pre-admission-catalog-test-fixtures]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1999"]
+merge_heads: ["mcpdev80/baseharbor#1999@b902e66791b83c845e97b2a7c1bd28596568f5fc"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442"]
 kanban_scope: ["Environment wizard and app setup behavior in the existing Core PR", "Focused CLI and deployment tests", "Exact source binding to existing native checks"]
 kanban_acceptance: ["Verify and complete the existing environment wizard and app setup candidate. Require authorization consistent with the configured target and environment before any mutation, independent audit policy, stable environment identity, safe cancellation, and explicit delete-data consent.", "Keep shared command registration, machine coverage, and generated CLI material under 0428-069 ownership.", "Use the existing required Go and Docker/rootless Podman routes with exact candidate evidence. Preserve independent review and protected same-PR admission."]
 ---
 
-- [ ] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
+- [x] t-20261114-r28-cli2-wizard-env · CLI redesign: Environment setup wizards #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999)  
-    **Prerequisites accepted**  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md), [t-20261214-environment-wizard-native-admission](t-20261214-environment-wizard-native-admission.md), [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999)  
 **Source:** 
@@ -95,3 +96,11 @@ an allowed action.
 PR #1999 owns the authorization identities and policy checks for creating or renaming an environment and attaching or detaching an application. Include the exact authorization registrations and focused tests needed to exercise these handlers in #1999. [0428-069](t-20261114-r28-cli2-cli-integration.md) follows acceptance of this card and owns the unified command tree, aliases, completion, generated help and machine-interface integration. The environment destroy alias continues to delegate to the existing destructive lifecycle. [BaseHarbor machine operation registry](https://github.com/mcpdev80/baseharbor/blob/49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49/internal/machine/contract.go)
 
 Bind each write to the selected Target, environment and application identity where applicable. A rename must preserve the configured protection when the selector changes. Reuse verified host-local authority when explicit policy permits account-free operation. Exercise authenticated allow and denial, host-local allow and denial, and target and environment mismatches before mutation. Keep the existing independent source review, protected admission and native runtime checks.
+
+## Verified integration
+
+[Core #1999](https://github.com/mcpdev80/baseharbor/pull/1999) merged into Develop as [`c2685fef3ece40b99f0b004effa91f983ca39fa6`](https://github.com/mcpdev80/baseharbor/commit/c2685fef3ece40b99f0b004effa91f983ca39fa6). The merged tree matches integration `f62f77f8db3d788860049f627352c99d38c1bed3` on base `1b05df0af70efbdb9cd9faa05e220e2ce632dc8b`, qualified at head `b902e66791b83c845e97b2a7c1bd28596568f5fc`.
+
+The [selected PR run](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512) passed [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151710842991), the source and public contract checks, and all four Go unit shards. [Shard 0](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697736730) verified attachment creates the environment. [Shard 1](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697736779) verified both-selector rename protection, independent audit policy and refusal of ambiguous mutation. [Shard 2](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697736819) verified terminal consent and agent discovery.
+
+`TestEnvironmentWizardNativeRegistryAuthority` passed on [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697884233) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697884297). `TestEnvironmentDestroyNativeLifecycle` passed on [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697884256) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49302316512/job/151697884268). These checks close the dedicated wizard and authorization work. The unified command tree, completions, generated help and machine-interface integration are tracked in [0428-069](t-20261114-r28-cli2-cli-integration.md).
