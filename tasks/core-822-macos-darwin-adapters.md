@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
+    **Needs:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Make BaseHarbor's human CLI predictable for Linux developers before WSL2 and macOS work relies on that interface. Commands must…"
 kanban_title: 0428-043 · harmonize human CLI semantics
 priority: high
@@ -18,24 +18,24 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438", "https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/cli/command-index.md", "https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/de/cli/command-index.md"]
 kanban_scope: ["@read-only"]
 kanban_acceptance: ["On current develop and the owner CLI working brief/command map, inventory shipped baha command semantics by resource, Target/environment defaults, mutability, consent, and next-step guidance; distinguish observed behavior from proposed or unshipped contract.", "Record exact source paths/lines and existing safety-relevant regression coverage for destructive, remote, and target-selecting commands; list concrete contract mismatches without proposing implementation outside this card.", "Keep dependency on 0428-071 unchanged. Read-only inspection only; do not edit files, run tests or CI, accept, or merge."]
 ---
 
-- [ ] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/architecture #area/cli #area/documentation #kind/task
+- [x] t-20261114-r28-cli-command-semantics · v0.4.28 · CLI: harmonize command semantics before platform adapters #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #area/documentation #kind/task
     <!-- generated:card -->
-    **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
+    **Owner:** unassigned · **Priority:** high  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438), [proof 3](https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/cli/command-index.md), [proof 4](https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/de/cli/command-index.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-822](core-822-macos-darwin-adapters.md), [core-883](core-883-macos-quadlet-inside-podman-machine.md), [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -69,3 +69,9 @@ Follows v0.4.28 dependency intake. Owns the CLI inventory/spec, parser/help/comp
 ## Handoff
 
 Scheduled by Maintainer direction on 2026-11-14. Implementation has not started. Console and Node Connector are archived/paused and outside this task.
+
+## Exact command contract evidence
+
+The [English command index](https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/cli/command-index.md) and [German command index](https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/de/cli/command-index.md) record the shipped grammar and defaults. [Machine coverage](https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/reference/cli-machine-coverage.md) ties the same commands to machine operations and explicit host-only boundaries. The [applications reference](https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/cli/applications.md) describes plan, apply, environment selection and destructive consequences. The [team workflow reference](https://github.com/mcpdev80/baseharbor/blob/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750/docs/how-to/local-remote-team-workflow.md) documents authenticated remote selection and the fail-closed remote path.
+
+The final CLI acceptance card records integrated parser, help, completion, parity, consent, documentation and the applicable native results. The installable manual follows the same help surface. Platform adapter work remains outside this card.

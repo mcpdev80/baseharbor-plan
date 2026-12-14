@@ -26,7 +26,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/BASES-KANBAN.m
 - [x] t-20261114-r28-cli2-coordination · CLI redesign: coordinate five workers #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Needs:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/BASES-KANBAN.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/blob/2ac1c199fb4123a920aceec60c911518fb8d8f51/tasks/t-20261114-r28-cli2-coordination.md)  
     <!-- /generated:card -->
 

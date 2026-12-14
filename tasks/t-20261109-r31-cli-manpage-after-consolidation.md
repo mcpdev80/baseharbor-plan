@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Once the v0.4.28 CLI consolidation and final command ordering/hierarchy are complete and approved, deliver an installable,…"
 kanban_title: 0431-008 · CLI man page after cleanup
 priority: normal
@@ -19,21 +19,24 @@ prs: [mcpdev80/baseharbor#2038]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2038@44a27a56b7f64d1240f778ac2b7b9d782a1c52f1"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438", "https://github.com/mcpdev80/baseharbor/commit/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750"]
 ---
 
-- [ ] t-20261109-r31-cli-manpage-after-consolidation · CLI: provide a man page after the final command organization #task #release/v0-4-28 #status/active #view/active #area/cli #area/docs #kind/task
+- [x] t-20261109-r31-cli-manpage-after-consolidation · CLI: provide a man page after the final command organization #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/cli #area/docs #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#2038](https://github.com/mcpdev80/baseharbor/pull/2038)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438), [proof 2](https://github.com/mcpdev80/baseharbor/commit/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-docs](t-20261114-r28-cli2-cli-docs.md), [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md), [t-20261214-cli-manual-check-routing](t-20261214-cli-manual-check-routing.md)  
 **Required by:** [t-20261114-r28-cli2-final-acceptance](t-20261114-r28-cli2-final-acceptance.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#2038](https://github.com/mcpdev80/baseharbor/pull/2038)  
 **Source:** 
@@ -77,3 +80,7 @@ Owner moved CLI implementation and its installable manual into v0.4.28. Existing
 ## Test binding
 
 `TestCLIManPageMatchesHelp` is part of the existing CLI required-test set and checks the versioned manual against the public command tree. The release archive preparation uses the same manual for each Linux architecture. Verify the archive contents, checksum, installation and the documented CLI help with the expected candidate build.
+
+## Exact integration evidence
+
+Core [#2038](https://github.com/mcpdev80/baseharbor/pull/2038) at head `44a27a56b7f64d1240f778ac2b7b9d782a1c52f1` passed the [required selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438), including the CLI suite, both strict site builds and documentation audit. The protected [merge](https://github.com/mcpdev80/baseharbor/commit/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750) has the tested tree `e25db991f9d10fdb65aec036c02abb10329206f6`. The Linux amd64 and arm64 archive preparation and installed `man baha` were verified locally. `TestCLIManPageMatchesHelp` passed again on the integrated revision.
