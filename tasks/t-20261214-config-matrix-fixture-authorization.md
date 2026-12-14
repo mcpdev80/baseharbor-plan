@@ -8,12 +8,12 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 priority: high
 depends_on: [t-20261214-static-fixture-exact-routing]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2037]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -22,19 +22,19 @@ evidence: []
 kanban_title: 0428-449 · Config Matrix fixture auth
 ---
 
-- [ ] t-20261214-config-matrix-fixture-authorization · Authenticate Config Matrix fixtures #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/bug
+- [ ] t-20261214-config-matrix-fixture-authorization · Authenticate Config Matrix fixtures #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2037](https://github.com/mcpdev80/baseharbor/pull/2037)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-static-fixture-exact-routing](t-20261214-static-fixture-exact-routing.md)  
 **Required by:** [t-20261214-demo-unified-cli-fixture](t-20261214-demo-unified-cli-fixture.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2037](https://github.com/mcpdev80/baseharbor/pull/2037)  
 **Source:** 
 <!-- /generated:links -->
 
