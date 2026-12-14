@@ -9,9 +9,9 @@ version: v0.4.28
 release_stage: prepare
 parent: v0.4.28
 owner: ""
-kanban_lane: ready
+kanban_lane: active
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: planned
+kanban_status: active
 kanban_title: "0428-003 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-updates]
@@ -20,18 +20,18 @@ prs: []
 sources: []
 blocker: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb"]
 early: true
 ---
 
-- [ ] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/planned #view/ready #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 4](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
@@ -77,4 +77,10 @@ Existing canonical documentation audit, strict EN/DE MkDocs, source/contracts/bu
 
 ## Handoff
 
-Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+Preparation is in progress on the accepted [dependency baseline](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb). The [triage reconciliation](https://github.com/mcpdev80/baseharbor-plan/pull/414) records five verified integrated fixes. The [installation destroy authority record](https://github.com/mcpdev80/baseharbor-plan/pull/416) links the integrated product changes and passing test evidence.
+
+A local release rehearsal validates both v0.4.28 gate labels and resolves the historical changed paths through existing checks. It shows the v0.4.27 release-tree comparison and preservation of the Main-only evidence files. A representative local OCI archive verified the source revision and platform subjects for `linux/amd64` and `linux/arm64`. Both interactive shell wrapper tests executed locally with the shell packages used by the hosted PR job. The frozen candidate still needs its exact Demo input, hosted provenance and complete qualification.
+
+Finish the outstanding [runtime signal registration](https://github.com/mcpdev80/baseharbor/pull/2008), [checkout attachment](https://github.com/mcpdev80/baseharbor/pull/1969), [mixed provider detection](https://github.com/mcpdev80/baseharbor/pull/1880) and [consent gate binding](https://github.com/mcpdev80/baseharbor/pull/2003) through their existing checks. Resolve the recorded [app-data authorization](t-20261114-r28-cli2-app-data.md), [environment wizard hold](t-20261114-r28-cli2-wizard-env.md), [Podman diagnostic hold](t-20261130-0428-292-podman-consent-readiness.md) and [Demo pin and execution scope](t-20261129-full-destroy-candidate-consent.md) before freezing the release input.
+
+The dependent [signal rollback](t-20261120-r28-registerprovider-signal-failclosed.md), [two-client acceptance](t-20261018-r27-team-proof.md) and [final CLI integration](t-20261114-r28-cli2-cli-integration.md) retain their task requirements. [0428-355](t-20261129-trusted-plan-additive-coverage.md) still requires trusted native path evidence and a matching negative regression.
