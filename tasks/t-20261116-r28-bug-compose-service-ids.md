@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "docker compose config --services yields vectordb, but baha app init persisted vector-db in workload.components and Runtime API…"
 kanban_title: 0428-288 · Preserve Compose service IDs
 priority: high
@@ -19,22 +19,23 @@ prs: ["mcpdev80/baseharbor#1870", "mcpdev80/baseharbor#1833", "mcpdev80/baseharb
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#1870@40cc04e548bafb4f40cc7338e4a9da60a5fe7365", "mcpdev80/baseharbor#1833@12c3531c90d88b7e5f19d023d00f851885517386", "mcpdev80/baseharbor#1965@113becd4b22de52756235a7505c686e865448650", "mcpdev80/baseharbor#1966@61e2af48f95e6c08c8fb269525c720a6362059d8"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/47627612498", "https://github.com/mcpdev80/baseharbor/pull/1963", "https://github.com/mcpdev80/baseharbor/actions/runs/47536306316", "https://github.com/mcpdev80/baseharbor/actions/runs/47537924541", "https://github.com/mcpdev80/baseharbor/actions/runs/47799823762", "https://github.com/mcpdev80/baseharbor/actions/runs/47799715357", "https://github.com/mcpdev80/baseharbor/actions/runs/47799432005"]
 ---
 
-- [ ] t-20261116-r28-bug-compose-service-ids · Preserve Compose service IDs #task #release/v0-4-28 #status/review #view/review #area/wizard #kind/bug
+- [x] t-20261116-r28-bug-compose-service-ids · Preserve Compose service IDs #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/wizard #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/47627612498), [proof 2](https://github.com/mcpdev80/baseharbor/pull/1963), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/47536306316), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/47537924541), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47799823762), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47799715357), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47799432005)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261125-0428-284-1812-postretry-gate-failure](t-20261125-0428-284-1812-postretry-gate-failure.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1870](https://github.com/mcpdev80/baseharbor/pull/1870), [baseharbor#1833](https://github.com/mcpdev80/baseharbor/pull/1833), [baseharbor#1965](https://github.com/mcpdev80/baseharbor/pull/1965), [baseharbor#1966](https://github.com/mcpdev80/baseharbor/pull/1966)  
 **Source:** 
