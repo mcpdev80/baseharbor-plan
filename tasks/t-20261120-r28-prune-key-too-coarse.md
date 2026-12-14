@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: 0428-194 · prune key too coarse
 priority: ""
@@ -19,23 +19,26 @@ prs: [mcpdev80/baseharbor#2016]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2016@eaa48c3b7483add5c420d63b29ad75495a10d5fd"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49185905471", "https://github.com/mcpdev80/baseharbor/actions/runs/49189318311"]
 kanban_scope: ["internal/observability/registry.go", "internal/application/shared_backends_resources_runtime.go", "internal/application/shared_backends_resources_runtime_test.go"]
 kanban_acceptance: ["Start 0428-194 after 0428-193 is accepted and merged into develop. Keep one active writer to internal/observability/registry.go across 0428-189–194.", "Use environment:<env> solely as the sharing boundary. PruneOwnedPlatformSources must match canonical registered OwnerApplication/product identity from 0428-078 as well as provider, class, scope and sharing boundary. Fail closed on missing or ambiguous identity. keepIDs protects explicit IDs within that owner scope.", "Destroy product A on environment:core and prove its matching non-kept PostgreSQL and Valkey sources are removed, kept IDs survive, and equivalent product B sources on the same boundary are unchanged. Remove the owner match temporarily and archive the regression failure verbatim.", "Run the regression through normal Go package discovery in ci.yml via PR · Affected Go packages (go-unit-tests also discovers it when selected). Record the test, job, trigger and executed result at the exact Core candidate SHA."]
 ---
 
-- [ ] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/active #view/active #kind/bug
+- [x] t-20261120-r28-prune-key-too-coarse · Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. #task #release/v0-4-28 #status/closed #view/closed #board/planned #kind/bug
     <!-- generated:card -->
+    **Owner:** unassigned  
     **PR:** [baseharbor#2016](https://github.com/mcpdev80/baseharbor/pull/2016)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49185905471), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49189318311)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-perses-dashboard-identity](t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-signal-one-active-write-path](t-20261120-r28-signal-one-active-write-path.md)  
 **Required by:** [t-20261120-r28-registerprovider-signal-failclosed](t-20261120-r28-registerprovider-signal-failclosed.md)  
+**Owner:** unassigned  
 **Priority:** not set  
 **PRs:** [baseharbor#2016](https://github.com/mcpdev80/baseharbor/pull/2016)  
 **Source:** 
@@ -113,11 +116,11 @@ behind 0428-193. Keep one active writer to
 `internal/observability/registry.go` across 0428-189–194.
 
 
-## Verification in progress — 2026-12-14
+## Acceptance evidence — 2026-12-14
 
-[Core #2016](https://github.com/mcpdev80/baseharbor/pull/2016) limits per-product pruning to the protected owner and keeps explicit whole-boundary teardown separate. Its first head `cf27cfe52c9bf92df9ce4302ed429b0725eb4305` passed the selected checks. The integration branch advanced, so the byte-identical product diff was reconciled as `eaa48c3b7483add5c420d63b29ad75495a10d5fd` on `438dabc9233cb88d73e9439318853203aa6ea173`. The current run was triggered by synchronizing the PR. The affected Go-package job ran `scripts/pr-unit-database.sh affected` and passed `internal/application`. The selected Podman data-capabilities check is pending. [First run](https://github.com/mcpdev80/baseharbor/actions/runs/49185905471) · [Current run](https://github.com/mcpdev80/baseharbor/actions/runs/49189318311) · [Affected Go packages](https://github.com/mcpdev80/baseharbor/actions/runs/49189318311/job/151320538351)
+[Core #2016](https://github.com/mcpdev80/baseharbor/pull/2016) limits per-product pruning to the protected owner and keeps explicit whole-boundary teardown separate. Its first head `cf27cfe52c9bf92df9ce4302ed429b0725eb4305` passed the selected checks. The integration branch advanced, so the byte-identical product diff was reconciled as `eaa48c3b7483add5c420d63b29ad75495a10d5fd` on `438dabc9233cb88d73e9439318853203aa6ea173`. Synchronizing the PR selected the affected Go-package job, which ran `scripts/pr-unit-database.sh affected` and passed `internal/application`. The Podman data-capabilities job and required aggregate passed on the same head. Core merged it as `a4ad06ee4b479df3ed9739a288a290b6e5edcb6c`. [Exact-head run](https://github.com/mcpdev80/baseharbor/actions/runs/49189318311) · [Affected Go packages](https://github.com/mcpdev80/baseharbor/actions/runs/49189318311/job/151320538351) · [Podman execution](https://github.com/mcpdev80/baseharbor/actions/runs/49189318311/job/151321055534) · [Merge commit](https://github.com/mcpdev80/baseharbor/commit/a4ad06ee4b479df3ed9739a288a290b6e5edcb6c)
 
-The local regression uses the real signal registry and shared-backend release path. Removing the owner comparison produced this failure. The comparison was restored before the PR was pushed.
+The local regression uses the real signal registry and shared-backend release path. `TestSharedDestroyPrunesOnlyRegisteredProductSources`, the existing whole-boundary removal, foreign-source survival and retry tests, and the missing or ambiguous identity regressions passed on the revised head. Removing the owner comparison produced this failure. The comparison was restored before the PR was pushed.
 
 ```text
 === RUN   TestSharedDestroyPrunesOnlyRegisteredProductSources
