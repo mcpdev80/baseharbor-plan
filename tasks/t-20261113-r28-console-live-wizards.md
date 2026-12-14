@@ -26,7 +26,7 @@ early: true
 - [x] t-20261113-r28-console-live-wizards · Connect existing management wizards #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/console #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Needs:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md), [t-20261113-r28-console-api-contracts](t-20261113-r28-console-api-contracts.md)  
+    **Needs:** [t-20261113-r28-console-api-contracts](t-20261113-r28-console-api-contracts.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/decisions/2026-11-14-public-console-connector-scope.md)  
     <!-- /generated:card -->
 
