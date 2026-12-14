@@ -9,30 +9,33 @@ version: ""
 parent: v0.4.28
 priority: high
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 depends_on: [t-20261202-shared-app-checkout-attachment, t-20261214-remote-attachment-check-routing]
 blocked_by: [t-20261214-remote-attachment-discovery-routing]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2040]
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2040@cb2865c80fb443f0f3db9dc3a8cfd14d2e8e5b68"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49391985790/job/152024705206", "https://github.com/mcpdev80/baseharbor/commit/858ebf9f0a7432892c2fbeaeca08c22856775b72"]
 kanban_title: 0428-441 · Attach from a workstation
 ---
 
-- [ ] t-20261214-remote-checkout-attachment · Resolve an explicit attachment over authenticated Core transport #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
+- [x] t-20261214-remote-checkout-attachment · Resolve an explicit attachment over authenticated Core transport #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2040](https://github.com/mcpdev80/baseharbor/pull/2040)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49391985790/job/152024705206), [proof 2](https://github.com/mcpdev80/baseharbor/commit/858ebf9f0a7432892c2fbeaeca08c22856775b72)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md), [t-20261214-remote-attachment-check-routing](t-20261214-remote-attachment-check-routing.md)  
 **Blocker follow-ups:** [t-20261214-remote-attachment-discovery-routing](t-20261214-remote-attachment-discovery-routing.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2040](https://github.com/mcpdev80/baseharbor/pull/2040)  
 **Source:** 
@@ -58,3 +61,7 @@ Core Develop `d6791cebb85cc4319e60b5f51afb12c29a0f3ce5` registers explicit attac
 - **Test binding** — Contract. Register focused transport, identity and authorization regressions in the existing required test set for their packages. Execute the current required Core checks on the exact candidate, including the public contract checks if discovery or the wire contract changes.
 
 The first exact run passed both native onboarding and Observability jobs and public contracts. The CLI discovery check still requires the corrected operation description. [0428-453](t-20261214-remote-attachment-discovery-routing.md) records the exact trusted routing follow-up.
+
+## Exact integration evidence
+
+Core [#2040](https://github.com/mcpdev80/baseharbor/pull/2040) at corrected head `cb2865c80fb443f0f3db9dc3a8cfd14d2e8e5b68` passed the [required selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49391985790/job/152024705206), including CLI discovery, public contracts, Docker and rootless Podman Observability, and both native workstation onboarding jobs. The protected [merge](https://github.com/mcpdev80/baseharbor/commit/858ebf9f0a7432892c2fbeaeca08c22856775b72) has the tested tree `18dee172ad8233930dbd0ebb3bfa21f64a704890`. The separate team acceptance card still owns concurrent mutation, replay, revocation and isolation proof.
