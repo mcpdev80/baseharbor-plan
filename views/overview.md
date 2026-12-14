@@ -10,15 +10,15 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 6 |
+| active | 5 |
 | review | 0 |
 | wait | 3 |
 | blocked | 3 |
-| ready | 3 |
+| ready | 4 |
 | queued | 26 |
-| waiting | 178 |
+| waiting | 177 |
 | backlog | 10 |
-| closed | 649 |
+| closed | 650 |
 
 ## Active
 
@@ -26,7 +26,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | v0.4.28 · Release start: integrate Renovate updates before feature work | active | high | — | [t-20261017-release-0-4-28-cleanup](../tasks/t-20261017-release-0-4-28-cleanup.md) | [baseharbor#2012](https://github.com/mcpdev80/baseharbor/pull/2012), [baseharbor#2017](https://github.com/mcpdev80/baseharbor/pull/2017) |
 | [t-20261116-r28-bug-provider-discovery](../tasks/t-20261116-r28-bug-provider-discovery.md) | Detect mixed Compose providers | active | high | — | — | [baseharbor#1880](https://github.com/mcpdev80/baseharbor/pull/1880) |
-| [t-20261120-r28-prune-key-too-coarse](../tasks/t-20261120-r28-prune-key-too-coarse.md) | Pruning is keyed by provider/class/scope only, so it can drop another product signal of the same class. | active | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-signal-one-active-write-path](../tasks/t-20261120-r28-signal-one-active-write-path.md) | [baseharbor#2016](https://github.com/mcpdev80/baseharbor/pull/2016) |
 | [t-20261120-r28-runtimetarget-failclosed](../tasks/t-20261120-r28-runtimetarget-failclosed.md) | An empty or foreign runtime target is accepted instead of failing closed. | active | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md) | [baseharbor#2008](https://github.com/mcpdev80/baseharbor/pull/2008) |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
 | [t-20261202-shared-app-checkout-attachment](../tasks/t-20261202-shared-app-checkout-attachment.md) | Identity: explicitly attach a checkout to an existing application | active | normal | — | — | [baseharbor#1969](https://github.com/mcpdev80/baseharbor/pull/1969), [baseharbor#1978](https://github.com/mcpdev80/baseharbor/pull/1978) |
@@ -55,6 +54,7 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261120-r28-registerprovider-signal-failclosed](../tasks/t-20261120-r28-registerprovider-signal-failclosed.md) | RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. | ready | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-prune-key-too-coarse](../tasks/t-20261120-r28-prune-key-too-coarse.md) | — |
 | [t-20261121-destroy-authority-stamp](../tasks/t-20261121-destroy-authority-stamp.md) | installation.destroy authorization assertion runs on a stamped context | ready | high | — | [t-20261120-cli-operator-entrypoints](../tasks/t-20261120-cli-operator-entrypoints.md) | [baseharbor#1738](https://github.com/mcpdev80/baseharbor/pull/1738), [baseharbor#1781](https://github.com/mcpdev80/baseharbor/pull/1781), [baseharbor#1783](https://github.com/mcpdev80/baseharbor/pull/1783) |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
 | [t-20261211-impact-consent-gate-source-mapping](../tasks/t-20261211-impact-consent-gate-source-mapping.md) | 0428-430 · CI: impact-consent env-destroy source-to-gate mapping | ready | high | — | — | — |
@@ -63,7 +63,7 @@ None.
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 22 open, 415 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 21 open, 416 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
