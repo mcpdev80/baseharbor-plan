@@ -35,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49275031610", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
-**Required by:** [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md)  
+**Required by:** [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2022](https://github.com/mcpdev80/baseharbor/pull/2022)  

@@ -13,7 +13,7 @@ kanban_lane: ready
 kanban_summary: "Environment setup wizards. Follow the owner working brief, command mapping and code entry index; revalidate current develop and…"
 kanban_title: 0428-066 · Env setup wizards
 priority: high
-depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-env-delete, t-20261114-r28-cli2-org-env, t-20261214-environment-wizard-native-admission]
+depends_on: [t-20261114-r28-cli2-audit-events, t-20261114-r28-cli2-env-delete, t-20261114-r28-cli2-org-env, t-20261214-environment-wizard-native-admission, t-20261214-pre-admission-catalog-test-fixtures]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#1999"]
 sources: []
@@ -29,14 +29,15 @@ kanban_acceptance: ["Verify and complete the existing environment wizard and app
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999)  
-    **Prerequisites accepted**  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/8141ea8f3096624db2027826f10b4f3c66863442)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md), [t-20261214-environment-wizard-native-admission](t-20261214-environment-wizard-native-admission.md)  
+**Depends on:** [t-20261114-r28-cli2-audit-events](t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](t-20261114-r28-cli2-org-env.md), [t-20261214-environment-wizard-native-admission](t-20261214-environment-wizard-native-admission.md), [t-20261214-pre-admission-catalog-test-fixtures](t-20261214-pre-admission-catalog-test-fixtures.md)  
 **Required by:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
 **Priority:** high  
 **PRs:** [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999)  
