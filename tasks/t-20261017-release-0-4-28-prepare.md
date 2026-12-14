@@ -104,11 +104,10 @@ and [trusted unified CLI admission](t-20261214-unified-cli-trusted-admission.md)
 are accepted and merged into Develop. [Mixed provider detection](t-20261116-r28-bug-provider-discovery.md)
 is also merged and retains its exact release candidate runtime check.
 
-Before freezing the release input, resolve the [Demo execution scope](t-20261129-full-destroy-candidate-consent.md)
-and the separate [Podman diagnostic hold](t-20261130-0428-292-podman-consent-readiness.md).
-Complete the [unified CLI integration](t-20261114-r28-cli2-cli-integration.md)
-and its dependent acceptance, semantics and documentation tasks. Complete
-the [trusted HA registration](t-20261214-trusted-ha-native-registration.md)
-and [exact HA path coverage](t-20261129-trusted-plan-additive-coverage.md),
-then record the remaining [remote checkout attachment](t-20261214-remote-checkout-attachment.md)
-and [two-client acceptance](t-20261018-r27-team-proof.md) evidence through their existing routes.
+## Verified preparation update
+
+The [Demo execution scope](t-20261129-full-destroy-candidate-consent.md), [unified CLI integration](t-20261114-r28-cli2-cli-integration.md), [trusted HA registration](t-20261214-trusted-ha-native-registration.md), [exact HA path coverage](t-20261129-trusted-plan-additive-coverage.md), and [remote checkout attachment](t-20261214-remote-checkout-attachment.md) are accepted. The [two-client acceptance](t-20261018-r27-team-proof.md) records Demo #198 at `c141630c28bcba885508baf287990d6d5f66ad4e`, Core Develop `e607b94b98f4b894646a9b950ceb70e18c32b0b0`, and the tested Demo tree now on Develop at `803b6acab2f3365ba4ab944d37db27e18d2b32bc`. [Demo merge](https://github.com/mcpdev80/baseharbor-demo/pull/198) · [Paired Docker and rootless Podman checks](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078) · [Acceptance record](https://github.com/mcpdev80/baseharbor-plan/pull/498)
+
+The local release rehearsal selected 48 affected checks against the merged Demo tree, including the Team Authority checks for both runtimes. Strict English and German documentation builds passed. Both local Linux archives passed checksum verification and the extracted binaries reported v0.4.28 with the rehearsal source revision on amd64 and arm64. These are preparation results. The release pin, promotion commit, hosted provenance and release qualification are pending.
+
+The [Podman diagnostic hold](t-20261130-0428-292-podman-consent-readiness.md) remains the outstanding pre-freeze decision. The [diagnostic specification](../evidence/2026-12-14/0428-360-podman-readiness-diagnostic-spec.md) requires a named active Core successor and authorization for one narrowly scoped failure capture.
