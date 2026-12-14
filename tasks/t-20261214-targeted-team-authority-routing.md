@@ -13,7 +13,7 @@ kanban_lane: active
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2042]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -25,6 +25,7 @@ kanban_title: 0428-452 · Route team acceptance
 - [ ] t-20261214-targeted-team-authority-routing · Route the two-runtime team acceptance #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#2042](https://github.com/mcpdev80/baseharbor/pull/2042)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -32,7 +33,7 @@ kanban_title: 0428-452 · Route team acceptance
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2042](https://github.com/mcpdev80/baseharbor/pull/2042)  
 **Source:** 
 <!-- /generated:links -->
 
