@@ -16,9 +16,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | blocked | 2 |
 | ready | 3 |
 | queued | 26 |
-| waiting | 176 |
+| waiting | 175 |
 | backlog | 10 |
-| closed | 662 |
+| closed | 663 |
 
 ## Active
 
@@ -51,14 +51,14 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261018-r27-team-proof](../tasks/t-20261018-r27-team-proof.md) | Acceptance: prove two workstations share one authoritative deployment | ready | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md), [t-20261018-r27-maintenance-client](../tasks/t-20261018-r27-maintenance-client.md), [t-20261018-r27-public-surfaces](../tasks/t-20261018-r27-public-surfaces.md), [t-20261018-r27-stage-versions](../tasks/t-20261018-r27-stage-versions.md), [t-20261018-r27-state-recovery](../tasks/t-20261018-r27-state-recovery.md), [t-20261022-r27-ci-access](../tasks/t-20261022-r27-ci-access.md) | — |
-| [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md) | CLI redesign: Environment setup wizards | ready | high | — | [t-20261114-r28-cli2-audit-events](../tasks/t-20261114-r28-cli2-audit-events.md), [t-20261114-r28-cli2-env-delete](../tasks/t-20261114-r28-cli2-env-delete.md), [t-20261114-r28-cli2-org-env](../tasks/t-20261114-r28-cli2-org-env.md), [t-20261214-environment-wizard-native-admission](../tasks/t-20261214-environment-wizard-native-admission.md), [t-20261214-pre-admission-catalog-test-fixtures](../tasks/t-20261214-pre-admission-catalog-test-fixtures.md) | [baseharbor#1999](https://github.com/mcpdev80/baseharbor/pull/1999) |
+| [t-20261114-r28-cli2-cli-integration](../tasks/t-20261114-r28-cli2-cli-integration.md) | CLI redesign: Register unified command tree | ready | high | — | [t-20261114-r28-cli2-app-data](../tasks/t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](../tasks/t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](../tasks/t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](../tasks/t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](../tasks/t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](../tasks/t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](../tasks/t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](../tasks/t-20261114-r28-cli2-wizard-platform.md) | — |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 14 open, 428 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 13 open, 429 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
