@@ -11,7 +11,7 @@ priority: high
 owner: ""
 kanban_status: active
 kanban_lane: active
-depends_on: [t-20261202-shared-app-checkout-attachment, t-20261214-remote-attachment-check-routing]
+depends_on: [t-20261202-shared-app-checkout-attachment, t-20261214-remote-attachment-check-routing, t-20261214-remote-attachment-discovery-routing]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2040]
 blocker: ""
@@ -25,12 +25,13 @@ kanban_title: 0428-441 · Attach from a workstation
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#2040](https://github.com/mcpdev80/baseharbor/pull/2040)  
+    **Needs:** [t-20261214-remote-attachment-discovery-routing](t-20261214-remote-attachment-discovery-routing.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md), [t-20261214-remote-attachment-check-routing](t-20261214-remote-attachment-check-routing.md)  
+**Depends on:** [t-20261202-shared-app-checkout-attachment](t-20261202-shared-app-checkout-attachment.md), [t-20261214-remote-attachment-check-routing](t-20261214-remote-attachment-check-routing.md), [t-20261214-remote-attachment-discovery-routing](t-20261214-remote-attachment-discovery-routing.md)  
 **Priority:** high  
 **PRs:** [baseharbor#2040](https://github.com/mcpdev80/baseharbor/pull/2040)  
 **Source:** 
@@ -54,3 +55,5 @@ Core Develop `d6791cebb85cc4319e60b5f51afb12c29a0f3ce5` registers explicit attac
 ## Required checks
 
 - **Test binding** — Contract. Register focused transport, identity and authorization regressions in the existing required test set for their packages. Execute the current required Core checks on the exact candidate, including the public contract checks if discovery or the wire contract changes.
+
+The first exact run passed both native onboarding and Observability jobs and public contracts. The CLI discovery check still requires the corrected operation description. [0428-453](t-20261214-remote-attachment-discovery-routing.md) records the exact trusted routing follow-up.
