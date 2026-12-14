@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Allow a product PR to register coverage for the exact source paths it changes. The Trusted Plan must require every focused gate…
 kanban_title: 0428-355 · validate additive source
 priority: "high"
@@ -19,8 +19,13 @@ prs: [mcpdev80/baseharbor#1894, mcpdev80/baseharbor#1910, mcpdev80/baseharbor#19
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#1894@93c7d15625639fbdc7e52d056b4efb4cbad2368c", "mcpdev80/baseharbor#1910@ec87a40e3d81628cdf4374f148362faac6aab278", "mcpdev80/baseharbor#1915@a6a6ef0869699f2c435f9ac365244862c5f7a8d4", "mcpdev80/baseharbor#2030@3202ad34ef5e879a3b790aa7ede87e5b870281cf"]
 evidence:
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151896329630"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151896329826"
+  - "https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151901575980"
+  - "https://github.com/mcpdev80/baseharbor/commit/1a385f35380888d2ab627b80094545bfcd6fff9d"
   - "https://github.com/mcpdev80/baseharbor/pull/1894"
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
   - "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md"
@@ -31,18 +36,19 @@ evidence:
   - "https://github.com/mcpdev80/baseharbor/actions/runs/46282620242"
 ---
 
-- [ ] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261129-trusted-plan-additive-coverage · 0428-355 CI: validate additive source coverage in same PR #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915), [baseharbor#2030](https://github.com/mcpdev80/baseharbor/pull/2030)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 3](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1915), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010), [proof 7](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151896329630), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151896329826), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151901575980), [proof 4](https://github.com/mcpdev80/baseharbor/commit/1a385f35380888d2ab627b80094545bfcd6fff9d), [proof 5](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242), [proof 7](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/46311565846), [proof 9](https://github.com/mcpdev80/baseharbor/pull/1915), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/46416613010), [proof 11](https://github.com/mcpdev80/baseharbor/pull/1894), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/46282620242)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-trusted-ha-native-registration](t-20261214-trusted-ha-native-registration.md)  
 **Required by:** [t-20261122-native-plan-self-selection](t-20261122-native-plan-self-selection.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#1894](https://github.com/mcpdev80/baseharbor/pull/1894), [baseharbor#1910](https://github.com/mcpdev80/baseharbor/pull/1910), [baseharbor#1915](https://github.com/mcpdev80/baseharbor/pull/1915), [baseharbor#2030](https://github.com/mcpdev80/baseharbor/pull/2030)  
 **Source:** 
@@ -72,7 +78,11 @@ Allow a product PR to register coverage for the exact source paths it changes. T
 
 ## Public status history and evidence
 
-[0428-442](t-20261214-trusted-ha-native-registration.md) now records the accepted trusted gate registration and same-path planner regression. [BaseHarbor #2030](https://github.com/mcpdev80/baseharbor/pull/2030) associates the changed recovery fixture with the two trusted gates. It exercises switchover and physical SQL rollback through `TestCoreHACutoverRollbackRuntimeAcceptance`. The [selected PR run](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635) is bound to head `3202ad34ef5e879a3b790aa7ede87e5b870281cf` and Develop `710a78192bdd4bfa0a2616c49387aa652132c1bf`. Runtime results and the required aggregate remain pending.
+[0428-442](t-20261214-trusted-ha-native-registration.md) records the accepted trusted gate registration and the same-path planner regression for complete, omitted and narrowed candidate coverage. [BaseHarbor #2030](https://github.com/mcpdev80/baseharbor/pull/2030) associates the changed `cmd/baha/update_ha_recovery_runtime_test.go` fixture with the two trusted gates. The [selected PR run](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635) passed on head `3202ad34ef5e879a3b790aa7ede87e5b870281cf` and Develop base `710a78192bdd4bfa0a2616c49387aa652132c1bf`.
+
+`TestCoreHACutoverRollbackRuntimeAcceptance` ran on the exact integration `ea44184017abd4210dd21873c8b4f0b421d6ac51` through the [Docker native gate](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151896329630) and the [rootless Podman native gate](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151896329826). Both logs recorded a successful switchover and physical SQL/WAL restore after an injected replica failure, with the old volumes preserved. The [required aggregate](https://github.com/mcpdev80/baseharbor/actions/runs/49357713635/job/151901575980) passed, and the [Develop merge](https://github.com/mcpdev80/baseharbor/commit/1a385f35380888d2ab627b80094545bfcd6fff9d) has the tested integration tree.
+
+### Earlier evidence
 
 Finding 1 was raised on head `1662f4a3e70d236dba1994f054bae90d2c571844`, where the required final check passed with no Native gate selected. The read-only comparison traced it to final head `93c7d15625639fbdc7e52d056b4efb4cbad2368c`, merged into `develop` as `5d7386ffed4531afe264a4195271cd19f9c5cb73`. [Earlier independent review](../evidence/r28-welle10-2026-11-29/0428-355/review-1894-gate-selection.md) · [BaseHarbor PR #1894](https://github.com/mcpdev80/baseharbor/pull/1894)
 

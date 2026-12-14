@@ -27,7 +27,6 @@ evidence: []
 - [ ] t-20261122-native-plan-self-selection · CI: catalog and planner self-change selects zero gates #task #release/backlog #status/backlog #view/backlog #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Needs:** [t-20261129-trusted-plan-additive-coverage](t-20261129-trusted-plan-additive-coverage.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
