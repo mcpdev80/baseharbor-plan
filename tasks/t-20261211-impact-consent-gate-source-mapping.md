@@ -6,12 +6,12 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: planned
+kanban_lane: ready
 kanban_summary: Close the confirmed env-destroy coverage gap so changes to cmd/baha/applicationproviderauthorization.go and…
 kanban_title: 0428-430 · impact-consent env-destroy
 priority: high
-depends_on: []
+depends_on: [t-20261214-native-minima-candidate-replay]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2003]
 sources: []
@@ -23,17 +23,19 @@ card_number: 0428-430
 card_short_title: impact-consent env-destroy
 ---
 
-- [ ] t-20261211-impact-consent-gate-source-mapping · 0428-430 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/active #view/active #area/ci #kind/maintenance
+- [ ] t-20261211-impact-consent-gate-source-mapping · 0428-430 · CI: impact-consent env-destroy source-to-gate mapping #task #release/v0-4-28 #status/planned #view/ready #area/ci #kind/maintenance
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003)  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1627), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/44961334018)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** none  
+**Depends on:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
 **Priority:** high  
 **PRs:** [baseharbor#2003](https://github.com/mcpdev80/baseharbor/pull/2003)  
 **Source:** 
