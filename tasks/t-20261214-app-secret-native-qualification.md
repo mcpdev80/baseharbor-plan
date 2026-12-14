@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: The Trusted Plan resolves the approved application-secret sources in 0428-064 while retaining all existing authorization and…
 kanban_title: "0428-438 · qualify app secret backup"
 priority: high
@@ -19,21 +19,24 @@ prs: [mcpdev80/baseharbor#2023]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2023@bb051d5ad1d7caca9993cb711c44a1abb3c11f0b"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49276194851", "https://github.com/mcpdev80/baseharbor/commit/b5b13ff943702d5aeebde50f2cf00f624a1a8bc7"]
 ---
 
-- [ ] t-20261214-app-secret-native-qualification · CI qualifies admitted app secret sources and the OpenBao backup regression #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261214-app-secret-native-qualification · CI qualifies admitted app secret sources and the OpenBao backup regression #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2023](https://github.com/mcpdev80/baseharbor/pull/2023)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49276194851), [proof 2](https://github.com/mcpdev80/baseharbor/commit/b5b13ff943702d5aeebde50f2cf00f624a1a8bc7)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-native-minima-candidate-replay](t-20261214-native-minima-candidate-replay.md)  
 **Required by:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2023](https://github.com/mcpdev80/baseharbor/pull/2023)  
 **Source:** 
@@ -59,3 +62,7 @@ The Trusted Plan resolves the approved application-secret sources in [0428-064](
 
 - **Test binding** — Existing required planner suite. `ApprovedNativeMinimaLifecycleResolutionTests.test_application_secret_routes_require_exact_admission_and_both_data_checks` executes in `PR · Validation · pr-planner-tests` on the ready CI correction.
 - Verify workflow policy, `PR · Trusted Plan`, the existing candidate checks and `PR Selected Checks` for the exact CI correction. Verify the named backup witness in the existing `Targeted · Integration · openbao-backup` job on the exact product integration alongside its selected PR checks.
+
+## Integration evidence
+
+[BaseHarbor #2023](https://github.com/mcpdev80/baseharbor/pull/2023) passed [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/49276194851/job/151608060426) at exact head `bb051d5ad1d7caca9993cb711c44a1abb3c11f0b`. The delegated Maintainer merged it as [Develop commit b5b13ff9](https://github.com/mcpdev80/baseharbor/commit/b5b13ff943702d5aeebde50f2cf00f624a1a8bc7), with the tested integration tree. The protected product admission and named backup evidence remain on the separate product card.
