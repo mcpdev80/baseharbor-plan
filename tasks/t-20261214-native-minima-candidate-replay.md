@@ -15,7 +15,7 @@ kanban_title: "0428-435 · retain exact native minima"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2020]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261214-native-minima-candidate-replay · CI retains exact native minima in candidate validation #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#2020](https://github.com/mcpdev80/baseharbor/pull/2020)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -34,7 +35,7 @@ evidence: []
 **Depends on:** none  
 **Required by:** [t-20261116-r28-bug-provider-discovery](t-20261116-r28-bug-provider-discovery.md), [t-20261211-impact-consent-gate-source-mapping](t-20261211-impact-consent-gate-source-mapping.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2020](https://github.com/mcpdev80/baseharbor/pull/2020)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -53,7 +54,7 @@ Candidate validation uses the exact native coverage additions already admitted b
 - Candidate validation matches the Trusted Plan's base, head and integration revisions. Replay only the exact additions admitted for the changed production paths by the Trusted Plan.
 - Reject missing, stale or altered admissions and candidate snapshots that differ from the verified integration. Preserve all trusted coverage and the existing behavior for PRs without additions.
 - Reproduce the failing advisory check and verify that the corrected path keeps the selected Docker data-capabilities route for #1880 and both Docker and rootless Podman coreless-lifecycle routes for #2003. The focused CI-only correction requires no native qualification of its own. Runtime verification remains on the two product cards.
-- Record the independently reviewed exact correction head and the successful required hosted checks before acceptance.
+- Record the exact correction head, successful required hosted checks and acceptance under the Core repository’s delegated Maintainer policy.
 
 ## Required checks
 
@@ -63,3 +64,5 @@ Candidate validation uses the exact native coverage additions already admitted b
 ## Public evidence
 
 The candidate validation failure was reproduced locally on the current Develop planner after replaying the inputs both product PRs would have following exact admission. The reproduction is planning evidence. Each product PR still requires its own live admission, CI and review.
+
+The correction in [BaseHarbor #2020](https://github.com/mcpdev80/baseharbor/pull/2020) passed the [selected PR run](https://github.com/mcpdev80/baseharbor/actions/runs/49270521887) at exact head `deb52a1b6a401476590c82df63b5f05c3d74bafb` against Develop `49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49`. Acceptance follows the [Core development process](https://github.com/mcpdev80/baseharbor/blob/49fe7fa4d64ca096a1ff8fb64d022e950e9b4c49/docs/DEVELOPMENT_GUIDELINES.md#development-process).
