@@ -9,7 +9,7 @@ version: v0.4.28
 release_stage: qualify
 parent: v0.4.28
 owner: ""
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
 kanban_status: planned
 kanban_title: "0428-005 · complete required candidate"
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-28-qualify · v0.4.28 · Pre-release: complete required candidate checks #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-28-qualify · v0.4.28 · Pre-release: complete required candidate checks #task #release/v0-4-28 #status/planned #view/ready #area/release #kind/acceptance
     <!-- generated:card -->
     **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-prepare](t-20261017-release-0-4-28-prepare.md)  
+    **Prerequisites accepted**  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-prepare](t-20261017-release-0-4-28-prepare.md)  
 **Required by:** [t-20261017-release-0-4-28-publish](t-20261017-release-0-4-28-publish.md)  

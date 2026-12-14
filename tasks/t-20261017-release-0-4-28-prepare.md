@@ -9,9 +9,9 @@ version: v0.4.28
 release_stage: prepare
 parent: v0.4.28
 owner: ""
-kanban_lane: active
+kanban_lane: closed
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: active
+kanban_status: closed
 kanban_title: "0428-003 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-updates]
@@ -19,22 +19,23 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb"]
 early: true
 ---
 
-- [ ] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/active #view/active #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 4](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -111,3 +112,9 @@ The [Demo execution scope](t-20261129-full-destroy-candidate-consent.md), [unifi
 The local release rehearsal selected 48 affected checks against the merged Demo tree, including the Team Authority checks for both runtimes. Strict English and German documentation builds passed. Both local Linux archives passed checksum verification and the extracted binaries reported v0.4.28 with the rehearsal source revision on amd64 and arm64. These are preparation results. The release pin, promotion commit, hosted provenance and release qualification are pending.
 
 The Owner lifted the hold on the [historical Podman diagnostic](t-20261130-0428-292-podman-consent-readiness.md) and dropped it from v0.4.28. The Node Connector is archived and excluded from this release. The diagnostic remains historical evidence and the existing Docker and Podman qualification gates still apply to the release candidate.
+
+## Frozen candidate and qualification handoff
+
+The [promotion PR](https://github.com/mcpdev80/baseharbor/pull/2044) binds Core `028bbe5135fe0c8c575d2e05f4cca9dabfbd4b7e`, tree `8c1d274f5ab63c350ff22dee3ed1cbae485e448e`, Main base `cddc81b34fe13d8befdde4c487b365a0309ba428` and Demo `803b6acab2f3365ba4ab944d37db27e18d2b32bc`. The branch contains the Main baseline and the accepted Develop source `e607b94b98f4b894646a9b950ceb70e18c32b0b0`. The local merge-tree result equals the candidate tree. The v0.4.28 gate catalog and release selector validate on this commit, selecting 48 affected gates. The release commit adds only the verified Demo pin to the local rehearsal described above.
+
+The Owner authorized proceeding with v0.4.28 and [retired the archived Connector diagnostic](https://github.com/mcpdev80/baseharbor-plan/pull/500). Qualification proceeds through the single promotion PR and must produce the exact candidate archive, per-platform BuildKit provenance and signed index evidence. Promotion, tagging and publication depend on the qualified outputs.
