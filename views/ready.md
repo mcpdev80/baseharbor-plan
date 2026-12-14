@@ -6,5 +6,4 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261120-r28-registerprovider-signal-failclosed](../tasks/t-20261120-r28-registerprovider-signal-failclosed.md) | RegisterProviderSignals keeps a registration that should have been refused for an unwanted signal. | ready | not set | — | [t-20261114-r28-perses-dashboard-identity](../tasks/t-20261114-r28-perses-dashboard-identity.md), [t-20261120-r28-prune-key-too-coarse](../tasks/t-20261120-r28-prune-key-too-coarse.md) | — |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
