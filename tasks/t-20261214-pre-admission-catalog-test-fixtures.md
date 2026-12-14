@@ -34,7 +34,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49277819899", "h
 **State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261214-app-secret-native-qualification](t-20261214-app-secret-native-qualification.md), [t-20261214-environment-wizard-native-admission](t-20261214-environment-wizard-native-admission.md)  
-**Required by:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md)  
+**Required by:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261214-unified-cli-trusted-admission](t-20261214-unified-cli-trusted-admission.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2025](https://github.com/mcpdev80/baseharbor/pull/2025)  

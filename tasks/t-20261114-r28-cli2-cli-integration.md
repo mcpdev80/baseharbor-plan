@@ -13,9 +13,9 @@ kanban_lane: ready
 kanban_summary: Register the unified CLI tree and preserve the behavior of legacy invocations through the agreed compatibility period. Reconcile…
 kanban_title: 0428-069 · Register unified command tree
 priority: high
-depends_on: [t-20261114-r28-cli2-app-data, t-20261114-r28-cli2-app-export, t-20261114-r28-cli2-app-interact, t-20261114-r28-cli2-app-status, t-20261114-r28-cli2-context-shell, t-20261114-r28-cli2-source-pull, t-20261114-r28-cli2-wizard-env, t-20261114-r28-cli2-wizard-platform]
+depends_on: [t-20261114-r28-cli2-app-data, t-20261114-r28-cli2-app-export, t-20261114-r28-cli2-app-interact, t-20261114-r28-cli2-app-status, t-20261114-r28-cli2-context-shell, t-20261114-r28-cli2-source-pull, t-20261114-r28-cli2-wizard-env, t-20261114-r28-cli2-wizard-platform, t-20261214-unified-cli-trusted-admission]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2028]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -28,16 +28,18 @@ kanban_acceptance: ["Use the completed routing inventory and accepted app-data a
 - [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/planned #view/ready #area/architecture #area/cli #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **Prerequisites accepted**  
+    **PR:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028)  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261214-unified-cli-trusted-admission](t-20261214-unified-cli-trusted-admission.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** ready  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
-**Depends on:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](t-20261114-r28-cli2-wizard-platform.md)  
+**Depends on:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](t-20261114-r28-cli2-wizard-platform.md), [t-20261214-unified-cli-trusted-admission](t-20261214-unified-cli-trusted-admission.md)  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md)  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -110,5 +112,7 @@ For final acceptance, every legacy help path and flag has an explicit dispositio
 - Preserve the [existing native mappings](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/scripts/pr-gate-coverage.json). Help golden source changes select both data-capabilities gates. The environment destroy registration seam has both Core-less lifecycle integration gates and `TestEnvironmentDestroyNativeLifecycle`. Recheck the exact changed paths and triggers against the trusted plan, including any affected native behavior or cross-repository qualification. Record test → check/gate → trigger → actual execution result at the exact candidate SHA before acceptance.
 
 ## Handoff
+
+The unified command tree is available for source review in [BaseHarbor #2028](https://github.com/mcpdev80/baseharbor/pull/2028). The trusted CI prerequisite is integrated in [BaseHarbor #2027](https://github.com/mcpdev80/baseharbor/pull/2027). Selected native execution on the product candidate and the paired Demo MCP inventory at release qualification remain pending.
 
 The read-only baseline can advance while integration waits. Use reviewed heads, successful mandatory checks and verified merge witnesses to record prerequisite and integration acceptance.
