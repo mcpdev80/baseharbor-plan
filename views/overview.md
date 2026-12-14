@@ -26,7 +26,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261214-cli-manual-check-routing](../tasks/t-20261214-cli-manual-check-routing.md) | Route CLI manual checks | active | normal | — | — | — |
+| [t-20261214-cli-manual-check-routing](../tasks/t-20261214-cli-manual-check-routing.md) | Route CLI manual checks | active | normal | — | — | [baseharbor#2035](https://github.com/mcpdev80/baseharbor/pull/2035) |
 | [t-20261214-config-matrix-fixture-authorization](../tasks/t-20261214-config-matrix-fixture-authorization.md) | Authenticate Config Matrix fixtures | active | high | — | — | — |
 
 ## Ready for review

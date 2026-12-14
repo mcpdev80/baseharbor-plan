@@ -13,7 +13,7 @@ kanban_lane: active
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2035]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -25,6 +25,7 @@ kanban_title: 0428-448 · Route CLI manual checks
 - [ ] t-20261214-cli-manual-check-routing · Route CLI manual checks #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** normal  
+    **PR:** [baseharbor#2035](https://github.com/mcpdev80/baseharbor/pull/2035)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -33,7 +34,7 @@ kanban_title: 0428-448 · Route CLI manual checks
 **Depends on:** none  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md)  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2035](https://github.com/mcpdev80/baseharbor/pull/2035)  
 **Source:** 
 <!-- /generated:links -->
 
