@@ -72,3 +72,7 @@ Normal required-job result checks and actual Docker/rootless Podman/consumer tes
 ## Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+## Approved binding recovery
+
+The [v0.4.28 recovery rule](../RELEASE_WORKFLOW.md#v0428-artifact-binding-recovery) applies to the green exact-source qualification run whose final artifact-binding job was skipped. [0428-458](t-20261215-recover-release-artefact-binding.md) tracks the focused verifier. This recovery requires the original successful qualification and the real Main release check on the exact recovery-only promotion tree.
