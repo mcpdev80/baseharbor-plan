@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 3 |
+| active | 4 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
@@ -26,6 +26,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
+| [t-20261215-bootstrap-fixture-authority](../tasks/t-20261215-bootstrap-fixture-authority.md) | Repair native release qualification fixtures | active | high | — | — | — |
 | [t-20261215-canonical-demo-reporting-fixture](../tasks/t-20261215-canonical-demo-reporting-fixture.md) | Exercise the canonical CLI in qualification fixtures | active | high | — | — | [baseharbor#2067](https://github.com/mcpdev80/baseharbor/pull/2067) |
 
 ## Ready for review
@@ -57,7 +58,7 @@ None.
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
-- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 5 open, 454 closed ([view](releases/v0.4.28.md))
+- [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 6 open, 454 closed ([view](releases/v0.4.28.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
