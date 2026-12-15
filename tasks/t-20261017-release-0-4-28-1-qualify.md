@@ -17,7 +17,23 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-28-1-qualify · v0.4.28.1 · Pre-release: complete required candidate checks #task #release/v0-4-28-1 #status/planned
+- [ ] t-20261017-release-0-4-28-1-qualify · v0.4.28.1 · Pre-release: complete required candidate checks #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** normal  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-1-prepare](t-20261017-release-0-4-28-1-prepare.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-prepare](t-20261017-release-0-4-28-1-prepare.md)  
+**Required by:** [t-20261017-release-0-4-28-1-publish](t-20261017-release-0-4-28-1-publish.md)  
+**Owner:** unassigned  
+**Priority:** normal  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
 
 ## Goal
 

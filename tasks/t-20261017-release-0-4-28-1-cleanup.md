@@ -17,7 +17,22 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-28-1-cleanup · v0.4.28.1 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-28-1 #status/planned
+- [ ] t-20261017-release-0-4-28-1-cleanup · v0.4.28.1 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-28-1 #status/planned #view/queued #area/release #kind/maintenance
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **Later release** · prerequisites accepted  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** queued  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** none  
+**Required by:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
 
 ## Goal
 

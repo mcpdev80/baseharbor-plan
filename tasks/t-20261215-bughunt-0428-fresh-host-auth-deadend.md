@@ -19,7 +19,23 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261215-bughunt-0428-fresh-host-auth-deadend · HF-01 · First-run authorization and Core bootstrap #task #release/v0-4-28-1 #status/planned
+- [ ] t-20261215-bughunt-0428-fresh-host-auth-deadend · HF-01 · First-run authorization and Core bootstrap #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #area/security #kind/bug
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** critical  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+**Required by:** [t-20261215-bughunt-0428-app-setup-new-error-paths](t-20261215-bughunt-0428-app-setup-new-error-paths.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md), [t-20261215-bughunt-0428-podman-host-docker-default](t-20261215-bughunt-0428-podman-host-docker-default.md)  
+**Owner:** unassigned  
+**Priority:** critical  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
 
 ## Goal
 

@@ -17,7 +17,23 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-28-1-updates · v0.4.28.1 · Release start: reconcile applicable dependency updates #task #release/v0-4-28-1 #status/planned
+- [ ] t-20261017-release-0-4-28-1-updates · v0.4.28.1 · Release start: reconcile applicable dependency updates #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/release #kind/maintenance
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** high  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-1-cleanup](t-20261017-release-0-4-28-1-cleanup.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-cleanup](t-20261017-release-0-4-28-1-cleanup.md)  
+**Required by:** [t-20261017-release-0-4-28-1-prepare](t-20261017-release-0-4-28-1-prepare.md), [t-20261215-bughunt-0428-ancestor-manifest-init-hijack](t-20261215-bughunt-0428-ancestor-manifest-init-hijack.md), [t-20261215-bughunt-0428-app-setup-new-error-paths](t-20261215-bughunt-0428-app-setup-new-error-paths.md), [t-20261215-bughunt-0428-devcontainer-source-selection](t-20261215-bughunt-0428-devcontainer-source-selection.md), [t-20261215-bughunt-0428-env-show-always-json](t-20261215-bughunt-0428-env-show-always-json.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md), [t-20261215-bughunt-0428-inspect-ambiguity-no-selection-path](t-20261215-bughunt-0428-inspect-ambiguity-no-selection-path.md), [t-20261215-bughunt-0428-inspect-env-port-wrong](t-20261215-bughunt-0428-inspect-env-port-wrong.md), [t-20261215-bughunt-0428-inspect-walk-permission-denial](t-20261215-bughunt-0428-inspect-walk-permission-denial.md), [t-20261215-bughunt-0428-inspect-yaml-error-raw](t-20261215-bughunt-0428-inspect-yaml-error-raw.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md), [t-20261215-bughunt-0428-podman-host-docker-default](t-20261215-bughunt-0428-podman-host-docker-default.md)  
+**Owner:** unassigned  
+**Priority:** high  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
 
 ## Goal
 

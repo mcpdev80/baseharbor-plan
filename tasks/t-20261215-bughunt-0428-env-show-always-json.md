@@ -19,7 +19,22 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261215-bughunt-0428-env-show-always-json · HF-06 · Environment show output contract #task #release/v0-4-28-1 #status/planned
+- [ ] t-20261215-bughunt-0428-env-show-always-json · HF-06 · Environment show output contract #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/environment #kind/bug
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** low  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+**Owner:** unassigned  
+**Priority:** low  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
 
 ## Goal
 
