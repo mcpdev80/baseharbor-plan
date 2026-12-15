@@ -57,3 +57,5 @@ Run protected native follow-ups for pull requests against versioned release bran
 ## Public status history and evidence
 
 - The release port's Docker and Podman lifecycle jobs rejected the trusted release commit before any lifecycle fixture ran because the guard checked development ancestry. The release port remains blocked pending repair and genuine runtime evidence.
+
+- [Core #2066](https://github.com/mcpdev80/baseharbor/pull/2066) passed the hosted [CI executor tests](https://github.com/mcpdev80/baseharbor/actions/runs/49466742756/job/152277433475) and [required PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/49466742756/job/152278179930) at head `d04a6362f6fa51272bc7620b5e03a8deee442001`. The [release branch integration](https://github.com/mcpdev80/baseharbor/commit/0645b211c161751cd185e8f653ded672043f5a6f) has the tested tree. The [updated port run](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059) checks the correction with the selected Docker and Podman workloads.
