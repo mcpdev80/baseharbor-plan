@@ -15,18 +15,19 @@ kanban_title: "0428-457 · Native qualification fixtures"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2068"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905", "https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465", "https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905", "https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465", "https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783", "https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585"]
 ---
 
 - [ ] t-20261215-bootstrap-fixture-authority · Repair native release qualification fixtures #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783)  
+    **PR:** [baseharbor#2068](https://github.com/mcpdev80/baseharbor/pull/2068)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -34,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2068](https://github.com/mcpdev80/baseharbor/pull/2068)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -45,7 +46,9 @@ Exercise Core bootstrap and its required application lifecycle follow-ups with a
 ## Acceptance
 
 - The isolated cleanup operations retain the fixture operator, use a bounded timeout and authorize the current destruction plan before acting.
-- The generated application uses the canonical `app up` command for convergence and retry. The required-secret checks distinguish an absent input from a ready workload without exposing its value.
+- Each application fixture resolves its normal repository deployment inputs before the test binds candidate and provider impact consent. The generated application uses the canonical `app up` command for convergence and retry. The required-secret checks distinguish an absent input from a ready workload without exposing its value.
+- The recovery fixture starts with an empty Core installation state on both engines. The regular guided operation creates the owner.
+- The Podman multi-instance PostgreSQL test checks the reported host-config delta and the full effective capability set separately, then verifies that the server runs without effective capabilities.
 - The release qualifier compiles the existing backup, application lifecycle and observability follow-up executables with the exact candidate version and source where the published release comparison applies. Ordinary development PRs keep their existing build identity. The runtime compatibility check and the requirements for actual native test execution remain in place.
 
 ## Required checks
@@ -57,3 +60,10 @@ Exercise Core bootstrap and its required application lifecycle follow-ups with a
 
 - Both native diagnostics reached initial startup and same-installation retry, then rejected application cleanup after the fixture dropped the operator context.
 - The Docker recovery follow-up in the first qualification reached the recovered application startup. The broker compatibility check rejected the default `dev` identity of the Go test executable against the versioned runtime. The test job must carry the release identity without changing that check.
+
+- The second bootstrap diagnostics reached native startup and retry but rejected consent collected before repository deployment input initialization. The repair preserves the production stale-consent check. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49477730952/job/152313320122) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49477730952/job/152313319618).
+- The Podman recovery diagnostics found a Core identity preseeded for Docker. The Podman lifecycle diagnostics separately found a Docker-shaped assertion on Podman's host-config capability delta. [Recovery](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304526236) · [Lifecycle](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525950).
+- The dedicated Podman recovery job used a removed target-creation flag before the native test could start. The native test owns its isolated target and checks the selected runtime, so the redundant outer target creation is removed. [Diagnostic](https://github.com/mcpdev80/baseharbor/actions/runs/49479267008/job/152318447284).
+- After the fixture began acknowledging the initialized inputs, both provider-only applications reached READY and Doctor identified the missing operator policy. The fixture configures the isolated operator boundary for the application follow-ups. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49479027611/job/152317656725) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49479027611/job/152317656306).
+- The Podman recovery job now uses the existing checksum-verified ORAS installer and publishes the exact inspected image to the job-local registry before exercising the real guided startup. [Missing prerequisite](https://github.com/mcpdev80/baseharbor/actions/runs/49479687329/job/152319870992).
+- Rootless Podman native disaster recovery passed on source `63d460dfa3b3d439ba2f8c56e88595c0a3f33b7d` with the repaired fixture and verified local OCI input. The test completed backup, destruction, restoration and readiness checks. Cleanup removed the owned Core and preserved the unrelated native volume. [Executed recovery](https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585).
