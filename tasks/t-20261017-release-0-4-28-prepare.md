@@ -9,9 +9,9 @@ version: v0.4.28
 release_stage: prepare
 parent: v0.4.28
 owner: ""
-kanban_lane: active
+kanban_lane: closed
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: active
+kanban_status: closed
 kanban_title: "0428-003 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-updates]
@@ -19,22 +19,23 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2044", "https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220", "https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249", "https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb"]
 early: true
 ---
 
-- [ ] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/active #view/active #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 4](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb)  
+    **Owner:** unassigned · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2044), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220), [proof 3](https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249), [proof 5](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 6](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 7](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 8](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -60,9 +61,9 @@ Finish every prerequisite for complete-ecosystem pre-release readiness.
 - Check the candidate's actual Qualify and Publish workflow contract before any full run. The proposed path is one promotion PR with one full qualification; publication must consume the exact tree-bound outputs, not repeat the matrix or use older evidence. If the workflow lacks either per-platform BuildKit provenance or the required signed index evidence, repair and prove the candidate build/verification route first using targeted checks. Do not change previously published tags or relax required provenance.
 - Handoff: candidate tree and ordered remaining prerequisites with their actual owners. No promotion, tag, public image push or release publication belongs to Prepare.
 
-## Observed pre-freeze blockers
+## Earlier pre-freeze findings
 
-- Complete the [release runtime source history repair](t-20261215-release-runtime-source-history.md) and obtain successful affected runtime results on the release port before freezing the promotion candidate.
+- The [release runtime source history repair](t-20261215-release-runtime-source-history.md) is integrated. The corrected port passed the affected Docker and Podman runtime checks before freeze.
 
 - The current [Core requirements](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/scripts/release-requirements.json) give v0.4.28 its own gates and inherit affected coverage from v0.4.27. A label-only rollover fails catalog validation. Preserve the inherited affected gates and prove both validation and selection for the version pair; do not erase entries merely to make validation green.
 - The [runtime archive build](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/.github/workflows/pre-release.yml#L658-L674) disables BuildKit provenance; the [index signature](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/.github/workflows/release.yml#L221-L242) is created in publication. Neither satisfies pre-promotion evidence. Before full qualification, use a small representative OCI rehearsal to verify both platform subject digests, `vcs:revision`, BuildKit's `COMMIT` and the candidate-bound signed index digest. The targeted rehearsal is not a full release qualification.
@@ -114,8 +115,32 @@ The local release rehearsal selected 48 affected checks against the merged Demo 
 
 The Owner lifted the hold on the [historical Podman diagnostic](t-20261130-0428-292-podman-consent-readiness.md) and dropped it from v0.4.28. The Node Connector is archived and excluded from this release. The diagnostic remains historical evidence and the existing Docker and Podman qualification gates still apply to the release candidate.
 
-## Promotion candidate and qualification handoff
+## Superseded candidate
 
 The [promotion PR](https://github.com/mcpdev80/baseharbor/pull/2044) remains a draft. The superseded preparation head was `1dd445f119899c5beaced00010134f7008a697c5`, tree `aabb26d8b056d09b534fa25073c0a43b5ad824f8`, on Main base `cddc81b34fe13d8befdde4c487b365a0309ba428` with Demo pin `803b6acab2f3365ba4ab944d37db27e18d2b32bc`. The [first qualification run](https://github.com/mcpdev80/baseharbor/actions/runs/49412626649) stopped after a release-catalog test failure. [Core #2046](https://github.com/mcpdev80/baseharbor/pull/2046) corrected the historical catalog test and the fixture checkout.
 
 The canonical command and machine API requirements under [0428-069](t-20261114-r28-cli2-cli-integration.md) supersede that candidate. [Core #2049](https://github.com/mcpdev80/baseharbor/pull/2049) and [Demo #199](https://github.com/mcpdev80/baseharbor-demo/pull/199) carry the required changes. Verify the canonical CLI paths and public machine operation IDs in the English and German Pages builds, the generated read-model schemas, and the published release notes. Freeze the successor after the Core changes clear the required checks and the corresponding Demo revision is pinned and verified. Qualification proceeds through the existing promotion PR and must produce the exact candidate archive, per-platform BuildKit provenance and signed index evidence. Promotion, tagging and publication depend on the qualified outputs.
+
+## Frozen promotion candidate
+
+| Input | Exact identity |
+| --- | --- |
+| [Core release candidate](https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0) | `bb4e13c46bbb10a485622285fc5c0c9038c723b0` |
+| Candidate tree | `a14e7f916e7fe79706916cc7901f921c92e4d091` |
+| Main base | `cddc81b34fe13d8befdde4c487b365a0309ba428` |
+| [GitHub integration](https://github.com/mcpdev80/baseharbor/commit/34a5c75f6dd3e20775872bc0eecf753110a1bd71) | `34a5c75f6dd3e20775872bc0eecf753110a1bd71` |
+| [Demo source](https://github.com/mcpdev80/baseharbor-demo/commit/1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4) | `1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4` |
+
+Both Core gate catalogs declare v0.4.28. Comparing the frozen tree and accepted Demo pin to v0.4.27 selects 54 checks, with 23 for Docker, 23 for rootless Podman and eight static. The selected scope includes the runtime bootstrap, recovery and cross-repository gates. [Release port](https://github.com/mcpdev80/baseharbor/pull/2065), [required release port checks](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220), [verified Demo pin](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152279574887), [Demo acceptance](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249).
+
+The Core port passed the public contracts, Go checks, strict English and German builds, Pages candidate build, and the selected native tests. Docker and rootless Podman ran the lifecycle and data-capability gates. Both runtimes verified real observability signals. Docker also passed the real disaster recovery exercise. The prepared release notes, changelog, documentation and manual use the canonical CLI and machine interfaces. [Public contracts](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152280652301), [English docs](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152279117986), [German docs](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152279118053), [Pages candidate build](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152279118054).
+
+| Workflow | Git blob |
+| --- | --- |
+| CI | `90190ed5c419cb55f1b8ab34c96085aeb0af4615` |
+| Reusable pre-release | `bacd59221d00a6d4ec4244554b0412cfc3b7c5cb` |
+| Runtime suite | `744b9f3613bfea9b0947942fbb8d783cfaaa92d9` |
+| Publication | `de04b3bfc3860b04979bb606a926f9505605a421` |
+| Pages | `7a3ade13971f7869cda5ee401b78c8ae1e677a2f` |
+
+The repository owner authorizes qualification and publication through the protected workflow for this release. [Promotion PR #2044](https://github.com/mcpdev80/baseharbor/pull/2044) records the exact candidate and consumes the existing qualification workflow. The qualifying manifest, per-platform BuildKit provenance and signed index evidence are required before promotion. Published artifacts and the live Pages deployment are verified during closeout.
