@@ -52,7 +52,7 @@ Exercise both success and failure reporting for the pinned Demo and verify that 
 ## Required checks
 
 - **Test binding:** Existing regression checks. `pre-release-demo-reporting.sh` exercises the exact pinned Demo reporting and cleanup scripts and the two existing negative Go regressions. `test_ci_podman_typed_consent.py` runs the real workflow fragment under a scoped fixture and is executed by Affected CI when the test file changes in the release tree.
-- The release qualifier must record passing Demo reporting and Affected CI for the updated source. The existing re-use policy may retain eligible unchanged checks from the same promotion PR.
+- The release qualifier must record passing Demo reporting and Affected CI for the updated source. Retain the earlier run as diagnostic evidence. The v0.4.28 qualifier executes the checks on the updated candidate.
 
 ## Public status history and evidence
 
