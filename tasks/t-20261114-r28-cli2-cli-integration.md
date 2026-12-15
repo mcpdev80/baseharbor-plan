@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Ship the unified command structure for BaseHarbor v0.4.28. Use the owner working brief, command mapping and reviewed contract to…"
 kanban_title: 0428-069 · Register unified command tree
 priority: high
@@ -19,25 +19,26 @@ prs: [mcpdev80/baseharbor#2028, mcpdev80/baseharbor#2049]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#2028@94a64619c454e23c9c1cf8099445e62aa8410c04", "mcpdev80/baseharbor#2049@e9ee63808b3bc467c2dd2fd54cb7cef150b2d484"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8", "https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551", "https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361"]
 kanban_scope: ["Shared Core command tree and machine operation registration", "Help, completion, generated command indexes and dedicated CLI and machine parity tests", "Existing source and test selection for the changed registrations"]
 kanban_acceptance: ["Publish only the canonical command paths and supported options. Retire replaced CLI paths and compatibility flags.", "Use the same canonical command grammar in JSON mode. Advertise and accept only canonical operation names in MCP and Machine HTTP. Preserve authorization and consent semantics.", "Verify current EN/DE Pages, installation instructions, examples, generated help, completion and manuals. Qualify affected Core and Demo consumers with the existing selected native Docker and Podman checks on the exact candidate."]
 ---
 
-- [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
+- [x] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028), [baseharbor#2049](https://github.com/mcpdev80/baseharbor/pull/2049)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551), [proof 4](https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](t-20261114-r28-cli2-wizard-platform.md), [t-20261214-unified-cli-trusted-admission](t-20261214-unified-cli-trusted-admission.md), [t-20261214-unified-cli-ha-catalog-admission](t-20261214-unified-cli-ha-catalog-admission.md), [t-20261214-unified-cli-access-test-admission](t-20261214-unified-cli-access-test-admission.md)  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261214-demo-unified-cli-fixture](t-20261214-demo-unified-cli-fixture.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028), [baseharbor#2049](https://github.com/mcpdev80/baseharbor/pull/2049)  
 **Source:** 
@@ -61,7 +62,7 @@ After the prerequisites and applicable contract decisions are settled, integrate
 
 The [completed read-only routing inventory](../evidence/0428-069-routing-inventory.md) records all 185 Core help paths at `8141ea8f3096624db2027826f10b4f3c66863442`, with shipped usage and flags, machine classification and proposed destinations. The 185 golden help paths match the 185 paths in the Plan inventory. The generated `docs/reference/cli-machine-coverage.md` has 187 data rows: 104 semantic, 64 presentation, 17 excluded and 2 aliases. The inventory remains the per-path evidence; this card records the exact-head reconciliation and semantic cross-check below.
 
-### Current-baseline semantic audit
+### Historical pre-consolidation audit
 
 The read-only CLI routing baseline was completed on Core `8141ea8f3096624db2027826f10b4f3c66863442`. Its result maps the registered 185-command help surface by resource, Target/environment defaults, mutability, consent and next-step guidance; that audit intentionally created no file, PR or CI artifact. The following points are the routing-baseline inputs taken from that completed evidence:
 
@@ -71,7 +72,7 @@ The read-only CLI routing baseline was completed on Core `8141ea8f3096624db20278
 - **Next-step guidance.** Current refusals generally identify the concrete repair (`target activate NAME`, `BASEHARBOR_TARGET`, a valid application/environment selector, or the destructive re-run/consent path). Shared registration must retain those actionable messages rather than replacing them with generic parser failures.
 - **Registration mismatches.** `app maintenance` is implemented in `cmd/baha/app_maintenance_client.go:31` but is not registered in `cmd/baha/commands.go`, `cmd/baha/app.go`, the 185-path golden surface or the 187-row generated reference; it is therefore an unresolved owner-reserved registration mismatch, not a current integrated command. Completion still hard-codes `dev/test/prod` at `cmd/baha/completion.go:84-89`, and the completed audit also records that `baha use` and `baha target activate` persist the same selection while the proposed `context use` routing collides with that existing behavior. These are audit findings for the later integration, not authorization to edit shared registration now.
 
-Seven prerequisites are integrated. [0428-064](t-20261114-r28-cli2-app-data.md) is accepted on Core [`1491aabd45c4336e396576c2109c78074858ef3c`](https://github.com/mcpdev80/baseharbor/commit/1491aabd45c4336e396576c2109c78074858ef3c). Comparing its integrated help snapshot with the routing baseline leaves the same 185 command paths. Only the existing `baha app secret`, `baha app secret list`, and `baha app secret set` help sections changed. The command registration, completion, and machine coverage source files are identical to the routing baseline. Product integration still requires acceptance of [0428-066](t-20261114-r28-cli2-wizard-env.md). Keep the compatibility aliases documented in the inventory through the agreed period.
+Seven prerequisites are integrated. [0428-064](t-20261114-r28-cli2-app-data.md) is accepted on Core [`1491aabd45c4336e396576c2109c78074858ef3c`](https://github.com/mcpdev80/baseharbor/commit/1491aabd45c4336e396576c2109c78074858ef3c). Comparing its integrated help snapshot with the routing baseline leaves the same 185 command paths. Only the existing `baha app secret`, `baha app secret list`, and `baha app secret set` help sections changed. The command registration, completion, and machine coverage source files are identical to the routing baseline. This baseline predates [0428-066](t-20261114-r28-cli2-wizard-env.md) and the December 15 decision to retire the replaced aliases in v0.4.28.
 
 ## Verified prerequisites and implementation scope
 
@@ -91,7 +92,7 @@ The technical decisions from 2026-12-12 resolve the three questions raised by th
 >
 > 3. Completion: remove hard-coded dev/test/prod candidates. Complete from the selected target’s configured environment names; when target/config is unavailable, return no synthetic environment candidates. This follows the contract’s name-independent policy/authorization model.
 
-## Entry points and ownership
+## Historical entry points and ownership
 
 - Bound the later product diff to registration in `cmd/baha/commands.go` and `cmd/baha/app.go`, shared help/completion, their dedicated tests and generated help/command indexes. Coordinate any parser or `cmd/baha/machine_coverage.go` change with its owner on the exact candidate. Handler and domain implementations, workflow changes and release notes belong to their respective owners.
 - [0428-064](t-20261114-r28-cli2-app-data.md) owns the app-data and TLS behavior. Core currently registers `app env`, `app creds`, `app secret` and `app tls` separately. The accepted app-data handlers and their coverage are required before wiring those destinations.
@@ -100,7 +101,7 @@ The technical decisions from 2026-12-12 resolve the three questions raised by th
 
 ## Acceptance
 
-The baseline identifies verified existing behavior, candidate-only destinations and unresolved decisions with sources. The full integration waits for acceptance of the environment-wizard and app-setup handlers in 0428-066. The read-only baseline records the accepted app-data handlers and current help, and leaves shared registration to the integration step.
+The baseline identifies verified existing behavior, candidate-only destinations and unresolved decisions with sources. The integration includes the accepted environment-wizard and app-setup handlers from 0428-066 and the app-data handlers from 0428-064.
 
 For final acceptance, every legacy help path and flag has an explicit disposition. Verify the unified grammar, guided entry, completions, generated help/indexes and parity of supported CLI/JSON/MCP operations on the exact candidate. Exercise the destructive paths with scope and consent assertions, including actionable noninteractive errors and unchanged state on denial. Record any intentionally CLI-only behavior in the command coverage inventory. Any compatibility change with an unresolved disposition requires a recorded decision before wiring it.
 
