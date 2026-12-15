@@ -9,9 +9,9 @@ version: v0.4.28
 release_stage: prepare
 parent: v0.4.28
 owner: ""
-kanban_lane: closed
+kanban_lane: active
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: closed
+kanban_status: active
 kanban_title: "0428-003 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-updates]
@@ -19,23 +19,22 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: accepted
+resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/2044", "https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220", "https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249", "https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb"]
 early: true
 ---
 
-- [x] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2044), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220), [proof 3](https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249), [proof 5](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 6](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 7](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 8](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -121,7 +120,7 @@ The [promotion PR](https://github.com/mcpdev80/baseharbor/pull/2044) remains a d
 
 The canonical command and machine API requirements under [0428-069](t-20261114-r28-cli2-cli-integration.md) supersede that candidate. [Core #2049](https://github.com/mcpdev80/baseharbor/pull/2049) and [Demo #199](https://github.com/mcpdev80/baseharbor-demo/pull/199) carry the required changes. Verify the canonical CLI paths and public machine operation IDs in the English and German Pages builds, the generated read-model schemas, and the published release notes. Freeze the successor after the Core changes clear the required checks and the corresponding Demo revision is pinned and verified. Qualification proceeds through the existing promotion PR and must produce the exact candidate archive, per-platform BuildKit provenance and signed index evidence. Promotion, tagging and publication depend on the qualified outputs.
 
-## Frozen promotion candidate
+## First canonical promotion candidate
 
 | Input | Exact identity |
 | --- | --- |
@@ -144,3 +143,7 @@ The Core port passed the public contracts, Go checks, strict English and German 
 | Pages | `7a3ade13971f7869cda5ee401b78c8ae1e677a2f` |
 
 The repository owner authorizes qualification and publication through the protected workflow for this release. [Promotion PR #2044](https://github.com/mcpdev80/baseharbor/pull/2044) records the exact candidate and consumes the existing qualification workflow. The qualifying manifest, per-platform BuildKit provenance and signed index evidence are required before promotion. Published artifacts and the live Pages deployment are verified during closeout.
+
+## Qualification findings
+
+The [first canonical qualification](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099) exposed stale CLI expectations in the reporting and Podman lifecycle fixtures. Prepare was reopened while [0428-456](t-20261215-canonical-demo-reporting-fixture.md) corrects and verifies both checks. The qualifying evidence remains tied to its source.
