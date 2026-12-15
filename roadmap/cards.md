@@ -16,8 +16,8 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
     [Scope](../releases/v0.4.27.md) · [Tasks](../views/releases/v0.4.27.md)
 
 - [ ] v0.4.28 · CLI semantics and Perses #roadmap #roadmap-state/delivered
-    **Release:** qualified  
-    **Accepted tasks:** 394/463 · **Blocked:** 0 · **Waiting:** 1  
+    **Release:** published  
+    **Accepted tasks:** 396/463 · **Blocked:** 0 · **Waiting:** 0  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next

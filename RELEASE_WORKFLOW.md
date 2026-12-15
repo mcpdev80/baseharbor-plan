@@ -45,6 +45,8 @@ The maintainer authorizes a narrow recovery for promotion [Core #2044](https://g
 
 For this case, retain the original tested product tree, Demo pin and verified run. The promotion may add only the exact recovery workflow, verifier and test changes. The required Main check on the new promotion commit independently verifies the unchanged product paths, original PR and qualifying integration, successful checks, archive and runtime checksums, OCI index signature, and both platform provenance statements. Run the focused recovery tests. The tag workflow verifies the new protected Main check and the original evidence, then publishes those exact artifacts. A product change, a missing or failed qualification check, or an evidence mismatch blocks recovery.
 
+If publication fails after the tag was created, keep the exact annotated tag and qualified artifacts. A protected workflow-only correction may retry publication from Main when it verifies the existing tag, the tagged source, the successful promotion check and the original artifact digests. Record the signing workflow commit separately from the tagged product commit when they differ.
+
 For future releases, the qualification check must fail if the required artifact binding is missing. A release-only binding or publication failure should be recoverable without repeating unaffected tests. A recovery verifies exact original checks and artifact identities and covers the changed release code through focused checks. Publication still requires normal protected promotion and a verified exact tag.
 
 
