@@ -67,3 +67,5 @@ Direct Git candidate/published-tree and selected-workflow-blob checks, the exact
 ## Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation. Read-only preparation completed: the qualified [promotion workflow and delta checklist](../evidence/0428-004-promotion-workflow-delta-checklist.md) is published with this card's Plan PR; execution remains blocked on accepted 0428-005 and separate explicit Maintainer authorization.
+
+The [v0.4.28 binding recovery rule](../RELEASE_WORKFLOW.md#v0428-artifact-binding-recovery) specifically permits the tag workflow to recover run 49486185667 after verifying the required original jobs, exact recovery-only promotion tree and artifacts. The protected Main check and verified same-content publication remain mandatory.
