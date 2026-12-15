@@ -8,51 +8,52 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: closed
-kanban_lane: closed
-kanban_summary: Register the unified CLI tree and preserve the behavior of legacy invocations through the agreed compatibility period. Reconcile…
+kanban_status: active
+kanban_lane: active
+kanban_summary: "Ship the unified command structure for BaseHarbor v0.4.28. Use the owner working brief, command mapping and reviewed contract to…"
 kanban_title: 0428-069 · Register unified command tree
 priority: high
 depends_on: [t-20261114-r28-cli2-app-data, t-20261114-r28-cli2-app-export, t-20261114-r28-cli2-app-interact, t-20261114-r28-cli2-app-status, t-20261114-r28-cli2-context-shell, t-20261114-r28-cli2-source-pull, t-20261114-r28-cli2-wizard-env, t-20261114-r28-cli2-wizard-platform, t-20261214-unified-cli-trusted-admission, t-20261214-unified-cli-ha-catalog-admission, t-20261214-unified-cli-access-test-admission]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#2028]
+prs: [mcpdev80/baseharbor#2028, mcpdev80/baseharbor#2049]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: accepted
-merge_heads: ["mcpdev80/baseharbor#2028@94a64619c454e23c9c1cf8099445e62aa8410c04"]
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8"]
-kanban_scope: ["Shared Core command tree and compatibility registration", "Help, completion, generated command indexes and dedicated CLI and machine parity tests", "Existing source and test selection for the changed registrations"]
-kanban_acceptance: ["Use the completed routing inventory and accepted app-data and environment-wizard handlers to register the unified command tree.", "Preserve the behavior, authorization, consent, and structured results of supported legacy invocations. Give every registered command and flag an explicit disposition.", "Verify canonical and compatibility routes, CLI and machine parity, completion, generated help and indexes, and the existing required Go and selected native runtime checks on one exact candidate."]
+resolution: ""
+merge_heads: ["mcpdev80/baseharbor#2028@94a64619c454e23c9c1cf8099445e62aa8410c04", "mcpdev80/baseharbor#2049@e9ee63808b3bc467c2dd2fd54cb7cef150b2d484"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8", "https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551", "https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361"]
+kanban_scope: ["Shared Core command tree and machine operation registration", "Help, completion, generated command indexes and dedicated CLI and machine parity tests", "Existing source and test selection for the changed registrations"]
+kanban_acceptance: ["Publish only the canonical command paths and supported options. Retire replaced CLI paths and compatibility flags.", "Use the same canonical command grammar in JSON mode. Advertise and accept only canonical operation names in MCP and Machine HTTP. Preserve authorization and consent semantics.", "Verify current EN/DE Pages, installation instructions, examples, generated help, completion and manuals. Qualify affected Core and Demo consumers with the existing selected native Docker and Podman checks on the exact candidate."]
 ---
 
-- [x] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
+- [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8)  
+    **Priority:** high  
+    **PR:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028), [baseharbor#2049](https://github.com/mcpdev80/baseharbor/pull/2049)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551), [proof 4](https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](t-20261114-r28-cli2-wizard-platform.md), [t-20261214-unified-cli-trusted-admission](t-20261214-unified-cli-trusted-admission.md), [t-20261214-unified-cli-ha-catalog-admission](t-20261214-unified-cli-ha-catalog-admission.md), [t-20261214-unified-cli-access-test-admission](t-20261214-unified-cli-access-test-admission.md)  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261214-demo-unified-cli-fixture](t-20261214-demo-unified-cli-fixture.md)  
-**Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028)  
+**PRs:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028), [baseharbor#2049](https://github.com/mcpdev80/baseharbor/pull/2049)  
 **Source:** 
 <!-- /generated:links -->
 
 ## Goal
 
-Register the unified CLI tree and preserve the behavior of legacy invocations through the agreed compatibility period. Reconcile current Core `develop` with the [owner working brief](../evidence/cli-redesign-20261114/brief.md), [command mapping](../evidence/cli-redesign-20261114/command-map.md), [code entry index](../evidence/cli-redesign-20261114/code-entry-index.md) and [reviewed contract](../evidence/cli-redesign-20261114/contract/cli-command-contract-v1.md). This is the shared-registration slice of the [CLI redesign](t-20261114-r28-cli-command-semantics.md).
+Ship the unified command structure for BaseHarbor v0.4.28. Use the [owner working brief](../evidence/cli-redesign-20261114/brief.md), [command mapping](../evidence/cli-redesign-20261114/command-map.md) and [reviewed contract](../evidence/cli-redesign-20261114/contract/cli-command-contract-v1.md) to identify existing capabilities and their current destinations.
+
+The December 15 release decision retires replaced public command paths and compatibility flags for v0.4.28. The same grammar applies to CLI JSON invocations. MCP and Machine HTTP expose the canonical operation names. Keep the existing authority, consent, ownership checks and operation semantics. Current examples and automated consumers must use the public command and operation names shipped by the candidate.
 
 ## Scope
 
 The independently startable step is a read-only routing baseline. Keep its written results in this planning card. Pin Core `develop` to `8141ea8f3096624db2027826f10b4f3c66863442` and use the current registration/help sources `cmd/baha/testdata/cli-help-golden.txt`, `cmd/baha/commands.go`, `cmd/baha/app.go` and `cmd/baha/completion.go`, together with `cmd/baha/machine_coverage.go`, the owner working brief, command mapping and code-entry index. Record the current handler, resource, Target/environment selection, mutability and consent boundary, proposed destination and existing check/source for each entry. This update is written planning evidence only: it does not edit Core, start shared registration, run product tests or CI, or merge anything.
 
-Start with the three destructive paths at the [current Core baseline](https://github.com/mcpdev80/baseharbor/tree/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha). Root `baha destroy` calls `runtimeDestroyCommand` for the whole installation. `baha app destroy` is registered by `configuredApplicationCommand` and dispatches to `appDestroyCommand` for a single application. `baha env destroy` is registered by `envDestroyCommand`, scopes impact to the selected environment, defaults to keeping data, and requires separate consent for deletion. Use these as the first entries in the baseline before expanding to the remaining legacy routes.
+The routing audit recorded three destructive paths at the [historical Core baseline](https://github.com/mcpdev80/baseharbor/tree/8141ea8f3096624db2027826f10b4f3c66863442/cmd/baha). Root `baha destroy` calls `runtimeDestroyCommand` for the whole installation. `baha app destroy` is registered by `configuredApplicationCommand` and dispatches to `appDestroyCommand` for a single application. `baha env destroy` is registered by `envDestroyCommand`, scopes impact to the selected environment, defaults to keeping data, and requires separate consent for deletion. Use these as the first entries in the baseline before expanding to the remaining legacy routes.
 
 After the prerequisites and applicable contract decisions are settled, integrate the top-level `app`, `env`, `target`, `context`, `platform`, `access` and `system` tree with one shared-registration owner.
 
@@ -76,7 +77,7 @@ Seven prerequisites are integrated. [0428-064](t-20261114-r28-cli2-app-data.md) 
 
 [Core #2024](https://github.com/mcpdev80/baseharbor/pull/2024) supplies the accepted app-data and TLS work. [Core #1999](https://github.com/mcpdev80/baseharbor/pull/1999) supplies the accepted environment wizard and application association handlers at [Develop `c2685fef`](https://github.com/mcpdev80/baseharbor/commit/c2685fef3ece40b99f0b004effa91f983ca39fa6). The read-only routing inventory remains the baseline for the product work.
 
-Use the existing command and operation implementations for canonical paths and their compatibility routes. Preserve the existing structured result and authorization semantics where multiple legacy routes share a proposed destination. The local workload and consent classification must follow the actual operation when its command path changes. The per-terminal context and the persisted Target selection retain their separate behavior during compatibility.
+Use the existing command and operation implementations for the canonical paths. Preserve the existing structured result and authorization semantics where multiple legacy routes share a proposed destination. The local workload and consent classification must follow the actual operation when its command path changes. Per-terminal context and persisted Target selection retain their separate behavior.
 
 Keep this product change in one Core PR for the shared CLI and machine registration, completion, help, generated indexes and tests. The approved environment-destroy disposition in this card owns its semantic command registration and selected parity checks. The already accepted handler behavior and release workflows stay with their existing owners.
 
@@ -112,7 +113,11 @@ For final acceptance, every legacy help path and flag has an explicit dispositio
 - Existing `./cmd/baha` seams include `TestCLIHelpGoldenMatchesEveryExecutableHelpInvocation` (`help_golden_invocation_test.go`, checked-in golden file), `TestCompletionAfterSubcommandSpaceReturnsChildren` (`completion_test.go`), `TestMachineDocumentationTracksRegistryAndCommandTree` (`machine_documentation_test.go`, checked-in generated reference), and `TestCorelessPlanCLIJSONMCPParityAndStableIdentity` (`app_coreless_machine_test.go`, local Core-less fixture). Verify that the trusted plan for a non-draft develop PR selects `PR · Go unit` for these command-tree changes. The non-draft develop PR unit route is in `.github/workflows/ci.yml:1668`; the generic `cli-guided-tests` route at `.github/workflows/ci.yml:1757` only runs `^TestGuided`. The [trusted selector](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/scripts/pr-gate-plan.py#L1352-L1378) treats shared registration/execution changes as mixed source requiring independent diff review.
 - Preserve the [existing native mappings](https://github.com/mcpdev80/baseharbor/blob/8141ea8f3096624db2027826f10b4f3c66863442/scripts/pr-gate-coverage.json). Help golden source changes select both data-capabilities gates. The environment destroy registration seam has both Core-less lifecycle integration gates and `TestEnvironmentDestroyNativeLifecycle`. Recheck the exact changed paths and triggers against the trusted plan, including any affected native behavior or cross-repository qualification. Record test → check/gate → trigger → actual execution result at the exact candidate SHA before acceptance.
 
-## Exact integration evidence
+## Canonical-only integration
+
+[Core #2049](https://github.com/mcpdev80/baseharbor/pull/2049) implements the release command structure and updates the help, manual, machine API and documentation. `baha context clear --persisted` restores explicit saved Target recovery under the canonical command tree. The [required selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551) passed at Core head `e9ee63808b3bc467c2dd2fd54cb7cef150b2d484`, GitHub integration `f69740481dd284ae6efa25c1ce09a125d881dc8d`. The [accepted Develop merge](https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361) matches the tested tree `41271a38332254fa6afdb4be40fb7eba72aaaee9`. The candidate passed the public contracts and selected native Docker and rootless Podman checks, including Docker backup and restore with authenticated verification of the recovered log entry. The [paired Demo acceptance](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249) passed with this Core head.
+
+## Historical integration evidence
 
 Core PR [#2028](https://github.com/mcpdev80/baseharbor/pull/2028) at head `94a64619c454e23c9c1cf8099445e62aa8410c04` ran [CI · Source & Quality](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111) on integration `da87aa510b5b337284b99e00004bdf6bfe285adf` with tree `4804057ecebe0ae23c92488dccaab0fb39d12236`.
 

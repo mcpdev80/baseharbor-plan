@@ -26,7 +26,8 @@ evidence: []
 - [ ] t-20261017-release-0-4-28-qualify · v0.4.28 · Pre-release: complete required candidate checks #task #release/v0-4-28 #status/planned #view/ready #area/release #kind/acceptance
     <!-- generated:card -->
     **Priority:** normal  
-    **Prerequisites accepted**  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-prepare](t-20261017-release-0-4-28-prepare.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
