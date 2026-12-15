@@ -9,9 +9,9 @@ version: v0.4.28
 release_stage: qualify
 parent: v0.4.28
 owner: ""
-kanban_lane: ready
+kanban_lane: closed
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
-kanban_status: planned
+kanban_status: closed
 kanban_title: "0428-005 · complete required candidate"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-prepare]
@@ -19,21 +19,22 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49486185667", "https://github.com/mcpdev80/baseharbor/actions/runs/49496843515/job/152376908767", "https://github.com/mcpdev80/baseharbor/actions/runs/49496843515/job/152377200877"]
 ---
 
-- [ ] t-20261017-release-0-4-28-qualify · v0.4.28 · Pre-release: complete required candidate checks #task #release/v0-4-28 #status/planned #view/ready #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-28-qualify · v0.4.28 · Pre-release: complete required candidate checks #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Priority:** normal  
-    **Prerequisites accepted**  
+    **Owner:** unassigned · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49486185667), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49496843515/job/152376908767), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49496843515/job/152377200877)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-prepare](t-20261017-release-0-4-28-prepare.md)  
 **Required by:** [t-20261017-release-0-4-28-publish](t-20261017-release-0-4-28-publish.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -76,3 +77,10 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 ## Approved binding recovery
 
 The [v0.4.28 recovery rule](../RELEASE_WORKFLOW.md#v0428-artifact-binding-recovery) applies to the green exact-source qualification run whose final artifact-binding job was skipped. [0428-458](t-20261215-recover-release-artefact-binding.md) tracks the focused verifier. This recovery requires the original successful qualification and the real Main release check on the exact recovery-only promotion tree.
+
+## Verified qualification and recovery
+
+- Original qualification run [49486185667](https://github.com/mcpdev80/baseharbor/actions/runs/49486185667) passed the selected product checks including Docker and Podman bootstrap, lifecycle and recovery. The packaged source is `1e50fd9e560758daa01632b22583ebf7b77e130c`, tree `df006c51ae1f8b647413a09c13d233f6113e656c`. The signed qualifying integration is `673bb114b0774e217f8491621f5eac2277fe0258`. Demo is `1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4`.
+- The approved recovery passed the [hosted artifact and tree verification](https://github.com/mcpdev80/baseharbor/actions/runs/49496843515/job/152376908767) and [protected Main check](https://github.com/mcpdev80/baseharbor/actions/runs/49496843515/job/152377200877) for promotion head `daf69e9b81b15ab10fc5cfb07e0b93d4a0a79726`, recovery tree `1e449a39df10b4755d8e80e516903730d512d504`. The five changed paths are limited to the two workflows, verifier and focused tests. The product qualification was preserved and the full qualification job was not repeated.
+- The original archive checklist SHA-256 is `58fd7ac212a9c46cd2bacfa1e815f93fe288dfdb81f909540047e7b29be4d280`. The OCI archive SHA-256 is `bc6d12eca5bccd10ac9ef91874812c549db185aa2ec7298c7ab37e9104d9603e`. Both Linux CLI archives reported version `0.4.28` and the qualified source commit.
+- The signed OCI index digest is `sha256:c22f1c0c11e73af81bdb2e2f87549763dfaed42910413d8a629cc7af305f0e0f`. BuildKit provenance binds the Linux amd64 manifest `sha256:807cdb21bf8d347260fa19b75989e5d12cbaf6be21241515d6ef1d9bcb3aabc3` and arm64 manifest `sha256:ea63230ce25c807a48750b7619691531fa6bbbf12b88beabaf4fb07d627e7c04` to the same qualified source.

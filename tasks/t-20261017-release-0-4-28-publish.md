@@ -9,7 +9,7 @@ version: v0.4.28
 release_stage: publish
 parent: v0.4.28
 owner: ""
-kanban_lane: planned
+kanban_lane: queued
 kanban_summary: Promote only approved content and provide the complete exact tagging command to the Maintainer.
 kanban_status: planned
 kanban_title: "0428-004 · promote the validated"
@@ -23,16 +23,15 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-28-publish · v0.4.28 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-28 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-28-publish · v0.4.28 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-28 #status/planned #view/queued #area/release #kind/acceptance
     <!-- generated:card -->
     **Priority:** normal  
     **PR:** [baseharbor-plan#359](https://github.com/mcpdev80/baseharbor-plan/pull/359)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
 **Required by:** [t-20261017-release-0-4-28-verify](t-20261017-release-0-4-28-verify.md)  
