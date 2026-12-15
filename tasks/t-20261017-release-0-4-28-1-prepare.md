@@ -1,0 +1,67 @@
+---
+id: t-20261017-release-0-4-28-1-prepare
+type: acceptance
+areas: [release]
+release: v0.4.28.1
+version: v0.4.28.1
+release_stage: prepare
+parent: v0.4.28.1
+owner: ""
+priority: normal
+depends_on: [t-20261017-release-0-4-28-1-updates]
+repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
+prs: []
+sources: []
+blocker: ""
+resolution: ""
+evidence: []
+---
+
+- [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** normal  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+**Required by:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
+**Owner:** unassigned  
+**Priority:** normal  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Prepare the ecosystem release-readiness dossier while feature work is tracked on CardBoard.
+
+## Scope and acceptance
+
+- At the release-window begin marker, verify the candidate Core's `scripts/pr-gate-map-v1.json` `release` label equals `v0.4.28.1`. A mismatch is a red flag that blocks Prepare; update the map label and catalog regression in the same reviewed candidate before proceeding. Record the exact Core SHA and observed label.
+- Apply canonical audit sections 1–8 and section 9 atomic-first prerequisites, plus RELEASE_WORKFLOW.md#prepare. Re-read current sources and workflows instead of copying obsolete v0.4.25 exceptions.
+- Track outstanding implementation/CI/docs/consumer scope in the existing feature cards, epics and release view, without copying all task dependencies into this preparation card. Inventory release-note/epic criteria and deferred or waived test debts; qualification remains blocked until all required scope is accepted.
+- Complete implementation/security/ownership/standards and CLI/JSON/MCP parity; current Core/BaseHarbor and Demo compatibility; archived Console and Node Connector are excluded; real supported developer journeys, auth/mTLS and cleanup tests.
+- Complete concise EN/DE docs/reference/specs, navigation/links, changelog and actual human release message, compatibility/security/upgrade/deferred notes, strict Pages candidate builds/workflow without deployment. Keep process rules out of the product README.
+- Freeze actual immutable ecosystem SHAs, candidate tree, gate requirements and required test inputs. Verify all required targeted checks, runtime/platform gates and consumer test execution; missing/failed/skipped/unverified requirements block readiness.
+- Deliver a reviewable readiness dossier and exact authorized-run plan. Preparation does not authorize full pre-release, promotion, tag, publication or public Pages deployment.
+
+## Required checks
+
+Existing canonical documentation audit, strict EN/DE MkDocs, source/contracts/build/security and affected native/consumer gates. Run the actual affected checks directly; no CI evidence verifier or manifest reuse.
+
+## Dependencies and file ownership
+
+- Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#prepare). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; all release scope is verified at qualification, not duplicated here.
+- Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
+
+## Handoff
+
+Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+## Hotfix-specific boundary
+
+- Start from immutable v0.4.28; no develop feature intake. Apply the canonical lifecycle to v0.4.28.1, preserving existing release and security rules.

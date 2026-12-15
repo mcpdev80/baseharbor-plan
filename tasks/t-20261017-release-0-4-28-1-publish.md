@@ -1,0 +1,66 @@
+---
+id: t-20261017-release-0-4-28-1-publish
+type: acceptance
+areas: [release]
+release: v0.4.28.1
+version: v0.4.28.1
+release_stage: publish
+parent: v0.4.28.1
+owner: ""
+priority: normal
+depends_on: [t-20261017-release-0-4-28-1-qualify]
+repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
+prs: []
+sources: []
+blocker: ""
+resolution: ""
+evidence: []
+---
+
+- [ ] t-20261017-release-0-4-28-1-publish · v0.4.28.1 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** normal  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
+**Required by:** [t-20261017-release-0-4-28-1-verify](t-20261017-release-0-4-28-1-verify.md)  
+**Owner:** unassigned  
+**Priority:** normal  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Promote only approved content and provide the complete exact tagging command to the Maintainer.
+
+## Scope and acceptance
+
+- Require successful complete validation and separate Maintainer authorization for promotion/merge/publication. Verify current workflows, rulesets, exact content delta and candidate promotion constraints; no historical bypass.
+- Use one reviewed release/promotion PR and the reviewed immutable candidate handoff. Reconcile main-only hotfixes and ongoing develop safely. Promote the approved tree rather than accidentally including later unqualified develop work.
+- Verify the resulting main SHA/tree against the intended candidate directly using Git. No CI evidence verifier or inferred SHA equivalence.
+- Before declaring this card complete, hand the Maintainer one complete ready-to-paste command block with the ACTUAL version, full approved main SHA and verified repository/remote. Include clean-state/identity checks, fetch, local+remote tag-absence guards, annotated tag on that exact SHA and explicit push of that tag only. No placeholders or moving target in the final handoff.
+- Tag only after explicit authorization (or let the Maintainer run the delivered block). Never move an existing version tag. The normal release workflow executes the required reusable pre-release jobs on the exact tag, then handles images, binaries, checksums, release notes and provenance.
+- Record release PR/main SHA, exact delivered command, tag/ref and publish run if authorized. A prepared tagging command is not proof the tag was pushed; publication verification belongs to the next card.
+
+## Required checks
+
+Direct Git candidate/published-tree checks, normal required jobs and immutable main/tag checks. No manifest or run-history re-verification.
+
+## Dependencies and file ownership
+
+- Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#publish). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
+- Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
+
+## Handoff
+
+Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+## Hotfix-specific boundary
+
+- Start from immutable v0.4.28; no develop feature intake. Use maintenance/hotfix branch and actual v0.4.28.1 tag according to canonical release docs; no v0.4.28 tag rewrite, no unrelated develop promotion.
