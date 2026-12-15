@@ -67,7 +67,7 @@ The selected Release workflow validates the tag against the merged promotion PR 
 
 ## Verify
 
-Complete audit sections 10–13: immutable tag/main/tree, GitHub Release, required archives/checksums and actual `baha version` version/commit metadata, build/runtime provenance, matching versioned GHCR image and required compatible/latest channels. Verify actual post-promotion Pages deployment and live EN/DE release notes/navigation/roadmap/references, plus release-mode Demo/consumer dispatch where required. Candidate Pages builds are not live deployment evidence.
+Complete audit sections 10–13: immutable tag/main/tree, GitHub Release, required archives/checksums and the version and source commit reported by the packaged CLI, build/runtime provenance, matching versioned GHCR image and required compatible/latest channels. Verify actual post-promotion Pages deployment and live EN/DE release notes/navigation/roadmap/references, plus release-mode Demo/consumer dispatch where required. Candidate Pages builds are not live deployment evidence.
 
 Record actual results in the audit and release/task notes; qualify/publish only after the required checks succeed. Reconcile roadmap/current-version/next-release messaging and remove incorporated temporary branches/obsolete PRs under retention rules. Do not call a pushed tag release completion, and do not start duplicate validation while equivalent jobs are running.
 

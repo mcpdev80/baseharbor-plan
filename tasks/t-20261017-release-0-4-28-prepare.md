@@ -9,9 +9,9 @@ version: v0.4.28
 release_stage: prepare
 parent: v0.4.28
 owner: ""
-kanban_lane: active
+kanban_lane: closed
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: active
+kanban_status: closed
 kanban_title: "0428-003 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-updates]
@@ -19,22 +19,23 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2044", "https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220", "https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249", "https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2044", "https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220", "https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249", "https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb", "https://github.com/mcpdev80/baseharbor/commit/1e50fd9e560758daa01632b22583ebf7b77e130c", "https://github.com/mcpdev80/baseharbor/actions/runs/49481875811/job/152340054086", "https://github.com/mcpdev80/baseharbor/commit/673bb114b0774e217f8491621f5eac2277fe0258"]
 early: true
 ---
 
-- [ ] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/active #view/active #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2044), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220), [proof 3](https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249), [proof 5](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 6](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 7](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 8](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb)  
+    **Owner:** unassigned · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2044), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49467314059/job/152298185220), [proof 3](https://github.com/mcpdev80/baseharbor/commit/bb4e13c46bbb10a485622285fc5c0c9038c723b0), [proof 4](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249), [proof 5](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 6](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 7](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 8](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb), [proof 9](https://github.com/mcpdev80/baseharbor/commit/1e50fd9e560758daa01632b22583ebf7b77e130c), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/49481875811/job/152340054086), [proof 11](https://github.com/mcpdev80/baseharbor/commit/673bb114b0774e217f8491621f5eac2277fe0258)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -147,3 +148,28 @@ The repository owner authorizes qualification and publication through the protec
 ## Qualification findings
 
 The [first canonical qualification](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099) exposed stale CLI expectations in the reporting and Podman lifecycle fixtures. Prepare was reopened while [0428-456](t-20261215-canonical-demo-reporting-fixture.md) corrects and verifies both checks. The qualifying evidence remains tied to its source.
+
+## Prepared promotion candidate
+
+| Input | Exact identity |
+| --- | --- |
+| [Core release source](https://github.com/mcpdev80/baseharbor/commit/1e50fd9e560758daa01632b22583ebf7b77e130c) | `1e50fd9e560758daa01632b22583ebf7b77e130c` |
+| Candidate and integration tree | `df006c51ae1f8b647413a09c13d233f6113e656c` |
+| Main base | `cddc81b34fe13d8befdde4c487b365a0309ba428` |
+| [GitHub integration commit](https://github.com/mcpdev80/baseharbor/commit/673bb114b0774e217f8491621f5eac2277fe0258) | `673bb114b0774e217f8491621f5eac2277fe0258` |
+| [Pinned Demo source](https://github.com/mcpdev80/baseharbor-demo/commit/1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4) | `1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4` |
+| Published comparison baseline | `v0.4.27` |
+
+The GitHub integration lists the recorded Main base and Core release source as parents and has the same tree as the accepted release source. The frozen comparison selects 54 checks with this Demo pin, including 23 Docker, 23 Podman and eight static. The protected integrations for [0428-456](t-20261215-canonical-demo-reporting-fixture.md) and [0428-457](t-20261215-bootstrap-fixture-authority.md) carried the verified reporting, consent, shell, bootstrap and backup fixture repairs. [Final protected PR checks](https://github.com/mcpdev80/baseharbor/actions/runs/49481875811/job/152340054086).
+
+The candidate retains the English and German documentation that passed strict builds and the Pages candidate build. The current CLI, JSON command paths, MCP tools and Machine HTTP operations use the accepted canonical interface. [English build](https://github.com/mcpdev80/baseharbor/actions/runs/49476304357/job/152310001419) · [German build](https://github.com/mcpdev80/baseharbor/actions/runs/49476304357/job/152310001496) · [Pages build](https://github.com/mcpdev80/baseharbor/actions/runs/49476304357/job/152310001520).
+
+| Workflow | Git blob |
+| --- | --- |
+| CI | `90190ed5c419cb55f1b8ab34c96085aeb0af4615` |
+| Reusable pre-release | `bacd59221d00a6d4ec4244554b0412cfc3b7c5cb` |
+| Runtime suite | `97d62b05efc3c34f0ef6c7ad2c32e3ca39914f70` |
+| Publication | `de04b3bfc3860b04979bb606a926f9505605a421` |
+| Pages | `7a3ade13971f7869cda5ee401b78c8ae1e677a2f` |
+
+The repository owner authorizes qualification, promotion, tagging and publication for this release through the normal protected workflow. [Core #2044](https://github.com/mcpdev80/baseharbor/pull/2044) uses this candidate and must complete its required release checks. Its new qualifying manifest, signed OCI index, platform provenance and archives are the required publication inputs.
