@@ -53,7 +53,7 @@ links below are the contract sources consulted for this checklist.
   checksum file must match the one from the successful qualification run, and
   `sha256sum --strict -c checksums.txt` must pass for both archives. The extracted
   binary must report version `0.4.28` and the qualified promotion PR head SHA
-  recorded in `qualified-release.json` when run with `baha version -o json`.
+  recorded in `qualified-release.json` when run with `baha system version --output json`.
   Record the tagged commit from step 1 and the exact Demo SHA from
   `docs/releases/v0.4.28.demo-ref` alongside that source SHA.
 - Post-publication-only input: the actual downloaded archive bytes and their

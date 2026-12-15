@@ -8,8 +8,8 @@ release: v0.4.28
 version: v0.4.28
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Exercise Core bootstrap and its required application lifecycle follow-ups with an explicit operator identity on Docker and…
 kanban_title: "0428-457 · Native qualification fixtures"
 priority: high
@@ -19,21 +19,23 @@ prs: ["mcpdev80/baseharbor#2068"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905", "https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465", "https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783", "https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585"]
+resolution: accepted
+merge_heads: ["mcpdev80/baseharbor#2068@902f0b99307ad8ec82bc48bc26f614711c146c74"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905", "https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465", "https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783", "https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585", "https://github.com/mcpdev80/baseharbor/actions/runs/49480249711/job/152321692833", "https://github.com/mcpdev80/baseharbor/actions/runs/49480249711/job/152321693198", "https://github.com/mcpdev80/baseharbor/actions/runs/49481875811/job/152340054086", "https://github.com/mcpdev80/baseharbor/commit/1e50fd9e560758daa01632b22583ebf7b77e130c"]
 ---
 
-- [ ] t-20261215-bootstrap-fixture-authority · Repair native release qualification fixtures #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
+- [x] t-20261215-bootstrap-fixture-authority · Repair native release qualification fixtures #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2068](https://github.com/mcpdev80/baseharbor/pull/2068)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887905), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49476690344/job/152309887465), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49473557099/job/152304525783), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49480249711/job/152321692833), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49480249711/job/152321693198), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49481875811/job/152340054086), [proof 8](https://github.com/mcpdev80/baseharbor/commit/1e50fd9e560758daa01632b22583ebf7b77e130c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** none  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2068](https://github.com/mcpdev80/baseharbor/pull/2068)  
 **Source:** 
@@ -67,3 +69,8 @@ Exercise Core bootstrap and its required application lifecycle follow-ups with a
 - After the fixture began acknowledging the initialized inputs, both provider-only applications reached READY and Doctor identified the missing operator policy. The fixture configures the isolated operator boundary for the application follow-ups. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49479027611/job/152317656725) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49479027611/job/152317656306).
 - The Podman recovery job now uses the existing checksum-verified ORAS installer and publishes the exact inspected image to the job-local registry before exercising the real guided startup. [Missing prerequisite](https://github.com/mcpdev80/baseharbor/actions/runs/49479687329/job/152319870992).
 - Rootless Podman native disaster recovery passed on source `63d460dfa3b3d439ba2f8c56e88595c0a3f33b7d` with the repaired fixture and verified local OCI input. The test completed backup, destruction, restoration and readiness checks. Cleanup removed the owned Core and preserved the unrelated native volume. [Executed recovery](https://github.com/mcpdev80/baseharbor/actions/runs/49480250566/job/152321695585).
+
+- The native bootstrap test passed on source `3f184abc1016d96dc2bec9c8f72ea803b5476476` under Docker and rootless Podman. Both runs completed Core startup and retry in the development and deployment roles, provider-only health verification, encrypted backup with runtime broker restoration and managed-secret delivery after a required-secret failure. The tested bootstrap file matches Core #2068. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49480249711/job/152321692833) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49480249711/job/152321693198).
+- The selected Docker backup and recovery job for Core #2068 executed the real CLI disaster-recovery follow-up. It completed native startup, backup, destruction, restoration and readiness checks while preserving the unrelated native volume. [Executed Docker recovery](https://github.com/mcpdev80/baseharbor/actions/runs/49481875811/job/152328078341).
+
+- Core [#2068](https://github.com/mcpdev80/baseharbor/pull/2068) merged from `902f0b99307ad8ec82bc48bc26f614711c146c74` as `1e50fd9e560758daa01632b22583ebf7b77e130c`. Both have the verified tree `df006c51ae1f8b647413a09c13d233f6113e656c`. The required aggregate, affected Go and Python, workflow checks, and the selected Docker and Podman lifecycle and data-capability jobs passed. The promotion qualifier must still rerun the selected release checks and publish exact candidate evidence. [Required checks](https://github.com/mcpdev80/baseharbor/actions/runs/49481875811/job/152340054086).
