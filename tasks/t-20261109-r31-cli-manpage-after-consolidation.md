@@ -28,6 +28,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#2038](https://github.com/mcpdev80/baseharbor/pull/2038)  
+    **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49395573492/job/152035091438), [proof 2](https://github.com/mcpdev80/baseharbor/commit/dde4275d9c0393ee92fb2dd5789a9f0ab7e08750)  
     <!-- /generated:card -->
 
