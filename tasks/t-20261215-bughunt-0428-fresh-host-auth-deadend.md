@@ -48,7 +48,7 @@ A fresh host without any operator-OIDC configuration can complete a documented f
 
 - In scope: `internal/operatorauth/authorization.go` (fail-closed denial ~L284-295), `cmd/baha/operator_auth_boundary.go` (`resolveOperatorAuthBoundaryConfig` L119-121 assumeYes/noInput immediate ErrConfigurationRequired; managed-Keycloak bootstrap L239 requires ready control plane), `internal/operatorauth/config.go` (ManagedEnvironment always true since 0428-270), the guided bootstrap wizard path (`cmd/baha/onboarding.go` ModeBootstrap fails before onboardingStartCore), and the contradicting docs (`docs/tutorials/homelab.md`, `docs/how-to/developer-access.md:114`, `baha access login --help` "remains login-free").
 - Out of scope: re-opening the removed trusted-local fail-open seam as a name-derived bypass (0428-270 decision stands); new identity providers; RBAC/JIT governance.
-- Handoff: full dossier `~/dev/Tests/Baha-Bug-08-fresh-host-operator-auth-deadend.md` (baha 0.4.28-dev+9b3aa25, develop 9b3aa259; reproduced always on 2 fresh VMs: Docker rootless 29.10.1 on 192.168.6.166 and Podman 5.7.0 on 192.168.6.148; 7 blocked paths A-G incl. interactive PTY and guided wizard; no containers started by the wizard). Related-but-not-duplicate: 0428-270 (removed dead seam fail-closed), 0428-188 (local grant binding).
+- Handoff: full dossier `~/dev/Tests/Baha-Bug-01-fresh-host-operator-auth-deadend.md` (baha 0.4.28-dev+9b3aa25, develop 9b3aa259; reproduced always on 2 fresh VMs: Docker rootless 29.10.1 on 192.168.6.166 and Podman 5.7.0 on 192.168.6.148; 7 blocked paths A-G incl. interactive PTY and guided wizard; no containers started by the wizard). Related-but-not-duplicate: 0428-270 (removed dead seam fail-closed), 0428-188 (local grant binding).
 
 ## Acceptance
 

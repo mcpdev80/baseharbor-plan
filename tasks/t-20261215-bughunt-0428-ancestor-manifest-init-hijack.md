@@ -48,7 +48,7 @@ evidence: []
 
 - In scope: ancestor manifest search without repo/git-root boundary or warning (`cmd/baha/app_input_resolver.go`, `currentRepositoryManifest`; its comment "app init is rooted in the current directory" contradicts behaviour), `--quick` rejection in the existing-manifest parser (`cmd/baha/app_runtime_init.go`, `parseRepositoryInitOptions` -> `unknownOptionUsage`), and hard propagation of permission errors during the repository walk (`internal/repositoryinspect/inspect.go` L292/L353, `filepath.WalkDir`).
 - Out of scope: changing the documented upward-manifest search semantics for genuinely nested projects without a repo boundary, unless the fix decides otherwise explicitly; unrelated CLI redesign.
-- Handoff: full dossier `~/dev/Tests/Baha-Bug-09-ancestor-manifest-init-hijack.md` (baha 0.4.28-dev+9b3aa25, develop 9b3aa259; VM 192.168.6.166 rootless Docker; repo changedetection.io@2ada094b cloned to ~/tests/2026-12-15-changedetection/app; foreign ~/baseharbor.yaml dated 2026-11-04 moved to ~/tests/altbestand-2026-11-04/ as counter-proof: after the move --quick parses and detection proceeds).
+- Handoff: full dossier `~/dev/Tests/Baha-Bug-02-ancestor-manifest-captures-init.md` (baha 0.4.28-dev+9b3aa25, develop 9b3aa259; VM 192.168.6.166 rootless Docker; repo changedetection.io@2ada094b cloned to ~/tests/2026-12-15-changedetection/app; foreign ~/baseharbor.yaml dated 2026-11-04 moved to ~/tests/altbestand-2026-11-04/ as counter-proof: after the move --quick parses and detection proceeds).
 
 ## Acceptance
 
