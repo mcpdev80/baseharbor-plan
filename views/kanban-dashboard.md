@@ -18,7 +18,7 @@ Das Dashboard zeigt die Zähler Backlog, Planned und Closed sowie separate Filte
 
 ## v0.4.28
 
-**Backlog:** 0 · **Planned:** 3 · **Ready:** 1 · **Active:** 3 · **Wait:** 0 · **Review:** 0 · **Blocked:** 0 · **Closed:** 451
+**Backlog:** 0 · **Planned:** 3 · **Ready:** 1 · **Active:** 4 · **Wait:** 0 · **Review:** 0 · **Blocked:** 0 · **Closed:** 451
 
 ![[BaseHarbor.base#v0.4.28]]
 
