@@ -18,8 +18,8 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-merge_heads: ["mcpdev80/baseharbor-demo#197@da3d329c1c24f265445b304c96696dd4c31d9837"]
-evidence: ["https://github.com/mcpdev80/baseharbor-demo/actions/runs/49388280612/job/152005195777", "https://github.com/mcpdev80/baseharbor-demo/commit/c0d61275a6b5dc0d639850bb33526f003262e8f0"]
+merge_heads: ["mcpdev80/baseharbor-demo#197@da3d329c1c24f265445b304c96696dd4c31d9837", "mcpdev80/baseharbor-demo#199@8482168301f4f4ec7a4303b7de6f8b21f9fdae0d"]
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/actions/runs/49388280612/job/152005195777", "https://github.com/mcpdev80/baseharbor-demo/commit/c0d61275a6b5dc0d639850bb33526f003262e8f0", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249/job/152247862415", "https://github.com/mcpdev80/baseharbor-demo/commit/1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4", "https://github.com/mcpdev80/baseharbor/pull/2064"]
 kanban_title: 0428-447 · Pair Demo with the unified CLI
 ---
 
@@ -28,7 +28,7 @@ kanban_title: 0428-447 · Pair Demo with the unified CLI
     **Priority:** high  
     **PR:** [baseharbor-demo#197](https://github.com/mcpdev80/baseharbor-demo/pull/197), [baseharbor-demo#199](https://github.com/mcpdev80/baseharbor-demo/pull/199)  
     **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49388280612/job/152005195777), [proof 2](https://github.com/mcpdev80/baseharbor-demo/commit/c0d61275a6b5dc0d639850bb33526f003262e8f0)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49388280612/job/152005195777), [proof 2](https://github.com/mcpdev80/baseharbor-demo/commit/c0d61275a6b5dc0d639850bb33526f003262e8f0), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249/job/152247862415), [proof 4](https://github.com/mcpdev80/baseharbor-demo/commit/1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4), [proof 5](https://github.com/mcpdev80/baseharbor/pull/2064)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -52,7 +52,7 @@ Run the Demo checks against the canonical Core CLI and machine APIs. Bind the De
 
 ## Canonical-only integration
 
-[Demo #199](https://github.com/mcpdev80/baseharbor-demo/pull/199) migrates the acceptance fixtures and documentation to the canonical CLI and machine APIs. Its pinned Core source and selected checks must pass before updating the release Demo pin.
+[Demo #199](https://github.com/mcpdev80/baseharbor-demo/pull/199) migrates the acceptance fixtures and documentation to the canonical CLI and machine APIs. The fixtures use canonical application convergence and first-tenant setup, and exercise Doctor with an authenticated disposable operator. Demo head `8482168301f4f4ec7a4303b7de6f8b21f9fdae0d` pinned Core `e9ee63808b3bc467c2dd2fd54cb7cef150b2d484`. [Demo PR Selected Checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249/job/152247862415) passed the Config Matrix, connectivity, reconciliation, full destroy and Team Authority acceptance. The two-client scenario verified concurrent admissions, replay after Core restart and independent device revocation. The [accepted merge](https://github.com/mcpdev80/baseharbor-demo/commit/1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4) has the tested tree `9e7ecf294f1f6d878b0392e36fffa4bf5a248326`. [Core #2064](https://github.com/mcpdev80/baseharbor/pull/2064) carries the dedicated release pin.
 
 ## Historical PR input
 

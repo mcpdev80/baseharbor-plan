@@ -20,8 +20,8 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
-merge_heads: ["mcpdev80/baseharbor#2028@94a64619c454e23c9c1cf8099445e62aa8410c04"]
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8"]
+merge_heads: ["mcpdev80/baseharbor#2028@94a64619c454e23c9c1cf8099445e62aa8410c04", "mcpdev80/baseharbor#2049@e9ee63808b3bc467c2dd2fd54cb7cef150b2d484"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8", "https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551", "https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361"]
 kanban_scope: ["Shared Core command tree and machine operation registration", "Help, completion, generated command indexes and dedicated CLI and machine parity tests", "Existing source and test selection for the changed registrations"]
 kanban_acceptance: ["Publish only the canonical command paths and supported options. Retire replaced CLI paths and compatibility flags.", "Use the same canonical command grammar in JSON mode. Advertise and accept only canonical operation names in MCP and Machine HTTP. Preserve authorization and consent semantics.", "Verify current EN/DE Pages, installation instructions, examples, generated help, completion and manuals. Qualify affected Core and Demo consumers with the existing selected native Docker and Podman checks on the exact candidate."]
 ---
@@ -30,7 +30,7 @@ kanban_acceptance: ["Publish only the canonical command paths and supported opti
     <!-- generated:card -->
     **Priority:** high  
     **PR:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028), [baseharbor#2049](https://github.com/mcpdev80/baseharbor/pull/2049)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551), [proof 4](https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -115,7 +115,7 @@ For final acceptance, every legacy help path and flag has an explicit dispositio
 
 ## Canonical-only integration
 
-[Core #2049](https://github.com/mcpdev80/baseharbor/pull/2049) implements the release command structure and updates the help, manual, machine API and documentation. Required Core and paired [Demo checks](https://github.com/mcpdev80/baseharbor-demo/pull/199) are pending.
+[Core #2049](https://github.com/mcpdev80/baseharbor/pull/2049) implements the release command structure and updates the help, manual, machine API and documentation. `baha context clear --persisted` restores explicit saved Target recovery under the canonical command tree. The [required selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551) passed at Core head `e9ee63808b3bc467c2dd2fd54cb7cef150b2d484`, GitHub integration `f69740481dd284ae6efa25c1ce09a125d881dc8d`. The [accepted Develop merge](https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361) matches the tested tree `41271a38332254fa6afdb4be40fb7eba72aaaee9`. The candidate passed the public contracts and selected native Docker and rootless Podman checks, including Docker backup and restore with authenticated verification of the recovered log entry. The [paired Demo acceptance](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249) passed with this Core head.
 
 ## Historical integration evidence
 

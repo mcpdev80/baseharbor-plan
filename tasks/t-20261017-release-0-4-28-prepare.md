@@ -9,9 +9,9 @@ version: v0.4.28
 release_stage: prepare
 parent: v0.4.28
 owner: ""
-kanban_lane: closed
+kanban_lane: active
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: closed
+kanban_status: active
 kanban_title: "0428-003 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-28-updates]
@@ -19,23 +19,22 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: accepted
+resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/414", "https://github.com/mcpdev80/baseharbor-plan/pull/415", "https://github.com/mcpdev80/baseharbor-plan/pull/416", "https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb"]
 early: true
 ---
 
-- [x] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-28-prepare · v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
+    **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/414), [proof 2](https://github.com/mcpdev80/baseharbor-plan/pull/415), [proof 3](https://github.com/mcpdev80/baseharbor-plan/pull/416), [proof 4](https://github.com/mcpdev80/baseharbor/commit/7442787753fd82a58a8f89968e1cc47c68eec6bb)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** active  
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** [t-20261017-release-0-4-28-updates](t-20261017-release-0-4-28-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-qualify](t-20261017-release-0-4-28-qualify.md)  
-**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -107,7 +106,7 @@ is also merged and retains its exact release candidate runtime check.
 
 ## Earlier preparation evidence
 
-The [Demo execution scope](t-20261129-full-destroy-candidate-consent.md), [unified CLI integration](t-20261114-r28-cli2-cli-integration.md), [trusted HA registration](t-20261214-trusted-ha-native-registration.md), [exact HA path coverage](t-20261129-trusted-plan-additive-coverage.md), and [remote checkout attachment](t-20261214-remote-checkout-attachment.md) are accepted. The [two-client acceptance](t-20261018-r27-team-proof.md) records Demo #198 at `c141630c28bcba885508baf287990d6d5f66ad4e`, Core Develop `e607b94b98f4b894646a9b950ceb70e18c32b0b0`, and the tested Demo tree now on Develop at `803b6acab2f3365ba4ab944d37db27e18d2b32bc`. [Demo merge](https://github.com/mcpdev80/baseharbor-demo/pull/198) · [Paired Docker and rootless Podman checks](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078) · [Acceptance record](https://github.com/mcpdev80/baseharbor-plan/pull/498)
+The earlier readiness assessment accepted the [Demo execution scope](t-20261129-full-destroy-candidate-consent.md), the then-current [unified CLI integration](t-20261114-r28-cli2-cli-integration.md), [trusted HA registration](t-20261214-trusted-ha-native-registration.md), [exact HA path coverage](t-20261129-trusted-plan-additive-coverage.md), and [remote checkout attachment](t-20261214-remote-checkout-attachment.md). The [two-client acceptance](t-20261018-r27-team-proof.md) records Demo #198 at `c141630c28bcba885508baf287990d6d5f66ad4e`, Core Develop `e607b94b98f4b894646a9b950ceb70e18c32b0b0`, and the tested Demo tree now on Develop at `803b6acab2f3365ba4ab944d37db27e18d2b32bc`. [Demo merge](https://github.com/mcpdev80/baseharbor-demo/pull/198) · [Paired Docker and rootless Podman checks](https://github.com/mcpdev80/baseharbor/actions/runs/49408618078) · [Acceptance record](https://github.com/mcpdev80/baseharbor-plan/pull/498)
 
 The local release rehearsal selected 48 affected checks against the merged Demo tree, including the Team Authority checks for both runtimes. Strict English and German documentation builds passed. Both local Linux archives passed checksum verification and the extracted binaries reported v0.4.28 with the rehearsal source revision on amd64 and arm64. These are preparation results. The release pin, promotion commit, hosted provenance and release qualification are pending.
 
@@ -115,6 +114,6 @@ The Owner lifted the hold on the [historical Podman diagnostic](t-20261130-0428-
 
 ## Promotion candidate and qualification handoff
 
-The [promotion PR](https://github.com/mcpdev80/baseharbor/pull/2044) remains a draft. Its current head is `1dd445f119899c5beaced00010134f7008a697c5`, tree `aabb26d8b056d09b534fa25073c0a43b5ad824f8`, on Main base `cddc81b34fe13d8befdde4c487b365a0309ba428`. It retains the earlier Demo pin `803b6acab2f3365ba4ab944d37db27e18d2b32bc`. The [first qualification run](https://github.com/mcpdev80/baseharbor/actions/runs/49412626649) stopped after a release-catalog test failure. [Core #2046](https://github.com/mcpdev80/baseharbor/pull/2046) corrected the historical catalog test and the fixture checkout.
+The [promotion PR](https://github.com/mcpdev80/baseharbor/pull/2044) remains a draft. The superseded preparation head was `1dd445f119899c5beaced00010134f7008a697c5`, tree `aabb26d8b056d09b534fa25073c0a43b5ad824f8`, on Main base `cddc81b34fe13d8befdde4c487b365a0309ba428` with Demo pin `803b6acab2f3365ba4ab944d37db27e18d2b32bc`. The [first qualification run](https://github.com/mcpdev80/baseharbor/actions/runs/49412626649) stopped after a release-catalog test failure. [Core #2046](https://github.com/mcpdev80/baseharbor/pull/2046) corrected the historical catalog test and the fixture checkout.
 
-The canonical command and machine API requirements under [0428-069](t-20261114-r28-cli2-cli-integration.md) supersede that candidate. [Core #2049](https://github.com/mcpdev80/baseharbor/pull/2049) and [Demo #199](https://github.com/mcpdev80/baseharbor-demo/pull/199) carry the required changes. Freeze its successor after the Core changes clear the required checks and the corresponding Demo revision is pinned and verified. Qualification proceeds through the existing promotion PR and must produce the exact candidate archive, per-platform BuildKit provenance and signed index evidence. Promotion, tagging and publication depend on the qualified outputs.
+The canonical command and machine API requirements under [0428-069](t-20261114-r28-cli2-cli-integration.md) supersede that candidate. [Core #2049](https://github.com/mcpdev80/baseharbor/pull/2049) and [Demo #199](https://github.com/mcpdev80/baseharbor-demo/pull/199) carry the required changes. Verify the canonical CLI paths and public machine operation IDs in the English and German Pages builds, the generated read-model schemas, and the published release notes. Freeze the successor after the Core changes clear the required checks and the corresponding Demo revision is pinned and verified. Qualification proceeds through the existing promotion PR and must produce the exact candidate archive, per-platform BuildKit provenance and signed index evidence. Promotion, tagging and publication depend on the qualified outputs.
