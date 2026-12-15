@@ -15,7 +15,7 @@ kanban_title: 0428-458 · Recover artifact binding
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2069"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49486185667/job/
 - [ ] t-20261215-recover-release-artefact-binding · Recover the v0.4.28 release artifact binding #task #release/v0-4-28 #status/active #view/active #area/ci #kind/task
     <!-- generated:card -->
     **Priority:** high  
+    **PR:** [baseharbor#2069](https://github.com/mcpdev80/baseharbor/pull/2069)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49486185667/job/152361555110), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49486185667/job/152361556603)  
     <!-- /generated:card -->
 
@@ -34,7 +35,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49486185667/job/
 **Release:** [v0.4.28](../releases/v0.4.28.md) (v0.4.28)  
 **Depends on:** none  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2069](https://github.com/mcpdev80/baseharbor/pull/2069)  
 **Source:** 
 <!-- /generated:links -->
 

@@ -25,7 +25,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261215-recover-release-artefact-binding](../tasks/t-20261215-recover-release-artefact-binding.md) | Recover the v0.4.28 release artifact binding | active | high | — | — | — |
+| [t-20261215-recover-release-artefact-binding](../tasks/t-20261215-recover-release-artefact-binding.md) | Recover the v0.4.28 release artifact binding | active | high | — | — | [baseharbor#2069](https://github.com/mcpdev80/baseharbor/pull/2069) |
 
 ## Ready for review
 
