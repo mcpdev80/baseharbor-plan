@@ -26,7 +26,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-28-prepare](../tasks/t-20261017-release-0-4-28-prepare.md) | v0.4.28 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | — | [t-20261017-release-0-4-28-updates](../tasks/t-20261017-release-0-4-28-updates.md) | — |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261215-bootstrap-fixture-authority](../tasks/t-20261215-bootstrap-fixture-authority.md) | Preserve operator authority in the Core bootstrap fixture | active | high | — | — | — |
+| [t-20261215-bootstrap-fixture-authority](../tasks/t-20261215-bootstrap-fixture-authority.md) | Repair native release qualification fixtures | active | high | — | — | — |
 | [t-20261215-canonical-demo-reporting-fixture](../tasks/t-20261215-canonical-demo-reporting-fixture.md) | Exercise the canonical CLI in qualification fixtures | active | high | — | — | [baseharbor#2067](https://github.com/mcpdev80/baseharbor/pull/2067) |
 
 ## Ready for review
