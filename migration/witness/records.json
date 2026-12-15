@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-15T04:58:48.105595+00:00",
-  "count": 135,
+  "captured_at": "2026-12-15T06:41:36.738833+00:00",
+  "count": 136,
   "records": {
     "mcpdev80/baseharbor#1627": {
       "base_ref": "develop",
@@ -1268,6 +1268,16 @@
       "merge_commit": "0645b211c161751cd185e8f653ded672043f5a6f",
       "merged_at": "2026-12-15T04:58:10Z",
       "number": 2066,
+      "repo": "mcpdev80/baseharbor",
+      "state": "closed",
+      "verdict": "merged"
+    },
+    "mcpdev80/baseharbor#2067": {
+      "base_ref": "release/v0.4.28",
+      "head_sha": "7346b912b8d77cd039aef6e85431b925321c56e3",
+      "merge_commit": "a0c4ddf4384be5f60e6c7162aa3acb8c53cc156b",
+      "merged_at": "2026-12-15T06:40:41Z",
+      "number": 2067,
       "repo": "mcpdev80/baseharbor",
       "state": "closed",
       "verdict": "merged"
