@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: v0.4.28
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Ship the unified command structure for BaseHarbor v0.4.28. Use the owner working brief, command mapping and reviewed contract to…"
 kanban_title: 0428-069 · Register unified command tree
 priority: high
@@ -19,25 +19,26 @@ prs: [mcpdev80/baseharbor#2028, mcpdev80/baseharbor#2049]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor#2028@94a64619c454e23c9c1cf8099445e62aa8410c04", "mcpdev80/baseharbor#2049@e9ee63808b3bc467c2dd2fd54cb7cef150b2d484"]
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789", "https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8", "https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551", "https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361"]
 kanban_scope: ["Shared Core command tree and machine operation registration", "Help, completion, generated command indexes and dedicated CLI and machine parity tests", "Existing source and test selection for the changed registrations"]
 kanban_acceptance: ["Publish only the canonical command paths and supported options. Retire replaced CLI paths and compatibility flags.", "Use the same canonical command grammar in JSON mode. Advertise and accept only canonical operation names in MCP and Machine HTTP. Preserve authorization and consent semantics.", "Verify current EN/DE Pages, installation instructions, examples, generated help, completion and manuals. Qualify affected Core and Demo consumers with the existing selected native Docker and Podman checks on the exact candidate."]
 ---
 
-- [ ] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/active #view/active #area/architecture #area/cli #kind/task
+- [x] t-20261114-r28-cli2-cli-integration · CLI redesign: Register unified command tree #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/architecture #area/cli #kind/task
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028), [baseharbor#2049](https://github.com/mcpdev80/baseharbor/pull/2049)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49371048111/job/151965104789), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2e5e75f7511c1dc1d22781ae43894478430afdf8), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49458920142/job/152269131551), [proof 4](https://github.com/mcpdev80/baseharbor/commit/9b3aa259e4b5c3b52b2b684a179bf79cefbb1361)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-app-data](t-20261114-r28-cli2-app-data.md), [t-20261114-r28-cli2-app-export](t-20261114-r28-cli2-app-export.md), [t-20261114-r28-cli2-app-interact](t-20261114-r28-cli2-app-interact.md), [t-20261114-r28-cli2-app-status](t-20261114-r28-cli2-app-status.md), [t-20261114-r28-cli2-context-shell](t-20261114-r28-cli2-context-shell.md), [t-20261114-r28-cli2-source-pull](t-20261114-r28-cli2-source-pull.md), [t-20261114-r28-cli2-wizard-env](t-20261114-r28-cli2-wizard-env.md), [t-20261114-r28-cli2-wizard-platform](t-20261114-r28-cli2-wizard-platform.md), [t-20261214-unified-cli-trusted-admission](t-20261214-unified-cli-trusted-admission.md), [t-20261214-unified-cli-ha-catalog-admission](t-20261214-unified-cli-ha-catalog-admission.md), [t-20261214-unified-cli-access-test-admission](t-20261214-unified-cli-access-test-admission.md)  
 **Required by:** [t-20261109-r31-cli-manpage-after-consolidation](t-20261109-r31-cli-manpage-after-consolidation.md), [t-20261214-demo-unified-cli-fixture](t-20261214-demo-unified-cli-fixture.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor#2028](https://github.com/mcpdev80/baseharbor/pull/2028), [baseharbor#2049](https://github.com/mcpdev80/baseharbor/pull/2049)  
 **Source:** 

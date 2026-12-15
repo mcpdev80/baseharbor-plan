@@ -8,8 +8,8 @@ release: v0.4.28
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 priority: high
 depends_on: [t-20261114-r28-cli2-cli-integration, t-20261214-config-matrix-fixture-authorization]
 repos: [mcpdev80/baseharbor-demo]
@@ -17,24 +17,24 @@ prs: [mcpdev80/baseharbor-demo#197, mcpdev80/baseharbor-demo#199]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 merge_heads: ["mcpdev80/baseharbor-demo#197@da3d329c1c24f265445b304c96696dd4c31d9837", "mcpdev80/baseharbor-demo#199@8482168301f4f4ec7a4303b7de6f8b21f9fdae0d"]
 evidence: ["https://github.com/mcpdev80/baseharbor-demo/actions/runs/49388280612/job/152005195777", "https://github.com/mcpdev80/baseharbor-demo/commit/c0d61275a6b5dc0d639850bb33526f003262e8f0", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249/job/152247862415", "https://github.com/mcpdev80/baseharbor-demo/commit/1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4", "https://github.com/mcpdev80/baseharbor/pull/2064"]
 kanban_title: 0428-447 · Pair Demo with the unified CLI
 ---
 
-- [ ] t-20261214-demo-unified-cli-fixture · Pair Demo with the unified CLI #task #release/v0-4-28 #status/active #view/active #area/ci #kind/bug
+- [x] t-20261214-demo-unified-cli-fixture · Pair Demo with the unified CLI #task #release/v0-4-28 #status/closed #view/closed #board/planned #area/ci #kind/bug
     <!-- generated:card -->
-    **Priority:** high  
+    **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor-demo#197](https://github.com/mcpdev80/baseharbor-demo/pull/197), [baseharbor-demo#199](https://github.com/mcpdev80/baseharbor-demo/pull/199)  
-    **Needs:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49388280612/job/152005195777), [proof 2](https://github.com/mcpdev80/baseharbor-demo/commit/c0d61275a6b5dc0d639850bb33526f003262e8f0), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49458030249/job/152247862415), [proof 4](https://github.com/mcpdev80/baseharbor-demo/commit/1dbe4f036a9fa15d9d67ae4c4b80aff75f450fa4), [proof 5](https://github.com/mcpdev80/baseharbor/pull/2064)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28](../releases/v0.4.28.md)  
 **Depends on:** [t-20261114-r28-cli2-cli-integration](t-20261114-r28-cli2-cli-integration.md), [t-20261214-config-matrix-fixture-authorization](t-20261214-config-matrix-fixture-authorization.md)  
+**Owner:** unassigned  
 **Priority:** high  
 **PRs:** [baseharbor-demo#197](https://github.com/mcpdev80/baseharbor-demo/pull/197), [baseharbor-demo#199](https://github.com/mcpdev80/baseharbor-demo/pull/199)  
 **Source:** 
