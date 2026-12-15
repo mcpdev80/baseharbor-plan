@@ -1,0 +1,54 @@
+---
+id: t-20261215-bughunt-0428-no-input-exit-code-flip
+type: bug
+areas: [cli, access]
+release: v0.4.28.1
+version: v0.4.28.1
+parent: v0.4.28.1
+owner: ""
+priority: high
+depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+kanban_status: planned
+kanban_lane: planned
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+---
+
+- [ ] t-20261215-bughunt-0428-no-input-exit-code-flip · HF-07 · Auth error and exit-code contract #task #release/v0-4-28-1 #status/planned
+
+## Goal
+
+`app list`/`target new` without --no-input exit 2, with it exit 1 despite same auth message; plain/JSON remediation differ (report #07).
+
+## Scope and implementation entry points
+
+`cmd/baha/operator_auth_boundary.go` (`resolveOperatorAuthBoundaryConfig` returns ErrConfigurationRequired for no-input/yes but usageError for nonterminal); `cmd/baha/mcp.go`, command error envelope/exit-code mapper and machine errors. Trace actual error causes before normalizing.
+
+Same semantic auth/configuration failure has same documented class/exit independent of input mode; preserve true usage errors and distinguish missing config, expired session, denied permission, noninteractive setup and cancellation. Consistent actionable remediation per cause across human/JSON; no change to auth policy. #01 owns authorization and approved local diagnostics.
+
+## Acceptance
+
+- Reproduce the reported symptom on the actual published v0.4.28 binary (qualified source 1e50fd9e560758daa01632b22583ebf7b77e130c; published main tag commit 7989ba873438814bcd0d9e541be00ff730cab9ef). The dossier tested develop 9b3aa259, not the release binary. Record any difference; if not present on released line, stop and return to normal roadmap rather than invent a hotfix.
+- Implement the smallest correction described above; retain existing security, ownership, state and public contracts except the specific defect. No unrelated refactor or dependency upgrade.
+- All regression cases below pass, and the original defect case demonstrably fails before the correction. Update affected help/docs and existing tests in the same PR.
+
+## Required checks
+
+- Regression fixtures: PTY, non-TTY, --no-input, --yes, plain/JSON across gated list/target/app paths; test real usage failure, missing config, expired token, denied access, exit mapping and structured code. Use an actually managed target for denial tests after #01; do not demand fresh local operations fail.
+- **Test binding:** contract/REQUIRED-set for acceptance invariants, using the existing package equivalent. Ordinary package tests remain auto-discovered; do not create a new per-test registration system. Confirm exact binding against actual existing test inventory and update this row if the package's established route differs.
+- One card, one product PR, one selected CI candidate. Identify actual package/test names, fixtures, existing selected check/native gate, selector and event. Register contract coverage in the existing required set where applicable; prove relevant selection and unrelated non-selection. No new blanket gates, duplicate matrices or synthetic auth for real fresh-host journeys. Missing/skipped/failed mandatory execution blocks acceptance.
+- Record red baseline and green candidate SHA, test ID, check/gate, trigger and run URL/outcome. Native Docker rootless and Podman rootless independently where required; unit mocks are not live evidence. Run affected existing tests, not unrelated suites. Forward-port to develop separately under existing release policy; do not include 0.4.29 features in hotfix.
+
+## Dependencies and scope
+
+- Hotfix release: [v0.4.28.1](../releases/v0.4.28.1.md); base published v0.4.28. Coordinate with [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md); no duplicate implementation.
+- One independent bug card; no release authorization implied.
+
+## Public status history and evidence
+
+- Intake from Bug Hunt report #07, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.

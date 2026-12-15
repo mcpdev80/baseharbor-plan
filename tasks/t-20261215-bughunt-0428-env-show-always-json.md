@@ -1,82 +1,54 @@
 ---
 id: t-20261215-bughunt-0428-env-show-always-json
-card_number: "0429-035"
-card_short_title: "env show ignores output"
 type: bug
-areas: [cli]
-release: v0.4.29
-version: ""
-parent: ""
-owner: "" # public product decision/acceptance owner only; never an internal claim
-kanban_status: planned
-kanban_lane: planned
-kanban_summary: "baha env show NAME always emits raw JSON regardless of output format: identical output with no flag, --plain, and -o json, while…"
-kanban_title: 0429-035 · env show ignores output
+areas: [cli, environment]
+release: v0.4.28.1
+version: v0.4.28.1
+parent: v0.4.28.1
+owner: ""
 priority: low
-depends_on: [t-20261017-release-0-4-29-updates]
+depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
+kanban_status: planned
+kanban_lane: planned
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261215-bughunt-0428-env-show-always-json · Bug Hunt v0.4.28: env show ignores output format, always emits raw JSON #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/cli #kind/bug
-    <!-- generated:card -->
-    **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** low  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.4.29](../releases/v0.4.29.md)  
-**Depends on:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
-**Owner:** "" # public product decision/acceptance owner only; never an internal claim  
-**Priority:** low  
-**PRs:** none  
-**Source:** 
-<!-- /generated:links -->
+- [ ] t-20261215-bughunt-0428-env-show-always-json · HF-06 · Environment show output contract #task #release/v0-4-28-1 #status/planned
 
 ## Goal
 
-`baha env show NAME` always emits raw JSON regardless of output format: identical output with no flag, `--plain`, and `-o json`, while every other inspected command (target list/show, system version) separates human output from `-o json` per the global OutputOptions convention and the release-note promise "Use those same paths with -o json for structured output".
+`env show dev`, `--plain` and `-o json` all return identical raw JSON (report #06).
 
-## Scope
+## Scope and implementation entry points
 
-- In scope: env show (and audit of sibling env commands new/edit/destroy output paths) formatting through `cli.WithOutputOptions`/global format handling instead of unconditional JSON writes.
-- Out of scope: the environment identity contract itself (contract_version JSON stays the -o json payload).
-- Handoff: dossier `~/dev/Tests/Baha-Bug-06-env-show-always-json.md` (baha 0.4.28-dev+9b3aa25; VM 192.168.6.166, Target local; three identical outputs demonstrated).
+`cmd/baha/env_wizard.go` (`envWizardShow` unconditional `writeJSON`, compare `envWizardNew`, `envWizardEdit` and shared output parsing).
+
+Human/default/plain output consistent with target show; explicit JSON retains exact existing v1 schema and identity; no global format rewrite or API change. Preserve quiet/no-color semantics according to documented contract.
 
 ## Acceptance
 
-- `env show NAME` without format flags prints human-readable output; with `-o json` it prints the contract JSON.
-- `--plain`/`--quiet` behave like on other commands.
-- Regression test: format matrix (default/plain/json) for env show asserts distinct human vs JSON outputs.
+- Reproduce the reported symptom on the actual published v0.4.28 binary (qualified source 1e50fd9e560758daa01632b22583ebf7b77e130c; published main tag commit 7989ba873438814bcd0d9e541be00ff730cab9ef). The dossier tested develop 9b3aa259, not the release binary. Record any difference; if not present on released line, stop and return to normal roadmap rather than invent a hotfix.
+- Implement the smallest correction described above; retain existing security, ownership, state and public contracts except the specific defect. No unrelated refactor or dependency upgrade.
+- All regression cases below pass, and the original defect case demonstrably fails before the correction. Update affected help/docs and existing tests in the same PR.
 
 ## Required checks
 
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
-
-
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Public status history and evidence must identify exact source SHA, test → CI gate → trigger → actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
+- Regression fixtures: CLI tests default/plain and all documented JSON aliases, schema keys unchanged, unknown env, invalid format, no-color and quiet per contract; assert stdout/stderr and exit. Inspect existing client tests for dependence on implicit JSON and document compatibility.
+- **Test binding:** contract/REQUIRED-set for acceptance invariants, using the existing package equivalent. Ordinary package tests remain auto-discovered; do not create a new per-test registration system. Confirm exact binding against actual existing test inventory and update this row if the package's established route differs.
+- One card, one product PR, one selected CI candidate. Identify actual package/test names, fixtures, existing selected check/native gate, selector and event. Register contract coverage in the existing required set where applicable; prove relevant selection and unrelated non-selection. No new blanket gates, duplicate matrices or synthetic auth for real fresh-host journeys. Missing/skipped/failed mandatory execution blocks acceptance.
+- Record red baseline and green candidate SHA, test ID, check/gate, trigger and run URL/outcome. Native Docker rootless and Podman rootless independently where required; unit mocks are not live evidence. Run affected existing tests, not unrelated suites. Forward-port to develop separately under existing release policy; do not include 0.4.29 features in hotfix.
 
 ## Dependencies and scope
 
-- Product prerequisites:
-- Scope boundaries:
+- Hotfix release: [v0.4.28.1](../releases/v0.4.28.1.md); base published v0.4.28. No extra product prerequisite beyond the hotfix baseline.
+- One independent bug card; no release authorization implied.
 
 ## Public status history and evidence
 
-- Public status transitions, linked PRs and verification evidence. Keep internal assignments and handoffs in Symphony.
+- Former intake card 0429-035 in PR #515; stable task ID preserved. Intake from Bug Hunt report #06, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
