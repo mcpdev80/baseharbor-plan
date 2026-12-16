@@ -9,31 +9,31 @@ owner: ""
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#2088"]
+prs: ["mcpdev80/baseharbor#2088", "mcpdev80/baseharbor#2102"]
 sources: []
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2102", "https://github.com/mcpdev80/baseharbor/actions/runs/49700813159", "https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576058"]
 ---
 
-- [ ] t-20261215-bughunt-0428-app-setup-new-error-paths · HF-10 · Scaffold profile and error contract #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/wizard #kind/bug
+- [x] t-20261215-bughunt-0428-app-setup-new-error-paths · HF-10 · Scaffold profile and error contract #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/cli #area/wizard #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **PR:** [baseharbor#2088](https://github.com/mcpdev80/baseharbor/pull/2088)  
-    **Waiting for prerequisites**  
+    **PR:** [baseharbor#2088](https://github.com/mcpdev80/baseharbor/pull/2088), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2102), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576058)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
 **Owner:** unassigned  
 **Priority:** normal  
-**PRs:** [baseharbor#2088](https://github.com/mcpdev80/baseharbor/pull/2088)  
+**PRs:** [baseharbor#2088](https://github.com/mcpdev80/baseharbor/pull/2088), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -70,3 +70,6 @@ Emit accepted reusable profile selector or support existing canonical ID without
 - Intake from Bug Hunt report #10, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
 
 - 2026-12-16: Focused scaffold tests passed for retained Go profile and structured Target errors. The product PR awaits protected runtime checks.
+
+- 2026-12-16: Published v0.4.28 accepted `--stack go` but rejected its emitted `generated/go` profile and returned raw scaffold errors. `TestAppNewGeneratedProfileCanBeReused` passed in cli-1. The wizard package selection, both atomic data-capabilities jobs and Docker atomic lifecycle passed. [Original selected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49691819355) and [shared selected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159) both passed. [Regression ledger](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576058)
+- Technical self-review verified that original head `f4d69054d1e084721b37acfbd5e4614dbfc15f2d` reached the protected branch through the tested pilot head `20918d95a089f5685e48822bdc8eb7970f693889`. The [merge commit](https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9) has the same tree as the CI candidate and retains all three original heads.

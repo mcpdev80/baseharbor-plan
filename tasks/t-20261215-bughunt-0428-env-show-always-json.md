@@ -9,30 +9,31 @@ owner: "mcpdev80"
 priority: low
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#2084"]
+prs: ["mcpdev80/baseharbor#2084", "mcpdev80/baseharbor#2102"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2102", "https://github.com/mcpdev80/baseharbor/actions/runs/49700813159", "https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576065"]
 ---
 
-- [ ] t-20261215-bughunt-0428-env-show-always-json · HF-06 · Environment show output contract #task #release/v0-4-28-1 #status/active #view/active #area/cli #area/environment #kind/bug
+- [x] t-20261215-bughunt-0428-env-show-always-json · HF-06 · Environment show output contract #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/cli #area/environment #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** low  
-    **PR:** [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084)  
+    **PR:** [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2102), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576065)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** low  
-**PRs:** [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084)  
+**PRs:** [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -68,3 +69,6 @@ Human/default/plain output consistent with target show; explicit JSON retains ex
 
 - Former intake card 0429-035 in PR #515; stable task ID preserved. Intake from Bug Hunt report #06, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
 - Reproduced identical default, plain and explicit JSON output on published v0.4.28 using one durable local environment identity. The focused CLI regression verifies the human output and exact v1 JSON behavior. Protected checks and integration remain pending. [Core correction](https://github.com/mcpdev80/baseharbor/pull/2084)
+
+- 2026-12-16: Published v0.4.28 returned the same JSON for default, plain and explicit JSON output. `TestCLIEnvShowReportsIdentity` passed in the cli-3 ledger, checking the human and v1 JSON output paths. [Original selected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49694319830) and [shared selected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159) both passed. [Regression ledger](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576065)
+- Technical self-review verified that original head `0a484ede17b480b98ee5052ca2d02e4db0f7eea3` reached the protected branch through the tested pilot head `20918d95a089f5685e48822bdc8eb7970f693889`. The [merge commit](https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9) has the same tree as the CI candidate and retains all three original heads.
