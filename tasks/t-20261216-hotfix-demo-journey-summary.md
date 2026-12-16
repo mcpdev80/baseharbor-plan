@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor#2110"]
+prs: ["mcpdev80/baseharbor#2110", "mcpdev80/baseharbor#2111"]
 sources: []
 kanban_status: active
 kanban_lane: active
@@ -22,7 +22,7 @@ evidence: []
 - [ ] t-20261216-hotfix-demo-journey-summary · Display actual Demo group results in the targeted workflow summary #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **PR:** [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110)  
+    **PR:** [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110), [baseharbor#2111](https://github.com/mcpdev80/baseharbor/pull/2111)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -31,7 +31,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110)  
+**PRs:** [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110), [baseharbor#2111](https://github.com/mcpdev80/baseharbor/pull/2111)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -53,3 +53,5 @@ The Demo acceptance script writes bare group IDs such as `guided` and `full-dest
 - 2026-12-16: The new regression executed the previous workflow summary code against the Demo format and reproduced an empty table. The corrected summary passed the targeted workflow and release selector suites, 50 tests locally.
 
 - On 2026-12-16, the scoped correction entered the hotfix branch review in [Core #2110](https://github.com/mcpdev80/baseharbor/pull/2110). Selected workflow and executor verification is running.
+
+- On 2026-12-16, [hotfix CI](https://github.com/mcpdev80/baseharbor/actions/runs/49718636632) and [develop CI](https://github.com/mcpdev80/baseharbor/actions/runs/49718653958) passed the workflow correction, which merged to both protected targets. The final reference runs will verify the generated group tables.
