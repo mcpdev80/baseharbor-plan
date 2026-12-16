@@ -9,30 +9,30 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor-demo#206", "mcpdev80/baseharbor-demo#209", "mcpdev80/baseharbor#2131", "mcpdev80/baseharbor-demo#210"]
+prs: ["mcpdev80/baseharbor-demo#206", "mcpdev80/baseharbor-demo#209", "mcpdev80/baseharbor#2131", "mcpdev80/baseharbor-demo#210", "mcpdev80/baseharbor-demo#215"]
 sources: []
-kanban_status: closed
-kanban_lane: closed
+kanban_status: active
+kanban_lane: active
 blocker: ""
 wait_reason: ""
-resolution: accepted
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694"]
+resolution: ""
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694", "https://github.com/mcpdev80/baseharbor/actions/runs/49805279349/job/153447788627", "https://github.com/mcpdev80/baseharbor/actions/runs/49805320506/job/153448877658"]
 ---
 
-- [x] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #area/demo #kind/bug
+- [ ] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694)  
+    **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49805279349/job/153447788627), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49805320506/job/153448877658)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210)  
+**PRs:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -73,3 +73,7 @@ Demo #211 handles a rejection on the exact recorded managed issuer and login for
 The focused fixture and Guided regressions passed in hosted Demo CI. The tested tree merged at `51ba51c0154bfb72f43a8569c764723d20342251` and the Core source-pin check verified that exact commit. Both exact full journeys are in progress. [Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49769610401) · [Core pin](https://github.com/mcpdev80/baseharbor/pull/2142) · [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49770355351) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49770402761)
 
 The protected Docker and Podman stock jobs verified the same managed operator at the previously failing Config Matrix to Guided boundary. Podman logged the rejected form, started a fresh CLI challenge and verified the owner immediately after the retry. Both jobs continued through Guided workload startup and metrics ingestion. Their later gateway failure is tracked under HF-28. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49770355351/job/153327368093) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49770402761/job/153327503418)
+
+## Exact stock follow-up
+
+Both native runs on Core `954ff1c43e3f98c35cdc8e938cc38b302e9ce9f2` and Demo `cbbb026c4ba2dfdf8211847b654c8dbfc6f88db9` passed the managed setup, previously failing source-only groups and actual Guided application READY. The earlier session was unavailable at the next `system domain` invocation after Doctor. The initial teardown plan hit the same managed boundary. Reopened for checks before each affected Guided CLI invocation and the initial positive fixture plan, while preserving the explicit consent and same enrolled identity. [Demo correction](https://github.com/mcpdev80/baseharbor-demo/pull/215) [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49805279349/job/153447788627) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49805320506/job/153448877658)
