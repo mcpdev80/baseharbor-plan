@@ -62,4 +62,4 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 
 ## Hotfix-specific boundary
 
-- Start from immutable v0.4.28; no develop feature intake. All eleven scoped bug cards must have accepted evidence or explicit release disposition. Real release binary fresh Docker rootless and Podman rootless, no test-only operator. Use existing candidate qualification, no parallel framework.
+- Start from immutable v0.4.28; no develop feature intake. All fourteen scoped bug cards and any later-added scope must have accepted evidence or explicit release disposition. Real release binary fresh Docker rootless and Podman rootless, no test-only operator. Use existing candidate qualification, no parallel framework.

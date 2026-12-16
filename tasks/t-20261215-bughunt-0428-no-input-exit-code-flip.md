@@ -30,6 +30,7 @@ evidence: []
 **State:** waiting  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+**Required by:** [t-20261216-bughunt-04281-app-up-bare-auth-error](t-20261216-bughunt-04281-app-up-bare-auth-error.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  
