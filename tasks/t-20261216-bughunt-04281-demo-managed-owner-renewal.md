@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor-demo#206"]
+prs: ["mcpdev80/baseharbor-demo#206", "mcpdev80/baseharbor-demo#209", "mcpdev80/baseharbor#2131"]
 sources: []
 kanban_status: active
 kanban_lane: active
@@ -22,7 +22,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/
 - [ ] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206)  
+    **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694)  
     <!-- /generated:card -->
 
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206)  
+**PRs:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -59,3 +59,5 @@ The next hosted Podman attempt passed Config Matrix and received HTTP 400 while 
 A targeted retry of the same frozen Podman pair passed the earlier managed renewal, owned Guided cleanup, fresh managed enrollment and interactive capability selection. The stock run then reached an independent metrics failure, recorded in HF-26. The earlier HTTP 400 did not recur in the retry or isolated Docker reproduction. [Podman retry](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/job/153226369332)
 
 The current frozen Docker job verified the initial managed operator, both Config Matrix profiles, and all 25 Guided consent and New/Edit regressions. The subsequent Guided cleanup again required renewal. The more precise phase identified the issuer login form as the source of HTTP 400, before the loopback callback. The reason for the issuer response is open. Guided recorded an error and the 15 later groups were blocked. The dedicated runner reset passed. [Docker exact attempt 1](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694) · [Docker exact retry](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102)
+
+An isolated native Docker fixture removed only the initial browser session cookie before submitting the form to actual Keycloak. The baseline stopped at issuer HTTP 400. The new driver opened one fresh browser session, completed verified TLS and CLI PKCE, and verified the same issuer and subject. Unknown errors, callback errors and first-owner registration still fail closed. Demo #209 passed its selected checks and was pinned on the release branch via Core #2131. The specific reason for the original hosted issuer response remains unconfirmed. [Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49752403711) · [Exact pin check](https://github.com/mcpdev80/baseharbor/actions/runs/49752790854/job/153268169446)
