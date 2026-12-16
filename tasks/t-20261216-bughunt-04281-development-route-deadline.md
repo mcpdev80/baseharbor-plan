@@ -47,3 +47,8 @@ The development gateway verifier starts a 15-second sweep over every registered 
 - Bound individual probe attempts and keep the aggregate deadline, route coverage, CA verification, port binding and redirect authority checks.
 - Verify that a transient stall can recover and that persistent failed routes still fail verification. Record the focused Go test and existing runtime owners.
 - Confirm affected native gateway phases and forward-port the correction to develop.
+
+## Implementation and test binding
+
+- An in-process verified TLS fixture reproduced the original starvation. The pending admin request used the entire seven-second test context, and the reachable workload server received no request. The fix gives each canonical and direct-IP request four seconds within the existing sweep. The regression verifies progress on the second route during the stall, successful retry of the transient admin request, and failure when the admin endpoint stays unresponsive. The `internal/devgateway` package passed in 9.051 seconds.
+- The durable routing policy selects the existing Docker and Podman atomic Identity gates for gateway verification changes. Both policy PRs passed and merged. The develop product candidate exercises those gates and the affected Go package. [Hotfix policy](https://github.com/mcpdev80/baseharbor/pull/2137) · [Develop policy](https://github.com/mcpdev80/baseharbor/pull/2138) · [Develop fix](https://github.com/mcpdev80/baseharbor/pull/2139)
