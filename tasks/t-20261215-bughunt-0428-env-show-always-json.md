@@ -5,34 +5,34 @@ areas: [cli, environment]
 release: v0.4.28.1
 version: v0.4.28.1
 parent: v0.4.28.1
-owner: ""
+owner: "mcpdev80"
 priority: low
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2084"]
 sources: []
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261215-bughunt-0428-env-show-always-json · HF-06 · Environment show output contract #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/environment #kind/bug
+- [ ] t-20261215-bughunt-0428-env-show-always-json · HF-06 · Environment show output contract #task #release/v0-4-28-1 #status/active #view/active #area/cli #area/environment #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** low  
-    **Waiting for prerequisites**  
+    **Owner:** mcpdev80 · **Priority:** low  
+    **PR:** [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -67,3 +67,4 @@ Human/default/plain output consistent with target show; explicit JSON retains ex
 ## Public status history and evidence
 
 - Former intake card 0429-035 in PR #515; stable task ID preserved. Intake from Bug Hunt report #06, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+- Reproduced identical default, plain and explicit JSON output on published v0.4.28 using one durable local environment identity. The focused CLI regression verifies the human output and exact v1 JSON behavior. Protected checks and integration remain pending. [Core correction](https://github.com/mcpdev80/baseharbor/pull/2084)

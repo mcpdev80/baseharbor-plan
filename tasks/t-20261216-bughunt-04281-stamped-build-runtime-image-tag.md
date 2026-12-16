@@ -71,3 +71,5 @@ Bug Hunt #14: a locally stamped 0.4.28.1-hf01+cbd5b9d binary derives its own non
 ## Public status history and evidence
 
 - 2026-12-16: Baha-Bug-14-stamped-build-runtime-image-tag.md, candidate #2076 cbd5b9d97ff896bad76eb4797d1b20519b3982f6. Source corroborated on hotfix base 4b0a2f4a7da3ba69880b83e2ccb31311548dde7a. Registry observation and workaround supplied by report; no live registry/bootstrap retest performed during planning.
+
+- 2026-12-16: Native rootless Podman reproduced a second failure on Core `279899d795ec4b9ed6393deb8ac92010f70ff0b4`: the standalone image build passed a relative Dockerfile to Quadlet, which selected the repository recipe instead of the binary recipe. The generated tag was the Quadlet service alias instead of the required content-addressed runtime tag. An isolated fixture loaded a verified image containing the exact binary so first-run verification could proceed. The standalone build remains part of HF-14 acceptance.

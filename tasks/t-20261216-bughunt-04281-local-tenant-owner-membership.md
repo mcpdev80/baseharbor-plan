@@ -1,0 +1,57 @@
+---
+id: t-20261216-bughunt-04281-local-tenant-owner-membership
+type: bug
+areas: [cli, access]
+release: v0.4.28.1
+version: v0.4.28.1
+parent: v0.4.28.1
+owner: mcpdev80
+priority: high
+depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+kanban_status: planned
+kanban_lane: planned
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+---
+
+- [ ] t-20261216-bughunt-04281-local-tenant-owner-membership · HF-15 · Authorize the first tenant owner on the local managed Core #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #kind/bug
+    <!-- generated:card -->
+    **Owner:** mcpdev80 · **Priority:** high  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** waiting  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+**Owner:** mcpdev80  
+**Priority:** high  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+The first verified tenant owner can run operations allowed by the persisted membership policy on the owning local Core after standard first-tenant setup.
+
+## Reproduction
+
+- Run clean managed Core startup on a native rootless Docker or Podman Target. Observe ready.
+- Run `baha access tenant init -e dev` with managed Keycloak and complete real self-registration and OAuth PKCE. First tenant creation returns `created=true`. `baha access whoami -e dev` verifies the stored session.
+- Immediately run `baha platform local doctor --plain` against the same Target. It exits 1 with the claim-based tenant membership denial for `control-plane.doctor`. Reproduced on both engines on merged Core `279899d795ec4b9ed6393deb8ac92010f70ff0b4`.
+
+## Scope
+
+Inspect the CLI membership provider binding and compare it to the existing owner-verified local PostgreSQL binding used by initial tenant creation. The CLI currently requires the API database URL to construct its resolver. Establish whether the stored identity and membership authorize the same principal through the correct authoritative connection. Preserve validated OIDC, membership checks, target binding, protected credentials, database TLS, explicit external configuration and existing fail-closed behavior.
+
+## Acceptance
+
+- Prove the red and green first-owner journey on clean native rootless Docker and Podman with standard onboarding and no manually supplied database URL.
+- Verify that the persisted owner can diagnose the same local Core and proceed with the expected post-onboarding CLI operation. Verify membership lookup failure, missing or revoked membership, remote or foreign Targets, and mismatched claims remain denied.
+- Attach the exact regression test to existing coverage and record the precise source SHA and native run evidence. Keep diagnostic output free of credential material.

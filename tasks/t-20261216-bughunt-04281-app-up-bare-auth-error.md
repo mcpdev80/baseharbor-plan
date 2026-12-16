@@ -70,3 +70,5 @@ Bug Hunt #13: after Core READY but before first tenant initialization, repositor
 ## Public status history and evidence
 
 - 2026-12-16: Baha-Bug-13-app-up-bare-auth-error.md, PR #2076 cbd5b9d97ff896bad76eb4797d1b20519b3982f6 with unrelated diagnostic probe patch. Source mechanism corroborated on hotfix base 4b0a2f4a7da3ba69880b83e2ccb31311548dde7a. Related HF-07 is not a duplicate implementation assignment; acceptance is command-specific and must be reconciled after its fix.
+
+- 2026-12-16: Native rootless Podman reproduced the reported error on Core `279899d795ec4b9ed6393deb8ac92010f70ff0b4` after READY and before first-tenant setup. Repository `app up --yes --plain` exited 1 without remediation. JSON exited 1 with a null cause. The manifest checksum and running container list were unchanged.
