@@ -20,6 +20,10 @@ class ReleaseCycleTests(unittest.TestCase):
         self.assertTrue(cycles.ci_bootstrap_exception(allowed))
         self.assertFalse(cycles.ci_bootstrap_exception({**allowed, 'release': 'v0.4.28'}))
         self.assertFalse(cycles.ci_bootstrap_exception({**allowed, 'id': 't-20261018-r27-profile-contract'}))
+        hotfix = {'id': 't-20261216-hotfix-ci-integration-efficiency', 'release': 'v0.4.28.1'}
+        self.assertTrue(cycles.ci_bootstrap_exception(hotfix))
+        self.assertFalse(cycles.ci_bootstrap_exception({**hotfix, 'release': 'v0.4.29'}))
+        self.assertFalse(cycles.ci_bootstrap_exception({**hotfix, 'id': 't-20261215-bughunt-0428-fresh-host-auth-deadend'}))
 
     def test_parallel_intake_is_limited_to_authorized_releases(self):
         for version in ('v0.4.28', 'v0.4.29', 'v0.4.30'):

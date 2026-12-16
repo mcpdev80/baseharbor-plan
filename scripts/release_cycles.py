@@ -118,7 +118,9 @@ def set_dependencies(path, dependencies):
 
 
 def ci_bootstrap_exception(task):
-    """Owner-authorized v0.4.27 CI bootstrapping before feature intake."""
+    """Owner-authorized, task-specific CI bootstrapping before feature intake."""
+    if task['release'] == 'v0.4.28.1' and task['id'] == 't-20261216-hotfix-ci-integration-efficiency':
+        return True
     return task['release'] == 'v0.4.27' and task['id'] in {
         't-20261029-r27-ci-approval-pin',
         't-20261029-r27-ci-coverage-inventory',

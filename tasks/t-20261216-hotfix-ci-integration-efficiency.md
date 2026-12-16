@@ -1,0 +1,79 @@
+---
+id: t-20261216-hotfix-ci-integration-efficiency
+card_number: ""
+card_short_title: "Hotfix CI efficiency"
+type: maintenance
+areas: [ci]
+release: v0.4.28.1
+version: ""
+parent: v0.4.28.1
+owner: ""
+kanban_status: planned
+kanban_lane: ready
+kanban_summary: "Reduce avoidable hosted CI executions and serial merge refreshes during the current v0.4.28.1 hotfix, not in v0.4.29. Keep…"
+kanban_title: "CI: stop redundant hotfix validation and qualify exact integration candidates"
+priority: critical
+depends_on: []
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+early: true
+---
+
+- [ ] t-20261216-hotfix-ci-integration-efficiency · CI: stop redundant hotfix validation and qualify exact integration candidates #task #release/v0-4-28-1 #status/planned #view/ready #area/ci #kind/maintenance
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** critical  
+    **Ready to assign** · prerequisites accepted  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** ready  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md)  
+**Depends on:** none  
+**Owner:** unassigned  
+**Priority:** critical  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Reduce avoidable hosted CI executions and serial merge refreshes during the current v0.4.28.1 hotfix, not in v0.4.29. Keep independent product regressions and exact integrated-source qualification mandatory; eliminate duplicated execution, not coverage.
+
+## Observed baseline and boundaries
+
+- On 2026-12-16, 14 open PRs target the hotfix line and three target develop. Both lines require strict up-to-date `PR Selected Checks` ([release ruleset](https://github.com/mcpdev80/baseharbor/rules/28350695), [develop ruleset](https://github.com/mcpdev80/baseharbor/rules/25223521)); every target advance can invalidate a previously green candidate. Do not refresh all remaining PRs on every merge.
+- The existing [incremental controller](https://github.com/mcpdev80/baseharbor/blob/release/v0.4.28.1/scripts/pr-incremental-reuse.py) only trusts authenticated same-PR results, and falls back conservatively for changed integration inputs. Native and atomic Demo lanes must not be assumed equivalent simply because their labels overlap.
+- [#2092](https://github.com/mcpdev80/baseharbor/pull/2092), [#2096](https://github.com/mcpdev80/baseharbor/pull/2096), [#2101](https://github.com/mcpdev80/baseharbor/pull/2101) demonstrate the exact-source binding churn; #2101 also repairs the trusted planner's missing resolver. Coordinate with the current hotfix implementation; do not duplicate or supersede #2093/#2101 blindly.
+- Follow-up to historical [Go shard reuse](t-20261109-r27-ci-go-shard-reuse.md), not a duplicate implementation of that accepted scope. The current issue is actual refresh and integration cost across this patch line.
+
+## Scope and execution order
+
+- Immediately reconcile existing PR heads, trusted CI prerequisite PRs and active runs. Stop launching avoidably obsolete checks; retain valid green evidence. Merge actual CI prerequisites first, update only the candidate selected for integration, never all remaining PRs.
+- Inspect `.github/workflows/ci.yml`, `scripts/pr-incremental-reuse.py`, `scripts/pr-gate-plan.py`, `scripts/pr-native-gate-plan.py`, `scripts/pr-unit-database.sh`, existing runtime workflow and gate catalog. Use the existing workflow and one CI authority; no replacement framework.
+- Make the smallest tested change that removes demonstrated duplicate executions or repeated exact-source helper PRs. Prefer trusted, stable scoped mappings with conservative check requirements over new per-head source exceptions. An unrecognized input must still block or execute the necessary checks; no automatic blanket matrix.
+- Treat ordinary PR checks as focused package/build/contract regressions; retain native gates that uniquely prove the changed risk. Consolidate demonstrably equivalent work only with exact coverage and fixture parity. Cross-repository and expensive shared journeys belong in the existing exact integrated/release candidate lane when policy permits; do not mark a native acceptance invariant passed by a unit test.
+- For a batch of compatible fixes, evaluate an exact shared integration candidate and its union of required checks, using existing workflows. Preserve individual card/PR traceability and verify each fix's regression; if strict protection or policy cannot admit a shared candidate without a bypass, use ordered individual merges with incremental reuse instead. Do not open a speculative batch PR that just adds another expensive CI matrix.
+- Preserve strict required status checks on the live hotfix until an equally strong, tested exact-candidate mechanism exists. No disabling required checks, no synthetic green, no skipped-as-pass, no direct push/force push to protected branches, no relaxed main/release publication policy, no changes to unrelated develop work. No release/tag authorization.
+
+## Acceptance
+
+- Record baseline and after-change executed job counts and wall-clock evidence from real hotfix PR runs; distinguish skipped, reused with authenticated proof, and executed jobs. Explain why any remaining expensive native gate is required.
+- A clean target refresh on a disjoint change reuses only applicable unchanged successful inputs; an overlapping source, changed fixture/toolchain/Demo/controller, missing/expired/cancelled/failed prior proof, or unknown impact invalidates reuse. Exact final integration candidate must be verified before merge.
+- Show a representative HF-04/HF-12-style edit can select the appropriate current trusted checks without an additional per-edit source-binding helper PR if safe, and an unrelated change does not add a heavyweight gate. Preserve every applicable original native Docker and rootless Podman obligation and the required selected-check aggregate.
+- Demonstrate a compatible multi-fix integration candidate has all required regressions and an explicit union of checks; conflicting or changed candidates cannot inherit evidence. Report whether batching is supported by current rules, and use the safe ordered fallback if not.
+- All existing hotfix regression cards remain individually accountable; release qualification remains a separate mandatory exact-source stage. No claim of completed acceptance from a plan change.
+
+## Required checks
+
+- **Test binding:** new/changed existing CI planner check/catalog; route through the existing `pr-planner-tests` / focused CI-policy lane. Update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR when required by the changed validation files/catalog; no separate helper PR.
+- Run the existing `scripts/test_pr_incremental_reuse.py`, `scripts/test_pr_gate_plan.py`, `scripts/test_pr_gate_coverage.py`, `scripts/test_pr_ci_fallback.py` and appropriate native planner/CI policy regressions. Add exact named positive/negative cases in the owning existing suites for any changed behavior, and ensure the hosted workflow actually executes them.
+- Verify affected and unrelated path selection, branch/head/integration identity, same-PR evidence authentication, trusted mapping, merge refresh and protected-branch behavior. Record exact candidate SHA → test → check/gate → trigger → actual run/outcome. Missing, skipped or failing required checks block acceptance.
+
+## Public status history and evidence
+
+- 2026-12-16: Owner requested immediate hotfix scheduling to reduce redundant CI; current live rules and open PRs reviewed. No CI scope has yet been removed or accepted.
