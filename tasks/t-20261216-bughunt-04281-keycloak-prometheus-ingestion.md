@@ -11,23 +11,23 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2132", "mcpdev80/baseharbor#2133", "mcpdev80/baseharbor#2134", "mcpdev80/baseharbor#2135", "mcpdev80/baseharbor#2136"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102", "https://github.com/mcpdev80/baseharbor/actions/runs/49754729067", "https://github.com/mcpdev80/baseharbor/actions/runs/49754743781", "https://github.com/mcpdev80/baseharbor/actions/runs/49755380192", "https://github.com/mcpdev80/baseharbor/actions/runs/49756788163", "https://github.com/mcpdev80/baseharbor/actions/runs/49756784955"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102", "https://github.com/mcpdev80/baseharbor/actions/runs/49754729067", "https://github.com/mcpdev80/baseharbor/actions/runs/49754743781", "https://github.com/mcpdev80/baseharbor/actions/runs/49755380192", "https://github.com/mcpdev80/baseharbor/actions/runs/49756788163", "https://github.com/mcpdev80/baseharbor/actions/runs/49756784955", "https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500", "https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016"]
 ---
 
-- [ ] t-20261216-bughunt-04281-keycloak-prometheus-ingestion · HF-27 · Verify Keycloak metrics ingestion in the complete Guided journey #task #release/v0-4-28-1 #status/active #view/active #area/core #area/demo #kind/bug
+- [x] t-20261216-bughunt-04281-keycloak-prometheus-ingestion · HF-27 · Verify Keycloak metrics ingestion in the complete Guided journey #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/core #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2132](https://github.com/mcpdev80/baseharbor/pull/2132), [baseharbor#2133](https://github.com/mcpdev80/baseharbor/pull/2133), [baseharbor#2134](https://github.com/mcpdev80/baseharbor/pull/2134), [baseharbor#2135](https://github.com/mcpdev80/baseharbor/pull/2135), [baseharbor#2136](https://github.com/mcpdev80/baseharbor/pull/2136)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49754729067), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49754743781), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49755380192), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49756788163), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49756784955)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49754729067), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49754743781), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49755380192), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49756788163), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49756784955), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -57,3 +57,9 @@ The isolated rootless Docker fixture confirmed that Prometheus projects `keycloa
 - The initial product checks exposed a catalog mismatch for the two existing HA identity gates. The PR advisory then confirmed those gates have executors in the formal release workflow. The current candidates retain both in the release selector and keep the existing executable PR runtime union. Both local exact gate advisory runs and all three focused catalog regressions passed. [Initial hotfix CI](https://github.com/mcpdev80/baseharbor/actions/runs/49755684062) · [Advisory failure](https://github.com/mcpdev80/baseharbor/actions/runs/49756222107/job/153279935645)
 - The exact protected product heads passed all required checks, including Docker and Podman Identity and Observability, Docker Data Capabilities, and native Perses. The hotfix and develop merges have the exact tested trees and identical implementation blobs. The two complete stock journeys now exercise the updated pair, including the actual Prometheus witness after Guided workload startup. [Hotfix](https://github.com/mcpdev80/baseharbor/actions/runs/49756784955) · [Develop](https://github.com/mcpdev80/baseharbor/actions/runs/49756788163) · [Docker stock](https://github.com/mcpdev80/baseharbor/actions/runs/49760180610) · [Podman stock](https://github.com/mcpdev80/baseharbor/actions/runs/49760257618)
 - The exact Docker stock job completed `Verifying metrics ingestion` successfully, including the previously failing Keycloak provider verification. Its subsequent gateway verification error is tracked in HF-28. The exact Podman stock run stopped earlier at the managed-session handoff tracked in HF-21. Positive stock Podman evidence for HF-27 remains open. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49760257618/job/153293290240)
+
+## Exact native acceptance
+
+Both native Guided jobs verified metrics ingestion with the real Keycloak scrape selected, then completed the stock workload. Protected Docker and Podman observability and identity checks and the exact implementation parity are recorded above.
+
+Exact Core `c8adfe7ba200e710b4e2fd0aa5a026ce5a8b5b08` and Demo `d70b0b6d2ab5164e7112a4cda15460fe18e0abc6`. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)

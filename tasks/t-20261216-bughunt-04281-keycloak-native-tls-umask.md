@@ -23,7 +23,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2098](https://github.com/mcpdev80/baseharbor/pull/2098), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
-    **Needs:** [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153143083948), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c)  
     <!-- /generated:card -->
 

@@ -9,30 +9,31 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: ["mcpdev80/baseharbor", "mcpdev80/baseharbor-demo"]
-prs: []
+prs: ["mcpdev80/baseharbor#2156", "mcpdev80/baseharbor#2154", "mcpdev80/baseharbor-demo#214", "mcpdev80/baseharbor-demo#217"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: ""
 kanban_title: HF-34 · Keep local CLI and MCP Footprint authority in parity
 blocker: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49797105441/job/153419631952"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49797105441/job/153419631952", "https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500", "https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016"]
 ---
 
-- [ ] t-20261216-bughunt-04281-mcp-footprint-local-authority · HF-34 · Keep local CLI and MCP Footprint authority in parity #task #release/v0-4-28-1 #status/active #view/active #area/cli #area/validation #kind/bug
+- [x] t-20261216-bughunt-04281-mcp-footprint-local-authority · HF-34 · Keep local CLI and MCP Footprint authority in parity #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/cli #area/validation #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49797105441/job/153419631952)  
+    **PR:** [baseharbor#2156](https://github.com/mcpdev80/baseharbor/pull/2156), [baseharbor#2154](https://github.com/mcpdev80/baseharbor/pull/2154), [baseharbor-demo#214](https://github.com/mcpdev80/baseharbor-demo/pull/214), [baseharbor-demo#217](https://github.com/mcpdev80/baseharbor-demo/pull/217)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49797105441/job/153419631952), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2156](https://github.com/mcpdev80/baseharbor/pull/2156), [baseharbor#2154](https://github.com/mcpdev80/baseharbor/pull/2154), [baseharbor-demo#214](https://github.com/mcpdev80/baseharbor-demo/pull/214), [baseharbor-demo#217](https://github.com/mcpdev80/baseharbor-demo/pull/217)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -53,3 +54,9 @@ The managed provider currently resolves an owner claim over the local CLI bounda
 ## Hosted Docker Guided read
 
 Guided CLI Footprint succeeded, then the native stdio Footprint read reported authentication_failed. [Run 49861712966](https://github.com/mcpdev80/baseharbor/actions/runs/49861712966). Demo PR #217 re-verifies the same owner before the MCP call and allows one new stdio session only for the typed missing session. CLI/MCP parity and the stale or unconsented edit denials still run.
+
+## Exact native acceptance
+
+The source-only MCP Footprint and the managed Guided CLI/JSON/MCP parity passed on both exact runtime lanes. The managed fixture retained stale Edit and missing-consent denials. Protected tests cover request-local authorization and the real native grant. [Hotfix](https://github.com/mcpdev80/baseharbor/pull/2156) · [Develop](https://github.com/mcpdev80/baseharbor/pull/2154)
+
+Exact Core `c8adfe7ba200e710b4e2fd0aa5a026ce5a8b5b08` and Demo `d70b0b6d2ab5164e7112a4cda15460fe18e0abc6`. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)

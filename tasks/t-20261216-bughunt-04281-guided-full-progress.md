@@ -11,23 +11,23 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor-demo]
 prs: ["mcpdev80/baseharbor-demo#208"]
 sources: []
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/208"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/208", "https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500", "https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016"]
 ---
 
-- [ ] t-20261216-bughunt-04281-guided-full-progress · HF-25 · Allow the complete Guided fixture to finish active convergence #task #release/v0-4-28-1 #status/review #view/review #area/ci #area/demo #kind/bug
+- [x] t-20261216-bughunt-04281-guided-full-progress · HF-25 · Allow the complete Guided fixture to finish active convergence #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
     **PR:** [baseharbor-demo#208](https://github.com/mcpdev80/baseharbor-demo/pull/208)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/208)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/208), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -51,3 +51,9 @@ A dedicated native rootless Docker fixture enrolled the managed operator and dro
 The actual Guided consent driver supplied 600 seconds in both full managed paths before the change. The new focused test failed on that path and passed with the full fixture allowance while verifying the atomic and synthetic paths and the unchanged silence watchdog. All 25 Guided regressions passed locally.
 
 The protected Demo run passed on the exact source and merged at `be4fa19be39e1051d66d6c554efddcc006c96010`. The full stock runtime still needs the corrected pinned pair. [Protected Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49742876715)
+
+## Exact native acceptance
+
+The full native Guided group reached READY on both engines. The fixture and protected regressions retain the separate silence watchdog, standalone allowance and staged consent checks.
+
+Exact Core `c8adfe7ba200e710b4e2fd0aa5a026ce5a8b5b08` and Demo `d70b0b6d2ab5164e7112a4cda15460fe18e0abc6`. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)

@@ -114,3 +114,8 @@ The shared Core hotfix run succeeded with 28 executed checks and 23 skipped in 2
 ## Trusted OpenBao recovery scope
 
 Core [#2164](https://github.com/mcpdev80/baseharbor/pull/2164) and develop [#2165](https://github.com/mcpdev80/baseharbor/pull/2165) registered the exact existing OpenBao application scope files against both runtimes' Data Capabilities and Backup/Restore. The protected catalog runs passed with no container jobs selected. The legacy OpenBao gate then still required a per-change source binding. [#2167](https://github.com/mcpdev80/baseharbor/pull/2167) and [#2166](https://github.com/mcpdev80/baseharbor/pull/2166) consult the protected catalog for these existing modified files, require all four existing gates and keep OpenBao package verification. Missing, unrelated or unsupported source changes still fail closed.
+
+
+## Local MCP startup scope
+
+The existing planner now compares the immutable base and integration contents of the mixed MCP source outside its local stdio startup. The recorded scope retains the MCP contract and both Core-less lifecycle gates and still rejects other mixed registration changes. The protected policy-only runs each executed 10 successful checks and no runtime jobs, in 2m 16s on the hotfix and 2m 41s on develop. Their focused scope is separate from the shared-candidate measurements above. The hotfix and develop policy commits are protected. [Hotfix](https://github.com/mcpdev80/baseharbor/actions/runs/49803390123) · [Develop](https://github.com/mcpdev80/baseharbor/actions/runs/49803394226)

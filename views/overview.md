@@ -10,48 +10,25 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 19 |
-| review | 4 |
+| active | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
-| queued | 26 |
-| waiting | 172 |
+| queued | 27 |
+| waiting | 171 |
 | backlog | 10 |
-| closed | 730 |
+| closed | 752 |
 
 ## Active
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-28-1-prepare](../tasks/t-20261017-release-0-4-28-1-prepare.md) | v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120), [baseharbor#2123](https://github.com/mcpdev80/baseharbor/pull/2123), [baseharbor#2130](https://github.com/mcpdev80/baseharbor/pull/2130) |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) | HF-01 · First-run authorization and Core bootstrap | active | critical | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080) |
-| [t-20261216-bughunt-04281-demo-managed-owner-continuity](../tasks/t-20261216-bughunt-04281-demo-managed-owner-continuity.md) | HF-19 · Preserve the managed operator throughout the stock Demo | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#204](https://github.com/mcpdev80/baseharbor-demo/pull/204) |
-| [t-20261216-bughunt-04281-demo-managed-owner-prompts](../tasks/t-20261216-bughunt-04281-demo-managed-owner-prompts.md) | HF-18 · Complete both managed owner setup prompts in the stock Demo | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#203](https://github.com/mcpdev80/baseharbor-demo/pull/203) |
-| [t-20261216-bughunt-04281-demo-managed-owner-renewal](../tasks/t-20261216-bughunt-04281-demo-managed-owner-renewal.md) | HF-21 · Reauthenticate the managed owner before Guided cleanup | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215), [baseharbor-demo#216](https://github.com/mcpdev80/baseharbor-demo/pull/216) |
-| [t-20261216-bughunt-04281-full-destroy-untracked-host-ca](../tasks/t-20261216-bughunt-04281-full-destroy-untracked-host-ca.md) | HF-41 · Verify untracked host trust after full destroy | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#217](https://github.com/mcpdev80/baseharbor-demo/pull/217) |
-| [t-20261216-bughunt-04281-keycloak-policy-write-recovery](../tasks/t-20261216-bughunt-04281-keycloak-policy-write-recovery.md) | HF-38 · Recover a managed Keycloak client-policy write after HTTP 500 | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158), [baseharbor#2160](https://github.com/mcpdev80/baseharbor/pull/2160) |
-| [t-20261216-bughunt-04281-keycloak-prometheus-ingestion](../tasks/t-20261216-bughunt-04281-keycloak-prometheus-ingestion.md) | HF-27 · Verify Keycloak metrics ingestion in the complete Guided journey | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2132](https://github.com/mcpdev80/baseharbor/pull/2132), [baseharbor#2133](https://github.com/mcpdev80/baseharbor/pull/2133), [baseharbor#2134](https://github.com/mcpdev80/baseharbor/pull/2134), [baseharbor#2135](https://github.com/mcpdev80/baseharbor/pull/2135), [baseharbor#2136](https://github.com/mcpdev80/baseharbor/pull/2136) |
-| [t-20261216-bughunt-04281-managed-openbao-unseal](../tasks/t-20261216-bughunt-04281-managed-openbao-unseal.md) | HF-37 · Authorize OpenBao unseal with existing managed Keycloak trust | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
-| [t-20261216-bughunt-04281-mcp-footprint-local-authority](../tasks/t-20261216-bughunt-04281-mcp-footprint-local-authority.md) | HF-34 · Keep local CLI and MCP Footprint authority in parity | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
-| [t-20261216-bughunt-04281-native-cached-docker-artifact](../tasks/t-20261216-bughunt-04281-native-cached-docker-artifact.md) | HF-45 · Resolve cached Docker workload images with native inspect | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2178](https://github.com/mcpdev80/baseharbor/pull/2178), [baseharbor#2177](https://github.com/mcpdev80/baseharbor/pull/2177) |
-| [t-20261216-bughunt-04281-native-sql-inventory-time-budget](../tasks/t-20261216-bughunt-04281-native-sql-inventory-time-budget.md) | HF-42 · Deadline for the full native SQL ownership inventory | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#218](https://github.com/mcpdev80/baseharbor-demo/pull/218) |
-| [t-20261216-bughunt-04281-native-sql-retirement-inventory](../tasks/t-20261216-bughunt-04281-native-sql-retirement-inventory.md) | HF-35 · Complete confirmed native SQL capability removal | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
-| [t-20261216-bughunt-04281-openbao-restore-namespace](../tasks/t-20261216-bughunt-04281-openbao-restore-namespace.md) | HF-40 · Verify the restored OpenBao application namespace | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2164](https://github.com/mcpdev80/baseharbor/pull/2164), [baseharbor#2165](https://github.com/mcpdev80/baseharbor/pull/2165), [baseharbor#2166](https://github.com/mcpdev80/baseharbor/pull/2166), [baseharbor#2167](https://github.com/mcpdev80/baseharbor/pull/2167), [baseharbor#2168](https://github.com/mcpdev80/baseharbor/pull/2168), [baseharbor#2169](https://github.com/mcpdev80/baseharbor/pull/2169) |
-| [t-20261216-bughunt-04281-podman-quadlet-build-file](../tasks/t-20261216-bughunt-04281-podman-quadlet-build-file.md) | HF-36 · Resolve Podman Quadlet build definitions from their context | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
-| [t-20261216-bughunt-04281-reference-session-renewal](../tasks/t-20261216-bughunt-04281-reference-session-renewal.md) | HF-44 · Renew the managed owner during the reference journey | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#221](https://github.com/mcpdev80/baseharbor-demo/pull/221) |
-| [t-20261216-bughunt-04281-reference-stream-capture](../tasks/t-20261216-bughunt-04281-reference-stream-capture.md) | HF-43 · Capture native reference output without the runner tee | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#220](https://github.com/mcpdev80/baseharbor-demo/pull/220) |
-| [t-20261216-bughunt-04281-shared-valkey-status-deadline](../tasks/t-20261216-bughunt-04281-shared-valkey-status-deadline.md) | HF-39 · Complete shared Valkey isolation verification within app status | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2162](https://github.com/mcpdev80/baseharbor/pull/2162), [baseharbor#2163](https://github.com/mcpdev80/baseharbor/pull/2163) |
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261216-bughunt-04281-guided-full-progress](../tasks/t-20261216-bughunt-04281-guided-full-progress.md) | HF-25 · Allow the complete Guided fixture to finish active convergence | review | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#208](https://github.com/mcpdev80/baseharbor-demo/pull/208) |
-| [t-20261216-bughunt-04281-guided-messaging-queue](../tasks/t-20261216-bughunt-04281-guided-messaging-queue.md) | HF-20 · Drive the Guided queue prompt when no instance is detected | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#205](https://github.com/mcpdev80/baseharbor-demo/pull/205) |
-| [t-20261216-bughunt-04281-local-tenant-owner-membership](../tasks/t-20261216-bughunt-04281-local-tenant-owner-membership.md) | HF-15 · Authorize the first tenant owner on the local managed Core | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) (open) | [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109) |
-| [t-20261216-bughunt-04281-prometheus-readiness-mtls](../tasks/t-20261216-bughunt-04281-prometheus-readiness-mtls.md) | HF-26 · Present both credentials for Prometheus management readiness | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128), [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126) |
+None.
 
 ## Waiting for resources
 
@@ -78,7 +55,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 25 open, 33 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 3 open, 55 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
