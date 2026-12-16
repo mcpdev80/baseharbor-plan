@@ -9,20 +9,21 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2132", "mcpdev80/baseharbor#2133", "mcpdev80/baseharbor#2134", "mcpdev80/baseharbor#2135", "mcpdev80/baseharbor#2136"]
 sources: []
 kanban_status: active
 kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102", "https://github.com/mcpdev80/baseharbor/actions/runs/49754729067", "https://github.com/mcpdev80/baseharbor/actions/runs/49754743781", "https://github.com/mcpdev80/baseharbor/actions/runs/49755380192", "https://github.com/mcpdev80/baseharbor/actions/runs/49755376125", "https://github.com/mcpdev80/baseharbor/actions/runs/49755684062"]
 ---
 
 - [ ] t-20261216-bughunt-04281-keycloak-prometheus-ingestion · HF-27 · Verify Keycloak metrics ingestion in the complete Guided journey #task #release/v0-4-28-1 #status/active #view/active #area/core #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295)  
+    **PR:** [baseharbor#2132](https://github.com/mcpdev80/baseharbor/pull/2132), [baseharbor#2133](https://github.com/mcpdev80/baseharbor/pull/2133), [baseharbor#2134](https://github.com/mcpdev80/baseharbor/pull/2134), [baseharbor#2135](https://github.com/mcpdev80/baseharbor/pull/2135), [baseharbor#2136](https://github.com/mcpdev80/baseharbor/pull/2136)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49754729067), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49754743781), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49755380192), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49755376125), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49755684062)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -31,13 +32,13 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2132](https://github.com/mcpdev80/baseharbor/pull/2132), [baseharbor#2133](https://github.com/mcpdev80/baseharbor/pull/2133), [baseharbor#2134](https://github.com/mcpdev80/baseharbor/pull/2134), [baseharbor#2135](https://github.com/mcpdev80/baseharbor/pull/2135), [baseharbor#2136](https://github.com/mcpdev80/baseharbor/pull/2136)  
 **Source:** 
 <!-- /generated:links -->
 
 ## Reproduction
 
-The exact Podman stock pair passed Config Matrix, the Guided consent regressions, managed login renewal and workload startup. Prometheus API access also reached metrics ingestion, after the readiness transport was corrected in HF-26. The Keycloak provider remained without a successful scrape for the verification window, which blocked the remaining stock groups.
+Both native stock journeys passed Config Matrix, the Guided consent regressions, managed login renewal and workload startup. Prometheus API access also reached metrics ingestion, after the readiness transport was corrected in HF-26. The Keycloak provider remained without a successful scrape for the verification window, which blocked the remaining stock groups. [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172/job/153259713295) · [Docker retry](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153264320102)
 
 The isolated rootless Docker fixture confirmed that Prometheus projects `keycloak:9000` on the consumer network, where the member does not participate. The actual Keycloak member was on the identity internal network and served `/metrics` over verified HTTPS on port 9000. The verification used the provisioned CA and the native server name.
 
@@ -47,3 +48,9 @@ The isolated rootless Docker fixture confirmed that Prometheus projects `keycloa
 - Converge the owned scrape endpoint and Prometheus target while retaining strict certificate validation, scoped attribution and the separation between management and sign-in endpoints.
 - Prove a real Keycloak `up=1` sample on rootless Podman and Docker and preserve the existing registry and dashboard expectations.
 - Verify the fixed Guided journey on the updated protected pair; keep complete stock acceptance as a Prepare prerequisite.
+
+## Implementation and test binding
+
+- The Keycloak members and Prometheus use a dedicated internal metrics network. The collector verifies the provider-specific server name and CA. Prometheus and the Perses dashboard use the same validated source identity. The management port stays private. The product heads are `5c2338ae978b0ec808af782545cc28a9603a7b7a` for the hotfix and `dfdff6324bc329e310c25f50ed76d29436beb25a` for develop. Mandatory runtime execution remains in progress. [Hotfix](https://github.com/mcpdev80/baseharbor/actions/runs/49755684062) · [Develop](https://github.com/mcpdev80/baseharbor/actions/runs/49755376125)
+- Normal auto-discovery covers the affected Go packages `internal/identityprovider` and `internal/metrics`. `TestKeycloakManagementNetworkIsPrivate`, `TestKeycloakSignalRegistrationRegistersNativeMetricsSignal`, and `TestKeycloakProviderMetricsRenderPrivateHTTPSTarget` fail with the original code and pass with the correction. The full affected package suites and the shared Perses projection test passed locally. The product PRs select package tests, both native-engine atomic identity and observability, and the existing dashboard coverage.
+- The protected source catalog checks passed with zero runtime jobs. The matching permanent check mapping is now trusted on the release branch at `7bde3280c2dd1fc27a2e3feaf2d24942e753ed44` and develop at `1d7eafce64dd4c941447cacfaecb0ed87eae491a`. EN/DE release notes, audit and Pages candidate checks passed separately. [Release mapping](https://github.com/mcpdev80/baseharbor/actions/runs/49754729067) · [Develop mapping](https://github.com/mcpdev80/baseharbor/actions/runs/49754743781) · [Docs](https://github.com/mcpdev80/baseharbor/actions/runs/49755380192)
