@@ -11,15 +11,15 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2087", "mcpdev80/baseharbor#2109"]
 sources: []
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990215", "https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c"]
 ---
 
-- [ ] t-20261216-bughunt-04281-stamped-build-runtime-image-tag · HF-14 · Correct developer runtime identity for stamped builds #task #release/v0-4-28-1 #status/review #view/review #area/cli #area/registry #area/runtime #kind/bug
+- [x] t-20261216-bughunt-04281-stamped-build-runtime-image-tag · HF-14 · Correct developer runtime identity for stamped builds #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/cli #area/registry #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -77,3 +77,5 @@ Bug Hunt #14: a locally stamped 0.4.28.1-hf01+cbd5b9d binary derives its own non
 - 2026-12-16: The exact stamped binary at `5937a53729731cba383cd96b8339b99ad83dbf0a` SHA-256 `21dec79fbc3b97cbd340a2407f32f065af819c82ad3501ef6cccca653e362dbb` runs from the build's content-addressed image in Docker and Podman. The Podman readback explicitly used its local image. Both reported the same full Core SHA. Final integrated startup and protected checks remain pending.
 
 - On 2026-12-16, TestStampedDevelopmentRuntimeImageIdentity passed in CLI shard 2. TestRuntimeImageResolutionDiagnosticNoUnverifiedPull passed in CLI shard 1. Both selected atomic guided/lifecycle and native data routes passed, alongside the prior native stamped-binary identity proof on each engine. Exact frozen reference startup remains part of preparation. The [exact shared CI](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) checked `8e725dccca1b4bd4d05d11812a1b6ab220e17e29`. Technical self-review confirmed the accepted [merge tree](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c) equals the tested tree and preserves the original product heads.
+
+Both exact stock jobs built a stamped Core binary for `336dc6499b0fd438fc4079d29ebaa92fbcae84b3`, built the matching runtime from that binary, and bootstrapped Core with that build on their native engine. Both verified the managed first owner and passed the native Config Matrix. This supplies integrated startup in addition to the earlier standalone developer-image identity proof and protected CLI tests. [Docker stock job](https://github.com/mcpdev80/baseharbor/actions/runs/49767616017/job/153318026050) · [Podman stock job](https://github.com/mcpdev80/baseharbor/actions/runs/49767683034/job/153318269719)
