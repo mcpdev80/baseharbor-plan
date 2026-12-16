@@ -58,3 +58,5 @@ Allow the required release-preparation metadata for a four-part hotfix to pass p
 - 2026-12-16: Two independent planner rejections reproduced in local policy previews while preparing the exact v0.4.28.1 release metadata. Track the correction alongside, but separately from, the [hotfix CI efficiency card](t-20261216-hotfix-ci-integration-efficiency.md).
 
 - 2026-12-16: [Core #2105](https://github.com/mcpdev80/baseharbor/pull/2105) routes the registered initial hotfix pin to exact Demo validation and verifies unchanged inherited coverage before a release-label rollover. The local scope preview selects documentation, CI policy and pin validation without runtime jobs. The protected policy and exact metadata candidate are still pending.
+
+- 2026-12-16: [Core #2105](https://github.com/mcpdev80/baseharbor/pull/2105) passed the protected [planner and workflow checks](https://github.com/mcpdev80/baseharbor/actions/runs/49708407117) and merged at `26c8b8ce5449a0e10e66dfa0c6b98e122aa08c85`. The real Demo pin and catalog metadata will be tested together after the product candidate is complete.
