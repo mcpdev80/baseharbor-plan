@@ -24,7 +24,7 @@ evidence: []
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2098](https://github.com/mcpdev80/baseharbor/pull/2098)  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+    **Needs:** [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

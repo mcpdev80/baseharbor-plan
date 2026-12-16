@@ -12,22 +12,21 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: queued
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261216-bughunt-04281-app-up-bare-auth-error · HF-13 · Structured app up authentication denial #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #kind/bug
+- [ ] t-20261216-bughunt-04281-app-up-bare-auth-error · HF-13 · Structured app up authentication denial #task #release/v0-4-28-1 #status/planned #view/queued #area/access #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md)  
 **Owner:** unassigned  

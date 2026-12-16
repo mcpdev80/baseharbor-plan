@@ -12,22 +12,21 @@ repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: queued
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261215-bughunt-0428-ancestor-manifest-init-hijack · HF-02 · Repository boundary isolation #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/compose #kind/bug
+- [ ] t-20261215-bughunt-0428-ancestor-manifest-init-hijack · HF-02 · Repository boundary isolation #task #release/v0-4-28-1 #status/planned #view/queued #area/cli #area/compose #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Required by:** [t-20261215-bughunt-0428-inspect-walk-permission-denial](t-20261215-bughunt-0428-inspect-walk-permission-denial.md)  
