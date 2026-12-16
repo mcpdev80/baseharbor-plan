@@ -102,6 +102,12 @@ Team Authority passed on both native engines. Both stock journeys passed the Con
 
 Core advanced to `8eadbaf0231d83ba12721f5bc46724537965f84f`, tree `f0d729bebcd3f866a624af6dea315df3af7b7a15`, to correct the failure-summary artifact claim in HF-23. The Demo pin is unchanged. The change touches only the diagnostic summary producer and its regression. The protected source CI passed on release and develop. [HF-23 evidence](t-20261216-hotfix-diagnostics-artifact-report.md)
 
+## Pending shared integration after the native findings
+
+The two product corrections share protected [Core #2127](https://github.com/mcpdev80/baseharbor/pull/2127) and [develop #2126](https://github.com/mcpdev80/baseharbor/pull/2126). The combined hotfix head is `9a7285bdcc8bf55d1beee408564e2e9ba953a0f8`; the develop head is `87929474171a955e384d4ed77f3be22ea9514b73`. Both retain the original unattended-cleanup commit and the exact durable observability policy as ancestors. The focused union adds two observability jobs to the distinct existing data and Guided routes on the two runtimes. [Hotfix CI](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198) · [Develop CI](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226)
+
+The latest protected Demo commit is `be4fa19be39e1051d66d6c554efddcc006c96010`, tree `a86b5d6cba136f5a368483354c84339368df0556`. One final pin is pending the required Core checks. The check-only selector on the prospective exact sources keeps all prior 31 gates and adds the atomic and HA observability gates on Docker and Podman. Formal qualification remains pending maintainer authorization.
+
 ## Qualification handoff
 
 The maintainer can test the two exact candidates linked above. Any subsequent qualification requires explicit authorization and a fresh check of the protected branch tips and dry merge tree. Use the existing protected promotion PR route against Main from the exact release head. Its source CI passes `qualify: true` to the formal validation workflow. The workflow verifies the promotion head, merge parents and identical tree, then selects the required scopes against the last published release on that line, `v0.4.28`.
