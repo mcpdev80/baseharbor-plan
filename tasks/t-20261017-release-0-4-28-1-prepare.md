@@ -65,3 +65,5 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 ## Hotfix-specific boundary
 
 - Start from immutable v0.4.28; no develop feature intake. Apply the canonical lifecycle to v0.4.28.1, preserving existing release and security rules.
+
+- 2026-12-16: Drafted the EN/DE release notes, changelog, inherited gate catalog and an exact Demo pin. The [release metadata routing defect](t-20261216-hotfix-release-metadata-ci-routing.md) blocks the protected preparation candidate. Formal qualification is pending authorization after readiness.
