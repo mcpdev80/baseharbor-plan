@@ -45,6 +45,8 @@ Observed with candidate `77a2d20eaad873f84d8afe87570067f6376f904b`. The unmodifi
 
 ## Acceptance
 
-- Preserve the authoritative PKI private-key permissions and existing protected state ownership. Write derived runtime files atomically at the existing container-readability mode, including replacement under a restrictive umask and recovery of a previously blocked install.
+- Preserve the authoritative PKI private-key permissions and existing protected state ownership. Reconcile the derived runtime files at their existing container-readability mode under a restrictive umask. Preserve the inode of the PostgreSQL CA file mounted directly into Keycloak.
 - Verify focused red and green tests and native rootless first-start/retry without permission workarounds. The tests must distinguish the protected PKI sources from the read-only runtime mount.
 - Record exact source and current protected check evidence and leave publication gated on Marcel's later authorization.
+
+- 2026-12-16: The first native retry proved that Keycloak could read the corrected server certificate and then reproduced the same permission error for its mounted Core PostgreSQL CA. The combined correction resumed the identical native rootless Docker installation under umask 077. Runtime certificate and SQL CA modes were 0644. The protected private key remained 0600 and the mounted SQL CA inode stayed stable. The Core reached READY, then a new user completed real managed self-registration, PKCE and first-tenant setup. Doctor and app list succeeded as that new owner. Tested combined Core `ab37fa80a28534d2391f7117ea365bb5d93c1e5a`.
