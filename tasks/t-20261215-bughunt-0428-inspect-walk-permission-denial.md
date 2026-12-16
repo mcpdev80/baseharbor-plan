@@ -23,7 +23,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49712718159/job/
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#2099](https://github.com/mcpdev80/baseharbor/pull/2099), [baseharbor#2107](https://github.com/mcpdev80/baseharbor/pull/2107)  
-    **Needs:** [t-20261215-bughunt-0428-ancestor-manifest-init-hijack](t-20261215-bughunt-0428-ancestor-manifest-init-hijack.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49712718159/job/153136974867), [proof 2](https://github.com/mcpdev80/baseharbor/commit/20b7607bccf722d718a865679ad7e4efbf4c47a3)  
     <!-- /generated:card -->
 

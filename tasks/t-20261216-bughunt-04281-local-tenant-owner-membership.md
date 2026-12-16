@@ -9,31 +9,31 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#2095"]
+prs: ["mcpdev80/baseharbor#2095", "mcpdev80/baseharbor#2109"]
 sources: []
-kanban_status: planned
-kanban_lane: planned
+kanban_status: review
+kanban_lane: review
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990540", "https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c"]
 ---
 
-- [ ] t-20261216-bughunt-04281-local-tenant-owner-membership · HF-15 · Authorize the first tenant owner on the local managed Core #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #kind/bug
+- [ ] t-20261216-bughunt-04281-local-tenant-owner-membership · HF-15 · Authorize the first tenant owner on the local managed Core #task #release/v0-4-28-1 #status/review #view/review #area/access #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **PR:** [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095)  
-    **Waiting for prerequisites**  
+    **PR:** [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
     **Needs:** [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990540), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** review  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095)  
+**PRs:** [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -60,3 +60,5 @@ Inspect the CLI membership provider binding and compare it to the existing owner
 - 2026-12-16: Retained real Docker and Podman fixture owners initially failed authorization. Candidate `77a2d20eaad873f84d8afe87570067f6376f904b` repeated managed Keycloak PKCE with the same subject and existing tenant. On both engines the authorized local Core doctor then returned ready, without a manual database URL. Docker also returned successful authenticated app list. Fresh first-enrollment and protected CI remain pending.
 
 - 2026-12-16: A new first tenant owner registered through real managed Keycloak on the recovered clean rootless Docker installation. The same combined Core `ab37fa80a28534d2391f7117ea365bb5d93c1e5a` returned a ready doctor report and authenticated app list without a configured API database URL. Podman recovery of the original affected test owner also passed.
+
+- On 2026-12-16, Managed owner mapping tests passed in the identity provider package and the exact native Keycloak/Core and lifecycle jobs passed on Docker and Podman. The earlier managed first-enrollment evidence was fresh on Docker, and Podman proved recovery of an existing owner. The final clean Podman owner enrollment remains a readiness requirement. The [exact shared CI](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) checked `8e725dccca1b4bd4d05d11812a1b6ab220e17e29`. Technical self-review confirmed the accepted [merge tree](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c) equals the tested tree and preserves the original product heads.

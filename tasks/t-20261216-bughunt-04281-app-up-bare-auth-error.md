@@ -9,29 +9,30 @@ owner: ""
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-no-input-exit-code-flip]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2109"]
 sources: []
-kanban_status: planned
-kanban_lane: queued
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990237", "https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c"]
 ---
 
-- [ ] t-20261216-bughunt-04281-app-up-bare-auth-error · HF-13 · Structured app up authentication denial #task #release/v0-4-28-1 #status/planned #view/queued #area/access #area/cli #kind/bug
+- [x] t-20261216-bughunt-04281-app-up-bare-auth-error · HF-13 · Structured app up authentication denial #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/access #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Later release** · prerequisites accepted  
+    **PR:** [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990237), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md)  
 **Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -71,3 +72,5 @@ Bug Hunt #13: after Core READY but before first tenant initialization, repositor
 - 2026-12-16: Baha-Bug-13-app-up-bare-auth-error.md, PR #2076 cbd5b9d97ff896bad76eb4797d1b20519b3982f6 with unrelated diagnostic probe patch. Source mechanism corroborated on hotfix base 4b0a2f4a7da3ba69880b83e2ccb31311548dde7a. Related HF-07 is not a duplicate implementation assignment; acceptance is command-specific and must be reconciled after its fix.
 
 - 2026-12-16: Native rootless Podman reproduced the reported error on Core `279899d795ec4b9ed6393deb8ac92010f70ff0b4` after READY and before first-tenant setup. Repository `app up --yes --plain` exited 1 without remediation. JSON exited 1 with a null cause. The manifest checksum and running container list were unchanged.
+
+- On 2026-12-16, TestCLIAppUpAuthenticationErrorParity and TestCLIAppUpDoesNotStartLoginInAutomation passed in CLI shard 1. The structured authentication cause and remediation agree in human and JSON modes, and automation remains noninteractive. The isolated source c6afe7a6 is an ancestor of the protected merge. The [exact shared CI](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) checked `8e725dccca1b4bd4d05d11812a1b6ab220e17e29`. Technical self-review confirmed the accepted [merge tree](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c) equals the tested tree and preserves the original product heads.

@@ -11,22 +11,22 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-kanban_status: planned
-kanban_lane: queued
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/pull/518", "https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990708"]
 ---
 
-- [ ] t-20261215-bughunt-0428-ancestor-manifest-init-hijack · HF-02 · Repository boundary isolation #task #release/v0-4-28-1 #status/planned #view/queued #area/cli #area/compose #kind/bug
+- [x] t-20261215-bughunt-0428-ancestor-manifest-init-hijack · HF-02 · Repository boundary isolation #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/cli #area/compose #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Later release** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/pull/518), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990708)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Required by:** [t-20261215-bughunt-0428-inspect-walk-permission-denial](t-20261215-bughunt-0428-inspect-walk-permission-denial.md)  
@@ -69,3 +69,5 @@ Explicit adoption must stay inside chosen project/Git boundary; preserve valid e
 - Former intake card 0428-462 in PR #515; stable task ID preserved. Intake from Bug Hunt report #02, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
 
 - 2026-12-16: Native Docker comparison with a real verified operator and authoritative membership on published v0.4.28 `1e50fd9e560758daa01632b22583ebf7b77e130c` and candidate `77a2d20eaad873f84d8afe87570067f6376f904b`: `--quick` exits zero and writes the nested Git repository manifest with and without a valid ancestor. The ancestor remains byte-identical. `--yes` alone yields the same deterministic-selection usage error in both cases. Combining `--yes` with explicit source/component yields the same unsupported-option error in both cases. The reported ancestor capture did not reproduce in this fixture.
+
+- On 2026-12-16, technical self-review confirmed that the relevant resolver sources match between the reported develop revision and the published v0.4.28 source. In the actual released CLI comparison, a valid ancestor manifest did not change quick initialization, deterministic argument handling or the nested repository boundary. The unchanged `TestCurrentRepositoryManifestIgnoresAncestorApplication` passed through normal discovery in the [exact integration CLI shard](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990708). The investigation is complete with no reproduced v0.4.28 defect and no source change. Any new reproducible variant goes to normal intake.

@@ -9,31 +9,31 @@ owner: ""
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#2091"]
+prs: ["mcpdev80/baseharbor#2091", "mcpdev80/baseharbor#2109"]
 sources: []
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990226", "https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c"]
 ---
 
-- [ ] t-20261215-bughunt-0428-podman-host-docker-default · HF-03 · Podman-only local target selection #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/runtime #kind/bug
+- [x] t-20261215-bughunt-0428-podman-host-docker-default · HF-03 · Podman-only local target selection #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/cli #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor#2091](https://github.com/mcpdev80/baseharbor/pull/2091)  
-    **Waiting for prerequisites**  
+    **PR:** [baseharbor#2091](https://github.com/mcpdev80/baseharbor/pull/2091), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
     **Needs:** [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990226), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor#2091](https://github.com/mcpdev80/baseharbor/pull/2091)  
+**PRs:** [baseharbor#2091](https://github.com/mcpdev80/baseharbor/pull/2091), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -70,3 +70,5 @@ Choose verified available local Podman when Docker absent, or present a clear de
 - Former intake card 0429-032 in PR #515; stable task ID preserved. Intake from Bug Hunt report #03, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
 
 - 2026-12-16: The exact candidate `f142f0b92cc74b8adb6616e0c4a8c2401906f564` reports why implicit local startup cannot use Docker on the Podman VM. Its exact suggested command registers an explicit Podman Target in an isolated empty rootless store. Target list and show both report the selected Podman Target. Native CI and final integrated Core startup remain pending.
+
+- On 2026-12-16, TestFirstCoreStartupGuidesPodmanOnlyHost passed in CLI shard 3. Exact native onboarding passed on Docker and Podman. The earlier real Podman-only host registered the suggested explicit Target and reported it consistently in list and show. The [exact shared CI](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) checked `8e725dccca1b4bd4d05d11812a1b6ab220e17e29`. Technical self-review confirmed the accepted [merge tree](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c) equals the tested tree and preserves the original product heads.
