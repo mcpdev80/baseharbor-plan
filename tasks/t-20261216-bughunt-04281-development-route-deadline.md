@@ -9,20 +9,21 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2147", "mcpdev80/baseharbor#2145"]
 sources: []
 kanban_status: active
 kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566", "https://github.com/mcpdev80/baseharbor/actions/runs/49778391943/job/153354997274", "https://github.com/mcpdev80/baseharbor/actions/runs/49778428218/job/153355115479"]
 ---
 
 - [ ] t-20261216-bughunt-04281-development-route-deadline · HF-28 · Bound individual development gateway route attempts #task #release/v0-4-28-1 #status/active #view/active #area/core #area/demo #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566)  
+    **PR:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49778391943/job/153354997274), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49778428218/job/153355115479)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -31,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -55,3 +56,9 @@ The development gateway verifier starts a 15-second sweep over every registered 
 - Protected hotfix [#2141](https://github.com/mcpdev80/baseharbor/pull/2141) and develop [#2139](https://github.com/mcpdev80/baseharbor/pull/2139) passed the affected Go and both atomic Identity checks. Release merge `336dc6499b0fd438fc4079d29ebaa92fbcae84b3` and develop merge `cf2d2ed8e310513da76dbd9191a949e1a06abc59` preserve the tested trees and share the same implementation. The full stock journeys on the protected hotfix and Demo pin cover the Guided canonical gateway path that first stalled. [Hotfix checks](https://github.com/mcpdev80/baseharbor/actions/runs/49765595229) · [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49765221836) · [Docker stock](https://github.com/mcpdev80/baseharbor/actions/runs/49767616017) · [Podman stock](https://github.com/mcpdev80/baseharbor/actions/runs/49767683034)
 
 Both exact stock jobs reached successful Keycloak metrics ingestion and then failed the gateway sweep. The extended TLS regression now reproduces two simultaneous stalls, which still exhausted the sequential sweep. The follow-up bounds parallel checks and retries only routes that have yet to pass, retaining the 15-second sweep and the four-second request limit. The local package is green and the shared candidate retains the existing native Identity checks. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49770355351/job/153327368093) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49770402761/job/153327503418) · [Develop fix](https://github.com/mcpdev80/baseharbor/pull/2145)
+
+## Shared candidate
+
+The shared candidate limits each route attempt, checks up to four routes concurrently within the existing overall deadline, and retries only outstanding routes. The retained regression stalls two routes and verifies that the ready workload and both independent TLS identity routes are still covered. Both complete native journeys use the exact candidate before integration. [Hotfix checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778247445) · [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778245830)
+
+The first complete reruns narrowed the failure to `metrics.baha.localhost`: both Docker and Podman successfully ingested metrics, then failed to reach the Prometheus browser route. The continuation of the shared stock lifecycle was blocked on each engine. A focused reproduction keeps the actual native Guided workload and captures the development gateway's upstream network and HTTP evidence before owned teardown. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49778391943/job/153354997274) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49778428218/job/153355115479)
