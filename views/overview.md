@@ -11,7 +11,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 8 |
-| review | 3 |
+| review | 4 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -39,6 +39,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261216-bughunt-04281-guided-messaging-queue](../tasks/t-20261216-bughunt-04281-guided-messaging-queue.md) | HF-20 · Drive the Guided queue prompt when no instance is detected | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#205](https://github.com/mcpdev80/baseharbor-demo/pull/205) |
 | [t-20261216-bughunt-04281-local-tenant-owner-membership](../tasks/t-20261216-bughunt-04281-local-tenant-owner-membership.md) | HF-15 · Authorize the first tenant owner on the local managed Core | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) (open) | [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109) |
+| [t-20261216-bughunt-04281-noninteractive-operator-boundary](../tasks/t-20261216-bughunt-04281-noninteractive-operator-boundary.md) | HF-22 · Fail promptly when noninteractive managed operations need a login | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2121](https://github.com/mcpdev80/baseharbor/pull/2121), [baseharbor#2122](https://github.com/mcpdev80/baseharbor/pull/2122) |
 | [t-20261216-bughunt-04281-stamped-build-runtime-image-tag](../tasks/t-20261216-bughunt-04281-stamped-build-runtime-image-tag.md) | HF-14 · Correct developer runtime identity for stamped builds | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109) |
 
 ## Waiting for resources
@@ -66,7 +67,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 13 open, 21 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 14 open, 21 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

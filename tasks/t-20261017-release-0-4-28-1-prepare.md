@@ -61,7 +61,7 @@ Existing canonical documentation audit, strict EN/DE MkDocs, source/contracts/bu
 
 ## Handoff
 
-Team Authority passed on both native engines. Both stock journeys passed the Config Matrix and hit distinct Guided-stage blockers. HF-20 and HF-21 track the new defects. The formal qualification workflow is a separate maintainer decision.
+Team Authority passed on both native engines. Both stock journeys passed the Config Matrix and hit distinct Guided-stage blockers tracked by HF-20 and HF-21. HF-22 tracks the independently reproduced noninteractive destroy timeout on the Docker failure path. The formal qualification workflow is a separate maintainer decision.
 
 ## Hotfix-specific boundary
 
