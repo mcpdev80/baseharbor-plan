@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2095"]
 sources: []
 kanban_status: planned
 kanban_lane: planned
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261216-bughunt-04281-local-tenant-owner-membership · HF-15 · Authorize the first tenant owner on the local managed Core #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
     <!-- /generated:card -->
@@ -32,7 +33,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -55,3 +56,5 @@ Inspect the CLI membership provider binding and compare it to the existing owner
 - Prove the red and green first-owner journey on clean native rootless Docker and Podman with standard onboarding and no manually supplied database URL.
 - Verify that the persisted owner can diagnose the same local Core and proceed with the expected post-onboarding CLI operation. Verify membership lookup failure, missing or revoked membership, remote or foreign Targets, and mismatched claims remain denied.
 - Attach the exact regression test to existing coverage and record the precise source SHA and native run evidence. Keep diagnostic output free of credential material.
+
+- 2026-12-16: Retained real Docker and Podman fixture owners initially failed authorization. Candidate `77a2d20eaad873f84d8afe87570067f6376f904b` repeated managed Keycloak PKCE with the same subject and existing tenant. On both engines the authorized local Core doctor then returned ready, without a manual database URL. Docker also returned successful authenticated app list. Fresh first-enrollment and protected CI remain pending.

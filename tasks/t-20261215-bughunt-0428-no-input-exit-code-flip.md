@@ -9,7 +9,7 @@ owner: ""
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2086"]
 sources: []
 kanban_status: planned
 kanban_lane: planned
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261215-bughunt-0428-no-input-exit-code-flip · HF-07 · Auth error and exit-code contract #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#2086](https://github.com/mcpdev80/baseharbor/pull/2086)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
     <!-- /generated:card -->
@@ -33,7 +34,7 @@ evidence: []
 **Required by:** [t-20261216-bughunt-04281-app-up-bare-auth-error](t-20261216-bughunt-04281-app-up-bare-auth-error.md)  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2086](https://github.com/mcpdev80/baseharbor/pull/2086)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -68,3 +69,5 @@ Same semantic auth/configuration failure has same documented class/exit independ
 ## Public status history and evidence
 
 - Intake from Bug Hunt report #07, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+
+- 2026-12-16: Native Podman confirmed distinct human exit codes for the same missing configuration denial. The latest candidate `9efe80db66073da901959ecdbc19232fe23ae69c` passed focused CLI and MCP checks that preserve the outer denial message and add structured configuration guidance. Protected CI is pending.

@@ -9,7 +9,7 @@ owner: ""
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-devcontainer-source-selection]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2089"]
 sources: []
 kanban_status: planned
 kanban_lane: planned
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261215-bughunt-0428-inspect-ambiguity-no-selection-path · HF-11 · Actionable ambiguous source selection #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/compose #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
+    **PR:** [baseharbor#2089](https://github.com/mcpdev80/baseharbor/pull/2089)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-devcontainer-source-selection](t-20261215-bughunt-0428-devcontainer-source-selection.md)  
     <!-- /generated:card -->
@@ -32,7 +33,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-devcontainer-source-selection](t-20261215-bughunt-0428-devcontainer-source-selection.md)  
 **Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2089](https://github.com/mcpdev80/baseharbor/pull/2089)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -67,3 +68,5 @@ Keep inspect read-only and noninteractive; no new wizard/guessing. Provide exact
 ## Public status history and evidence
 
 - Intake from Bug Hunt report #11, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+
+- 2026-12-16: Focused CLI tests passed for the exact explicit source selection, shell-safe quoting and actionable option handling. The product PR awaits protected runtime checks.

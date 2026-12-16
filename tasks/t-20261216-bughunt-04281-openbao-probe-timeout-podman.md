@@ -9,7 +9,7 @@ owner: ""
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2094"]
 sources: []
 kanban_status: planned
 kanban_lane: planned
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261216-bughunt-04281-openbao-probe-timeout-podman · HF-12 · Bounded OpenBao probes on slow rootless runtimes #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/runtime #area/secrets #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#2094](https://github.com/mcpdev80/baseharbor/pull/2094)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     <!-- /generated:card -->
@@ -32,7 +33,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2094](https://github.com/mcpdev80/baseharbor/pull/2094)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -69,3 +70,5 @@ Bug Hunt #12: rootless Podman 5.7.0 on a slow host failed Core bootstrap 3/3 wit
 ## Public status history and evidence
 
 - 2026-12-16: Baha-Bug-12-openbao-probe-timeout-podman.md; tested PR #2076 commit cbd5b9d97ff896bad76eb4797d1b20519b3982f6, with a separate local patch. Source corroborated on hotfix base 4b0a2f4a7da3ba69880b83e2ccb31311548dde7a and #2080 head 02d2284af7fab09d9b924d79351174d716e4a3fd. No native test repeated in planning.
+
+- 2026-12-16: The full OpenBao package passed. Native rootless Docker and Podman ran the real TLS member command after an injected 11-second delay and returned initialized and unsealed state at 11.154s and 12.779s. The exact product PR head is `80dda87e136dfa6083a39c3f32b133687c46fb1f`. Protected runtime checks remain pending.

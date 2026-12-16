@@ -69,3 +69,5 @@ Restore successful locally owned fresh Core bootstrap with managed Keycloak and 
 
 - Former intake card 0428-461 in PR #515; stable task ID preserved. Intake from Bug Hunt report #01, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
 - Reproduced the bootstrap authorization stall with published v0.4.28 on the isolated Docker and Podman hosts. Hotfix integration candidate `7b01d14` passed native workstation onboarding and the existing Demo lifecycle gate on both runtime lanes. The first-run guided journey and the full candidate acceptance remain pending. [Hotfix PR](https://github.com/mcpdev80/baseharbor/pull/2080) [CI run](https://github.com/mcpdev80/baseharbor/actions/runs/49683462863)
+
+- 2026-12-16: HF-01 merged to develop at `93308fc42b874b481add0d1528177ee7f7d04851` and the hotfix branch at `279899d795ec4b9ed6393deb8ac92010f70ff0b4`. Both native fixtures reached READY and completed real first-tenant PKCE enrollment. Post-enrollment claim authorization is tracked in HF-15.
