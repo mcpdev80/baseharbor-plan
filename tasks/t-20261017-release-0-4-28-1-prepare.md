@@ -11,18 +11,18 @@ kanban_status: active
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor#2113", "mcpdev80/baseharbor#2120", "mcpdev80/baseharbor#2123"]
+prs: ["mcpdev80/baseharbor#2113", "mcpdev80/baseharbor#2120", "mcpdev80/baseharbor#2123", "mcpdev80/baseharbor#2130"]
 sources: []
 blocker: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736404527", "https://github.com/mcpdev80/baseharbor/commit/d47359370cb1a057c0bfa6f154c07b0a250388f1", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326", "https://github.com/mcpdev80/baseharbor/actions/runs/49736936754"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49749834963", "https://github.com/mcpdev80/baseharbor/commit/8567af3de7c81da97d14918520c0150876ae14b1", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714", "https://github.com/mcpdev80/baseharbor/actions/runs/49750243172", "https://github.com/mcpdev80/baseharbor/actions/runs/49750275888"]
 ---
 
 - [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **PR:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120), [baseharbor#2123](https://github.com/mcpdev80/baseharbor/pull/2123)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49736404527), [proof 2](https://github.com/mcpdev80/baseharbor/commit/d47359370cb1a057c0bfa6f154c07b0a250388f1), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49736936754)  
+    **PR:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120), [baseharbor#2123](https://github.com/mcpdev80/baseharbor/pull/2123), [baseharbor#2130](https://github.com/mcpdev80/baseharbor/pull/2130)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49749834963), [proof 2](https://github.com/mcpdev80/baseharbor/commit/8567af3de7c81da97d14918520c0150876ae14b1), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49750275888)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736404527", "h
 **Required by:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
 **Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120), [baseharbor#2123](https://github.com/mcpdev80/baseharbor/pull/2123)  
+**PRs:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120), [baseharbor#2123](https://github.com/mcpdev80/baseharbor/pull/2123), [baseharbor#2130](https://github.com/mcpdev80/baseharbor/pull/2130)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -113,5 +113,14 @@ The latest protected Demo commit is `be4fa19be39e1051d66d6c554efddcc006c96010`, 
 The maintainer can test the two exact candidates linked above. Any subsequent qualification requires explicit authorization and a fresh check of the protected branch tips and dry merge tree. Use the existing protected promotion PR route against Main from the exact release head. Its source CI passes `qualify: true` to the formal validation workflow. The workflow verifies the promotion head, merge parents and identical tree, then selects the required scopes against the last published release on that line, `v0.4.28`.
 
 Use the committed Demo pin for all consumer checks. Leave Console and Connector unset. Keep the existing source and runtime requirements and inspect the qualifying results on the exact merge tree before advancing the release. The targeted checks recorded here serve the preparation stage. [Protected qualification entry point](https://github.com/mcpdev80/baseharbor/blob/d47359370cb1a057c0bfa6f154c07b0a250388f1/.github/workflows/ci.yml#L648-L675) · [Qualification card](t-20261017-release-0-4-28-1-qualify.md)
+
+The formal qualification, promotion, tagging and publication steps remain pending maintainer authorization.
+
+## Frozen exact stock verification pair
+
+- Protected Core is `8567af3de7c81da97d14918520c0150876ae14b1` with tree `cf05b2d6da33828df02660b9c856de40e5193172`. Protected Demo develop is `be4fa19be39e1051d66d6c554efddcc006c96010` with tree `a86b5d6cba136f5a368483354c84339368df0556`. The two trees equal their protected, tested candidates. The one-file pin validated the exact source SHA. [Core pin](https://github.com/mcpdev80/baseharbor/actions/runs/49749834963) · [Demo tests](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49742876715)
+- The protected shared Core product merge is `d0bde7f3f94472fec3921f27bd3acb52f94259b8`. Both release and develop shared runs passed CLI and metrics packages, native Guided and data, and selected atomic Guided, data and observability on Docker and Podman. Release CI also passed strict bilingual documentation. The verified develop forward-port is `8c4720e39f919a7d74459f22b8ec2285fc0ad893`. [Hotfix checks](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198) · [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226)
+- Main `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` remains an ancestor. The dry merge against Main resolves to the exact candidate tree. Core catalog label is `v0.4.28.1`, the dry selector resolves the 35 existing affected scopes, and the qualification and targeted workflow blobs match the previously reviewed values. No hotfix tag exists.
+- The targeted resolver confirmed both exact SHAs on each of the separate workflows. Stock acceptance requires 17 passing groups per engine with owned cleanup. Team Authority requires its separate both-engine aggregate. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49750275888)
 
 The formal qualification, promotion, tagging and publication steps remain pending maintainer authorization.
