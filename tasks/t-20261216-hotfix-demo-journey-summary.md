@@ -11,22 +11,23 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: ["mcpdev80/baseharbor#2110", "mcpdev80/baseharbor#2111"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736856907#summary-153215997820", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/attempts/1#summary-153216213655"]
 ---
 
-- [ ] t-20261216-hotfix-demo-journey-summary · Display actual Demo group results in the targeted workflow summary #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
+- [x] t-20261216-hotfix-demo-journey-summary · Display actual Demo group results in the targeted workflow summary #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
     **PR:** [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110), [baseharbor#2111](https://github.com/mcpdev80/baseharbor/pull/2111)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907#summary-153215997820), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/attempts/1#summary-153216213655)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -55,3 +56,5 @@ The Demo acceptance script writes bare group IDs such as `guided` and `full-dest
 - On 2026-12-16, the scoped correction entered the hotfix branch review in [Core #2110](https://github.com/mcpdev80/baseharbor/pull/2110). Selected workflow and executor verification is running.
 
 - On 2026-12-16, [hotfix CI](https://github.com/mcpdev80/baseharbor/actions/runs/49718636632) and [develop CI](https://github.com/mcpdev80/baseharbor/actions/runs/49718653958) passed the workflow correction, which merged to both protected targets. The final reference runs will verify the generated group tables.
+
+The protected targeted workflow rendered all 17 actual group rows on Docker and Podman. Docker shows Config Matrix ERROR with later groups BLOCKED. Podman shows Config Matrix PASS, Guided ERROR and later groups BLOCKED. The group summary follows the actual acceptance outputs on both runs. The red runtime outcomes remain tracked in HF-21 and HF-24. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907#summary-153215997820) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/attempts/1#summary-153216213655)
