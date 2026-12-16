@@ -15,20 +15,20 @@ kanban_title: "CI: stop redundant hotfix validation and qualify exact integratio
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#2101, mcpdev80/baseharbor#2102, mcpdev80/baseharbor#2103, mcpdev80/baseharbor#2104, mcpdev80/baseharbor#2105, mcpdev80/baseharbor#2106]
+prs: ["mcpdev80/baseharbor#2101", "mcpdev80/baseharbor#2102", "mcpdev80/baseharbor#2103", "mcpdev80/baseharbor#2104", "mcpdev80/baseharbor#2105", "mcpdev80/baseharbor#2106", "mcpdev80/baseharbor#2159", "mcpdev80/baseharbor#2158", "mcpdev80/baseharbor-demo#216"]
 sources: []
 blocker: ""
 wait_reason: ""
 resolution: accepted
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49700813159", "https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49700813159", "https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9", "https://github.com/mcpdev80/baseharbor/actions/runs/49844319338", "https://github.com/mcpdev80/baseharbor/actions/runs/49844283158", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49844288155"]
 early: true
 ---
 
 - [x] t-20261216-hotfix-ci-integration-efficiency · CI: stop redundant hotfix validation and qualify exact integration candidates #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #kind/maintenance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
-    **PR:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103), [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2106](https://github.com/mcpdev80/baseharbor/pull/2106)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159), [proof 2](https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9)  
+    **PR:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103), [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2106](https://github.com/mcpdev80/baseharbor/pull/2106), [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158), [baseharbor-demo#216](https://github.com/mcpdev80/baseharbor-demo/pull/216)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159), [proof 2](https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49844319338), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49844283158), [proof 5](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49844288155)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -37,7 +37,7 @@ early: true
 **Depends on:** none  
 **Owner:** mcpdev80  
 **Priority:** critical  
-**PRs:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103), [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2106](https://github.com/mcpdev80/baseharbor/pull/2106)  
+**PRs:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103), [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2106](https://github.com/mcpdev80/baseharbor/pull/2106), [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158), [baseharbor-demo#216](https://github.com/mcpdev80/baseharbor-demo/pull/216)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -102,3 +102,9 @@ Reduce avoidable hosted CI executions and serial merge refreshes during the curr
 - 2026-12-16: The independent unattended-cleanup develop candidate passed. The protected base advanced with the new permanent Prometheus source mapping. GitHub required a selected result on the current integration tree. The existing hotfix and develop PRs now combine the disjoint cleanup and metrics changes, preserving the original heads and selecting the union once on each protected target. Only this affected PR pair was updated. [Earlier develop proof](https://github.com/mcpdev80/baseharbor/actions/runs/49741116310) · [New hotfix verification](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198) · [New develop verification](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226)
 
 - 2026-12-16: The shared cleanup and Prometheus integration passed 38 executed jobs on the hotfix in 30m 30s and 34 on develop in 26m 19s. Both exact trees merged with original cleanup commit ancestry intact. The durable source registration added the two affected atomic observability jobs. The one-file Demo pin passed eight selected source jobs with no runtime scope. [Hotfix](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198) · [Develop](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226) · [Demo pin](https://github.com/mcpdev80/baseharbor/actions/runs/49749834963)
+
+## Terminal Demo cleanup scope and shared native fixes
+
+The VM diagnostics reproduced the first failing path and continued from the original application state after each correction. Docker completed the SQL New/Edit and teardown sequence. Podman verified the corrected Quadlet build, managed OpenBao recovery, and a fresh same-owner session before the existing idempotent confirmation. The native SQL removal then passed after protecting the lab's existing Quadlet source directory from group writes. The remaining Podman checks continue on that Target.
+
+The local selector for the combined Core and Demo trees retains all 40 existing release scopes and adds the affected Failure group on Docker and Podman. Its scoped rule compares the protected cleanup source with the reviewed status predicate and leaves the terminal Full Destroy state and ownership checks in place. Both protected Core candidate previews select six existing atomic jobs, along with their package and CI policy checks. The hotfix and develop candidates share all seven product and regression source blobs. The protected jobs will provide the executed-job counts and elapsed-time comparison. [Hotfix](https://github.com/mcpdev80/baseharbor/actions/runs/49844319338) · [Develop](https://github.com/mcpdev80/baseharbor/actions/runs/49844283158) · [Demo](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49844288155)

@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: ["mcpdev80/baseharbor", "mcpdev80/baseharbor-demo"]
-prs: []
+prs: ["mcpdev80/baseharbor#2159", "mcpdev80/baseharbor#2158"]
 sources: []
 kanban_status: active
 kanban_lane: active
@@ -17,13 +17,14 @@ kanban_summary: ""
 kanban_title: HF-35 · Complete confirmed native SQL capability removal
 blocker: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163", "https://github.com/mcpdev80/baseharbor/actions/runs/49844319338", "https://github.com/mcpdev80/baseharbor/actions/runs/49844283158"]
 ---
 
 - [ ] t-20261216-bughunt-04281-native-sql-retirement-inventory · HF-35 · Complete confirmed native SQL capability removal #task #release/v0-4-28-1 #status/active #view/active #area/cli #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163)  
+    **PR:** [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49844319338), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49844283158)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -32,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -41,6 +42,12 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/
 The exact Docker reference journey passed Guided and Lifecycle on Core `971aa78f312b816699a2e25c80b7c7aa5fd27c1f` and Demo `af32dff59f7c942a0d3ffbb93b36a40fb493677e`. Data Capabilities created an application-scoped PostgreSQL provider and seeded its data. After Edit acknowledged removal and the CLI received the exact source candidate confirmation, the workload became ready and Apply returned “Provider consumer inventory is incomplete or damaged.” That aborts the required SQL removal, re-add and provider-switch lifecycle. The precise inventory stage is under investigation. [Docker reference job](https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163)
 
 The historical [0428-350](t-20261125-hunt47-deleted-deployment-dangling-binding.md) concerns stale registry bindings after a deployment is removed. This case starts with a live deployment and an approved capability retirement.
+
+The focused Docker diagnostic reproduced the error after the new workload was ready. The approved PostgreSQL removal had one selected native container and the exact Target, but shared Prometheus could not reconstruct its existing Compose definition. Its protected source snapshot had dropped the workload-only source's verification mode, so a new reconstruction expected a scrape network that the active definition had correctly omitted. The corrected reader preserves the mode in new snapshots and recovers the canonical workload-only source in existing snapshots. It still requires the exact protected provider definition and verified runtime ownership. The focused regression reproduced the original mismatch, then passed against both snapshot forms. The retained Docker Target passed the same approved removal with the corrected application binary and proceeded to re-add the capability.
+
+The same Docker run passed the rest of the Data Capabilities group. The real New/Edit sequence switched to the shared provider and back to the original application provider. Its result verified both SQL markers, the sibling application's data and binding, the foreign paused container and volume, CLI/JSON/MCP parity, and unchanged state after Cancel and No. Consented platform teardown preserved the foreign test sentinel until the separate receipt-bound removal. The dedicated engine reported no remaining test containers, volumes or custom networks and stopped.
+
+The retained Podman lab reached the same removal with a different refusal. Its existing Quadlet source directory had mode `0775`, so the protected observer rejected the directory before reading the completed Core PostgreSQL initializer receipt. The installed files matched the renderer and systemd reported the successful owned completion. Removing group-write access from the lab directory made the existing observer verify that receipt. The test resumes the same accepted candidate with the existing ownership checks.
 
 ## Acceptance
 
