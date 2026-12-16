@@ -53,3 +53,5 @@ An isolated Docker fixture independently reproduced managed session expiry durin
 The Demo correction includes targeted verification and renewal checkpoints after operations that can outlast the session. Browser diagnostic output reports only a fixed phase and optional numeric HTTP status. The protected Demo checks passed, including the consent and real-vs-synthetic fixture regressions. [Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837)
 
 The new exact Docker and Podman stock runs will verify the affected flow end to end. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326)
+
+The next hosted Podman attempt passed Config Matrix and received HTTP 400 while submitting the managed login before Guided cleanup. The browser followed redirects in this phase, so the exact responding endpoint is pending isolation. The separate JSON cleanup guard returned the expected authentication error immediately and the runner reset succeeded. [Podman reference job](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/job/153216213655)
