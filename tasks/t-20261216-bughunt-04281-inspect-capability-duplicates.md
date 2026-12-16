@@ -11,22 +11,23 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2147", "mcpdev80/baseharbor#2145"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/commit/e87ba12677d8e33ebb92fdddc8b9425a15a1dd6e", "https://github.com/mcpdev80/baseharbor/commit/3a34bcebc9a7f7ff0594c8db7b27ba7dba3f4013", "https://github.com/mcpdev80/baseharbor/actions/runs/49778247445/job/153378890821", "https://github.com/mcpdev80/baseharbor/actions/runs/49778245830/job/153381433303"]
 ---
 
-- [ ] t-20261216-bughunt-04281-inspect-capability-duplicates · HF-30 · Deduplicate reconciled capabilities in plain inspection #task #release/v0-4-28-1 #status/active #view/active #area/adoption #area/cli #kind/bug
+- [x] t-20261216-bughunt-04281-inspect-capability-duplicates · HF-30 · Deduplicate reconciled capabilities in plain inspection #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/adoption #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** low  
     **PR:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/commit/e87ba12677d8e33ebb92fdddc8b9425a15a1dd6e), [proof 2](https://github.com/mcpdev80/baseharbor/commit/3a34bcebc9a7f7ff0594c8db7b27ba7dba3f4013), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49778247445/job/153378890821), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49778245830/job/153381433303)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -70,3 +71,7 @@ The minimized CLI fixture on the hotfix baseline reproduced two SQL and two cach
 ## Shared candidate
 
 Plain inspection suppresses a manifest-only default row only when exactly one observed named row satisfies that same SQL or cache requirement. The regression checks both matching rows and ambiguous observations. The underlying reconciliation data and its JSON representation remain available. [Hotfix checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778247445) · [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778245830)
+
+## Protected integration
+
+Accepted after the plain-render fixture reproduced the duplicate SQL and cache defaults on the previous source and passed on the shared candidate. Existing affected inspection and reconciliation checks passed. The protected hotfix and develop implementations and regression test are identical. [Hotfix merge](https://github.com/mcpdev80/baseharbor/commit/e87ba12677d8e33ebb92fdddc8b9425a15a1dd6e) · [Hotfix required check](https://github.com/mcpdev80/baseharbor/actions/runs/49778247445/job/153378890821) · [Develop merge](https://github.com/mcpdev80/baseharbor/commit/3a34bcebc9a7f7ff0594c8db7b27ba7dba3f4013) · [Develop required check](https://github.com/mcpdev80/baseharbor/actions/runs/49778245830/job/153381433303)
