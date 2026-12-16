@@ -9,30 +9,30 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor#2129", "mcpdev80/baseharbor#2128"]
+prs: ["mcpdev80/baseharbor#2129", "mcpdev80/baseharbor#2128", "mcpdev80/baseharbor#2127", "mcpdev80/baseharbor#2126"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/job/153226369332"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/job/153226369332", "https://github.com/mcpdev80/baseharbor/actions/runs/49744074236", "https://github.com/mcpdev80/baseharbor/actions/runs/49744069356", "https://github.com/mcpdev80/baseharbor/actions/runs/49744932198", "https://github.com/mcpdev80/baseharbor/actions/runs/49744933226"]
 ---
 
-- [ ] t-20261216-bughunt-04281-prometheus-readiness-mtls · HF-26 · Present both credentials for Prometheus management readiness #task #release/v0-4-28-1 #status/active #view/active #area/demo #area/runtime #area/security #kind/bug
+- [ ] t-20261216-bughunt-04281-prometheus-readiness-mtls · HF-26 · Present both credentials for Prometheus management readiness #task #release/v0-4-28-1 #status/review #view/review #area/demo #area/runtime #area/security #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **PR:** [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/job/153226369332)  
+    **PR:** [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128), [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326/job/153226369332), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49744074236), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49744069356), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128)  
+**PRs:** [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128), [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -49,3 +49,7 @@ The repeated exact rootless Podman stock journey passed the Config Matrix, manag
 ## Evidence
 
 The production readiness client reproduced the missing certificate against a real local mutual TLS listener. The corrected client returns HTTP 200 after presenting both credentials. A client with mutual TLS alone returns HTTP 401. The existing member health credential regression also passes.
+
+The durable Prometheus path mapping merged to the hotfix branch at `d6b6cdb8be582174f500d68785b630415b82f591` and develop at `24984d4bad8df4bcec8605c341960baefc62961f`. Both protected policy runs passed with zero runtime jobs. [Hotfix policy](https://github.com/mcpdev80/baseharbor/actions/runs/49744074236) · [Develop policy](https://github.com/mcpdev80/baseharbor/actions/runs/49744069356)
+
+The two product corrections share protected [Core #2127](https://github.com/mcpdev80/baseharbor/pull/2127) and [develop #2126](https://github.com/mcpdev80/baseharbor/pull/2126). The combined hotfix head is `9a7285bdcc8bf55d1beee408564e2e9ba953a0f8`; the develop head is `87929474171a955e384d4ed77f3be22ea9514b73`. Both retain the original unattended-cleanup commit and the exact durable observability policy as ancestors. The focused union adds two observability jobs to the distinct existing data and Guided routes on the two runtimes. [Hotfix CI](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198) · [Develop CI](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226)

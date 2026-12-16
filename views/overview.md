@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
-| review | 5 |
+| active | 7 |
+| review | 6 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -31,7 +31,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261216-bughunt-04281-demo-managed-owner-prompts](../tasks/t-20261216-bughunt-04281-demo-managed-owner-prompts.md) | HF-18 · Complete both managed owner setup prompts in the stock Demo | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#203](https://github.com/mcpdev80/baseharbor-demo/pull/203) |
 | [t-20261216-bughunt-04281-demo-managed-owner-renewal](../tasks/t-20261216-bughunt-04281-demo-managed-owner-renewal.md) | HF-21 · Reauthenticate the managed owner before Guided cleanup | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206) |
 | [t-20261216-bughunt-04281-managed-target-ca](../tasks/t-20261216-bughunt-04281-managed-target-ca.md) | HF-17 · Trust the selected Target’s managed operator CA in the standard XDG layout | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2116](https://github.com/mcpdev80/baseharbor/pull/2116), [baseharbor#2118](https://github.com/mcpdev80/baseharbor/pull/2118), [baseharbor#2119](https://github.com/mcpdev80/baseharbor/pull/2119) |
-| [t-20261216-bughunt-04281-prometheus-readiness-mtls](../tasks/t-20261216-bughunt-04281-prometheus-readiness-mtls.md) | HF-26 · Present both credentials for Prometheus management readiness | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128) |
 
 ## Ready for review
 
@@ -41,6 +40,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261216-bughunt-04281-guided-messaging-queue](../tasks/t-20261216-bughunt-04281-guided-messaging-queue.md) | HF-20 · Drive the Guided queue prompt when no instance is detected | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#205](https://github.com/mcpdev80/baseharbor-demo/pull/205) |
 | [t-20261216-bughunt-04281-local-tenant-owner-membership](../tasks/t-20261216-bughunt-04281-local-tenant-owner-membership.md) | HF-15 · Authorize the first tenant owner on the local managed Core | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) (open) | [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109) |
 | [t-20261216-bughunt-04281-managed-application-destroy](../tasks/t-20261216-bughunt-04281-managed-application-destroy.md) | HF-24 · Keep unattended application destroy from waiting for browser login | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126), [baseharbor-demo#207](https://github.com/mcpdev80/baseharbor-demo/pull/207) |
+| [t-20261216-bughunt-04281-prometheus-readiness-mtls](../tasks/t-20261216-bughunt-04281-prometheus-readiness-mtls.md) | HF-26 · Present both credentials for Prometheus management readiness | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128), [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126) |
 | [t-20261216-bughunt-04281-stamped-build-runtime-image-tag](../tasks/t-20261216-bughunt-04281-stamped-build-runtime-image-tag.md) | HF-14 · Correct developer runtime identity for stamped builds | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109) |
 
 ## Waiting for resources
