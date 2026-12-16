@@ -6,31 +6,33 @@ release: v0.4.28.1
 version: v0.4.28.1
 release_stage: prepare
 parent: v0.4.28.1
-owner: ""
+owner: mcpdev80
+kanban_status: active
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: []
+prs: ["mcpdev80/baseharbor#2113"]
 sources: []
 blocker: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49721012232", "https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c"]
 ---
 
-- [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/planned #view/queued #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Later release** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** normal  
+    **PR:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49721012232), [proof 2](https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -68,3 +70,10 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 - 2026-12-16: Drafted the EN/DE release notes, changelog, inherited gate catalog and an exact Demo pin. The [release metadata routing defect](t-20261216-hotfix-release-metadata-ci-routing.md) blocks the protected preparation candidate. Formal qualification is pending authorization after readiness.
 
 - 2026-12-16: The protected Main tip `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` adds only [publication recovery for v0.4.28](https://github.com/mcpdev80/baseharbor/pull/2074). Creating the absent maintenance branch from the immutable tag was denied by the [existing linear-history rule](https://github.com/mcpdev80/baseharbor/rules/28350696). Reconcile the exact Main ancestor into the tested hotfix branch. Future qualification can then target Main with the intended unchanged candidate tree. The [release impact routing correction](t-20261216-hotfix-release-impact-routing.md) is in progress. No promotion PR was opened.
+
+## Frozen candidate and targeted verification
+
+- The protected hotfix [Core commit](https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c) is `523730ac47a25d0392366e4bdc418178a5a2de4c` with tree `92003c2c344f7b2cdf1dc7f274d52415f12922de`. The [exact Demo commit](https://github.com/mcpdev80/baseharbor-demo/tree/7322fa6ee21f4c74f549c4243581bd5b5a28a750) is `7322fa6ee21f4c74f549c4243581bd5b5a28a750`. The protected metadata PR verified that pin, the active v0.4.28.1 gate catalog, both strict information sites and the candidate Pages build. [Selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49721012232)
+- Main `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` is an ancestor of Core and the dry merge tree equals the frozen tree. The published v0.4.28 tag remains the baseline. The v0.4.28.1 tag has no ref.
+- The targeted full reference journeys are running on [rootless Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49721450790) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49721489376) with the exact pair and real managed-owner enrollment. The separate [Team Authority run](https://github.com/mcpdev80/baseharbor/actions/runs/49721509507) also targets both runtimes. Formal Pre-Release starts only after the later required authorization.
+- The remaining [develop product forward-port](https://github.com/mcpdev80/baseharbor/pull/2112) is in protected CI. The generic incremental matrix fix has a local develop forward-port prepared.

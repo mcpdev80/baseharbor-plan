@@ -8,8 +8,8 @@ release: v0.4.28.1
 version: ""
 parent: v0.4.28.1
 owner: mcpdev80
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Reduce avoidable hosted CI executions and serial merge refreshes during the current v0.4.28.1 hotfix, not in v0.4.29. Keep…"
 kanban_title: "CI: stop redundant hotfix validation and qualify exact integration candidates"
 priority: critical
@@ -19,12 +19,12 @@ prs: [mcpdev80/baseharbor#2101, mcpdev80/baseharbor#2102, mcpdev80/baseharbor#21
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49700813159", "https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9"]
 early: true
 ---
 
-- [ ] t-20261216-hotfix-ci-integration-efficiency · CI: stop redundant hotfix validation and qualify exact integration candidates #task #release/v0-4-28-1 #status/active #view/active #area/ci #kind/maintenance
+- [x] t-20261216-hotfix-ci-integration-efficiency · CI: stop redundant hotfix validation and qualify exact integration candidates #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #kind/maintenance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
     **PR:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103), [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2106](https://github.com/mcpdev80/baseharbor/pull/2106)  
@@ -32,7 +32,7 @@ early: true
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md)  
 **Depends on:** none  
 **Owner:** mcpdev80  
@@ -96,3 +96,5 @@ Reduce avoidable hosted CI executions and serial merge refreshes during the curr
 - On 2026-12-16, shared [Core #2109](https://github.com/mcpdev80/baseharbor/pull/2109) passed 42 executed jobs in 26m 59s, with 20 skipped and zero reused. Four original green runs executed 23, 31, 22 and 16 jobs in 19m 22s, 37m 46s, 19m 23s and 18m 01s. The shared run retained all independent runtime obligations. The previously separate guided CLI subset was discovered by the full CLI package shards, with 77 passing Guided test events and zero skipped or failed Guided tests in the ledgers. Both native Keycloak/Core jobs and the independent Docker identity gate passed. [Exact run](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) · [merge witness](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c)
 
 - On 2026-12-16, the first metadata pin exposed a lossy incremental validation matrix. The [scope preservation task](t-20261216-hotfix-ci-validation-matrix-scope.md) tracks the correction through the existing trusted runner. Broad CI, exact-source exceptions for ordinary edits and runtime reruns for metadata remain outside the selected scopes.
+
+- On 2026-12-16, the new stable catalog path and validation metadata were verified in the protected [exact metadata run](https://github.com/mcpdev80/baseharbor/actions/runs/49721012232). The explicitly scoped Demo pin and bilingual documentation jobs passed. The shared inspection and runtime integration runs above measure executed jobs and elapsed CI, while the paired-fixture audit records only proven duplicate executions. Branch protection and the original distinct regression and runtime obligations remained mandatory.

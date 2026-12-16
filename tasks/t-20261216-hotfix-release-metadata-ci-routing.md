@@ -11,23 +11,24 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2105", "mcpdev80/baseharbor#2113", "mcpdev80/baseharbor#2114"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49721012232/job/153164453213", "https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c"]
 early: true
 ---
 
-- [ ] t-20261216-hotfix-release-metadata-ci-routing · Validate the first hotfix release catalog and Demo source pin #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/release #kind/bug
+- [x] t-20261216-hotfix-release-metadata-ci-routing · Validate the first hotfix release catalog and Demo source pin #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #area/release #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2114](https://github.com/mcpdev80/baseharbor/pull/2114)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49721012232/job/153164453213), [proof 2](https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -64,3 +65,5 @@ Allow the required release-preparation metadata for a four-part hotfix to pass p
 - [Core #2114](https://github.com/mcpdev80/baseharbor/pull/2114) adds the durable transition in the existing trusted planner. Technical self-review replayed the actual integration tree with the protected parent mapping and exact candidate coverage. The planner selected the immutable Demo pin, strict EN/DE docs and candidate Pages. The native matrix was empty. Regression tests reject unrelated paths and altered mapping or coverage. The protected policy and updated metadata run are tracked separately.
 
 - On 2026-12-16, the [hosted planner fix](https://github.com/mcpdev80/baseharbor/actions/runs/49719807813) passed and [merged](https://github.com/mcpdev80/baseharbor/commit/4e7992e5d9776d62c2df4ae6ea7d3d046db154f8). The rerun passed the trusted planner, native planner, strict EN/DE documentation and Pages candidate checks. The dedicated pin job exposed a separate lost matrix field. That issue is tracked in [validation release scope](t-20261216-hotfix-ci-validation-matrix-scope.md). The exact Demo SHA resolves through a direct invocation of the same validator.
+
+- On 2026-12-16, The exact metadata candidate passed. The dedicated verifier received `v0.4.28.1` from the trusted matrix and successfully resolved Demo `7322fa6ee21f4c74f549c4243581bd5b5a28a750`. [Protected metadata checks](https://github.com/mcpdev80/baseharbor/actions/runs/49721012232) · [Core witness](https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c)
