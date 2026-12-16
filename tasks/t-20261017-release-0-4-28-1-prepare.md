@@ -61,7 +61,7 @@ Existing canonical documentation audit, strict EN/DE MkDocs, source/contracts/bu
 
 ## Handoff
 
-The corrected exact pair is pinned. Both stock native journeys and the separate Team Authority check are running for the manual test handoff. The formal qualification workflow is a separate maintainer decision.
+Team Authority passed on both native engines. Both stock journeys passed the Config Matrix and hit distinct Guided-stage blockers. HF-20 and HF-21 track the new defects. The formal qualification workflow is a separate maintainer decision.
 
 ## Hotfix-specific boundary
 
@@ -90,4 +90,4 @@ The corrected exact pair is pinned. Both stock native journeys and the separate 
 
 - Protected Core `dea94b67b845deaa5290ab5360c2c2f613d552d5` has tree `fd57fb68d5fe257418b46aea3be1cbd0c829e9a5` and catalog release `v0.4.28.1`. Its single-file metadata PR validated Demo `dd50da1052f9c2f40d79bd00644791c725a2e3a9`, tree `58bbf5383930f015f723ab41c004f4f5d12dcab4`. Both protected merge trees equal the corresponding tested candidate trees. [Core pin validation](https://github.com/mcpdev80/baseharbor/actions/runs/49728171780/job/153187727829) · [Demo required checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49724437428)
 - Main `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` is an ancestor and a dry merge with the protected candidate resolves to its exact tree. The check-only selector resolves 31 affected gates from v0.4.28. The intended qualification binds `.github/workflows/pre-release.yml` blob `bacd59221d00a6d4ec4244554b0412cfc3b7c5cb` and `.github/workflows/pre-release-runtime-suite.yml` blob `97d62b05efc3c34f0ef6c7ad2c32e3ca39914f70` to this pair. Qualification, promotion, tagging and publication have not started.
-- Targeted runs use the protected release branch and explicit Core and Demo SHAs. The reference runs cover the full stock Demo separately on each rootless engine. Team Authority executes its own fixture on both engines. Results are pending. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49728478006) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49728490053)
+- Targeted runs use the protected release branch and explicit Core and Demo SHAs. The separate Team Authority check passed on both engines. Both reference runs passed fresh managed enrollment and the Config Matrix. Podman reached Guided init and timed out at the queue prompt. Docker reached Guided cleanup and failed while renewing the managed browser login. The remaining stock gates lack passing evidence for the frozen pair. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49728478006) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49728490053)
