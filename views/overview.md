@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 18 |
+| active | 19 |
 | review | 4 |
 | wait | 3 |
 | blocked | 1 |
@@ -35,6 +35,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261216-bughunt-04281-keycloak-prometheus-ingestion](../tasks/t-20261216-bughunt-04281-keycloak-prometheus-ingestion.md) | HF-27 · Verify Keycloak metrics ingestion in the complete Guided journey | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2132](https://github.com/mcpdev80/baseharbor/pull/2132), [baseharbor#2133](https://github.com/mcpdev80/baseharbor/pull/2133), [baseharbor#2134](https://github.com/mcpdev80/baseharbor/pull/2134), [baseharbor#2135](https://github.com/mcpdev80/baseharbor/pull/2135), [baseharbor#2136](https://github.com/mcpdev80/baseharbor/pull/2136) |
 | [t-20261216-bughunt-04281-managed-openbao-unseal](../tasks/t-20261216-bughunt-04281-managed-openbao-unseal.md) | HF-37 · Authorize OpenBao unseal with existing managed Keycloak trust | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
 | [t-20261216-bughunt-04281-mcp-footprint-local-authority](../tasks/t-20261216-bughunt-04281-mcp-footprint-local-authority.md) | HF-34 · Keep local CLI and MCP Footprint authority in parity | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
+| [t-20261216-bughunt-04281-native-cached-docker-artifact](../tasks/t-20261216-bughunt-04281-native-cached-docker-artifact.md) | HF-45 · Resolve cached Docker workload images with native inspect | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2178](https://github.com/mcpdev80/baseharbor/pull/2178), [baseharbor#2177](https://github.com/mcpdev80/baseharbor/pull/2177) |
 | [t-20261216-bughunt-04281-native-sql-inventory-time-budget](../tasks/t-20261216-bughunt-04281-native-sql-inventory-time-budget.md) | HF-42 · Deadline for the full native SQL ownership inventory | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#218](https://github.com/mcpdev80/baseharbor-demo/pull/218) |
 | [t-20261216-bughunt-04281-native-sql-retirement-inventory](../tasks/t-20261216-bughunt-04281-native-sql-retirement-inventory.md) | HF-35 · Complete confirmed native SQL capability removal | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
 | [t-20261216-bughunt-04281-openbao-restore-namespace](../tasks/t-20261216-bughunt-04281-openbao-restore-namespace.md) | HF-40 · Verify the restored OpenBao application namespace | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2164](https://github.com/mcpdev80/baseharbor/pull/2164), [baseharbor#2165](https://github.com/mcpdev80/baseharbor/pull/2165), [baseharbor#2166](https://github.com/mcpdev80/baseharbor/pull/2166), [baseharbor#2167](https://github.com/mcpdev80/baseharbor/pull/2167), [baseharbor#2168](https://github.com/mcpdev80/baseharbor/pull/2168), [baseharbor#2169](https://github.com/mcpdev80/baseharbor/pull/2169) |
@@ -77,7 +78,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 24 open, 33 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 25 open, 33 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
