@@ -49,3 +49,5 @@ A dedicated native rootless Docker fixture enrolled the managed operator and dro
 ## Regression evidence
 
 The actual Guided consent driver supplied 600 seconds in both full managed paths before the change. The new focused test failed on that path and passed with the full fixture allowance while verifying the atomic and synthetic paths and the unchanged silence watchdog. All 25 Guided regressions passed locally.
+
+The protected Demo run passed on the exact source and merged at `be4fa19be39e1051d66d6c554efddcc006c96010`. The full stock runtime still needs the corrected pinned pair. [Protected Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49742876715)
