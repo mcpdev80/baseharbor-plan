@@ -49,3 +49,5 @@ The exact Docker stock journey verified the managed first operator and reached C
 ## Regressions
 
 The production CLI entry points reproduced the callback wait with a configured issuer. The corrected CLI returned the existing authentication error promptly across JSON, JSON with a headless code-file setting, and plain output with pipe input. Existing explicit login and verified-session tests passed. The fixture shell regression reproduced session expiry across Doctor and then passed after adding the owner checkpoint. All 42 fixture tests passed.
+
+The protected Demo fix has merged at `8c139e4c99abea7e610ce16c29495ddea01d16ff`; its tree equals the exact tested head. It verifies the managed session immediately before Config Matrix application destroy and keeps the existing consent path. [Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49741089414)
