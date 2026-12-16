@@ -58,3 +58,5 @@ Inspect the CLI membership provider binding and compare it to the existing owner
 - Attach the exact regression test to existing coverage and record the precise source SHA and native run evidence. Keep diagnostic output free of credential material.
 
 - 2026-12-16: Retained real Docker and Podman fixture owners initially failed authorization. Candidate `77a2d20eaad873f84d8afe87570067f6376f904b` repeated managed Keycloak PKCE with the same subject and existing tenant. On both engines the authorized local Core doctor then returned ready, without a manual database URL. Docker also returned successful authenticated app list. Fresh first-enrollment and protected CI remain pending.
+
+- 2026-12-16: A new first tenant owner registered through real managed Keycloak on the recovered clean rootless Docker installation. The same combined Core `ab37fa80a28534d2391f7117ea365bb5d93c1e5a` returned a ready doctor report and authenticated app list without a configured API database URL. Podman recovery of the original affected test owner also passed.
