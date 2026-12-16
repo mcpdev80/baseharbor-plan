@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 10 |
+| active | 8 |
 | review | 4 |
 | wait | 3 |
 | blocked | 1 |
@@ -18,7 +18,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | queued | 26 |
 | waiting | 172 |
 | backlog | 10 |
-| closed | 728 |
+| closed | 730 |
 
 ## Active
 
@@ -29,11 +29,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) | HF-01 · First-run authorization and Core bootstrap | active | critical | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080) |
 | [t-20261216-bughunt-04281-demo-managed-owner-continuity](../tasks/t-20261216-bughunt-04281-demo-managed-owner-continuity.md) | HF-19 · Preserve the managed operator throughout the stock Demo | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#204](https://github.com/mcpdev80/baseharbor-demo/pull/204) |
 | [t-20261216-bughunt-04281-demo-managed-owner-prompts](../tasks/t-20261216-bughunt-04281-demo-managed-owner-prompts.md) | HF-18 · Complete both managed owner setup prompts in the stock Demo | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#203](https://github.com/mcpdev80/baseharbor-demo/pull/203) |
-| [t-20261216-bughunt-04281-development-route-deadline](../tasks/t-20261216-bughunt-04281-development-route-deadline.md) | HF-28 · Bound individual development gateway route attempts | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145), [baseharbor#2149](https://github.com/mcpdev80/baseharbor/pull/2149), [baseharbor#2148](https://github.com/mcpdev80/baseharbor/pull/2148) |
+| [t-20261216-bughunt-04281-demo-managed-owner-renewal](../tasks/t-20261216-bughunt-04281-demo-managed-owner-renewal.md) | HF-21 · Reauthenticate the managed owner before Guided cleanup | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215) |
 | [t-20261216-bughunt-04281-keycloak-prometheus-ingestion](../tasks/t-20261216-bughunt-04281-keycloak-prometheus-ingestion.md) | HF-27 · Verify Keycloak metrics ingestion in the complete Guided journey | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2132](https://github.com/mcpdev80/baseharbor/pull/2132), [baseharbor#2133](https://github.com/mcpdev80/baseharbor/pull/2133), [baseharbor#2134](https://github.com/mcpdev80/baseharbor/pull/2134), [baseharbor#2135](https://github.com/mcpdev80/baseharbor/pull/2135), [baseharbor#2136](https://github.com/mcpdev80/baseharbor/pull/2136) |
 | [t-20261216-bughunt-04281-mcp-footprint-local-authority](../tasks/t-20261216-bughunt-04281-mcp-footprint-local-authority.md) | HF-34 · Keep local CLI and MCP Footprint authority in parity | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
-| [t-20261216-bughunt-04281-perses-alert-readiness](../tasks/t-20261216-bughunt-04281-perses-alert-readiness.md) | HF-32 · Keep optional Perses alert evaluation out of application readiness | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
-| [t-20261216-bughunt-04281-source-only-gate-order](../tasks/t-20261216-bughunt-04281-source-only-gate-order.md) | HF-33 · Run source-only Demo gates before creating the managed Core | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
 
 ## Ready for review
 
@@ -69,7 +67,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 16 open, 31 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 14 open, 33 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
