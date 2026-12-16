@@ -9,30 +9,31 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#2104]
+prs: ["mcpdev80/baseharbor#2104", "mcpdev80/baseharbor#2109"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153143083948", "https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c"]
 early: true
 ---
 
-- [ ] t-20261216-hotfix-ci-operatorauth-mixed-runtime-coverage · Preserve independent runtime checks with operator authentication changes #task #release/v0-4-28-1 #status/active #view/active #area/ci #kind/bug
+- [x] t-20261216-hotfix-ci-operatorauth-mixed-runtime-coverage · Preserve independent runtime checks with operator authentication changes #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **PR:** [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104)  
+    **PR:** [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153143083948), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104)  
+**PRs:** [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -56,3 +57,5 @@ The trusted PR planner must retain all catalog-required checks when an operator 
 - 2026-12-16: Reproduced during integration preparation after comparing the merged [CLI pilot](https://github.com/mcpdev80/baseharbor/pull/2102), [HF-15](https://github.com/mcpdev80/baseharbor/pull/2095) and [HF-16](https://github.com/mcpdev80/baseharbor/pull/2098). The shared identity candidate remains unpublished.
 
 - 2026-12-16: [Core #2104](https://github.com/mcpdev80/baseharbor/pull/2104) merged after [protected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49705045990) passed. Local red/green test `test_operatorauth_lifecycle_preserves_independent_catalog_gates` proves that Docker identity and unrelated data-capabilities remain selected alongside the operator-auth lifecycle pair. The exact combined HF-15/HF-16 protected run is pending.
+
+- On 2026-12-16, The mixed authentication candidate actually executed the independently required Docker identity gate and passed, alongside both original lifecycle gates and the other affected job owners. The [exact shared CI](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) checked `8e725dccca1b4bd4d05d11812a1b6ab220e17e29`. Technical self-review confirmed the accepted [merge tree](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c) equals the tested tree and preserves the original product heads.

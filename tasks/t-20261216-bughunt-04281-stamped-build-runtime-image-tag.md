@@ -5,34 +5,34 @@ areas: [cli, runtime, registry]
 release: v0.4.28.1
 version: v0.4.28.1
 parent: v0.4.28.1
-owner: ""
+owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#2087"]
+prs: ["mcpdev80/baseharbor#2087", "mcpdev80/baseharbor#2109"]
 sources: []
-kanban_status: planned
-kanban_lane: queued
+kanban_status: review
+kanban_lane: review
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990215", "https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c"]
 ---
 
-- [ ] t-20261216-bughunt-04281-stamped-build-runtime-image-tag · HF-14 · Correct developer runtime identity for stamped builds #task #release/v0-4-28-1 #status/planned #view/queued #area/cli #area/registry #area/runtime #kind/bug
+- [ ] t-20261216-bughunt-04281-stamped-build-runtime-image-tag · HF-14 · Correct developer runtime identity for stamped builds #task #release/v0-4-28-1 #status/review #view/review #area/cli #area/registry #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087)  
-    **Later release** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457/job/153141990215), [proof 2](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** review  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087)  
+**PRs:** [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -75,3 +75,5 @@ Bug Hunt #14: a locally stamped 0.4.28.1-hf01+cbd5b9d binary derives its own non
 - 2026-12-16: Native rootless Podman reproduced a second failure on Core `279899d795ec4b9ed6393deb8ac92010f70ff0b4`: the standalone image build passed a relative Dockerfile to Quadlet, which selected the repository recipe instead of the binary recipe. The generated tag was the Quadlet service alias instead of the required content-addressed runtime tag. An isolated fixture loaded a verified image containing the exact binary so first-run verification could proceed. The standalone build remains part of HF-14 acceptance.
 
 - 2026-12-16: The exact stamped binary at `5937a53729731cba383cd96b8339b99ad83dbf0a` SHA-256 `21dec79fbc3b97cbd340a2407f32f065af819c82ad3501ef6cccca653e362dbb` runs from the build's content-addressed image in Docker and Podman. The Podman readback explicitly used its local image. Both reported the same full Core SHA. Final integrated startup and protected checks remain pending.
+
+- On 2026-12-16, TestStampedDevelopmentRuntimeImageIdentity passed in CLI shard 2. TestRuntimeImageResolutionDiagnosticNoUnverifiedPull passed in CLI shard 1. Both selected atomic guided/lifecycle and native data routes passed, alongside the prior native stamped-binary identity proof on each engine. Exact frozen reference startup remains part of preparation. The [exact shared CI](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) checked `8e725dccca1b4bd4d05d11812a1b6ab220e17e29`. Technical self-review confirmed the accepted [merge tree](https://github.com/mcpdev80/baseharbor/commit/2ddfce5d60f283882570e77be209733b4d31d81c) equals the tested tree and preserves the original product heads.

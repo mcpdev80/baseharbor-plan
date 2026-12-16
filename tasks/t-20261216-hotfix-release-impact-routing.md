@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: []
+prs: ["mcpdev80/baseharbor#2110"]
 sources: []
 kanban_status: active
 kanban_lane: active
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261216-hotfix-release-impact-routing · Route managed onboarding and CLI changes through the release impact planner #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/release #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -30,7 +31,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -52,3 +53,5 @@ Resolve the actual hotfix delta to its existing affected checks before the relea
 ## Public status history and evidence
 
 - 2026-12-16: The local check-only preview rejected `cmd/baha/openbao_operations.go`, `cmd/baha/operator_membership_provider.go`, `cmd/baha/operator_tenant_bootstrap.go`, `cmd/baha/stack_operations.go`, `internal/operatorauth/login.go` and Demo `tests/lib.sh`. With the proposed explicit routes the same release delta selects 25 existing gates. The 25 release selector tests and 19 final-release routing tests passed locally. No formal Pre-Release run was started.
+
+- On 2026-12-16, the scoped correction entered the hotfix branch review in [Core #2110](https://github.com/mcpdev80/baseharbor/pull/2110). Selected workflow and executor verification is running.
