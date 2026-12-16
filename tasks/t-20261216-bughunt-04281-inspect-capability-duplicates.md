@@ -19,7 +19,7 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261216-bughunt-04281-inspect-capability-duplicates · HF-29 · Deduplicate reconciled capabilities in plain inspection #task #release/v0-4-28-1 #status/planned #view/queued #area/adoption #area/cli #kind/bug
+- [ ] t-20261216-bughunt-04281-inspect-capability-duplicates · HF-30 · Deduplicate reconciled capabilities in plain inspection #task #release/v0-4-28-1 #status/planned #view/queued #area/adoption #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** low  
     **Later release** · prerequisites accepted  

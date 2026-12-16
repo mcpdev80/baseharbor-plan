@@ -19,7 +19,7 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261216-bughunt-04281-managed-keycloak-headless-bootstrap · HF-30 · Complete managed Keycloak headless bootstrap and PKCE #task #release/v0-4-28-1 #status/planned #view/queued #area/access #area/cli #area/core #kind/bug
+- [ ] t-20261216-bughunt-04281-managed-keycloak-headless-bootstrap · HF-31 · Complete managed Keycloak headless bootstrap and PKCE #task #release/v0-4-28-1 #status/planned #view/queued #area/access #area/cli #area/core #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Later release** · prerequisites accepted  
