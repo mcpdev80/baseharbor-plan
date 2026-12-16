@@ -23,7 +23,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/2102", "https://github.c
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** low  
     **PR:** [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102)  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2102), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576065)  
     <!-- /generated:card -->
 

@@ -23,7 +23,6 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49708806224", "h
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2094](https://github.com/mcpdev80/baseharbor/pull/2094), [baseharbor#2108](https://github.com/mcpdev80/baseharbor/pull/2108)  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49708806224), [proof 2](https://github.com/mcpdev80/baseharbor/commit/8ac70ef4357b0452617d15e53b5bb3427cd5f893)  
     <!-- /generated:card -->
 

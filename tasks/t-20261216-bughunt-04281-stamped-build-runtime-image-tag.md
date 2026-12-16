@@ -12,23 +12,22 @@ repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2087"]
 sources: []
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: queued
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261216-bughunt-04281-stamped-build-runtime-image-tag · HF-14 · Correct developer runtime identity for stamped builds #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/registry #area/runtime #kind/bug
+- [ ] t-20261216-bughunt-04281-stamped-build-runtime-image-tag · HF-14 · Correct developer runtime identity for stamped builds #task #release/v0-4-28-1 #status/planned #view/queued #area/cli #area/registry #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** unassigned  

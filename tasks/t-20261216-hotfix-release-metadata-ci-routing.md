@@ -24,7 +24,6 @@ early: true
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105)  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

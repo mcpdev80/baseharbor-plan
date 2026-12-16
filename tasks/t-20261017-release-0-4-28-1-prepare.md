@@ -17,15 +17,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/planned #view/queued #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Required by:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
@@ -67,3 +66,5 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 - Start from immutable v0.4.28; no develop feature intake. Apply the canonical lifecycle to v0.4.28.1, preserving existing release and security rules.
 
 - 2026-12-16: Drafted the EN/DE release notes, changelog, inherited gate catalog and an exact Demo pin. The [release metadata routing defect](t-20261216-hotfix-release-metadata-ci-routing.md) blocks the protected preparation candidate. Formal qualification is pending authorization after readiness.
+
+- 2026-12-16: The protected Main tip `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` adds only [publication recovery for v0.4.28](https://github.com/mcpdev80/baseharbor/pull/2074). Creating the absent maintenance branch from the immutable tag was denied by the [existing linear-history rule](https://github.com/mcpdev80/baseharbor/rules/28350696). Reconcile the exact Main ancestor into the tested hotfix branch. Future qualification can then target Main with the intended unchanged candidate tree. The [release impact routing correction](t-20261216-hotfix-release-impact-routing.md) is in progress. No promotion PR was opened.

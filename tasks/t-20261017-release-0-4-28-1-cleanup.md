@@ -13,18 +13,19 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+kanban_status: closed
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.28", "https://github.com/mcpdev80/baseharbor/pull/2074", "https://github.com/mcpdev80/baseharbor/pull/2107"]
 ---
 
-- [ ] t-20261017-release-0-4-28-1-cleanup · v0.4.28.1 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-28-1 #status/planned #view/queued #area/release #kind/maintenance
+- [x] t-20261017-release-0-4-28-1-cleanup · v0.4.28.1 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Later release** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.28), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2074), [proof 3](https://github.com/mcpdev80/baseharbor/pull/2107)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
@@ -62,3 +63,5 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 ## Hotfix-specific boundary
 
 - Start from immutable v0.4.28; no develop feature intake. Apply the canonical lifecycle to v0.4.28.1, preserving existing release and security rules.
+
+- 2026-12-16: Reconciled the active Core, Demo and Plan repositories. Core's [v0.4.28 published tag](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.28) still resolves to `7989ba873438814bcd0d9e541be00ff730cab9ef`. Its [post-publication recovery](https://github.com/mcpdev80/baseharbor/pull/2074) is the only Main advance. Merged inspection originals and the shared branch are absent as live temporary refs and their tested commits are reachable through [#2107](https://github.com/mcpdev80/baseharbor/pull/2107). The superseded [#2090](https://github.com/mcpdev80/baseharbor/pull/2090) is closed. Core [#1818](https://github.com/mcpdev80/baseharbor/pull/1818), [#1968](https://github.com/mcpdev80/baseharbor/pull/1968) and [#2019](https://github.com/mcpdev80/baseharbor/pull/2019) remain future develop work. Retained the protected branches, prior tag, candidate and historical evidence refs. Remaining open hotfix work is on its current scoped cards and active integration PRs.
