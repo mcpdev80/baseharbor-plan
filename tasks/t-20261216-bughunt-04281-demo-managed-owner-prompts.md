@@ -45,3 +45,7 @@ Both targeted full journeys reached Core readiness on the first pinned pair and 
 - Exercise tenant defaults, operator configuration and managed provider selection in order. Verify the generated issuer CA from the isolated fixture Target, real registration and an OAuth callback.
 - Keep independent bounds for prompt and provider readiness. Report safe phase names with credential and authorization values excluded.
 - Check the prompt sequence and fixture trust path locally. Verify all stock groups on clean rootless Docker and Podman with the exact updated Core and Demo pin.
+
+## Evidence
+
+The focused fixture suite passed locally, and protected Demo CI accepted the prompt and trust-path corrections at the exact source head. The merge is integrated on Demo develop. Both clean reference journeys still require the final pair, including HF-19. [Protected Demo CI](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49723066144) · [Demo merge](https://github.com/mcpdev80/baseharbor-demo/commit/9e2744c9e18e4e5515814b0711a8625e4c553be2)

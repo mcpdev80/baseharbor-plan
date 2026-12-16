@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 6 |
+| active | 7 |
 | review | 2 |
 | wait | 3 |
 | blocked | 1 |
@@ -27,8 +27,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261017-release-0-4-28-1-prepare](../tasks/t-20261017-release-0-4-28-1-prepare.md) | v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113) |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
 | [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) | HF-01 · First-run authorization and Core bootstrap | active | critical | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080) |
+| [t-20261216-bughunt-04281-demo-managed-owner-continuity](../tasks/t-20261216-bughunt-04281-demo-managed-owner-continuity.md) | HF-19 · Preserve the managed operator throughout the stock Demo | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#204](https://github.com/mcpdev80/baseharbor-demo/pull/204) |
 | [t-20261216-bughunt-04281-demo-managed-owner-prompts](../tasks/t-20261216-bughunt-04281-demo-managed-owner-prompts.md) | HF-18 · Complete both managed owner setup prompts in the stock Demo | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#203](https://github.com/mcpdev80/baseharbor-demo/pull/203) |
-| [t-20261216-bughunt-04281-managed-target-ca](../tasks/t-20261216-bughunt-04281-managed-target-ca.md) | HF-17 · Trust the selected Target’s managed operator CA in the standard XDG layout | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
+| [t-20261216-bughunt-04281-managed-target-ca](../tasks/t-20261216-bughunt-04281-managed-target-ca.md) | HF-17 · Trust the selected Target’s managed operator CA in the standard XDG layout | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2116](https://github.com/mcpdev80/baseharbor/pull/2116), [baseharbor#2118](https://github.com/mcpdev80/baseharbor/pull/2118), [baseharbor#2119](https://github.com/mcpdev80/baseharbor/pull/2119) |
 | [t-20261216-hotfix-demo-journey-summary](../tasks/t-20261216-hotfix-demo-journey-summary.md) | Display actual Demo group results in the targeted workflow summary | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2110](https://github.com/mcpdev80/baseharbor/pull/2110), [baseharbor#2111](https://github.com/mcpdev80/baseharbor/pull/2111) |
 
 ## Ready for review
@@ -63,7 +64,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 10 open, 21 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 11 open, 21 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
