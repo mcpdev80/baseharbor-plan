@@ -9,7 +9,7 @@ owner: ""
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2088"]
 sources: []
 kanban_status: planned
 kanban_lane: planned
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261215-bughunt-0428-app-setup-new-error-paths · HF-10 · Scaffold profile and error contract #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/wizard #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
+    **PR:** [baseharbor#2088](https://github.com/mcpdev80/baseharbor/pull/2088)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
     <!-- /generated:card -->
@@ -32,7 +33,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
 **Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2088](https://github.com/mcpdev80/baseharbor/pull/2088)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -67,3 +68,5 @@ Emit accepted reusable profile selector or support existing canonical ID without
 ## Public status history and evidence
 
 - Intake from Bug Hunt report #10, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+
+- 2026-12-16: Focused scaffold tests passed for retained Go profile and structured Target errors. The product PR awaits protected runtime checks.

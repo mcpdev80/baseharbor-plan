@@ -67,3 +67,5 @@ Use existing Compose-compatible interpolation or explicitly mark unresolved evid
 ## Public status history and evidence
 
 - Former intake card 0429-033 in PR #515; stable task ID preserved. Intake from Bug Hunt report #04, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+
+- 2026-12-16: Published v0.4.28 reports the fallback 8080 when Compose evaluates the selected fixture as 8081. The source correction `a40e6ff7dc05f3ac884cb5f9321ee4b5250e1ae6` passes the existing inspection package and focused CLI checks. It preserves expressions and marks unresolved evidence in plain and JSON. [Core #2096](https://github.com/mcpdev80/baseharbor/pull/2096) is the prerequisite exact source binding.

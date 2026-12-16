@@ -68,3 +68,5 @@ Explicit adoption must stay inside chosen project/Git boundary; preserve valid e
 ## Public status history and evidence
 
 - Former intake card 0428-462 in PR #515; stable task ID preserved. Intake from Bug Hunt report #02, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+
+- 2026-12-16: Native Docker comparison with a real verified operator and authoritative membership on published v0.4.28 `1e50fd9e560758daa01632b22583ebf7b77e130c` and candidate `77a2d20eaad873f84d8afe87570067f6376f904b`: `--quick` exits zero and writes the nested Git repository manifest with and without a valid ancestor. The ancestor remains byte-identical. `--yes` alone yields the same deterministic-selection usage error in both cases. Combining `--yes` with explicit source/component yields the same unsupported-option error in both cases. The reported ancestor capture did not reproduce in this fixture.

@@ -9,7 +9,7 @@ owner: ""
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2091"]
 sources: []
 kanban_status: planned
 kanban_lane: planned
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261215-bughunt-0428-podman-host-docker-default · HF-03 · Podman-only local target selection #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
+    **PR:** [baseharbor#2091](https://github.com/mcpdev80/baseharbor/pull/2091)  
     **Waiting for prerequisites**  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
     <!-- /generated:card -->
@@ -32,7 +33,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2091](https://github.com/mcpdev80/baseharbor/pull/2091)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -67,3 +68,5 @@ Choose verified available local Podman when Docker absent, or present a clear de
 ## Public status history and evidence
 
 - Former intake card 0429-032 in PR #515; stable task ID preserved. Intake from Bug Hunt report #03, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+
+- 2026-12-16: The exact candidate `f142f0b92cc74b8adb6616e0c4a8c2401906f564` reports why implicit local startup cannot use Docker on the Podman VM. Its exact suggested command registers an explicit Podman Target in an isolated empty rootless store. Target list and show both report the selected Podman Target. Native CI and final integrated Core startup remain pending.
