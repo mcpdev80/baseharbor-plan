@@ -7,15 +7,15 @@ areas: [ci]
 release: v0.4.28.1
 version: ""
 parent: v0.4.28.1
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: mcpdev80
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Reduce avoidable hosted CI executions and serial merge refreshes during the current v0.4.28.1 hotfix, not in v0.4.29. Keep…"
 kanban_title: "CI: stop redundant hotfix validation and qualify exact integration candidates"
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2101]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -24,19 +24,19 @@ evidence: []
 early: true
 ---
 
-- [ ] t-20261216-hotfix-ci-integration-efficiency · CI: stop redundant hotfix validation and qualify exact integration candidates #task #release/v0-4-28-1 #status/planned #view/ready #area/ci #kind/maintenance
+- [ ] t-20261216-hotfix-ci-integration-efficiency · CI: stop redundant hotfix validation and qualify exact integration candidates #task #release/v0-4-28-1 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** critical  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** critical  
+    **PR:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -77,3 +77,5 @@ Reduce avoidable hosted CI executions and serial merge refreshes during the curr
 ## Public status history and evidence
 
 - 2026-12-16: Owner requested immediate hotfix scheduling to reduce redundant CI; current live rules and open PRs reviewed. No CI scope has yet been removed or accepted.
+
+- 2026-12-16: Implementation begun in existing CI prerequisite [#2101](https://github.com/mcpdev80/baseharbor/pull/2101); coalesced with its necessary target refresh instead of opening a second product PR. Candidate c597d225fea552f9af9ac93623e655507d04c7ed extends exact refresh reuse to individually successful, unique checks from a completed partially failing run; cancelled/unknown runs, failed/duplicate jobs, overlapping input changes and whole-shard aggregate requirements remain fail closed. Local focused suite: 27 tests passed. Hosted selected checks pending. Wider duplicate-gate and stable mapping audit remains open.

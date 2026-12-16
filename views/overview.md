@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 3 |
+| active | 4 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 2 |
+| ready | 1 |
 | queued | 27 |
 | waiting | 188 |
 | backlog | 10 |
@@ -27,6 +27,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
 | [t-20261215-bughunt-0428-env-show-always-json](../tasks/t-20261215-bughunt-0428-env-show-always-json.md) | HF-06 · Environment show output contract | active | low | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) (open) | [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084) |
 | [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) | HF-01 · First-run authorization and Core bootstrap | active | critical | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) (open) | [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080) |
+| [t-20261216-hotfix-ci-integration-efficiency](../tasks/t-20261216-hotfix-ci-integration-efficiency.md) | CI: stop redundant hotfix validation and qualify exact integration candidates | active | critical | mcpdev80 | — | [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101) |
 
 ## Ready for review
 
@@ -51,7 +52,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
-| [t-20261216-hotfix-ci-integration-efficiency](../tasks/t-20261216-hotfix-ci-integration-efficiency.md) | CI: stop redundant hotfix validation and qualify exact integration candidates | ready | critical | — | — | — |
 
 ## By release
 

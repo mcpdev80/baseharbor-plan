@@ -7,4 +7,3 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
-| [t-20261216-hotfix-ci-integration-efficiency](../tasks/t-20261216-hotfix-ci-integration-efficiency.md) | CI: stop redundant hotfix validation and qualify exact integration candidates | ready | critical | — | — | — |
