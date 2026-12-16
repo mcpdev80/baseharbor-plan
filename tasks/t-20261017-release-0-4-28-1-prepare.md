@@ -153,3 +153,5 @@ The formal qualification, promotion, tagging and publication steps remain pendin
 ## Maintainer release authorization
 
 On 2026-12-16 the maintainer expanded the assignment to the complete v0.4.28.1 release, including qualification, promotion, tagging, publication and verification once the technical requirements pass. HF-30 and HF-31 are in scope. Additional new cards require a test blocker that prevents completing the native lifecycle. Formal qualification awaits the exact candidate and passing full native stock evidence.
+
+The HF-31 smoke passed fresh explicit tenant configuration, wrong-state denial, the real verified Keycloak PKCE exchange through the delayed private file, and authenticated Doctor and application listing on both native VMs. The temporary fixtures completed owned runtime cleanup. The protected product and complete native stock gate results remain outstanding. [HF-31 evidence](t-20261216-bughunt-04281-managed-keycloak-headless-bootstrap.md) · [Shared hotfix candidate](https://github.com/mcpdev80/baseharbor/pull/2147)
