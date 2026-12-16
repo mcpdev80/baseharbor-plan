@@ -9,20 +9,21 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor-demo]
-prs: []
+prs: ["mcpdev80/baseharbor-demo#206"]
 sources: []
 kanban_status: active
 kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326"]
 ---
 
 - [ ] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911)  
+    **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -31,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -44,3 +45,11 @@ The corrected exact Docker stock run passed managed enrollment and Config Matrix
 - Identify the failed browser step with safe fixture diagnostics that exclude credentials, authorization values and raw HTML.
 - Preserve real TLS-verified OIDC with the same managed principal through the Config Matrix to Guided transition. Preserve the current ownership and consent checks.
 - Verify the affected Docker journey and confirm any affected Podman tests on the corrected pair.
+
+## Verified implementation and exact retest
+
+An isolated Docker fixture independently reproduced managed session expiry during the developer-core variant of Config Matrix. The next stock preflight entered interactive login and waited. The fixture then verified the same issuer and subject through real TLS-verified PKCE, and verified preflight, ready status, Doctor, environment, restart and scoped destroy. The previous hosted failure supplied only a broad phase, so its specific HTTP substep remains unknown.
+
+The Demo correction includes targeted verification and renewal checkpoints after operations that can outlast the session. Browser diagnostic output reports only a fixed phase and optional numeric HTTP status. The protected Demo checks passed, including the consent and real-vs-synthetic fixture regressions. [Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837)
+
+The new exact Docker and Podman stock runs will verify the affected flow end to end. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326)

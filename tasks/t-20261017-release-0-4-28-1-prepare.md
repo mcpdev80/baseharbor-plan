@@ -11,18 +11,18 @@ kanban_status: active
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor#2113", "mcpdev80/baseharbor#2120"]
+prs: ["mcpdev80/baseharbor#2113", "mcpdev80/baseharbor#2120", "mcpdev80/baseharbor#2123"]
 sources: []
 blocker: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728171780", "https://github.com/mcpdev80/baseharbor/commit/dea94b67b845deaa5290ab5360c2c2f613d552d5", "https://github.com/mcpdev80/baseharbor/actions/runs/49728432516", "https://github.com/mcpdev80/baseharbor/actions/runs/49728478006", "https://github.com/mcpdev80/baseharbor/actions/runs/49728490053"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736404527", "https://github.com/mcpdev80/baseharbor/commit/d47359370cb1a057c0bfa6f154c07b0a250388f1", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326", "https://github.com/mcpdev80/baseharbor/actions/runs/49736936754"]
 ---
 
 - [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **PR:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728171780), [proof 2](https://github.com/mcpdev80/baseharbor/commit/dea94b67b845deaa5290ab5360c2c2f613d552d5), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49728478006), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49728490053)  
+    **PR:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120), [baseharbor#2123](https://github.com/mcpdev80/baseharbor/pull/2123)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49736404527), [proof 2](https://github.com/mcpdev80/baseharbor/commit/d47359370cb1a057c0bfa6f154c07b0a250388f1), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49736936754)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728171780", "h
 **Required by:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
 **Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120)  
+**PRs:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120), [baseharbor#2123](https://github.com/mcpdev80/baseharbor/pull/2123)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -91,3 +91,11 @@ Team Authority passed on both native engines. Both stock journeys passed the Con
 - Protected Core `dea94b67b845deaa5290ab5360c2c2f613d552d5` has tree `fd57fb68d5fe257418b46aea3be1cbd0c829e9a5` and catalog release `v0.4.28.1`. Its single-file metadata PR validated Demo `dd50da1052f9c2f40d79bd00644791c725a2e3a9`, tree `58bbf5383930f015f723ab41c004f4f5d12dcab4`. Both protected merge trees equal the corresponding tested candidate trees. [Core pin validation](https://github.com/mcpdev80/baseharbor/actions/runs/49728171780/job/153187727829) · [Demo required checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49724437428)
 - Main `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` is an ancestor and a dry merge with the protected candidate resolves to its exact tree. The check-only selector resolves 31 affected gates from v0.4.28. The intended qualification binds `.github/workflows/pre-release.yml` blob `bacd59221d00a6d4ec4244554b0412cfc3b7c5cb` and `.github/workflows/pre-release-runtime-suite.yml` blob `97d62b05efc3c34f0ef6c7ad2c32e3ca39914f70` to this pair. Qualification, promotion, tagging and publication have not started.
 - Targeted runs use the protected release branch and explicit Core and Demo SHAs. The separate Team Authority check passed on both engines. Both reference runs passed fresh managed enrollment and the Config Matrix. Podman reached Guided init and timed out at the queue prompt. Docker reached Guided cleanup and failed while renewing the managed browser login. The remaining stock gates lack passing evidence for the frozen pair. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49728478006) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49728490053)
+
+## Current exact candidate after the Guided and session fixes
+
+- Core is `d47359370cb1a057c0bfa6f154c07b0a250388f1` with tree `1e3fca913fba4a5edfcf19227d69a78f0b9c5348`, gate catalog release `v0.4.28.1` and exact Demo pin `aabee6f6da96bf5024a2eb2746587f32f6aacbfb`. The Demo tree is `ee8eb9cd4d5cc82edfcf84fe3fd710dce471196c`. Both protected merge trees equal the tested candidates. The Main ancestor and dry merge tree still match. No hotfix tag exists. [Core pin](https://github.com/mcpdev80/baseharbor/actions/runs/49736404527) · [Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837)
+- The prior workflow bindings remain unchanged. The targeted workflow blob is `f6f47cf4364325809d4314396abeb8ae40c588b8`. The check-only selector still resolves 31 existing affected gates. The latest Core product forward-port is `7dcaff51530745e969461976be575cfe0858ba60`. [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49732935633)
+- Dedicated checks for the exact current pair are in progress. Acceptance requires all 17 stock groups on each engine, plus separate Team Authority on both. [Docker reference](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907) · [Podman reference](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49736936754)
+
+The formal qualification, promotion, tagging and publication steps remain pending maintainer authorization.
