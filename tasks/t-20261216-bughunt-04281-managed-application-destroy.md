@@ -11,15 +11,15 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: ["mcpdev80/baseharbor#2127", "mcpdev80/baseharbor#2126", "mcpdev80/baseharbor-demo#207"]
 sources: []
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736856907/job/153215997820", "https://github.com/mcpdev80/baseharbor/actions/runs/49741117458", "https://github.com/mcpdev80/baseharbor/actions/runs/49741116310", "https://github.com/mcpdev80/baseharbor/actions/runs/49744932198", "https://github.com/mcpdev80/baseharbor/actions/runs/49744933226"]
 ---
 
-- [ ] t-20261216-bughunt-04281-managed-application-destroy · HF-24 · Keep unattended application destroy from waiting for browser login #task #release/v0-4-28-1 #status/review #view/review #area/access #area/cli #area/demo #kind/bug
+- [x] t-20261216-bughunt-04281-managed-application-destroy · HF-24 · Keep unattended application destroy from waiting for browser login #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/access #area/cli #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126), [baseharbor-demo#207](https://github.com/mcpdev80/baseharbor-demo/pull/207)  
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49736856907/job/
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -55,3 +55,5 @@ The protected Demo fix has merged at `8c139e4c99abea7e610ce16c29495ddea01d16ff`;
 The two product corrections share protected [Core #2127](https://github.com/mcpdev80/baseharbor/pull/2127) and [develop #2126](https://github.com/mcpdev80/baseharbor/pull/2126). The combined hotfix head is `9a7285bdcc8bf55d1beee408564e2e9ba953a0f8`; the develop head is `87929474171a955e384d4ed77f3be22ea9514b73`. Both retain the original unattended-cleanup commit and the exact durable observability policy as ancestors. The focused union adds two observability jobs to the distinct existing data and Guided routes on the two runtimes. [Hotfix CI](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198) · [Develop CI](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226)
 
 Both protected shared CI runs passed and merged with the exact tested trees. Hotfix Core product merge `d0bde7f3f94472fec3921f27bd3acb52f94259b8` and develop merge `8c4720e39f919a7d74459f22b8ec2285fc0ad893` retain the independently reviewed fixes' ancestry. The final stock runs are verifying the frozen Core and Demo pair. [Hotfix](https://github.com/mcpdev80/baseharbor/actions/runs/49744932198) · [Develop](https://github.com/mcpdev80/baseharbor/actions/runs/49744933226) · [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49750243172)
+
+The two exact native stock jobs passed the complete Config Matrix, including both runtime profiles and the scoped machine-output application destroy after Doctor. The later Guided renewal failed before its separate cleanup under HF-21. The unattended cleanup regression and protected release and develop checks are already verified. [Docker stock job](https://github.com/mcpdev80/baseharbor/actions/runs/49767616017/job/153318026050) · [Podman stock job](https://github.com/mcpdev80/baseharbor/actions/runs/49767683034/job/153318269719)

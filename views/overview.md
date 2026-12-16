@@ -10,15 +10,15 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 9 |
-| review | 6 |
+| active | 8 |
+| review | 4 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
 | queued | 26 |
 | waiting | 172 |
 | backlog | 10 |
-| closed | 721 |
+| closed | 724 |
 
 ## Active
 
@@ -32,7 +32,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261216-bughunt-04281-demo-managed-owner-renewal](../tasks/t-20261216-bughunt-04281-demo-managed-owner-renewal.md) | HF-21 · Reauthenticate the managed owner before Guided cleanup | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210) |
 | [t-20261216-bughunt-04281-development-route-deadline](../tasks/t-20261216-bughunt-04281-development-route-deadline.md) | HF-28 · Bound individual development gateway route attempts | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
 | [t-20261216-bughunt-04281-keycloak-prometheus-ingestion](../tasks/t-20261216-bughunt-04281-keycloak-prometheus-ingestion.md) | HF-27 · Verify Keycloak metrics ingestion in the complete Guided journey | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2132](https://github.com/mcpdev80/baseharbor/pull/2132), [baseharbor#2133](https://github.com/mcpdev80/baseharbor/pull/2133), [baseharbor#2134](https://github.com/mcpdev80/baseharbor/pull/2134), [baseharbor#2135](https://github.com/mcpdev80/baseharbor/pull/2135), [baseharbor#2136](https://github.com/mcpdev80/baseharbor/pull/2136) |
-| [t-20261216-bughunt-04281-managed-target-ca](../tasks/t-20261216-bughunt-04281-managed-target-ca.md) | HF-17 · Trust the selected Target’s managed operator CA in the standard XDG layout | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2116](https://github.com/mcpdev80/baseharbor/pull/2116), [baseharbor#2118](https://github.com/mcpdev80/baseharbor/pull/2118), [baseharbor#2119](https://github.com/mcpdev80/baseharbor/pull/2119) |
 
 ## Ready for review
 
@@ -41,9 +40,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261216-bughunt-04281-guided-full-progress](../tasks/t-20261216-bughunt-04281-guided-full-progress.md) | HF-25 · Allow the complete Guided fixture to finish active convergence | review | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#208](https://github.com/mcpdev80/baseharbor-demo/pull/208) |
 | [t-20261216-bughunt-04281-guided-messaging-queue](../tasks/t-20261216-bughunt-04281-guided-messaging-queue.md) | HF-20 · Drive the Guided queue prompt when no instance is detected | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#205](https://github.com/mcpdev80/baseharbor-demo/pull/205) |
 | [t-20261216-bughunt-04281-local-tenant-owner-membership](../tasks/t-20261216-bughunt-04281-local-tenant-owner-membership.md) | HF-15 · Authorize the first tenant owner on the local managed Core | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) (open) | [baseharbor#2095](https://github.com/mcpdev80/baseharbor/pull/2095), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109) |
-| [t-20261216-bughunt-04281-managed-application-destroy](../tasks/t-20261216-bughunt-04281-managed-application-destroy.md) | HF-24 · Keep unattended application destroy from waiting for browser login | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126), [baseharbor-demo#207](https://github.com/mcpdev80/baseharbor-demo/pull/207) |
 | [t-20261216-bughunt-04281-prometheus-readiness-mtls](../tasks/t-20261216-bughunt-04281-prometheus-readiness-mtls.md) | HF-26 · Present both credentials for Prometheus management readiness | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2129](https://github.com/mcpdev80/baseharbor/pull/2129), [baseharbor#2128](https://github.com/mcpdev80/baseharbor/pull/2128), [baseharbor#2127](https://github.com/mcpdev80/baseharbor/pull/2127), [baseharbor#2126](https://github.com/mcpdev80/baseharbor/pull/2126) |
-| [t-20261216-bughunt-04281-stamped-build-runtime-image-tag](../tasks/t-20261216-bughunt-04281-stamped-build-runtime-image-tag.md) | HF-14 · Correct developer runtime identity for stamped builds | review | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2087](https://github.com/mcpdev80/baseharbor/pull/2087), [baseharbor#2109](https://github.com/mcpdev80/baseharbor/pull/2109) |
 
 ## Waiting for resources
 
@@ -70,7 +67,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 17 open, 24 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 14 open, 27 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
