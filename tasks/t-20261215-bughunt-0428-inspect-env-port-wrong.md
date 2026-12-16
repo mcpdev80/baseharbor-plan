@@ -9,30 +9,31 @@ owner: ""
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2094", "mcpdev80/baseharbor#2108"]
 sources: []
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49708806224", "https://github.com/mcpdev80/baseharbor/commit/8ac70ef4357b0452617d15e53b5bb3427cd5f893"]
 ---
 
-- [ ] t-20261215-bughunt-0428-inspect-env-port-wrong · HF-04 · Compose port interpolation #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/cli #area/compose #kind/bug
+- [x] t-20261215-bughunt-0428-inspect-env-port-wrong · HF-04 · Compose port interpolation #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/cli #area/compose #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
+    **PR:** [baseharbor#2094](https://github.com/mcpdev80/baseharbor/pull/2094), [baseharbor#2108](https://github.com/mcpdev80/baseharbor/pull/2108)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49708806224), [proof 2](https://github.com/mcpdev80/baseharbor/commit/8ac70ef4357b0452617d15e53b5bb3427cd5f893)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2094](https://github.com/mcpdev80/baseharbor/pull/2094), [baseharbor#2108](https://github.com/mcpdev80/baseharbor/pull/2108)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -69,3 +70,6 @@ Use existing Compose-compatible interpolation or explicitly mark unresolved evid
 - Former intake card 0429-033 in PR #515; stable task ID preserved. Intake from Bug Hunt report #04, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
 
 - 2026-12-16: Published v0.4.28 reports the fallback 8080 when Compose evaluates the selected fixture as 8081. The source correction `a40e6ff7dc05f3ac884cb5f9321ee4b5250e1ae6` passes the existing inspection package and focused CLI checks. It preserves expressions and marks unresolved evidence in plain and JSON. [Core #2096](https://github.com/mcpdev80/baseharbor/pull/2096) is the prerequisite exact source binding.
+
+- 2026-12-16: Published v0.4.28 showed 8080 when the example Compose environment used 8081. The corrected inspection preserves the unresolved expression in plain and JSON output. The required inspection package and CLI jobs passed, including the package-discovered cases TestComposePortInterpolationRemainsUnresolved and TestInspectDoesNotGuessInterpolatedPublishedPorts. [Protected shared CI](https://github.com/mcpdev80/baseharbor/actions/runs/49708806224)
+- Technical self-review verified original source `a003c80be2b39d17fdaf1f7d2e94e99ea5b53179` remains an ancestor of the protected [shared merge](https://github.com/mcpdev80/baseharbor/commit/8ac70ef4357b0452617d15e53b5bb3427cd5f893). The merge tree equals the tested candidate `caa5210073d10dc27fee4016787434aff2bc4ac9`. [Develop forward-port](https://github.com/mcpdev80/baseharbor/pull/2108) is pending its own required checks.
