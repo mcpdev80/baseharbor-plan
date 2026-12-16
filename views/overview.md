@@ -10,13 +10,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 1 |
+| active | 3 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
 | queued | 27 |
-| waiting | 185 |
+| waiting | 183 |
 | backlog | 10 |
 | closed | 697 |
 
@@ -25,6 +25,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
+| [t-20261215-bughunt-0428-env-show-always-json](../tasks/t-20261215-bughunt-0428-env-show-always-json.md) | HF-06 · Environment show output contract | active | low | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) (open) | [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084) |
+| [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) | HF-01 · First-run authorization and Core bootstrap | active | critical | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) (open) | [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080) |
 
 ## Ready for review
 

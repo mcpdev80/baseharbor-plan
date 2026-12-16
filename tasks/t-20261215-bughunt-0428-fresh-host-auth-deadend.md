@@ -5,35 +5,35 @@ areas: [security, access, cli]
 release: v0.4.28.1
 version: v0.4.28.1
 parent: v0.4.28.1
-owner: ""
+owner: "mcpdev80"
 priority: critical
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2076", "mcpdev80/baseharbor#2080"]
 sources: []
-kanban_status: planned
-kanban_lane: planned
+kanban_status: active
+kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261215-bughunt-0428-fresh-host-auth-deadend · HF-01 · First-run authorization and Core bootstrap #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #area/security #kind/bug
+- [ ] t-20261215-bughunt-0428-fresh-host-auth-deadend · HF-01 · First-run authorization and Core bootstrap #task #release/v0-4-28-1 #status/active #view/active #area/access #area/cli #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** critical  
-    **Waiting for prerequisites**  
+    **Owner:** mcpdev80 · **Priority:** critical  
+    **PR:** [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Required by:** [t-20261215-bughunt-0428-app-setup-new-error-paths](t-20261215-bughunt-0428-app-setup-new-error-paths.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md), [t-20261215-bughunt-0428-podman-host-docker-default](t-20261215-bughunt-0428-podman-host-docker-default.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -68,3 +68,4 @@ Restore successful locally owned fresh Core bootstrap with managed Keycloak and 
 ## Public status history and evidence
 
 - Former intake card 0428-461 in PR #515; stable task ID preserved. Intake from Bug Hunt report #01, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
+- Reproduced the bootstrap authorization stall with published v0.4.28 on the isolated Docker and Podman hosts. Hotfix integration candidate `7b01d14` passed native workstation onboarding and the existing Demo lifecycle gate on both runtime lanes. The first-run guided journey and the full candidate acceptance remain pending. [Hotfix PR](https://github.com/mcpdev80/baseharbor/pull/2080) [CI run](https://github.com/mcpdev80/baseharbor/actions/runs/49683462863)
