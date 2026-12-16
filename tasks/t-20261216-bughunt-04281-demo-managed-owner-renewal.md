@@ -11,15 +11,15 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor-demo]
 prs: ["mcpdev80/baseharbor-demo#206", "mcpdev80/baseharbor-demo#209", "mcpdev80/baseharbor#2131", "mcpdev80/baseharbor-demo#210"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694"]
 ---
 
-- [ ] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
+- [x] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210)  
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -71,3 +71,5 @@ Both exact native journeys passed Config Matrix and all 25 Guided consent and Ne
 Demo #211 handles a rejection on the exact recorded managed issuer and login form by closing the pending callback and starting one new CLI PKCE challenge with a fresh browser session. The fixture still requires the same issuer and subject before it proceeds. A repeated rejection, initial registration failure, callback error or different issuer stays a failure. The focused case reproduces the original driver's failure and all 46 fixture tests pass after the change. [Demo correction](https://github.com/mcpdev80/baseharbor-demo/pull/211)
 
 The focused fixture and Guided regressions passed in hosted Demo CI. The tested tree merged at `51ba51c0154bfb72f43a8569c764723d20342251` and the Core source-pin check verified that exact commit. Both exact full journeys are in progress. [Demo checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49769610401) · [Core pin](https://github.com/mcpdev80/baseharbor/pull/2142) · [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49770355351) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49770402761)
+
+The protected Docker and Podman stock jobs verified the same managed operator at the previously failing Config Matrix to Guided boundary. Podman logged the rejected form, started a fresh CLI challenge and verified the owner immediately after the retry. Both jobs continued through Guided workload startup and metrics ingestion. Their later gateway failure is tracked under HF-28. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49770355351/job/153327368093) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49770402761/job/153327503418)
