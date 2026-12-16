@@ -42,10 +42,10 @@ A dedicated native rootless Docker fixture enrolled the managed operator and dro
 
 ## Acceptance
 
-- Give the full managed stock fixture the existing 900-second PTY convergence allowance. Preserve the 120-second no-output watchdog and the 600-second standalone atomic allowance.
+- Give the full stock fixture the existing 900-second PTY convergence allowance. Preserve the 120-second no-output watchdog and the 600-second standalone atomic allowance.
 - Preserve exact candidate consent, READY assertions, provider behavior and cleanup. Exercise the initial and confirmed command paths in the focused regression.
 - Verify protected Demo CI and the exact stock Guided result on each supported engine.
 
 ## Regression evidence
 
-The actual Guided consent driver supplied 600 seconds in both full managed paths before the change. The new focused test failed on that path and passed with the full fixture allowance while verifying the atomic and unmanaged paths and the unchanged silence watchdog. All 25 Guided regressions passed locally.
+The actual Guided consent driver supplied 600 seconds in both full managed paths before the change. The new focused test failed on that path and passed with the full fixture allowance while verifying the atomic and synthetic paths and the unchanged silence watchdog. All 25 Guided regressions passed locally.
