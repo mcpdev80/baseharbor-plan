@@ -11,18 +11,18 @@ kanban_status: active
 priority: normal
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor#2113"]
+prs: ["mcpdev80/baseharbor#2113", "mcpdev80/baseharbor#2120"]
 sources: []
 blocker: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49721012232", "https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728171780", "https://github.com/mcpdev80/baseharbor/commit/dea94b67b845deaa5290ab5360c2c2f613d552d5", "https://github.com/mcpdev80/baseharbor/actions/runs/49728432516", "https://github.com/mcpdev80/baseharbor/actions/runs/49728478006", "https://github.com/mcpdev80/baseharbor/actions/runs/49728490053"]
 ---
 
 - [ ] t-20261017-release-0-4-28-1-prepare · v0.4.28.1 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-28-1 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **PR:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49721012232), [proof 2](https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c)  
+    **PR:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728171780), [proof 2](https://github.com/mcpdev80/baseharbor/commit/dea94b67b845deaa5290ab5360c2c2f613d552d5), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49728478006), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49728490053)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -32,7 +32,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49721012232", "h
 **Required by:** [t-20261017-release-0-4-28-1-qualify](t-20261017-release-0-4-28-1-qualify.md)  
 **Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113)  
+**PRs:** [baseharbor#2113](https://github.com/mcpdev80/baseharbor/pull/2113), [baseharbor#2120](https://github.com/mcpdev80/baseharbor/pull/2120)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -61,7 +61,7 @@ Existing canonical documentation audit, strict EN/DE MkDocs, source/contracts/bu
 
 ## Handoff
 
-Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+The corrected exact pair is pinned. Both stock native journeys and the separate Team Authority check are running for the manual test handoff. The formal qualification workflow is a separate maintainer decision.
 
 ## Hotfix-specific boundary
 
@@ -71,10 +71,23 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 
 - 2026-12-16: The protected Main tip `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` adds only [publication recovery for v0.4.28](https://github.com/mcpdev80/baseharbor/pull/2074). Creating the absent maintenance branch from the immutable tag was denied by the [existing linear-history rule](https://github.com/mcpdev80/baseharbor/rules/28350696). Reconcile the exact Main ancestor into the tested hotfix branch. Future qualification can then target Main with the intended unchanged candidate tree. The [release impact routing correction](t-20261216-hotfix-release-impact-routing.md) is in progress. No promotion PR was opened.
 
-## Frozen candidate and targeted verification
+## First pinned pair and diagnostics
 
 - The protected hotfix [Core commit](https://github.com/mcpdev80/baseharbor/commit/523730ac47a25d0392366e4bdc418178a5a2de4c) is `523730ac47a25d0392366e4bdc418178a5a2de4c` with tree `92003c2c344f7b2cdf1dc7f274d52415f12922de`. The [exact Demo commit](https://github.com/mcpdev80/baseharbor-demo/tree/7322fa6ee21f4c74f549c4243581bd5b5a28a750) is `7322fa6ee21f4c74f549c4243581bd5b5a28a750`. The protected metadata PR verified that pin, the active v0.4.28.1 gate catalog, both strict information sites and the candidate Pages build. [Selected checks](https://github.com/mcpdev80/baseharbor/actions/runs/49721012232)
 - Main `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` is an ancestor of Core and the dry merge tree equals the frozen tree. The published v0.4.28 tag remains the baseline. The v0.4.28.1 tag has no ref.
 - The first targeted reference journeys reached Core readiness and failed during fresh managed enrollment on both engines. The remaining stock groups were blocked. HF-17 and HF-18 track the two verified causes. The separate Team Authority run passed on both engines for the first pair. Readiness requires the corrected exact pin and a new pair of clean journeys. [Rootless Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49721450790) · [Rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49721489376) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49721509507)
-- The main develop product forward-port passed protected CI and merged. The corrective incremental validation metadata is also integrated on develop. Its catalog maps the managed session verifier to the existing protected lifecycle and both native onboarding routes for the final product forward-port. [Product checks](https://github.com/mcpdev80/baseharbor/actions/runs/49719097989) · [Develop CI policy](https://github.com/mcpdev80/baseharbor/pull/2117) · [Final product forward-port](https://github.com/mcpdev80/baseharbor/pull/2119)
+- The main develop product forward-port, incremental CI policy and final managed CA forward-port all passed protected CI and merged. The last verified develop tree is `208bf197b497a587d2edba09a1bac03d01b52aae`. The catalog maps the authenticator to both existing native onboarding and lifecycle routes. [Main product checks](https://github.com/mcpdev80/baseharbor/actions/runs/49719097989) · [Develop CI policy](https://github.com/mcpdev80/baseharbor/pull/2117) · [Final product checks](https://github.com/mcpdev80/baseharbor/actions/runs/49725308196)
 - Local reproduction also exposed wrong issuer selection in four later stock groups and missing re-enrollment after the owned backup/restore reset. HF-19 retains independent atomic X.509 and editor coverage. A check-only dry plan using the revised Demo diff selects 31 existing affected gates, including the recovery, destroy and reconciliation groups on both engines. [Demo continuity correction](https://github.com/mcpdev80/baseharbor-demo/pull/204)
+
+## Preparation review
+
+- **Scope and compatibility.** The release note lists each HF card and the bounded CI and Demo follow-ups. The public v0.4.28 release is the maintenance baseline. Core and Demo are the active pair. Console and Node Connector are archived, and the broad Renovate intake and larger CI redesign stay with later development. [Release scope](../releases/v0.4.28.1.md) · [CI changes and measured jobs](t-20261216-hotfix-ci-integration-efficiency.md)
+- **Implementation and contracts.** Technical self-review covered the existing typed CLI and machine errors, exact deployment and repository isolation, the selected Target’s CA handling and explicit trust inputs, and scope-bound runtime ownership. Package and hosted checks cover Go and Guided regressions, JSON diagnostics, the native identity boundary and affected consumer contracts. The patch changes no portable schema or dependency pin. [Shared regression checks](https://github.com/mcpdev80/baseharbor/actions/runs/49714221457) · [Managed CA and bilingual documentation checks](https://github.com/mcpdev80/baseharbor/actions/runs/49724069311)
+- **Documentation and Pages.** The patch includes the changelog, EN/DE release notes and index links, corrected Core and application CLI examples, and stock Demo clean-start instructions. Both strict sites and the candidate Pages build passed on the Core product candidate. [Core documentation checks](https://github.com/mcpdev80/baseharbor/actions/runs/49724069311) · [Demo instructions](https://github.com/mcpdev80/baseharbor-demo/tree/9e2744c9e18e4e5515814b0711a8625e4c553be2)
+- **Separate Docker fixture.** On the authorized Docker VM, the exact Core and Demo PR source trees `8e9b7f214be56ad796a3da316e996ee9833f65a8` and `eab14177dd15091d7bb282e808216b212980edd0` completed fresh managed Keycloak self-registration and PKCE. The protected CA existed only under the selected XDG Target. The CLI verified the resulting operator, Core Doctor reported ready and app listing succeeded. The stock driver reauthenticated the same subject after logout. The test target was destroyed through its owned fixture and its dedicated daemon stopped. The hosted full reference journeys remain the exact-pair release evidence.
+
+## Corrected frozen pair
+
+- Protected Core `dea94b67b845deaa5290ab5360c2c2f613d552d5` has tree `fd57fb68d5fe257418b46aea3be1cbd0c829e9a5` and catalog release `v0.4.28.1`. Its single-file metadata PR validated Demo `dd50da1052f9c2f40d79bd00644791c725a2e3a9`, tree `58bbf5383930f015f723ab41c004f4f5d12dcab4`. Both protected merge trees equal the corresponding tested candidate trees. [Core pin validation](https://github.com/mcpdev80/baseharbor/actions/runs/49728171780/job/153187727829) · [Demo required checks](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49724437428)
+- Main `0217c1b5c8eb5b138715b0a952cda8358fca2ccb` is an ancestor and a dry merge with the protected candidate resolves to its exact tree. The check-only selector resolves 31 affected gates from v0.4.28. The intended qualification binds `.github/workflows/pre-release.yml` blob `bacd59221d00a6d4ec4244554b0412cfc3b7c5cb` and `.github/workflows/pre-release-runtime-suite.yml` blob `97d62b05efc3c34f0ef6c7ad2c32e3ca39914f70` to this pair. Qualification, promotion, tagging and publication have not started.
+- Targeted runs use the protected release branch and explicit Core and Demo SHAs. The reference runs cover the full stock Demo separately on each rootless engine. Team Authority executes its own fixture on both engines. Results are pending. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49728478006) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49728490053)

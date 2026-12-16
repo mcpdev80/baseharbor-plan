@@ -16,14 +16,14 @@ kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/204"]
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/actions/runs/49724437428", "https://github.com/mcpdev80/baseharbor-demo/commit/dd50da1052f9c2f40d79bd00644791c725a2e3a9"]
 ---
 
 - [ ] t-20261216-bughunt-04281-demo-managed-owner-continuity · HF-19 · Preserve the managed operator throughout the stock Demo #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor-demo#204](https://github.com/mcpdev80/baseharbor-demo/pull/204)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/204)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49724437428), [proof 2](https://github.com/mcpdev80/baseharbor-demo/commit/dd50da1052f9c2f40d79bd00644791c725a2e3a9)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -45,3 +45,7 @@ After config-matrix and guided enroll a real managed operator, policy, connectiv
 - Preserve managed operator verification for policy, connectivity, reconciliation and destroy in the full native journey. Enroll the first managed owner again after the owned Core rebuild in backup/restore.
 - Keep the disposable X.509 authentication and external editor checks in the independent atomic paths. Preserve existing app, network, recovery and cleanup assertions.
 - Run the existing fixture consent suite and confirm all affected stock groups on both engines against the corrected exact release pair.
+
+## Evidence
+
+The local regression failed in all five original paths and then passed, with 40 tests in the existing fixture suite. Protected Demo CI passed the existing selected acceptance groups and preserved the real standalone fixture checks. The tested tree is the exact Demo pin for the running release reference journeys. [Protected Demo CI](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49724437428)
