@@ -5,31 +5,30 @@ areas: [access, cli, core]
 release: v0.4.28.1
 version: v0.4.28.1
 parent: v0.4.28.1
-owner: ""
+owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
-kanban_status: planned
-kanban_lane: queued
+kanban_status: active
+kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261216-bughunt-04281-managed-keycloak-headless-bootstrap · HF-31 · Complete managed Keycloak headless bootstrap and PKCE #task #release/v0-4-28-1 #status/planned #view/queued #area/access #area/cli #area/core #kind/bug
+- [ ] t-20261216-bughunt-04281-managed-keycloak-headless-bootstrap · HF-31 · Complete managed Keycloak headless bootstrap and PKCE #task #release/v0-4-28-1 #status/active #view/active #area/access #area/cli #area/core #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Later release** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -68,3 +67,5 @@ Bug Hunt #16: a fresh READY local managed Core on a host without a browser has a
 ## Public status history
 
 2026-12-16 — Owner approved planning in v0.4.28.1; no product implementation or release authorization.
+
+The challenge-bound TLS provider fixture reproduced an early missing-file failure before URL output. The new flow prints the fresh URL, accepts the matching code or callback URL in a private file, and rejects incorrect callback state or authority. The explicit local tenant setup preserves the existing operator configuration and gives a concrete configuration command when it is absent. Demo #212 passed and merged at `5c752d0ec743b5fb99d22c092c54401744aba707`. Its native stock path checks wrong-state denial and real first-owner authorization using the delayed file. Full native proof remains open. [Demo](https://github.com/mcpdev80/baseharbor-demo/pull/212) · [Source pin](https://github.com/mcpdev80/baseharbor/pull/2146) · [Shared develop candidate](https://github.com/mcpdev80/baseharbor/pull/2145)
