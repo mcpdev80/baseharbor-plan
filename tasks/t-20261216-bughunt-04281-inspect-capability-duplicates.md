@@ -1,0 +1,66 @@
+---
+id: t-20261216-bughunt-04281-inspect-capability-duplicates
+type: bug
+areas: [cli, adoption]
+release: v0.4.28.1
+version: v0.4.28.1
+parent: v0.4.28.1
+owner: ""
+priority: low
+depends_on: [t-20261017-release-0-4-28-1-updates]
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+kanban_status: planned
+kanban_lane: queued
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: []
+---
+
+- [ ] t-20261216-bughunt-04281-inspect-capability-duplicates · HF-29 · Deduplicate reconciled capabilities in plain inspection #task #release/v0-4-28-1 #status/planned #view/queued #area/adoption #area/cli #kind/bug
+    <!-- generated:card -->
+    **Owner:** unassigned · **Priority:** low  
+    **Later release** · prerequisites accepted  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** queued  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+**Owner:** unassigned  
+**Priority:** low  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Goal
+
+Bug Hunt #15: show one human-readable capability instance for each unambiguously reconciled logical requirement/provider, rather than duplicate Compose and manifest aliases. Do not collapse distinct real instances.
+
+## Reproduction and evidence
+
+- Report: Baha-Bug-15-inspect-capability-duplikate.md (2026-12-16, Core 8c4720e39f919a7d74459f22b8ec2285fc0ad893, rootless Docker). Paperless-ngx Compose and a minimized fixture with PostgreSQL service db and Redis service broker, plus baseharbor.yaml with SQL and cache enabled using default names. Run app setup inspect --plain. Four rows appear (db/default; broker/default); removing the manifest leaves only db and broker, plus the independent Logs suggestion. Exit 0. Reported three reproductions; no Podman run claimed.
+- Source checked on develop cf2d2ed8e310513da76dbd9191a949e1a06abc59 and hotfix 336dc6499b0fd438fc4079d29ebaa92fbcae84b3. [Manifest findings and reconciliation](https://github.com/mcpdev80/baseharbor/blob/336dc6499b0fd438fc4079d29ebaa92fbcae84b3/internal/repositoryinspect/inspect.go), [merge key](https://github.com/mcpdev80/baseharbor/blob/336dc6499b0fd438fc4079d29ebaa92fbcae84b3/internal/repositoryinspect/result_helpers.go#L91-L113), [plain findings renderer](https://github.com/mcpdev80/baseharbor/blob/336dc6499b0fd438fc4079d29ebaa92fbcae84b3/cmd/baha/app_inspect.go#L200-L224). Source-only corroboration, not a new native test.
+
+## Scope and implementation entry points
+
+- Prefer a read-only human projection of existing Reconciliation results in cmd/baha/app_inspect.go; inspect.go, result_helpers.go, reconcile.go and reconcile_default_instance_test.go explain current alias semantics. Existing TestInspectReconcilesQuickInitDefaultSQLAndCacheWithComposeProviders only proves reconciliation, not CLI output.
+- Use evidence-backed one-to-one default alias matching; retain separately named real providers and unresolved/ambiguous findings. Preserve evidence, source authority, observed versus declared versus suggested status, machine JSON schema and raw findings, manifest-free inspection, logs suggestions and exit codes. No global capability-name dedup, workload mutation, auth, provider or reconciliation-policy changes.
+- HF-04, HF-05, HF-08, HF-09 and HF-11 cover independent inspect behavior; do not reopen or duplicate them. No Core or runtime dependency.
+
+## Acceptance and regression checks
+
+- Reproduce the reported four rows on the unmodified released binary or reachable hotfix baseline; prove red then green. Proposed CLI tests in cmd/baha: TestInspectPlainReconciledDefaultCapabilitiesOnce, TestInspectPlainDistinctAndAmbiguousCapabilitiesPreserved, TestInspectJSONPreservesCapabilityEvidence. Check exact row counts/identities and preservation of two genuine SQL/cache providers, unmatched declaration, manifest-free output, unknown/ambiguous detection, JSON findings/provenance and exit 0.
+- Exercise existing internal/repositoryinspect TestInspectReconcilesQuickInitDefaultSQLAndCacheWithComposeProviders. Use minimal local fixtures; no authentication, Core, Docker or Podman required.
+
+## Required checks / CI routing
+
+- **Test binding:** contract — add the exact new acceptance CLI tests to scripts/pr-go-unit-shard.py REQUIRED_CLIENT_TESTS or extend an already-required equivalent. Existing package tests remain auto-discovered; no new per-test discovery list.
+- Existing inspect-consumer-tests (go test ./cmd/baha -run 'Inspect|Reconcile' -count=1), cli-package-tests/CLI shard when selected, inspect-package-tests (go test ./internal/repositoryinspect/ -count=1), inspect consumer build/vet as selected. Preview exact changed app_inspect.go and test paths through trusted scripts/pr-gate-plan.py; if exact read-only paths are unresolved, bind only reviewed paths to existing checks under current policy, never exempt an entire package. No native runtime gate for a pure render correction. Keep unrelated selection unchanged.
+- Record red/green test, check, trigger, exact candidate SHA and run result. Reconcile concurrent hotfix changes; use current integration/forward-port workflow and a coherent focused CI run; no new CI workflow or full native matrix.
+
+## Public status history
+
+2026-12-16 — Owner approved planning in v0.4.28.1; no product implementation or release authorization.
