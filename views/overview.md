@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 17 |
+| active | 18 |
 | review | 4 |
 | wait | 3 |
 | blocked | 1 |
@@ -39,6 +39,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261216-bughunt-04281-native-sql-retirement-inventory](../tasks/t-20261216-bughunt-04281-native-sql-retirement-inventory.md) | HF-35 · Complete confirmed native SQL capability removal | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
 | [t-20261216-bughunt-04281-openbao-restore-namespace](../tasks/t-20261216-bughunt-04281-openbao-restore-namespace.md) | HF-40 · Verify the restored OpenBao application namespace | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2164](https://github.com/mcpdev80/baseharbor/pull/2164), [baseharbor#2165](https://github.com/mcpdev80/baseharbor/pull/2165), [baseharbor#2166](https://github.com/mcpdev80/baseharbor/pull/2166), [baseharbor#2167](https://github.com/mcpdev80/baseharbor/pull/2167), [baseharbor#2168](https://github.com/mcpdev80/baseharbor/pull/2168), [baseharbor#2169](https://github.com/mcpdev80/baseharbor/pull/2169) |
 | [t-20261216-bughunt-04281-podman-quadlet-build-file](../tasks/t-20261216-bughunt-04281-podman-quadlet-build-file.md) | HF-36 · Resolve Podman Quadlet build definitions from their context | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
+| [t-20261216-bughunt-04281-reference-session-renewal](../tasks/t-20261216-bughunt-04281-reference-session-renewal.md) | HF-44 · Renew the managed owner during the reference journey | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#221](https://github.com/mcpdev80/baseharbor-demo/pull/221) |
 | [t-20261216-bughunt-04281-reference-stream-capture](../tasks/t-20261216-bughunt-04281-reference-stream-capture.md) | HF-43 · Capture native reference output without the runner tee | active | normal | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor-demo#220](https://github.com/mcpdev80/baseharbor-demo/pull/220) |
 | [t-20261216-bughunt-04281-shared-valkey-status-deadline](../tasks/t-20261216-bughunt-04281-shared-valkey-status-deadline.md) | HF-39 · Complete shared Valkey isolation verification within app status | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2162](https://github.com/mcpdev80/baseharbor/pull/2162), [baseharbor#2163](https://github.com/mcpdev80/baseharbor/pull/2163) |
 
@@ -76,7 +77,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 23 open, 33 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 24 open, 33 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
