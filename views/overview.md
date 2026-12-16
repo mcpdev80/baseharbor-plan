@@ -16,18 +16,18 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | blocked | 1 |
 | ready | 1 |
 | queued | 27 |
-| waiting | 188 |
+| waiting | 186 |
 | backlog | 10 |
-| closed | 697 |
+| closed | 700 |
 
 ## Active
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261215-bughunt-0428-env-show-always-json](../tasks/t-20261215-bughunt-0428-env-show-always-json.md) | HF-06 · Environment show output contract | active | low | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) (open) | [baseharbor#2084](https://github.com/mcpdev80/baseharbor/pull/2084) |
 | [t-20261215-bughunt-0428-fresh-host-auth-deadend](../tasks/t-20261215-bughunt-0428-fresh-host-auth-deadend.md) | HF-01 · First-run authorization and Core bootstrap | active | critical | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) (open) | [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080) |
-| [t-20261216-hotfix-ci-integration-efficiency](../tasks/t-20261216-hotfix-ci-integration-efficiency.md) | CI: stop redundant hotfix validation and qualify exact integration candidates | active | critical | mcpdev80 | — | [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101) |
+| [t-20261216-hotfix-ci-integration-efficiency](../tasks/t-20261216-hotfix-ci-integration-efficiency.md) | CI: stop redundant hotfix validation and qualify exact integration candidates | active | critical | mcpdev80 | — | [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103) |
+| [t-20261216-hotfix-ci-operatorauth-mixed-runtime-coverage](../tasks/t-20261216-hotfix-ci-operatorauth-mixed-runtime-coverage.md) | Preserve independent runtime checks with operator authentication changes | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) (open) | — |
 
 ## Ready for review
 
@@ -58,7 +58,7 @@ None.
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 23 open, 0 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 21 open, 3 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))

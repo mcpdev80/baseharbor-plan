@@ -23,7 +23,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md)  
+    **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

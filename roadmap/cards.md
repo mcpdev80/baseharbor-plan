@@ -22,7 +22,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.28.1 · First-run and CLI regression hotfix #roadmap #roadmap-state/next
     **Release:** planned  
-    **Accepted tasks:** 0/23 · **Blocked:** 0 · **Waiting:** 19  
+    **Accepted tasks:** 3/24 · **Blocked:** 0 · **Waiting:** 17  
     [Scope](../releases/v0.4.28.1.md) · [Tasks](../views/releases/v0.4.28.1.md)
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/later

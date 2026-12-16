@@ -9,32 +9,32 @@ owner: ""
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates, t-20261215-bughunt-0428-fresh-host-auth-deadend]
 repos: [mcpdev80/baseharbor]
-prs: ["mcpdev80/baseharbor#2086"]
+prs: ["mcpdev80/baseharbor#2086", "mcpdev80/baseharbor#2102"]
 sources: []
-kanban_status: planned
-kanban_lane: planned
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2102", "https://github.com/mcpdev80/baseharbor/actions/runs/49700813159", "https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576065"]
 ---
 
-- [ ] t-20261215-bughunt-0428-no-input-exit-code-flip · HF-07 · Auth error and exit-code contract #task #release/v0-4-28-1 #status/planned #view/waiting #board/planned #area/access #area/cli #kind/bug
+- [x] t-20261215-bughunt-0428-no-input-exit-code-flip · HF-07 · Auth error and exit-code contract #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/access #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **PR:** [baseharbor#2086](https://github.com/mcpdev80/baseharbor/pull/2086)  
-    **Waiting for prerequisites**  
+    **PR:** [baseharbor#2086](https://github.com/mcpdev80/baseharbor/pull/2086), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2102), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576065)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md), [t-20261215-bughunt-0428-fresh-host-auth-deadend](t-20261215-bughunt-0428-fresh-host-auth-deadend.md)  
 **Required by:** [t-20261216-bughunt-04281-app-up-bare-auth-error](t-20261216-bughunt-04281-app-up-bare-auth-error.md)  
 **Owner:** unassigned  
 **Priority:** high  
-**PRs:** [baseharbor#2086](https://github.com/mcpdev80/baseharbor/pull/2086)  
+**PRs:** [baseharbor#2086](https://github.com/mcpdev80/baseharbor/pull/2086), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -71,3 +71,6 @@ Same semantic auth/configuration failure has same documented class/exit independ
 - Intake from Bug Hunt report #07, 2026-12-15, tested 0.4.28-dev+9b3aa25. Reports are reproduction evidence, not proof of released-binary behavior or final cause. Source entry points are starting points, not prescribed edits. No implementation or acceptance yet.
 
 - 2026-12-16: Native Podman confirmed distinct human exit codes for the same missing configuration denial. The latest candidate `9efe80db66073da901959ecdbc19232fe23ae69c` passed focused CLI and MCP checks that preserve the outer denial message and add structured configuration guidance. Protected CI is pending.
+
+- 2026-12-16: Published v0.4.28 returned exit 2 normally and 1 with `--no-input` for the same missing operator configuration. `TestMissingOperatorConfigurationKeepsExitAndRemediationAcrossInputModes` passed in cli-3. The native data-capabilities checks passed on both engines. [Original selected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49692595157) and [shared selected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159) both passed. [Regression ledger](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159/job/153097576065)
+- Technical self-review verified that original head `9efe80db66073da901959ecdbc19232fe23ae69c` reached the protected branch through the tested pilot head `20918d95a089f5685e48822bdc8eb7970f693889`. The [merge commit](https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9) has the same tree as the CI candidate and retains all three original heads.
