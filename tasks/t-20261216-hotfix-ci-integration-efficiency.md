@@ -15,7 +15,7 @@ kanban_title: "CI: stop redundant hotfix validation and qualify exact integratio
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: [mcpdev80/baseharbor#2101, mcpdev80/baseharbor#2102, mcpdev80/baseharbor#2103]
+prs: [mcpdev80/baseharbor#2101, mcpdev80/baseharbor#2102, mcpdev80/baseharbor#2103, mcpdev80/baseharbor#2104, mcpdev80/baseharbor#2105, mcpdev80/baseharbor#2106]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -27,7 +27,7 @@ early: true
 - [ ] t-20261216-hotfix-ci-integration-efficiency · CI: stop redundant hotfix validation and qualify exact integration candidates #task #release/v0-4-28-1 #status/active #view/active #area/ci #kind/maintenance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
-    **PR:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103)  
+    **PR:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103), [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2106](https://github.com/mcpdev80/baseharbor/pull/2106)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159), [proof 2](https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9)  
     <!-- /generated:card -->
 
@@ -37,7 +37,7 @@ early: true
 **Depends on:** none  
 **Owner:** mcpdev80  
 **Priority:** critical  
-**PRs:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103)  
+**PRs:** [baseharbor#2101](https://github.com/mcpdev80/baseharbor/pull/2101), [baseharbor#2102](https://github.com/mcpdev80/baseharbor/pull/2102), [baseharbor#2103](https://github.com/mcpdev80/baseharbor/pull/2103), [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104), [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105), [baseharbor#2106](https://github.com/mcpdev80/baseharbor/pull/2106)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -84,3 +84,7 @@ Reduce avoidable hosted CI executions and serial merge refreshes during the curr
 - 2026-12-16: [Incremental reuse and trusted resolver](https://github.com/mcpdev80/baseharbor/pull/2101) and [documentation routing](https://github.com/mcpdev80/baseharbor/pull/2103) merged. [#2102](https://github.com/mcpdev80/baseharbor/pull/2102) covered all 30 distinct successful checks from the three original PRs, with all three focused regression ledgers and five required native and atomic runtime jobs green. The [exact shared integration](https://github.com/mcpdev80/baseharbor/actions/runs/49700813159) executed 30 successful jobs in 22m 41s, with 22 skipped and zero reused. The three original successful runs executed 26, 24 and 22 jobs in 34m 52s, 42m 46s and 38m 33s respectively. These are elapsed times for separate runs and a shared run, with runner variance and possible overlap between the three originals. The [merge witness](https://github.com/mcpdev80/baseharbor/commit/38a75d15b47d49dcc171c4ab930673a394d898a9) preserves all three original PR heads and the tested tree.
 - The scoped follow-up audit retains both Core native data-capabilities and Demo atomic data-capabilities. The native lane tests registry authority, digest-bound consent, capability retention and owned/foreign recovery volumes. The Demo lane drives stock application-facing HTTPS SQL, cache, S3, secret and mTLS broker operations. Native onboarding and guided aliases execute the same Go tests and proof verifier within one runtime. Native data-capabilities and Core-less lifecycle overlap on the same two existing-Core capability and consent fixtures. In the pilot those two fixtures together took 634.62s on Docker and 640.74s on Podman. Check other potentially equivalent executions for identical inputs and required gate proof before consolidation.
 - Keep this card active while the hotfix replaces unnecessary commit-specific bindings with trusted source scopes and verifies measured savings. The separate [mixed operator-auth coverage defect](t-20261216-hotfix-ci-operatorauth-mixed-runtime-coverage.md) must be corrected before combining the affected identity fixes.
+
+- 2026-12-16: [Core #2104](https://github.com/mcpdev80/baseharbor/pull/2104) passed 18 executed checks in 20m 27s with 23 skipped on the exact CI-policy candidate. Its native Docker and Podman data checks and both atomic Demo data checks passed. This run measures the policy change on its own affected scope. The three-product pilot above is the comparable shared-versus-original baseline. [Protected run](https://github.com/mcpdev80/baseharbor/actions/runs/49705045990) · [merge witness](https://github.com/mcpdev80/baseharbor/commit/481a33cf01e033eb271b7d4ef04d75fcb9b663ca)
+- The new planner selects six native jobs from a representative eight-job combined native route, retaining the standalone jobs where there is no equivalent companion. Both existing-Core capability tests execute once per engine when selected together. The dedicated mocked Podman service-stop unit test is delegated only when the exact trusted atomic follow-up executes it. Release provenance pins and historical independent exact-source approvals remain explicit.
+- An [additional metadata policy correction](https://github.com/mcpdev80/baseharbor/pull/2105) prepares the first hotfix pin and checks an independently scoped HF-04/HF-12 pair in one integration. The [develop CI forward-port](https://github.com/mcpdev80/baseharbor/pull/2106) retains its own catalog and release scope. The card remains active pending protected product integration evidence.
