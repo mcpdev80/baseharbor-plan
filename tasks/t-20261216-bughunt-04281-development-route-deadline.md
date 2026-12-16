@@ -1,0 +1,49 @@
+---
+id: t-20261216-bughunt-04281-development-route-deadline
+type: bug
+areas: [core, runtime, demo]
+release: v0.4.28.1
+version: v0.4.28.1
+parent: v0.4.28.1
+owner: mcpdev80
+priority: high
+depends_on: [t-20261017-release-0-4-28-1-updates]
+repos: [mcpdev80/baseharbor]
+prs: []
+sources: []
+kanban_status: active
+kanban_lane: active
+blocker: ""
+wait_reason: ""
+resolution: ""
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566"]
+---
+
+- [ ] t-20261216-bughunt-04281-development-route-deadline · HF-28 · Bound individual development gateway route attempts #task #release/v0-4-28-1 #status/active #view/active #area/core #area/demo #area/runtime #kind/bug
+    <!-- generated:card -->
+    **Owner:** mcpdev80 · **Priority:** high  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566)  
+    <!-- /generated:card -->
+
+<!-- generated:links -->
+**State:** active  
+**Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
+**Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
+**Owner:** mcpdev80  
+**Priority:** high  
+**PRs:** none  
+**Source:** 
+<!-- /generated:links -->
+
+## Reproduction
+
+The exact native Docker stock journey verified the managed first owner, Config Matrix, Guided consent, and Keycloak metrics ingestion. During reconciliation of the canonical development routes, the first sorted Keycloak admin request reached the entire verification deadline. The shared context then rejected all other configured routes immediately, including the workload. Guided reported an error and blocked subsequent groups.
+
+The development gateway verifier starts a 15-second sweep over every registered route. Each verified HTTPS request currently receives the full remaining sweep budget.
+
+## Acceptance
+
+- Reproduce a pending admin HTTPS request that consumes the sweep and prevents verification of a second reachable route.
+- Bound individual probe attempts and keep the aggregate deadline, route coverage, CA verification, port binding and redirect authority checks.
+- Verify that a transient stall can recover and that persistent failed routes still fail verification. Record the focused Go test and existing runtime owners.
+- Confirm affected native gateway phases and forward-port the correction to develop.
