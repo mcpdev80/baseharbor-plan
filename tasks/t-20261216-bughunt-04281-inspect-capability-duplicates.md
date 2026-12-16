@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: low
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2147", "mcpdev80/baseharbor#2145"]
 sources: []
 kanban_status: active
 kanban_lane: active
@@ -22,6 +22,7 @@ evidence: []
 - [ ] t-20261216-bughunt-04281-inspect-capability-duplicates · HF-30 · Deduplicate reconciled capabilities in plain inspection #task #release/v0-4-28-1 #status/active #view/active #area/adoption #area/cli #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** low  
+    **PR:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -30,7 +31,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** low  
-**PRs:** none  
+**PRs:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -65,3 +66,7 @@ Bug Hunt #15: show one human-readable capability instance for each unambiguously
 2026-12-16 — Owner approved planning in v0.4.28.1; no product implementation or release authorization.
 
 The minimized CLI fixture on the hotfix baseline reproduced two SQL and two cache rows from Compose and the manifest. The same test now shows one per reconciled default, keeps separately named and ambiguous providers, and retains Compose and manifest provenance in the JSON response. Affected CLI and repository inspection packages passed locally. [Shared develop candidate](https://github.com/mcpdev80/baseharbor/pull/2145)
+
+## Shared candidate
+
+Plain inspection suppresses a manifest-only default row only when exactly one observed named row satisfies that same SQL or cache requirement. The regression checks both matching rows and ambiguous observations. The underlying reconciliation data and its JSON representation remain available. [Hotfix checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778247445) · [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778245830)

@@ -9,19 +9,21 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2147", "mcpdev80/baseharbor#2145", "mcpdev80/baseharbor-demo#212", "mcpdev80/baseharbor-demo#213"]
 sources: []
 kanban_status: active
 kanban_lane: active
 blocker: ""
 wait_reason: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49778391943/job/153354997274", "https://github.com/mcpdev80/baseharbor/actions/runs/49778428218/job/153355115479", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49780077931/job/153360741313"]
 ---
 
 - [ ] t-20261216-bughunt-04281-managed-keycloak-headless-bootstrap · HF-31 · Complete managed Keycloak headless bootstrap and PKCE #task #release/v0-4-28-1 #status/active #view/active #area/access #area/cli #area/core #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145), [baseharbor-demo#212](https://github.com/mcpdev80/baseharbor-demo/pull/212), [baseharbor-demo#213](https://github.com/mcpdev80/baseharbor-demo/pull/213)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49778391943/job/153354997274), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49778428218/job/153355115479), [proof 3](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49780077931/job/153360741313)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -30,7 +32,7 @@ evidence: []
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145), [baseharbor-demo#212](https://github.com/mcpdev80/baseharbor-demo/pull/212), [baseharbor-demo#213](https://github.com/mcpdev80/baseharbor-demo/pull/213)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -71,3 +73,9 @@ Bug Hunt #16: a fresh READY local managed Core on a host without a browser has a
 The challenge-bound TLS provider fixture reproduced an early missing-file failure before URL output. The new flow prints the fresh URL, accepts the matching code or callback URL in a private file, and rejects incorrect callback state or authority. The explicit local tenant setup preserves the existing operator configuration and gives a concrete configuration command when it is absent. Demo #212 passed and merged at `5c752d0ec743b5fb99d22c092c54401744aba707`. Its native stock path checks wrong-state denial and real first-owner authorization using the delayed file. Full native proof remains open. [Demo](https://github.com/mcpdev80/baseharbor-demo/pull/212) · [Source pin](https://github.com/mcpdev80/baseharbor/pull/2146) · [Shared develop candidate](https://github.com/mcpdev80/baseharbor/pull/2145)
 
 The focused smoke test on both native VMs used Core `561c08e562680d3e4558fc4a7cf0491caf592ae1` and the protected Demo revision from #212. Each test bootstrapped an isolated ready Core, denied a mismatched callback state without creating a session, completed a new real Keycloak challenge using a delayed owner-only callback file, and proved authenticated Doctor and application listing. Both tests removed their own runtime containers, volumes and networks. This smoke evidence covers the headless operator boundary while the protected product and full stock checks are still pending. [Exact product candidate](https://github.com/mcpdev80/baseharbor/pull/2147)
+
+## Shared candidate
+
+The shared candidate adds an explicit managed-configuration option and checks the live PKCE callback through the private code file. Demo records rejection of an incorrect callback state and successful authentication through the delayed private file. The exact Demo revision also has a separately checked Main promotion candidate. [Hotfix checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778247445) · [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49778245830)
+
+Both exact hosted stock jobs explicitly verified rejection of a mismatched PKCE callback and successfully authenticated via the delayed private callback file. The jobs later stopped at the same independent metrics browser-route failure in HF-28. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49778391943/job/153354997274) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49778428218/job/153355115479)
