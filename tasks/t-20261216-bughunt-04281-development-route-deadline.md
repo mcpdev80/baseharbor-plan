@@ -11,15 +11,15 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2147", "mcpdev80/baseharbor#2145", "mcpdev80/baseharbor#2149", "mcpdev80/baseharbor#2148"]
 sources: []
-kanban_status: closed
-kanban_lane: closed
+kanban_status: active
+kanban_lane: active
 blocker: ""
 wait_reason: ""
-resolution: accepted
+resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/153293007566", "https://github.com/mcpdev80/baseharbor/actions/runs/49778391943/job/153354997274", "https://github.com/mcpdev80/baseharbor/actions/runs/49778428218/job/153355115479", "https://github.com/mcpdev80/baseharbor/actions/runs/49789376565", "https://github.com/mcpdev80/baseharbor/actions/runs/49789397884", "https://github.com/mcpdev80/baseharbor/actions/runs/49789490428", "https://github.com/mcpdev80/baseharbor/actions/runs/49789506974"]
 ---
 
-- [x] t-20261216-bughunt-04281-development-route-deadline · HF-28 · Bound individual development gateway route attempts #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/core #area/demo #area/runtime #kind/bug
+- [ ] t-20261216-bughunt-04281-development-route-deadline · HF-28 · Bound individual development gateway route attempts #task #release/v0-4-28-1 #status/active #view/active #area/core #area/demo #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2147](https://github.com/mcpdev80/baseharbor/pull/2147), [baseharbor#2145](https://github.com/mcpdev80/baseharbor/pull/2145), [baseharbor#2149](https://github.com/mcpdev80/baseharbor/pull/2149), [baseharbor#2148](https://github.com/mcpdev80/baseharbor/pull/2148)  
@@ -27,7 +27,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49760180610/job/
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
@@ -77,3 +77,8 @@ The protected hotfix and develop candidates passed their selected checks and mer
 The exact Podman reference run also verified the canonical Prometheus route and completed route reconciliation in 2.0 seconds. It then hit the same application readiness failure as Docker. The full stock lifecycle remains blocked on both engines. [Podman exact job](https://github.com/mcpdev80/baseharbor/actions/runs/49789506974/job/153393228699)
 
 Accepted for the verified development gateway route phase on both engines and the protected develop forward-port. Prepare keeps the later application convergence failure open.
+
+
+## Browser authority follow-up
+
+Native diagnostic traffic found that the upstream required agreement between the HTTP Host and TLS server name. The previously accepted route check counted HTTP 421 as reachable. The follow-up explicitly matches the upstream Host to the verified TLS authority on the Prometheus proxy and rejects HTTP 421 as a route proof. A private native run with the correction returned HTTP 401 without browser credentials and HTTP 200 with the valid management login. The protected candidate still needs its exact checks. The remaining app readiness failure is tracked under HF-32.

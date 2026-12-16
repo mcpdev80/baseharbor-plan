@@ -182,3 +182,8 @@ Both selected PR runs passed their required checks. The hotfix merge `c1d5503224
 The exact Docker rerun verified metrics ingestion, completed development route reconciliation in 2.2 seconds and reported the canonical Prometheus URL ready. A later application status check returned DEGRADED and prevented the rest of the stock journey. The failed individual readiness check did not reach the hosted output. Targeted native diagnosis preserves the failed application long enough to read its actual Doctor and status results. [Docker exact job](https://github.com/mcpdev80/baseharbor/actions/runs/49789490428/job/153393259028)
 
 The exact Podman reference run also verified the canonical Prometheus route and completed route reconciliation in 2.0 seconds. It then hit the same application readiness failure as Docker. The full stock lifecycle remains blocked on both engines. [Podman exact job](https://github.com/mcpdev80/baseharbor/actions/runs/49789506974/job/153393228699)
+
+
+## Remaining readiness cases
+
+The targeted native diagnostic identified two independent assertions. The Prometheus backend had received a mismatched HTTP Host and returned HTTP 421. HF-28 tracks the remaining Host/SNI correction. A private positive run with that correction verified the actual browser endpoint using both the unauthorized and authorized paths. The application still degraded because its optional Perses alert-evaluator state was counted as a required check. [HF-32](t-20261216-bughunt-04281-perses-alert-readiness.md) tracks that verified stock lifecycle blocker.
