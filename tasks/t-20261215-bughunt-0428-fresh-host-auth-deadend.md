@@ -30,7 +30,7 @@ evidence: []
 **State:** active  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
-**Required by:** [t-20261215-bughunt-0428-app-setup-new-error-paths](t-20261215-bughunt-0428-app-setup-new-error-paths.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md), [t-20261215-bughunt-0428-podman-host-docker-default](t-20261215-bughunt-0428-podman-host-docker-default.md), [t-20261216-bughunt-04281-local-tenant-owner-membership](t-20261216-bughunt-04281-local-tenant-owner-membership.md)  
+**Required by:** [t-20261215-bughunt-0428-app-setup-new-error-paths](t-20261215-bughunt-0428-app-setup-new-error-paths.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md), [t-20261215-bughunt-0428-podman-host-docker-default](t-20261215-bughunt-0428-podman-host-docker-default.md), [t-20261216-bughunt-04281-keycloak-native-tls-umask](t-20261216-bughunt-04281-keycloak-native-tls-umask.md), [t-20261216-bughunt-04281-local-tenant-owner-membership](t-20261216-bughunt-04281-local-tenant-owner-membership.md)  
 **Owner:** mcpdev80  
 **Priority:** critical  
 **PRs:** [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080)  
