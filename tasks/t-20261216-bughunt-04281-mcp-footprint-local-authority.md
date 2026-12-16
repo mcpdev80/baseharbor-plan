@@ -49,3 +49,7 @@ The managed provider currently resolves an owner claim over the local CLI bounda
 - Verify identical CLI JSON and MCP Footprint output in both native Core-less and real managed-owner fixtures. Record scoped protected checks and develop integration. The stock journey must continue after Guided.
 
 [Exact Docker stock job](https://github.com/mcpdev80/baseharbor/actions/runs/49797105441/job/153419631952)
+
+## Hosted Docker Guided read
+
+Guided CLI Footprint succeeded, then the native stdio Footprint read reported authentication_failed. [Run 49861712966](https://github.com/mcpdev80/baseharbor/actions/runs/49861712966). Demo PR #217 re-verifies the same owner before the MCP call and allows one new stdio session only for the typed missing session. CLI/MCP parity and the stale or unconsented edit denials still run.

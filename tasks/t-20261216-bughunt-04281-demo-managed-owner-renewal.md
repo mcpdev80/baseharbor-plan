@@ -85,3 +85,7 @@ The exact Docker and Podman reference jobs passed Guided on Core `971aa78f312b81
 On the retained rootless Podman Target, Lifecycle passed the read-only diagnostics and Down / Up. The focused run then deliberately signed out only its disposable operator session after obtaining the exact candidate for the idempotency check. The fixture verified the same issuer and subject, started the CLI with the exact confirmation, and passed Idempotency with READY. Data Capabilities then started. The new controlled error category reports a fixed phase on any failed renewal. The cause of the earlier hosted owner failure remains unconfirmed.
 
 The same native run encountered another verified issuer form rejection during the following Data Capabilities journey. The existing bounded retry started a new CLI challenge and verified the same managed operator through the private PKCE callback.
+
+## Hosted Podman Lifecycle read
+
+The frozen hosted run reached human Plan successfully but the immediately following JSON Plan returned the typed missing-operator boundary for the same target/environment. [Run 49861768758](https://github.com/mcpdev80/baseharbor/actions/runs/49861768758). Demo PR #217 verifies the same managed operator immediately before the JSON request and retries only the typed read once. The existing consent recovery and identity checks remain required.
