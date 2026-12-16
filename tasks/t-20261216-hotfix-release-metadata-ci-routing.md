@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2105]
 sources: []
 kanban_status: active
 kanban_lane: active
@@ -23,6 +23,7 @@ early: true
 - [ ] t-20261216-hotfix-release-metadata-ci-routing · Validate the first hotfix release catalog and Demo source pin #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/release #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     <!-- /generated:card -->
 
@@ -32,7 +33,7 @@ early: true
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2105](https://github.com/mcpdev80/baseharbor/pull/2105)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -55,3 +56,5 @@ Allow the required release-preparation metadata for a four-part hotfix to pass p
 ## Public status history and evidence
 
 - 2026-12-16: Two independent planner rejections reproduced in local policy previews while preparing the exact v0.4.28.1 release metadata. Track the correction alongside, but separately from, the [hotfix CI efficiency card](t-20261216-hotfix-ci-integration-efficiency.md).
+
+- 2026-12-16: [Core #2105](https://github.com/mcpdev80/baseharbor/pull/2105) routes the registered initial hotfix pin to exact Demo validation and verifies unchanged inherited coverage before a release-label rollover. The local scope preview selects documentation, CI policy and pin validation without runtime jobs. The protected policy and exact metadata candidate are still pending.

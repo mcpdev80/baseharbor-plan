@@ -9,7 +9,7 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2104]
 sources: []
 kanban_status: active
 kanban_lane: active
@@ -23,6 +23,7 @@ early: true
 - [ ] t-20261216-hotfix-ci-operatorauth-mixed-runtime-coverage · Preserve independent runtime checks with operator authentication changes #task #release/v0-4-28-1 #status/active #view/active #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104)  
     **Needs:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
     <!-- /generated:card -->
 
@@ -32,7 +33,7 @@ early: true
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2104](https://github.com/mcpdev80/baseharbor/pull/2104)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -54,3 +55,5 @@ The trusted PR planner must retain all catalog-required checks when an operator 
 ## Public status history and evidence
 
 - 2026-12-16: Reproduced during integration preparation after comparing the merged [CLI pilot](https://github.com/mcpdev80/baseharbor/pull/2102), [HF-15](https://github.com/mcpdev80/baseharbor/pull/2095) and [HF-16](https://github.com/mcpdev80/baseharbor/pull/2098). The shared identity candidate remains unpublished.
+
+- 2026-12-16: [Core #2104](https://github.com/mcpdev80/baseharbor/pull/2104) merged after [protected CI](https://github.com/mcpdev80/baseharbor/actions/runs/49705045990) passed. Local red/green test `test_operatorauth_lifecycle_preserves_independent_catalog_gates` proves that Docker identity and unrelated data-capabilities remain selected alongside the operator-auth lifecycle pair. The exact combined HF-15/HF-16 protected run is pending.
