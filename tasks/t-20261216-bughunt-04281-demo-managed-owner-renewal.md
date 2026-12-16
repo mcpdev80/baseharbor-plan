@@ -9,30 +9,30 @@ owner: mcpdev80
 priority: high
 depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor-demo]
-prs: ["mcpdev80/baseharbor-demo#206", "mcpdev80/baseharbor-demo#209", "mcpdev80/baseharbor#2131", "mcpdev80/baseharbor-demo#210", "mcpdev80/baseharbor-demo#215", "mcpdev80/baseharbor-demo#216"]
+prs: ["mcpdev80/baseharbor-demo#206", "mcpdev80/baseharbor-demo#209", "mcpdev80/baseharbor#2131", "mcpdev80/baseharbor-demo#210", "mcpdev80/baseharbor-demo#215", "mcpdev80/baseharbor-demo#216", "mcpdev80/baseharbor-demo#217", "mcpdev80/baseharbor-demo#219"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694", "https://github.com/mcpdev80/baseharbor/actions/runs/49805279349/job/153447788627", "https://github.com/mcpdev80/baseharbor/actions/runs/49805320506/job/153448877658", "https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163", "https://github.com/mcpdev80/baseharbor/actions/runs/49812087183/job/153473570181", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49844288155"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837", "https://github.com/mcpdev80/baseharbor/actions/runs/49736856907", "https://github.com/mcpdev80/baseharbor/actions/runs/49736906326", "https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694", "https://github.com/mcpdev80/baseharbor/actions/runs/49805279349/job/153447788627", "https://github.com/mcpdev80/baseharbor/actions/runs/49805320506/job/153448877658", "https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163", "https://github.com/mcpdev80/baseharbor/actions/runs/49812087183/job/153473570181", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/49844288155", "https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500", "https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016"]
 ---
 
-- [ ] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/active #view/active #area/ci #area/demo #kind/bug
+- [x] t-20261216-bughunt-04281-demo-managed-owner-renewal · HF-21 · Reauthenticate the managed owner before Guided cleanup #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/ci #area/demo #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215), [baseharbor-demo#216](https://github.com/mcpdev80/baseharbor-demo/pull/216)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49805279349/job/153447788627), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49805320506/job/153448877658), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/49812087183/job/153473570181), [proof 10](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49844288155)  
+    **PR:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215), [baseharbor-demo#216](https://github.com/mcpdev80/baseharbor-demo/pull/216), [baseharbor-demo#217](https://github.com/mcpdev80/baseharbor-demo/pull/217), [baseharbor-demo#219](https://github.com/mcpdev80/baseharbor-demo/pull/219)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49728432516/job/153188569911), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49735099837), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/49750218714/job/153259619694), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/49805279349/job/153447788627), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/49805320506/job/153448877658), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/49812047287/job/153471529163), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/49812087183/job/153473570181), [proof 10](https://github.com/mcpdev80/baseharbor-demo/actions/runs/49844288155), [proof 11](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215), [baseharbor-demo#216](https://github.com/mcpdev80/baseharbor-demo/pull/216)  
+**PRs:** [baseharbor-demo#206](https://github.com/mcpdev80/baseharbor-demo/pull/206), [baseharbor-demo#209](https://github.com/mcpdev80/baseharbor-demo/pull/209), [baseharbor#2131](https://github.com/mcpdev80/baseharbor/pull/2131), [baseharbor-demo#210](https://github.com/mcpdev80/baseharbor-demo/pull/210), [baseharbor-demo#215](https://github.com/mcpdev80/baseharbor-demo/pull/215), [baseharbor-demo#216](https://github.com/mcpdev80/baseharbor-demo/pull/216), [baseharbor-demo#217](https://github.com/mcpdev80/baseharbor-demo/pull/217), [baseharbor-demo#219](https://github.com/mcpdev80/baseharbor-demo/pull/219)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -89,3 +89,9 @@ The same native run encountered another verified issuer form rejection during th
 ## Hosted Podman Lifecycle read
 
 The frozen hosted run reached human Plan successfully but the immediately following JSON Plan returned the typed missing-operator boundary for the same target/environment. [Run 49861768758](https://github.com/mcpdev80/baseharbor/actions/runs/49861768758). Demo PR #217 verifies the same managed operator immediately before the JSON request and retries only the typed read once. The existing consent recovery and identity checks remain required.
+
+## Exact native acceptance
+
+The exact managed journeys passed the post-Doctor domain lookup and later authorized stages, including owned cleanup. The native Docker regression deliberately removed the disposable session, verified the denial, renewed the same issuer and subject before the domain lookup, and proved normal consented teardown renews before its first plan. [Demo correction](https://github.com/mcpdev80/baseharbor-demo/pull/215)
+
+Exact Core `c8adfe7ba200e710b4e2fd0aa5a026ce5a8b5b08` and Demo `d70b0b6d2ab5164e7112a4cda15460fe18e0abc6`. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)

@@ -11,22 +11,23 @@ depends_on: [t-20261017-release-0-4-28-1-updates]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2076", "mcpdev80/baseharbor#2080"]
 sources: []
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500", "https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016"]
 ---
 
-- [ ] t-20261215-bughunt-0428-fresh-host-auth-deadend · HF-01 · First-run authorization and Core bootstrap #task #release/v0-4-28-1 #status/active #view/active #area/access #area/cli #area/security #kind/bug
+- [x] t-20261215-bughunt-0428-fresh-host-auth-deadend · HF-01 · First-run authorization and Core bootstrap #task #release/v0-4-28-1 #status/closed #view/closed #board/planned #area/access #area/cli #area/security #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
     **PR:** [baseharbor#2076](https://github.com/mcpdev80/baseharbor/pull/2076), [baseharbor#2080](https://github.com/mcpdev80/baseharbor/pull/2080)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.28.1](../releases/v0.4.28.1.md) (v0.4.28.1)  
 **Depends on:** [t-20261017-release-0-4-28-1-updates](t-20261017-release-0-4-28-1-updates.md)  
 **Required by:** [t-20261215-bughunt-0428-app-setup-new-error-paths](t-20261215-bughunt-0428-app-setup-new-error-paths.md), [t-20261215-bughunt-0428-no-input-exit-code-flip](t-20261215-bughunt-0428-no-input-exit-code-flip.md), [t-20261215-bughunt-0428-podman-host-docker-default](t-20261215-bughunt-0428-podman-host-docker-default.md), [t-20261216-bughunt-04281-keycloak-native-tls-umask](t-20261216-bughunt-04281-keycloak-native-tls-umask.md), [t-20261216-bughunt-04281-local-tenant-owner-membership](t-20261216-bughunt-04281-local-tenant-owner-membership.md)  
@@ -70,3 +71,9 @@ Restore successful locally owned fresh Core bootstrap with managed Keycloak and 
 - Reproduced the bootstrap authorization stall with published v0.4.28 on the isolated Docker and Podman hosts. Hotfix integration candidate `7b01d14` passed native workstation onboarding and the existing Demo lifecycle gate on both runtime lanes. The first-run guided journey and the full candidate acceptance remain pending. [Hotfix PR](https://github.com/mcpdev80/baseharbor/pull/2080) [CI run](https://github.com/mcpdev80/baseharbor/actions/runs/49683462863)
 
 - 2026-12-16: HF-01 merged to develop at `93308fc42b874b481add0d1528177ee7f7d04851` and the hotfix branch at `279899d795ec4b9ed6393deb8ac92010f70ff0b4`. Both native fixtures reached READY and completed real first-tenant PKCE enrollment. Post-enrollment claim authorization is tracked in HF-15.
+
+## Exact native acceptance
+
+The original published-binary failure and both native onboarding and lifecycle checks are recorded above. The final clean stock runs completed Config Matrix and Guided with real managed first-owner authorization, along with Init, Lifecycle, Policy and Full Destroy.
+
+Exact Core `c8adfe7ba200e710b4e2fd0aa5a026ce5a8b5b08` and Demo `d70b0b6d2ab5164e7112a4cda15460fe18e0abc6`. [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/49916614609/job/153844007500) · [Podman](https://github.com/mcpdev80/baseharbor/actions/runs/49916659653/job/153844278016)
