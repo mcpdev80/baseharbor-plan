@@ -98,4 +98,10 @@ Team Authority passed on both native engines. Both stock journeys passed the Con
 - The prior workflow bindings remain unchanged. The targeted workflow blob is `f6f47cf4364325809d4314396abeb8ae40c588b8`. The check-only selector still resolves 31 existing affected gates. The latest Core product forward-port is `7dcaff51530745e969461976be575cfe0858ba60`. [Develop checks](https://github.com/mcpdev80/baseharbor/actions/runs/49732935633)
 - Dedicated checks for the exact current pair are in progress. Acceptance requires all 17 stock groups on each engine, plus separate Team Authority on both. [Docker reference](https://github.com/mcpdev80/baseharbor/actions/runs/49736856907) · [Podman reference](https://github.com/mcpdev80/baseharbor/actions/runs/49736906326) · [Team Authority](https://github.com/mcpdev80/baseharbor/actions/runs/49736936754)
 
+## Qualification handoff
+
+The maintainer can test the two exact candidates linked above. Any subsequent qualification requires explicit authorization and a fresh check of the protected branch tips and dry merge tree. Use the existing protected promotion PR route against Main from the exact release head. Its source CI passes `qualify: true` to the formal validation workflow. The workflow verifies the promotion head, merge parents and identical tree, then selects the required scopes against the last published release on that line, `v0.4.28`.
+
+Use the committed Demo pin for all consumer checks. Leave Console and Connector unset. Keep the existing source and runtime requirements and inspect the qualifying results on the exact merge tree before advancing the release. The targeted checks recorded here serve the preparation stage. [Protected qualification entry point](https://github.com/mcpdev80/baseharbor/blob/d47359370cb1a057c0bfa6f154c07b0a250388f1/.github/workflows/ci.yml#L648-L675) · [Qualification card](t-20261017-release-0-4-28-1-qualify.md)
+
 The formal qualification, promotion, tagging and publication steps remain pending maintainer authorization.
