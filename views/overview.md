@@ -10,7 +10,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 12 |
+| active | 13 |
 | review | 4 |
 | wait | 3 |
 | blocked | 1 |
@@ -36,6 +36,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261216-bughunt-04281-mcp-footprint-local-authority](../tasks/t-20261216-bughunt-04281-mcp-footprint-local-authority.md) | HF-34 · Keep local CLI and MCP Footprint authority in parity | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | — |
 | [t-20261216-bughunt-04281-native-sql-retirement-inventory](../tasks/t-20261216-bughunt-04281-native-sql-retirement-inventory.md) | HF-35 · Complete confirmed native SQL capability removal | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
 | [t-20261216-bughunt-04281-podman-quadlet-build-file](../tasks/t-20261216-bughunt-04281-podman-quadlet-build-file.md) | HF-36 · Resolve Podman Quadlet build definitions from their context | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2159](https://github.com/mcpdev80/baseharbor/pull/2159), [baseharbor#2158](https://github.com/mcpdev80/baseharbor/pull/2158) |
+| [t-20261216-bughunt-04281-shared-valkey-status-deadline](../tasks/t-20261216-bughunt-04281-shared-valkey-status-deadline.md) | HF-39 · Complete shared Valkey isolation verification within app status | active | high | mcpdev80 | [t-20261017-release-0-4-28-1-updates](../tasks/t-20261017-release-0-4-28-1-updates.md) | [baseharbor#2162](https://github.com/mcpdev80/baseharbor/pull/2162), [baseharbor#2163](https://github.com/mcpdev80/baseharbor/pull/2163) |
 
 ## Ready for review
 
@@ -71,7 +72,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 18 open, 33 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 19 open, 33 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
