@@ -14,7 +14,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 1 |
+| ready | 2 |
 | queued | 27 |
 | waiting | 188 |
 | backlog | 10 |
@@ -51,13 +51,14 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
+| [t-20261216-hotfix-ci-integration-efficiency](../tasks/t-20261216-hotfix-ci-integration-efficiency.md) | CI: stop redundant hotfix validation and qualify exact integration candidates | ready | critical | — | — | — |
 
 ## By release
 
 - [v0.4.26](../releases/v0.4.26.md): App wizard, capability editing and development/CI V1 — 0 open, 46 closed ([view](releases/v0.4.26.md))
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
-- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 22 open, 0 closed ([view](releases/v0.4.28.1.md))
+- [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 23 open, 0 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 30 open, 0 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
