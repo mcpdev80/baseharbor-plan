@@ -52,6 +52,7 @@ Own credential projection at the build/runtime boundary and its regression cover
 - A synthetic workload-only credential is absent from the environment prepared for the image build and present in the intended workload configuration.
 - Validate normal startup with the intended runtime credential without logging its value; cover affected runtime adapters.
 - No production credentials, endpoints, or private logs enter fixtures or public evidence.
+- Assert that a synthetic runtime-only marker is absent from captured build output and CI logs. Verify the capture sees a harmless control marker; report only pass/fail for the runtime marker. Keep credentials out of build inputs as the primary control; redaction is defense in depth.
 
 ## Required checks
 
