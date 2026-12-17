@@ -20,12 +20,12 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
     **Accepted tasks:** 396/463 · **Blocked:** 0 · **Waiting:** 0  
     [Scope](../releases/v0.4.28.md) · [Tasks](../views/releases/v0.4.28.md)
 
-- [ ] v0.4.28.1 · First-run and CLI regression hotfix #roadmap #roadmap-state/next
-    **Release:** planned  
-    **Accepted tasks:** 55/60 · **Blocked:** 0 · **Waiting:** 2  
+- [ ] v0.4.28.1 · First-run and CLI regression hotfix #roadmap #roadmap-state/delivered
+    **Release:** published  
+    **Accepted tasks:** 60/60 · **Blocked:** 0 · **Waiting:** 0  
     [Scope](../releases/v0.4.28.1.md) · [Tasks](../views/releases/v0.4.28.1.md)
 
-- [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/later
+- [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next
     **Release:** planned  
     **Accepted tasks:** 0/30 · **Blocked:** 0 · **Waiting:** 27  
     [Scope](../releases/v0.4.29.md) · [Tasks](../views/releases/v0.4.29.md)
