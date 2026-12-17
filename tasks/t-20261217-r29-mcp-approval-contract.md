@@ -52,6 +52,7 @@ Own MCP write approval and its user-facing contract. Preserve exact repository-c
 - Document the scope, lifetime and retry behaviour for each covered MCP write path, and use matching wording in the confirmation flow and client docs.
 - If per-invocation approval is adopted, verify atomic consumption with a stubbed executor and deterministic concurrency assertions. If candidate-scoped confirmation is retained, verify the documented binding and expiry with defensive contract assertions.
 - Record exact test selection and evidence; do not present candidate binding alone as proof of single use.
+- Use a stubbed executor to verify retry behaviour on two distinct outcomes: a confirmed failure before execution and an unknown outcome after execution may have started. The former follows the documented approval policy; the latter reconciles the original operation or stops safely. Assert that an ambiguous retry does not dispatch a second execution under the same approval.
 
 ## Required checks
 
