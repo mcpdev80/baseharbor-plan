@@ -15,8 +15,7 @@ kanban_title: 0429-016 · Policy source and artifact
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
-sources: []
+prs: [mcpdev80/baseharbor#2185]
 blocker: ""
 wait_reason: ""
 resolution: ""
@@ -27,6 +26,7 @@ early: true
 - [ ] t-20261122-r29-target-policy-source-ingress-attestation-design · Policy source and artifact design #task #release/v0-4-29 #status/planned #view/ready #area/deployment #area/remote #kind/architecture
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
+    **PR:** [baseharbor#2185](https://github.com/mcpdev80/baseharbor/pull/2185)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -37,7 +37,7 @@ early: true
 **Required by:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
 **Owner:** unassigned  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2185](https://github.com/mcpdev80/baseharbor/pull/2185)  
 **Source:** 
 <!-- /generated:links -->
 
