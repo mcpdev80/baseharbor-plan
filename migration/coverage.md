@@ -19,8 +19,8 @@ Source inventory captured 2026-10-15T20:53:44Z from: mcpdev80/baseharbor, mcpdev
 | epic | 6 |
 | epic+task | 1 |
 | external-tooling | 1 |
-| release | 10 |
-| release+task | 1 |
+| release | 9 |
+| release+task | 2 |
 | roadmap | 1 |
 | split | 2 |
 | task | 68 |
@@ -79,7 +79,7 @@ Source inventory captured 2026-10-15T20:53:44Z from: mcpdev80/baseharbor, mcpdev
 | [baseharbor#873](https://github.com/mcpdev80/baseharbor/issues/873) | release+task | [releases/v0.4.26.md](../releases/v0.4.26.md), [tasks/t-20261022-q20-docs-pages.md](../tasks/t-20261022-q20-docs-pages.md) |
 | [baseharbor#874](https://github.com/mcpdev80/baseharbor/issues/874) | release | [releases/v0.4.27.md](../releases/v0.4.27.md) |
 | [baseharbor#875](https://github.com/mcpdev80/baseharbor/issues/875) | release | [releases/v0.4.28.md](../releases/v0.4.28.md) |
-| [baseharbor#876](https://github.com/mcpdev80/baseharbor/issues/876) | release | [releases/v0.4.29.md](../releases/v0.4.29.md) |
+| [baseharbor#876](https://github.com/mcpdev80/baseharbor/issues/876) | release+task | [releases/v0.4.29.md](../releases/v0.4.29.md), [tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) |
 | [baseharbor#882](https://github.com/mcpdev80/baseharbor/issues/882) | task | [tasks/core-882-macos-fix-darwin-builds-build-vet.md](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) |
 | [baseharbor#883](https://github.com/mcpdev80/baseharbor/issues/883) | task | [tasks/core-883-macos-quadlet-inside-podman-machine.md](../tasks/core-883-macos-quadlet-inside-podman-machine.md) |
 | [baseharbor#884](https://github.com/mcpdev80/baseharbor/issues/884) | task | [tasks/core-884-tests-macos-runtime-real-mac.md](../tasks/core-884-tests-macos-runtime-real-mac.md) |

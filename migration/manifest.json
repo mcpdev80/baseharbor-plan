@@ -934,11 +934,16 @@
       "title": "[v0.4.29] Release: Linux, WSL2 and macOS",
       "source_updated": "2026-10-15T16:49:39Z",
       "snapshot": "migration/source-snapshot/baseharbor/876.json",
-      "disposition": "release",
+      "disposition": "release+task",
       "destinations": [
         {
           "path": "releases/v0.4.29.md",
           "kind": "release",
+          "role": "primary"
+        },
+        {
+          "path": "tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md",
+          "kind": "task",
           "role": "primary"
         }
       ]
