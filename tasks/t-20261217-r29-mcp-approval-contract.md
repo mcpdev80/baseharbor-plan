@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.29
 owner: "" # public product decision/acceptance owner only; never an internal claim
 kanban_status: planned
-kanban_lane: queued
+kanban_lane: ready
 kanban_summary: Make the lifetime of an MCP approval explicit and enforce the approved contract consistently.
 kanban_title: 0429-034 · MCP approval lifecycle
 priority: high
@@ -21,16 +21,17 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+early: true
 ---
 
-- [ ] t-20261217-r29-mcp-approval-contract · Define and enforce the MCP approval lifecycle #task #release/v0-4-29 #status/planned #view/queued #area/mcp #kind/task
+- [ ] t-20261217-r29-mcp-approval-contract · Define and enforce the MCP approval lifecycle #task #release/v0-4-29 #status/planned #view/ready #area/mcp #kind/task
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** high  
-    **Later release** · prerequisites accepted  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
