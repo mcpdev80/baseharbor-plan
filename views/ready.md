@@ -8,4 +8,3 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261217-r29-mcp-approval-contract](../tasks/t-20261217-r29-mcp-approval-contract.md) | Define and enforce the MCP approval lifecycle | ready | high | "" # public product decision/acceptance owner only; never an internal claim | — | — |
 | [t-20261217-r29-runtime-secret-scope](../tasks/t-20261217-r29-runtime-secret-scope.md) | Keep runtime credentials out of build environments | ready | critical | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261218-r29-quickstart-first-shell](../tasks/t-20261218-r29-quickstart-first-shell.md) | Make the documented Quickstart runnable in the first shell | ready | normal | — | — | — |
