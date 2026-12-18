@@ -14,8 +14,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 1 |
-| queued | 31 |
+| ready | 2 |
+| queued | 30 |
 | waiting | 170 |
 | backlog | 10 |
 | closed | 757 |
@@ -49,6 +49,7 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
+| [t-20261218-r29-quickstart-first-shell](../tasks/t-20261218-r29-quickstart-first-shell.md) | Make the documented Quickstart runnable in the first shell | ready | normal | — | — | — |
 
 ## By release
 
