@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.29
 owner: ""
 kanban_status: planned
-kanban_lane: queued
+kanban_lane: ready
 kanban_summary: "Remove the two confirmed v0.4.28.1 onboarding stops: the installer verifies its executable but the next README command may not…"
 kanban_title: "0429-035 · Quickstart in the first shell"
 priority: normal
@@ -21,16 +21,17 @@ blocker: ""
 wait_reason: ""
 resolution: ""
 evidence: []
+early: true
 ---
 
-- [ ] t-20261218-r29-quickstart-first-shell · Make the documented Quickstart runnable in the first shell #task #release/v0-4-29 #status/planned #view/queued #area/platform #kind/bug
+- [ ] t-20261218-r29-quickstart-first-shell · Make the documented Quickstart runnable in the first shell #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Later release** · prerequisites accepted  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
 **Owner:** unassigned  
