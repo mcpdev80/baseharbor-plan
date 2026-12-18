@@ -33,6 +33,7 @@ evidence: []
 **State:** queued  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
+**Required by:** [t-20261218-r29-existing-postgres-upgrade-restore](t-20261218-r29-existing-postgres-upgrade-restore.md)  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
 **Priority:** high  
 **PRs:** none  

@@ -54,6 +54,8 @@ Own the WSL2 local integration and EN/DE walkthrough. Reuse Linux engines and ca
 
 A short GitHub Actions job proves the candidate runs inside genuine WSL2, uses the selected real Docker or Podman engine, starts a tiny pinned container and cleans up. Exercise one minimal BaseHarbor path only if its WSL2 integration changes. Prove mounted-path, missing runtime/systemd, capacity and ownership negatives in focused tests; the broad suite stays on Linux. Document EN/DE commands without requiring a manual walkthrough.
 
+The EN/DE Quickstart explicitly shows opening the project in VS Code with the WSL extension and running Linux `baha` from the WSL2 terminal, not from PowerShell or a standalone VM. Exercise that documented path on a real Windows/WSL2 setup with the Compose engine where supported; record candidate, distro, engine, time to setup/pull, time to first verified app response and the first instruction that required looking something up. Keep these measures separate and label anything not exercised as unverified. Reuse the qualified Dev Local fixture and existing evidence lanes, not a second platform matrix. Coordinate shared Quickstart files with [the first-shell card](t-20261218-r29-quickstart-first-shell.md).
+
 ## Required checks
 
 Existing GitHub Actions WSL2 Dev Local route with a ten-minute maximum and a real engine; use a proven compatible hosted image or approved VM-capable runner. Native Windows compilation is not WSL2 proof.
