@@ -15,7 +15,7 @@ kanban_title: "0429-038 · Native minima gate ablation"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2190]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -27,6 +27,7 @@ evidence: []
 - [ ] t-20261219-ci-gate-ablation · Permanently replace the variable-based native minima gate #task #release/v0-4-29 #status/planned #view/ready #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** high  
+    **PR:** [baseharbor#2190](https://github.com/mcpdev80/baseharbor/pull/2190)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -36,7 +37,7 @@ evidence: []
 **Depends on:** none  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2190](https://github.com/mcpdev80/baseharbor/pull/2190)  
 **Source:** 
 <!-- /generated:links -->
 
