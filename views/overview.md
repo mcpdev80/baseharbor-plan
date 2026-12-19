@@ -14,11 +14,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 2 |
+| ready | 1 |
 | queued | 28 |
 | waiting | 170 |
 | backlog | 10 |
-| closed | 759 |
+| closed | 760 |
 
 ## Active
 
@@ -48,7 +48,6 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261217-r29-mcp-approval-contract](../tasks/t-20261217-r29-mcp-approval-contract.md) | Define and enforce the MCP approval lifecycle | ready | high | "" # public product decision/acceptance owner only; never an internal claim | — | — |
 | [t-20261217-r29-runtime-secret-scope](../tasks/t-20261217-r29-runtime-secret-scope.md) | Keep runtime credentials out of build environments | ready | critical | "" # public product decision/acceptance owner only; never an internal claim | — | — |
 
 ## By release
@@ -57,7 +56,7 @@ None.
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 34 open, 2 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 33 open, 3 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
