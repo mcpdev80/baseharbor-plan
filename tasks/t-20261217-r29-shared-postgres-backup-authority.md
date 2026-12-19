@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.29
 owner: "" # public product decision/acceptance owner only; never an internal claim
 kanban_status: planned
-kanban_lane: queued
+kanban_lane: ready
 kanban_summary: Complete native backups for a bound shared PostgreSQL database without expanding application runtime privileges.
 kanban_title: 0429-033 · Scoped PostgreSQL backup
 priority: high
@@ -20,17 +20,18 @@ sources: []
 blocker: ""
 wait_reason: ""
 resolution: ""
+early: true
 evidence: []
 ---
 
-- [ ] t-20261217-r29-shared-postgres-backup-authority · Use scoped authority for shared PostgreSQL backups #task #release/v0-4-29 #status/planned #view/queued #area/backup #kind/bug
+- [ ] t-20261217-r29-shared-postgres-backup-authority · Use scoped authority for shared PostgreSQL backups #task #release/v0-4-29 #status/planned #view/ready #area/backup #kind/bug
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** high  
-    **Later release** · prerequisites accepted  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
 **Required by:** [t-20261218-r29-existing-postgres-upgrade-restore](t-20261218-r29-existing-postgres-upgrade-restore.md)  
