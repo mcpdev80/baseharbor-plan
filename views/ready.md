@@ -8,3 +8,4 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261217-r29-runtime-secret-scope](../tasks/t-20261217-r29-runtime-secret-scope.md) | Keep runtime credentials out of build environments | ready | critical | "" # public product decision/acceptance owner only; never an internal claim | — | [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189) |
 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | Use scoped authority for shared PostgreSQL backups | ready | high | "" # public product decision/acceptance owner only; never an internal claim | — | — |
+| [t-20261219-ci-gate-ablation](../tasks/t-20261219-ci-gate-ablation.md) | Permanently replace the variable-based native minima gate | ready | high | "" # public product decision/acceptance owner only; never an internal claim | — | — |
