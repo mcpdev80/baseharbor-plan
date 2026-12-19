@@ -15,7 +15,7 @@ kanban_title: 0429-032 · Runtime secret isolation
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2189]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -27,6 +27,7 @@ evidence: []
 - [ ] t-20261217-r29-runtime-secret-scope · Keep runtime credentials out of build environments #task #release/v0-4-29 #status/planned #view/ready #area/security #kind/bug
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** critical  
+    **PR:** [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189)  
     **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
@@ -36,7 +37,7 @@ evidence: []
 **Depends on:** none  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189)  
 **Source:** 
 <!-- /generated:links -->
 
