@@ -8,35 +8,37 @@ release: v0.4.29
 version: ""
 parent: v0.4.29
 owner: "" # public product decision/acceptance owner only; never an internal claim
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Make the lifetime of an MCP approval explicit and enforce the approved contract consistently.
 kanban_title: 0429-034 · MCP approval lifecycle
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2188]
+merge_heads: ["mcpdev80/baseharbor#2188@91f7ca9e0cb268be59ee6ac0ee8e1943efcd3e40"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2188"]
 early: true
 ---
 
-- [ ] t-20261217-r29-mcp-approval-contract · Define and enforce the MCP approval lifecycle #task #release/v0-4-29 #status/planned #view/ready #area/mcp #kind/task
+- [x] t-20261217-r29-mcp-approval-contract · Define and enforce the MCP approval lifecycle #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/mcp #kind/task
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **PR:** [baseharbor#2188](https://github.com/mcpdev80/baseharbor/pull/2188)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2188)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2188](https://github.com/mcpdev80/baseharbor/pull/2188)  
 **Source:** 
 <!-- /generated:links -->
 
