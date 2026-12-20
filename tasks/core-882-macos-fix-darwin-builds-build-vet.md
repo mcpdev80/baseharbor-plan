@@ -7,10 +7,10 @@ type: bug
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: Restore Darwin compilation for arm64 and amd64 by replacing the guided password source on Darwin after the terminal seam lands.…
-kanban_status: planned
+kanban_status: active
 kanban_title: 0429-007 · Darwin builds on both arches
 depends_on: [t-20261213-r29-backup-terminal-portability]
 repos: [mcpdev80/baseharbor]
@@ -24,19 +24,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/bug
+- [ ] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/active #view/active #area/platform #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-backup-terminal-portability](t-20261213-r29-backup-terminal-portability.md)  
 **Required by:** [core-819](core-819-architecture-host-interface-guard.md), [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** [baseharbor#882](https://github.com/mcpdev80/baseharbor/issues/882)
