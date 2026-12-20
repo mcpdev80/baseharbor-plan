@@ -37,6 +37,8 @@ This file records the public planning contract and does not repeat those rules.
 
 > Planning authority is this repository from the activation commit on `main` ([migration/README.md](migration/README.md)). Source GitHub issues are historical/discussion references, not a second task-status authority.
 
+Publish planning changes directly to `main` as fast-forward commits, without a planning pull request. Run local validation and require the GitHub `Plan · validate` check on the exact candidate commit before pushing it to `main`. Validation may use a temporary candidate ref. If `main` has moved, rebuild and validate against the current base. This does not change the product repository's pull-request, CI, or review workflow.
+
 **No duplicate tracking Issues:** Create and update public product records only in
 `tasks/`, `epics/` and `releases/` here. Never create a product-repository
 GitHub Issue as a "Planning mirror", PR task-link target, receipt anchor or
