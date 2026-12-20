@@ -8,13 +8,13 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: review
 kanban_summary: Restore Darwin compilation for arm64 and amd64 by replacing the guided password source on Darwin after the terminal seam lands.…
-kanban_status: active
+kanban_status: review
 kanban_title: 0429-007 · Darwin builds on both arches
 depends_on: [t-20261213-r29-backup-terminal-portability]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2192"]
 sources: ["mcpdev80/baseharbor#882"]
 source_updated: "2026-10-15T16:49:30Z"
 labels: [kind/bug, area/runtime, area/evidence, area/compatibility]
@@ -24,20 +24,21 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/active #view/active #area/platform #kind/bug
+- [ ] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/review #view/review #area/platform #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2192](https://github.com/mcpdev80/baseharbor/pull/2192)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-backup-terminal-portability](t-20261213-r29-backup-terminal-portability.md)  
 **Required by:** [core-819](core-819-architecture-host-interface-guard.md), [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2192](https://github.com/mcpdev80/baseharbor/pull/2192)  
 **Source:** [baseharbor#882](https://github.com/mcpdev80/baseharbor/issues/882)
 <!-- /generated:links -->
 
