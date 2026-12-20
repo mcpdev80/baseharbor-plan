@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Verify where the supported native Docker Quickstart succeeds or stops, and give the user a concrete next step rather than an…"
 kanban_title: "0429-036 · Docker startup diagnostics"
 priority: normal
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261218-r29-quickstart-runtime-diagnostics · Qualify and explain Docker Quickstart startup failures #task #release/v0-4-29 #status/review #view/review #area/platform #kind/task
+- [ ] t-20261218-r29-quickstart-runtime-diagnostics · Qualify and explain Docker Quickstart startup failures #task #release/v0-4-29 #status/active #view/active #area/platform #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
     **PR:** [baseharbor#2195](https://github.com/mcpdev80/baseharbor/pull/2195)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
 **Owner:** mcpdev80  
