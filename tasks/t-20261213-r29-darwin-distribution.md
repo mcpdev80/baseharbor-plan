@@ -19,14 +19,14 @@ depends_on: [core-882]
 kanban_title: 0429-022 · Darwin archives and provenance
 ---
 
-- [ ] t-20261213-r29-darwin-distribution · Darwin archives and provenance #task #release/v0-4-29 #status/planned #view/queued #area/platform #kind/feature
+- [ ] t-20261213-r29-darwin-distribution · Darwin archives and provenance #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Later release** · prerequisites accepted  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
