@@ -15,7 +15,7 @@ kanban_title: "0429-036 · Docker startup diagnostics"
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2195"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261218-r29-quickstart-runtime-diagnostics · Qualify and explain Docker Quickstart startup failures #task #release/v0-4-29 #status/active #view/active #area/platform #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
+    **PR:** [baseharbor#2195](https://github.com/mcpdev80/baseharbor/pull/2195)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -34,7 +35,7 @@ evidence: []
 **Depends on:** none  
 **Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2195](https://github.com/mcpdev80/baseharbor/pull/2195)  
 **Source:** 
 <!-- /generated:links -->
 
