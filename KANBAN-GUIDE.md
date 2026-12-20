@@ -2,7 +2,7 @@
 
 This repository is the public source for BaseHarbor product requirements,
 stable task IDs, dependencies, releases, acceptance criteria and evidence.
-Symphony owns internal assignments and execution. This board shows public
+Internal assignments and execution stay outside Plan. This board shows public
 product progress only; it does not expose worker names, retries, handoffs,
 sessions or temporary execution failures.
 
@@ -16,13 +16,13 @@ sessions or temporary execution failures.
 | **Blocked** (`blocked`) | A relevant product blocker prevents progress and has a concrete linked product follow-up or an explicit Owner decision. Internal retries, worker changes, runner capacity and temporary technical failures do not qualify. |
 | **Done** (`closed`) | The reviewer completes the review and required checks, merges the linked product PR, and records Done with merge evidence. No second review or separately published Review state is required after merge. |
 
-For a public card represented by multiple Symphony work packages, publish the
+For a public card represented by multiple implementation work packages, publish the
 aggregate product milestone: Planned until required implementation has begun;
 In Progress while any required work remains underway; Review only when all
 required work is ready for acceptance; Blocked only when a relevant product
 blocker prevents the overall outcome; and Done only after every required
 package satisfies the completion conditions above. Internal task details stay
-in Symphony.
+outside the public Plan.
 
 Only public card IDs and the five mapped status values cross into this board.
 Keep the public task's product scope, dependencies, release, acceptance and

@@ -40,9 +40,9 @@ Decisions: [decisions/](decisions/). Process: [WORKFLOW.md](WORKFLOW.md). Produc
 
 ## Roadmap and topic badges
 
-CardBoard **Roadmap** shows one generated card per release/series: current, next, later and qualified/published. Cards link to scope and tasks; accepted-task counts never qualify a release. Markdown equivalent: [roadmap/cards.md](roadmap/cards.md). No dates are invented.
+[Roadmap.base](Roadmap.base) and [the generated Markdown roadmap](roadmap/cards.md) show one card per release or series. Cards link to scope and tasks; accepted-task counts never qualify a release.
 
-Task cards show `#area/…` and `#kind/…` badges with the `baseharbor-board` CSS snippet enabled. Maintain `areas: [ci]` (lowercase slugs) and the existing `type` in task frontmatter, then run `python3 scripts/plan.py render`. Routing tags stay hidden. Pull with CardBoard disabled, then enable it again to reload shared board settings without overwriting them with cached settings.
+The native board displays `areas` and priority as card properties. Maintain `areas: [ci]` (lowercase slugs) and `type` in task frontmatter, then run `python3 scripts/plan.py render`.
 
 Current shows **all Planned tasks**, including tasks waiting for product prerequisites. Readiness is a card detail, and release boards retain the navigation views for lifecycle and dependency state.
 
@@ -50,6 +50,6 @@ Current shows **all Planned tasks**, including tasks waiting for product prerequ
 
 Every concrete scheduled version has visible [release lifecycle cards](RELEASE_WORKFLOW.md): cleanup → Renovate intake → complete preparation → authorized pre-release → promotion/tagging commands → verified publication. Cards appear in the existing release boards; no second lifecycle board or duplicate state.
 
-The already-running v0.4.26 has only preparation, pre-release approval, publication/tagging and post-release verification; its startup is not replayed. All six stages apply to subsequent releases.
+Published releases retain their historical lifecycle records. Use all six stages for new releases.
 
 The dedicated **v0.4.27** board includes every release task and recurring release card. Its legacy lanes distinguish unfinished prerequisites, queued work, ready work, active implementation, review, blockers and closed cards. These are planning views; they do not assign work or change product status.

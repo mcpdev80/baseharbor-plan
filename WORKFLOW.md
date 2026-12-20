@@ -8,8 +8,9 @@ board.
 
 This repository publishes BaseHarbor product requirements, stable task IDs,
 dependencies, releases, acceptance criteria and verified evidence. The Plan
-board is the canonical public milestone record. A planning change does not
-automatically hand work to Symphony or another execution system.
+board is the canonical public milestone record. A planning change publishes product state; it does not itself assign a worker
+or authorize execution or release. Verified execution results may be
+reflected through the normal Plan validation path.
 
 Public statuses are **Planned**, **In Progress**, **Review**, **Blocked** and
 **Done**. Ready maps to Planned. For product work represented by multiple
@@ -108,7 +109,7 @@ Every executable task that introduces or changes a test must deliver its **test-
 
 Native Docker and rootless Podman/Quadlet coverage is mandatory for behavior supported on both. A mocked unit test, docker-only run or static Compose render is not native Podman acceptance. Keep self-contained checks in ordinary PR CI; put cross-repository, real host lifecycle and expensive integrations in the existing develop acceptance or release qualification instead of reintroducing blocking cross-repo PR gates. Changes to the test selection catalog and native suites belong in the same product acceptance scope, with non-overlapping file ownership.
 
-For **previously accepted** cards, an acceptance record remains historical, but missing CI routing is an explicit **release preparation blocker**, tracked in the [v0.4.27 test-routing audit](evidence/v0.4.27-ci-test-routing-audit-2026-11-07.md) and [CI-lanes integration task](tasks/t-20261018-r27-ci-lanes.md). Until every required test is registered and executes in the selected scope, the affected release cannot be qualified.
+For the release under qualification, missing required CI routing remains a **release preparation blocker**, even when related work has been accepted. The [v0.4.27 test-routing audit](evidence/v0.4.27-ci-test-routing-audit-2026-11-07.md) and [closed CI-lanes integration task](tasks/t-20261018-r27-ci-lanes.md) are historical records, not open requirements for later releases.
 
 ## Lifecycle
 
@@ -171,4 +172,4 @@ Public release boards show product milestone state and acceptance evidence. Deri
 
 ## Every release has an executable closeout
 
-[Release workflow](RELEASE_WORKFLOW.md) defines the six recurring cards and source checklist. Run `python3 scripts/release_cycles.py sync` when scheduling a concrete release or changing scope. Cleanup and Renovate intake precede future feature work; preparation waits for all scoped work; complete pre-release, promotion/tag commands and verified publication remain separate accepted stages. Historical exception: v0.4.26 was opened with only four completion cards; do not use that past setup as the template for new releases.
+[Release workflow](RELEASE_WORKFLOW.md) defines the six recurring cards and source checklist. Run `python3 scripts/release_cycles.py sync` when scheduling a concrete release or changing scope. Cleanup and Renovate intake precede future feature work; preparation waits for all scoped work; complete pre-release, promotion/tag commands and verified publication remain separate accepted stages. Historical releases retain their original lifecycle cards. Do not recreate their startup cards.

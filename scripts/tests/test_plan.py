@@ -60,7 +60,7 @@ class Fixture:
         shutil.copy(REPO / "templates" / "task.md", self.dir / "templates" / "task.md")
         cb = self.dir / ".obsidian" / "plugins" / "card-board"
         cb.mkdir(parents=True)
-        cfg = json.loads((REPO / ".obsidian/plugins/card-board/data.json").read_text())
+        cfg = json.loads((REPO / "scripts/tests/fixtures/legacy-cardboard-settings.json").read_text())
         cfg["data"]["boardConfigs"] = [{
             "columns": [{"tag": "namedTag", "data": {"collapsed": False, "name": "Planned", "tag": "status/planned"}},
                         {"tag": "completed", "data": {"collapsed": False, "index": 1, "limit": 5, "name": "Closed"}}],
@@ -826,16 +826,16 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(len(plan.Vault(f.dir).load().tasks), 0)
 
     def test_topic_css_hides_routing_not_topic_badges(self):
-        css = (REPO / ".obsidian/snippets/baseharbor-board.css").read_text()
+        css = (REPO / "scripts/tests/fixtures/legacy-cardboard.css").read_text()
         self.assertIn('[href^="#area/"]', css)
         self.assertIn('[href^="#kind/"]', css)
-        cfg = json.loads((REPO / ".obsidian/plugins/card-board/data.json").read_text())
+        cfg = json.loads((REPO / "scripts/tests/fixtures/legacy-cardboard-settings.json").read_text())
         roadmap = next(b for b in cfg['data']['boardConfigs'] if b['name'] == 'Roadmap')
         self.assertEqual(roadmap['filters'], [{'tag': 'tagFilter', 'data': 'roadmap'}])
         self.assertEqual(plan.validate_cardboard(cfg, {plan.release_tag(x.stem) for x in (REPO / 'releases').glob('*.md')}), [])
 
     def test_current_board_shows_every_planned_task_without_duplicates(self):
-        cfg = json.loads((REPO / ".obsidian/plugins/card-board/data.json").read_text())
+        cfg = json.loads((REPO / "scripts/tests/fixtures/legacy-cardboard-settings.json").read_text())
         board = next(b for b in cfg["data"]["boardConfigs"] if b["name"] == "Current · v0.4.26")
         tags = [col["data"].get("tag") for col in board["columns"]]
         self.assertEqual(board["columns"][0]["data"]["name"], "Planned")
@@ -878,7 +878,7 @@ class PlanTests(unittest.TestCase):
         text = (f.dir / "tasks/core-1-x.md").read_text()
         self.assertIn("#status/closed #view/closed #board/planned", text)
         self.assertNotIn("#status/planned", text)
-        cfg = json.loads((REPO / ".obsidian/plugins/card-board/data.json").read_text())
+        cfg = json.loads((REPO / "scripts/tests/fixtures/legacy-cardboard-settings.json").read_text())
         board = next(b for b in cfg["data"]["boardConfigs"] if b["name"] == "Current · v0.4.26")
         tags = [c["data"]["tag"] for c in board["columns"] if c["tag"] == "namedTag"]
         # Upstream Completed.addTaskItem rejects cards with no matching named
