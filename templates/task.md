@@ -61,4 +61,4 @@ One or two sentences: the observable outcome.
 
 ## Public status history and evidence
 
-- Public status transitions, linked PRs and verification evidence. Keep internal assignments and handoffs in Symphony.
+- Public status transitions, linked PRs and verification evidence. Keep internal assignments and handoffs outside the public Plan.
