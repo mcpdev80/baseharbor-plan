@@ -7,3 +7,5 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
+| [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md) | Install verified Darwin CLI | ready | not set | — | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |
+| [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md) | Update verified Darwin CLI | ready | not set | — | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |

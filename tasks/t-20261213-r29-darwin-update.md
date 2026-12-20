@@ -17,17 +17,17 @@ evidence: []
 card_short_title: "Update verified Darwin CLI"
 depends_on: [t-20261213-r29-darwin-distribution]
 kanban_title: 0429-024 · Update verified Darwin CLI
+kanban_lane: ready
 ---
 
-- [ ] t-20261213-r29-darwin-update · Update verified Darwin CLI #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [ ] t-20261213-r29-darwin-update · Update verified Darwin CLI #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
