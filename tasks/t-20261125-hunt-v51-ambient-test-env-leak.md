@@ -8,9 +8,8 @@ release: v0.4.27
 version: ""
 parent: ""
 owner: ""
-kanban_status: active
-kanban_lane: active
-progress_source: symphony
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Every raw os.Setenv call in a test.go file carries a paired restore (t.Setenv, defer os.Setenv, or os.Unsetenv), so no ambient…"
 kanban_title: 0428-331 · Ambient os.Setenv leaks
 priority: normal
@@ -20,15 +19,16 @@ prs: ["mcpdev80/baseharbor#1968"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/47284034704", "https://github.com/mcpdev80/baseharbor/actions/runs/47288120835", "https://github.com/mcpdev80/baseharbor/actions/runs/47292137473"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.com/mcpdev80/baseharbor/actions/runs/46276187452", "https://github.com/mcpdev80/baseharbor/actions/runs/46278980349", "https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md", "https://github.com/mcpdev80/baseharbor/actions/runs/47284034704", "https://github.com/mcpdev80/baseharbor/actions/runs/47288120835", "https://github.com/mcpdev80/baseharbor/actions/runs/47292137473", "https://github.com/mcpdev80/baseharbor/pull/1968", "https://github.com/mcpdev80/baseharbor/actions/runs/50513121299"]
+merge_heads: ["mcpdev80/baseharbor#1968@8247eee460b39e630944a9bbf4df8fbfe4689c6d"]
 ---
 
-- [ ] t-20261125-hunt-v51-ambient-test-env-leak · 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/active #view/active #area/lifecycle #area/test-isolation #kind/task
+- [x] t-20261125-hunt-v51-ambient-test-env-leak · 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) #task #release/v0-4-27 #status/closed #view/closed #board/planned #area/lifecycle #area/test-isolation #kind/task
     <!-- generated:card -->
-    **Priority:** normal  
+    **Owner:** unassigned · **Priority:** normal  
     **PR:** [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47292137473)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/1892), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/46276187452), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/46278980349), [proof 4](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r28-welle9-2026-11-29/0428-331/akte.md), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/47284034704), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/47288120835), [proof 7](https://github.com/mcpdev80/baseharbor/actions/runs/47292137473), [proof 8](https://github.com/mcpdev80/baseharbor/pull/1968), [proof 9](https://github.com/mcpdev80/baseharbor/actions/runs/50513121299)  
     <!-- /generated:card -->
 
 <!-- generated:card -->
@@ -37,9 +37,10 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/1892", "https://github.c
 <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.27](../releases/v0.4.27.md)  
 **Depends on:** [t-20261017-release-0-4-27-updates](t-20261017-release-0-4-27-updates.md)  
+**Owner:** unassigned  
 **Priority:** normal  
 **PRs:** [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968)  
 **Source:** 
@@ -129,3 +130,7 @@ The revised public head is `85a8e7906acc56e7965a4c8459363a621f547c33`, based on 
 ## In Progress — 2026-12-11
 
 Public status moves from Planned to In Progress: implementation has begun against this card's public scope in product PR [mcpdev80/baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) (open; all PR checks green at head `13721b5f06d2f2795c5eec888eabc5125a7080f6`). The PR branch currently carries a merge conflict against the base branch; resolving it is part of the ongoing implementation work. No review completion, acceptance or integration is claimed.
+
+### Integration reconciliation
+
+- GitHub PR [#1968](https://github.com/mcpdev80/baseharbor/pull/1968) merged into `develop` on 2026-12-19 as `a9c86b99e8def92109eeaa84b496e3e7e5cfcff5`. The [required GitHub check](https://github.com/mcpdev80/baseharbor/actions/runs/50513121299/job/155882340028) succeeded for the merged PR head. This records the existing integration, not a new product change or a new review.
