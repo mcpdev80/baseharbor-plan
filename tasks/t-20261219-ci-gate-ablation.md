@@ -8,31 +8,32 @@ release: v0.4.29
 version: ""
 parent: ""
 owner: "" # public product decision/acceptance owner only; never an internal claim
-kanban_status: planned
-kanban_lane: ready
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Permanently replace the variable-based native minima gate (PR:BASE:HEAD line in vars.BASEHARBORSAMEPRMINIMA, checked in…"
 kanban_title: "0429-038 · Native minima gate ablation"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2190]
+merge_heads: ["mcpdev80/baseharbor#2190@2f3f16e0220dce8d3093e4d8acc6ee159c37e7d5"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: accepted
 early: true
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2190"]
 ---
 
-- [ ] t-20261219-ci-gate-ablation · Permanently replace the variable-based native minima gate #task #release/v0-4-29 #status/planned #view/ready #area/ci #kind/task
+- [x] t-20261219-ci-gate-ablation · Permanently replace the variable-based native minima gate #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/ci #kind/task
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** high  
     **PR:** [baseharbor#2190](https://github.com/mcpdev80/baseharbor/pull/2190)  
-    **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2190)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
