@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 4 |
-| review | 0 |
+| active | 3 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 0 |
@@ -25,13 +25,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
-| [t-20261213-r29-backup-terminal-portability](../tasks/t-20261213-r29-backup-terminal-portability.md) | Portable backup terminal control | active | not set | mcpdev80 | — | [baseharbor#2186](https://github.com/mcpdev80/baseharbor/pull/2186) |
 | [t-20261217-r29-runtime-secret-scope](../tasks/t-20261217-r29-runtime-secret-scope.md) | Keep runtime credentials out of build environments | active | critical | mcpdev80 | — | [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189) |
 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | Use scoped authority for shared PostgreSQL backups | active | high | mcpdev80 | — | — |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261213-r29-backup-terminal-portability](../tasks/t-20261213-r29-backup-terminal-portability.md) | Portable backup terminal control | review | not set | mcpdev80 | — | [baseharbor#2186](https://github.com/mcpdev80/baseharbor/pull/2186) |
 
 ## Waiting for resources
 
