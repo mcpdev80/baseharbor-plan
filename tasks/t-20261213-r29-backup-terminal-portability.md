@@ -8,25 +8,27 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: mcpdev80
-kanban_status: review
+kanban_status: closed
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2186"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2186"]
 kanban_title: 0429-027 · Portable backup terminal
+merge_heads: ["mcpdev80/baseharbor#2186@90315e2e431901e0602bce23b803464b310fddb5"]
 ---
 
-- [ ] t-20261213-r29-backup-terminal-portability · Portable backup terminal control #task #release/v0-4-29 #status/review #view/review #area/platform #kind/bug
+- [x] t-20261213-r29-backup-terminal-portability · Portable backup terminal control #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2186](https://github.com/mcpdev80/baseharbor/pull/2186)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2186)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
