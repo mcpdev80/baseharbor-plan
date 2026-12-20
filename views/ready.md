@@ -4,4 +4,9 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | ready | not set | — | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
+| [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
+| [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | Darwin archives and provenance | ready | not set | — | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
+| [t-20261218-r29-quickstart-runtime-diagnostics](../tasks/t-20261218-r29-quickstart-runtime-diagnostics.md) | Qualify and explain Docker Quickstart startup failures | ready | normal | — | — | — |
