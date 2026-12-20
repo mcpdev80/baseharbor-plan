@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 3 |
-| review | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 0 |
-| queued | 26 |
-| waiting | 169 |
+| queued | 28 |
+| waiting | 167 |
 | backlog | 10 |
-| closed | 762 |
+| closed | 763 |
 
 ## Active
 
@@ -30,9 +30,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | Darwin builds on both arches | review | not set | mcpdev80 | [t-20261213-r29-backup-terminal-portability](../tasks/t-20261213-r29-backup-terminal-portability.md) | [baseharbor#2192](https://github.com/mcpdev80/baseharbor/pull/2192) |
+None.
 
 ## Waiting for resources
 
@@ -58,7 +56,7 @@ None.
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 5 open, 165 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 32 open, 5 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 31 open, 6 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))

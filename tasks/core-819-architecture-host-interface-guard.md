@@ -8,7 +8,7 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: ""
-kanban_lane: planned
+kanban_lane: queued
 kanban_summary: Publish the smallest shared host and observation interfaces needed by the adapters.
 kanban_status: planned
 kanban_title: 0429-002 · Minimal shared host contract
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-819 · Minimal shared host contract #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/architecture #kind/architecture
+- [ ] core-819 · Minimal shared host contract #task #release/v0-4-29 #status/planned #view/queued #area/architecture #kind/architecture
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
