@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 4 |
+| active | 6 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 3 |
+| ready | 1 |
 | queued | 24 |
 | waiting | 165 |
 | backlog | 10 |
@@ -25,6 +25,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
+| [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md) | Install verified Darwin CLI | active | not set | mcpdev80 | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |
+| [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md) | Update verified Darwin CLI | active | not set | mcpdev80 | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |
 | [t-20261217-r29-runtime-secret-scope](../tasks/t-20261217-r29-runtime-secret-scope.md) | Keep runtime credentials out of build environments | active | critical | mcpdev80 | — | [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189) |
 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | Use scoped authority for shared PostgreSQL backups | active | high | mcpdev80 | — | — |
 | [t-20261218-r29-quickstart-runtime-diagnostics](../tasks/t-20261218-r29-quickstart-runtime-diagnostics.md) | Qualify and explain Docker Quickstart startup failures | active | normal | mcpdev80 | — | — |
@@ -52,8 +54,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
-| [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md) | Install verified Darwin CLI | ready | not set | — | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |
-| [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md) | Update verified Darwin CLI | ready | not set | — | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |
 
 ## By release
 
