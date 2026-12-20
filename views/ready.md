@@ -7,4 +7,3 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
-| [t-20261218-r29-quickstart-runtime-diagnostics](../tasks/t-20261218-r29-quickstart-runtime-diagnostics.md) | Qualify and explain Docker Quickstart startup failures | ready | normal | — | — | — |
