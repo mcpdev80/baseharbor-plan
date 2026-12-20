@@ -1403,6 +1403,9 @@ def render(vault):
             head = re.sub(r"(?m)^kanban_followup_needed:.*$", 'kanban_followup_needed: ""', head, count=1)
         if "kanban_lane" in t["meta"]:
             head = re.sub(r"(?m)^kanban_lane:.*$", "kanban_lane: " + view_state(vault, t), head, count=1)
+        elif CARD_NUMBER.fullmatch(as_str(t["meta"].get("card_number"))) and view_state(vault, t) == "ready":
+            # Publish the same derived lane consumed by automation and shown on the board.
+            head = head.replace("\n---\n", "\nkanban_lane: ready\n---\n", 1)
         if "kanban_summary" in t["meta"]:
             head = re.sub(r"(?m)^kanban_summary:.*$", "kanban_summary: " + dump_value(kanban_summary(t)), head, count=1)
         new = head + apply_card(vault, t, apply_block(body, links_block(vault, t)))
