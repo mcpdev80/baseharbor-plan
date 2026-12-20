@@ -8,7 +8,7 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: ""
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Restore Darwin compilation for arm64 and amd64 by replacing the guided password source on Darwin after the terminal seam lands.…
 kanban_status: planned
 kanban_title: 0429-007 · Darwin builds on both arches
@@ -24,15 +24,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/bug
+- [ ] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-backup-terminal-portability](t-20261213-r29-backup-terminal-portability.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-backup-terminal-portability](t-20261213-r29-backup-terminal-portability.md)  

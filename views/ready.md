@@ -4,4 +4,6 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | Darwin builds on both arches | ready | not set | — | [t-20261213-r29-backup-terminal-portability](../tasks/t-20261213-r29-backup-terminal-portability.md) | — |
