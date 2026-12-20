@@ -10,12 +10,12 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 1 |
+| active | 2 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 2 |
-| queued | 27 |
+| queued | 26 |
 | waiting | 170 |
 | backlog | 10 |
 | closed | 761 |
@@ -25,6 +25,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261125-hunt-v51-ambient-test-env-leak](../tasks/t-20261125-hunt-v51-ambient-test-env-leak.md) | 0428-331 · Ambient os.Setenv leaks BASEHARBOR_* across tests (#1650 class) | active | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | [baseharbor#1968](https://github.com/mcpdev80/baseharbor/pull/1968) |
+| [t-20261213-r29-backup-terminal-portability](../tasks/t-20261213-r29-backup-terminal-portability.md) | Portable backup terminal control | active | not set | mcpdev80 | — | [baseharbor#2186](https://github.com/mcpdev80/baseharbor/pull/2186) |
 
 ## Ready for review
 
