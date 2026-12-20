@@ -15,7 +15,7 @@ kanban_title: 0429-033 · Scoped PostgreSQL backup
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2191"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -27,6 +27,7 @@ evidence: []
 - [ ] t-20261217-r29-shared-postgres-backup-authority · Use scoped authority for shared PostgreSQL backups #task #release/v0-4-29 #status/active #view/active #area/backup #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2191](https://github.com/mcpdev80/baseharbor/pull/2191)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261218-r29-existing-postgres-upgrade-restore](t-20261218-r29-existing-postgres-upgrade-restore.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2191](https://github.com/mcpdev80/baseharbor/pull/2191)  
 **Source:** 
 <!-- /generated:links -->
 
