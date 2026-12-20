@@ -69,7 +69,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [core-885](../tasks/core-885-macos-signing-notarization.md) | macOS: signing and notarization | backlog | not set | — | — | — |
 | [core-886](../tasks/core-886-macos-keychain-trust-dev-remote.md) | macOS: Keychain trust and developer remote access | backlog | not set | — | — | — |
 | [t-20261213-r29-backup-terminal-portability](../tasks/t-20261213-r29-backup-terminal-portability.md) | Portable backup terminal control | accepted | not set | mcpdev80 | — | [baseharbor#2186](https://github.com/mcpdev80/baseharbor/pull/2186) |
-| [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | Darwin archives and provenance | ready | not set | — | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
+| [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | Darwin archives and provenance | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
 | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | Darwin native host adapter | waiting | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) (open) | — |
 | [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md) | Install verified Darwin CLI | waiting | not set | — | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) (open) | — |
 | [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md) | Update verified Darwin CLI | waiting | not set | — | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) (open) | — |
