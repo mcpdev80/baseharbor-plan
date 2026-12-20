@@ -17,6 +17,7 @@ evidence: []
 card_short_title: "Darwin archives and provenance"
 depends_on: [core-882]
 kanban_title: 0429-022 · Darwin archives and provenance
+kanban_lane: ready
 ---
 
 - [ ] t-20261213-r29-darwin-distribution · Darwin archives and provenance #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
