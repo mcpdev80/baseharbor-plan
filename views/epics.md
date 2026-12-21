@@ -59,7 +59,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | review | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | [baseharbor#2194](https://github.com/mcpdev80/baseharbor/pull/2194) |
+| [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | [baseharbor#2194](https://github.com/mcpdev80/baseharbor/pull/2194) |
 | [core-820](../tasks/core-820-linux-host-adapters-regressions.md) | Linux paths and browser | waiting | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) (open) | — |
 | [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md) | WSL2 Dev Local journey | waiting | not set | — | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md) (open), [core-820](../tasks/core-820-linux-host-adapters-regressions.md) (open), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md) (open), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
 | [core-822](../tasks/core-822-macos-darwin-adapters.md) | Darwin Docker Desktop adapter | waiting | not set | — | [t-20261213-r29-docker-desktop-probe](../tasks/t-20261213-r29-docker-desktop-probe.md) (open), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
