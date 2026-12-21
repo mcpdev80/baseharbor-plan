@@ -14,7 +14,7 @@ kanban_status: active
 kanban_title: 0429-002 · Minimal shared host contract
 depends_on: [core-882]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2194"]
 sources: ["mcpdev80/baseharbor#819"]
 source_updated: "2026-10-15T16:50:35Z"
 labels: [kind/architecture, area/runtime, area/compatibility]
@@ -26,6 +26,7 @@ evidence: []
 - [ ] core-819 · Minimal shared host contract #task #release/v0-4-29 #status/active #view/active #area/architecture #kind/architecture
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2194](https://github.com/mcpdev80/baseharbor/pull/2194)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](t-20261213-r29-linux-host-trust.md), [t-20261213-r29-platform-conformance](t-20261213-r29-platform-conformance.md), [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2194](https://github.com/mcpdev80/baseharbor/pull/2194)  
 **Source:** [baseharbor#819](https://github.com/mcpdev80/baseharbor/issues/819)
 <!-- /generated:links -->
 

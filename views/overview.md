@@ -24,7 +24,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
+| [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | [baseharbor#2194](https://github.com/mcpdev80/baseharbor/pull/2194) |
 | [t-20261218-r29-existing-postgres-upgrade-restore](../tasks/t-20261218-r29-existing-postgres-upgrade-restore.md) | Prove PostgreSQL upgrade and restore for an adopted app | active | normal | mcpdev80 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | — |
 
 ## Ready for review
