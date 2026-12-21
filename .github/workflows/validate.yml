@@ -3,7 +3,7 @@ name: Validate planning
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, "automation/lane-sync-*", "automation/done-*"]
   workflow_dispatch:
 
 permissions:

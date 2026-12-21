@@ -1431,6 +1431,16 @@ def acceptance_base(root, explicit):
     if event_file and workspace and root == pathlib.Path(workspace).resolve():
         event = json.loads(pathlib.Path(event_file).read_text(encoding="utf-8"))
         base = (event.get("pull_request") or {}).get("base", {}).get("sha") or event.get("before")
+        ref = event.get("ref") or ""
+        if (os.environ.get("GITHUB_EVENT_NAME") == "push"
+                and re.fullmatch(r"refs/heads/automation/(?:lane-sync|done)-[0-9a-z-]+", ref)):
+            vault = Vault(root)
+            vault.git("fetch", "--quiet", "--no-tags", "--depth=1", "origin", "refs/heads/main")
+            base = vault.git("rev-parse", "FETCH_HEAD").strip()
+            vault.git("fetch", "--quiet", "--no-tags", "--deepen=1", "origin", ref)
+            parent = vault.git("rev-list", "--parents", "-1", "HEAD").split()
+            if len(parent) != 2 or parent[1] != base:
+                raise ValueError("Plan candidate is not a single commit on current main")
         if base:
             if not re.fullmatch(r"[a-f0-9]{40}", base) or base == "0" * 40:
                 raise ValueError("invalid GitHub acceptance base")
