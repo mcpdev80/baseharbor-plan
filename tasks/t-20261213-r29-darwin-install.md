@@ -7,27 +7,29 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
+kanban_status: closed
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2197"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2197"]
 card_short_title: "Install verified Darwin CLI"
 depends_on: [t-20261213-r29-darwin-distribution]
 kanban_title: 0429-023 · Install verified Darwin CLI
-kanban_lane: review
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2197@f06398723da33c39079a1440f37ac7280d0b089a"]
 ---
 
-- [ ] t-20261213-r29-darwin-install · Install verified Darwin CLI #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
+- [x] t-20261213-r29-darwin-install · Install verified Darwin CLI #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2197](https://github.com/mcpdev80/baseharbor/pull/2197)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2197)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
