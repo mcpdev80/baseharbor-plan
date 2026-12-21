@@ -8,32 +8,33 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
+kanban_status: review
 depends_on: [core-819]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2206"]
 sources: []
 blocker: ""
 resolution: ""
 evidence: []
 kanban_title: 0429-028 · Linux host trust adapter
-kanban_lane: active
+kanban_lane: review
 ---
 
-- [ ] t-20261213-r29-linux-host-trust · Linux host trust adapter #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
+- [ ] t-20261213-r29-linux-host-trust · Linux host trust adapter #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2206](https://github.com/mcpdev80/baseharbor/pull/2206)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2206](https://github.com/mcpdev80/baseharbor/pull/2206)  
 **Source:** 
 <!-- /generated:links -->
 
