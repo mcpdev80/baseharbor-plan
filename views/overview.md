@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 4 |
+| active | 8 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 5 |
+| ready | 1 |
 | queued | 24 |
 | waiting | 157 |
 | backlog | 10 |
@@ -25,7 +25,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-820](../tasks/core-820-linux-host-adapters-regressions.md) | Linux paths and browser | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | Darwin native host adapter | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 | [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md) | Linux capacity observation | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md) | Linux host trust adapter | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md) | Platform conformance CI | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | Local Quadlet executor seam | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md) | WSL2 detection and capacity | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 | [t-20261218-r29-existing-postgres-upgrade-restore](../tasks/t-20261218-r29-existing-postgres-upgrade-restore.md) | Prove PostgreSQL upgrade and restore for an adopted app | active | normal | mcpdev80 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | — |
 
@@ -52,10 +56,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
-| [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | Darwin native host adapter | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
-| [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md) | Linux host trust adapter | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
-| [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md) | Platform conformance CI | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
-| [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | Local Quadlet executor seam | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 
 ## By release
 
