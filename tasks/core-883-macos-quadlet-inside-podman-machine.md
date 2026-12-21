@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-podman-machine-discovery](t-20261213-r29-podman-machine-discovery.md)  
+    **Needs:** [t-20261213-r29-podman-machine-discovery](t-20261213-r29-podman-machine-discovery.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
