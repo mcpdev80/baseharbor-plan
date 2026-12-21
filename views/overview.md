@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 1 |
+| active | 2 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 2 |
+| ready | 1 |
 | queued | 24 |
 | waiting | 164 |
 | backlog | 10 |
@@ -25,6 +25,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
+| [t-20261218-r29-existing-postgres-upgrade-restore](../tasks/t-20261218-r29-existing-postgres-upgrade-restore.md) | Prove PostgreSQL upgrade and restore for an adopted app | active | normal | mcpdev80 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | — |
 
 ## Ready for review
 
@@ -49,7 +50,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
-| [t-20261218-r29-existing-postgres-upgrade-restore](../tasks/t-20261218-r29-existing-postgres-upgrade-restore.md) | Prove PostgreSQL upgrade and restore for an adopted app | ready | normal | — | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | — |
 
 ## By release
 
