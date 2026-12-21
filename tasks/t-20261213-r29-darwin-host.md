@@ -7,7 +7,7 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
+kanban_status: active
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2207"]
 sources: []
@@ -17,17 +17,17 @@ evidence: []
 card_short_title: "Darwin native host adapter"
 depends_on: [core-819]
 kanban_title: 0429-021 · Darwin native host adapter
-kanban_lane: review
+kanban_lane: active
 ---
 
-- [ ] t-20261213-r29-darwin-host · Darwin native host adapter #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
+- [ ] t-20261213-r29-darwin-host · Darwin native host adapter #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2207](https://github.com/mcpdev80/baseharbor/pull/2207)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
