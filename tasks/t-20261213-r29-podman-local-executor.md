@@ -7,9 +7,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
+kanban_status: review
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2203"]
 sources: []
 blocker: ""
 resolution: ""
@@ -17,23 +17,24 @@ evidence: []
 card_short_title: "Local Quadlet executor seam"
 depends_on: [core-819]
 kanban_title: 0429-018 · Local Quadlet executor seam
-kanban_lane: active
+kanban_lane: review
 ---
 
-- [ ] t-20261213-r29-podman-local-executor · Local Quadlet executor seam #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
+- [ ] t-20261213-r29-podman-local-executor · Local Quadlet executor seam #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2203](https://github.com/mcpdev80/baseharbor/pull/2203)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
 **Required by:** [core-883](core-883-macos-quadlet-inside-podman-machine.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2203](https://github.com/mcpdev80/baseharbor/pull/2203)  
 **Source:** 
 <!-- /generated:links -->
 
