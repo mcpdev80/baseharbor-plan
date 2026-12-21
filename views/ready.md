@@ -7,5 +7,3 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
-| [t-20261213-r29-docker-desktop-probe](../tasks/t-20261213-r29-docker-desktop-probe.md) | Docker Desktop VM proof | ready | not set | — | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | — |
-| [t-20261213-r29-podman-machine-discovery](../tasks/t-20261213-r29-podman-machine-discovery.md) | Podman Machine endpoint proof | ready | not set | — | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | — |
