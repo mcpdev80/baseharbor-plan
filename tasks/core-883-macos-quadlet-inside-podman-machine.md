@@ -58,6 +58,8 @@ Hosted Darwin fixtures prove that known owned VM endpoints receive the exact exi
 
 Existing targeted GitHub-hosted Darwin adapter check and existing Linux rootless Podman regression. No hosted Mac runtime VM.
 
+Use the GitHub-hosted `macos-15` runner for the Darwin fixture checks. Do not start a runtime VM there.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

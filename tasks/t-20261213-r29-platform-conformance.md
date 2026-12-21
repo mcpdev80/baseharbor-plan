@@ -54,6 +54,8 @@ Run only targeted Mac/Windows host-specific conformance on GitHub Actions. Prove
 
 Existing planning/PR CI for harness regressions and existing trusted execution for real runtime lanes.
 
+Use GitHub-hosted `macos-15` for native Darwin conformance; retain separate platform evidence and existing trusted execution for real runtime checks.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

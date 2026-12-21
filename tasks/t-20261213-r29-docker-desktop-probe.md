@@ -54,6 +54,8 @@ D1/D2 tests reject mismatched or stopped VM, unsafe host path/socket access and 
 
 Existing provider conformance and targeted trusted Docker Desktop smoke.
 
+Use the GitHub-hosted `macos-15` runner for targeted Darwin provider fixtures when applicable. It does not replace the separately trusted real Docker Desktop smoke.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

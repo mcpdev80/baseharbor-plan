@@ -54,6 +54,8 @@ Native arm64 conformance tests exercise paths, permissions, browser and manual t
 
 Existing hosted Darwin conformance; neither cross-build nor native adapter tests prove runtime support.
 
+Use the GitHub-hosted `macos-15` runner for native Darwin host conformance.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

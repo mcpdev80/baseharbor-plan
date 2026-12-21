@@ -54,6 +54,8 @@ Test arm64/amd64 selection, checksum and provenance handling via the existing tr
 
 Existing updater tests and one scoped GitHub Actions candidate update on a clean compatible runner under the ten-minute job cap; no publication.
 
+Run the clean candidate self-update on GitHub Actions with `runs-on: macos-15`. An unsupported runner label requires a workflow correction in the existing implementation PR, not retries of the same job.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

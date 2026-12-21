@@ -50,6 +50,8 @@ Own the provider-specific Podman Machine observation and fixture files, not comm
 
 Hosted Darwin fixtures prove correct selection and reject missing/stopped machine, unknown or mismatched ownership/endpoint and unsafe sharing with actionable errors. No live Mac or runtime support claim. Existing focused Darwin CI.
 
+Use the GitHub-hosted `macos-15` runner for native Darwin provider discovery fixtures.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules). Own one implementation PR and its existing CI flow.

@@ -58,6 +58,8 @@ On hosted macOS Actions, exercise Darwin-side command selection, endpoint parsin
 
 Existing targeted GitHub-hosted Darwin adapter/conformance job; five-minute target, ten-minute cap. No runtime VM or full suite.
 
+Use the GitHub-hosted `macos-15` runner for the targeted native Darwin adapter checks.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).

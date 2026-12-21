@@ -58,6 +58,8 @@ Record the exact candidate, OS, architecture, engine where available, runner, jo
 
 One existing GitHub Actions qualification flow on the frozen candidate. Broad Linux suite; Mac/Windows targeted jobs only, ten-minute cap each. No dedicated Mac runner job required for v0.4.29.
 
+Record `macos-15` as the GitHub-hosted arm64 runner for native macOS evidence. Keep cross-build and native evidence separate.
+
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).
