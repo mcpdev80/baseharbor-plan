@@ -8,9 +8,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: review
 kanban_summary: Publish the smallest shared host and observation interfaces needed by the adapters.
-kanban_status: active
+kanban_status: review
 kanban_title: 0429-002 · Minimal shared host contract
 depends_on: [core-882]
 repos: [mcpdev80/baseharbor]
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-819 · Minimal shared host contract #task #release/v0-4-29 #status/active #view/active #area/architecture #kind/architecture
+- [ ] core-819 · Minimal shared host contract #task #release/v0-4-29 #status/review #view/review #area/architecture #kind/architecture
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2194](https://github.com/mcpdev80/baseharbor/pull/2194)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
