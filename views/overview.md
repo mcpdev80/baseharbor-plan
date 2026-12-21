@@ -25,7 +25,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
-| [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md) | Install verified Darwin CLI | active | not set | mcpdev80 | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |
+| [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md) | Install verified Darwin CLI | active | not set | mcpdev80 | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | [baseharbor#2197](https://github.com/mcpdev80/baseharbor/pull/2197) |
 | [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md) | Update verified Darwin CLI | active | not set | mcpdev80 | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | [baseharbor#2196](https://github.com/mcpdev80/baseharbor/pull/2196) |
 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | Use scoped authority for shared PostgreSQL backups | active | high | mcpdev80 | — | [baseharbor#2191](https://github.com/mcpdev80/baseharbor/pull/2191) |
 

@@ -9,7 +9,7 @@ parent: core-818
 owner: "mcpdev80"
 kanban_status: active
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2197"]
 sources: []
 blocker: ""
 resolution: ""
@@ -23,6 +23,7 @@ kanban_lane: active
 - [ ] t-20261213-r29-darwin-install · Install verified Darwin CLI #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2197](https://github.com/mcpdev80/baseharbor/pull/2197)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -33,7 +34,7 @@ kanban_lane: active
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2197](https://github.com/mcpdev80/baseharbor/pull/2197)  
 **Source:** 
 <!-- /generated:links -->
 
