@@ -6,4 +6,11 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [core-820](../tasks/core-820-linux-host-adapters-regressions.md) | Linux paths and browser | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
+| [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | Darwin native host adapter | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md) | Linux capacity observation | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md) | Linux host trust adapter | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md) | Platform conformance CI | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | Local Quadlet executor seam | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
+| [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md) | WSL2 detection and capacity | ready | not set | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
