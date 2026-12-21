@@ -7,10 +7,10 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: Native Linux state paths and browser launching use the shared host boundary with unchanged outcomes.
-kanban_status: planned
+kanban_status: active
 kanban_title: 0429-003 · Linux paths and browser
 depends_on: [core-819]
 repos: [mcpdev80/baseharbor]
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-820 · Linux paths and browser #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
+- [ ] core-820 · Linux paths and browser #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-823](core-823-tests-platform-conformance-support.md), [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** [baseharbor#820](https://github.com/mcpdev80/baseharbor/issues/820)
