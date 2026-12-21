@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 5 |
-| review | 0 |
+| active | 4 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -27,12 +27,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
 | [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md) | Install verified Darwin CLI | active | not set | mcpdev80 | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | — |
 | [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md) | Update verified Darwin CLI | active | not set | mcpdev80 | [t-20261213-r29-darwin-distribution](../tasks/t-20261213-r29-darwin-distribution.md) | [baseharbor#2196](https://github.com/mcpdev80/baseharbor/pull/2196) |
-| [t-20261217-r29-runtime-secret-scope](../tasks/t-20261217-r29-runtime-secret-scope.md) | Keep runtime credentials out of build environments | active | critical | mcpdev80 | — | [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189) |
 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | Use scoped authority for shared PostgreSQL backups | active | high | mcpdev80 | — | [baseharbor#2191](https://github.com/mcpdev80/baseharbor/pull/2191) |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261217-r29-runtime-secret-scope](../tasks/t-20261217-r29-runtime-secret-scope.md) | Keep runtime credentials out of build environments | review | critical | mcpdev80 | — | [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189) |
 
 ## Waiting for resources
 
