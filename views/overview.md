@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 7 |
-| review | 1 |
+| active | 6 |
+| review | 2 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -28,7 +28,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | Darwin native host adapter | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 | [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md) | Linux capacity observation | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 | [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md) | Linux host trust adapter | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
-| [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md) | Platform conformance CI | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | [baseharbor#2205](https://github.com/mcpdev80/baseharbor/pull/2205) |
 | [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | Local Quadlet executor seam | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
 | [t-20261218-r29-existing-postgres-upgrade-restore](../tasks/t-20261218-r29-existing-postgres-upgrade-restore.md) | Prove PostgreSQL upgrade and restore for an adopted app | active | normal | mcpdev80 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | — |
 
@@ -36,6 +35,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md) | Platform conformance CI | review | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | [baseharbor#2205](https://github.com/mcpdev80/baseharbor/pull/2205) |
 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md) | WSL2 detection and capacity | review | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | [baseharbor#2202](https://github.com/mcpdev80/baseharbor/pull/2202) |
 
 ## Waiting for resources
