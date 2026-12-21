@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Complete native backups for a bound shared PostgreSQL database without expanding application runtime privileges.
 kanban_title: 0429-033 · Scoped PostgreSQL backup
 priority: high
@@ -19,19 +19,21 @@ prs: ["mcpdev80/baseharbor#2191"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
+resolution: "accepted"
 early: true
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2191"]
+merge_heads: ["mcpdev80/baseharbor#2191@c9e8c70bdf41c4115a54e4356e7797b35578b39a"]
 ---
 
-- [ ] t-20261217-r29-shared-postgres-backup-authority · Use scoped authority for shared PostgreSQL backups #task #release/v0-4-29 #status/review #view/review #area/backup #kind/bug
+- [x] t-20261217-r29-shared-postgres-backup-authority · Use scoped authority for shared PostgreSQL backups #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/backup #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2191](https://github.com/mcpdev80/baseharbor/pull/2191)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2191)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
 **Required by:** [t-20261218-r29-existing-postgres-upgrade-restore](t-20261218-r29-existing-postgres-upgrade-restore.md)  

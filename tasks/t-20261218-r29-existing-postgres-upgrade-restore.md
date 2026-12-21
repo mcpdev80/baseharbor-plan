@@ -9,7 +9,7 @@ version: ""
 parent: v0.4.29
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Show what happens to existing PostgreSQL data when the contract of a running app changes between two supported versions. Make…
 kanban_title: "0429-037 · Postgres upgrade and restore"
 priority: normal
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261218-r29-existing-postgres-upgrade-restore · Prove PostgreSQL upgrade and restore for an adopted app #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/backup #kind/acceptance
+- [ ] t-20261218-r29-existing-postgres-upgrade-restore · Prove PostgreSQL upgrade and restore for an adopted app #task #release/v0-4-29 #status/planned #view/ready #area/backup #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261217-r29-shared-postgres-backup-authority](t-20261217-r29-shared-postgres-backup-authority.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261217-r29-shared-postgres-backup-authority](t-20261217-r29-shared-postgres-backup-authority.md)  
 **Owner:** unassigned  
