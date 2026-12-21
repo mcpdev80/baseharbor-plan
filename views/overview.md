@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 2 |
-| review | 0 |
+| active | 1 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -25,11 +25,12 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | Minimal shared host contract | active | not set | mcpdev80 | [core-882](../tasks/core-882-macos-fix-darwin-builds-build-vet.md) | — |
-| [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | Use scoped authority for shared PostgreSQL backups | active | high | mcpdev80 | — | [baseharbor#2191](https://github.com/mcpdev80/baseharbor/pull/2191) |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | Use scoped authority for shared PostgreSQL backups | review | high | mcpdev80 | — | [baseharbor#2191](https://github.com/mcpdev80/baseharbor/pull/2191) |
 
 ## Waiting for resources
 
