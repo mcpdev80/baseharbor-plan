@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 5 |
-| review | 0 |
+| active | 4 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -25,14 +25,15 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-820](../tasks/core-820-linux-host-adapters-regressions.md) | Linux paths and browser | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | — |
-| [t-20261213-r29-docker-desktop-probe](../tasks/t-20261213-r29-docker-desktop-probe.md) | Docker Desktop VM proof | active | not set | mcpdev80 | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | — |
 | [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md) | Platform conformance CI | active | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | [baseharbor#2205](https://github.com/mcpdev80/baseharbor/pull/2205) |
 | [t-20261213-r29-podman-machine-discovery](../tasks/t-20261213-r29-podman-machine-discovery.md) | Podman Machine endpoint proof | active | not set | mcpdev80 | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | — |
 | [t-20261218-r29-existing-postgres-upgrade-restore](../tasks/t-20261218-r29-existing-postgres-upgrade-restore.md) | Prove PostgreSQL upgrade and restore for an adopted app | active | normal | mcpdev80 | [t-20261217-r29-shared-postgres-backup-authority](../tasks/t-20261217-r29-shared-postgres-backup-authority.md) | — |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261213-r29-docker-desktop-probe](../tasks/t-20261213-r29-docker-desktop-probe.md) | Docker Desktop VM proof | review | not set | mcpdev80 | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | [baseharbor#2211](https://github.com/mcpdev80/baseharbor/pull/2211) |
 
 ## Waiting for resources
 

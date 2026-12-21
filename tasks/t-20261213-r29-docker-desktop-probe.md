@@ -7,9 +7,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
+kanban_status: review
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2211"]
 sources: []
 blocker: ""
 resolution: ""
@@ -17,23 +17,24 @@ evidence: []
 card_short_title: "Docker Desktop VM proof"
 depends_on: [t-20261213-r29-darwin-host]
 kanban_title: 0429-025 · Docker Desktop VM proof
-kanban_lane: active
+kanban_lane: review
 ---
 
-- [ ] t-20261213-r29-docker-desktop-probe · Docker Desktop VM proof #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
+- [ ] t-20261213-r29-docker-desktop-probe · Docker Desktop VM proof #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2211](https://github.com/mcpdev80/baseharbor/pull/2211)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md)  
 **Required by:** [core-822](core-822-macos-darwin-adapters.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2211](https://github.com/mcpdev80/baseharbor/pull/2211)  
 **Source:** 
 <!-- /generated:links -->
 
