@@ -8,9 +8,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_lane: review
+kanban_lane: closed
 kanban_summary: Verify the provider-internal Podman Machine adapter contract on hosted Darwin while preserving the existing Linux Quadlet…
-kanban_status: review
+kanban_status: closed
 kanban_title: 0429-008 · Darwin Podman Machine adapter
 depends_on: [t-20261213-r29-podman-local-executor, t-20261213-r29-darwin-host, t-20261114-r28-cli-command-semantics, t-20261213-r29-podman-machine-discovery]
 repos: [mcpdev80/baseharbor]
@@ -19,18 +19,20 @@ sources: ["mcpdev80/baseharbor#883"]
 source_updated: "2026-10-15T16:49:24Z"
 labels: [kind/feature, area/runtime, area/compatibility]
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2215"]
+merge_heads: ["mcpdev80/baseharbor#2215@b0695e46db4486f4f9250a7fc955ad3b2eaafea1"]
 ---
 
-- [ ] core-883 · Darwin Podman Machine adapter #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
+- [x] core-883 · Darwin Podman Machine adapter #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2215](https://github.com/mcpdev80/baseharbor/pull/2215)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2215)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md), [t-20261213-r29-podman-machine-discovery](t-20261213-r29-podman-machine-discovery.md)  
