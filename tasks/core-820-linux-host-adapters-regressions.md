@@ -14,7 +14,7 @@ kanban_status: active
 kanban_title: 0429-003 · Linux paths and browser
 depends_on: [core-819]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2208]
 sources: ["mcpdev80/baseharbor#820"]
 source_updated: "2026-10-15T16:50:29Z"
 labels: [kind/feature, area/runtime, area/compatibility]
@@ -26,6 +26,7 @@ evidence: []
 - [ ] core-820 · Linux paths and browser #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2208](https://github.com/mcpdev80/baseharbor/pull/2208)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-823](core-823-tests-platform-conformance-support.md), [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2208](https://github.com/mcpdev80/baseharbor/pull/2208)  
 **Source:** [baseharbor#820](https://github.com/mcpdev80/baseharbor/issues/820)
 <!-- /generated:links -->
 

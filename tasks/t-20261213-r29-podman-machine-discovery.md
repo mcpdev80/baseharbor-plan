@@ -11,7 +11,7 @@ owner: "mcpdev80"
 kanban_status: active
 depends_on: [t-20261213-r29-darwin-host]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2210]
 sources: []
 blocker: ""
 resolution: ""
@@ -23,6 +23,7 @@ kanban_lane: active
 - [ ] t-20261213-r29-podman-machine-discovery · Podman Machine endpoint proof #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2210](https://github.com/mcpdev80/baseharbor/pull/2210)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -33,7 +34,7 @@ kanban_lane: active
 **Required by:** [core-883](core-883-macos-quadlet-inside-podman-machine.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2210](https://github.com/mcpdev80/baseharbor/pull/2210)  
 **Source:** 
 <!-- /generated:links -->
 
