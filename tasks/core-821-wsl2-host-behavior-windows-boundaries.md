@@ -7,10 +7,10 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: "A user can install the Linux CLI in genuine WSL2, run one Dev Local application and remove only its resources."
-kanban_status: planned
+kanban_status: active
 kanban_title: 0429-004 · WSL2 Dev Local journey
 depends_on: [t-20261213-r29-wsl-detection, core-820, t-20261213-r29-linux-capacity, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-821 · WSL2 Dev Local journey #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
+- [ ] core-821 · WSL2 Dev Local journey #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** [baseharbor#821](https://github.com/mcpdev80/baseharbor/issues/821)
