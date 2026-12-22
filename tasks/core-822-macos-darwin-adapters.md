@@ -8,9 +8,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_lane: review
+kanban_lane: closed
 kanban_summary: Qualify the Darwin Docker Desktop adapter behavior that hosted macOS CI can exercise without starting a runtime VM.
-kanban_status: review
+kanban_status: closed
 kanban_title: 0429-005 · Darwin Docker Desktop adapter
 depends_on: [t-20261213-r29-docker-desktop-probe, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
@@ -19,18 +19,20 @@ sources: ["mcpdev80/baseharbor#822"]
 source_updated: "2026-10-15T16:50:17Z"
 labels: [kind/feature, area/runtime, area/compatibility]
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2217"]
+merge_heads: ["mcpdev80/baseharbor#2217@aaa0b8e571a2aac5bc47b370767c571e029b20e6"]
 ---
 
-- [ ] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
+- [x] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2217](https://github.com/mcpdev80/baseharbor/pull/2217)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2217)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
