@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 1 |
-| review | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
 | queued | 24 |
 | waiting | 151 |
 | backlog | 10 |
-| closed | 783 |
+| closed | 784 |
 
 ## Active
 
@@ -28,9 +28,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md) | WSL2 Dev Local journey | review | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | [baseharbor#2214](https://github.com/mcpdev80/baseharbor/pull/2214) |
+None.
 
 ## Waiting for resources
 
@@ -58,7 +56,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 4 open, 166 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 12 open, 25 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 11 open, 26 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
