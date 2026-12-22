@@ -8,14 +8,14 @@ release: v0.4.29
 version: ""
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Show what happens to existing PostgreSQL data when the contract of a running app changes between two supported versions. Make…
 kanban_title: "0429-037 · Postgres upgrade and restore"
 priority: normal
 depends_on: [t-20261217-r29-shared-postgres-backup-authority]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2201"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,18 +23,19 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261218-r29-existing-postgres-upgrade-restore · Prove PostgreSQL upgrade and restore for an adopted app #task #release/v0-4-29 #status/active #view/active #area/backup #kind/acceptance
+- [ ] t-20261218-r29-existing-postgres-upgrade-restore · Prove PostgreSQL upgrade and restore for an adopted app #task #release/v0-4-29 #status/review #view/review #area/backup #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
+    **PR:** [baseharbor#2201](https://github.com/mcpdev80/baseharbor/pull/2201)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261217-r29-shared-postgres-backup-authority](t-20261217-r29-shared-postgres-backup-authority.md)  
 **Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2201](https://github.com/mcpdev80/baseharbor/pull/2201)  
 **Source:** 
 <!-- /generated:links -->
 
