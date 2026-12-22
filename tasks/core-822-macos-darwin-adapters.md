@@ -8,7 +8,7 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: ""
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Qualify the Darwin Docker Desktop adapter behavior that hosted macOS CI can exercise without starting a runtime VM.
 kanban_status: planned
 kanban_title: 0429-005 · Darwin Docker Desktop adapter
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [ ] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
