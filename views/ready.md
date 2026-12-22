@@ -6,5 +6,4 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-883](../tasks/core-883-macos-quadlet-inside-podman-machine.md) | Darwin Podman Machine adapter | ready | not set | — | [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md), [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md), [t-20261213-r29-podman-machine-discovery](../tasks/t-20261213-r29-podman-machine-discovery.md) | — |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |

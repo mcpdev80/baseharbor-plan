@@ -7,10 +7,10 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: Verify the provider-internal Podman Machine adapter contract on hosted Darwin while preserving the existing Linux Quadlet…
-kanban_status: planned
+kanban_status: active
 kanban_title: 0429-008 · Darwin Podman Machine adapter
 depends_on: [t-20261213-r29-podman-local-executor, t-20261213-r29-darwin-host, t-20261114-r28-cli-command-semantics, t-20261213-r29-podman-machine-discovery]
 repos: [mcpdev80/baseharbor]
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-883 · Darwin Podman Machine adapter #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
+- [ ] core-883 · Darwin Podman Machine adapter #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md), [t-20261213-r29-podman-machine-discovery](t-20261213-r29-podman-machine-discovery.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** [baseharbor#883](https://github.com/mcpdev80/baseharbor/issues/883)

@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 3 |
+| active | 4 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 2 |
+| ready | 1 |
 | queued | 24 |
 | waiting | 152 |
 | backlog | 10 |
@@ -25,6 +25,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md) | WSL2 Dev Local journey | active | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
+| [core-883](../tasks/core-883-macos-quadlet-inside-podman-machine.md) | Darwin Podman Machine adapter | active | not set | mcpdev80 | [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md), [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md), [t-20261213-r29-podman-machine-discovery](../tasks/t-20261213-r29-podman-machine-discovery.md) | — |
 | [t-20261213-r29-docker-desktop-probe](../tasks/t-20261213-r29-docker-desktop-probe.md) | Docker Desktop VM proof | active | not set | mcpdev80 | [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md) | [baseharbor#2211](https://github.com/mcpdev80/baseharbor/pull/2211) |
 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | WSL2 Dev Remote journey | active | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
 
@@ -50,7 +51,6 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-883](../tasks/core-883-macos-quadlet-inside-podman-machine.md) | Darwin Podman Machine adapter | ready | not set | — | [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md), [t-20261213-r29-darwin-host](../tasks/t-20261213-r29-darwin-host.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md), [t-20261213-r29-podman-machine-discovery](../tasks/t-20261213-r29-podman-machine-discovery.md) | — |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
 
 ## By release
