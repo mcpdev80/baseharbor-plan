@@ -8,13 +8,13 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: review
 kanban_summary: Qualify the Darwin Docker Desktop adapter behavior that hosted macOS CI can exercise without starting a runtime VM.
-kanban_status: active
+kanban_status: review
 kanban_title: 0429-005 · Darwin Docker Desktop adapter
 depends_on: [t-20261213-r29-docker-desktop-probe, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2217"]
 sources: ["mcpdev80/baseharbor#822"]
 source_updated: "2026-10-15T16:50:17Z"
 labels: [kind/feature, area/runtime, area/compatibility]
@@ -23,20 +23,21 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
+- [ ] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2217](https://github.com/mcpdev80/baseharbor/pull/2217)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2217](https://github.com/mcpdev80/baseharbor/pull/2217)  
 **Source:** [baseharbor#822](https://github.com/mcpdev80/baseharbor/issues/822)
 <!-- /generated:links -->
 

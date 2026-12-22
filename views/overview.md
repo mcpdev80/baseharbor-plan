@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 2 |
-| review | 1 |
+| active | 1 |
+| review | 2 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -24,7 +24,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-822](../tasks/core-822-macos-darwin-adapters.md) | Darwin Docker Desktop adapter | active | not set | mcpdev80 | [t-20261213-r29-docker-desktop-probe](../tasks/t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | WSL2 Dev Remote journey | active | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
 
 ## Ready for review
@@ -32,6 +31,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md) | WSL2 Dev Local journey | review | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | [baseharbor#2214](https://github.com/mcpdev80/baseharbor/pull/2214) |
+| [core-822](../tasks/core-822-macos-darwin-adapters.md) | Darwin Docker Desktop adapter | review | not set | mcpdev80 | [t-20261213-r29-docker-desktop-probe](../tasks/t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | [baseharbor#2217](https://github.com/mcpdev80/baseharbor/pull/2217) |
 
 ## Waiting for resources
 
