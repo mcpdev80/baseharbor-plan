@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 2 |
-| review | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 1 |
+| ready | 3 |
 | queued | 24 |
-| waiting | 155 |
+| waiting | 153 |
 | backlog | 10 |
-| closed | 778 |
+| closed | 779 |
 
 ## Active
 
@@ -29,9 +29,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [core-820](../tasks/core-820-linux-host-adapters-regressions.md) | Linux paths and browser | review | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | [baseharbor#2208](https://github.com/mcpdev80/baseharbor/pull/2208) |
+None.
 
 ## Waiting for resources
 
@@ -51,7 +49,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md) | WSL2 Dev Local journey | ready | not set | — | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
+| [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | WSL2 Dev Remote journey | ready | not set | — | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | — |
 
 ## By release
 
@@ -59,7 +59,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 4 open, 166 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 17 open, 20 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 16 open, 21 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))

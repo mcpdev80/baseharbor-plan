@@ -8,9 +8,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_lane: review
+kanban_lane: closed
 kanban_summary: Native Linux state paths and browser launching use the shared host boundary with unchanged outcomes.
-kanban_status: review
+kanban_status: closed
 kanban_title: 0429-003 · Linux paths and browser
 depends_on: [core-819]
 repos: [mcpdev80/baseharbor]
@@ -19,18 +19,20 @@ sources: ["mcpdev80/baseharbor#820"]
 source_updated: "2026-10-15T16:50:29Z"
 labels: [kind/feature, area/runtime, area/compatibility]
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2208"]
+merge_heads: ["mcpdev80/baseharbor#2208@e2ad1c18236ae7fba2e8707c5bdcf9b950cb3b1d"]
 ---
 
-- [ ] core-820 · Linux paths and browser #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
+- [x] core-820 · Linux paths and browser #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2208](https://github.com/mcpdev80/baseharbor/pull/2208)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2208)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
