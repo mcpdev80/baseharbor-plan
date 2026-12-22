@@ -14,7 +14,7 @@ kanban_status: active
 kanban_title: 0429-004 · WSL2 Dev Local journey
 depends_on: [t-20261213-r29-wsl-detection, core-820, t-20261213-r29-linux-capacity, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2214]
 sources: ["mcpdev80/baseharbor#821"]
 source_updated: "2026-10-15T16:50:23Z"
 labels: [kind/feature, area/runtime, area/compatibility]
@@ -26,6 +26,7 @@ evidence: []
 - [ ] core-821 · WSL2 Dev Local journey #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2214](https://github.com/mcpdev80/baseharbor/pull/2214)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2214](https://github.com/mcpdev80/baseharbor/pull/2214)  
 **Source:** [baseharbor#821](https://github.com/mcpdev80/baseharbor/issues/821)
 <!-- /generated:links -->
 
