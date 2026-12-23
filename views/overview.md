@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 0 |
-| review | 1 |
+| active | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -22,13 +22,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Active
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | WSL2 Dev Remote journey | active | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | [baseharbor#2216](https://github.com/mcpdev80/baseharbor/pull/2216) |
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | WSL2 Dev Remote journey | review | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | [baseharbor#2216](https://github.com/mcpdev80/baseharbor/pull/2216) |
+None.
 
 ## Waiting for resources
 
