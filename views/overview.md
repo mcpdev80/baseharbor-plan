@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 1 |
-| review | 0 |
+| active | 0 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 1 |
@@ -22,13 +22,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Active
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | WSL2 Remote scoped offboarding | active | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | [baseharbor#2219](https://github.com/mcpdev80/baseharbor/pull/2219) |
+None.
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | WSL2 Remote scoped offboarding | review | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | [baseharbor#2219](https://github.com/mcpdev80/baseharbor/pull/2219) |
 
 ## Waiting for resources
 
