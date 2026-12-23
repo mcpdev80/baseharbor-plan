@@ -99,3 +99,40 @@ authoritative maintained branches and applicable retention requirements before
 any removal. Keep active, maintained, immutable, evidence-bearing and otherwise
 unverified references. This inventory does not establish that all cleanup
 acceptance criteria are met; do not mark the card Done on this evidence alone.
+
+## Branch-by-branch disposition and dependency census — 2026-12-23 22:19 UTC
+
+Read-only GitHub branch/API snapshot with repository histories fetched without
+checkout. Compared current branch HEAD against merged PR HEAD and the
+verified merge commit's reachability from maintained main/develop. Protected,
+maintained, release, evidence and active PR branches were explicitly retained.
+Only a temporary named branch with an exact merged receipt older than seven
+days was classified a candidate for later removal; no branch was deleted.
+
+| Repository | Branches checked | Exact old merged temporary candidates | Kept (protected, active, recent or unclassified merged) | Deferred (no verified exact merge receipt) |
+| --- | ---: | ---: | ---: | ---: |
+| baseharbor | 264 | 0 | 5 | 259 |
+| baseharbor-demo | 182 | 91 | 59 | 32 |
+| baseharbor-plan | 214 | 0 | 1 | 213 |
+
+The PR inventory is bounded to the latest 1,000 records per repository.
+An unverified old branch is not evidence of unmerged code or grounds for
+deletion. The Demo candidates are still retained until their exact HEAD,
+current protection, ownership and evidence retention are checked immediately
+before an expressly authorized removal. Keep active #2219 and the release
+tracks. Prior four obsolete CI helper PR closures are documented above.
+Release housekeeping remains Ready; this is not Done acceptance.
+
+### Independent dependency preparation (0429-014)
+
+At this read BaseHarbor had one open product PR (#2219), no open Renovate PR;
+Demo and Plan had no open update PRs. [Dependency Dashboard #889](https://github.com/mcpdev80/baseharbor/issues/889)
+(updated 2026-12-23 03:24 UTC) reports a blocked grouped update PR
+[#2019](https://github.com/mcpdev80/baseharbor/pull/2019) (closed 2026-12-19)
+and a config migration recommendation. No grouped update was recreated.
+The dashboard includes patch/minor and major runtime/toolchain updates;
+do not implicitly accept a PostgreSQL major upgrade, a new runtime or
+CI-toolchain change from a grouped queue. Review actual affected pins,
+test requirements and any explicit exclusions before the post-update
+baseline is frozen. The updates stage retains its documented cleanup
+prerequisite; this census is independent preparation, not release acceptance.
