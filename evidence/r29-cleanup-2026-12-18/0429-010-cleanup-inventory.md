@@ -58,3 +58,44 @@ needs an explicit follow-up decision — not performed here.
 
 Verify the two stale 0.4.28 PRs (#1968, #1818) with their owners before any close/defer decision,
 and run the artifact-GC retention check against the 96 stale plan branches before any deletion.
+
+## Follow-up inventory — 2026-12-23 21:00 UTC
+
+Read-only verification; the December 18 census above is historical. No branch or
+tag was removed, no product PR was changed, and no release was promoted.
+
+| Repository | Verified main | Verified develop | Open PRs | Remote branches |
+| --- | --- | --- | --- | ---: |
+| baseharbor | `122186edd0d36ca7057b2e0aa729912ef5f0b9e6` | `ee038a6c8d817b3817823a38571bbebc001d4048` | [#2219](https://github.com/mcpdev80/baseharbor/pull/2219) | 264 |
+| baseharbor-demo | `7dc361ec559a3c44a40c40bf85910d4adaa6dfb3` | `d70b0b6d2ab5164e7112a4cda15460fe18e0abc6` | none | 182 |
+| baseharbor-plan | `8b492f5de2c35d871b840ce4dbb2f15ef2c96c6c` | not present | [#582](https://github.com/mcpdev80/baseharbor-plan/pull/582) (this inventory) | 215 |
+
+Previously open PRs, independently read back from GitHub:
+
+| PR | State | Disposition |
+| --- | --- | --- |
+| #2186 | merged at `f74980b5fea1c0c6b55d259a5cc2070873307c1f` | integrated; review branch retention separately |
+| #2185 | merged at `994b4a94941765d76ea66014c8b083fa5f5ac0ec` | integrated; review branch retention separately |
+| #1968 | merged at `a9c86b99e8def92109eeaa84b496e3e7e5cfcff5` | integrated; review branch retention separately |
+| #2019 | closed without merge | preserve unverified unique commits pending dependency-intake disposition |
+| #1818 | closed without merge | preserve unverified unique commits pending incorporation or explicit obsolescence evidence |
+| #2199, #2198, #2212, #2209 | closed without merge | obsolete helper PRs; no duplicate implementation or CI flow |
+
+The sole open product PR is the existing 0429-031 offboarding increment, head
+`f46183f67831bbd1262b450c95a4a791e04553c6`. Preserve its branch and worktree.
+Its [Trusted Plan](https://github.com/mcpdev80/baseharbor/actions/runs/51375968692/job/158732919591)
+fails. Do not retry the same unchanged check or treat a skipped journey as
+approval. Resolve the trusted coverage conflict through the existing reviewed
+policy and prove the required genuine WSL2 behavior without weakening checks.
+No executing worker was observed on the Orca host during this census.
+
+The release remains active; published roadmap shows 28 of 37 task cards accepted.
+The cleanup card is Ready, independent of 031. Remaining release gates are
+dependent on real acceptance and the existing release chain. The latest published
+product tag is v0.4.28.1. No release state changed.
+
+Remaining cleanup: classify the current remote branch heads against the
+authoritative maintained branches and applicable retention requirements before
+any removal. Keep active, maintained, immutable, evidence-bearing and otherwise
+unverified references. This inventory does not establish that all cleanup
+acceptance criteria are met; do not mark the card Done on this evidence alone.
