@@ -7,9 +7,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
+kanban_status: review
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2216"]
 sources: []
 blocker: ""
 resolution: ""
@@ -17,23 +17,24 @@ evidence: []
 card_short_title: "WSL2 Dev Remote journey"
 depends_on: [t-20261213-r29-wsl-detection, core-820, t-20261114-r28-cli-command-semantics]
 kanban_title: 0429-020 · WSL2 Dev Remote journey
-kanban_lane: active
+kanban_lane: review
 ---
 
-- [ ] t-20261213-r29-wsl-dev-remote · WSL2 Dev Remote journey #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
+- [ ] t-20261213-r29-wsl-dev-remote · WSL2 Dev Remote journey #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2216](https://github.com/mcpdev80/baseharbor/pull/2216)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md), [t-20261213-r29-wsl-remote-offboard](t-20261213-r29-wsl-remote-offboard.md), [t-20261213-r29-wsl-remote-rotation](t-20261213-r29-wsl-remote-rotation.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2216](https://github.com/mcpdev80/baseharbor/pull/2216)  
 **Source:** 
 <!-- /generated:links -->
 
