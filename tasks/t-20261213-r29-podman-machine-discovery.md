@@ -7,34 +7,36 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: closed
 depends_on: [t-20261213-r29-darwin-host]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2210"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2210"]
 kanban_title: 0429-029 · Podman Machine endpoint proof
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2210@53b85b83f84a9077db1c235c0b2e4ce566d11558"]
 ---
 
-- [ ] t-20261213-r29-podman-machine-discovery · Podman Machine endpoint proof #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] t-20261213-r29-podman-machine-discovery · Podman Machine endpoint proof #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2210](https://github.com/mcpdev80/baseharbor/pull/2210)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2210)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md)  
 **Required by:** [core-883](core-883-macos-quadlet-inside-podman-machine.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2210](https://github.com/mcpdev80/baseharbor/pull/2210)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -49,6 +51,8 @@ Own the provider-specific Podman Machine observation and fixture files, not comm
 ## Acceptance and required checks
 
 Hosted Darwin fixtures prove correct selection and reject missing/stopped machine, unknown or mismatched ownership/endpoint and unsafe sharing with actionable errors. No live Mac or runtime support claim. Existing focused Darwin CI.
+
+Use the GitHub-hosted `macos-15` runner for native Darwin provider discovery fixtures.
 
 ## Handoff
 

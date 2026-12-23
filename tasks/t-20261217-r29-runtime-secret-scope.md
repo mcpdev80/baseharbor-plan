@@ -7,35 +7,38 @@ areas: [security]
 release: v0.4.29
 version: ""
 parent: v0.4.29
-owner: "" # public product decision/acceptance owner only; never an internal claim
-kanban_status: planned
-kanban_lane: queued
+owner: "mcpdev80"
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Keep workload-only credentials in workload configuration and outside image-build environments. Preserve intended runtime delivery.
 kanban_title: 0429-032 · Runtime secret isolation
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2189"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+early: true
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2189"]
+merge_heads: ["mcpdev80/baseharbor#2189@cfa788a9373ae6f24ed4b99ec703998c9930015f"]
 ---
 
-- [ ] t-20261217-r29-runtime-secret-scope · Keep runtime credentials out of build environments #task #release/v0-4-29 #status/planned #view/queued #area/security #kind/bug
+- [x] t-20261217-r29-runtime-secret-scope · Keep runtime credentials out of build environments #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/security #kind/bug
     <!-- generated:card -->
-    **Owner:** "" \# public product decision/acceptance owner only; never an internal claim · **Priority:** critical  
-    **Later release** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** critical  
+    **PR:** [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2189)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
-**Owner:** "" # public product decision/acceptance owner only; never an internal claim  
+**Owner:** mcpdev80  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#2189](https://github.com/mcpdev80/baseharbor/pull/2189)  
 **Source:** 
 <!-- /generated:links -->
 

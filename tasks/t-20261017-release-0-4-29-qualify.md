@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
     **Waiting for prerequisites**  
-    **Needs:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](t-20261122-r29-target-policy-source-ingress-attestation-design.md)  
+    **Needs:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

@@ -7,34 +7,34 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: active
 depends_on: [t-20261213-r29-wsl-dev-remote]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: [mcpdev80/baseharbor#2219]
 sources: []
 blocker: ""
 resolution: ""
 evidence: []
 kanban_title: 0429-031 · WSL2 Remote scoped offboarding
+kanban_lane: active
 ---
 
-- [ ] t-20261213-r29-wsl-remote-offboard · WSL2 Remote scoped offboarding #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [ ] t-20261213-r29-wsl-remote-offboard · WSL2 Remote scoped offboarding #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2219](https://github.com/mcpdev80/baseharbor/pull/2219)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2219](https://github.com/mcpdev80/baseharbor/pull/2219)  
 **Source:** 
 <!-- /generated:links -->
 

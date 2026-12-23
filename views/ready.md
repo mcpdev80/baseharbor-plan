@@ -6,5 +6,4 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | Policy source and artifact design | ready | normal | — | — | — |
-| [t-20261218-r29-quickstart-first-shell](../tasks/t-20261218-r29-quickstart-first-shell.md) | Make the documented Quickstart runnable in the first shell | ready | normal | — | — | — |
+| [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |

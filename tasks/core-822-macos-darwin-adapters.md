@@ -7,38 +7,39 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: planned
+owner: "mcpdev80"
+kanban_lane: closed
 kanban_summary: Qualify the Darwin Docker Desktop adapter behavior that hosted macOS CI can exercise without starting a runtime VM.
-kanban_status: planned
+kanban_status: closed
 kanban_title: 0429-005 · Darwin Docker Desktop adapter
 depends_on: [t-20261213-r29-docker-desktop-probe, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2217"]
 sources: ["mcpdev80/baseharbor#822"]
 source_updated: "2026-10-15T16:50:17Z"
 labels: [kind/feature, area/runtime, area/compatibility]
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2217"]
+merge_heads: ["mcpdev80/baseharbor#2217@aaa0b8e571a2aac5bc47b370767c571e029b20e6"]
 ---
 
-- [ ] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] core-822 · Darwin Docker Desktop adapter #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2217](https://github.com/mcpdev80/baseharbor/pull/2217)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2217)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-docker-desktop-probe](t-20261213-r29-docker-desktop-probe.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2217](https://github.com/mcpdev80/baseharbor/pull/2217)  
 **Source:** [baseharbor#822](https://github.com/mcpdev80/baseharbor/issues/822)
 <!-- /generated:links -->
 
@@ -57,6 +58,8 @@ On hosted macOS Actions, exercise Darwin-side command selection, endpoint parsin
 ## Required checks
 
 Existing targeted GitHub-hosted Darwin adapter/conformance job; five-minute target, ten-minute cap. No runtime VM or full suite.
+
+Use the GitHub-hosted `macos-15` runner for the targeted native Darwin adapter checks.
 
 ## Handoff
 

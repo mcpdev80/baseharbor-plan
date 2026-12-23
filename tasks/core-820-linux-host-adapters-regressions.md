@@ -7,38 +7,39 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: planned
+owner: "mcpdev80"
+kanban_lane: closed
 kanban_summary: Native Linux state paths and browser launching use the shared host boundary with unchanged outcomes.
-kanban_status: planned
+kanban_status: closed
 kanban_title: 0429-003 · Linux paths and browser
 depends_on: [core-819]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2208"]
 sources: ["mcpdev80/baseharbor#820"]
 source_updated: "2026-10-15T16:50:29Z"
 labels: [kind/feature, area/runtime, area/compatibility]
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2208"]
+merge_heads: ["mcpdev80/baseharbor#2208@e2ad1c18236ae7fba2e8707c5bdcf9b950cb3b1d"]
 ---
 
-- [ ] core-820 · Linux paths and browser #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] core-820 · Linux paths and browser #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-819](core-819-architecture-host-interface-guard.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2208](https://github.com/mcpdev80/baseharbor/pull/2208)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2208)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
 **Required by:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [core-823](core-823-tests-platform-conformance-support.md), [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2208](https://github.com/mcpdev80/baseharbor/pull/2208)  
 **Source:** [baseharbor#820](https://github.com/mcpdev80/baseharbor/issues/820)
 <!-- /generated:links -->
 

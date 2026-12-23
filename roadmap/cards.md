@@ -11,7 +11,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.27 · Remote development and onboarding #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 163/170 · **Blocked:** 1 · **Waiting:** 0  
+    **Accepted tasks:** 164/170 · **Blocked:** 1 · **Waiting:** 0  
     **Blocker:** [t-20261017-release-0-4-27-prepare](../tasks/t-20261017-release-0-4-27-prepare.md) — The historical Prepare stage is incomplete. Its required evidence is still missing.  
     [Scope](../releases/v0.4.27.md) · [Tasks](../views/releases/v0.4.27.md)
 
@@ -25,12 +25,12 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
     **Accepted tasks:** 60/60 · **Blocked:** 0 · **Waiting:** 0  
     [Scope](../releases/v0.4.28.1.md) · [Tasks](../views/releases/v0.4.28.1.md)
 
-- [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/next
-    **Release:** planned  
-    **Accepted tasks:** 0/36 · **Blocked:** 0 · **Waiting:** 28  
+- [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/current
+    **Release:** active  
+    **Accepted tasks:** 28/37 · **Blocked:** 0 · **Waiting:** 7  
     [Scope](../releases/v0.4.29.md) · [Tasks](../views/releases/v0.4.29.md)
 
-- [ ] v0.4.30 · Simplify TLS and strengthen attack protection #roadmap #roadmap-state/later
+- [ ] v0.4.30 · Simplify TLS and strengthen attack protection #roadmap #roadmap-state/next
     **Release:** planned  
     **Accepted tasks:** 0/6 · **Blocked:** 0 · **Waiting:** 5  
     [Scope](../releases/v0.4.30.md) · [Tasks](../views/releases/v0.4.30.md)

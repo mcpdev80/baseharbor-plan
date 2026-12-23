@@ -6,35 +6,37 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: closed
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2216"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2216"]
 card_short_title: "WSL2 Dev Remote journey"
 depends_on: [t-20261213-r29-wsl-detection, core-820, t-20261114-r28-cli-command-semantics]
 kanban_title: 0429-020 · WSL2 Dev Remote journey
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2216@e673878bc89745b372d65026a28cd12f527872da"]
 ---
 
-- [ ] t-20261213-r29-wsl-dev-remote · WSL2 Dev Remote journey #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] t-20261213-r29-wsl-dev-remote · WSL2 Dev Remote journey #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2216](https://github.com/mcpdev80/baseharbor/pull/2216)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2216)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md), [t-20261213-r29-wsl-remote-offboard](t-20261213-r29-wsl-remote-offboard.md), [t-20261213-r29-wsl-remote-rotation](t-20261213-r29-wsl-remote-rotation.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2216](https://github.com/mcpdev80/baseharbor/pull/2216)  
 **Source:** 
 <!-- /generated:links -->
 

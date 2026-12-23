@@ -7,36 +7,37 @@ areas: [backup]
 release: v0.4.29
 version: ""
 parent: v0.4.29
-owner: ""
-kanban_status: planned
-kanban_lane: planned
+owner: "mcpdev80"
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Show what happens to existing PostgreSQL data when the contract of a running app changes between two supported versions. Make…
 kanban_title: "0429-037 · Postgres upgrade and restore"
 priority: normal
 depends_on: [t-20261217-r29-shared-postgres-backup-authority]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2201"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2201"]
+merge_heads: ["mcpdev80/baseharbor#2201@4c15da0fde46079748c51b2ed2dcc55c1deb24b5"]
 ---
 
-- [ ] t-20261218-r29-existing-postgres-upgrade-restore · Prove PostgreSQL upgrade and restore for an adopted app #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/backup #kind/acceptance
+- [x] t-20261218-r29-existing-postgres-upgrade-restore · Prove PostgreSQL upgrade and restore for an adopted app #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/backup #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261217-r29-shared-postgres-backup-authority](t-20261217-r29-shared-postgres-backup-authority.md)  
+    **Owner:** mcpdev80 · **Priority:** normal  
+    **PR:** [baseharbor#2201](https://github.com/mcpdev80/baseharbor/pull/2201)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2201)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261217-r29-shared-postgres-backup-authority](t-20261217-r29-shared-postgres-backup-authority.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2201](https://github.com/mcpdev80/baseharbor/pull/2201)  
 **Source:** 
 <!-- /generated:links -->
 

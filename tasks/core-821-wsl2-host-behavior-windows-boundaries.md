@@ -7,38 +7,39 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: planned
+owner: "mcpdev80"
+kanban_lane: closed
 kanban_summary: "A user can install the Linux CLI in genuine WSL2, run one Dev Local application and remove only its resources."
-kanban_status: planned
+kanban_status: closed
 kanban_title: 0429-004 · WSL2 Dev Local journey
 depends_on: [t-20261213-r29-wsl-detection, core-820, t-20261213-r29-linux-capacity, t-20261114-r28-cli-command-semantics]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2214"]
 sources: ["mcpdev80/baseharbor#821"]
 source_updated: "2026-10-15T16:50:23Z"
 labels: [kind/feature, area/runtime, area/compatibility]
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2214"]
+merge_heads: ["mcpdev80/baseharbor#2214@2863dcd7d27d54bc4deaa58281dfd4608fe0b736"]
 ---
 
-- [ ] core-821 · WSL2 Dev Local journey #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] core-821 · WSL2 Dev Local journey #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2214](https://github.com/mcpdev80/baseharbor/pull/2214)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2214)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261114-r28-cli-command-semantics](t-20261114-r28-cli-command-semantics.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2214](https://github.com/mcpdev80/baseharbor/pull/2214)  
 **Source:** [baseharbor#821](https://github.com/mcpdev80/baseharbor/issues/821)
 <!-- /generated:links -->
 

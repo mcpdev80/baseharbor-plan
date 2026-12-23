@@ -1403,6 +1403,9 @@ def render(vault):
             head = re.sub(r"(?m)^kanban_followup_needed:.*$", 'kanban_followup_needed: ""', head, count=1)
         if "kanban_lane" in t["meta"]:
             head = re.sub(r"(?m)^kanban_lane:.*$", "kanban_lane: " + view_state(vault, t), head, count=1)
+        elif CARD_NUMBER.fullmatch(as_str(t["meta"].get("card_number"))) and view_state(vault, t) == "ready":
+            # Publish the same derived lane consumed by automation and shown on the board.
+            head = head.replace("\n---\n", "\nkanban_lane: ready\n---\n", 1)
         if "kanban_summary" in t["meta"]:
             head = re.sub(r"(?m)^kanban_summary:.*$", "kanban_summary: " + dump_value(kanban_summary(t)), head, count=1)
         new = head + apply_card(vault, t, apply_block(body, links_block(vault, t)))
@@ -1428,6 +1431,16 @@ def acceptance_base(root, explicit):
     if event_file and workspace and root == pathlib.Path(workspace).resolve():
         event = json.loads(pathlib.Path(event_file).read_text(encoding="utf-8"))
         base = (event.get("pull_request") or {}).get("base", {}).get("sha") or event.get("before")
+        ref = event.get("ref") or ""
+        if (os.environ.get("GITHUB_EVENT_NAME") == "push"
+                and re.fullmatch(r"refs/heads/automation/(?:lane-sync|done)-[0-9a-z-]+", ref)):
+            vault = Vault(root)
+            vault.git("fetch", "--quiet", "--no-tags", "--depth=1", "origin", "refs/heads/main")
+            base = vault.git("rev-parse", "FETCH_HEAD").strip()
+            vault.git("fetch", "--quiet", "--no-tags", "--deepen=1", "origin", ref)
+            parent = vault.git("rev-list", "--parents", "-1", "HEAD").split()
+            if len(parent) != 2 or parent[1] != base:
+                raise ValueError("Plan candidate is not a single commit on current main")
         if base:
             if not re.fullmatch(r"[a-f0-9]{40}", base) or base == "0" * 40:
                 raise ValueError("invalid GitHub acceptance base")

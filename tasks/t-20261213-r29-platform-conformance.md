@@ -6,35 +6,37 @@ type: acceptance
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: closed
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2205"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2205"]
 card_short_title: "Platform conformance CI"
 depends_on: [core-819]
 kanban_title: 0429-026 · Platform conformance CI
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2205@dde04015b2d3e34b4541d63bff932ed6e42b3b65"]
 ---
 
-- [ ] t-20261213-r29-platform-conformance · Platform conformance CI #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/testing #kind/acceptance
+- [x] t-20261213-r29-platform-conformance · Platform conformance CI #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/testing #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-819](core-819-architecture-host-interface-guard.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2205](https://github.com/mcpdev80/baseharbor/pull/2205)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2205)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2205](https://github.com/mcpdev80/baseharbor/pull/2205)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -53,6 +55,8 @@ Run only targeted Mac/Windows host-specific conformance on GitHub Actions. Prove
 ## Required checks
 
 Existing planning/PR CI for harness regressions and existing trusted execution for real runtime lanes.
+
+Use GitHub-hosted `macos-15` for native Darwin conformance; retain separate platform evidence and existing trusted execution for real runtime checks.
 
 ## Handoff
 

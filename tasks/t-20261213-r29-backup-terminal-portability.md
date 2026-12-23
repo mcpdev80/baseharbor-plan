@@ -7,33 +7,35 @@ type: bug
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: mcpdev80
+kanban_status: closed
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2186"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2186"]
 kanban_title: 0429-027 · Portable backup terminal
+merge_heads: ["mcpdev80/baseharbor#2186@90315e2e431901e0602bce23b803464b310fddb5"]
 ---
 
-- [ ] t-20261213-r29-backup-terminal-portability · Portable backup terminal control #task #release/v0-4-29 #status/planned #view/queued #area/platform #kind/bug
+- [x] t-20261213-r29-backup-terminal-portability · Portable backup terminal control #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Later release** · prerequisites accepted  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2186](https://github.com/mcpdev80/baseharbor/pull/2186)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2186)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
 **Required by:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2186](https://github.com/mcpdev80/baseharbor/pull/2186)  
 **Source:** 
 <!-- /generated:links -->
 

@@ -7,35 +7,37 @@ areas: [platform]
 release: v0.4.29
 version: ""
 parent: v0.4.29
-owner: ""
-kanban_status: planned
-kanban_lane: queued
+owner: "mcpdev80"
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Verify where the supported native Docker Quickstart succeeds or stops, and give the user a concrete next step rather than an…"
 kanban_title: "0429-036 · Docker startup diagnostics"
 priority: normal
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2195"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2195"]
+merge_heads: ["mcpdev80/baseharbor#2195@c1180b810bf748999c9d8edb61261423c652462e"]
 ---
 
-- [ ] t-20261218-r29-quickstart-runtime-diagnostics · Qualify and explain Docker Quickstart startup failures #task #release/v0-4-29 #status/planned #view/queued #area/platform #kind/task
+- [x] t-20261218-r29-quickstart-runtime-diagnostics · Qualify and explain Docker Quickstart startup failures #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Later release** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** normal  
+    **PR:** [baseharbor#2195](https://github.com/mcpdev80/baseharbor/pull/2195)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2195)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2195](https://github.com/mcpdev80/baseharbor/pull/2195)  
 **Source:** 
 <!-- /generated:links -->
 

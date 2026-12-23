@@ -6,35 +6,37 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: closed
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2203"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2203"]
 card_short_title: "Local Quadlet executor seam"
 depends_on: [core-819]
 kanban_title: 0429-018 · Local Quadlet executor seam
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2203@6991e387f2346ad6209a0c75c777a5bfddf1a864"]
 ---
 
-- [ ] t-20261213-r29-podman-local-executor · Local Quadlet executor seam #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] t-20261213-r29-podman-local-executor · Local Quadlet executor seam #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-819](core-819-architecture-host-interface-guard.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2203](https://github.com/mcpdev80/baseharbor/pull/2203)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2203)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
 **Required by:** [core-883](core-883-macos-quadlet-inside-podman-machine.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2203](https://github.com/mcpdev80/baseharbor/pull/2203)  
 **Source:** 
 <!-- /generated:links -->
 

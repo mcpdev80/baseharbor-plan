@@ -6,35 +6,37 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: closed
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2197"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2197"]
 card_short_title: "Install verified Darwin CLI"
 depends_on: [t-20261213-r29-darwin-distribution]
 kanban_title: 0429-023 · Install verified Darwin CLI
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2197@f06398723da33c39079a1440f37ac7280d0b089a"]
 ---
 
-- [ ] t-20261213-r29-darwin-install · Install verified Darwin CLI #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] t-20261213-r29-darwin-install · Install verified Darwin CLI #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2197](https://github.com/mcpdev80/baseharbor/pull/2197)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2197)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2197](https://github.com/mcpdev80/baseharbor/pull/2197)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -53,6 +55,8 @@ Test arm64/amd64 selection, checksum rejection and one clean install on a compat
 ## Required checks
 
 Existing installer checks and one scoped GitHub Actions candidate install on a clean compatible runner under the ten-minute job cap; published artifacts checked only after publication.
+
+Run the clean candidate installation on GitHub Actions with `runs-on: macos-15`. An unsupported runner label requires a workflow correction in the existing implementation PR, not retries of the same job.
 
 ## Handoff
 

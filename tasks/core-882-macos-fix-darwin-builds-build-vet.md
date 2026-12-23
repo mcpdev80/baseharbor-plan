@@ -7,39 +7,40 @@ type: bug
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_lane: planned
+owner: "mcpdev80"
+kanban_lane: closed
 kanban_summary: Restore Darwin compilation for arm64 and amd64 by replacing the guided password source on Darwin after the terminal seam lands.…
-kanban_status: planned
+kanban_status: closed
 kanban_title: 0429-007 · Darwin builds on both arches
 depends_on: [t-20261213-r29-backup-terminal-portability]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2192"]
 sources: ["mcpdev80/baseharbor#882"]
 source_updated: "2026-10-15T16:49:30Z"
 labels: [kind/bug, area/runtime, area/evidence, area/compatibility]
 early: true
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2192"]
+merge_heads: ["mcpdev80/baseharbor#2192@8bab197c2bf6f96e3116bcdcb0272c1004a4abcb"]
 ---
 
-- [ ] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/bug
+- [x] core-882 · Darwin builds on both arches #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-backup-terminal-portability](t-20261213-r29-backup-terminal-portability.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2192](https://github.com/mcpdev80/baseharbor/pull/2192)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2192)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-backup-terminal-portability](t-20261213-r29-backup-terminal-portability.md)  
 **Required by:** [core-819](core-819-architecture-host-interface-guard.md), [t-20261213-r29-darwin-distribution](t-20261213-r29-darwin-distribution.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2192](https://github.com/mcpdev80/baseharbor/pull/2192)  
 **Source:** [baseharbor#882](https://github.com/mcpdev80/baseharbor/issues/882)
 <!-- /generated:links -->
 

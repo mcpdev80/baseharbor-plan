@@ -6,35 +6,37 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: closed
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2193"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2193"]
 card_short_title: "Darwin archives and provenance"
 depends_on: [core-882]
 kanban_title: 0429-022 · Darwin archives and provenance
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2193@c12ead87060e98e21ca137bad561922d752f89a0"]
 ---
 
-- [ ] t-20261213-r29-darwin-distribution · Darwin archives and provenance #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [x] t-20261213-r29-darwin-distribution · Darwin archives and provenance #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
+    **Owner:** mcpdev80  
+    **PR:** [baseharbor#2193](https://github.com/mcpdev80/baseharbor/pull/2193)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2193)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
 **Required by:** [t-20261213-r29-darwin-install](t-20261213-r29-darwin-install.md), [t-20261213-r29-darwin-update](t-20261213-r29-darwin-update.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2193](https://github.com/mcpdev80/baseharbor/pull/2193)  
 **Source:** 
 <!-- /generated:links -->
 
