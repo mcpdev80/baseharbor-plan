@@ -136,3 +136,16 @@ CI-toolchain change from a grouped queue. Review actual affected pins,
 test requirements and any explicit exclusions before the post-update
 baseline is frozen. The updates stage retains its documented cleanup
 prerequisite; this census is independent preparation, not release acceptance.
+
+## Authorized Demo branch cleanup — 2026-12-23 22:37 UTC
+
+After explicit owner authorization, all 91 previously classified old merged
+temporary Demo branches were rechecked against their exact head SHA,
+protection status, current open PRs and reachable merge receipts. Orca listed
+only the Demo main worktree and no Demo agent sessions. The exact approved
+references were deleted atomically, guarded by their original head SHAs.
+GitHub readback confirmed 182 → 91 remote branches, all 91 intended references
+absent and no other references missing. No tags, maintained or active branches
+were changed. The 59 retained and 32 deferred Demo branches remain untouched.
+This closes the authorized deletion step only; no release or card acceptance
+is inferred from it.
