@@ -8,30 +8,31 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Remove the recurring trusted-planner deadlock for the scoped workstation lifecycle while preserving the trusted coverage…
 kanban_title: "0429-039 · Trusted workstation CI routing"
 priority: high
 depends_on: [t-20261219-ci-gate-ablation]
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2220]
+merge_heads: ["mcpdev80/baseharbor#2220@1282902691e54431afab977c57c1c7c8cf6512fc"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2220", "https://github.com/mcpdev80/baseharbor/actions/runs/51375968692/job/158732919591"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2220", "https://github.com/mcpdev80/baseharbor/actions/runs/51375968692/job/158732919591", "https://github.com/mcpdev80/baseharbor/actions/runs/51447672812"]
 ---
 
-- [ ] t-20261223-r29-trusted-workstation-ci · Trusted workstation CI routing #task #release/v0-4-29 #status/review #view/review #area/ci #kind/bug
+- [x] t-20261223-r29-trusted-workstation-ci · Trusted workstation CI routing #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2220](https://github.com/mcpdev80/baseharbor/pull/2220)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51375968692/job/158732919591)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2220), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51375968692/job/158732919591), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/51447672812)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261219-ci-gate-ablation](t-20261219-ci-gate-ablation.md)  
@@ -83,3 +84,5 @@ head `1282902691e54431afab977c57c1c7c8cf6512fc`, base
 Local old trusted planner resolved the CI-only candidate. The patched local
 planner resolved the exact existing PR #2219 integration and native matrix.
 Hosted check execution and regular merge remain pending.
+
+2026-12-23 22:02 UTC: #2220 passed all selected checks on the exact head, including [Trusted Plan, Native gate plan, planner/executor tests and genuine WSL2](https://github.com/mcpdev80/baseharbor/actions/runs/51447672812). Regular protected merge to develop confirmed at `54368c648bfeaecee73c43344908f644ac5892e1`. The independent policy correction is accepted; #2219 remains active for its own new-base hosted qualification, with no acceptance inferred from this result.
