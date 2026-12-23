@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md), [t-20261213-r29-wsl-remote-rotation](t-20261213-r29-wsl-remote-rotation.md), [t-20261213-r29-wsl-remote-offboard](t-20261213-r29-wsl-remote-offboard.md)  
+    **Needs:** [t-20261213-r29-wsl-remote-rotation](t-20261213-r29-wsl-remote-rotation.md), [t-20261213-r29-wsl-remote-offboard](t-20261213-r29-wsl-remote-offboard.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

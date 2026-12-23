@@ -7,3 +7,5 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
+| [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | WSL2 Remote scoped offboarding | ready | not set | — | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |
+| [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md) | WSL2 Remote reconnect and rotate | ready | not set | — | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |

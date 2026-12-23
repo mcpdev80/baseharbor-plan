@@ -17,17 +17,17 @@ blocker: ""
 resolution: ""
 evidence: []
 kanban_title: 0429-031 · WSL2 Remote scoped offboarding
+kanban_lane: ready
 ---
 
-- [ ] t-20261213-r29-wsl-remote-offboard · WSL2 Remote scoped offboarding #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/feature
+- [ ] t-20261213-r29-wsl-remote-offboard · WSL2 Remote scoped offboarding #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
