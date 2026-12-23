@@ -8,26 +8,28 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
+kanban_status: closed
 depends_on: [t-20261213-r29-wsl-dev-remote]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2218"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2218"]
 kanban_title: 0429-030 · WSL2 Remote reconnect and
-kanban_lane: review
+kanban_lane: closed
+merge_heads: ["mcpdev80/baseharbor#2218@62ddec4c4e1a4456c81f5876835700a720e2ad51"]
 ---
 
-- [ ] t-20261213-r29-wsl-remote-rotation · WSL2 Remote reconnect and rotate #task #release/v0-4-29 #status/review #view/review #area/platform #kind/feature
+- [x] t-20261213-r29-wsl-remote-rotation · WSL2 Remote reconnect and rotate #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/platform #kind/feature
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2218](https://github.com/mcpdev80/baseharbor/pull/2218)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2218)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
