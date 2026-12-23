@@ -53,3 +53,5 @@ Focused contract/Linux integration test proves repeat-safe owned cleanup and lea
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules). Own one implementation PR and its existing CI flow.
+
+2026-12-23: Trusted policy correction is owned by the independent reviewed [0429-039](t-20261223-r29-trusted-workstation-ci.md) / [#2220](https://github.com/mcpdev80/baseharbor/pull/2220). Keep the existing #2219 product PR active; re-evaluate its exact integration against the corrected, merged trusted base before retrying CI. Do not infer completion from the local planning proof.

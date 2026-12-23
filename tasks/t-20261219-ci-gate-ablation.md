@@ -36,6 +36,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/2190"]
 **State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
+**Required by:** [t-20261223-r29-trusted-workstation-ci](t-20261223-r29-trusted-workstation-ci.md)  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
 **Priority:** high  
 **PRs:** [baseharbor#2190](https://github.com/mcpdev80/baseharbor/pull/2190)  
