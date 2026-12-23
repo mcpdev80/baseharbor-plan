@@ -82,7 +82,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md) | WSL2 detection and capacity | accepted | not set | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md) | [baseharbor#2202](https://github.com/mcpdev80/baseharbor/pull/2202) |
 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | WSL2 Dev Remote journey | accepted | not set | mcpdev80 | [t-20261213-r29-wsl-detection](../tasks/t-20261213-r29-wsl-detection.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261114-r28-cli-command-semantics](../tasks/t-20261114-r28-cli-command-semantics.md) | [baseharbor#2216](https://github.com/mcpdev80/baseharbor/pull/2216) |
 | [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | WSL2 Remote scoped offboarding | active | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |
-| [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md) | WSL2 Remote reconnect and rotate | active | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |
+| [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md) | WSL2 Remote reconnect and rotate | review | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | [baseharbor#2218](https://github.com/mcpdev80/baseharbor/pull/2218) |
 
 ## [core-888](../epics/core-888-development-and-ci.md) · Streamline development and CI
 
