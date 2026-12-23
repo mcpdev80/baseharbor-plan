@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 0 |
+| active | 2 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 3 |
+| ready | 1 |
 | queued | 24 |
 | waiting | 149 |
 | backlog | 10 |
@@ -22,7 +22,10 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Active
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | WSL2 Remote scoped offboarding | active | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |
+| [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md) | WSL2 Remote reconnect and rotate | active | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |
 
 ## Ready for review
 
@@ -47,8 +50,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
-| [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | WSL2 Remote scoped offboarding | ready | not set | — | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |
-| [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md) | WSL2 Remote reconnect and rotate | ready | not set | — | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | — |
 
 ## By release
 

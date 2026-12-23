@@ -7,8 +7,8 @@ type: feature
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: active
 depends_on: [t-20261213-r29-wsl-dev-remote]
 repos: [mcpdev80/baseharbor]
 prs: []
@@ -17,22 +17,21 @@ blocker: ""
 resolution: ""
 evidence: []
 kanban_title: 0429-030 · WSL2 Remote reconnect and
-kanban_lane: ready
+kanban_lane: active
 ---
 
-- [ ] t-20261213-r29-wsl-remote-rotation · WSL2 Remote reconnect and rotate #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/feature
+- [ ] t-20261213-r29-wsl-remote-rotation · WSL2 Remote reconnect and rotate #task #release/v0-4-29 #status/active #view/active #area/platform #kind/feature
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md)  
 **Required by:** [core-823](core-823-tests-platform-conformance-support.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
