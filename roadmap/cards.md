@@ -27,7 +27,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 29/38 · **Blocked:** 0 · **Waiting:** 7  
+    **Accepted tasks:** 30/38 · **Blocked:** 0 · **Waiting:** 6  
     [Scope](../releases/v0.4.29.md) · [Tasks](../views/releases/v0.4.29.md)
 
 - [ ] v0.4.30 · Simplify TLS and strengthen attack protection #roadmap #roadmap-state/next
