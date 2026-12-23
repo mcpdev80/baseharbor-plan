@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 0 |
+| active | 1 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 2 |
+| ready | 1 |
 | queued | 24 |
 | waiting | 148 |
 | backlog | 10 |
@@ -22,7 +22,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Active
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [core-823](../tasks/core-823-tests-platform-conformance-support.md) | Qualify exact platform matrix | active | not set | mcpdev80 | [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md), [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md), [core-822](../tasks/core-822-macos-darwin-adapters.md), [core-883](../tasks/core-883-macos-quadlet-inside-podman-machine.md), [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md), [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md), [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md), [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md), [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | — |
 
 ## Ready for review
 
@@ -46,7 +48,6 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-823](../tasks/core-823-tests-platform-conformance-support.md) | Qualify exact platform matrix | ready | not set | — | [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md), [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md), [core-822](../tasks/core-822-macos-darwin-adapters.md), [core-883](../tasks/core-883-macos-quadlet-inside-podman-machine.md), [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md), [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md), [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md), [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md), [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | — |
 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | v0.4.29 · Release start: reconcile old PRs, tasks and branches | ready | high | — | — | — |
 
 ## By release
