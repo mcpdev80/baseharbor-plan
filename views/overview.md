@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
-| review | 0 |
+| active | 7 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 0 |
@@ -24,7 +24,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-817](../tasks/core-817-audit-host-portability-architecture.md) | Audit portability boundaries | active | not set | mcpdev80 | [core-823](../tasks/core-823-tests-platform-conformance-support.md) | — |
 | [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) (open), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) (open), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) (open), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) (open), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) (open), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) (open), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) (open) | — |
 | [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) | Update exposure Caddy image pin to 2.11.9-alpine | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2225](https://github.com/mcpdev80/baseharbor/pull/2225) |
 | [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) | Update and SHA-pin GitHub Actions in workflows | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2230](https://github.com/mcpdev80/baseharbor/pull/2230) |
@@ -35,7 +34,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [core-817](../tasks/core-817-audit-host-portability-architecture.md) | Audit portability boundaries | review | not set | mcpdev80 | [core-823](../tasks/core-823-tests-platform-conformance-support.md) | [baseharbor#2231](https://github.com/mcpdev80/baseharbor/pull/2231) |
 
 ## Waiting for resources
 
