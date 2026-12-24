@@ -15,7 +15,7 @@ kanban_title: 0429-048 · Update SeaweedFS image
 priority: ""
 depends_on: [t-20261017-release-0-4-29-cleanup]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2228"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-seaweedfs-image-pin · Update SeaweedFS OCI image pin to 4.59 #task #release/v0-4-29 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2228](https://github.com/mcpdev80/baseharbor/pull/2228)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +36,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2228](https://github.com/mcpdev80/baseharbor/pull/2228)  
 **Source:** 
 <!-- /generated:links -->
 
