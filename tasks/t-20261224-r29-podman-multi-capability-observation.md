@@ -15,7 +15,7 @@ kanban_title: "0429-053 · Podman capability evidence"
 priority: high
 depends_on: [core-819, t-20261213-r29-podman-local-executor]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2233"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r29-podman-multi-capability-observation · Podman multi-instance capability evidence #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2233](https://github.com/mcpdev80/baseharbor/pull/2233)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2233](https://github.com/mcpdev80/baseharbor/pull/2233)  
 **Source:** 
 <!-- /generated:links -->
 
