@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: ""
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Update docs deps in requirements-docs.txt. The scoped change is compatible with the current release and passes the relevant…
 kanban_title: 0429-042 · Update docs dependencies
 priority: ""
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-docs-dependencies-update · Update docs deps in requirements-docs.txt #task #release/v0-4-29 #status/active #view/active #kind/task
+- [ ] t-20261224-docs-dependencies-update · Update docs deps in requirements-docs.txt #task #release/v0-4-29 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2223](https://github.com/mcpdev80/baseharbor/pull/2223)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
