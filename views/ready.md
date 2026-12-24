@@ -4,4 +4,8 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) | MCP native fixture isolation | ready | high | — | — | — |
+| [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) | Core stop operator fixture | ready | high | — | — | — |
+| [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) | Native reset empty fixture | ready | high | — | — | — |
