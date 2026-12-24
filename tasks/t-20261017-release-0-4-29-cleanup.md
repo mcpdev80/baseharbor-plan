@@ -9,9 +9,9 @@ version: v0.4.29
 release_stage: cleanup
 parent: v0.4.29
 owner: ""
-kanban_lane: ready
+kanban_lane: closed
 kanban_summary: Reconcile previous-release leftovers before new development.
-kanban_status: planned
+kanban_status: closed
 kanban_title: "0429-010 · reconcile old PRs, tasks and"
 priority: high
 depends_on: []
@@ -19,19 +19,18 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
+resolution: "accepted"
 evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-cleanup-2026-12-18/0429-010-cleanup-inventory.md", "https://github.com/mcpdev80/baseharbor-plan/commit/d8d6a78b6df73665c129a92e1ed9f9338ae99c2d", "https://github.com/mcpdev80/baseharbor-plan/actions/runs/51455838532"]
 ---
 
-- [ ] t-20261017-release-0-4-29-cleanup · v0.4.29 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-29 #status/planned #view/ready #area/release #kind/maintenance
+- [x] t-20261017-release-0-4-29-cleanup · v0.4.29 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-cleanup-2026-12-18/0429-010-cleanup-inventory.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/commit/d8d6a78b6df73665c129a92e1ed9f9338ae99c2d), [proof 3](https://github.com/mcpdev80/baseharbor-plan/actions/runs/51455838532)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
