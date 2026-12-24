@@ -8,14 +8,14 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Investigate and correct the reproducible native Podman repository workload startup failure after successfully verified managed…
 kanban_title: "0429-052 · Podman workload startup"
 priority: high
 depends_on: [core-819, t-20261213-r29-podman-local-executor]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2234"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,20 +23,21 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-podman-backend-workload-start · Podman backend-ready workload startup #task #release/v0-4-29 #status/active #view/active #area/runtime #area/testing #kind/bug
+- [ ] t-20261224-r29-podman-backend-workload-start · Podman backend-ready workload startup #task #release/v0-4-29 #status/review #view/review #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2234](https://github.com/mcpdev80/baseharbor/pull/2234)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2234](https://github.com/mcpdev80/baseharbor/pull/2234)  
 **Source:** 
 <!-- /generated:links -->
 
