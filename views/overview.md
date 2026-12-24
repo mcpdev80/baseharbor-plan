@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
+| active | 9 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 1 |
+| ready | 0 |
 | queued | 23 |
 | waiting | 168 |
 | backlog | 10 |
@@ -31,6 +31,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-podman-loki-alloy-provision](../tasks/t-20261224-r29-podman-loki-alloy-provision.md) | Podman Loki/Alloy provision | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-podman-multi-capability-observation](../tasks/t-20261224-r29-podman-multi-capability-observation.md) | Podman multi-instance capability evidence | active | high | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | [baseharbor#2233](https://github.com/mcpdev80/baseharbor/pull/2233) |
 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | active | high | mcpdev80 | — | — |
+| [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-podman-renovate-valkey-ref](../tasks/t-20261224-r29-podman-renovate-valkey-ref.md) | Renovate Valkey image ref | active | high | mcpdev80 | — | — |
 
 ## Ready for review
@@ -53,9 +54,7 @@ None.
 
 ## Ready to assign
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | ready | high | — | — | — |
+None.
 
 ## By release
 
