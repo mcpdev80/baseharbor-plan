@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: ""
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Update observability OCI image pins. The scoped change is compatible with the current release and passes the relevant trusted…
 kanban_title: 0429-047 · Update observability pins
 priority: ""
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2226"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2226"]
+merge_heads: ["mcpdev80/baseharbor#2226@c86291c6aea8eef1f79a151ca934696fa0972a26"]
 ---
 
-- [ ] t-20261224-observability-image-pins · Update observability OCI image pins #task #release/v0-4-29 #status/review #view/review #kind/task
+- [x] t-20261224-observability-image-pins · Update observability OCI image pins #task #release/v0-4-29 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2226](https://github.com/mcpdev80/baseharbor/pull/2226)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2226)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  

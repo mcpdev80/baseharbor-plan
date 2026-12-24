@@ -11,20 +11,20 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 6 |
-| review | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 0 |
 | queued | 24 |
 | waiting | 147 |
 | backlog | 10 |
-| closed | 794 |
+| closed | 795 |
 
 ## Active
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) (open), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) (open), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) (open), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) (open), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) (open), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) (open), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) (open) | — |
+| [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) (open), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) (open), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) (open), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) (open), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) (open), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) (open) | — |
 | [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) | Update exposure Caddy image pin to 2.11.9-alpine | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2225](https://github.com/mcpdev80/baseharbor/pull/2225) |
 | [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) | Update and SHA-pin GitHub Actions in workflows | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2230](https://github.com/mcpdev80/baseharbor/pull/2230) |
 | [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) | Update compatible Go modules on Go 1.25 baseline | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2229](https://github.com/mcpdev80/baseharbor/pull/2229) |
@@ -33,9 +33,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) | Update observability OCI image pins | review | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2226](https://github.com/mcpdev80/baseharbor/pull/2226) |
+None.
 
 ## Waiting for resources
 
@@ -61,7 +59,7 @@ None.
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 4 open, 166 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 12 open, 36 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 11 open, 37 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
