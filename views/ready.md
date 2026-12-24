@@ -4,6 +4,4 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) | Update exposure Caddy image pin to 2.11.9-alpine | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+None.
