@@ -15,7 +15,7 @@ kanban_title: "0429-056 · Podman OpenBao HA recovery"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2237"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r29-podman-openbao-ha-recovery · Podman OpenBao HA recovery #task #release/v0-4-29 #status/active #view/active #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-native-restart-failure-cleanup](t-20261224-r29-native-restart-failure-cleanup.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237)  
 **Source:** 
 <!-- /generated:links -->
 
