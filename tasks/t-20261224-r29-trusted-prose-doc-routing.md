@@ -8,30 +8,31 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Remove the recurring false unresolved runtime-owner classification for modified, existing ordinary EN/DE product prose mixed…"
 kanban_title: "0429-040 · Trusted prose CI routing"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: [mcpdev80/baseharbor#2222]
+merge_heads: ["mcpdev80/baseharbor#2222@d3c36ad1297ecfeb9cfe82bb38c4950c1dc838ee"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2222", "https://github.com/mcpdev80/baseharbor/actions/runs/51467149853/job/159047003429"]
+resolution: accepted
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2222", "https://github.com/mcpdev80/baseharbor/actions/runs/51467149853/job/159047003429", "https://github.com/mcpdev80/baseharbor/actions/runs/51562355255"]
 ---
 
-- [ ] t-20261224-r29-trusted-prose-doc-routing · Trusted prose CI routing #task #release/v0-4-29 #status/active #view/active #area/ci #kind/bug
+- [x] t-20261224-r29-trusted-prose-doc-routing · Trusted prose CI routing #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/ci #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2222](https://github.com/mcpdev80/baseharbor/pull/2222)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2222), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51467149853/job/159047003429)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2222), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51467149853/job/159047003429), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/51562355255)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
@@ -82,3 +83,13 @@ head d3c36ad1297ecfeb9cfe82bb38c4950c1dc838ee on base
 a clean diff check, and the same 13 mandatory validations plus
 atomic/podman/lifecycle in the exact #2221 trusted planner replay. Ordinary
 hosted CI and regular protected merge remain pending.
+
+
+2026-12-24 10:11 UTC: PR #2222 passed the exact-head hosted [CI run
+51562355255](https://github.com/mcpdev80/baseharbor/actions/runs/51562355255),
+including workflow policy, Trusted Plan, Native gate plan, planner and executor
+regressions, receipt execution and the required PR Selected Checks. Normal
+protected merge was confirmed on develop at
+9b1c289a03b7f6833fe91c470cb64df2c118b118. Independent policy correction accepted;
+#2221 remains open for its own new-base hosted qualification and product
+acceptance, without any inferred approval or closure.
