@@ -7,9 +7,9 @@ areas: []
 release: v0.4.29
 version: ""
 parent: ""
-owner: "" # public product decision/acceptance owner only; never an internal claim
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: "One or two sentences: the observable outcome."
 kanban_title: 0429-045 · Upgrade Go toolchain pin to
 priority: ""
@@ -23,17 +23,16 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-go-toolchain-127 · Upgrade Go toolchain pin to 1.27.5 #task #release/v0-4-29 #status/planned #view/ready #kind/task
+- [ ] t-20261224-go-toolchain-127 · Upgrade Go toolchain pin to 1.27.5 #task #release/v0-4-29 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** "" \# public product decision/acceptance owner only; never an internal claim  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** none  
-**Owner:** "" # public product decision/acceptance owner only; never an internal claim  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
