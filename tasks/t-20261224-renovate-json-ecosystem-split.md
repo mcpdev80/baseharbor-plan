@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: ""
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Split renovate.json away from all-dependencies batch. The scoped change is compatible with the current release and passes the…
 kanban_title: 0429-041 · Split Renovate update groups
 priority: ""
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2224"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2224"]
+merge_heads: ["mcpdev80/baseharbor#2224@90c3f135592bce8cdec8e1645ae5bf45e6c91ec4"]
 ---
 
-- [ ] t-20261224-renovate-json-ecosystem-split · Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies #task #release/v0-4-29 #status/review #view/review #kind/task
+- [x] t-20261224-renovate-json-ecosystem-split · Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies #task #release/v0-4-29 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2224](https://github.com/mcpdev80/baseharbor/pull/2224)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2224)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  

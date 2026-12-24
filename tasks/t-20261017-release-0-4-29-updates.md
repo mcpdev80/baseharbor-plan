@@ -26,7 +26,7 @@ evidence: []
 - [ ] t-20261017-release-0-4-29-updates · v0.4.29 · Release start: integrate Renovate updates before candidate preparation #task #release/v0-4-29 #status/active #view/active #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Needs:** [t-20261224-caddy-image-pin](t-20261224-caddy-image-pin.md), [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md), [t-20261224-keycloak-image-pin](t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](t-20261224-observability-image-pins.md), [t-20261224-renovate-json-ecosystem-split](t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](t-20261224-seaweedfs-image-pin.md)  
+    **Needs:** [t-20261224-caddy-image-pin](t-20261224-caddy-image-pin.md), [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md), [t-20261224-keycloak-image-pin](t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](t-20261224-observability-image-pins.md), [t-20261224-seaweedfs-image-pin](t-20261224-seaweedfs-image-pin.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
