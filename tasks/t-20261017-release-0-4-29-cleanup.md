@@ -20,13 +20,14 @@ prs: []
 sources: []
 blocker: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-cleanup-2026-12-18/0429-010-cleanup-inventory.md", "https://github.com/mcpdev80/baseharbor-plan/commit/d8d6a78b6df73665c129a92e1ed9f9338ae99c2d", "https://github.com/mcpdev80/baseharbor-plan/actions/runs/51455838532"]
 ---
 
 - [ ] t-20261017-release-0-4-29-cleanup · v0.4.29 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-29 #status/planned #view/ready #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Ready to assign** · prerequisites accepted  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-cleanup-2026-12-18/0429-010-cleanup-inventory.md), [proof 2](https://github.com/mcpdev80/baseharbor-plan/commit/d8d6a78b6df73665c129a92e1ed9f9338ae99c2d), [proof 3](https://github.com/mcpdev80/baseharbor-plan/actions/runs/51455838532)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -67,4 +68,10 @@ Reconcile active ownership and existing PR/worktree bindings first. Do not close
 
 ## Handoff
 
-Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+Inventory and the expressly authorized deletion step are delivered; the card remains Ready for reconciliation of the outstanding evidence and disposition. See [cleanup inventory](../evidence/r29-cleanup-2026-12-18/0429-010-cleanup-inventory.md) and its verified publication on planning main at `d8d6a78b6df73665c129a92e1ed9f9338ae99c2d` (Plan · validate passed).
+
+- 2026-12-23: 91 incorporated temporary Demo refs deleted after rechecking exact GitHub heads, merge receipts, branch protection, active PRs and Orca ownership. Readback: 182 → 91, no unintended deletion.
+- 2026-12-24: the previous active product PR #2219 is now merged at `0e8e1d7896017f2761071ae6151d2cfa7e88d2d1`; its card 0429-031 is accepted and its Orca worktree is absent. New PR #2221 is current release qualification work, not an obsolete PR; preserve it.
+- Remaining references are retained or deferred for documented reasons. Additional direct-ancestry screening identified 16 BaseHarbor heads and one Demo head older than seven days, plus 96 recent Plan heads. These have not been approved for deletion; check current ownership, protection and retained evidence before a disposition. No blanket deletion. Archive exclusions and the 014 prerequisite remain unchanged.
+
+This is the actual handoff for the same maintenance card, not product or release acceptance. Do not duplicate the deletion or infer that any deferred ref may be removed.
