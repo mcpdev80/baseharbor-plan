@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: ""
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Update exposure Caddy image pin to 2.11.9-alpine. The scoped change is compatible with the current release and passes the…
 kanban_title: 0429-049 · Update exposure Caddy image
 priority: ""
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2225"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2225"]
+merge_heads: ["mcpdev80/baseharbor#2225@954e9eb0d57be5114bde2eda202e6aa321c53aca"]
 ---
 
-- [ ] t-20261224-caddy-image-pin · Update exposure Caddy image pin to 2.11.9-alpine #task #release/v0-4-29 #status/review #view/review #kind/task
+- [x] t-20261224-caddy-image-pin · Update exposure Caddy image pin to 2.11.9-alpine #task #release/v0-4-29 #status/closed #view/closed #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2225](https://github.com/mcpdev80/baseharbor/pull/2225)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2225)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
