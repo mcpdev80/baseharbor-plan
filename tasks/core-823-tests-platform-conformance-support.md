@@ -8,9 +8,9 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: review
 kanban_summary: Publish one supported-platform matrix from real evidence on a single frozen candidate.
-kanban_status: active
+kanban_status: review
 kanban_title: 0429-006 · Qualify exact platform matrix
 depends_on: [core-821, t-20261213-r29-wsl-dev-remote, core-822, core-883, t-20261213-r29-darwin-install, t-20261213-r29-darwin-update, t-20261213-r29-platform-conformance, core-820, t-20261213-r29-linux-capacity, t-20261213-r29-linux-host-trust, t-20261213-r29-wsl-remote-rotation, t-20261213-r29-wsl-remote-offboard]
 repos: [mcpdev80/baseharbor]
@@ -23,7 +23,7 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/51467149853/job/159047003429"]
 ---
 
-- [ ] core-823 · Qualify exact platform matrix #task #release/v0-4-29 #status/active #view/active #area/testing #kind/acceptance
+- [ ] core-823 · Qualify exact platform matrix #task #release/v0-4-29 #status/review #view/review #area/testing #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2221](https://github.com/mcpdev80/baseharbor/pull/2221)  
@@ -31,7 +31,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/51467149853/job/
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-821](core-821-wsl2-host-behavior-windows-boundaries.md), [t-20261213-r29-wsl-dev-remote](t-20261213-r29-wsl-dev-remote.md), [core-822](core-822-macos-darwin-adapters.md), [core-883](core-883-macos-quadlet-inside-podman-machine.md), [t-20261213-r29-darwin-install](t-20261213-r29-darwin-install.md), [t-20261213-r29-darwin-update](t-20261213-r29-darwin-update.md), [t-20261213-r29-platform-conformance](t-20261213-r29-platform-conformance.md), [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](t-20261213-r29-linux-host-trust.md), [t-20261213-r29-wsl-remote-rotation](t-20261213-r29-wsl-remote-rotation.md), [t-20261213-r29-wsl-remote-offboard](t-20261213-r29-wsl-remote-offboard.md)  
