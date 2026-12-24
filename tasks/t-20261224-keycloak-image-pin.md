@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: ""
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Update Keycloak image pin to 26.8.4. The scoped change is compatible with the current release and passes the relevant trusted…
 kanban_title: 0429-046 · Update Keycloak image
 priority: ""
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-keycloak-image-pin · Update Keycloak image pin to 26.8.4 #task #release/v0-4-29 #status/active #view/active #kind/task
+- [ ] t-20261224-keycloak-image-pin · Update Keycloak image pin to 26.8.4 #task #release/v0-4-29 #status/review #view/review #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2227](https://github.com/mcpdev80/baseharbor/pull/2227)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
