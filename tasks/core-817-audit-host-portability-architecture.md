@@ -7,10 +7,10 @@ type: acceptance
 release: v0.4.29
 version: ""
 parent: v0.4.29
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: The reviewed source and supported-platform matrix agree with D1–D5 and the portable contract.
-kanban_status: planned
+kanban_status: active
 kanban_title: 0429-001 · Audit portability boundaries
 depends_on: [core-823]
 repos: [mcpdev80/baseharbor]
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-817 · Audit portability boundaries #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/acceptance
+- [ ] core-817 · Audit portability boundaries #task #release/v0-4-29 #status/active #view/active #area/platform #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Required by:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** [baseharbor#817](https://github.com/mcpdev80/baseharbor/issues/817)

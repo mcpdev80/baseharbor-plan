@@ -4,6 +4,4 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [core-817](../tasks/core-817-audit-host-portability-architecture.md) | Audit portability boundaries | ready | not set | — | [core-823](../tasks/core-823-tests-platform-conformance-support.md) | — |
+None.
