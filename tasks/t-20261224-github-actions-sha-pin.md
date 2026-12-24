@@ -7,9 +7,9 @@ areas: []
 release: v0.4.29
 version: ""
 parent: ""
-owner: "" # public product decision/acceptance owner only; never an internal claim
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: Update and SHA-pin GitHub Actions in workflows. The scoped change is compatible with the current release and passes the relevant…
 kanban_title: 0429-043 · SHA-pin GitHub Actions
 priority: ""
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-github-actions-sha-pin · Update and SHA-pin GitHub Actions in workflows #task #release/v0-4-29 #status/planned #view/ready #kind/task
+- [ ] t-20261224-github-actions-sha-pin · Update and SHA-pin GitHub Actions in workflows #task #release/v0-4-29 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** "" \# public product decision/acceptance owner only; never an internal claim  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md)  
-**Owner:** "" # public product decision/acceptance owner only; never an internal claim  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 

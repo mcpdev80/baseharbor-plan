@@ -7,9 +7,9 @@ areas: []
 release: v0.4.29
 version: ""
 parent: ""
-owner: "" # public product decision/acceptance owner only; never an internal claim
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: Split renovate.json away from all-dependencies batch. The scoped change is compatible with the current release and passes the…
 kanban_title: 0429-041 · Split Renovate update groups
 priority: ""
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-renovate-json-ecosystem-split · Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies #task #release/v0-4-29 #status/planned #view/ready #kind/task
+- [ ] t-20261224-renovate-json-ecosystem-split · Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies #task #release/v0-4-29 #status/active #view/active #kind/task
     <!-- generated:card -->
-    **Owner:** "" \# public product decision/acceptance owner only; never an internal claim  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
-**Owner:** "" # public product decision/acceptance owner only; never an internal claim  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** 
