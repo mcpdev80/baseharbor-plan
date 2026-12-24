@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 7 |
-| review | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 0 |
+| ready | 1 |
 | queued | 24 |
-| waiting | 148 |
+| waiting | 147 |
 | backlog | 10 |
-| closed | 792 |
+| closed | 793 |
 
 ## Active
 
@@ -34,9 +34,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [core-823](../tasks/core-823-tests-platform-conformance-support.md) | Qualify exact platform matrix | review | not set | mcpdev80 | [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md), [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md), [core-822](../tasks/core-822-macos-darwin-adapters.md), [core-883](../tasks/core-883-macos-quadlet-inside-podman-machine.md), [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md), [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md), [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md), [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md), [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | [baseharbor#2221](https://github.com/mcpdev80/baseharbor/pull/2221) |
+None.
 
 ## Waiting for resources
 
@@ -54,7 +52,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready to assign
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [core-817](../tasks/core-817-audit-host-portability-architecture.md) | Audit portability boundaries | ready | not set | — | [core-823](../tasks/core-823-tests-platform-conformance-support.md) | — |
 
 ## By release
 
@@ -62,7 +62,7 @@ None.
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 4 open, 166 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 14 open, 34 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 13 open, 35 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 6 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))

@@ -8,7 +8,7 @@ release: v0.4.29
 version: ""
 parent: v0.4.29
 owner: ""
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: The reviewed source and supported-platform matrix agree with D1–D5 and the portable contract.
 kanban_status: planned
 kanban_title: 0429-001 · Audit portability boundaries
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-817 · Audit portability boundaries #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/platform #kind/acceptance
+- [ ] core-817 · Audit portability boundaries #task #release/v0-4-29 #status/planned #view/ready #area/platform #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-823](core-823-tests-platform-conformance-support.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Depends on:** [core-823](core-823-tests-platform-conformance-support.md)  
 **Required by:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
