@@ -33,7 +33,7 @@ evidence: []
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
-**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-native-restart-failure-cleanup](t-20261224-r29-native-restart-failure-cleanup.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
@@ -60,4 +60,4 @@ Identify the cause of the native Podman OpenBao HA rolling-credential recovery f
 
 ## Evidence and dependencies
 
-See [native provider deadline evidence](../evidence/v0.4.29-native-provider-deadlines-2026-12-24.md). Separate from 055 test-only authenticated cleanup: no dependency on its merge to diagnose or write disjoint product source; if running the same fixture, use a separately authorized exclusive disposable-host lease and fresh clean resources, never overlap other QA. 055 remains an independent release requirement; neither task may mark its acceptance on the other's behalf. 057 uses disjoint Loki sources. Initial work independent of 045 and 050–054; coordinate exact runtime provider ownership if a shared lower-level fault is proven rather than serialize unrelated sources. Release coordination 014 waits for accepted evidence from this card; no back-edge. One owning product PR, normal protected review and merge.
+See [native provider deadline evidence](../evidence/v0.4.29-native-provider-deadlines-2026-12-24.md). Separate from 055 test-only authenticated cleanup: no dependency on its merge to diagnose or write disjoint product source; if running the same fixture, use a separately authorized exclusive disposable-host lease and fresh clean resources, never overlap other QA. 055 remains a separate release requirement with final native acceptance gated on accepted, integrated 056 primary recovery. This is a one-way acceptance dependency; 056 does not wait on 055 and neither task may accept the other on its behalf. 057 uses disjoint Loki sources. Initial work independent of 045 and 050–054; coordinate exact runtime provider ownership if a shared lower-level fault is proven rather than serialize unrelated sources. Release coordination 014 waits for accepted evidence from this card; no back-edge. One owning product PR, normal protected review and merge.

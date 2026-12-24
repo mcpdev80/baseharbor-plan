@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Prevent an early native control-plane recovery acceptance failure from losing the fixture's existing authenticated operator and…"
 kanban_title: "0429-055 · Native restart cleanup"
 priority: high
-depends_on: []
+depends_on: [t-20261224-r29-podman-openbao-ha-recovery]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2235"]
 sources: []
@@ -27,13 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235)  
+    **Needs:** [t-20261224-r29-podman-openbao-ha-recovery](t-20261224-r29-podman-openbao-ha-recovery.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** none  
+**Depends on:** [t-20261224-r29-podman-openbao-ha-recovery](t-20261224-r29-podman-openbao-ha-recovery.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
@@ -60,4 +61,8 @@ Prevent an early native control-plane recovery acceptance failure from losing th
 
 ## Evidence and dependencies
 
-See [failure-path evidence](../evidence/v0.4.29-native-restart-failure-cleanup-2026-12-24.md). The earlier accepted [v0.4.28 native qualification fixtures card](t-20261215-bootstrap-fixture-authority.md) fixed related bootstrap/follow-up fixture identity problems but did not remove this exact restart defer. This is a new bounded regression, not reopening the closed task. No dependency on 0429-045 or 0429-050 through 0429-054 for this disjoint test source correction; the release intake must wait for its accepted result. Native tests must use an existing exclusive disposable-host lease or a separately authorized disposable fixture, never overlap the broader ongoing QA or reset another test's state. One owning product PR and ordinary review/merge.
+See [failure-path evidence](../evidence/v0.4.29-native-restart-failure-cleanup-2026-12-24.md). The earlier accepted [v0.4.28 native qualification fixtures card](t-20261215-bootstrap-fixture-authority.md) fixed related bootstrap/follow-up fixture identity problems but did not remove this exact restart defer. This is a new bounded regression, not reopening the closed task. No dependency on 0429-045 or 0429-050 through 0429-054 for this disjoint test source correction. The actual primary Podman HA recovery failure is owned by 0429-056; final native acceptance of 0429-055 requires 0429-056 accepted and integrated first. 056 remains independent and must never wait for 055. The release intake requires both accepted results. Native tests must use an existing exclusive disposable-host lease or a separately authorized disposable fixture, never overlap the broader ongoing QA or reset another test's state. One owning product PR and ordinary review/merge.
+
+### Exact native acceptance prerequisite
+
+PR [#2235](https://github.com/mcpdev80/baseharbor/pull/2235) at 325265192ca30fd816c2f9beee4932c975ab0b40 passed the four focused Go regression tests and both Docker recovery tests in [run 51665902891](https://github.com/mcpdev80/baseharbor/actions/runs/51665902891); that run did not execute the mandatory Podman recovery gate. The candidate remains Draft/unaccepted for this reason. The previously observed primary HA restart/unseal failure on native Podman is a separate open 0429-056 acceptance prerequisite; do not merge on Docker-only evidence or bypass the trusted selector. Once 056 is accepted and integrated, normally update the same #2235 branch to current develop without force or duplicate PR and verify the resulting exact candidate. Arrange existing exclusive disposable native Podman test-host lease after current QA and scoped cleanup; execute both TestExistingControlPlaneRestartRequiresAndUsesRecoveryFile and TestSingleControlPlaneRestartRotationAndCleanup with the existing activation flags BASEHARBOR_RUNTIME_RESTART_ACCEPTANCE=true and BASEHARBOR_RUNTIME_SINGLE_ACCEPTANCE=true, and preserve actual RUN/PASS plus mandatory Docker and ordinary protected CI. Keep Draft until actual Podman proof and fresh independent review; no CI-only helper, historical release rerouting, new workflow, or assumption from changed develop alone. This dependency records an actual primary acceptance condition, not a request to begin work on 056 again.
