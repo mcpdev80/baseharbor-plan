@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 9 |
-| review | 0 |
+| active | 8 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 0 |
@@ -31,12 +31,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) | Update compatible Go modules on Go 1.25 baseline | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
 | [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) | Update Keycloak image pin to 26.8.4 | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2227](https://github.com/mcpdev80/baseharbor/pull/2227) |
 | [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) | Update observability OCI image pins | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2226](https://github.com/mcpdev80/baseharbor/pull/2226) |
-| [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md) | Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2224](https://github.com/mcpdev80/baseharbor/pull/2224) |
 | [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | Update SeaweedFS OCI image pin to 4.59 | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2228](https://github.com/mcpdev80/baseharbor/pull/2228) |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md) | Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies | review | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | [baseharbor#2224](https://github.com/mcpdev80/baseharbor/pull/2224) |
 
 ## Waiting for resources
 
