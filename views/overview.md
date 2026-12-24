@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 5 |
+| active | 7 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 3 |
+| ready | 1 |
 | queued | 23 |
 | waiting | 168 |
 | backlog | 10 |
@@ -28,7 +28,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | Upgrade Go toolchain pin to 1.27.5 | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) | [baseharbor#2232](https://github.com/mcpdev80/baseharbor/pull/2232) |
 | [t-20261224-r29-native-restart-failure-cleanup](../tasks/t-20261224-r29-native-restart-failure-cleanup.md) | Preserve recovery fixture cleanup authority after failure | active | high | mcpdev80 | — | [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235) |
 | [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | Podman backend-ready workload startup | active | high | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | [baseharbor#2234](https://github.com/mcpdev80/baseharbor/pull/2234) |
+| [t-20261224-r29-podman-loki-alloy-provision](../tasks/t-20261224-r29-podman-loki-alloy-provision.md) | Podman Loki/Alloy provision | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-podman-multi-capability-observation](../tasks/t-20261224-r29-podman-multi-capability-observation.md) | Podman multi-instance capability evidence | active | high | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | [baseharbor#2233](https://github.com/mcpdev80/baseharbor/pull/2233) |
+| [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | active | high | mcpdev80 | — | — |
 
 ## Ready for review
 
@@ -52,8 +54,6 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r29-podman-loki-alloy-provision](../tasks/t-20261224-r29-podman-loki-alloy-provision.md) | Podman Loki/Alloy provision | ready | high | — | — | — |
-| [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | ready | high | — | — | — |
 | [t-20261224-r29-podman-renovate-valkey-ref](../tasks/t-20261224-r29-podman-renovate-valkey-ref.md) | Renovate Valkey image ref | ready | high | — | — | — |
 
 ## By release
