@@ -6,5 +6,7 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r29-core-shared-network-native-fixture](../tasks/t-20261224-r29-core-shared-network-native-fixture.md) | Core shared network fixture | ready | high | — | — | — |
+| [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md) | Installation destroy fixture | ready | high | — | — | — |
 | [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) | MCP native fixture isolation | ready | high | — | — | — |
 | [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) | Native reset empty fixture | ready | high | — | — | — |
