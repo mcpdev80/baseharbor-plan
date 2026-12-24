@@ -7,9 +7,9 @@ areas: [testing, runtime, security]
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: Resolve the real native Podman multi-instance capability-observation failure without relaxing any security property. The test…
 kanban_title: "0429-053 · Podman capability evidence"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-podman-multi-capability-observation · Podman multi-instance capability evidence #task #release/v0-4-29 #status/planned #view/ready #area/runtime #area/security #area/testing #kind/bug
+- [ ] t-20261224-r29-podman-multi-capability-observation · Podman multi-instance capability evidence #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
