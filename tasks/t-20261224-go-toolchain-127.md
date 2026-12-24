@@ -1,7 +1,7 @@
 ---
 id: t-20261224-go-toolchain-127
 card_number: "0429-045"
-card_short_title: "Upgrade Go toolchain pin to"
+card_short_title: "Qualify Go 1.27.5 toolchain"
 type: task
 areas: []
 release: v0.4.29
@@ -9,11 +9,11 @@ version: ""
 parent: ""
 owner: "" # public product decision/acceptance owner only; never an internal claim
 kanban_status: planned
-kanban_lane: ready
-kanban_summary: "One or two sentences: the observable outcome."
-kanban_title: 0429-045 · Upgrade Go toolchain pin to
+kanban_lane: planned
+kanban_summary: Upgrade Go toolchain pin to 1.27.5. The scoped change is compatible with the current release and passes the relevant trusted…
+kanban_title: 0429-045 · Qualify Go 1.27.5 toolchain
 priority: ""
-depends_on: []
+depends_on: [t-20261017-release-0-4-29-cleanup, t-20261224-github-actions-sha-pin, t-20261224-go-modules-minor-update]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -23,16 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-go-toolchain-127 · Upgrade Go toolchain pin to 1.27.5 #task #release/v0-4-29 #status/planned #view/ready #kind/task
+- [ ] t-20261224-go-toolchain-127 · Upgrade Go toolchain pin to 1.27.5 #task #release/v0-4-29 #status/planned #view/waiting #board/planned #kind/task
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim  
-    **Ready to assign** · prerequisites accepted  
+    **Waiting for prerequisites**  
+    **Needs:** [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** waiting  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
-**Depends on:** none  
+**Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md), [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md)  
+**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** "" # public product decision/acceptance owner only; never an internal claim  
 **Priority:** not set  
 **PRs:** none  
@@ -41,38 +43,31 @@ evidence: []
 
 ## Goal
 
-One or two sentences: the observable outcome.
+Upgrade Go toolchain pin to 1.27.5. The scoped change is compatible with the current release and passes the relevant trusted checks.
 
 ## Scope
 
-- In scope:
-- Out of scope:
+- In scope: Raise toolchain 1.26.9->1.27.5 in go.mod and go-version pins (1.26.9/1.27.2->1.27.5) in workflows.
+- Allowed implementation paths: `go.mod`, `.github/workflows/docker-runtime-acceptance.yml`, `.github/workflows/pre-release.yml`, `.github/workflows/targeted-integration.yml`.
+- Out of scope: No broad Go module upgrades, action migration or major dependency bump; no implementation until 043 and 044 are accepted.
 
 ## Acceptance
 
-- Each criterion as a plain bullet. Do not use checkboxes here: only the card line above is a checkbox.
+- Trusted Plan resolves; source-contracts, CLI build/vet/guided tests, ci-policy, ci-actionlint, coreless-lifecycle gates pass on Go 1.27.5.
+- One card, one existing or new product PR against develop; relevant CI corrections belong in that same product PR if needed and permitted. No separate unapproved CI helper.
+- Verify exact current head, checks and review before merge. Do not claim skipped mandatory checks as passed.
 
 ## Required checks
 
-- **Modified features:** Inventory and adapt all affected existing unit, contract, integration, regression, E2E and native-runtime tests; add missing cases.
-- **New features/providers (e.g. Perses Provider Contract):** Implement NEW dedicated positive, negative, authorization, ownership, error-path, compatibility and lifecycle tests wherever relevant. Passing unrelated existing suites is not sufficient.
-- **CI integration and mapping are part of implementation:** Register every new/changed test in its package/test inventory and update existing test-to-gate mapping, selectors, relevant `REQUIRED_CLIENT_TESTS`/package equivalent, `scripts/pr-gate-plan.py`, `scripts/release-requirements.json`, and CI workflow paths/triggers where applicable. Coordinate reserved CI files with their owner; no new CI framework.
-- **Mapping selection proof:** Verify affected paths select the required tests, unrelated paths do not unnecessarily select them, and the applicable stacked-PR, ready-for-review, develop and release workflows cannot silently bypass them. Unknown coverage broadens selection instead of failing open.
-- **Hard acceptance gate:** For every required test provide exact SHA -> test ID -> mapped check/native gate -> trigger -> actual run URL/outcome. Missing test, registration, mapping, selection, trigger or real passing execution BLOCKS acceptance. Docker/rootless Podman each require independent live evidence when applicable; do not rerun unaffected checks needlessly.
-
-
-- **Test binding (select exactly one):** ☐ normal (auto-discovered) · ☐ contract → add to `REQUIRED_CLIENT_TESTS` or the package equivalent in the same PR · ☐ new check → update `scripts/pr-gate-plan.py` and `scripts/release-requirements.json` in the same PR.
-- Name every new or changed test (package, exact test ID, fixture/env and native runtime if applicable). Targeted checks for the changed area; broaden when impact is unknown.
-- Record the existing CI validation/check or Docker/Podman native gate that actually executes each test, and which PR paths, develop integration event or release candidate selection triggers it.
-- If coverage is absent, implement/register it in the owning CI lane before acceptance; prove positive selection for a relevant change and negative/non-selection for an unrelated change. Missing, skipped or failed mandatory execution is NOT PASS.
-- For Docker/Podman tests, prove native Docker and rootless Podman/Quadlet separately where required; unit fakes do not replace live runtime evidence. Cross-repo tests run through existing develop/release acceptance, not a blocking independent PR gate.
-- Public status history and evidence must identify exact source SHA, test → CI gate → trigger → actual run/outcome, or mark explicit CI coverage debt as blocking. No new CI framework or full automatic PR matrix.
+- Confirm Go 1.27.5 exists and is supported for all configured CI hosts before moving pins; prove native toolchain selection in each affected workflow. If incompatible, return verified exclusion or technical decision, not a blind merge.
+- Run source-contracts, CLI build/vet/guided tests, ci-policy, ci-actionlint and coreless-lifecycle using actual Go 1.27.5. Existing module constraints remain unchanged.
+- Record exact source SHA, selected test IDs/gates, relevant and irrelevant routing proof, trigger and actual CI run outcome. Add/adapt affected tests and mappings in the same product PR; do not weaken protected checks.
 
 ## Dependencies and scope
 
-- Product prerequisites:
-- Scope boundaries:
+- Product prerequisites: `t-20261017-release-0-4-29-cleanup`, `t-20261224-github-actions-sha-pin`, `t-20261224-go-modules-minor-update`.
+- Scope boundaries: no dependency on the parent coordination card 0429-014; its acceptance depends on these product results. Preserve release freeze and review/merge rules.
 
 ## Public status history and evidence
 
-- Public status transitions, linked PRs and verification evidence. Keep internal assignments and handoffs outside the public Plan.
+- Scoped release intake decision recorded; pending implementation and verified CI evidence. Product PR and acceptance evidence must be linked here.

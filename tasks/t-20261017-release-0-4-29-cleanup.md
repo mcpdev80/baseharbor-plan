@@ -33,7 +33,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor-plan/blob/main/evidence/r29-c
 **State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** none  
-**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-caddy-image-pin](t-20261224-caddy-image-pin.md), [t-20261224-docs-dependencies-update](t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md), [t-20261224-keycloak-image-pin](t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](t-20261224-observability-image-pins.md), [t-20261224-renovate-json-ecosystem-split](t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](t-20261224-seaweedfs-image-pin.md)  
 **Owner:** unassigned  
 **Priority:** high  
 **PRs:** none  

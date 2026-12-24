@@ -14,9 +14,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 9 |
+| ready | 8 |
 | queued | 24 |
-| waiting | 147 |
+| waiting | 148 |
 | backlog | 10 |
 | closed | 790 |
 
@@ -25,7 +25,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [core-823](../tasks/core-823-tests-platform-conformance-support.md) | Qualify exact platform matrix | active | not set | mcpdev80 | [core-821](../tasks/core-821-wsl2-host-behavior-windows-boundaries.md), [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md), [core-822](../tasks/core-822-macos-darwin-adapters.md), [core-883](../tasks/core-883-macos-quadlet-inside-podman-machine.md), [t-20261213-r29-darwin-install](../tasks/t-20261213-r29-darwin-install.md), [t-20261213-r29-darwin-update](../tasks/t-20261213-r29-darwin-update.md), [t-20261213-r29-platform-conformance](../tasks/t-20261213-r29-platform-conformance.md), [core-820](../tasks/core-820-linux-host-adapters-regressions.md), [t-20261213-r29-linux-capacity](../tasks/t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](../tasks/t-20261213-r29-linux-host-trust.md), [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md), [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | [baseharbor#2221](https://github.com/mcpdev80/baseharbor/pull/2221) |
-| [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md) (open), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md) (open), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) (open), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) (open), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) (open), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) (open), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) (open), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) (open), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) (open) | — |
 
 ## Ready for review
 
@@ -49,15 +49,14 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) | Update exposure Caddy image pin to 2.11.9-alpine | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md) | Update docs deps in requirements-docs.txt | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) | Update and SHA-pin GitHub Actions in workflows | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) | Update compatible Go modules on Go 1.25 baseline | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | Upgrade Go toolchain pin to 1.27.5 | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) | Update Keycloak image pin to 26.8.4 | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) | Update observability OCI image pins | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md) | Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
-| [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | Update SeaweedFS OCI image pin to 4.59 | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | — | — |
+| [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) | Update exposure Caddy image pin to 2.11.9-alpine | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md) | Update docs deps in requirements-docs.txt | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) | Update and SHA-pin GitHub Actions in workflows | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) | Update compatible Go modules on Go 1.25 baseline | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) | Update Keycloak image pin to 26.8.4 | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) | Update observability OCI image pins | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md) | Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | Update SeaweedFS OCI image pin to 4.59 | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
 
 ## By release
 
