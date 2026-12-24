@@ -15,7 +15,7 @@ kanban_title: 0429-042 · Update docs dependencies
 priority: ""
 depends_on: [t-20261017-release-0-4-29-cleanup]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2223"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-docs-dependencies-update · Update docs deps in requirements-docs.txt #task #release/v0-4-29 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2223](https://github.com/mcpdev80/baseharbor/pull/2223)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +36,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2223](https://github.com/mcpdev80/baseharbor/pull/2223)  
 **Source:** 
 <!-- /generated:links -->
 
