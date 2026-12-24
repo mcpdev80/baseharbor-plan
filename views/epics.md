@@ -84,6 +84,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261213-r29-wsl-remote-offboard](../tasks/t-20261213-r29-wsl-remote-offboard.md) | WSL2 Remote scoped offboarding | accepted | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | [baseharbor#2219](https://github.com/mcpdev80/baseharbor/pull/2219) |
 | [t-20261213-r29-wsl-remote-rotation](../tasks/t-20261213-r29-wsl-remote-rotation.md) | WSL2 Remote reconnect and rotate | accepted | not set | mcpdev80 | [t-20261213-r29-wsl-dev-remote](../tasks/t-20261213-r29-wsl-dev-remote.md) | [baseharbor#2218](https://github.com/mcpdev80/baseharbor/pull/2218) |
 | [t-20261223-r29-trusted-workstation-ci](../tasks/t-20261223-r29-trusted-workstation-ci.md) | Trusted workstation CI routing | accepted | high | mcpdev80 | [t-20261219-ci-gate-ablation](../tasks/t-20261219-ci-gate-ablation.md) | [baseharbor#2220](https://github.com/mcpdev80/baseharbor/pull/2220) |
+| [t-20261224-r29-trusted-prose-doc-routing](../tasks/t-20261224-r29-trusted-prose-doc-routing.md) | Trusted prose CI routing | active | high | mcpdev80 | — | [baseharbor#2222](https://github.com/mcpdev80/baseharbor/pull/2222) |
 
 ## [core-888](../epics/core-888-development-and-ci.md) · Streamline development and CI
 
