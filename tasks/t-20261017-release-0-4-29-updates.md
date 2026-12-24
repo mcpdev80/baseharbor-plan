@@ -14,7 +14,7 @@ kanban_summary: Complete dependency intake before feature development.
 kanban_status: active
 kanban_title: "0429-014 · integrate Renovate updates"
 priority: high
-depends_on: [t-20261017-release-0-4-29-cleanup, t-20261224-caddy-image-pin, t-20261224-docs-dependencies-update, t-20261224-github-actions-sha-pin, t-20261224-go-modules-minor-update, t-20261224-go-toolchain-127, t-20261224-keycloak-image-pin, t-20261224-observability-image-pins, t-20261224-renovate-json-ecosystem-split, t-20261224-seaweedfs-image-pin]
+depends_on: [t-20261017-release-0-4-29-cleanup, t-20261224-caddy-image-pin, t-20261224-docs-dependencies-update, t-20261224-github-actions-sha-pin, t-20261224-go-modules-minor-update, t-20261224-go-toolchain-127, t-20261224-keycloak-image-pin, t-20261224-observability-image-pins, t-20261224-r29-demo-current-core-compatibility, t-20261224-r29-docker-native-doctor-contract, t-20261224-r29-native-candidate-image-receipt, t-20261224-r29-podman-backend-workload-start, t-20261224-r29-podman-multi-capability-observation, t-20261224-renovate-json-ecosystem-split, t-20261224-seaweedfs-image-pin]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
@@ -26,13 +26,13 @@ evidence: []
 - [ ] t-20261017-release-0-4-29-updates · v0.4.29 · Release start: integrate Renovate updates before candidate preparation #task #release/v0-4-29 #status/active #view/active #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Needs:** [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md)  
+    **Needs:** [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md), [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md), [t-20261224-r29-podman-multi-capability-observation](t-20261224-r29-podman-multi-capability-observation.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
-**Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](t-20261224-caddy-image-pin.md), [t-20261224-docs-dependencies-update](t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md), [t-20261224-keycloak-image-pin](t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](t-20261224-observability-image-pins.md), [t-20261224-renovate-json-ecosystem-split](t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](t-20261224-seaweedfs-image-pin.md)  
+**Depends on:** [t-20261017-release-0-4-29-cleanup](t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](t-20261224-caddy-image-pin.md), [t-20261224-docs-dependencies-update](t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md), [t-20261224-keycloak-image-pin](t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](t-20261224-observability-image-pins.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md), [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md), [t-20261224-r29-podman-multi-capability-observation](t-20261224-r29-podman-multi-capability-observation.md), [t-20261224-renovate-json-ecosystem-split](t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](t-20261224-seaweedfs-image-pin.md)  
 **Required by:** [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
@@ -71,3 +71,8 @@ Not started. Record actual source SHAs, outcomes, authorization where required, 
 ### Scoped release dependency intake
 
 The nine approved product increments 0429-041 through 0429-049 must each have accepted product evidence before this coordination phase can be accepted. Publishing task definitions is not completed product intake. Go toolchain qualification 0429-045 follows Actions and Go module updates 0429-043/044; other cards can run independently within their exact scopes. Do not create a dependency from child product cards back to 0429-014. The existing final candidate preparation remains gated on this phase. Unapproved major, control-plane, Perses, OpenBao and catalog-only helper changes remain excluded unless separately decided.
+
+
+### Native runtime bug-hunt acceptance
+
+The observed native Docker and Podman findings at exact development SHA `ac352038a16ea44dbdca061f147801ffcc60d9f3` are mandatory v0.4.29 readiness corrections, not extra Renovate intake or an authorization to release. Cards 0429-050 through 0429-054 (including exact Demo source-pair compatibility) must reach actual accepted product or evidence outcomes before this coordination phase completes and before 0429-011 prepares the candidate. Their prerequisite graph permits independent diagnosis and serializes only shared workflow ownership and exclusive native host use. The full runtime/consumer qualification remains separate; no inferred PASS, waived gate or duplicate helper PR. See [native bug hunt](../evidence/v0.4.29-native-runtime-bughunt-2026-12-24.md).

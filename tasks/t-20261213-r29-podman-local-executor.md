@@ -33,7 +33,7 @@ merge_heads: ["mcpdev80/baseharbor#2203@6991e387f2346ad6209a0c75c777a5bfddf1a864
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-819](core-819-architecture-host-interface-guard.md)  
-**Required by:** [core-883](core-883-macos-quadlet-inside-podman-machine.md)  
+**Required by:** [core-883](core-883-macos-quadlet-inside-podman-machine.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md), [t-20261224-r29-podman-multi-capability-observation](t-20261224-r29-podman-multi-capability-observation.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** [baseharbor#2203](https://github.com/mcpdev80/baseharbor/pull/2203)  

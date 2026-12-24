@@ -14,9 +14,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 0 |
+| ready | 2 |
 | queued | 23 |
-| waiting | 165 |
+| waiting | 168 |
 | backlog | 10 |
 | closed | 800 |
 
@@ -24,7 +24,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) (open), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | — |
+| [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) (open), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md), [t-20261224-r29-demo-current-core-compatibility](../tasks/t-20261224-r29-demo-current-core-compatibility.md) (open), [t-20261224-r29-docker-native-doctor-contract](../tasks/t-20261224-r29-docker-native-doctor-contract.md) (open), [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) (open), [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) (open), [t-20261224-r29-podman-multi-capability-observation](../tasks/t-20261224-r29-podman-multi-capability-observation.md) (open), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | — |
 | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | Upgrade Go toolchain pin to 1.27.5 | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) | [baseharbor#2232](https://github.com/mcpdev80/baseharbor/pull/2232) |
 
 ## Ready for review
@@ -47,7 +47,10 @@ None.
 
 ## Ready to assign
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | Podman backend-ready workload startup | ready | high | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | — |
+| [t-20261224-r29-podman-multi-capability-observation](../tasks/t-20261224-r29-podman-multi-capability-observation.md) | Podman multi-instance capability evidence | ready | high | — | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | — |
 
 ## By release
 
@@ -55,7 +58,7 @@ None.
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 4 open, 166 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 6 open, 42 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 11 open, 42 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 24 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 7 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))

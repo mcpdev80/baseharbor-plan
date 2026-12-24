@@ -36,7 +36,7 @@ merge_heads: ["mcpdev80/baseharbor#2194@47eec26f157329db5123ac1bab08e4dd5dcf8393
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [core-882](core-882-macos-fix-darwin-builds-build-vet.md)  
-**Required by:** [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](t-20261213-r29-linux-host-trust.md), [t-20261213-r29-platform-conformance](t-20261213-r29-platform-conformance.md), [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md)  
+**Required by:** [core-820](core-820-linux-host-adapters-regressions.md), [t-20261213-r29-darwin-host](t-20261213-r29-darwin-host.md), [t-20261213-r29-linux-capacity](t-20261213-r29-linux-capacity.md), [t-20261213-r29-linux-host-trust](t-20261213-r29-linux-host-trust.md), [t-20261213-r29-platform-conformance](t-20261213-r29-platform-conformance.md), [t-20261213-r29-podman-local-executor](t-20261213-r29-podman-local-executor.md), [t-20261213-r29-wsl-detection](t-20261213-r29-wsl-detection.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md), [t-20261224-r29-podman-multi-capability-observation](t-20261224-r29-podman-multi-capability-observation.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** [baseharbor#2194](https://github.com/mcpdev80/baseharbor/pull/2194)  
