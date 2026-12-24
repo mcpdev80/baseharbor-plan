@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Remove the demonstrated native Renovate volume-recovery test harness's noninteractive Podman short-name failure while preserving…"
 kanban_title: "0429-058 · Renovate Valkey image ref"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2236"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2236"]
+merge_heads: ["mcpdev80/baseharbor#2236@0904e2cbc5d867032af059f4a369df8f6a4a7fd2"]
 ---
 
-- [ ] t-20261224-r29-podman-renovate-valkey-ref · Renovate Valkey image ref #task #release/v0-4-29 #status/review #view/review #area/runtime #area/testing #kind/bug
+- [x] t-20261224-r29-podman-renovate-valkey-ref · Renovate Valkey image ref #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2236](https://github.com/mcpdev80/baseharbor/pull/2236)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2236)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
