@@ -7,5 +7,3 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) | Update exposure Caddy image pin to 2.11.9-alpine | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
-| [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) | Update observability OCI image pins | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
-| [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | Update SeaweedFS OCI image pin to 4.59 | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |

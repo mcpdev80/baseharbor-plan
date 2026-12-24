@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 7 |
+| active | 9 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 3 |
+| ready | 1 |
 | queued | 24 |
 | waiting | 148 |
 | backlog | 10 |
@@ -30,7 +30,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md) | Update and SHA-pin GitHub Actions in workflows | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
 | [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md) | Update compatible Go modules on Go 1.25 baseline | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
 | [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md) | Update Keycloak image pin to 26.8.4 | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) | Update observability OCI image pins | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
 | [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md) | Split renovate.json by ecosystem and major vs minor/patch instead of all-dependencies | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
+| [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | Update SeaweedFS OCI image pin to 4.59 | active | not set | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
 
 ## Ready for review
 
@@ -55,8 +57,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md) | Update exposure Caddy image pin to 2.11.9-alpine | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
-| [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md) | Update observability OCI image pins | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
-| [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | Update SeaweedFS OCI image pin to 4.59 | ready | not set | "" # public product decision/acceptance owner only; never an internal claim | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md) | — |
 
 ## By release
 
