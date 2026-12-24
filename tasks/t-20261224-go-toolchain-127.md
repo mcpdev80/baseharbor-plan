@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** "" \# public product decision/acceptance owner only; never an internal claim  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](t-20261224-go-modules-minor-update.md)  
+    **Needs:** [t-20261224-github-actions-sha-pin](t-20261224-github-actions-sha-pin.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
