@@ -4,6 +4,4 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r29-coreless-secrets-materialization](../tasks/t-20261224-r29-coreless-secrets-materialization.md) | Coreless Secrets startup | ready | high | — | — | — |
+None.
