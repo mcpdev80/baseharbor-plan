@@ -8,7 +8,7 @@ sources: ["mcpdev80/baseharbor#903"]
 ---
 # core-903 · Establish attack protection and DDoS boundaries
 
-Source: [baseharbor#903](https://github.com/mcpdev80/baseharbor/issues/903). Release: [v0.4.30](../releases/v0.4.30.md). Final semantic acceptance: #174 (v0.4.31). Related: core-862 (static/vulnerability quality), core-888 (small PRs/targeted tests). Cut small executable tasks before implementation. No tasks are cut yet.
+Source: [baseharbor#903](https://github.com/mcpdev80/baseharbor/issues/903). Release: [v0.4.30](../releases/v0.4.30.md). Final semantic acceptance: #174 (v0.4.31). Related: core-862 (static/vulnerability quality), core-888 (small PRs/targeted tests). Cut small executable tasks before implementation. Executable bounded product cards are now listed in the generated v0.4.30 release view; their individual scope and evidence remain unaccepted.
 
 ## Goal
 

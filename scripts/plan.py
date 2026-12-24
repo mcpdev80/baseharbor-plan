@@ -275,10 +275,15 @@ class Vault:
             self.err(path, f"status must be one of {RELEASE_STATUSES}")
         if not isinstance(meta.get("order"), int):
             self.err(path, "order must be an integer")
+        prepare_scope = meta.get("prepare_requires_scope")
+        if prepare_scope is not None and (prepare_scope != "all" or kind != "release"
+                                          or not re.fullmatch(r"v\d+\.\d+\.\d+(?:\.\d+)?", rid)):
+            self.err(path, "prepare_requires_scope must be all on a concrete release")
         item = {"id": rid, "path": path, "kind": kind, "status": status, "order": meta.get("order", 0),
                 "title": as_str(meta.get("title")), "sources": as_list(meta.get("sources")),
                 "evidence": as_list(meta.get("evidence")),
-                "cycle_versions": as_list(meta.get("cycle_versions"))}
+                "cycle_versions": as_list(meta.get("cycle_versions")),
+                "prepare_requires_scope": prepare_scope == "all"}
         if status in ("qualified", "published") and not item["evidence"]:
             self.err(path, f"release status {status} requires evidence links")
         self.docs[path] = {"path": path, "kind": "release", "sources": item["sources"]}

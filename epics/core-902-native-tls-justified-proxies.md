@@ -8,7 +8,7 @@ sources: ["mcpdev80/baseharbor#902"]
 ---
 # core-902 · Prefer native TLS and justify proxies
 
-Source: [baseharbor#902](https://github.com/mcpdev80/baseharbor/issues/902). Release: [v0.4.30](../releases/v0.4.30.md). Final semantic acceptance: #174 (v0.4.31). Cut small provider/rule tasks with their own PRs (core-888) before implementation; no shared refactoring PR. No tasks are cut yet.
+Source: [baseharbor#902](https://github.com/mcpdev80/baseharbor/issues/902). Release: [v0.4.30](../releases/v0.4.30.md). Final semantic acceptance: #174 (v0.4.31). Cut small provider/rule tasks with their own PRs (core-888) before implementation; no shared refactoring PR. Executable bounded product cards are now listed in the generated v0.4.30 release view; their individual scope and evidence remain unaccepted.
 
 ## Goal
 

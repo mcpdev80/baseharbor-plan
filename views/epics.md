@@ -106,10 +106,30 @@ Status: open · release: [v0.4.26](../releases/v0.4.26.md)
 
 Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 
-No child tasks.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-management-openbao-single-tls](../tasks/t-20261224-r30-management-openbao-single-tls.md) | Management OpenBao single TLS | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open), [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) (open) | — |
+| [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-rabbitmq-native-tls](../tasks/t-20261224-r30-rabbitmq-native-tls.md) | RabbitMQ native TLS | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open), [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
+| [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-valkey-shared-native-tls](../tasks/t-20261224-r30-valkey-shared-native-tls.md) | Shared Valkey native TLS | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open), [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
 
 ## [core-903](../epics/core-903-attack-protection-ddos-boundaries.md) · Establish attack protection and DDoS boundaries
 
 Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 
-No child tasks.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-keycloak-login-abuse](../tasks/t-20261224-r30-keycloak-login-abuse.md) | Keycloak login/token abuse protection | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open), [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) (open) | — |
+| [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-surface-threat-owner-matrix](../tasks/t-20261224-r30-surface-threat-owner-matrix.md) | Threat and protection owner matrix | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open) | — |
+| [t-20261224-r30-target-gateway-abuse-trust](../tasks/t-20261224-r30-target-gateway-abuse-trust.md) | Target gateway budgets and client-IP trust | waiting | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) (open), [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) (open) | — |

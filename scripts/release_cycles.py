@@ -50,9 +50,11 @@ def expected_dependencies(vault, version, release, stage):
     index = names.index(stage)
     deps = [stage_id(version, names[index - 1])] if index else []
     # Preserve v0.4.26's historical stage dependencies unchanged.
-    if stage == 'prepare' and version == 'v0.4.26':
+    if stage == 'prepare' and (version == 'v0.4.26' or
+                               vault.releases[release].get('prepare_requires_scope') is True):
         deps += [t['id'] for t in scope_tasks(vault, version, release)]
-    # Newer Prepare cards track readiness work, not every feature dependency.
+    # By default newer Prepare tracks readiness, not a duplicate feature board.
+    # A concrete release may deliberately require all scoped work before Prepare.
     return sorted(set(deps))
 
 
@@ -88,7 +90,7 @@ def problems(vault):
             if stage == 'prepare' and version != 'v0.4.26':
                 # Do not silently reintroduce hundreds of feature cards onto Prepare.
                 if set(task['depends_on']) != set(expected):
-                    errors.append((task['path'], 'prepare has obsolete feature dependencies; run scripts/release_cycles.py sync'))
+                    errors.append((task['path'], 'prepare has obsolete feature dependencies or missing declared scope prerequisites; run scripts/release_cycles.py sync'))
             elif not set(expected).issubset(task['depends_on']):
                 errors.append((task['path'], f'release-cycle prerequisites missing; run scripts/release_cycles.py sync'))
             if stage in ('qualify', 'publish', 'verify') and task['done'] and task['resolution'] == 'accepted':

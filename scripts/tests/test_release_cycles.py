@@ -131,6 +131,29 @@ class ReleaseCycleTests(unittest.TestCase):
         self.assertTrue(retired.exists())
         self.assertEqual(vault.tasks['core-1']['resolution'], 'dropped')
 
+    def test_explicit_prepare_scope_requires_every_current_task_and_preserves_default(self):
+        f = self.fixture()
+        release = f.dir / 'releases/v1.0.0.md'
+        release.write_text(release.read_text().replace('kind: release', 'kind: release\nprepare_requires_scope: all'))
+        f.add_task('core-1', task_note('core-1', 'A: implementation'))
+        f.add_task('core-2', task_note('core-2', 'B: implementation'))
+        f.finish()
+        for _ in range(2):
+            cycles.sync(f.dir)
+            vault = plan.Vault(f.dir).load()
+            pid = cycles.stage_id('v1.0.0', 'prepare')
+            self.assertEqual(set(vault.tasks[pid]['depends_on']),
+                             {cycles.stage_id('v1.0.0', 'updates'), 'core-1', 'core-2'})
+            self.assertEqual(vault.tasks[cycles.stage_id('v2.0.0', 'prepare')]['depends_on'],
+                             [cycles.stage_id('v2.0.0', 'updates')])
+            self.assertEqual(cycles.problems(vault), [])
+        path = vault.tasks[pid]['path']
+        cycles.set_dependencies(path, [cycles.stage_id('v1.0.0', 'updates'), 'core-1'])
+        self.assertTrue(any('missing declared scope prerequisites' in msg
+                            for _, msg in cycles.problems(plan.Vault(f.dir).load())))
+        cycles.sync(f.dir)
+        self.assertEqual(f.checked()[0], 0)
+
     def test_prepare_is_not_a_duplicate_feature_board(self):
         f = self.fixture()
         f.add_task('core-1', task_note('core-1', 'A: implementation'))
