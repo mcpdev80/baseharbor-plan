@@ -15,7 +15,7 @@ kanban_title: 0429-045 · Qualify Go 1.27.5 toolchain
 priority: ""
 depends_on: [t-20261017-release-0-4-29-cleanup, t-20261224-github-actions-sha-pin, t-20261224-go-modules-minor-update]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2232"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-go-toolchain-127 · Upgrade Go toolchain pin to 1.27.5 #task #release/v0-4-29 #status/active #view/active #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2232](https://github.com/mcpdev80/baseharbor/pull/2232)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +36,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2232](https://github.com/mcpdev80/baseharbor/pull/2232)  
 **Source:** 
 <!-- /generated:links -->
 
