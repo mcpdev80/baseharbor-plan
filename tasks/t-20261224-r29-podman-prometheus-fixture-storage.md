@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Remove the demonstrated native rootless Podman Prometheus test harness's divergent storage environment so its raw metrics…"
 kanban_title: "0429-059 · Prometheus Podman fixture"
 priority: high
-depends_on: []
+depends_on: [t-20261224-r29-shared-http-gateway-nonroot]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2241"]
 sources: []
@@ -27,13 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241)  
+    **Needs:** [t-20261224-r29-shared-http-gateway-nonroot](t-20261224-r29-shared-http-gateway-nonroot.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** none  
+**Depends on:** [t-20261224-r29-shared-http-gateway-nonroot](t-20261224-r29-shared-http-gateway-nonroot.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
@@ -61,3 +62,8 @@ Remove the demonstrated native rootless Podman Prometheus test harness's diverge
 ## Evidence and dependencies
 
 See [Prometheus native fixture storage observation](../evidence/v0.4.29-prometheus-fixture-storage-2026-12-24.md). This single test source is disjoint from 045 and 050–058, including Loki 057, Podman workload 052 and capability observation 053. No artificial dependency. Exact native fixture testing requires an existing exclusive disposable-host lease after the current queues and verified clean resource state; never overlap broader QA or remove foreign resources. 014 release coordination requires accepted result; no back-edge. One owning product PR, ordinary protected review and merge.
+
+
+### Final acceptance dependency on shared gateway identity
+
+Independent real Docker counterpart at exact ac352038 now failed at the actual `prometheus-access` root identity (`Config.User=""`) before scrape. This is separate product renderer 0429-066, not fixture scope expansion. Preserve current 059 implementation/PR and scoped Podman XDG correction; it may be completed/prepared independently while Active, but final named TestManagedPrometheusScrapesTwoIsolatedApplications RUN/PASS on BOTH actual engines requires accepted 066 merged into develop and normal current-base refresh of this same PR, exact candidate and exclusive native leases. 066 independently qualifies its shared gateway native security/representative scrape without relying on 059 fixture; no reverse edge or cycle. No forced merge, no waiver, no helper PR. See [native shared HTTP gateway identity observation](../evidence/v0.4.29-shared-http-gateway-identity-2026-12-24.md).
