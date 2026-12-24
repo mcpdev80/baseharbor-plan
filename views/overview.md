@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
-| review | 0 |
+| active | 10 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 3 |
@@ -31,14 +31,15 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) | Core stop operator fixture | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-native-restart-failure-cleanup](../tasks/t-20261224-r29-native-restart-failure-cleanup.md) | Preserve recovery fixture cleanup authority after failure | active | high | mcpdev80 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) (open) | [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235) |
 | [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | Podman backend-ready workload startup | active | high | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | [baseharbor#2234](https://github.com/mcpdev80/baseharbor/pull/2234) |
-| [t-20261224-r29-podman-loki-alloy-provision](../tasks/t-20261224-r29-podman-loki-alloy-provision.md) | Podman Loki/Alloy provision | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-podman-multi-capability-observation](../tasks/t-20261224-r29-podman-multi-capability-observation.md) | Podman multi-instance capability evidence | active | high | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | [baseharbor#2233](https://github.com/mcpdev80/baseharbor/pull/2233) |
 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | active | high | mcpdev80 | — | [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237) |
 | [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | — | — |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r29-podman-loki-alloy-provision](../tasks/t-20261224-r29-podman-loki-alloy-provision.md) | Podman Loki/Alloy provision | review | high | mcpdev80 | — | [baseharbor#2238](https://github.com/mcpdev80/baseharbor/pull/2238) |
 
 ## Waiting for resources
 

@@ -8,14 +8,14 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Identify and correct the native Podman Loki/Alloy managed-provider startup failure before readiness/log ingestion, while…"
 kanban_title: "0429-057 · Podman Loki/Alloy provision"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2238"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,20 +23,21 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-podman-loki-alloy-provision · Podman Loki/Alloy provision #task #release/v0-4-29 #status/active #view/active #area/runtime #area/testing #kind/bug
+- [ ] t-20261224-r29-podman-loki-alloy-provision · Podman Loki/Alloy provision #task #release/v0-4-29 #status/review #view/review #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2238](https://github.com/mcpdev80/baseharbor/pull/2238)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2238](https://github.com/mcpdev80/baseharbor/pull/2238)  
 **Source:** 
 <!-- /generated:links -->
 
