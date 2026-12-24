@@ -46,18 +46,19 @@ Update Keycloak image pin to 26.8.4. The scoped change is compatible with the cu
 ## Scope
 
 - In scope: Bump KeycloakImage in internal/identityprovider/keycloak_files.go (26.8.0->26.8.4, verified digest).
-- Allowed implementation paths: `internal/identityprovider/keycloak_files.go`.
-- Out of scope: No unrelated identity migrations, storage changes or additional image updates.
+- Allowed implementation paths: `internal/identityprovider/keycloak_files.go`, `internal/identityprovider/keycloak_image_test.go`, and `.github/workflows/pre-release.yml` (only the six Keycloak version assertions). Preserve other concurrent action and Go toolchain pin changes when synchronizing with develop.
+- Out of scope: No unrelated identity migrations, storage changes, additional image updates, old release inventory rewrites, new catalog-only/helper PR, or weakened test. The existing immutable v0.4.24 inventory stays unchanged.
 
 ## Acceptance
 
+- Verify 26.8.4 multi-architecture OCI index digest against the registry and use the exact full independently verified image reference as the test oracle, not the implementation constant under test or only substring matching. All single and HA members must use that exact immutable reference. Preserve historical v0.4.24 inventory bytes and name the current bootstrap test for its actual invariant. Update only the existing six pre-release Keycloak version assertions.
 - Trusted Plan resolves; source-contracts, identity-provider-package-tests, CLI checks, atomic/docker/identity + atomic/podman/identity pass.
 - One card, one existing or new product PR against develop; relevant CI corrections belong in that same product PR if needed and permitted. No separate unapproved CI helper.
 - Verify exact current head, checks and review before merge. Do not claim skipped mandatory checks as passed.
 
 ## Required checks
 
-- Verify Keycloak 26.8.4 image digest and compatibility; run identity-provider package tests, source-contracts and CLI checks; atomic Docker identity and rootless Podman identity tests both pass.
+- Verify Keycloak 26.8.4 image digest and compatibility; run identity-provider package tests, source-contracts, CLI build/vet/guided checks, CI policy, actionlint, planner tests, and exact Trusted Plan routing. Atomic Docker identity and rootless Podman identity tests both pass.
 - Record exact source SHA, selected test IDs/gates, relevant and irrelevant routing proof, trigger and actual CI run outcome. Add/adapt affected tests and mappings in the same product PR; do not weaken protected checks.
 
 ## Dependencies and scope
