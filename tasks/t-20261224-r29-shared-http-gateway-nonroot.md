@@ -15,7 +15,7 @@ kanban_title: "0429-066 · Shared HTTP gateway nonroot"
 priority: high
 depends_on: [t-20261225-r29-trusted-atomic-native-family]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2247"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r29-shared-http-gateway-nonroot · Shared HTTP gateway nonroot #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2247](https://github.com/mcpdev80/baseharbor/pull/2247)  
     **Needs:** [t-20261225-r29-trusted-atomic-native-family](t-20261225-r29-trusted-atomic-native-family.md)  
     <!-- /generated:card -->
 
@@ -37,7 +38,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-podman-prometheus-fixture-storage](t-20261224-r29-podman-prometheus-fixture-storage.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2247](https://github.com/mcpdev80/baseharbor/pull/2247)  
 **Source:** 
 <!-- /generated:links -->
 
