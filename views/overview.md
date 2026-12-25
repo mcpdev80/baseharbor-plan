@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 11 |
+| active | 12 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 5 |
+| ready | 4 |
 | queued | 23 |
 | waiting | 167 |
 | backlog | 10 |
@@ -27,6 +27,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md), [t-20261224-r29-core-shared-network-native-fixture](../tasks/t-20261224-r29-core-shared-network-native-fixture.md) (open), [t-20261224-r29-coreless-secrets-materialization](../tasks/t-20261224-r29-coreless-secrets-materialization.md) (open), [t-20261224-r29-demo-current-core-compatibility](../tasks/t-20261224-r29-demo-current-core-compatibility.md) (open), [t-20261224-r29-docker-native-doctor-contract](../tasks/t-20261224-r29-docker-native-doctor-contract.md) (open), [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md) (open), [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md) (open), [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) (open), [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) (open), [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) (open), [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) (open), [t-20261224-r29-native-restart-failure-cleanup](../tasks/t-20261224-r29-native-restart-failure-cleanup.md) (open), [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) (open), [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) (open), [t-20261224-r29-podman-loki-alloy-provision](../tasks/t-20261224-r29-podman-loki-alloy-provision.md), [t-20261224-r29-podman-multi-capability-observation](../tasks/t-20261224-r29-podman-multi-capability-observation.md) (open), [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) (open), [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) (open), [t-20261224-r29-podman-renovate-valkey-ref](../tasks/t-20261224-r29-podman-renovate-valkey-ref.md), [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) (open), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md) | — |
 | [t-20261224-r29-core-shared-network-native-fixture](../tasks/t-20261224-r29-core-shared-network-native-fixture.md) | Core shared network fixture | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-coreless-secrets-materialization](../tasks/t-20261224-r29-coreless-secrets-materialization.md) | Coreless Secrets startup | active | high | mcpdev80 | — | [baseharbor#2239](https://github.com/mcpdev80/baseharbor/pull/2239) |
+| [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md) | Installation destroy fixture | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) | MCP native fixture isolation | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) | Core stop operator fixture | active | high | mcpdev80 | — | [baseharbor#2242](https://github.com/mcpdev80/baseharbor/pull/2242) |
 | [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) | Native reset empty fixture | active | high | mcpdev80 | — | — |
@@ -59,7 +60,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md) | Observability consent fixture | ready | high | — | — | — |
-| [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md) | Installation destroy fixture | ready | high | — | — | — |
 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | ready | high | — | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | — |
 | [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) | OpenBao backup delete failure | ready | high | — | — | — |
 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | ready | high | — | — | — |

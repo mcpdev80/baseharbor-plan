@@ -7,7 +7,6 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md) | Observability consent fixture | ready | high | — | — | — |
-| [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md) | Installation destroy fixture | ready | high | — | — | — |
 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | ready | high | — | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | — |
 | [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) | OpenBao backup delete failure | ready | high | — | — | — |
 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | ready | high | — | — | — |
