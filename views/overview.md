@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 14 |
+| active | 15 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 2 |
+| ready | 1 |
 | queued | 23 |
 | waiting | 167 |
 | backlog | 10 |
@@ -33,6 +33,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | active | high | mcpdev80 | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | [baseharbor#2246](https://github.com/mcpdev80/baseharbor/pull/2246) |
 | [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) | Core stop operator fixture | active | high | mcpdev80 | — | [baseharbor#2242](https://github.com/mcpdev80/baseharbor/pull/2242) |
 | [t-20261224-r29-native-restart-failure-cleanup](../tasks/t-20261224-r29-native-restart-failure-cleanup.md) | Preserve recovery fixture cleanup authority after failure | active | high | mcpdev80 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) (open) | [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235) |
+| [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) | OpenBao backup delete failure | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | Podman backend-ready workload startup | active | high | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | [baseharbor#2234](https://github.com/mcpdev80/baseharbor/pull/2234) |
 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237) |
 | [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) (open) | [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241) |
@@ -61,7 +62,6 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) | OpenBao backup delete failure | ready | high | — | — | — |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | ready | high | — | — | — |
 
 ## By release

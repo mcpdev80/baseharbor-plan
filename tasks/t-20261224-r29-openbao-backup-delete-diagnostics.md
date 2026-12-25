@@ -7,9 +7,9 @@ areas: [runtime, security, testing]
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: Preserve a safe finite cancellation/deadline diagnosis for failed managed OpenBao document deletion and correct the…
 kanban_title: "0429-068 · OpenBao backup delete failure"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-openbao-backup-delete-diagnostics · OpenBao backup delete failure #task #release/v0-4-29 #status/planned #view/ready #area/runtime #area/security #area/testing #kind/bug
+- [ ] t-20261224-r29-openbao-backup-delete-diagnostics · OpenBao backup delete failure #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
