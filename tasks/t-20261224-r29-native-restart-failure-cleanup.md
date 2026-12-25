@@ -27,7 +27,6 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235)  
-    **Needs:** [t-20261224-r29-podman-openbao-ha-recovery](t-20261224-r29-podman-openbao-ha-recovery.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
