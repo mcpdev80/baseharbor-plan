@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Correct the demonstrated shared managed-provider HTTP gateway root identity defect once, in the existing renderer, with a…"
 kanban_title: "0429-066 · Shared HTTP gateway nonroot"
 priority: high
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-shared-http-gateway-nonroot · Shared HTTP gateway nonroot #task #release/v0-4-29 #status/review #view/review #area/runtime #area/security #area/testing #kind/bug
+- [ ] t-20261224-r29-shared-http-gateway-nonroot · Shared HTTP gateway nonroot #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2247](https://github.com/mcpdev80/baseharbor/pull/2247)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261225-r29-trusted-atomic-native-family](t-20261225-r29-trusted-atomic-native-family.md)  
