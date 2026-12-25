@@ -27,7 +27,6 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2240](https://github.com/mcpdev80/baseharbor/pull/2240)  
-    **Needs:** [t-20261225-r29-trusted-consent-lifecycle](t-20261225-r29-trusted-consent-lifecycle.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
