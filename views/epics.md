@@ -102,10 +102,10 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237) |
 | [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) (open) | [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241) |
 | [t-20261224-r29-podman-renovate-valkey-ref](../tasks/t-20261224-r29-podman-renovate-valkey-ref.md) | Renovate Valkey image ref | accepted | high | mcpdev80 | — | [baseharbor#2236](https://github.com/mcpdev80/baseharbor/pull/2236) |
-| [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | active | high | mcpdev80 | — | — |
+| [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | — |
 | [t-20261224-r29-trusted-prose-doc-routing](../tasks/t-20261224-r29-trusted-prose-doc-routing.md) | Trusted prose CI routing | accepted | high | mcpdev80 | — | [baseharbor#2222](https://github.com/mcpdev80/baseharbor/pull/2222) |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | ready | high | — | — | — |
-| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | ready | high | — | — | — |
+| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | ready | critical | — | — | — |
 
 ## [core-888](../epics/core-888-development-and-ci.md) · Streamline development and CI
 

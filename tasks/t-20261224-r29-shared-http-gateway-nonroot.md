@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Correct the demonstrated shared managed-provider HTTP gateway root identity defect once, in the existing renderer, with a…"
 kanban_title: "0429-066 · Shared HTTP gateway nonroot"
 priority: high
-depends_on: []
+depends_on: [t-20261225-r29-trusted-atomic-native-family]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -26,13 +26,14 @@ evidence: []
 - [ ] t-20261224-r29-shared-http-gateway-nonroot · Shared HTTP gateway nonroot #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **Needs:** [t-20261225-r29-trusted-atomic-native-family](t-20261225-r29-trusted-atomic-native-family.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** none  
+**Depends on:** [t-20261225-r29-trusted-atomic-native-family](t-20261225-r29-trusted-atomic-native-family.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-podman-prometheus-fixture-storage](t-20261224-r29-podman-prometheus-fixture-storage.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
@@ -58,4 +59,4 @@ Correct the demonstrated shared managed-provider HTTP gateway root identity defe
 
 ## Evidence and dependencies
 
-See [native shared HTTP gateway identity observation](../evidence/v0.4.29-shared-http-gateway-identity-2026-12-24.md). This product source is distinct from 059's `internal/metrics/prometheus_integration_test.go` raw command storage fixture; no overlapping open initial source path. 0430-019 future shared request-bounds work remains planned outside 0.4.29 and is not activated or included. 066 is independent, 059's final full original both-engine Prometheus acceptance follows this accepted product fix (not a barrier to continuing the 059 fixture preparation); no reverse dependency from 066. Actual native leases exclusive after existing queues/clean ownership, no duplicate product PR. Both cards must be accepted before 014/011 and final 013 qualification.
+See [native shared HTTP gateway identity observation](../evidence/v0.4.29-shared-http-gateway-identity-2026-12-24.md). This product source is distinct from 059's `internal/metrics/prometheus_integration_test.go` raw command storage fixture; no overlapping open initial source path. 0430-019 future shared request-bounds work remains planned outside 0.4.29 and is not activated or included. 066 implementation remains separately owned; its final acceptance depends on accepted 069 due the verified protected native-family routing limitation in PR #2247 (same existing PR, no helper or candidate-authorized minimum), after ordinary current-base refresh and exact selected native tests. 059's final full original both-engine Prometheus acceptance follows this accepted product fix (not a barrier to continuing the 059 fixture preparation); no reverse dependency from 066. Actual native leases exclusive after existing queues/clean ownership, no duplicate product PR. Both cards must be accepted before 014/011 and final 013 qualification.
