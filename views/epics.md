@@ -106,7 +106,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261224-r29-trusted-prose-doc-routing](../tasks/t-20261224-r29-trusted-prose-doc-routing.md) | Trusted prose CI routing | accepted | high | mcpdev80 | — | [baseharbor#2222](https://github.com/mcpdev80/baseharbor/pull/2222) |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | active | high | mcpdev80 | — | — |
 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | accepted | critical | mcpdev80 | — | [baseharbor#2249](https://github.com/mcpdev80/baseharbor/pull/2249) |
-| [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md) | Trusted consent lifecycle | active | critical | mcpdev80 | — | — |
+| [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md) | Trusted consent lifecycle | review | critical | mcpdev80 | — | [baseharbor#2252](https://github.com/mcpdev80/baseharbor/pull/2252) |
 
 ## [core-888](../epics/core-888-development-and-ci.md) · Streamline development and CI
 

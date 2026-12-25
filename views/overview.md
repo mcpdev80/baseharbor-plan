@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 14 |
-| review | 0 |
+| active | 13 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 0 |
@@ -37,11 +37,12 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) (open) | [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241) |
 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | [baseharbor#2247](https://github.com/mcpdev80/baseharbor/pull/2247) |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | active | high | mcpdev80 | — | — |
-| [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md) | Trusted consent lifecycle | active | critical | mcpdev80 | — | — |
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md) | Trusted consent lifecycle | review | critical | mcpdev80 | — | [baseharbor#2252](https://github.com/mcpdev80/baseharbor/pull/2252) |
 
 ## Waiting for resources
 
