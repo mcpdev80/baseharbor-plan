@@ -52,6 +52,7 @@ Promote only approved content and provide the complete exact tagging command to 
 - Verify the resulting main SHA/tree against the intended candidate directly using Git. No CI evidence verifier or inferred SHA equivalence.
 - Before declaring this card complete, hand the Maintainer one complete ready-to-paste command block with the ACTUAL version, full approved main SHA and verified repository/remote. Include clean-state/identity checks, fetch, local+remote tag-absence guards, annotated tag on that exact SHA and explicit push of that tag only. No placeholders or moving target in the final handoff.
 - Tag only after explicit authorization (or let the Maintainer run the delivered block). Never move an existing version tag. The normal release workflow executes the required reusable pre-release jobs on the exact tag, then handles images, binaries, checksums, release notes and provenance.
+- Verify that the exact frozen release tree contains correct v0.4.29 version/changelog, human release notes, EN/DE documentation and matching Demo pin before promotion; preserve actual normal publication of required binaries/archives, checksums/provenance, container images and Pages. Do not activate v0.4.30.
 - Record release PR/main SHA, exact delivered command, tag/ref and publish run if authorized. A prepared tagging command is not proof the tag was pushed; publication verification belongs to the next card.
 
 ## Required checks

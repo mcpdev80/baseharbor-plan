@@ -51,6 +51,10 @@ Complete dependency intake before feature development.
 - Never merge unverified or incompatible updates blindly. An update that cannot safely land blocks Prepare until fixed or deliberately excluded by the Maintainer. It blocks individual development only where there is a concrete technical dependency. Unresolved updates do not silently count as done.
 - Record PRs, merged SHAs, exact checks and any explicit exclusion. Keep subsequent Renovate arrivals in the normal intake; candidate-time changes go back through affected qualification.
 
+### Frozen exit scope
+
+Apply the [v0.4.29 scope freeze and release exit decision](../releases/v0.4.29.md#scope-freeze-and-release-exit-decision). Complete every already required corrective card through 0429-070, including the 070 reproducible scoped Podman cleanup defect, and resolve or explicitly exclude applicable existing Renovate items using their actual evidence. No new feature, unrelated cleanup/refactor or ordinary post-freeze dependency update is admitted. Forward non-blocking discoveries to inactive v0.4.30 or later; only a documented, reproducible genuine blocker to the current supported contract or required qualification may extend this release's prerequisite chain. Do not waive unresolved release-critical defects or infer acceptance from green unrelated checks. Keep the existing dependencies and independent active work.
+
 ## Required checks
 
 Existing trusted dependency/lockfile/build/security/compatibility checks by impact; native tests only for uniquely uncovered risks. No automatic full matrix.

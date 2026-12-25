@@ -50,6 +50,7 @@ Prove the published release is usable and close the release cycle.
 - Require authorized tag/publish completion, not merely a prepared command. Confirm tag immutability, main ancestry and exact release SHA; GitHub Release, archives, checksums and baha version metadata agree.
 - Verify required architecture/OS artifacts, build/runtime provenance/attestations and matching GHCR version/compatible/latest channels against the current release contract; unsupported future platform artifacts are not invented.
 - Verify the actual post-promotion Pages workflow and published EN/DE release notes, navigation, roadmap and changed references. A candidate build is not published-site verification. Review release-mode Demo/consumer dispatch when required.
+- Confirm the actual public release tag/title/version, changelog and human release notes, downloadable assets and checksums, published Pages and Demo source/pin match the approved candidate. Record the full canonical exit disposition before reporting release completion; scope freeze is not activation of v0.4.30.
 - Reconcile audit/evidence and task acceptance, release status/evidence, roadmap/current-version messaging and next-release handoff. Tag push alone is never release completion.
 - Close superseded PRs, remove incorporated temporary branches and preserve historical records and required build artifacts. Record actual verification results and explicit remaining blockers.
 
