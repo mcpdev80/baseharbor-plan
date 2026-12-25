@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Make the full-stack observability native fixture use its actual current typed repository apply consent instead of precomputing a…
 kanban_title: "0429-067 · Observability consent fixture"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2251"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2251"]
+merge_heads: ["mcpdev80/baseharbor#2251@0cf40dc3cb04759ada0af501c3dcd5e815e512be"]
 ---
 
-- [ ] t-20261224-r29-full-observability-current-consent-fixture · Observability consent fixture #task #release/v0-4-29 #status/review #view/review #area/runtime #area/testing #kind/bug
+- [x] t-20261224-r29-full-observability-current-consent-fixture · Observability consent fixture #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2251](https://github.com/mcpdev80/baseharbor/pull/2251)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2251)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
