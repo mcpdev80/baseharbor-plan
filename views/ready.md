@@ -4,4 +4,6 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r29-docker-native-doctor-contract](../tasks/t-20261224-r29-docker-native-doctor-contract.md) | Docker empty-host doctor contract | ready | high | — | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | — |

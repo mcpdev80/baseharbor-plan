@@ -9,7 +9,7 @@ version: ""
 parent: core-818
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Restore the existing native Docker acceptance workflow's actual empty-host engine/installation readiness preflight without…"
 kanban_title: "0429-051 · Docker empty-host Doctor"
 priority: high
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-docker-native-doctor-contract · Docker empty-host doctor contract #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/ci #area/runtime #kind/bug
+- [ ] t-20261224-r29-docker-native-doctor-contract · Docker empty-host doctor contract #task #release/v0-4-29 #status/planned #view/ready #area/ci #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md)  

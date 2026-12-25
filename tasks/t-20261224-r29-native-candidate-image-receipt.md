@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Carry exact locally built CI candidate images through the trusted runtime-image handoff without a registry lookup for a…
 kanban_title: "0429-050 · Native candidate image handoff"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2246"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2246"]
+merge_heads: ["mcpdev80/baseharbor#2246@fadfc7eaf727374d2563dc9bb6c0086add85db84"]
 ---
 
-- [ ] t-20261224-r29-native-candidate-image-receipt · Native candidate image handoff #task #release/v0-4-29 #status/review #view/review #area/ci #area/registry #area/runtime #kind/bug
+- [x] t-20261224-r29-native-candidate-image-receipt · Native candidate image handoff #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/ci #area/registry #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2246](https://github.com/mcpdev80/baseharbor/pull/2246)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2246)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md)  
