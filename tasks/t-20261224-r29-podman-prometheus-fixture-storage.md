@@ -27,7 +27,6 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241)  
-    **Needs:** [t-20261224-r29-shared-http-gateway-nonroot](t-20261224-r29-shared-http-gateway-nonroot.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
