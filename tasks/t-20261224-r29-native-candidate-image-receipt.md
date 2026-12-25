@@ -15,7 +15,7 @@ kanban_title: "0429-050 · Native candidate image handoff"
 priority: high
 depends_on: [t-20261224-go-toolchain-127]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2246"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r29-native-candidate-image-receipt · Native candidate image handoff #task #release/v0-4-29 #status/active #view/active #area/ci #area/registry #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2246](https://github.com/mcpdev80/baseharbor/pull/2246)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2246](https://github.com/mcpdev80/baseharbor/pull/2246)  
 **Source:** 
 <!-- /generated:links -->
 
