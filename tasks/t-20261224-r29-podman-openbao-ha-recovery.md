@@ -27,7 +27,6 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237)  
-    **Needs:** [t-20261225-r29-trusted-atomic-native-family](t-20261225-r29-trusted-atomic-native-family.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
