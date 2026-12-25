@@ -15,7 +15,7 @@ kanban_title: "0429-051 · Docker empty-host Doctor"
 priority: high
 depends_on: [t-20261224-r29-native-candidate-image-receipt]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2254"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r29-docker-native-doctor-contract · Docker empty-host doctor contract #task #release/v0-4-29 #status/active #view/active #area/ci #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2254](https://github.com/mcpdev80/baseharbor/pull/2254)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2254](https://github.com/mcpdev80/baseharbor/pull/2254)  
 **Source:** 
 <!-- /generated:links -->
 
