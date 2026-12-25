@@ -15,7 +15,7 @@ kanban_title: "0429-069 · Trusted atomic native family"
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2249"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261225-r29-trusted-atomic-native-family · Trusted atomic native family #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
+    **PR:** [baseharbor#2249](https://github.com/mcpdev80/baseharbor/pull/2249)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-podman-openbao-ha-recovery](t-20261224-r29-podman-openbao-ha-recovery.md), [t-20261224-r29-shared-http-gateway-nonroot](t-20261224-r29-shared-http-gateway-nonroot.md)  
 **Owner:** mcpdev80  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#2249](https://github.com/mcpdev80/baseharbor/pull/2249)  
 **Source:** 
 <!-- /generated:links -->
 
