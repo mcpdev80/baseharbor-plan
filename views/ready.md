@@ -6,6 +6,5 @@ Derived from accepted prerequisites and active release (or explicit early work).
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md) | Observability consent fixture | ready | high | — | — | — |
 | [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) | OpenBao backup delete failure | ready | high | — | — | — |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | ready | high | — | — | — |
