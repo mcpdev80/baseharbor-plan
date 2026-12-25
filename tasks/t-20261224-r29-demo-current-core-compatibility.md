@@ -27,7 +27,7 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md)  
+    **Needs:** [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
