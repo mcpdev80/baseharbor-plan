@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Prevent an early native control-plane recovery acceptance failure from losing the fixture's existing authenticated operator and…"
 kanban_title: "0429-055 · Native restart cleanup"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2235"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2235"]
+merge_heads: ["mcpdev80/baseharbor#2235@5839c2dd7b45f4abfa2dec53eccb9cc9d801f948"]
 ---
 
-- [ ] t-20261224-r29-native-restart-failure-cleanup · Preserve recovery fixture cleanup authority after failure #task #release/v0-4-29 #status/review #view/review #area/runtime #area/testing #kind/bug
+- [x] t-20261224-r29-native-restart-failure-cleanup · Preserve recovery fixture cleanup authority after failure #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2235)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-r29-podman-openbao-ha-recovery](t-20261224-r29-podman-openbao-ha-recovery.md)  
