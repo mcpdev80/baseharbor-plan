@@ -9,7 +9,7 @@ version: ""
 parent: core-818
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Carry exact locally built CI candidate images through the trusted runtime-image handoff without a registry lookup for a…
 kanban_title: "0429-050 · Native candidate image handoff"
 priority: high
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-native-candidate-image-receipt · Native candidate image handoff #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/ci #area/registry #area/runtime #kind/bug
+- [ ] t-20261224-r29-native-candidate-image-receipt · Native candidate image handoff #task #release/v0-4-29 #status/planned #view/ready #area/ci #area/registry #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md)  
