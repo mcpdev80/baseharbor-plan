@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 12 |
+| active | 13 |
 | review | 1 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 4 |
+| ready | 3 |
 | queued | 23 |
 | waiting | 167 |
 | backlog | 10 |
@@ -36,6 +36,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237) |
 | [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) (open) | [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241) |
 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | [baseharbor#2247](https://github.com/mcpdev80/baseharbor/pull/2247) |
+| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | active | critical | mcpdev80 | — | — |
 
 ## Ready for review
 
@@ -64,7 +65,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md) | Observability consent fixture | ready | high | — | — | — |
 | [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) | OpenBao backup delete failure | ready | high | — | — | — |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | ready | high | — | — | — |
-| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | ready | critical | — | — | — |
 
 ## By release
 

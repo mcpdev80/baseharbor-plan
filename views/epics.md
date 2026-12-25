@@ -105,7 +105,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | [baseharbor#2247](https://github.com/mcpdev80/baseharbor/pull/2247) |
 | [t-20261224-r29-trusted-prose-doc-routing](../tasks/t-20261224-r29-trusted-prose-doc-routing.md) | Trusted prose CI routing | accepted | high | mcpdev80 | — | [baseharbor#2222](https://github.com/mcpdev80/baseharbor/pull/2222) |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | ready | high | — | — | — |
-| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | ready | critical | — | — | — |
+| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | active | critical | mcpdev80 | — | — |
 
 ## [core-888](../epics/core-888-development-and-ci.md) · Streamline development and CI
 
