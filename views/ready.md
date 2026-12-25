@@ -4,6 +4,4 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | ready | high | — | — | — |
+None.
