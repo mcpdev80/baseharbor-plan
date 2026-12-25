@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 14 |
-| review | 1 |
+| active | 13 |
+| review | 2 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 0 |
@@ -37,13 +37,13 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) (open) | [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241) |
 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | [baseharbor#2247](https://github.com/mcpdev80/baseharbor/pull/2247) |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | active | high | mcpdev80 | — | — |
-| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | active | critical | mcpdev80 | — | [baseharbor#2249](https://github.com/mcpdev80/baseharbor/pull/2249) |
 
 ## Ready for review
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | review | high | mcpdev80 | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | [baseharbor#2246](https://github.com/mcpdev80/baseharbor/pull/2246) |
+| [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | review | critical | mcpdev80 | — | [baseharbor#2249](https://github.com/mcpdev80/baseharbor/pull/2249) |
 
 ## Waiting for resources
 
