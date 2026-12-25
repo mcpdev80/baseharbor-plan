@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Bind the real MCP generic-client lifecycle test to its bootstrapped owned test Core and selected isolated target, and repair the…"
 kanban_title: "0429-061 · MCP update/repair consent"
 priority: high
-depends_on: []
+depends_on: [t-20261225-r29-trusted-consent-lifecycle]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2240"]
 sources: []
@@ -27,13 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2240](https://github.com/mcpdev80/baseharbor/pull/2240)  
+    **Needs:** [t-20261225-r29-trusted-consent-lifecycle](t-20261225-r29-trusted-consent-lifecycle.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** none  
+**Depends on:** [t-20261225-r29-trusted-consent-lifecycle](t-20261225-r29-trusted-consent-lifecycle.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
@@ -62,3 +63,7 @@ Bind the real MCP generic-client lifecycle test to its bootstrapped owned test C
 ## Evidence and dependencies
 
 See [native fixture routing observations](../evidence/v0.4.29-native-fixture-routing-2026-12-24.md). The original fixture scope remains, plus the same-card minimal lifecycle consent correction established by the actual Docker failures above. No overlap with 055/056/060/063 or unrelated MCP registration, backup/restore or Core operations. No artificial dependency; mandatory accepted result for 014 before 011 candidate preparation; no reverse edge.
+
+## Protected CI prerequisite
+
+Accepted 071 restores the independently reviewed protected semantic adapter/lifecycle routing without weakening native gates. Preserve the existing #2240 and actual named both-engine full lifecycle; this is an acceptance prerequisite, not a reason to create a second product PR or waive consent.

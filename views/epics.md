@@ -90,7 +90,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261224-r29-docker-native-doctor-contract](../tasks/t-20261224-r29-docker-native-doctor-contract.md) | Docker empty-host doctor contract | waiting | high | — | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) (open) | — |
 | [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md) | Observability consent fixture | active | high | mcpdev80 | — | [baseharbor#2251](https://github.com/mcpdev80/baseharbor/pull/2251) |
 | [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md) | Installation destroy fixture | active | high | mcpdev80 | — | [baseharbor#2244](https://github.com/mcpdev80/baseharbor/pull/2244) |
-| [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) | MCP native fixture isolation | active | high | mcpdev80 | — | [baseharbor#2240](https://github.com/mcpdev80/baseharbor/pull/2240) |
+| [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) | MCP native fixture isolation | active | high | mcpdev80 | [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md) (open) | [baseharbor#2240](https://github.com/mcpdev80/baseharbor/pull/2240) |
 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | active | high | mcpdev80 | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | [baseharbor#2246](https://github.com/mcpdev80/baseharbor/pull/2246) |
 | [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) | Core stop operator fixture | accepted | high | mcpdev80 | — | [baseharbor#2242](https://github.com/mcpdev80/baseharbor/pull/2242) |
 | [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) | Native reset empty fixture | accepted | high | mcpdev80 | — | [baseharbor#2243](https://github.com/mcpdev80/baseharbor/pull/2243) |
@@ -106,6 +106,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261224-r29-trusted-prose-doc-routing](../tasks/t-20261224-r29-trusted-prose-doc-routing.md) | Trusted prose CI routing | accepted | high | mcpdev80 | — | [baseharbor#2222](https://github.com/mcpdev80/baseharbor/pull/2222) |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | active | high | mcpdev80 | — | — |
 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) | Trusted atomic native family | accepted | critical | mcpdev80 | — | [baseharbor#2249](https://github.com/mcpdev80/baseharbor/pull/2249) |
+| [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md) | Trusted consent lifecycle | ready | critical | — | — | — |
 
 ## [core-888](../epics/core-888-development-and-ci.md) · Streamline development and CI
 
