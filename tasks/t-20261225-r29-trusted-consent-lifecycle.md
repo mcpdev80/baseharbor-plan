@@ -7,9 +7,9 @@ areas: [testing, security, runtime]
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Correct a proven, reusable protected CI-policy limitation that prevents required MCP update/repair consent and candidate…"
 kanban_title: "0429-071 · Trusted consent lifecycle"
 priority: critical
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261225-r29-trusted-consent-lifecycle · Trusted consent lifecycle #task #release/v0-4-29 #status/planned #view/ready #area/runtime #area/security #area/testing #kind/bug
+- [ ] t-20261225-r29-trusted-consent-lifecycle · Trusted consent lifecycle #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** critical  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** critical  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-mcp-native-fixture-isolation](t-20261224-r29-mcp-native-fixture-isolation.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** critical  
 **PRs:** none  
 **Source:** 
