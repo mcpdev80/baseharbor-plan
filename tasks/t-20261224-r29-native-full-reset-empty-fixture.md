@@ -15,7 +15,7 @@ kanban_title: "0429-062 · Native reset empty fixture"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2243"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r29-native-full-reset-empty-fixture · Native reset empty fixture #task #release/v0-4-29 #status/active #view/active #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2243](https://github.com/mcpdev80/baseharbor/pull/2243)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2243](https://github.com/mcpdev80/baseharbor/pull/2243)  
 **Source:** 
 <!-- /generated:links -->
 
