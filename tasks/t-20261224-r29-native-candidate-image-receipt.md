@@ -7,9 +7,9 @@ areas: [ci, runtime, registry]
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: Carry exact locally built CI candidate images through the trusted runtime-image handoff without a registry lookup for a…
 kanban_title: "0429-050 · Native candidate image handoff"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-native-candidate-image-receipt · Native candidate image handoff #task #release/v0-4-29 #status/planned #view/ready #area/ci #area/registry #area/runtime #kind/bug
+- [ ] t-20261224-r29-native-candidate-image-receipt · Native candidate image handoff #task #release/v0-4-29 #status/active #view/active #area/ci #area/registry #area/runtime #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

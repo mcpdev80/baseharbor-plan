@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 12 |
+| active | 13 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 4 |
+| ready | 3 |
 | queued | 23 |
 | waiting | 167 |
 | backlog | 10 |
@@ -29,6 +29,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-coreless-secrets-materialization](../tasks/t-20261224-r29-coreless-secrets-materialization.md) | Coreless Secrets startup | active | high | mcpdev80 | — | [baseharbor#2239](https://github.com/mcpdev80/baseharbor/pull/2239) |
 | [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md) | Installation destroy fixture | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) | MCP native fixture isolation | active | high | mcpdev80 | — | — |
+| [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | active | high | mcpdev80 | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | — |
 | [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) | Core stop operator fixture | active | high | mcpdev80 | — | [baseharbor#2242](https://github.com/mcpdev80/baseharbor/pull/2242) |
 | [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) | Native reset empty fixture | active | high | mcpdev80 | — | — |
 | [t-20261224-r29-native-restart-failure-cleanup](../tasks/t-20261224-r29-native-restart-failure-cleanup.md) | Preserve recovery fixture cleanup authority after failure | active | high | mcpdev80 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) (open) | [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235) |
@@ -60,7 +61,6 @@ None.
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md) | Observability consent fixture | ready | high | — | — | — |
-| [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | ready | high | — | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | — |
 | [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md) | OpenBao backup delete failure | ready | high | — | — | — |
 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | Shared HTTP gateway nonroot | ready | high | — | — | — |
 
