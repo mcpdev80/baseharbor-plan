@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 13 |
-| review | 0 |
+| active | 12 |
+| review | 1 |
 | wait | 3 |
 | blocked | 1 |
 | ready | 4 |
@@ -31,7 +31,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md) | MCP native fixture isolation | active | high | mcpdev80 | — | [baseharbor#2240](https://github.com/mcpdev80/baseharbor/pull/2240) |
 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | Native candidate image handoff | active | high | mcpdev80 | [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md) | — |
 | [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md) | Core stop operator fixture | active | high | mcpdev80 | — | [baseharbor#2242](https://github.com/mcpdev80/baseharbor/pull/2242) |
-| [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) | Native reset empty fixture | active | high | mcpdev80 | — | [baseharbor#2243](https://github.com/mcpdev80/baseharbor/pull/2243) |
 | [t-20261224-r29-native-restart-failure-cleanup](../tasks/t-20261224-r29-native-restart-failure-cleanup.md) | Preserve recovery fixture cleanup authority after failure | active | high | mcpdev80 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) (open) | [baseharbor#2235](https://github.com/mcpdev80/baseharbor/pull/2235) |
 | [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | Podman backend-ready workload startup | active | high | mcpdev80 | [core-819](../tasks/core-819-architecture-host-interface-guard.md), [t-20261213-r29-podman-local-executor](../tasks/t-20261213-r29-podman-local-executor.md) | [baseharbor#2234](https://github.com/mcpdev80/baseharbor/pull/2234) |
 | [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md) | Podman OpenBao HA recovery | active | high | mcpdev80 | [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md) (open) | [baseharbor#2237](https://github.com/mcpdev80/baseharbor/pull/2237) |
@@ -40,7 +39,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md) | Native reset empty fixture | review | high | mcpdev80 | — | [baseharbor#2243](https://github.com/mcpdev80/baseharbor/pull/2243) |
 
 ## Waiting for resources
 
