@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: "Make exact application project resource inventory independent of unrelated project churn, preserving authoritative ownership,…"
 kanban_title: "0429-070 · Scoped destroy inventory"
 priority: high
-depends_on: []
+depends_on: [t-20261226-r29-trusted-compose-resource-family]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2253"]
 sources: []
@@ -27,13 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2253](https://github.com/mcpdev80/baseharbor/pull/2253)  
+    **Needs:** [t-20261226-r29-trusted-compose-resource-family](t-20261226-r29-trusted-compose-resource-family.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** none  
+**Depends on:** [t-20261226-r29-trusted-compose-resource-family](t-20261226-r29-trusted-compose-resource-family.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
@@ -60,3 +61,5 @@ Make exact application project resource inventory independent of unrelated proje
 ## Evidence and dependencies
 
 See [native scoped destroy inventory evidence](../evidence/v0.4.29-scoped-destroy-inventory-2026-12-25.md). Separate product runtime inventory source from 050–069; mandatory 014 dependency before 011 candidate preparation, no artificial dependency or release activation.
+
+- The independent owner-approved trusted CI family correction 0429-073 is a required accepted-develop dependency. Keep the existing #2253 and all original runtime acceptance; reconcile obsolete candidate-owned catalog/minima only after the trusted correction is accepted, without weakening any required gate.
