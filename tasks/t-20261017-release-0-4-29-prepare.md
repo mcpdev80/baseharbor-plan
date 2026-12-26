@@ -9,7 +9,7 @@ version: v0.4.29
 release_stage: prepare
 parent: v0.4.29
 owner: ""
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
 kanban_status: planned
 kanban_title: "0429-011 · complete ecosystem readiness"
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/planned #view/ready #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Required by:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  

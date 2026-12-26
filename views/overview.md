@@ -10,21 +10,19 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 1 |
+| active | 0 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 0 |
+| ready | 1 |
 | queued | 23 |
-| waiting | 165 |
+| waiting | 164 |
 | backlog | 10 |
-| closed | 825 |
+| closed | 826 |
 
 ## Active
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | v0.4.29 · Release start: integrate Renovate updates before candidate preparation | active | high | mcpdev80 | [t-20261017-release-0-4-29-cleanup](../tasks/t-20261017-release-0-4-29-cleanup.md), [t-20261224-caddy-image-pin](../tasks/t-20261224-caddy-image-pin.md), [t-20261224-docs-dependencies-update](../tasks/t-20261224-docs-dependencies-update.md), [t-20261224-github-actions-sha-pin](../tasks/t-20261224-github-actions-sha-pin.md), [t-20261224-go-modules-minor-update](../tasks/t-20261224-go-modules-minor-update.md), [t-20261224-go-toolchain-127](../tasks/t-20261224-go-toolchain-127.md), [t-20261224-keycloak-image-pin](../tasks/t-20261224-keycloak-image-pin.md), [t-20261224-observability-image-pins](../tasks/t-20261224-observability-image-pins.md), [t-20261224-r29-core-shared-network-native-fixture](../tasks/t-20261224-r29-core-shared-network-native-fixture.md), [t-20261224-r29-coreless-secrets-materialization](../tasks/t-20261224-r29-coreless-secrets-materialization.md), [t-20261224-r29-demo-current-core-compatibility](../tasks/t-20261224-r29-demo-current-core-compatibility.md), [t-20261224-r29-docker-native-doctor-contract](../tasks/t-20261224-r29-docker-native-doctor-contract.md), [t-20261224-r29-full-observability-current-consent-fixture](../tasks/t-20261224-r29-full-observability-current-consent-fixture.md), [t-20261224-r29-installation-destroy-native-fixture](../tasks/t-20261224-r29-installation-destroy-native-fixture.md), [t-20261224-r29-mcp-native-fixture-isolation](../tasks/t-20261224-r29-mcp-native-fixture-isolation.md), [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-native-core-stop-operator-fixture](../tasks/t-20261224-r29-native-core-stop-operator-fixture.md), [t-20261224-r29-native-full-reset-empty-fixture](../tasks/t-20261224-r29-native-full-reset-empty-fixture.md), [t-20261224-r29-native-restart-failure-cleanup](../tasks/t-20261224-r29-native-restart-failure-cleanup.md), [t-20261224-r29-openbao-backup-delete-diagnostics](../tasks/t-20261224-r29-openbao-backup-delete-diagnostics.md), [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md), [t-20261224-r29-podman-loki-alloy-provision](../tasks/t-20261224-r29-podman-loki-alloy-provision.md), [t-20261224-r29-podman-multi-capability-observation](../tasks/t-20261224-r29-podman-multi-capability-observation.md), [t-20261224-r29-podman-openbao-ha-recovery](../tasks/t-20261224-r29-podman-openbao-ha-recovery.md), [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md), [t-20261224-r29-podman-renovate-valkey-ref](../tasks/t-20261224-r29-podman-renovate-valkey-ref.md), [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md), [t-20261224-renovate-json-ecosystem-split](../tasks/t-20261224-renovate-json-ecosystem-split.md), [t-20261224-seaweedfs-image-pin](../tasks/t-20261224-seaweedfs-image-pin.md), [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md), [t-20261225-r29-trusted-atomic-native-family](../tasks/t-20261225-r29-trusted-atomic-native-family.md), [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md), [t-20261226-r29-repository-probe-image-refs](../tasks/t-20261226-r29-repository-probe-image-refs.md), [t-20261226-r29-trusted-compose-resource-family](../tasks/t-20261226-r29-trusted-compose-resource-family.md) | — |
+None.
 
 ## Ready for review
 
@@ -47,7 +45,9 @@ None.
 
 ## Ready to assign
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261017-release-0-4-29-prepare](../tasks/t-20261017-release-0-4-29-prepare.md) | v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation | ready | normal | — | [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | — |
 
 ## By release
 
@@ -55,7 +55,7 @@ None.
 - [v0.4.27](../releases/v0.4.27.md): Remote development and onboarding — 4 open, 166 closed ([view](releases/v0.4.27.md))
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
-- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 5 open, 67 closed ([view](releases/v0.4.29.md))
+- [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 4 open, 68 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 24 open, 0 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 8 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))

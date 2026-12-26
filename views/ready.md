@@ -4,4 +4,6 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261017-release-0-4-29-prepare](../tasks/t-20261017-release-0-4-29-prepare.md) | v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation | ready | normal | — | [t-20261017-release-0-4-29-updates](../tasks/t-20261017-release-0-4-29-updates.md) | — |
