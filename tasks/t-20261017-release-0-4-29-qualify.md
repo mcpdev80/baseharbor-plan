@@ -9,28 +9,30 @@ version: v0.4.29
 release_stage: qualify
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: blocked
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
-kanban_status: active
+kanban_status: blocked
 kanban_title: "0429-013 · complete required candidate"
 priority: normal
 depends_on: [core-817, t-20261017-release-0-4-29-prepare, t-20261122-r29-target-policy-source-ingress-attestation-design]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
-blocker: ""
+blocker: "The prior qualification failed. Wait for the accepted correction and a replacement freeze."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080", "https://github.com/mcpdev80/baseharbor/pull/2266"]
 ---
 
-- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/active #view/active #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/blocked #view/blocked #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), [proof 3](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2)  
+    **Blocker:** The prior qualification failed. Wait for the accepted correction and a replacement freeze.  
+    **Needs:** [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), [proof 3](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080), [proof 7](https://github.com/mcpdev80/baseharbor/pull/2266)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](t-20261122-r29-target-policy-source-ingress-attestation-design.md)  
 **Required by:** [t-20261017-release-0-4-29-publish](t-20261017-release-0-4-29-publish.md)  
@@ -129,3 +131,9 @@ The Maintainer requires genuine Apple Silicon Dev Local acceptance with Docker D
 ### Frozen qualification inputs
 
 The frozen Core is `447112324800761889621928272524590e9aaac2` (tree `5187fdfc9b1b0cecc27d681a47c0ee234956756e`) and the paired Demo is `c42f9f288a326e0f2813508b26dfccd556ba869d`. The verified integration ref for [promotion PR #2258](https://github.com/mcpdev80/baseharbor/pull/2258) is `7535718dfb24c2ef174b03048aa64a73e56c6ddb` with the same tree. The protected release qualification and all required native developer journeys must use these exact inputs. The developer tests consume the appropriate original qualified archive and the same verified multi-architecture runtime index, with the Linux architecture variant for the executing engine. Record each artifact ID and successful run attempt before accepting the receipts. No final gate is recorded as passed at freeze.
+
+### Rejected qualification and scoped corrections
+
+[Attempt 1 on Core `44711232`](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197) recorded 78 successful jobs, 51 routing skips, eight direct failed jobs, four failed aggregate jobs and seven cancellations. It could not produce a qualified release. Docker and rootless Podman both ran the exact Selective and Shared Secrets tests consecutively and passed. Preserve those named results as diagnostic history. [Docker application profile](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786) · [Podman application profile](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080)
+
+The required failures concern a stale workflow regression, authenticated bootstrap fixture cleanup, stable S3 credential retirement, RabbitMQ HA startup and Linux arm64 test compilation. [The bounded correction](https://github.com/mcpdev80/baseharbor/pull/2266) collects the product fixes and test audit changes. The final candidate requires its own normal protected qualification and matching artifacts. Complete the genuine developer journeys on Linux Docker and Podman, WSL2 Rootless Docker, and Apple Silicon Docker Desktop and Podman Machine before promotion.
