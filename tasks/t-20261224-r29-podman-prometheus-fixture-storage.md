@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Remove the demonstrated native rootless Podman Prometheus test harness's divergent storage environment so its raw metrics…"
 kanban_title: "0429-059 · Prometheus Podman fixture"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2241"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2241"]
+merge_heads: ["mcpdev80/baseharbor#2241@abb71cdc413b7fa51f76d87e0da55a672883f947"]
 ---
 
-- [ ] t-20261224-r29-podman-prometheus-fixture-storage · Prometheus Podman fixture #task #release/v0-4-29 #status/review #view/review #area/runtime #area/testing #kind/bug
+- [x] t-20261224-r29-podman-prometheus-fixture-storage · Prometheus Podman fixture #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2241)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-r29-shared-http-gateway-nonroot](t-20261224-r29-shared-http-gateway-nonroot.md)  
