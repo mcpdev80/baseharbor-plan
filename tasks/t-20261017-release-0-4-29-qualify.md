@@ -9,7 +9,7 @@ version: v0.4.29
 release_stage: qualify
 parent: v0.4.29
 owner: ""
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
 kanban_status: planned
 kanban_title: "0429-013 · complete required candidate"
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/planned #view/ready #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](t-20261122-r29-target-policy-source-ingress-attestation-design.md)  
 **Required by:** [t-20261017-release-0-4-29-publish](t-20261017-release-0-4-29-publish.md)  
@@ -81,3 +80,14 @@ Run the one existing full hosted candidate qualification only once for a frozen 
 ## Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+
+### Approved execution input
+
+Under the Maintainer's 2026-12-26 release instruction, run the normal complete protected qualification only after accepted preparation, followed by the two actual clean, leased native developer journeys. Promotion and publication remain conditional on passing the release exit proof.
+
+The sole normal promotion PR is [BaseHarbor #2258](https://github.com/mcpdev80/baseharbor/pull/2258). Qualify Core `ec60636cec88964146b148e870d4261e4565901c`, tree `9640f2aed358636625a9e525aa2dbf75cdeb0a9b`, and Demo `c42f9f288a326e0f2813508b26dfccd556ba869d`, default Core pin `c10187052dc88f6b3268ceba457980a353cbe758`. The verified promotion input is Main `122186edd0d36ca7057b2e0aa729912ef5f0b9e6` and integration ref `a6f330ae6d1a7b3bc342da1689603b6bc111881b` with the same candidate tree. Core source and wrapper workflows are frozen by the candidate, including `ci.yml` blob `e53bb3f0f6635a82bccd038f3927b7fc0c209d10`, `pre-release.yml` blob `42d54498fced21567547fb24a059b7a438c83e93` and `pre-release-runtime-suite.yml` blob `ef3412170098bc9d1dd6ffb943249080369de977`. The normal protected run must bind the release binaries and OCI archives to their same run and attempt.
+
+In addition to the 45 selected catalog gates, the reviewed coverage includes the following named native checks. `native/docker/coreless-lifecycle`, `native/docker/data-capabilities`, `native/docker/environment-destroy`, `native/docker/guided`, `native/docker/onboarding`, `native/docker/runtime-smoke`, `native/podman/coreless-lifecycle`, `native/podman/data-capabilities`, `native/podman/environment-destroy`, `native/podman/guided`, `native/podman/installation-destroy`, `native/podman/runtime-smoke`, `native/podman/service-stop`, `native/podman/workstation-onboarding`.
+
+The platform checks are `darwin-build-vet`, `darwin-candidate-archive-install-update`, `darwin-native-conformance`, `host-trust-owned-e2e`, `linux-arm64-runtime`, `windows-boundary-conformance`, `wsl2-dev-local`, `wsl2-dev-remote`.

@@ -8,10 +8,10 @@ release: v0.4.29
 version: v0.4.29
 release_stage: prepare
 parent: v0.4.29
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: closed
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: planned
+kanban_status: closed
 kanban_title: "0429-011 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-29-updates]
@@ -19,22 +19,22 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c", "https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468", "https://github.com/mcpdev80/baseharbor-demo/pull/222"]
 ---
 
-- [ ] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/planned #view/ready #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468), [proof 4](https://github.com/mcpdev80/baseharbor-demo/pull/222)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Required by:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -69,4 +69,6 @@ Use the published increment matrix, not a second feature board. Identify one imm
 
 ## Handoff
 
-Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+Preparation is accepted for the immutable candidate in [promotion PR #2258](https://github.com/mcpdev80/baseharbor/pull/2258). Core source `ec60636cec88964146b148e870d4261e4565901c` has tree `9640f2aed358636625a9e525aa2dbf75cdeb0a9b` and integrates accepted Develop `c10187052dc88f6b3268ceba457980a353cbe758` and published Main `122186edd0d36ca7057b2e0aa729912ef5f0b9e6`. The current GitHub PR merge ref `a6f330ae6d1a7b3bc342da1689603b6bc111881b` has that same tree. The committed release pin is accepted Demo `c42f9f288a326e0f2813508b26dfccd556ba869d` (tree `521ddedea23a2536a5df2805b1722be816a896b6`), whose default source mode uses the accepted Develop Core pin and whose release mode uses the qualified release.
+
+On that exact source, Go 1.27.5 build and vet, the development gateway URL regression, source readability, workflow policy/catalog and Actionlint, the documentation audit, and strict English and German builds passed. The [normal Draft source/routing check](https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468) passed. Local CLI precheck SHA-256 `6c757a20c39d966df9a5737fe11bc22f9d9654aad6189987402c95eea058487d` identifies that precheck only. Normal qualification establishes the distributable archive, CLI and OCI identities. The frozen selection is 45 catalog gates, 14 native checks and eight platform checks. Review and execution remain gated by 0429-013.
