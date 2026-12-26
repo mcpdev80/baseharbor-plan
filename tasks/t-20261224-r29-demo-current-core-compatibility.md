@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Qualify and, where required, update the standalone Demo to the exact integrated v0.4.29 Core source and current documented user…"
 kanban_title: "0429-054 · Demo/Core compatibility"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor-demo#222"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor-demo/pull/222", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/51968673319/job/160678280281", "https://github.com/mcpdev80/baseharbor-demo/commit/057413ecc6d560842620163119fcfec56c24449c"]
+merge_heads: ["mcpdev80/baseharbor-demo#222@c42f9f288a326e0f2813508b26dfccd556ba869d"]
 ---
 
-- [ ] t-20261224-r29-demo-current-core-compatibility · Demo/Core compatibility #task #release/v0-4-29 #status/active #view/active #area/docs #area/testing #kind/bug
+- [x] t-20261224-r29-demo-current-core-compatibility · Demo/Core compatibility #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/docs #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor-demo#222](https://github.com/mcpdev80/baseharbor-demo/pull/222)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor-demo/pull/222), [proof 2](https://github.com/mcpdev80/baseharbor-demo/actions/runs/51968673319/job/160678280281), [proof 3](https://github.com/mcpdev80/baseharbor-demo/commit/057413ecc6d560842620163119fcfec56c24449c)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md), [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md), [t-20261224-r29-podman-multi-capability-observation](t-20261224-r29-podman-multi-capability-observation.md)  
@@ -79,4 +81,10 @@ Docker passed the first twelve native gates on Demo `aeb2a0f6fa49eb8edfc2260c3d5
 
 Current [Demo PR #222](https://github.com/mcpdev80/baseharbor-demo/pull/222) head `c42f9f288a326e0f2813508b26dfccd556ba869d` (tree `521ddedea23a2536a5df2805b1722be816a896b6`) retains the same integrated Core pin and changes only the Full Destroy assertion and its regression coverage. The updated gate requires both the exact preservation receipt and unchanged file bytes across install modes. The [protected replay](https://github.com/mcpdev80/baseharbor-demo/actions/runs/51968673319) and [Hosted Guided consent route](https://github.com/mcpdev80/baseharbor-demo/actions/runs/51968706093) are bound to that head. The protected replay ran and passed Config Matrix and Full Destroy with terminal cleanup. The corrected managed-owner Docker run passed Config Matrix, Guided, Lifecycle, Backup / Restore and Full Destroy on the exact pair, and restored the rootful/rootless inventory and unit baseline. The operator-held recovery file remained byte-identical. The other Docker results are recorded against the previous unchanged gate inputs.
 
-Podman passed eleven named native gates on the previous Demo head. The session reached its watchdog during Backup / Restore and then completed ordinary scoped cleanup with the native baseline restored. The corrected managed-owner Podman run is now executing the affected gates and prerequisites on `c42f9f288a326e0f2813508b26dfccd556ba869d`.
+Podman passed eleven named native gates on the previous Demo head. The session reached its watchdog during Backup / Restore and then completed ordinary scoped cleanup with the native baseline restored. The corrected managed-owner Podman run passed Config Matrix, Guided, Lifecycle, Backup / Restore and Full Destroy on `c42f9f288a326e0f2813508b26dfccd556ba869d`, ending with verified rootless/rootful and user-unit cleanup.
+
+### Accepted native proof and integration
+
+Both corrected native journeys used the independently verified Core/Demo pair and the same stock binary SHA-256 `011407149f9bc0ec8ce608849f98d016bd398d2d3a638fe6c5385a37810107b9`. The real Docker consumer matched `sha256:d1853bc3e5df971fc7a2955ca2347b4c391e82c29f19a654c7623defd2935df6`, and the rootless Podman consumer matched engine image ID `3c942e715d8e5a88f35c17690944ac0ed9eb43d3defaef8b4ef2055c36f24323`. Both scoped destroys passed, retained the operator recovery file with unchanged bytes, and left both native inventories at baseline. Unchanged gate results are identified against the previous exact Demo head; the changed tests and their ordered prerequisites were executed on the final pair.
+
+The [normal Demo merge](https://github.com/mcpdev80/baseharbor-demo/commit/057413ecc6d560842620163119fcfec56c24449c) preserves reviewed Demo tree `521ddedea23a2536a5df2805b1722be816a896b6` and the accepted Core pin. The exact protected Hosted result and four static routes were successful. Release qualification remains a separate stage.
