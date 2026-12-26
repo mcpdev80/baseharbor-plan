@@ -36,7 +36,7 @@ merge_heads: ["mcpdev80/baseharbor#2246@fadfc7eaf727374d2563dc9bb6c0086add85db84
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-go-toolchain-127](t-20261224-go-toolchain-127.md)  
-**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md)  
+**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md), [t-20261226-r29-repository-probe-image-refs](t-20261226-r29-repository-probe-image-refs.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** [baseharbor#2246](https://github.com/mcpdev80/baseharbor/pull/2246)  
