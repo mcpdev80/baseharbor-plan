@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 0 |
+| active | 1 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 1 |
+| ready | 0 |
 | queued | 23 |
 | waiting | 163 |
 | backlog | 10 |
@@ -22,7 +22,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Active
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261017-release-0-4-29-qualify](../tasks/t-20261017-release-0-4-29-qualify.md) | v0.4.29 · Pre-release: complete required candidate checks | active | normal | mcpdev80 | [core-817](../tasks/core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](../tasks/t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | — |
 
 ## Ready for review
 
@@ -45,9 +47,7 @@ None.
 
 ## Ready to assign
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-29-qualify](../tasks/t-20261017-release-0-4-29-qualify.md) | v0.4.29 · Pre-release: complete required candidate checks | ready | normal | — | [core-817](../tasks/core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](../tasks/t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | — |
+None.
 
 ## By release
 

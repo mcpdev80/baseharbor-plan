@@ -4,6 +4,4 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-29-qualify](../tasks/t-20261017-release-0-4-29-qualify.md) | v0.4.29 · Pre-release: complete required candidate checks | ready | normal | — | [core-817](../tasks/core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](../tasks/t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](../tasks/t-20261122-r29-target-policy-source-ingress-attestation-design.md) | — |
+None.

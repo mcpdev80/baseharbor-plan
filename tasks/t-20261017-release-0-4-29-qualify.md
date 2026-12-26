@@ -8,10 +8,10 @@ release: v0.4.29
 version: v0.4.29
 release_stage: qualify
 parent: v0.4.29
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
-kanban_status: planned
+kanban_status: active
 kanban_title: "0429-013 · complete required candidate"
 priority: normal
 depends_on: [core-817, t-20261017-release-0-4-29-prepare, t-20261122-r29-target-policy-source-ingress-attestation-design]
@@ -20,21 +20,21 @@ prs: []
 sources: []
 blocker: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627"]
 ---
 
-- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/planned #view/ready #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** normal  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](t-20261122-r29-target-policy-source-ingress-attestation-design.md)  
 **Required by:** [t-20261017-release-0-4-29-publish](t-20261017-release-0-4-29-publish.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** normal  
 **PRs:** none  
 **Source:** 
@@ -91,3 +91,7 @@ The sole normal promotion PR is [BaseHarbor #2258](https://github.com/mcpdev80/b
 In addition to the 45 selected catalog gates, the reviewed coverage includes the following named native checks. `native/docker/coreless-lifecycle`, `native/docker/data-capabilities`, `native/docker/environment-destroy`, `native/docker/guided`, `native/docker/onboarding`, `native/docker/runtime-smoke`, `native/podman/coreless-lifecycle`, `native/podman/data-capabilities`, `native/podman/environment-destroy`, `native/podman/guided`, `native/podman/installation-destroy`, `native/podman/runtime-smoke`, `native/podman/service-stop`, `native/podman/workstation-onboarding`.
 
 The platform checks are `darwin-build-vet`, `darwin-candidate-archive-install-update`, `darwin-native-conformance`, `host-trust-owned-e2e`, `linux-arm64-runtime`, `windows-boundary-conformance`, `wsl2-dev-local`, `wsl2-dev-remote`.
+
+### Normal protected run
+
+The exact promotion PR was marked ready after Prepare was accepted. [Run 51982764627](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), attempt 1, started on the frozen PR. This is the single normal Hosted qualification for the candidate. The two dedicated native developer journeys wait for its required results and verified same-attempt release payloads.
