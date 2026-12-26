@@ -14,18 +14,20 @@ kanban_status: active
 kanban_title: 0429-009 · Real Mac runner smoke
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2262"]
 sources: ["mcpdev80/baseharbor#884"]
 source_updated: "2026-10-15T16:49:18Z"
 labels: [kind/acceptance, area/runtime, area/evidence, area/compatibility]
 blocker: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2261"]
 ---
 
 - [ ] core-884 · Real Mac runner smoke #task #release/v0-4-29 #status/active #view/active #area/testing #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80  
+    **PR:** [baseharbor#2262](https://github.com/mcpdev80/baseharbor/pull/2262)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2261)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -35,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** not set  
-**PRs:** none  
+**PRs:** [baseharbor#2262](https://github.com/mcpdev80/baseharbor/pull/2262)  
 **Source:** [baseharbor#884](https://github.com/mcpdev80/baseharbor/issues/884)
 <!-- /generated:links -->
 
@@ -59,6 +61,12 @@ The first real diagnostic used Core `c059fd3bec34d3d777eedf31ccb124a7f55eb105` a
 ## Required checks
 
 Run normal protected affected checks and verify genuine Apple Silicon macOS journeys for both Docker Desktop and Podman Machine on the authorized host. These genuine native results are required in addition to hosted Darwin portability and packaging. Preserve evidence before workspace or runner cleanup.
+
+## Release-branch integration
+
+[CI policy PR #2261](https://github.com/mcpdev80/baseharbor/pull/2261) merged normally in `92bc8047de973d421c3601271b2ce70e8521d58a` after the [required checks](https://github.com/mcpdev80/baseharbor/actions/runs/52011597890/job/160815911806) passed. It adds focused source and native onboarding associations for the macOS correction and its documentation. The Mac product changes use the separate protected [PR #2262](https://github.com/mcpdev80/baseharbor/pull/2262).
+
+A later native Apple Silicon Podman Machine diagnostic used Core `5bb84faa28577453d08dd98e782a91ed0b33e69d` and the same Demo pin. With the documented Go and ORAS prerequisites, the local target, Core bootstrap and managed operator OIDC passed. The native app broker used the matching Linux arm64 image. Guided Medium returned ready and verified HTTPS, application Identity, PostgreSQL, Valkey and S3. Scoped app destroy verified app data deletion, removed the exact observed app network and preserved the shared services. Core teardown and the separate Docker Desktop journey still require their receipts. The final candidate requires the same qualified artifact inputs on both engines.
 
 ## Handoff
 

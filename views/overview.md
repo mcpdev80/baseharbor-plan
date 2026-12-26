@@ -24,7 +24,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [core-884](../tasks/core-884-tests-macos-runtime-real-mac.md) | Real Mac runner smoke | active | not set | mcpdev80 | — | — |
+| [core-884](../tasks/core-884-tests-macos-runtime-real-mac.md) | Real Mac runner smoke | active | not set | mcpdev80 | — | [baseharbor#2262](https://github.com/mcpdev80/baseharbor/pull/2262) |
 
 ## Ready for review
 
