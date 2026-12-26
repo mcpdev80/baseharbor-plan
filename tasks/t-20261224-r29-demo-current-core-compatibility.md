@@ -7,9 +7,9 @@ areas: [testing, docs]
 release: v0.4.29
 version: ""
 parent: core-818
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Qualify and, where required, update the standalone Demo to the exact integrated v0.4.29 Core source and current documented user…"
 kanban_title: "0429-054 · Demo/Core compatibility"
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-demo-current-core-compatibility · Demo/Core compatibility #task #release/v0-4-29 #status/planned #view/ready #area/docs #area/testing #kind/bug
+- [ ] t-20261224-r29-demo-current-core-compatibility · Demo/Core compatibility #task #release/v0-4-29 #status/active #view/active #area/docs #area/testing #kind/bug
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-r29-docker-native-doctor-contract](t-20261224-r29-docker-native-doctor-contract.md), [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md), [t-20261224-r29-podman-multi-capability-observation](t-20261224-r29-podman-multi-capability-observation.md)  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
@@ -60,3 +59,7 @@ Qualify and, where required, update the standalone Demo to the exact integrated 
 ## Dependencies and scope
 
 0429-050 through 0429-053 are mandatory Core readiness corrections; 0429-050 already follows toolchain card 0429-045. Wait for those real accepted Core results before publishing the new default pin, but independent read-only Demo QA on the exact current pair is already permitted. No dependency back on 0429-014. Native Demo tests must honor the real exclusive disposable host lease; no interference with currently leased broader QA, no concurrent tests on the same host. One owning Demo PR only; no mixed Core/Demo PR and no helper PR.
+
+## Release coordination
+
+The managed-owner fixture and paired source-provenance checks are in preparation. The Demo default pin will be selected after the integrated Core candidate is accepted, including [0429-060](t-20261224-r29-coreless-secrets-materialization.md). Record the real Docker and rootless Podman outcomes and the exact pair before acceptance.
