@@ -116,3 +116,7 @@ Cards 0429-061 through 0429-063 are independent native test fixture corrections 
 ### Post-merge required repository-probe correction
 
 The [exact merged-candidate required Podman failure](../evidence/v0.4.29-repository-probe-image-resolution-2026-12-26.md) establishes the narrowly scoped genuine release blocker [0429-072](t-20261226-r29-repository-probe-image-refs.md), not an optional feature or a replacement for the existing 052 evidence. 014 remains blocked on the accepted corrected named Docker and Podman results. Preserve every other prerequisite and final integrated qualification.
+
+### Maintainer disposition for grouped Renovate intake
+
+On 2026-12-26 the Maintainer excluded the open grouped [Core Renovate PR #2248](https://github.com/mcpdev80/baseharbor/pull/2248) from v0.4.29. Its observed head was `e6afd4b6e0290c2483f47accca662c9f8da27afd` with [failed hosted validation](https://github.com/mcpdev80/baseharbor/actions/runs/51890080616). The PR remains open for later intake. The individually accepted dependency cards keep their existing merge and acceptance evidence. The 0429-014 gate remains open until its product and Demo prerequisites are accepted.
