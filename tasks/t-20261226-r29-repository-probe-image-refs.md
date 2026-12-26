@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: planned
-kanban_lane: ready
+kanban_status: active
+kanban_lane: active
 kanban_summary: Correct the proven noninteractive Podman image preparation failure in the already-required repository backend readiness fixture.…
 kanban_title: "0429-072 · Repository probe image refs"
 priority: critical
@@ -24,14 +24,13 @@ evidence: []
 merge_heads: []
 ---
 
-- [ ] t-20261226-r29-repository-probe-image-refs · Repository probe image refs #task #release/v0-4-29 #status/planned #view/ready #area/runtime #area/testing #kind/bug
+- [ ] t-20261226-r29-repository-probe-image-refs · Repository probe image refs #task #release/v0-4-29 #status/active #view/active #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
-    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](t-20261224-r29-podman-backend-workload-start.md)  

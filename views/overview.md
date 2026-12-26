@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 5 |
+| active | 6 |
 | review | 0 |
 | wait | 3 |
 | blocked | 1 |
-| ready | 1 |
+| ready | 0 |
 | queued | 23 |
 | waiting | 166 |
 | backlog | 10 |
@@ -29,6 +29,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r29-docker-native-doctor-contract](../tasks/t-20261224-r29-docker-native-doctor-contract.md) | Docker empty-host doctor contract | active | high | mcpdev80 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md) | [baseharbor#2254](https://github.com/mcpdev80/baseharbor/pull/2254) |
 | [t-20261224-r29-podman-prometheus-fixture-storage](../tasks/t-20261224-r29-podman-prometheus-fixture-storage.md) | Prometheus Podman fixture | active | high | mcpdev80 | [t-20261224-r29-shared-http-gateway-nonroot](../tasks/t-20261224-r29-shared-http-gateway-nonroot.md) | [baseharbor#2241](https://github.com/mcpdev80/baseharbor/pull/2241) |
 | [t-20261225-r29-scoped-runtime-destroy-inventory](../tasks/t-20261225-r29-scoped-runtime-destroy-inventory.md) | Scoped destroy inventory | active | high | mcpdev80 | — | [baseharbor#2253](https://github.com/mcpdev80/baseharbor/pull/2253) |
+| [t-20261226-r29-repository-probe-image-refs](../tasks/t-20261226-r29-repository-probe-image-refs.md) | Repository probe image refs | active | critical | mcpdev80 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | — |
 
 ## Ready for review
 
@@ -50,9 +51,7 @@ None.
 
 ## Ready to assign
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261226-r29-repository-probe-image-refs](../tasks/t-20261226-r29-repository-probe-image-refs.md) | Repository probe image refs | ready | critical | mcpdev80 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | — |
+None.
 
 ## By release
 
