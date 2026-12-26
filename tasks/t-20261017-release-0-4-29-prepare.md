@@ -9,9 +9,9 @@ version: v0.4.29
 release_stage: prepare
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_lane: planned
+kanban_lane: closed
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: planned
+kanban_status: closed
 kanban_title: "0429-011 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-29-updates]
@@ -19,20 +19,18 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c", "https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468", "https://github.com/mcpdev80/baseharbor-demo/pull/222"]
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c", "https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468", "https://github.com/mcpdev80/baseharbor-demo/pull/222", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2"]
 ---
 
-- [ ] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468), [proof 4](https://github.com/mcpdev80/baseharbor-demo/pull/222)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468), [proof 4](https://github.com/mcpdev80/baseharbor-demo/pull/222), [proof 5](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Required by:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
@@ -78,3 +76,9 @@ On that exact source, Go 1.27.5 build and vet, the development gateway URL regre
 ### Maintainer decision on Mac Dev Local
 
 The earlier accepted dependency intake and candidate preparation remain historical evidence. The 2026-12-26 Maintainer decision reopens readiness for [0429-009](core-884-tests-macos-runtime-real-mac.md). Accept the Mac correction and its integrated native diagnostics before freezing the replacement candidate.
+
+### Replacement candidate frozen
+
+Core `447112324800761889621928272524590e9aaac2` (tree `5187fdfc9b1b0cecc27d681a47c0ee234956756e`) is the exact release-branch candidate after the WSL2 and macOS corrections. The GitHub merge ref for [promotion PR #2258](https://github.com/mcpdev80/baseharbor/pull/2258) is `7535718dfb24c2ef174b03048aa64a73e56c6ddb` with the same tree. Its parents are the previously published Main and the frozen release branch. The paired Demo is `c42f9f288a326e0f2813508b26dfccd556ba869d` (tree `521ddedea23a2536a5df2805b1722be816a896b6`). The Demo default source pin remains `c10187052dc88f6b3268ceba457980a353cbe758`.
+
+The exact source-derived selector resolves 47 release gates, 14 native checks and eight platform checks. The already accepted developer diagnostics establish readiness to start qualification using this replacement source. The protection, artifact verification and all final developer journeys remain under 0429-013.

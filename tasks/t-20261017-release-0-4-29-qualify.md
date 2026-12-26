@@ -9,9 +9,9 @@ version: v0.4.29
 release_stage: qualify
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_lane: planned
+kanban_lane: active
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
-kanban_status: planned
+kanban_status: active
 kanban_title: "0429-013 · complete required candidate"
 priority: normal
 depends_on: [core-817, t-20261017-release-0-4-29-prepare, t-20261122-r29-target-policy-source-ingress-attestation-design]
@@ -20,19 +20,17 @@ prs: []
 sources: []
 blocker: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2"]
 ---
 
-- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/active #view/active #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), [proof 3](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** active  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](t-20261122-r29-target-policy-source-ingress-attestation-design.md)  
 **Required by:** [t-20261017-release-0-4-29-publish](t-20261017-release-0-4-29-publish.md)  
@@ -127,3 +125,7 @@ The genuine Ubuntu WSL2 rerun on Core `c059fd3bec34d3d777eedf31ccb124a7f55eb105`
 ### Required native macOS Dev Local
 
 The Maintainer requires genuine Apple Silicon Dev Local acceptance with Docker Desktop and Podman Machine on the frozen candidate. Use the native Darwin CLI, exact qualified release archive and runtime image, and paired Demo. Run the bounded [0429-009 journeys](core-884-tests-macos-runtime-real-mac.md) under the authorized host lease. Retain all existing WSL2, Linux, hosted Darwin and complete protected qualification gates. Promotion and publication wait for all required results.
+
+### Frozen qualification inputs
+
+The frozen Core is `447112324800761889621928272524590e9aaac2` (tree `5187fdfc9b1b0cecc27d681a47c0ee234956756e`) and the paired Demo is `c42f9f288a326e0f2813508b26dfccd556ba869d`. The verified integration ref for [promotion PR #2258](https://github.com/mcpdev80/baseharbor/pull/2258) is `7535718dfb24c2ef174b03048aa64a73e56c6ddb` with the same tree. The protected release qualification and all required native developer journeys must use these exact inputs. The developer tests consume the appropriate original qualified archive and the same verified multi-architecture runtime index, with the Linux architecture variant for the executing engine. Record each artifact ID and successful run attempt before accepting the receipts. No final gate is recorded as passed at freeze.

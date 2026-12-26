@@ -8,9 +8,9 @@ release: v0.4.29
 version: v0.4.29
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: closed
 kanban_summary: The Maintainer made native Apple Silicon macOS Dev Local a v0.4.29 release requirement on 2026-12-26. Qualify Docker Desktop and…
-kanban_status: active
+kanban_status: closed
 kanban_title: 0429-009 · Real Mac runner smoke
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -19,19 +19,19 @@ sources: ["mcpdev80/baseharbor#884"]
 source_updated: "2026-10-15T16:49:18Z"
 labels: [kind/acceptance, area/runtime, area/evidence, area/compatibility]
 blocker: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2261"]
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2261", "https://github.com/mcpdev80/baseharbor/pull/2262", "https://github.com/mcpdev80/baseharbor/actions/runs/52014989553/job/160836180503", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2"]
 ---
 
-- [ ] core-884 · Real Mac runner smoke #task #release/v0-4-29 #status/active #view/active #area/testing #kind/acceptance
+- [x] core-884 · Real Mac runner smoke #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/testing #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80  
     **PR:** [baseharbor#2262](https://github.com/mcpdev80/baseharbor/pull/2262)  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2261)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2261), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2262), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/52014989553/job/160836180503), [proof 4](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
@@ -66,8 +66,16 @@ Run normal protected affected checks and verify genuine Apple Silicon macOS jour
 
 [CI policy PR #2261](https://github.com/mcpdev80/baseharbor/pull/2261) merged normally in `92bc8047de973d421c3601271b2ce70e8521d58a` after the [required checks](https://github.com/mcpdev80/baseharbor/actions/runs/52011597890/job/160815911806) passed. It adds focused source and native onboarding associations for the macOS correction and its documentation. The Mac product changes use the separate protected [PR #2262](https://github.com/mcpdev80/baseharbor/pull/2262).
 
-A later native Apple Silicon Podman Machine diagnostic used Core `5bb84faa28577453d08dd98e782a91ed0b33e69d` and the same Demo pin. With the documented Go and ORAS prerequisites, the local target, Core bootstrap and managed operator OIDC passed. The native app broker used the matching Linux arm64 image. Guided Medium returned ready and verified HTTPS, application Identity, PostgreSQL, Valkey and S3. Scoped app destroy verified app data deletion, removed the exact observed app network and preserved the shared services. Core teardown and the separate Docker Desktop journey still require their receipts. The final candidate requires the same qualified artifact inputs on both engines.
+A later native Apple Silicon Podman Machine diagnostic used Core `5bb84faa28577453d08dd98e782a91ed0b33e69d` and the same Demo pin. With the documented Go and ORAS prerequisites, the local target, Core bootstrap and managed operator OIDC passed. The native app broker used the matching Linux arm64 image. Guided Medium returned ready and verified HTTPS, application Identity, PostgreSQL, Valkey and S3. Scoped app destroy verified app data deletion, removed the exact observed app network and preserved the shared services. The later end-to-end reruns below establish both diagnostic paths. The final candidate requires separate proof with the same qualified artifact inputs on both engines.
 
 ## Handoff
 
 Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules). The [existing Main promotion PR](https://github.com/mcpdev80/baseharbor/pull/2258) stays in draft until accepted corrections are integrated and the candidate is re-frozen. Promote and publish only after every required final gate passes.
+
+### Native diagnostics accepted
+
+On genuine Apple Silicon, Core `0738678be8297da89631d9cfe739ccc3320e6b31` paired with Demo `057413ecc6d560842620163119fcfec56c24449c` proved Docker Desktop cold first start with the signed credential helper, managed operator consent, Guided Medium HTTPS and App Identity, PostgreSQL, Valkey and S3. Scoped app and Core destroy restored the native container, network and volume baseline. The shared Prometheus service reconciled with the same data volume. The authorized fixture retained one private recovery item and separately recorded image caches.
+
+On the same genuine Apple Silicon machine, Core `02eb8e3813aa27ee5d0ff3c0ed229ac77c8f85c2` and the same Demo ran on the verified rootless Podman Machine. The native CLI and actual Linux arm64 broker image matched that Core source. First-owner OIDC, Guided Medium, HTTPS, PostgreSQL, Valkey, S3 and App Identity passed. App destroy removed the app-only footprint, route and all app Quadlet files. Core destroy restored the native resource and guest unit inventories. The Machine was stopped under its exclusive lease.
+
+The correction merged normally in `447112324800761889621928272524590e9aaac2` after all [required product checks](https://github.com/mcpdev80/baseharbor/actions/runs/52014989553/job/160836180503) passed. Both Mac paths remain required on the exact frozen candidate under [0429-013](t-20261017-release-0-4-29-qualify.md).
