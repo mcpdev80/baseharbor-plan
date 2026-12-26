@@ -95,3 +95,9 @@ The platform checks are `darwin-build-vet`, `darwin-candidate-archive-install-up
 ### Normal protected run
 
 The exact promotion PR was marked ready after Prepare was accepted. [Run 51982764627](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), attempt 1, started on the frozen PR. This is the single normal Hosted qualification for the candidate. The two dedicated native developer journeys wait for its required results and verified same-attempt release payloads.
+
+### First qualification suspended
+
+The first attempt found failures in typed Podman consent coverage, runtime architecture conformance, genuine WSL2 Dev Local, Core bootstrap, SeaweedFS-backed Loki and Tempo HA, and Linux arm64 runtime image selection. The promotion PR returned to draft for corrective work. The workflow recorded a cancelled conclusion and this tree remains unqualified. [Hosted attempt](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627)
+
+The protected release branch rejected a direct update and requires the normal `PR Selected Checks` result. The existing Main promotion PR stays in draft while the correction path is resolved. The candidate must be frozen again before its Hosted qualification and both leased native journeys. [Release branch rules](https://github.com/mcpdev80/baseharbor/rules?ref=refs%2Fheads%2Frelease%2Fv0.4.29)
