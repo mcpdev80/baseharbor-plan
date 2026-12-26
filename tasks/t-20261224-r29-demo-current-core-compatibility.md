@@ -15,7 +15,7 @@ kanban_title: "0429-054 · Demo/Core compatibility"
 priority: high
 depends_on: [t-20261224-r29-docker-native-doctor-contract, t-20261224-r29-native-candidate-image-receipt, t-20261224-r29-podman-backend-workload-start, t-20261224-r29-podman-multi-capability-observation]
 repos: [mcpdev80/baseharbor-demo]
-prs: []
+prs: ["mcpdev80/baseharbor-demo#222"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r29-demo-current-core-compatibility · Demo/Core compatibility #task #release/v0-4-29 #status/active #view/active #area/docs #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor-demo#222](https://github.com/mcpdev80/baseharbor-demo/pull/222)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor-demo#222](https://github.com/mcpdev80/baseharbor-demo/pull/222)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -63,3 +64,7 @@ Qualify and, where required, update the standalone Demo to the exact integrated 
 ## Release coordination
 
 The managed-owner fixture and paired source-provenance checks are in preparation. The Demo default pin will be selected after the integrated Core candidate is accepted, including [0429-060](t-20261224-r29-coreless-secrets-materialization.md). Record the real Docker and rootless Podman outcomes and the exact pair before acceptance.
+
+### Exact source pair under review
+
+[Demo PR #222](https://github.com/mcpdev80/baseharbor-demo/pull/222) pairs candidate Demo `29a71b4b4401298bebf0590a17cae7a6f5649313` (tree `0ce329428e289cca74acc84c492aa19af517e358`) with accepted integrated Core `c10187052dc88f6b3268ceba457980a353cbe758` (tree `ed5c0fb14a9b31980620d3e94b10ceab0d1804e9`). The original Config Matrix runtime cases and lifecycle acceptance now assert the actual consented stop and retained owner/data before the existing restart and readiness steps. The normal protected check, exact static routes and both native managed-owner journeys are in progress. This pair is under test.
