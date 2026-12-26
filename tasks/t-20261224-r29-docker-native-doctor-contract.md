@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Restore the existing native Docker acceptance workflow's actual empty-host engine/installation readiness preflight without…"
 kanban_title: "0429-051 · Docker empty-host Doctor"
 priority: high
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r29-docker-native-doctor-contract · Docker empty-host doctor contract #task #release/v0-4-29 #status/active #view/active #area/ci #area/runtime #kind/bug
+- [ ] t-20261224-r29-docker-native-doctor-contract · Docker empty-host doctor contract #task #release/v0-4-29 #status/review #view/review #area/ci #area/runtime #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2254](https://github.com/mcpdev80/baseharbor/pull/2254)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261224-r29-native-candidate-image-receipt](t-20261224-r29-native-candidate-image-receipt.md)  
