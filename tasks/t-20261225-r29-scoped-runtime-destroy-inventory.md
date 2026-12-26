@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Make exact application project resource inventory independent of unrelated project churn, preserving authoritative ownership,…"
 kanban_title: "0429-070 · Scoped destroy inventory"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2253"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2253", "https://github.com/mcpdev80/baseharbor/actions/runs/51924027987/job/160546017482", "https://github.com/mcpdev80/baseharbor/commit/cf8bcf705a7cb1e46cba3e1b66225d5b6cf40a4f"]
+merge_heads: ["mcpdev80/baseharbor#2253@d0093725ca9b87a154bfb5e239fc120ef2592e0b"]
 ---
 
-- [ ] t-20261225-r29-scoped-runtime-destroy-inventory · Scoped destroy inventory #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
+- [x] t-20261225-r29-scoped-runtime-destroy-inventory · Scoped destroy inventory #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2253](https://github.com/mcpdev80/baseharbor/pull/2253)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2253), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51924027987/job/160546017482), [proof 3](https://github.com/mcpdev80/baseharbor/commit/cf8bcf705a7cb1e46cba3e1b66225d5b6cf40a4f)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** [t-20261226-r29-trusted-compose-resource-family](t-20261226-r29-trusted-compose-resource-family.md)  
@@ -57,8 +59,18 @@ Make exact application project resource inventory independent of unrelated proje
 - **Native acceptance:** full original Demo Connectivity `bash scripts/acceptance.sh connectivity` (calls `tests/connectivity/run.sh`) via existing supported pinned Demo+Core native gate on both Docker and rootless Podman at exact corrected candidate, including genuine connectivity assertions and authenticated cleanup of only the selected app/companion; exact actual destroy result, no-op receipt and absence evidence for selected resources must agree (foreign/sibling protected resources intact). Exercise repeated destroy no-op and scoped disappearance regression under controlled native churn where feasible. Preserve canonical cleanup budget (acceptance.sh:227 900s, hosted job60m); prior local 480s whole-gate +30s termination is diagnostic only and cannot substitute qualification. Verify real named full scenario RUN/PASS and cleanup, no synthetic substitute, omitted cleanup, skipped/aggregate-only claim. Record exact Core/Demo SHAs, engine, execution, gate logs/receipt and clean scoped state. Existing ordinary protected selected CI required.
 - Actual QA hosts exclusively leased after prior queues terminal and clean; no competing job, no foreign resource cleanup or arbitrary host changes. Do not conflate distinct local Policy timeout with this defect: its actual destroy completed 45 removed/2 preserved; verify final canonical matrix separately.
 
+**Test binding** — Existing selected CI routes. Four runtime Go paths select package-discovered Go tests, both engine atomic Lifecycle, Connectivity and Data Capabilities, and both native Data Capabilities gates through the trusted family. Real Demo Connectivity with its selected cleanup and `TestCorelessFreshWorkloadRuntimeLifecycle` with `BASEHARBOR_CORELESS_ACCEPTANCE=1` also execute on the exclusive native Docker and rootless Podman runtimes.
+
 ## Evidence and dependencies
 
 See [native scoped destroy inventory evidence](../evidence/v0.4.29-scoped-destroy-inventory-2026-12-25.md). Separate product runtime inventory source from 050–069; mandatory 014 dependency before 011 candidate preparation, no artificial dependency or release activation.
 
 - The independent owner-approved trusted CI family correction 0429-073 is a required accepted-develop dependency. Keep the existing #2253 and all original runtime acceptance; reconcile obsolete candidate-owned catalog/minima only after the trusted correction is accepted, without weakening any required gate.
+
+### Accepted on 2026-12-26
+
+- Exact Core head `d0093725ca9b87a154bfb5e239fc120ef2592e0b`, Develop base `296160b3eb526ad87a02e05cc6b1800ccd061b14`, reviewed tree `b7d336f5e165dc58315d15173888fd45662843d2` and Demo `d70b0b6d2ab5164e7112a4cda15460fe18e0abc6`. The release coordinator completed the technical self-review under the Owner mandate. [Hosted CI run 51924027987](https://github.com/mcpdev80/baseharbor/actions/runs/51924027987) and its [required check](https://github.com/mcpdev80/baseharbor/actions/runs/51924027987/job/160546017482) succeeded. Trusted Plan selected six atomic runtime jobs and both native Data Capabilities jobs. All completed successfully.
+- Both dedicated native lanes held exclusive leases and recorded clean start and final inventory. Verified candidate CLI SHA-256 `a2a168b65fb292b9439284f691c2be96ed58a4b5953800a90bfadbcc53e8d6c8` was identical on both. Runtime image IDs were Docker `sha256:b00b36fa08d7879467929803053de79d4fc0362520f5692303d47898ca6036b0` and Podman `5bc400cfbec2dad090da2718291468df402e141dc7711cc378fbafa5e84e111a`. Both images had the exact Core revision and executable bytes.
+- Original Demo `bash scripts/acceptance.sh connectivity` passed on Docker 29.10.1 (09:51:13–09:59:26 CET) and rootless Podman 5.7.0 (09:50:56–10:01:52 CET). Both recorded actual cross-app connectivity and isolation, verified companion destroy and installation `destroyed:true`. Docker recorded 46 removed and one preserved outcome. Podman recorded 45 removed and two preserved outcomes. Both post-gate inventory results contained only the respective baseline networks, with successful cleanup and no failed or skipped teardown results.
+- The original activated `TestCorelessFreshWorkloadRuntimeLifecycle` ran and passed on both hosts at the same Core head, including the audited repeated application-destroy no-op. Docker passed in 88.20 seconds and rootless Podman in 68.03 seconds. Both exact scoped runs exited zero with verified cleanup and their leases released. The tests for controlled disappearance and contradictory inventory also passed in the reviewed Go package suite.
+- GitHub merged #2253 into protected Develop as `cf8bcf705a7cb1e46cba3e1b66225d5b6cf40a4f`. The verified merge retains the exact reviewed tree and both reviewed parents.
