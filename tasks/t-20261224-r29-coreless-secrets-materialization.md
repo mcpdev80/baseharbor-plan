@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Permit first application repository app up requesting Secrets on a genuinely absent, verified owned selected core runtime to…"
 kanban_title: "0429-060 · Coreless Secrets startup"
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2239"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2239", "https://github.com/mcpdev80/baseharbor/actions/runs/51937615886/job/160590618152", "https://github.com/mcpdev80/baseharbor/commit/c10187052dc88f6b3268ceba457980a353cbe758"]
+merge_heads: ["mcpdev80/baseharbor#2239@b50faf799e363ae68fc20b751fddcb131c887f31"]
 ---
 
-- [ ] t-20261224-r29-coreless-secrets-materialization · Coreless Secrets startup #task #release/v0-4-29 #status/active #view/active #area/runtime #area/testing #kind/bug
+- [x] t-20261224-r29-coreless-secrets-materialization · Coreless Secrets startup #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/runtime #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2239](https://github.com/mcpdev80/baseharbor/pull/2239)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2239), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51937615886/job/160590618152), [proof 3](https://github.com/mcpdev80/baseharbor/commit/c10187052dc88f6b3268ceba457980a353cbe758)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
@@ -100,3 +102,11 @@ See [native coreless Secrets materialization observation](../evidence/v0.4.29-co
 ## Hosted rework evidence · 2026-12-26
 
 At exact PR head `349b26e2e45218dec7a600ced1fc3956d1fa8431`, both engines ran and passed `TestSelectiveSecretsRuntimeAddRemoveReAdd`, including provider and broker counts of zero in the remove phase and preserved data after re-add. The next `TestSharedSecretsRuntimePreservesSiblingAndRetiresLastConsumer` failed at initial materialization in each engine with an existing native Core network lacking verifiable ownership in the fresh fixture. The ownership refusal remains required. Fixture cleanup and the two missing release profile input bindings are being corrected in #2239. Current evidence is diagnostic. [Docker job](https://github.com/mcpdev80/baseharbor/actions/runs/51927056811/job/160547763437) · [Podman job](https://github.com/mcpdev80/baseharbor/actions/runs/51927056811/job/160547763597)
+
+## Accepted on 2026-12-26
+
+- Exact product head `b50faf799e363ae68fc20b751fddcb131c887f31`, Develop base `cf8bcf705a7cb1e46cba3e1b66225d5b6cf40a4f` and reviewed tree `ed5c0fb14a9b31980620d3e94b10ceab0d1804e9`. The release coordinator completed technical self-review. The application-only origin is bound to the proven selected runtime and preserves independent active Core protections. The canonical OpenBao offer depends on its physical module so another verified active app prevents runtime retirement.
+- [Protected Hosted CI](https://github.com/mcpdev80/baseharbor/actions/runs/51937615886) and its [required check](https://github.com/mcpdev80/baseharbor/actions/runs/51937615886/job/160590618152) succeeded. Both Secrets tests actually ran and passed on [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/51937615886/job/160581009084) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/51937615886/job/160581008898). Both active-Core protection tests actually ran and passed on [Docker](https://github.com/mcpdev80/baseharbor/actions/runs/51937615886/job/160581009200) and [rootless Podman](https://github.com/mcpdev80/baseharbor/actions/runs/51937615886/job/160581008949).
+- Dedicated native Docker 29.8.1 and rootless Podman 5.7.0 / Quadlet each held an exclusive lease. Both verified exact stock CLI SHA-256 `2d271abfa16788ce218ed1be1b49ef5b2ca923048910f023f5a5042e6dd94570` and test-only CLI SHA-256 `06d80b72f3b645e11d0505eaf90c35db6e9ad2b1de19d31d16e0ae6743b3b0c6`. The source-stamped runtime images were independently inspected for the exact revision and in-image stock CLI bytes. Docker image `sha256:100a310961298bd4c18e457c1498c88b104a913a6aefeb17bb3a715446410835`, Podman image `d3f8d76dfcd149aea4fe5374fd75365fd16b4cec3726af3c8ff94b2e8c492eba`.
+- Actual native `TestSelectiveSecretsRuntimeAddRemoveReAdd` RUN/PASS in 451.16 s Docker and 699.84 s Podman. Both observed zero selected provider and broker containers after withdrawal. After both selective checks and their clean exit, actual native `TestSharedSecretsRuntimePreservesSiblingAndRetiresLastConsumer` RUN/PASS in 579.93 s Docker and 865.70 s Podman. Both verified actual sibling readiness and unmodified secret at first withdrawal, retirement at final withdrawal with both workloads retained, and reactivation with the original generated secret. Both restored the native starting inventory, verified fixture and exact image-tag cleanup, exited zero and released their leases.
+- [#2239](https://github.com/mcpdev80/baseharbor/pull/2239) merged normally into protected Develop as [c10187052dc88f6b3268ceba457980a353cbe758](https://github.com/mcpdev80/baseharbor/commit/c10187052dc88f6b3268ceba457980a353cbe758). The merge has the exact reviewed tree and both reviewed parents.
