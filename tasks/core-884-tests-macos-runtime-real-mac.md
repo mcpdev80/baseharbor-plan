@@ -4,13 +4,13 @@ card_number: "0429-009"
 card_short_title: "Real Mac runner smoke"
 areas: [testing]
 type: acceptance
-release: backlog
-version: ""
-parent: backlog
-owner: ""
-kanban_lane: backlog
-kanban_summary: Deferred out of v0.4.29 because hosted Darwin CI is the available verification path. Keep this as the separate real Apple…
-kanban_status: backlog
+release: v0.4.29
+version: v0.4.29
+parent: v0.4.29
+owner: "mcpdev80"
+kanban_lane: active
+kanban_summary: The Maintainer made native Apple Silicon macOS Dev Local a v0.4.29 release requirement on 2026-12-26. Qualify Docker Desktop and…
+kanban_status: active
 kanban_title: 0429-009 · Real Mac runner smoke
 depends_on: []
 repos: [mcpdev80/baseharbor]
@@ -23,16 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] core-884 · Real Mac runner smoke #task #release/backlog #status/backlog #view/backlog #area/testing #kind/acceptance
+- [ ] core-884 · Real Mac runner smoke #task #release/v0-4-29 #status/active #view/active #area/testing #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned  
+    **Owner:** mcpdev80  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** backlog  
-**Release:** [backlog](../releases/backlog.md)  
+**State:** active  
+**Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** none  
-**Owner:** unassigned  
+**Required by:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
+**Owner:** mcpdev80  
 **Priority:** not set  
 **PRs:** none  
 **Source:** [baseharbor#884](https://github.com/mcpdev80/baseharbor/issues/884)
@@ -40,22 +41,25 @@ evidence: []
 
 ## Goal
 
-Deferred out of v0.4.29 because hosted Darwin CI is the available verification path. Keep this as the separate real Apple Silicon runtime qualification once a capable runner is available. It is not a release gate for v0.4.29 and does not authorize hardware or paid CI.
-
-Register a managed bare-metal Apple Silicon runner with GitHub Actions and prove each engine with a short unattended smoke; a personal Mac is not required.
+The Maintainer made native Apple Silicon macOS Dev Local a v0.4.29 release requirement on 2026-12-26. Qualify Docker Desktop and Podman Machine using the native Darwin CLI. Published Darwin packaging and hosted portability remain separate acceptance requirements.
 
 ## Scope and ownership
 
-Own runner registration and a minimal trusted-trigger smoke in the existing workflow. Verify host availability, engine licensing and reproducible setup before scheduling; no hosted macOS VM runtime substitute, personal credentials, fork PR execution, or hardware purchase authorization. A missing runner blocks only real Mac evidence.
+Own the two local engine authority paths, their shared bootstrap integration, and the bounded native acceptance. Independently prepare the Docker Desktop and Podman Machine changes, then review and integrate them through one normal protected product PR for this card. Reuse the already available dedicated Apple Silicon QA host under an exclusive lease. Preserve the existing Linux and WSL2 authority and the explicit remote and rootful maintenance controls. Do not equate any Linux guest CLI, arbitrary forwarded socket or general remote engine with a verified local Mac runtime.
+
+The first real diagnostic used Core `c059fd3bec34d3d777eedf31ccb124a7f55eb105` and Demo `057413ecc6d560842620163119fcfec56c24449c` on native Apple Silicon. The Darwin CLI, GUI conformance and Demo inspection passed. Both engines independently ran a pinned native-arm64 container. Docker Desktop's local user socket reached the running VM, but CLI first start failed runtime authority. Explicit rootful Target registration required existing operator identity. Podman Machine reported a rootless engine reached through the local Machine connection; the current local authority check rejected its remote-service flag. These are native Dev Local blockers under the updated release requirement.
 
 ## Acceptance
 
-On the exact candidate, prove Docker Desktop and Podman Machine each start and answer, run one tiny pinned container with checked output and remove owned resources. Record runner, OS, engine, VM allocation, duration and cleanup. Target five minutes; enforce ten minutes per job. Missing engine or check is not PASS.
+- Prove each engine points to the exact selected local VM, with endpoint ownership, server identity, capacity and mounted filesystem boundaries. A wrong socket, foreign Machine, missing runtime or unverified authority must still fail closed.
+- On the integrated Mac correction, start the real local Core and run one bounded representative application through the native Darwin CLI on each engine. Verify the actual provider runtime, app/broker wiring, published development HTTPS route with trusted CA, ownership and a real data operation. Verify healthy Core after scoped app destroy and restore the isolated fixture baseline after Core cleanup. Preserve approved manual trust and ordinary authorization.
+- Record exact source/tree, Demo pin, macOS and engine versions, native archive or binary identity, runtime image identity, actual results and scoped cleanup. Record these diagnostic results before re-freeze. Repeat the required native journeys on the final frozen release candidate using the qualified archive and image under 0429-013.
+- Keep the existing hosted Darwin and all Linux, WSL2, provider, security and publication gates. Support claims are limited to the exact engine and platform combinations exercised.
 
 ## Required checks
 
-Existing trusted GitHub Actions smoke per engine; reuse prepared runner tooling. Coordinate the shared workflow with its current owner and use one PR/CI flow.
+Run normal protected affected checks and verify genuine Apple Silicon macOS journeys for both Docker Desktop and Podman Machine on the authorized host. These genuine native results are required in addition to hosted Darwin portability and packaging. Preserve evidence before workspace or runner cleanup.
 
 ## Handoff
 
-Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules).
+Follow the [v0.4.29 delivery rules](../releases/v0.4.29.md#delivery-rules). The [existing Main promotion PR](https://github.com/mcpdev80/baseharbor/pull/2258) stays in draft until accepted corrections are integrated and the candidate is re-frozen. Promote and publish only after every required final gate passes.
