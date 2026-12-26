@@ -101,3 +101,9 @@ The exact promotion PR was marked ready after Prepare was accepted. [Run 5198276
 The first attempt found failures in typed Podman consent coverage, runtime architecture conformance, genuine WSL2 Dev Local, Core bootstrap, SeaweedFS-backed Loki and Tempo HA, and Linux arm64 runtime image selection. The promotion PR returned to draft for corrective work. The workflow recorded a cancelled conclusion and this tree remains unqualified. [Hosted attempt](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627)
 
 The protected release branch rejected a direct update and requires the normal `PR Selected Checks` result. The existing Main promotion PR stays in draft while the correction path is resolved. The candidate must be frozen again before its Hosted qualification and both leased native journeys. [Release branch rules](https://github.com/mcpdev80/baseharbor/rules?ref=refs%2Fheads%2Frelease%2Fv0.4.29)
+
+### Protected release branch corrections
+
+The Maintainer authorized exactly two PRs into `release/v0.4.29` on 2026-12-26 at 19:22 CET. The native CI minima landed first at `774fda536f0ce15985ea0503f2e8aba51982ab84` after the trusted planner and required checks passed. [CI policy PR #2259](https://github.com/mcpdev80/baseharbor/pull/2259) · [Required check](https://github.com/mcpdev80/baseharbor/actions/runs/51989366757/job/160744732221)
+
+The existing correction PR is running the normal protected checks. Grouped SeaweedFS HA remains required for Pre-Release. Both engines still run their PR data-capability gates. The corrected runtime source verifier uses the trusted target branch to prove the exact candidate during versioned correction PR checks. After the correction lands, re-freeze the accepted tree and qualify it through #2258 and the two dedicated developer journeys. [Correction PR #2260](https://github.com/mcpdev80/baseharbor/pull/2260) · [Promotion PR #2258](https://github.com/mcpdev80/baseharbor/pull/2258)
