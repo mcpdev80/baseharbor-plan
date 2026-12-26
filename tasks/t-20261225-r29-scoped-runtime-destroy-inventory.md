@@ -27,7 +27,6 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2253](https://github.com/mcpdev80/baseharbor/pull/2253)  
-    **Needs:** [t-20261226-r29-trusted-compose-resource-family](t-20261226-r29-trusted-compose-resource-family.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

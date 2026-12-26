@@ -26,7 +26,7 @@ evidence: []
 - [ ] t-20261017-release-0-4-29-updates · v0.4.29 · Release start: integrate Renovate updates before candidate preparation #task #release/v0-4-29 #status/active #view/active #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Needs:** [t-20261224-r29-coreless-secrets-materialization](t-20261224-r29-coreless-secrets-materialization.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261225-r29-scoped-runtime-destroy-inventory](t-20261225-r29-scoped-runtime-destroy-inventory.md), [t-20261226-r29-trusted-compose-resource-family](t-20261226-r29-trusted-compose-resource-family.md)  
+    **Needs:** [t-20261224-r29-coreless-secrets-materialization](t-20261224-r29-coreless-secrets-materialization.md), [t-20261224-r29-demo-current-core-compatibility](t-20261224-r29-demo-current-core-compatibility.md), [t-20261225-r29-scoped-runtime-destroy-inventory](t-20261225-r29-scoped-runtime-destroy-inventory.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

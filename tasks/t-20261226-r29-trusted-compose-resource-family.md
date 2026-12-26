@@ -8,8 +8,8 @@ release: v0.4.29
 version: ""
 parent: core-818
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Correct a genuine reusable protected CI policy defect for the Compose project resource inventory production seam. Exact existing…
 kanban_title: 0429-073 · Trusted Compose inventory
 priority: critical
@@ -19,19 +19,20 @@ prs: ["mcpdev80/baseharbor#2256"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
-merge_heads: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2256", "https://github.com/mcpdev80/baseharbor/actions/runs/51922481761/job/160533620493", "https://github.com/mcpdev80/baseharbor/commit/296160b3eb526ad87a02e05cc6b1800ccd061b14"]
+merge_heads: ["mcpdev80/baseharbor#2256@54cc01f7bd275b061b76dd450154b8f05517cdc4"]
 ---
 
-- [ ] t-20261226-r29-trusted-compose-resource-family · Trusted Compose resource inventory family #task #release/v0-4-29 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
+- [x] t-20261226-r29-trusted-compose-resource-family · Trusted Compose resource inventory family #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
     **PR:** [baseharbor#2256](https://github.com/mcpdev80/baseharbor/pull/2256)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2256), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51922481761/job/160533620493), [proof 3](https://github.com/mcpdev80/baseharbor/commit/296160b3eb526ad87a02e05cc6b1800ccd061b14)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
@@ -70,3 +71,9 @@ Correct a genuine reusable protected CI policy defect for the Compose project re
 
 - Structural red reproduced on existing #2253 head `be473376e391b315844e1d6f7c859f0ce42e0b7b`, historical PR base `e8083c4b278d76347de164168dc211d9bafc2693`; protected controller rejects new production source minima for Compose resource inventory despite required real native test ownership. Candidate-owned old catalog and minima cannot grant themselves trusted authority. Current develop `a66bd5bc850879626614302663ac980660aea3d2` still lacks this reusable family.
 - Source-only rebased candidate and independent local planner/validator/native selector replay are diagnostic; exact hosted normal product PR and review evidence must be appended after submission. Mandatory acceptance dependency of 070 and release gate 014; no expansion beyond frozen 0.4.29 genuine defect correction.
+
+### Accepted on 2026-12-26
+
+- Exact Core PR head `54cc01f7bd275b061b76dd450154b8f05517cdc4` passed the ordinary protected [Hosted CI run 51922481761](https://github.com/mcpdev80/baseharbor/actions/runs/51922481761) against develop `a66bd5bc850879626614302663ac980660aea3d2`. Workflow Policy, Trusted Plan, Native Gate Plan, focused Python, CI executor tests, PR planner tests, receipt execution tests and the required [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/51922481761/job/160533620493) completed successfully.
+- The release coordinator completed the technical self-review under the Owner mandate. Focused local coverage, planner and native selector suites passed 108, 314 and 34 tests. An exact four-path replay of #2253 selected the six expected atomic gates, both native data-capability checks and five existing Go checks. Docker and rootless Podman product acceptance remains part of 0429-070.
+- GitHub merged #2256 into protected `develop` as `296160b3eb526ad87a02e05cc6b1800ccd061b14`. The published merge has the exact reviewed head and target base as parents and the reviewed tree `a72fe68863e51bbabb09574949c9566cf0769a8b`.
