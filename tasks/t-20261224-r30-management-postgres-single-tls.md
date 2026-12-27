@@ -15,7 +15,7 @@ kanban_title: 0430-011 · Management PostgreSQL TLS
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2282"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r30-management-postgres-single-tls · Management PostgreSQL single TLS #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md), [t-20261224-r30-management-openbao-single-tls](t-20261224-r30-management-openbao-single-tls.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282)  
 **Source:** 
 <!-- /generated:links -->
 

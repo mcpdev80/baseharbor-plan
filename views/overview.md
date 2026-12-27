@@ -29,8 +29,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | active | high | mcpdev80 | — | — |
-| [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | — |
-| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282) |
+| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283) |
 | [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-surface-threat-owner-matrix](../tasks/t-20261224-r30-surface-threat-owner-matrix.md) | Threat and protection owner matrix | active | high | mcpdev80 | — | — |
