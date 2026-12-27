@@ -8,7 +8,6 @@ Derived from accepted prerequisites and active release (or explicit early work).
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | v0.4.30 · Release start: integrate Renovate updates in parallel | ready | high | — | [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248) |
 | [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | ready | high | — | — | — |
-| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | ready | high | — | — | — |
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | ready | high | — | — | — |
 | [t-20261224-r30-surface-threat-owner-matrix](../tasks/t-20261224-r30-surface-threat-owner-matrix.md) | Threat and protection owner matrix | ready | high | — | — | — |
 | [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | ready | high | — | — | — |

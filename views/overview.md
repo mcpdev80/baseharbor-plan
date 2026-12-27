@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
+| active | 9 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 6 |
+| ready | 5 |
 | queued | 23 |
 | waiting | 146 |
 | backlog | 9 |
@@ -24,6 +24,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | active | high | mcpdev80 | — | — |
@@ -58,7 +59,6 @@ None.
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | v0.4.30 · Release start: integrate Renovate updates in parallel | ready | high | — | [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248) |
 | [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | ready | high | — | — | — |
-| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | ready | high | — | — | — |
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | ready | high | — | — | — |
 | [t-20261224-r30-surface-threat-owner-matrix](../tasks/t-20261224-r30-surface-threat-owner-matrix.md) | Threat and protection owner matrix | ready | high | — | — | — |
 | [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | ready | high | — | — | — |
