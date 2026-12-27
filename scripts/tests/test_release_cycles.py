@@ -26,10 +26,10 @@ class ReleaseCycleTests(unittest.TestCase):
         self.assertFalse(cycles.ci_bootstrap_exception({**hotfix, 'id': 't-20261215-bughunt-0428-fresh-host-auth-deadend'}))
 
     def test_parallel_intake_is_limited_to_authorized_releases(self):
-        for version in ('v0.4.28', 'v0.4.29', 'v0.4.30'):
+        for version in ('v0.4.28', 'v0.4.29', 'v0.4.30', 'v0.4.31'):
             with self.subTest(version=version):
                 self.assertEqual(cycles.parallel_intake({'release': version}, version),
-                                 version in ('v0.4.28', 'v0.4.29'))
+                                 version in ('v0.4.28', 'v0.4.29', 'v0.4.30'))
 
     def test_r29_sync_preserves_explicit_edges_and_prepare_still_waits(self):
         f = self.fixture()
@@ -49,6 +49,25 @@ class ReleaseCycleTests(unittest.TestCase):
             self.assertNotIn(updates, vault.tasks['core-1']['depends_on'])
             self.assertIn(updates, vault.tasks['core-2']['depends_on'])
             self.assertIn(updates, vault.tasks[cycles.stage_id('v0.4.29', 'prepare')]['depends_on'])
+
+    def test_r30_sync_preserves_explicit_edges_and_prepare_still_waits(self):
+        f = self.fixture()
+        previous = f.dir / 'releases/v1.0.0.md'
+        previous.rename(f.dir / 'releases/v0.4.30.md')
+        release = f.dir / 'releases/v0.4.30.md'
+        release.write_text(release.read_text().replace('v1.0.0', 'v0.4.30'))
+        updates = cycles.stage_id('v0.4.30', 'updates')
+        f.add_task('core-1', task_note('core-1', 'A: independent', release='v0.4.30'))
+        f.add_task('core-2', task_note('core-2', 'B: technical prerequisite',
+                                      release='v0.4.30').replace('depends_on: []', f'depends_on: [{updates}]'))
+        f.finish()
+        for _ in range(2):
+            cycles.sync(f.dir)
+            vault = plan.Vault(f.dir).load()
+            self.assertEqual([], cycles.problems(vault))
+            self.assertNotIn(updates, vault.tasks['core-1']['depends_on'])
+            self.assertIn(updates, vault.tasks['core-2']['depends_on'])
+            self.assertIn(updates, vault.tasks[cycles.stage_id('v0.4.30', 'prepare')]['depends_on'])
 
     def fixture(self):
         fixture = Fixture()

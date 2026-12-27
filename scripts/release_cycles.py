@@ -134,7 +134,7 @@ def ci_bootstrap_exception(task):
 def parallel_intake(task, version):
     """Development may run alongside intake; Prepare still requires Updates."""
     return task['release'] == 'v0.4.28' or (
-        version == 'v0.4.29' and task['release'] == version
+        version in ('v0.4.29', 'v0.4.30') and task['release'] == version
     )
 
 

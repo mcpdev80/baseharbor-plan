@@ -9,11 +9,11 @@ version: ""
 parent: core-903
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Enforce bounded request/connection resources on existing protected service HTTP gateways without breaking real provider protocols.
 kanban_title: 0430-019 · Service HTTP proxy budgets
 priority: high
-depends_on: [t-20261017-release-0-4-30-updates]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-service-http-bounds · Service HTTP proxy finite budgets #task #release/v0-4-30 #status/planned #view/waiting #board/planned #area/security #kind/task
+- [ ] t-20261224-r30-service-http-bounds · Service HTTP proxy finite budgets #task #release/v0-4-30 #status/planned #view/ready #area/security #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-903](../epics/core-903-attack-protection-ddos-boundaries.md)  
-**Depends on:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md)  
+**Depends on:** none  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** unassigned  
 **Priority:** high  
@@ -48,7 +47,7 @@ Enforce bounded request/connection resources on existing protected service HTTP 
 
 ## Scope
 
-- Source inventory checked against BaseHarbor develop `ac352038a16ea44dbdca061f147801ffcc60d9f3`; re-read the actual post-update baseline before changing code.
+- Source inventory checked against BaseHarbor develop `ac352038a16ea44dbdca061f147801ffcc60d9f3`; re-read the current reconciled Develop baseline before changing code; revalidate affected contracts/tests after concurrent dependency updates.
 - Write ownership and exclusions: internal/serviceaccess/http_gateway.go and http_gateway_test.go exclusively shared service gateway renderer/budget; read actual provider profiles and pinned Caddy capability. No public Target gateway renderer, auth weakening, unneeded module or WAF.
 - One card, one scoped product PR against develop; if existing behavior already satisfies the criterion, add only missing regression or normative evidence, never rewrite a proven implementation. If native TLS is insufficient, keep the justified proxy and prove its function in this same scope.
 - Do not use blanket new policy/profile, runtime provider changes, untrusted bypass, helper PRs or overlapping file ownership. Coordinate changes to existing test mapping in this same PR and with other owners.
@@ -66,7 +65,7 @@ Enforce bounded request/connection resources on existing protected service HTTP 
 
 ## Dependencies and scope
 
-- Start only after accepted release updates and the listed technical prerequisites. Do not activate v0.4.30 before the ordered prior release handoff.
+- Ready from the accepted previous-release handoff and active v0.4.30 with the listed concrete product prerequisites. Before product worktree admission, verify the published v0.4.29 source reconciliation in Develop has merged; Renovate proceeds in parallel and is required before Prepare.
 - Explicit non-goals: no full prerelease, candidate promotion, tag, publication, later-release scope, or broad provider/contract redesign.
 
 ## Public status history and evidence

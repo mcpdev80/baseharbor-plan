@@ -9,11 +9,11 @@ version: ""
 parent: core-903
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Document the actual exposed/internal/local surfaces, threat/control/owner/evidence/limit matrix and upstream DDoS boundary in…"
 kanban_title: 0430-024 · Threat and owner matrix
 priority: high
-depends_on: [t-20261017-release-0-4-30-updates]
+depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -23,18 +23,17 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-surface-threat-owner-matrix · Threat and protection owner matrix #task #release/v0-4-30 #status/planned #view/waiting #board/planned #area/security #kind/task
+- [ ] t-20261224-r30-surface-threat-owner-matrix · Threat and protection owner matrix #task #release/v0-4-30 #status/planned #view/ready #area/security #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-903](../epics/core-903-attack-protection-ddos-boundaries.md)  
-**Depends on:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md)  
+**Depends on:** none  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** unassigned  
 **Priority:** high  
@@ -48,7 +47,7 @@ Document the actual exposed/internal/local surfaces, threat/control/owner/eviden
 
 ## Scope
 
-- Source inventory checked against BaseHarbor develop `ac352038a16ea44dbdca061f147801ffcc60d9f3`; re-read the actual post-update baseline before changing code.
+- Source inventory checked against BaseHarbor develop `ac352038a16ea44dbdca061f147801ffcc60d9f3`; re-read the current reconciled Develop baseline before changing code; revalidate affected contracts/tests after concurrent dependency updates.
 - Write ownership and exclusions: docs/explanation/security.md and docs/de/explanation/security.md only plus relevant references; read product sources and Console/Connector main architecture. No edits to service-access normative spec (007), no security-feature implementation or attack simulation. Console main 7925cb37 has client transport tests; Connector main 0e16bd1a outbound sessions; do not invent public listeners.
 - One card, one scoped product PR against develop; if existing behavior already satisfies the criterion, add only missing regression or normative evidence, never rewrite a proven implementation. If native TLS is insufficient, keep the justified proxy and prove its function in this same scope.
 - Do not use blanket new policy/profile, runtime provider changes, untrusted bypass, helper PRs or overlapping file ownership. Coordinate changes to existing test mapping in this same PR and with other owners.
@@ -66,7 +65,7 @@ Document the actual exposed/internal/local surfaces, threat/control/owner/eviden
 
 ## Dependencies and scope
 
-- Start only after accepted release updates and the listed technical prerequisites. Do not activate v0.4.30 before the ordered prior release handoff.
+- Ready from the accepted previous-release handoff and active v0.4.30 with the listed concrete product prerequisites. Before product worktree admission, verify the published v0.4.29 source reconciliation in Develop has merged; Renovate proceeds in parallel and is required before Prepare.
 - Explicit non-goals: no full prerelease, candidate promotion, tag, publication, later-release scope, or broad provider/contract redesign.
 
 ## Public status history and evidence
