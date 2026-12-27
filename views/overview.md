@@ -10,21 +10,20 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 12 |
+| active | 11 |
 | review | 1 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 0 |
+| ready | 1 |
 | queued | 23 |
 | waiting | 146 |
 | backlog | 9 |
-| closed | 833 |
+| closed | 834 |
 
 ## Active
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | v0.4.30 · Release start: integrate Renovate updates in parallel | active | high | mcpdev80 | [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248) |
 | [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | active | high | mcpdev80 | — | [baseharbor#2288](https://github.com/mcpdev80/baseharbor/pull/2288) |
 | [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | [baseharbor#2284](https://github.com/mcpdev80/baseharbor/pull/2284) |
 | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2286](https://github.com/mcpdev80/baseharbor/pull/2286) |
@@ -60,7 +59,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready to assign
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261227-r30-openbao-upgrade-recovery](../tasks/t-20261227-r30-openbao-upgrade-recovery.md) | Qualify OpenBao 2.7.3 bootstrap, upgrade and recovery | ready | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | — |
 
 ## By release
 
@@ -69,7 +70,7 @@ None.
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 0 open, 73 closed ([view](releases/v0.4.29.md))
-- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 22 open, 2 closed ([view](releases/v0.4.30.md))
+- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 22 open, 3 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 8 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))
