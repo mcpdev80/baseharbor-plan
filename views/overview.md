@@ -10,21 +10,19 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 1 |
+| active | 0 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 13 |
+| ready | 14 |
 | queued | 23 |
-| waiting | 147 |
+| waiting | 146 |
 | backlog | 9 |
-| closed | 831 |
+| closed | 832 |
 
 ## Active
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | v0.4.30 · Release start: reconcile old PRs, tasks and branches | active | high | mcpdev80 | [t-20261017-release-0-4-29-verify](../tasks/t-20261017-release-0-4-29-verify.md) | [baseharbor#2274](https://github.com/mcpdev80/baseharbor/pull/2274) |
+None.
 
 ## Ready for review
 
@@ -49,6 +47,7 @@ None.
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | v0.4.30 · Release start: integrate Renovate updates in parallel | ready | high | — | [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248) |
 | [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | ready | high | — | — | — |
 | [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | ready | high | — | — | — |
 | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | ready | high | — | — | — |
@@ -70,7 +69,7 @@ None.
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 0 open, 73 closed ([view](releases/v0.4.29.md))
-- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 24 open, 0 closed ([view](releases/v0.4.30.md))
+- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 23 open, 1 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 8 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))

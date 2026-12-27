@@ -9,7 +9,7 @@ version: v0.4.30
 release_stage: updates
 parent: v0.4.30
 owner: ""
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: "Complete dependency intake in parallel with product development, before Prepare."
 kanban_status: planned
 kanban_title: "0430-005 · integrate Renovate updates"
@@ -23,17 +23,16 @@ resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/issues/889", "https://github.com/mcpdev80/baseharbor/actions/runs/52050356782/job/160939707095"]
 ---
 
-- [ ] t-20261017-release-0-4-30-updates · v0.4.30 · Release start: integrate Renovate updates in parallel #task #release/v0-4-30 #status/planned #view/waiting #board/planned #area/release #kind/maintenance
+- [ ] t-20261017-release-0-4-30-updates · v0.4.30 · Release start: integrate Renovate updates in parallel #task #release/v0-4-30 #status/planned #view/ready #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **PR:** [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248)  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-30-cleanup](t-20261017-release-0-4-30-cleanup.md)  
+    **Ready to assign** · prerequisites accepted  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/issues/889), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/52050356782/job/160939707095)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.30](../releases/v0.4.30.md) (v0.4.30)  
 **Depends on:** [t-20261017-release-0-4-30-cleanup](t-20261017-release-0-4-30-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
