@@ -8,14 +8,14 @@ release: v0.4.30
 version: ""
 parent: core-902
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Anchor one normative TLS/proxy decision in the existing security/provider contracts, including explicit exception ownership."
 kanban_title: 0430-007 · Native TLS decision rule
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2281"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,20 +23,21 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-native-tls-rule · Native TLS decision rule #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
+- [ ] t-20261224-r30-native-tls-rule · Native TLS decision rule #task #release/v0-4-30 #status/review #view/review #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2281](https://github.com/mcpdev80/baseharbor/pull/2281)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2281](https://github.com/mcpdev80/baseharbor/pull/2281)  
 **Source:** 
 <!-- /generated:links -->
 

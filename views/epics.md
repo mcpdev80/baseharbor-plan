@@ -136,12 +136,12 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-management-openbao-single-tls](../tasks/t-20261224-r30-management-openbao-single-tls.md) | Management OpenBao single TLS | waiting | high | — | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) (open) | — |
 | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | — |
-| [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | review | high | mcpdev80 | — | [baseharbor#2281](https://github.com/mcpdev80/baseharbor/pull/2281) |
 | [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-rabbitmq-native-tls](../tasks/t-20261224-r30-rabbitmq-native-tls.md) | RabbitMQ native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
 | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | active | high | mcpdev80 | — | — |
-| [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | ready | high | — | — | — |
+| [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-valkey-shared-native-tls](../tasks/t-20261224-r30-valkey-shared-native-tls.md) | Shared Valkey native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
 
