@@ -133,7 +133,7 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | — |
-| [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | ready | high | — | — | — |
+| [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-management-openbao-single-tls](../tasks/t-20261224-r30-management-openbao-single-tls.md) | Management OpenBao single TLS | waiting | high | — | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) (open) | — |
 | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | active | high | mcpdev80 | — | — |
