@@ -7,9 +7,9 @@ areas: [security]
 release: v0.4.30
 version: ""
 parent: core-902
-owner: ""
-kanban_status: planned
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_status: active
+kanban_lane: active
 kanban_summary: "Simplify only redundant Keycloak TLS termination while preserving public issuer, admin boundary and justified frontend routes."
 kanban_title: 0430-013 · Keycloak native TLS boundary
 priority: high
@@ -23,19 +23,18 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-keycloak-native-tls · Keycloak native TLS boundary #task #release/v0-4-30 #status/planned #view/ready #area/security #kind/task
+- [ ] t-20261224-r30-keycloak-native-tls · Keycloak native TLS boundary #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md), [t-20261224-r30-keycloak-login-abuse](t-20261224-r30-keycloak-login-abuse.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
 **Source:** 

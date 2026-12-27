@@ -10,11 +10,11 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 0 |
+| active | 8 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 14 |
+| ready | 6 |
 | queued | 23 |
 | waiting | 146 |
 | backlog | 9 |
@@ -22,7 +22,16 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Active
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | active | high | mcpdev80 | — | — |
 
 ## Ready for review
 
@@ -50,17 +59,9 @@ None.
 | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | v0.4.30 · Release start: integrate Renovate updates in parallel | ready | high | — | [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248) |
 | [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | ready | high | — | — | — |
 | [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | ready | high | — | — | — |
-| [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | ready | high | — | — | — |
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | ready | high | — | — | — |
-| [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | ready | high | — | — | — |
-| [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | ready | high | — | — | — |
-| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | ready | high | — | — | — |
-| [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | ready | high | — | — | — |
-| [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | ready | high | — | — | — |
 | [t-20261224-r30-surface-threat-owner-matrix](../tasks/t-20261224-r30-surface-threat-owner-matrix.md) | Threat and protection owner matrix | ready | high | — | — | — |
-| [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | ready | high | — | — | — |
 | [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | ready | high | — | — | — |
-| [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | ready | high | — | — | — |
 
 ## By release
 
