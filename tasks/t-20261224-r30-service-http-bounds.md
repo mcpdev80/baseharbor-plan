@@ -8,14 +8,14 @@ release: v0.4.30
 version: ""
 parent: core-903
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Enforce bounded request/connection resources on existing protected service HTTP gateways without breaking real provider protocols.
 kanban_title: 0430-019 · Service HTTP proxy budgets
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2287"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -23,20 +23,21 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-service-http-bounds · Service HTTP proxy finite budgets #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
+- [ ] t-20261224-r30-service-http-bounds · Service HTTP proxy finite budgets #task #release/v0-4-30 #status/review #view/review #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2287](https://github.com/mcpdev80/baseharbor/pull/2287)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-903](../epics/core-903-attack-protection-ddos-boundaries.md)  
 **Depends on:** none  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2287](https://github.com/mcpdev80/baseharbor/pull/2287)  
 **Source:** 
 <!-- /generated:links -->
 
