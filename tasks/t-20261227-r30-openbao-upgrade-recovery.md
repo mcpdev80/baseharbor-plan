@@ -11,7 +11,7 @@ kanban_status: active
 priority: high
 depends_on: [t-20261017-release-0-4-30-updates]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2295"]
 sources: []
 blocker: ""
 resolution: ""
@@ -23,6 +23,7 @@ kanban_lane: active
 - [ ] t-20261227-r30-openbao-upgrade-recovery · Qualify OpenBao 2.7.3 bootstrap, upgrade and recovery #task #release/v0-4-30 #status/active #view/active #area/release #area/runtime #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2295](https://github.com/mcpdev80/baseharbor/pull/2295)  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/52101344145/job/161103011299), [proof 2](https://github.com/openbao/openbao/releases/tag/v2.7.2), [proof 3](https://github.com/openbao/openbao/releases/tag/v2.7.3)  
     <!-- /generated:card -->
 
@@ -33,7 +34,7 @@ kanban_lane: active
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2295](https://github.com/mcpdev80/baseharbor/pull/2295)  
 **Source:** 
 <!-- /generated:links -->
 
