@@ -8,35 +8,36 @@ release: v0.4.30
 version: v0.4.30
 release_stage: cleanup
 parent: v0.4.30
-owner: ""
-kanban_lane: queued
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: Reconcile previous-release leftovers before new development. Start only after accepted v0.4.29 publication verification and…
-kanban_status: planned
+kanban_status: active
 kanban_title: "0430-001 · reconcile old PRs, tasks and"
 priority: high
 depends_on: [t-20261017-release-0-4-29-verify]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
-prs: []
+prs: ["mcpdev80/baseharbor#2274"]
 sources: []
 blocker: ""
 resolution: ""
-evidence: []
+evidence: ["https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.29", "https://github.com/mcpdev80/baseharbor/pull/2274", "https://github.com/mcpdev80/baseharbor/pull/2257"]
 ---
 
-- [ ] t-20261017-release-0-4-30-cleanup · v0.4.30 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-30 #status/planned #view/queued #area/release #kind/maintenance
+- [ ] t-20261017-release-0-4-30-cleanup · v0.4.30 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-30 #status/active #view/active #area/release #kind/maintenance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Later release** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2274](https://github.com/mcpdev80/baseharbor/pull/2274)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/releases/tag/v0.4.29), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2274), [proof 3](https://github.com/mcpdev80/baseharbor/pull/2257)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** queued  
+**State:** active  
 **Release:** [v0.4.30](../releases/v0.4.30.md) (v0.4.30)  
 **Depends on:** [t-20261017-release-0-4-29-verify](t-20261017-release-0-4-29-verify.md)  
 **Required by:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2274](https://github.com/mcpdev80/baseharbor/pull/2274)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -62,4 +63,8 @@ Inspect actual remote state; verify required changes are incorporated before del
 
 ## Handoff
 
-Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+The Maintainer authorized the v0.4.30 intake on 2026-12-27. The previous tag, public assets and 0429-015 are verified. Core Main is `ded728e6aaaf97476d88878800a82858b540e0ac`, qualified Core was `06903ecd36d387f235d900b77b842c5cc68edb3b`, and current Develop is `c10187052dc88f6b3268ceba457980a353cbe758`. Demo Main and Develop both point to `ba413661be50d76cc1a572defeffe84e8f1df16d`.
+
+Draft Core #2274 has the exact published tree `90bc66f332c30b7190e019bd54c32e351fad1e26`, preserves current Develop ancestry and records the published Main parent. Develop still trusts the v0.4.27 routing catalog. A local replay rejects the released v0.4.29 catalog, and a policy-only diagnostic exposed further historical Demo-pin and impact-classification requirements. The ordinary protected integration remains open. PR #2257 is the v0.4.31 proof and stays open. It merges cleanly in a read-only replay on the proposed baseline. #2248 remains the separate Renovate intake under 0430-005. [Baseline draft](https://github.com/mcpdev80/baseharbor/pull/2274) · [Future proof](https://github.com/mcpdev80/baseharbor/pull/2257) · [Dependency intake](https://github.com/mcpdev80/baseharbor/pull/2248)
+
+Core and Demo are active development repositories. Console and Node Connector are archived, with no open PRs at the inventory point. Keep archived tracks, future proof branches, and historical refs without verified integration or a documented supersession. The v0.4.29 closeout already removed the individually verified completed release topic branches. Orca product work starts after the ordered intake. The existing bilingual documentation homepage caption is recorded under 0429-015 and can be reconciled in the v0.4.30 documentation readiness work.

@@ -10,19 +10,21 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 0 |
+| active | 1 |
 | review | 0 |
 | wait | 3 |
 | blocked | 2 |
 | ready | 0 |
-| queued | 24 |
+| queued | 23 |
 | waiting | 160 |
 | backlog | 9 |
 | closed | 831 |
 
 ## Active
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | v0.4.30 · Release start: reconcile old PRs, tasks and branches | active | high | mcpdev80 | [t-20261017-release-0-4-29-verify](../tasks/t-20261017-release-0-4-29-verify.md) | [baseharbor#2274](https://github.com/mcpdev80/baseharbor/pull/2274) |
 
 ## Ready for review
 
