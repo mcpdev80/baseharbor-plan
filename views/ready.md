@@ -4,6 +4,4 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261227-r30-openbao-upgrade-recovery](../tasks/t-20261227-r30-openbao-upgrade-recovery.md) | Qualify OpenBao 2.7.3 bootstrap, upgrade and recovery | ready | high | — | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | — |
+None.

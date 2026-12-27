@@ -6,8 +6,8 @@ type: task
 areas: [security, runtime, release]
 release: v0.4.30
 version: ""
-owner: ""
-kanban_status: planned
+owner: "mcpdev80"
+kanban_status: active
 priority: high
 depends_on: [t-20261017-release-0-4-30-updates]
 repos: [mcpdev80/baseharbor]
@@ -17,22 +17,21 @@ blocker: ""
 resolution: ""
 evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/52101344145/job/161103011299", "https://github.com/openbao/openbao/releases/tag/v2.7.2", "https://github.com/openbao/openbao/releases/tag/v2.7.3"]
 kanban_title: 0430-025 · Qualify OpenBao 2.7.3
-kanban_lane: ready
+kanban_lane: active
 ---
 
-- [ ] t-20261227-r30-openbao-upgrade-recovery · Qualify OpenBao 2.7.3 bootstrap, upgrade and recovery #task #release/v0-4-30 #status/planned #view/ready #area/release #area/runtime #area/security #kind/task
+- [ ] t-20261227-r30-openbao-upgrade-recovery · Qualify OpenBao 2.7.3 bootstrap, upgrade and recovery #task #release/v0-4-30 #status/active #view/active #area/release #area/runtime #area/security #kind/task
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Ready to assign** · prerequisites accepted  
+    **Owner:** mcpdev80 · **Priority:** high  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/52101344145/job/161103011299), [proof 2](https://github.com/openbao/openbao/releases/tag/v2.7.2), [proof 3](https://github.com/openbao/openbao/releases/tag/v2.7.3)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Depends on:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md)  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** none  
 **Source:** 
