@@ -9,28 +9,29 @@ version: v0.4.29
 release_stage: prepare
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_lane: closed
+kanban_lane: blocked
 kanban_summary: Finish every prerequisite for complete-ecosystem pre-release readiness.
-kanban_status: closed
+kanban_status: blocked
 kanban_title: "0429-011 · complete ecosystem readiness"
 priority: normal
 depends_on: [t-20261017-release-0-4-29-updates]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
-blocker: ""
-resolution: "accepted"
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c", "https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468", "https://github.com/mcpdev80/baseharbor-demo/pull/222", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197", "https://github.com/mcpdev80/baseharbor/pull/2263", "https://github.com/mcpdev80/baseharbor/pull/2265", "https://github.com/mcpdev80/baseharbor/pull/2266", "https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476", "https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3"]
+blocker: "Freeze the replacement after the protected correction and remaining reference findings are verified."
+resolution: ""
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c", "https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468", "https://github.com/mcpdev80/baseharbor-demo/pull/222", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197", "https://github.com/mcpdev80/baseharbor/pull/2263", "https://github.com/mcpdev80/baseharbor/pull/2265", "https://github.com/mcpdev80/baseharbor/pull/2266", "https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476", "https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3", "https://github.com/mcpdev80/baseharbor/actions/runs/52026985430", "https://github.com/mcpdev80/baseharbor/pull/2267"]
 ---
 
-- [x] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-29-prepare · v0.4.29 · Pre-release: complete ecosystem readiness and candidate preparation #task #release/v0-4-29 #status/blocked #view/blocked #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468), [proof 4](https://github.com/mcpdev80/baseharbor-demo/pull/222), [proof 5](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197), [proof 7](https://github.com/mcpdev80/baseharbor/pull/2263), [proof 8](https://github.com/mcpdev80/baseharbor/pull/2265), [proof 9](https://github.com/mcpdev80/baseharbor/pull/2266), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476), [proof 11](https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3)  
+    **Blocker:** Freeze the replacement after the protected correction and remaining reference findings are verified.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ec60636cec88964146b148e870d4261e4565901c), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/51982491501/job/160721962468), [proof 4](https://github.com/mcpdev80/baseharbor-demo/pull/222), [proof 5](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197), [proof 7](https://github.com/mcpdev80/baseharbor/pull/2263), [proof 8](https://github.com/mcpdev80/baseharbor/pull/2265), [proof 9](https://github.com/mcpdev80/baseharbor/pull/2266), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476), [proof 11](https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430), [proof 13](https://github.com/mcpdev80/baseharbor/pull/2267)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** accepted  
+**State:** blocked  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [t-20261017-release-0-4-29-updates](t-20261017-release-0-4-29-updates.md)  
 **Required by:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
@@ -92,3 +93,7 @@ The [qualification of Core `44711232`](https://github.com/mcpdev80/baseharbor/ac
 [Correction #2266](https://github.com/mcpdev80/baseharbor/pull/2266) passed its [protected checks](https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476) at `d5abce77f067aa3e193577f9bea50a7237944646`. The frozen Core is `eccabeb86e139913654bce8fb62f1ac19f89d1c3` with tree `379d51f1b687cbdc3512792e82b92433e4ebbd2e`. The GitHub integration ref for [promotion PR #2258](https://github.com/mcpdev80/baseharbor/pull/2258) is `9b9354992d400fa4a7253ff2b50e2f3dd508edb9`, with published Main `122186edd0d36ca7057b2e0aa729912ef5f0b9e6` as its first parent and the frozen release branch as its second. Both trees match. Demo `c42f9f288a326e0f2813508b26dfccd556ba869d` has tree `521ddedea23a2536a5df2805b1722be816a896b6` and default source pin `c10187052dc88f6b3268ceba457980a353cbe758`.
 
 The accepted source-derived selection contains 50 release gates, 14 native checks and eight platform checks. The matching artifacts and all final developer acceptance remain required in 0429-013.
+
+### Qualification rejected on `eccabeb8`
+
+The qualification of `eccabeb8` failed required bootstrap, Keycloak HA, Linux arm64 and Podman lifecycle and reference checks. The protected correction is in review. Freeze a replacement after the required failures are resolved and the Core integration tree and exact paired Demo are verified again. [Rejected qualification](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430) · [Correction #2267](https://github.com/mcpdev80/baseharbor/pull/2267)

@@ -27,7 +27,9 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 70/73 · **Blocked:** 0 · **Waiting:** 2  
+    **Accepted tasks:** 69/73 · **Blocked:** 2 · **Waiting:** 2  
+    **Blocker:** [t-20261017-release-0-4-29-prepare](../tasks/t-20261017-release-0-4-29-prepare.md) — Freeze the replacement after the protected correction and remaining reference findings are verified.  
+    **Blocker:** [t-20261017-release-0-4-29-qualify](../tasks/t-20261017-release-0-4-29-qualify.md) — The current candidate failed mandatory checks. Wait for a corrected freeze and complete requalification.  
     [Scope](../releases/v0.4.29.md) · [Tasks](../views/releases/v0.4.29.md)
 
 - [ ] v0.4.30 · Simplify TLS and strengthen attack protection #roadmap #roadmap-state/next
