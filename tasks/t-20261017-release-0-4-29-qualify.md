@@ -9,28 +9,30 @@ version: v0.4.29
 release_stage: qualify
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: blocked
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
-kanban_status: active
+kanban_status: blocked
 kanban_title: "0429-013 · complete required candidate"
 priority: normal
 depends_on: [core-817, t-20261017-release-0-4-29-prepare, t-20261122-r29-target-policy-source-ingress-attestation-design]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
-blocker: ""
+blocker: "The required native Linux ARM64 test exhausted its outer deadline. Requalify the corrected freeze before using release artifacts."
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080", "https://github.com/mcpdev80/baseharbor/pull/2266", "https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476", "https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3", "https://github.com/mcpdev80/baseharbor/actions/runs/52026985430", "https://github.com/mcpdev80/baseharbor/pull/2267", "https://github.com/mcpdev80/baseharbor/actions/runs/52026985430/job/160868850018", "https://github.com/mcpdev80/baseharbor-demo/pull/223", "https://github.com/mcpdev80/baseharbor/actions/runs/52054652598/job/160962518876", "https://github.com/mcpdev80/baseharbor/commit/c0c2c2eb96c018d8443d4015d6f84da279b13339"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080", "https://github.com/mcpdev80/baseharbor/pull/2266", "https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476", "https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3", "https://github.com/mcpdev80/baseharbor/actions/runs/52026985430", "https://github.com/mcpdev80/baseharbor/pull/2267", "https://github.com/mcpdev80/baseharbor/actions/runs/52026985430/job/160868850018", "https://github.com/mcpdev80/baseharbor-demo/pull/223", "https://github.com/mcpdev80/baseharbor/actions/runs/52054652598/job/160962518876", "https://github.com/mcpdev80/baseharbor/commit/c0c2c2eb96c018d8443d4015d6f84da279b13339", "https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968934805", "https://github.com/mcpdev80/baseharbor/pull/2272"]
 ---
 
-- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/active #view/active #area/release #kind/acceptance
+- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/blocked #view/blocked #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), [proof 3](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080), [proof 7](https://github.com/mcpdev80/baseharbor/pull/2266), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476), [proof 9](https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430), [proof 11](https://github.com/mcpdev80/baseharbor/pull/2267), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430/job/160868850018), [proof 13](https://github.com/mcpdev80/baseharbor-demo/pull/223), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/52054652598/job/160962518876), [proof 15](https://github.com/mcpdev80/baseharbor/commit/c0c2c2eb96c018d8443d4015d6f84da279b13339)  
+    **Blocker:** The required native Linux ARM64 test exhausted its outer deadline. Requalify the corrected freeze before using release artifacts.  
+    **Needs:** [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), [proof 3](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080), [proof 7](https://github.com/mcpdev80/baseharbor/pull/2266), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476), [proof 9](https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430), [proof 11](https://github.com/mcpdev80/baseharbor/pull/2267), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430/job/160868850018), [proof 13](https://github.com/mcpdev80/baseharbor-demo/pull/223), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/52054652598/job/160962518876), [proof 15](https://github.com/mcpdev80/baseharbor/commit/c0c2c2eb96c018d8443d4015d6f84da279b13339), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968934805), [proof 17](https://github.com/mcpdev80/baseharbor/pull/2272)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** blocked  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](t-20261122-r29-target-policy-source-ingress-attestation-design.md)  
 **Required by:** [t-20261017-release-0-4-29-publish](t-20261017-release-0-4-29-publish.md)  
@@ -153,3 +155,7 @@ Requalify the replacement through the normal protected promotion PR. Use the res
 The frozen Core is `c0c2c2eb96c018d8443d4015d6f84da279b13339` with tree `d034f40c04a3d64b67173725531457bcaaf480e5`. The [Main promotion PR](https://github.com/mcpdev80/baseharbor/pull/2258) integrates it as `3cf5e93814eed1c397473f5b5f994e973bd97cd9` with the same tree. Its parents are the previously published Main `122186edd0d36ca7057b2e0aa729912ef5f0b9e6` and the frozen release branch, in that order. The paired Demo is `5a91f290a3050f788983b14445262afef0fa9796` with tree `00b9e7d9de9cf80d19da76959bf7866384b44e93` and default source pin `c10187052dc88f6b3268ceba457980a353cbe758`. The source-derived selection contains 50 release gates, 14 native checks, and eight platform checks.
 
 Previous case-specific source and native diagnostics support the preparation decision. Final acceptance requires the normal protected qualification and the native Linux Docker and rootless Podman, genuine WSL2 rootless Docker, and Apple Silicon macOS Docker Desktop and Podman Machine journeys using the original verified CLI archives and runtime payload from one successful workflow attempt. [Core correction](https://github.com/mcpdev80/baseharbor/pull/2267) · [Demo correction](https://github.com/mcpdev80/baseharbor-demo/pull/223)
+
+### ARM64 qualification stopped on `c0c2c2eb`
+
+The ARM64 host verified the qualified CLI and runtime image. The first Core reached READY, both managed application paths completed and that Core was destroyed. The six-minute Go watchdog interrupted the second Core bootstrap before READY and recovery checks. PR #2272 adjusts the workflow and Go watchdogs to permit the same bounded fixture and its cleanup. Keep the existing ARM64 test and pass conditions. The independent jobs on this run continue for evidence. Obtain one fully successful attempt on the corrected freeze before staging final developer-journey artifacts. [Required ARM64 job](https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968934805) · [Protected correction](https://github.com/mcpdev80/baseharbor/pull/2272)
