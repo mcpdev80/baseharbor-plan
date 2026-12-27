@@ -31,6 +31,8 @@ Process all pending applicable Renovate updates first: dependency dashboard, gro
 
 **v0.4.29:** Cleanup and Updates remain in order, and Prepare still requires completed Updates. Scoped development can run in parallel with intake; only a task with a concrete technical dependency should declare an explicit prerequisite. Do not copy the default all-features startup edge into new v0.4.29 tasks. The existing v0.4.28 exception remains unchanged.
 
+**v0.4.30 (Maintainer decision, 2026-12-27):** Renovate remains mandatory before Prepare, but is parallel with product development, not a feature-start gate. Publish independently scoped Ready cards immediately after the previous release has been verified and this release activated. Before opening product worktrees against Develop, verify the released v0.4.29 source reconciliation has actually merged; never build on stale Develop. Re-read the current baseline after dependency changes and revalidate affected contracts in the normal product PR. Preserve concrete product prerequisite edges; no skipped dependency intake, review, protected CI or qualification. v0.4.31 remains unchanged.
+
 ## v0.4.28: one qualified promotion candidate
 
 For v0.4.28, freeze the workflow source with the candidate. Record the exact Core commit and tree and the Git blob IDs for CI, reusable pre-release, runtime suite and publication in the Prepare card. The [original workflow review](https://github.com/mcpdev80/baseharbor/blob/4a0b85fbfcc27014275c48a0a9ca171b834c7d60/.github/workflows/release.yml) established the one-promotion approach. The selected version must prove per-platform BuildKit provenance and sign the candidate OCI index before promotion. A workflow change after freeze requires a new candidate SHA and qualification.

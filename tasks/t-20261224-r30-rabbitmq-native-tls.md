@@ -13,7 +13,7 @@ kanban_lane: planned
 kanban_summary: Use native TLS on eligible single RabbitMQ rather than a TLS-only proxy; preserve HA routing and management access protection.
 kanban_title: 0430-010 · RabbitMQ native TLS
 priority: high
-depends_on: [t-20261017-release-0-4-30-updates, t-20261224-r30-valkey-app-native-tls]
+depends_on: [t-20261224-r30-valkey-app-native-tls]
 repos: [mcpdev80/baseharbor]
 prs: []
 sources: []
@@ -27,14 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md), [t-20261224-r30-valkey-app-native-tls](t-20261224-r30-valkey-app-native-tls.md)  
+    **Needs:** [t-20261224-r30-valkey-app-native-tls](t-20261224-r30-valkey-app-native-tls.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** waiting  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
-**Depends on:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md), [t-20261224-r30-valkey-app-native-tls](t-20261224-r30-valkey-app-native-tls.md)  
+**Depends on:** [t-20261224-r30-valkey-app-native-tls](t-20261224-r30-valkey-app-native-tls.md)  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** unassigned  
 **Priority:** high  
@@ -48,7 +48,7 @@ Use native TLS on eligible single RabbitMQ rather than a TLS-only proxy; preserv
 
 ## Scope
 
-- Source inventory checked against BaseHarbor develop `ac352038a16ea44dbdca061f147801ffcc60d9f3`; re-read the actual post-update baseline before changing code.
+- Source inventory checked against BaseHarbor develop `ac352038a16ea44dbdca061f147801ffcc60d9f3`; re-read the current reconciled Develop baseline before changing code; revalidate affected contracts/tests after concurrent dependency updates.
 - Write ownership and exclusions: internal/application/backend_tls.go RabbitMQ-specific branch and RabbitMQ runtime/credential/HA projection files. Shared helper integration follows 008 to avoid simultaneous edits of the same preparation function; do not touch Valkey or remove HA routing.
 - One card, one scoped product PR against develop; if existing behavior already satisfies the criterion, add only missing regression or normative evidence, never rewrite a proven implementation. If native TLS is insufficient, keep the justified proxy and prove its function in this same scope.
 - Do not use blanket new policy/profile, runtime provider changes, untrusted bypass, helper PRs or overlapping file ownership. Coordinate changes to existing test mapping in this same PR and with other owners.
@@ -66,7 +66,7 @@ Use native TLS on eligible single RabbitMQ rather than a TLS-only proxy; preserv
 
 ## Dependencies and scope
 
-- Start only after accepted release updates and the listed technical prerequisites. Do not activate v0.4.30 before the ordered prior release handoff.
+- Ready from the accepted previous-release handoff and active v0.4.30 with the listed concrete product prerequisites. Before product worktree admission, verify the published v0.4.29 source reconciliation in Develop has merged; Renovate proceeds in parallel and is required before Prepare.
 - Explicit non-goals: no full prerelease, candidate promotion, tag, publication, later-release scope, or broad provider/contract redesign.
 
 ## Public status history and evidence
