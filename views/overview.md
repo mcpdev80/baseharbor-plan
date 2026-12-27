@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 9 |
-| review | 3 |
+| review | 2 |
 | wait | 3 |
 | blocked | 2 |
 | ready | 0 |
 | queued | 23 |
 | waiting | 146 |
 | backlog | 9 |
-| closed | 835 |
+| closed | 836 |
 
 ## Active
 
@@ -40,7 +40,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | review | high | mcpdev80 | — | [baseharbor#2290](https://github.com/mcpdev80/baseharbor/pull/2290) |
 | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | review | high | mcpdev80 | — | [baseharbor#2285](https://github.com/mcpdev80/baseharbor/pull/2285) |
-| [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | review | high | mcpdev80 | — | [baseharbor#2292](https://github.com/mcpdev80/baseharbor/pull/2292) |
 
 ## Waiting for resources
 
@@ -68,7 +67,7 @@ None.
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 0 open, 73 closed ([view](releases/v0.4.29.md))
-- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 21 open, 4 closed ([view](releases/v0.4.30.md))
+- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 20 open, 5 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 8 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))
