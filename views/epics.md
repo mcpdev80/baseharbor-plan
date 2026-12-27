@@ -137,11 +137,11 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 | [t-20261224-r30-management-openbao-single-tls](../tasks/t-20261224-r30-management-openbao-single-tls.md) | Management OpenBao single TLS | waiting | high | — | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) (open) | — |
 | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282) |
 | [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | accepted | high | mcpdev80 | — | [baseharbor#2281](https://github.com/mcpdev80/baseharbor/pull/2281) |
-| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | review | high | mcpdev80 | — | [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283) |
+| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283) |
 | [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2290](https://github.com/mcpdev80/baseharbor/pull/2290) |
 | [t-20261224-r30-rabbitmq-native-tls](../tasks/t-20261224-r30-rabbitmq-native-tls.md) | RabbitMQ native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
 | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | active | high | mcpdev80 | — | [baseharbor#2285](https://github.com/mcpdev80/baseharbor/pull/2285) |
-| [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | review | high | mcpdev80 | — | [baseharbor#2292](https://github.com/mcpdev80/baseharbor/pull/2292) |
+| [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | active | high | mcpdev80 | — | [baseharbor#2292](https://github.com/mcpdev80/baseharbor/pull/2292) |
 | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | active | high | mcpdev80 | — | [baseharbor#2291](https://github.com/mcpdev80/baseharbor/pull/2291) |
 | [t-20261224-r30-valkey-shared-native-tls](../tasks/t-20261224-r30-valkey-shared-native-tls.md) | Shared Valkey native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
 
@@ -151,9 +151,9 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | review | high | mcpdev80 | — | [baseharbor#2288](https://github.com/mcpdev80/baseharbor/pull/2288) |
+| [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | active | high | mcpdev80 | — | [baseharbor#2288](https://github.com/mcpdev80/baseharbor/pull/2288) |
 | [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | [baseharbor#2284](https://github.com/mcpdev80/baseharbor/pull/2284) |
 | [t-20261224-r30-keycloak-login-abuse](../tasks/t-20261224-r30-keycloak-login-abuse.md) | Keycloak login/token abuse protection | waiting | high | — | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) (open) | — |
-| [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | review | high | mcpdev80 | — | [baseharbor#2287](https://github.com/mcpdev80/baseharbor/pull/2287) |
+| [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | active | high | mcpdev80 | — | [baseharbor#2287](https://github.com/mcpdev80/baseharbor/pull/2287) |
 | [t-20261224-r30-surface-threat-owner-matrix](../tasks/t-20261224-r30-surface-threat-owner-matrix.md) | Threat and protection owner matrix | review | high | mcpdev80 | — | [baseharbor#2289](https://github.com/mcpdev80/baseharbor/pull/2289) |
 | [t-20261224-r30-target-gateway-abuse-trust](../tasks/t-20261224-r30-target-gateway-abuse-trust.md) | Target gateway budgets and client-IP trust | waiting | high | — | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) (open) | — |
