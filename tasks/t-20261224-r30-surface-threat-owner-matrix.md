@@ -8,8 +8,8 @@ release: v0.4.30
 version: ""
 parent: core-903
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: "Document the actual exposed/internal/local surfaces, threat/control/owner/evidence/limit matrix and upstream DDoS boundary in…"
 kanban_title: 0430-024 · Threat and owner matrix
 priority: high
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-surface-threat-owner-matrix · Threat and protection owner matrix #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
+- [ ] t-20261224-r30-surface-threat-owner-matrix · Threat and protection owner matrix #task #release/v0-4-30 #status/review #view/review #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2289](https://github.com/mcpdev80/baseharbor/pull/2289)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-903](../epics/core-903-attack-protection-ddos-boundaries.md)  
 **Depends on:** none  
