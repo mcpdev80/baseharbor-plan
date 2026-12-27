@@ -8,8 +8,8 @@ release: v0.4.30
 version: ""
 parent: core-902
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: review
+kanban_lane: review
 kanban_summary: Use native TLS for eligible OTLP ingress without dropping producer authentication or supported protocol/route behavior.
 kanban_title: 0430-015 · OTLP native TLS boundary
 priority: high
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-otlp-native-tls · OTLP native TLS boundary #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
+- [ ] t-20261224-r30-otlp-native-tls · OTLP native TLS boundary #task #release/v0-4-30 #status/review #view/review #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** review  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
 **Depends on:** none  
