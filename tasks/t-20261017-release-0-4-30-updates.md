@@ -8,10 +8,10 @@ release: v0.4.30
 version: v0.4.30
 release_stage: updates
 parent: v0.4.30
-owner: ""
-kanban_lane: ready
+owner: "mcpdev80"
+kanban_lane: active
 kanban_summary: "Complete dependency intake in parallel with product development, before Prepare."
-kanban_status: planned
+kanban_status: active
 kanban_title: "0430-005 · integrate Renovate updates"
 priority: high
 depends_on: [t-20261017-release-0-4-30-cleanup]
@@ -20,23 +20,22 @@ prs: ["mcpdev80/baseharbor#2248"]
 sources: []
 blocker: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/issues/889", "https://github.com/mcpdev80/baseharbor/actions/runs/52050356782/job/160939707095"]
+evidence: ["https://github.com/mcpdev80/baseharbor/issues/889", "https://github.com/mcpdev80/baseharbor/actions/runs/52101344145", "https://github.com/mcpdev80/baseharbor/actions/runs/52103295206"]
 ---
 
-- [ ] t-20261017-release-0-4-30-updates · v0.4.30 · Release start: integrate Renovate updates in parallel #task #release/v0-4-30 #status/planned #view/ready #area/release #kind/maintenance
+- [ ] t-20261017-release-0-4-30-updates · v0.4.30 · Release start: integrate Renovate updates in parallel #task #release/v0-4-30 #status/active #view/active #area/release #kind/maintenance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
+    **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248)  
-    **Ready to assign** · prerequisites accepted  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/issues/889), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/52050356782/job/160939707095)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/issues/889), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/52101344145), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/52103295206)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** ready  
+**State:** active  
 **Release:** [v0.4.30](../releases/v0.4.30.md) (v0.4.30)  
 **Depends on:** [t-20261017-release-0-4-30-cleanup](t-20261017-release-0-4-30-cleanup.md)  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248)  
 **Source:** 
@@ -62,6 +61,12 @@ Existing trusted dependency/lockfile/build/security/compatibility checks by impa
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#updates). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
-## Handoff
+## Verification in progress
 
-Initial inventory found one open grouped dependency PR, Core #2248. Its last protected Trusted Plan failed on five unmapped provider paths, and its required aggregate is red. Local merge simulation against the proposed release baseline found no source conflict. Review exact Go/module, image, workflow/toolchain changes and source routing once the Develop baseline is accepted, then run the ordinary affected checks. No open update PRs were present in Demo, archived Console, archived Node Connector, or Plan at the initial inventory. Core's dashboard has an optional automated configuration migration notice and package inventory, alongside the grouped PR. Intake remains open. [Core dashboard](https://github.com/mcpdev80/baseharbor/issues/889) · [Grouped dependency PR](https://github.com/mcpdev80/baseharbor/pull/2248) · [Trusted plan result](https://github.com/mcpdev80/baseharbor/actions/runs/52050356782/job/160939707095)
+The repository inventory found one open grouped dependency PR, Core #2248. No open update PRs were present in Demo, archived Console, archived Node Connector, or Plan at the inventory point. Core and Demo are the active product repositories. The Core dashboard also records an optional configuration migration notice.
+
+Core #2248 was refreshed against protected Develop. The exact Go module lockfiles, runtime image digests, amd64 and arm64 manifests and workflow/toolchain pins were reviewed. Protected Core #2279 classifies the existing HA data requirements in their release stage. Core #2280 preserves both native lifecycle routes for the updated MCP adapter. The MCP SDK change retains typed authorization, approval and validation errors through the existing transport. [Dependency PR](https://github.com/mcpdev80/baseharbor/pull/2248) · [HA routing](https://github.com/mcpdev80/baseharbor/pull/2279) · [MCP routing](https://github.com/mcpdev80/baseharbor/pull/2280)
+
+The bundled OpenBao 2.7.3 image update failed source contracts and native bootstrap. The verification candidate retains the currently shipped 2.7.1 image. The final disposition of 2.7.3 remains open, with separate immutable Core upgrade and recovery qualification recommended. The grouped PR is still under protected verification. A Caddy pin assertion that expected a tag without the verified digest has been corrected locally for the next exact candidate. [OpenBao diagnosis](https://github.com/mcpdev80/baseharbor/actions/runs/52101344145/job/161102914277) · [Current protected CI](https://github.com/mcpdev80/baseharbor/actions/runs/52103295206)
+
+Product development continues in parallel. This intake must be accepted before Prepare.
