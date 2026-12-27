@@ -58,3 +58,11 @@ Integrate and qualify OpenBao 2.7.3 through the protected Core provider upgrade 
 
 - **Test binding — existing gate catalog.** Select the existing affected Core bootstrap and native provider lifecycle checks on both engines. Wire the exact versioned upgrade and recovery cases into the existing gate catalog and executors in the same product PR if the current routes lack those cases. Package tests are supplementary to the native evidence.
 - Require the protected current-head PR checks and actual execution of every named native case before closing this card. Prepare depends on this acceptance.
+
+## Dependencies and scope
+
+- Start from the accepted 0430-005 dependency intake. 0430-002 Prepare requires acceptance of this upgrade qualification. Coordinate shared OpenBao Compose and endpoint changes with 0430-012 and keep the provider-version transaction independently reviewable.
+
+## Public status history and evidence
+
+- The proposed OpenBao 2.7.3 image failed native Core bootstrap in the grouped dependency candidate. The delegated Maintainer kept the qualified 2.7.1 image in #2248 and assigned 2.7.3 its own blocking qualification before Prepare. [Bootstrap diagnosis](https://github.com/mcpdev80/baseharbor/actions/runs/52101344145/job/161103011299) · [Merged Renovate intake](https://github.com/mcpdev80/baseharbor/pull/2248)
