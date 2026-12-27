@@ -26,7 +26,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-30-updates](../tasks/t-20261017-release-0-4-30-updates.md) | v0.4.30 · Release start: integrate Renovate updates in parallel | active | high | mcpdev80 | [t-20261017-release-0-4-30-cleanup](../tasks/t-20261017-release-0-4-30-cleanup.md) | [baseharbor#2248](https://github.com/mcpdev80/baseharbor/pull/2248) |
 | [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | active | high | mcpdev80 | — | — |
-| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | — |
+| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | [baseharbor#2284](https://github.com/mcpdev80/baseharbor/pull/2284) |
 | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282) |
