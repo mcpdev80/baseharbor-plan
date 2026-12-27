@@ -25,14 +25,14 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
     **Accepted tasks:** 60/60 · **Blocked:** 0 · **Waiting:** 0  
     [Scope](../releases/v0.4.28.1.md) · [Tasks](../views/releases/v0.4.28.1.md)
 
-- [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/current
-    **Release:** active  
-    **Accepted tasks:** 70/73 · **Blocked:** 0 · **Waiting:** 2  
+- [ ] v0.4.29 · Linux, WSL2 and macOS #roadmap #roadmap-state/delivered
+    **Release:** published  
+    **Accepted tasks:** 73/73 · **Blocked:** 0 · **Waiting:** 0  
     [Scope](../releases/v0.4.29.md) · [Tasks](../views/releases/v0.4.29.md)
 
 - [ ] v0.4.30 · Simplify TLS and strengthen attack protection #roadmap #roadmap-state/next
     **Release:** planned  
-    **Accepted tasks:** 0/24 · **Blocked:** 0 · **Waiting:** 24  
+    **Accepted tasks:** 0/24 · **Blocked:** 0 · **Waiting:** 23  
     [Scope](../releases/v0.4.30.md) · [Tasks](../views/releases/v0.4.30.md)
 
 - [ ] v0.4.31 · Final semantic acceptance #roadmap #roadmap-state/later

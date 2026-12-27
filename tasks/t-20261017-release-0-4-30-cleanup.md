@@ -9,7 +9,7 @@ version: v0.4.30
 release_stage: cleanup
 parent: v0.4.30
 owner: ""
-kanban_lane: planned
+kanban_lane: queued
 kanban_summary: Reconcile previous-release leftovers before new development. Start only after accepted v0.4.29 publication verification and…
 kanban_status: planned
 kanban_title: "0430-001 · reconcile old PRs, tasks and"
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261017-release-0-4-30-cleanup · v0.4.30 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-30 #status/planned #view/waiting #board/planned #area/release #kind/maintenance
+- [ ] t-20261017-release-0-4-30-cleanup · v0.4.30 · Release start: reconcile old PRs, tasks and branches #task #release/v0-4-30 #status/planned #view/queued #area/release #kind/maintenance
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-verify](t-20261017-release-0-4-29-verify.md)  
+    **Later release** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** queued  
 **Release:** [v0.4.30](../releases/v0.4.30.md) (v0.4.30)  
 **Depends on:** [t-20261017-release-0-4-29-verify](t-20261017-release-0-4-29-verify.md)  
 **Required by:** [t-20261017-release-0-4-30-updates](t-20261017-release-0-4-30-updates.md)  

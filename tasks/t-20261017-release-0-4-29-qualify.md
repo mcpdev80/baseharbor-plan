@@ -9,9 +9,9 @@ version: v0.4.29
 release_stage: qualify
 parent: v0.4.29
 owner: "mcpdev80"
-kanban_lane: active
+kanban_lane: closed
 kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
-kanban_status: active
+kanban_status: closed
 kanban_title: "0429-013 · complete required candidate"
 priority: normal
 depends_on: [core-817, t-20261017-release-0-4-29-prepare, t-20261122-r29-target-policy-source-ingress-attestation-design]
@@ -19,18 +19,18 @@ repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
 prs: []
 sources: []
 blocker: ""
-resolution: ""
+resolution: "accepted"
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/actions/runs/51982764627", "https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786", "https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080", "https://github.com/mcpdev80/baseharbor/pull/2266", "https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476", "https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3", "https://github.com/mcpdev80/baseharbor/actions/runs/52026985430", "https://github.com/mcpdev80/baseharbor/pull/2267", "https://github.com/mcpdev80/baseharbor/actions/runs/52026985430/job/160868850018", "https://github.com/mcpdev80/baseharbor-demo/pull/223", "https://github.com/mcpdev80/baseharbor/actions/runs/52054652598/job/160962518876", "https://github.com/mcpdev80/baseharbor/commit/c0c2c2eb96c018d8443d4015d6f84da279b13339", "https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968934805", "https://github.com/mcpdev80/baseharbor/pull/2272", "https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968935023", "https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968934965", "https://github.com/mcpdev80/baseharbor-demo/pull/224", "https://github.com/mcpdev80/baseharbor/commit/06903ecd36d387f235d900b77b842c5cc68edb3b", "https://github.com/mcpdev80/baseharbor-demo/actions/runs/52070377860/job/161003599835", "https://github.com/mcpdev80/baseharbor/pull/2273", "https://github.com/mcpdev80/baseharbor/actions/runs/52071510102/job/161007423968", "https://github.com/mcpdev80/baseharbor/actions/runs/52072026679", "https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161010209102", "https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161014588754", "https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161049280879", "https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161050860136", "https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161014588846", "https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161014588841"]
 ---
 
-- [ ] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/active #view/active #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-29-qualify · v0.4.29 · Pre-release: complete required candidate checks #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** normal  
     **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/51982764627), [proof 3](https://github.com/mcpdev80/baseharbor/commit/447112324800761889621928272524590e9aaac2), [proof 4](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839043786), [proof 6](https://github.com/mcpdev80/baseharbor/actions/runs/52018535197/job/160839044080), [proof 7](https://github.com/mcpdev80/baseharbor/pull/2266), [proof 8](https://github.com/mcpdev80/baseharbor/actions/runs/52023963816/job/160863089476), [proof 9](https://github.com/mcpdev80/baseharbor/commit/eccabeb86e139913654bce8fb62f1ac19f89d1c3), [proof 10](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430), [proof 11](https://github.com/mcpdev80/baseharbor/pull/2267), [proof 12](https://github.com/mcpdev80/baseharbor/actions/runs/52026985430/job/160868850018), [proof 13](https://github.com/mcpdev80/baseharbor-demo/pull/223), [proof 14](https://github.com/mcpdev80/baseharbor/actions/runs/52054652598/job/160962518876), [proof 15](https://github.com/mcpdev80/baseharbor/commit/c0c2c2eb96c018d8443d4015d6f84da279b13339), [proof 16](https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968934805), [proof 17](https://github.com/mcpdev80/baseharbor/pull/2272), [proof 18](https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968935023), [proof 19](https://github.com/mcpdev80/baseharbor/actions/runs/52057958971/job/160968934965), [proof 20](https://github.com/mcpdev80/baseharbor-demo/pull/224), [proof 21](https://github.com/mcpdev80/baseharbor/commit/06903ecd36d387f235d900b77b842c5cc68edb3b), [proof 22](https://github.com/mcpdev80/baseharbor-demo/actions/runs/52070377860/job/161003599835), [proof 23](https://github.com/mcpdev80/baseharbor/pull/2273), [proof 24](https://github.com/mcpdev80/baseharbor/actions/runs/52071510102/job/161007423968), [proof 25](https://github.com/mcpdev80/baseharbor/actions/runs/52072026679), [proof 26](https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161010209102), [proof 27](https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161014588754), [proof 28](https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161049280879), [proof 29](https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161050860136), [proof 30](https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161014588846), [proof 31](https://github.com/mcpdev80/baseharbor/actions/runs/52072026679/job/161014588841)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [core-817](core-817-audit-host-portability-architecture.md), [t-20261017-release-0-4-29-prepare](t-20261017-release-0-4-29-prepare.md), [t-20261122-r29-target-policy-source-ingress-attestation-design](t-20261122-r29-target-policy-source-ingress-attestation-design.md)  
 **Required by:** [t-20261017-release-0-4-29-publish](t-20261017-release-0-4-29-publish.md)  

@@ -8,36 +8,36 @@ release: v0.4.29
 version: v0.4.29
 release_stage: publish
 parent: v0.4.29
-owner: ""
-kanban_lane: planned
+owner: "mcpdev80"
+kanban_lane: closed
 kanban_summary: Promote only approved content and provide the complete exact tagging command to the Maintainer.
-kanban_status: planned
+kanban_status: closed
 kanban_title: "0429-012 · promote the validated"
 priority: normal
 depends_on: [t-20261017-release-0-4-29-qualify]
 repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo]
-prs: []
+prs: ["mcpdev80/baseharbor#2258"]
 sources: []
 blocker: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2258", "https://github.com/mcpdev80/baseharbor/commit/ded728e6aaaf97476d88878800a82858b540e0ac", "https://github.com/mcpdev80/baseharbor/actions/runs/52086453890"]
 ---
 
-- [ ] t-20261017-release-0-4-29-publish · v0.4.29 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-29 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
+- [x] t-20261017-release-0-4-29-publish · v0.4.29 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-4-29 #status/closed #view/closed #board/planned #area/release #kind/acceptance
     <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
+    **Owner:** mcpdev80 · **Priority:** normal  
+    **PR:** [baseharbor#2258](https://github.com/mcpdev80/baseharbor/pull/2258)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2258), [proof 2](https://github.com/mcpdev80/baseharbor/commit/ded728e6aaaf97476d88878800a82858b540e0ac), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/52086453890)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** accepted  
 **Release:** [v0.4.29](../releases/v0.4.29.md) (v0.4.29)  
 **Depends on:** [t-20261017-release-0-4-29-qualify](t-20261017-release-0-4-29-qualify.md)  
 **Required by:** [t-20261017-release-0-4-29-verify](t-20261017-release-0-4-29-verify.md)  
-**Owner:** unassigned  
+**Owner:** mcpdev80  
 **Priority:** normal  
-**PRs:** none  
+**PRs:** [baseharbor#2258](https://github.com/mcpdev80/baseharbor/pull/2258)  
 **Source:** 
 <!-- /generated:links -->
 
@@ -70,4 +70,24 @@ Use the single promotion PR and its normal checks. Do not merge from a chat summ
 
 ## Handoff
 
-Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+The Maintainer explicitly authorized promotion on 2026-12-27 after the protected qualification passed. The [release-specific decision](../releases/v0.4.29.md#maintainer-promotion-decision--2026-12-27) removed the separate final physical repeat for this release. The protected Main check passed on Core `06903ecd36d387f235d900b77b842c5cc68edb3b`, tree `90bc66f332c30b7190e019bd54c32e351fad1e26`, with Demo `ba413661be50d76cc1a572defeffe84e8f1df16d`.
+
+GitHub merged the sole promotion PR #2258 using its required squash method. Main commit `ded728e6aaaf97476d88878800a82858b540e0ac` has the exact qualified tree. The coordinator created and pushed annotated tag `v0.4.29` (object `7289bb72e0baf5f4eb096b7bf26ed572c4c26c8c`). GitHub readback confirmed its target and started the normal release workflow. The public release checks remain on 0429-015. [Promotion](https://github.com/mcpdev80/baseharbor/pull/2258) · [Tag](https://github.com/mcpdev80/baseharbor/tree/v0.4.29) · [Release workflow](https://github.com/mcpdev80/baseharbor/actions/runs/52086453890)
+
+Tagging commands recorded for the maintainer. The version is already tagged, so the absence guards now stop the block.
+
+```bash
+set -euo pipefail
+remote=https://github.com/mcpdev80/baseharbor.git
+commit=ded728e6aaaf97476d88878800a82858b540e0ac
+tag=v0.4.29
+[ "$(git remote get-url origin)" = "$remote" ]
+[ -z "$(git status --porcelain)" ]
+git fetch --no-tags origin refs/heads/main
+[ "$(git rev-parse FETCH_HEAD)" = "$commit" ]
+[ "$(git rev-parse "$commit^{tree}")" = 90bc66f332c30b7190e019bd54c32e351fad1e26 ]
+[ -z "$(git tag --list "$tag")" ]
+[ -z "$(git ls-remote origin "refs/tags/$tag")" ]
+git -c user.email=22537373+mcpdev80@users.noreply.github.com tag -a "$tag" -m 'BaseHarbor v0.4.29' "$commit"
+git push origin "refs/tags/$tag:refs/tags/$tag"
+```
