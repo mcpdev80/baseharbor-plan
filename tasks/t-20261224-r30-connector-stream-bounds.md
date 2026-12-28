@@ -8,8 +8,8 @@ release: v0.4.30
 version: ""
 parent: core-903
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: active
+kanban_lane: active
 kanban_summary: Qualify and close gaps in core-side authenticated Connector transport admission/stream limits without adding exposed listener…
 kanban_title: 0430-023 · Connector stream bounds
 priority: high
@@ -23,14 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-connector-stream-bounds · Connector transport admission and stream bounds #task #release/v0-4-30 #status/review #view/review #area/security #kind/task
+- [ ] t-20261224-r30-connector-stream-bounds · Connector transport admission and stream bounds #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2288](https://github.com/mcpdev80/baseharbor/pull/2288)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** active  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-903](../epics/core-903-attack-protection-ddos-boundaries.md)  
 **Depends on:** none  
