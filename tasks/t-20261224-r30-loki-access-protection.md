@@ -15,7 +15,7 @@ kanban_title: 0430-016 · Loki protected access
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2294"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r30-loki-access-protection · Loki protected access #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2294](https://github.com/mcpdev80/baseharbor/pull/2294)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2294](https://github.com/mcpdev80/baseharbor/pull/2294)  
 **Source:** 
 <!-- /generated:links -->
 
