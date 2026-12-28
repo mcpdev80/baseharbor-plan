@@ -152,8 +152,8 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261224-r30-connector-stream-bounds](../tasks/t-20261224-r30-connector-stream-bounds.md) | Connector transport admission and stream bounds | active | high | mcpdev80 | — | [baseharbor#2288](https://github.com/mcpdev80/baseharbor/pull/2288) |
-| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | [baseharbor#2284](https://github.com/mcpdev80/baseharbor/pull/2284) |
+| [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | review | high | mcpdev80 | — | [baseharbor#2284](https://github.com/mcpdev80/baseharbor/pull/2284) |
 | [t-20261224-r30-keycloak-login-abuse](../tasks/t-20261224-r30-keycloak-login-abuse.md) | Keycloak login/token abuse protection | waiting | high | — | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) (open) | — |
-| [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | active | high | mcpdev80 | — | [baseharbor#2287](https://github.com/mcpdev80/baseharbor/pull/2287) |
+| [t-20261224-r30-service-http-bounds](../tasks/t-20261224-r30-service-http-bounds.md) | Service HTTP proxy finite budgets | review | high | mcpdev80 | — | [baseharbor#2287](https://github.com/mcpdev80/baseharbor/pull/2287) |
 | [t-20261224-r30-surface-threat-owner-matrix](../tasks/t-20261224-r30-surface-threat-owner-matrix.md) | Threat and protection owner matrix | accepted | high | mcpdev80 | — | [baseharbor#2289](https://github.com/mcpdev80/baseharbor/pull/2289) |
 | [t-20261224-r30-target-gateway-abuse-trust](../tasks/t-20261224-r30-target-gateway-abuse-trust.md) | Target gateway budgets and client-IP trust | waiting | high | — | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) (open) | — |
