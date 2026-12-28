@@ -132,7 +132,7 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | review | high | mcpdev80 | — | [baseharbor#2286](https://github.com/mcpdev80/baseharbor/pull/2286) |
+| [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2286](https://github.com/mcpdev80/baseharbor/pull/2286) |
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | active | high | mcpdev80 | — | — |
 | [t-20261224-r30-management-openbao-single-tls](../tasks/t-20261224-r30-management-openbao-single-tls.md) | Management OpenBao single TLS | waiting | high | — | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) (open) | — |
 | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282) |
@@ -140,7 +140,7 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 | [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283) |
 | [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2290](https://github.com/mcpdev80/baseharbor/pull/2290) |
 | [t-20261224-r30-rabbitmq-native-tls](../tasks/t-20261224-r30-rabbitmq-native-tls.md) | RabbitMQ native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
-| [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | review | high | mcpdev80 | — | [baseharbor#2285](https://github.com/mcpdev80/baseharbor/pull/2285) |
+| [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | active | high | mcpdev80 | — | [baseharbor#2285](https://github.com/mcpdev80/baseharbor/pull/2285) |
 | [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | accepted | high | mcpdev80 | — | [baseharbor#2292](https://github.com/mcpdev80/baseharbor/pull/2292) |
 | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | active | high | mcpdev80 | — | [baseharbor#2291](https://github.com/mcpdev80/baseharbor/pull/2291) |
 | [t-20261224-r30-valkey-shared-native-tls](../tasks/t-20261224-r30-valkey-shared-native-tls.md) | Shared Valkey native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
