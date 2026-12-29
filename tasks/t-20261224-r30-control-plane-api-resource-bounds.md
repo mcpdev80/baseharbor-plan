@@ -8,8 +8,8 @@ release: v0.4.30
 version: ""
 parent: core-903
 owner: "mcpdev80"
-kanban_status: review
-kanban_lane: review
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Make existing network control-plane request resource budgets explicit and test safe rejection without weakening auth.
 kanban_title: 0430-022 · Core API/MCP resource bounds
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2284"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2284"]
+merge_heads: ["mcpdev80/baseharbor#2284@530f5c3492930519d57d84afcf7b98ba675be3ab"]
 ---
 
-- [ ] t-20261224-r30-control-plane-api-resource-bounds · Control-plane API/MCP resource bounds #task #release/v0-4-30 #status/review #view/review #area/security #kind/task
+- [x] t-20261224-r30-control-plane-api-resource-bounds · Control-plane API/MCP resource bounds #task #release/v0-4-30 #status/closed #view/closed #board/planned #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2284](https://github.com/mcpdev80/baseharbor/pull/2284)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2284)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** review  
+**State:** accepted  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-903](../epics/core-903-attack-protection-ddos-boundaries.md)  
 **Depends on:** none  
