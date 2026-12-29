@@ -15,7 +15,7 @@ kanban_title: 0430-020 · Target gateway trust/budgets
 priority: high
 depends_on: [t-20261224-r30-target-gateway-boundary]
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2302"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261224-r30-target-gateway-abuse-trust · Target gateway budgets and client-IP trust #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
+    **PR:** [baseharbor#2302](https://github.com/mcpdev80/baseharbor/pull/2302)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2302](https://github.com/mcpdev80/baseharbor/pull/2302)  
 **Source:** 
 <!-- /generated:links -->
 
