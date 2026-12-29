@@ -11,14 +11,14 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | State | Tasks |
 | --- | ---: |
 | active | 6 |
-| review | 1 |
+| review | 0 |
 | wait | 3 |
 | blocked | 2 |
-| ready | 0 |
+| ready | 1 |
 | queued | 23 |
-| waiting | 146 |
+| waiting | 145 |
 | backlog | 9 |
-| closed | 844 |
+| closed | 845 |
 
 ## Active
 
@@ -33,9 +33,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready for review
 
-| Task | Title | State | Priority | Owner | Depends on | PRs |
-| --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | review | high | mcpdev80 | — | [baseharbor#2285](https://github.com/mcpdev80/baseharbor/pull/2285) |
+None.
 
 ## Waiting for resources
 
@@ -54,7 +52,9 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 ## Ready to assign
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r30-target-gateway-abuse-trust](../tasks/t-20261224-r30-target-gateway-abuse-trust.md) | Target gateway budgets and client-IP trust | ready | high | — | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | — |
 
 ## By release
 
@@ -63,7 +63,7 @@ None.
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 0 open, 73 closed ([view](releases/v0.4.29.md))
-- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 15 open, 13 closed ([view](releases/v0.4.30.md))
+- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 14 open, 14 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 9 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))

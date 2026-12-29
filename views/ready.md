@@ -4,4 +4,6 @@
 
 Derived from accepted prerequisites and active release (or explicit early work). Ready does not grant assignment; the Maintainer assigns work. Missing priority is shown as not set.
 
-None.
+| Task | Title | State | Priority | Owner | Depends on | PRs |
+| --- | --- | --- | --- | --- | --- | --- |
+| [t-20261224-r30-target-gateway-abuse-trust](../tasks/t-20261224-r30-target-gateway-abuse-trust.md) | Target gateway budgets and client-IP trust | ready | high | — | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | — |

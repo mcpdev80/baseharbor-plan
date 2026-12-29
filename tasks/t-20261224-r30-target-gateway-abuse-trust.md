@@ -9,7 +9,7 @@ version: ""
 parent: core-903
 owner: ""
 kanban_status: planned
-kanban_lane: planned
+kanban_lane: ready
 kanban_summary: Bound public/selected Target gateway request handling and prevent untrusted forwarded headers from affecting security decisions.
 kanban_title: 0430-020 · Target gateway trust/budgets
 priority: high
@@ -23,15 +23,14 @@ resolution: ""
 evidence: []
 ---
 
-- [ ] t-20261224-r30-target-gateway-abuse-trust · Target gateway budgets and client-IP trust #task #release/v0-4-30 #status/planned #view/waiting #board/planned #area/security #kind/task
+- [ ] t-20261224-r30-target-gateway-abuse-trust · Target gateway budgets and client-IP trust #task #release/v0-4-30 #status/planned #view/ready #area/security #kind/task
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261224-r30-target-gateway-boundary](t-20261224-r30-target-gateway-boundary.md)  
+    **Ready to assign** · prerequisites accepted  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** waiting  
+**State:** ready  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-903](../epics/core-903-attack-protection-ddos-boundaries.md)  
 **Depends on:** [t-20261224-r30-target-gateway-boundary](t-20261224-r30-target-gateway-boundary.md)  
