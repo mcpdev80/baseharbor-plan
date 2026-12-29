@@ -10,8 +10,8 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | State | Tasks |
 | --- | ---: |
-| active | 8 |
-| review | 2 |
+| active | 9 |
+| review | 1 |
 | wait | 3 |
 | blocked | 2 |
 | ready | 0 |
@@ -28,6 +28,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | [t-20261224-r30-control-plane-api-resource-bounds](../tasks/t-20261224-r30-control-plane-api-resource-bounds.md) | Control-plane API/MCP resource bounds | active | high | mcpdev80 | — | [baseharbor#2284](https://github.com/mcpdev80/baseharbor/pull/2284) |
 | [t-20261224-r30-keycloak-native-tls](../tasks/t-20261224-r30-keycloak-native-tls.md) | Keycloak native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2286](https://github.com/mcpdev80/baseharbor/pull/2286) |
 | [t-20261224-r30-loki-access-protection](../tasks/t-20261224-r30-loki-access-protection.md) | Loki protected access | active | high | mcpdev80 | — | [baseharbor#2294](https://github.com/mcpdev80/baseharbor/pull/2294) |
+| [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282) |
 | [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | [t-20261229-r30-trusted-native-backend-telemetry-families](../tasks/t-20261229-r30-trusted-native-backend-telemetry-families.md) | [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283) |
 | [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2290](https://github.com/mcpdev80/baseharbor/pull/2290) |
 | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | active | high | mcpdev80 | [t-20261229-r30-trusted-native-backend-telemetry-families](../tasks/t-20261229-r30-trusted-native-backend-telemetry-families.md), [t-20261229-r30-trusted-valkey-native-test-family](../tasks/t-20261229-r30-trusted-valkey-native-test-family.md) | [baseharbor#2291](https://github.com/mcpdev80/baseharbor/pull/2291) |
@@ -37,7 +38,6 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 
 | Task | Title | State | Priority | Owner | Depends on | PRs |
 | --- | --- | --- | --- | --- | --- | --- |
-| [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | review | high | mcpdev80 | — | [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282) |
 | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | review | high | mcpdev80 | — | [baseharbor#2285](https://github.com/mcpdev80/baseharbor/pull/2285) |
 
 ## Waiting for resources
