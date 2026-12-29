@@ -53,7 +53,7 @@ None.
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-27-prepare](../tasks/t-20261017-release-0-4-27-prepare.md) | v0.4.27 · Pre-release: complete ecosystem readiness and candidate preparation | blocked | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | — |
 | [t-20261226-r31-runtime-deployment-ownership](../tasks/t-20261226-r31-runtime-deployment-ownership.md) | Prove stable deployment ownership at the runtime boundary | blocked | high | — | [t-20261017-release-0-4-31-updates](../tasks/t-20261017-release-0-4-31-updates.md) (open) | [baseharbor#2257](https://github.com/mcpdev80/baseharbor/pull/2257) |
-| [t-20261229-r30-selected-go-test-evidence](../tasks/t-20261229-r30-selected-go-test-evidence.md) | Selected Go test evidence | blocked | high | mcpdev80 | — | — |
+| [t-20261229-r30-selected-go-test-evidence](../tasks/t-20261229-r30-selected-go-test-evidence.md) | Selected Go test evidence | blocked | high | mcpdev80 | — | [baseharbor#2299](https://github.com/mcpdev80/baseharbor/pull/2299) |
 
 ## Ready to assign
 

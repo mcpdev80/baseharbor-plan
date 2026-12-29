@@ -33,7 +33,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 - [ ] v0.4.30 · Simplify TLS and strengthen attack protection #roadmap #roadmap-state/current
     **Release:** active  
     **Accepted tasks:** 8/28 · **Blocked:** 1 · **Waiting:** 9  
-    **Blocker:** [t-20261229-r30-selected-go-test-evidence](../tasks/t-20261229-r30-selected-go-test-evidence.md) — Independent exact scope/source review and registration of the owner-controlled one normal product PR are pending. Preserve the isolated implementation; do not…  
+    **Blocker:** [t-20261229-r30-selected-go-test-evidence](../tasks/t-20261229-r30-selected-go-test-evidence.md) — Owner-controlled PR \#2299 is registered. Await its exact hosted required CI and fresh independent review before ordinary protected merge. Do not admit a duplic…  
     [Scope](../releases/v0.4.30.md) · [Tasks](../views/releases/v0.4.30.md)
 
 - [ ] v0.4.31 · Final semantic acceptance #roadmap #roadmap-state/next

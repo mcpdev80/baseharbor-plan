@@ -14,19 +14,20 @@ kanban_title: "0430-028 · Selected Go test evidence"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2299"]
 sources: []
-blocker: "Independent exact scope/source review and registration of the owner-controlled one normal product PR are pending. Preserve the isolated implementation; do not admit a duplicate worker."
+blocker: "Owner-controlled PR #2299 is registered. Await its exact hosted required CI and fresh independent review before ordinary protected merge. Do not admit a duplicate worker."
 wait_reason: ""
 resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2285", "https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471"]
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2299", "https://github.com/mcpdev80/baseharbor/pull/2285", "https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471"]
 ---
 
 - [ ] t-20261229-r30-selected-go-test-evidence · Selected Go test evidence #task #release/v0-4-30 #status/blocked #view/blocked #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
-    **Blocker:** Independent exact scope/source review and registration of the owner-controlled one normal product PR are pending. Preserve the isolated implementation; do not admit a duplicate worker.  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2285), [proof 2](https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471)  
+    **PR:** [baseharbor#2299](https://github.com/mcpdev80/baseharbor/pull/2299)  
+    **Blocker:** Owner-controlled PR \#2299 is registered. Await its exact hosted required CI and fresh independent review before ordinary protected merge. Do not admit a duplicate worker.  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2299), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2285), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -37,7 +38,7 @@ evidence: ["https://github.com/mcpdev80/baseharbor/pull/2285", "https://github.c
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
-**PRs:** none  
+**PRs:** [baseharbor#2299](https://github.com/mcpdev80/baseharbor/pull/2299)  
 **Source:** 
 <!-- /generated:links -->
 
