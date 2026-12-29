@@ -37,7 +37,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.31 · Final semantic acceptance #roadmap #roadmap-state/next
     **Release:** planned  
-    **Accepted tasks:** 0/8 · **Blocked:** 1 · **Waiting:** 6  
+    **Accepted tasks:** 0/9 · **Blocked:** 1 · **Waiting:** 7  
     **Blocker:** [t-20261226-r31-runtime-deployment-ownership](../tasks/t-20261226-r31-runtime-deployment-ownership.md) — The documented runtime-provider handoff cannot distinguish two stable Deployments of the same application and environment in the same resolved scope.  
     [Scope](../releases/v0.4.31.md) · [Tasks](../views/releases/v0.4.31.md)
 

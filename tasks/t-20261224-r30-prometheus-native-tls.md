@@ -34,7 +34,7 @@ evidence: []
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
 **Depends on:** none  
-**Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
+**Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md), [t-20261229-r31-prometheus-scrape-peer-isolation](t-20261229-r31-prometheus-scrape-peer-isolation.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
 **PRs:** [baseharbor#2290](https://github.com/mcpdev80/baseharbor/pull/2290)  
