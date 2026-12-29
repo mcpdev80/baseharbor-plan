@@ -27,7 +27,6 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2291](https://github.com/mcpdev80/baseharbor/pull/2291)  
-    **Needs:** [t-20261229-r30-trusted-valkey-native-test-family](t-20261229-r30-trusted-valkey-native-test-family.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
