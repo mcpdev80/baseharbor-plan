@@ -21,7 +21,7 @@ blocker: ""
 wait_reason: ""
 resolution: "accepted"
 evidence: ["https://github.com/mcpdev80/baseharbor/pull/2290", "https://github.com/mcpdev80/baseharbor/actions/runs/52581932841", "https://github.com/mcpdev80/baseharbor/actions/runs/52581932841/job/162709193830", "https://github.com/mcpdev80/baseharbor/actions/runs/52581932841/job/162709193734"]
-merge_heads: ["mcpdev80/baseharbor#2290@f37cc96b5ca39f99b25f24b2dea8967993d03e3f"]
+merge_heads: ["mcpdev80/baseharbor#2290@4995388979e0db3d075105aa1f19d67a5c226936"]
 ---
 
 - [x] t-20261224-r30-prometheus-native-tls · Prometheus native TLS boundary #task #release/v0-4-30 #status/closed #view/closed #board/planned #area/security #kind/task
