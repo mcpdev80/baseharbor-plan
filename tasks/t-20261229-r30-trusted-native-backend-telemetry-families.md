@@ -15,7 +15,7 @@ kanban_title: "0430-026 · Trusted backend OTLP gates"
 priority: critical
 depends_on: []
 repos: [mcpdev80/baseharbor]
-prs: []
+prs: ["mcpdev80/baseharbor#2297"]
 sources: []
 blocker: ""
 wait_reason: ""
@@ -26,6 +26,7 @@ evidence: []
 - [ ] t-20261229-r30-trusted-native-backend-telemetry-families · Trusted native backend and OTLP families #task #release/v0-4-30 #status/active #view/active #area/runtime #area/security #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** critical  
+    **PR:** [baseharbor#2297](https://github.com/mcpdev80/baseharbor/pull/2297)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
@@ -36,7 +37,7 @@ evidence: []
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md), [t-20261224-r30-otlp-native-tls](t-20261224-r30-otlp-native-tls.md), [t-20261224-r30-valkey-app-native-tls](t-20261224-r30-valkey-app-native-tls.md)  
 **Owner:** mcpdev80  
 **Priority:** critical  
-**PRs:** none  
+**PRs:** [baseharbor#2297](https://github.com/mcpdev80/baseharbor/pull/2297)  
 **Source:** 
 <!-- /generated:links -->
 
