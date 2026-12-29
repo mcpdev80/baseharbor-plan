@@ -25,7 +25,7 @@ kanban_title: "0431-010 · Prometheus scrape-peer access"
     <!-- generated:card -->
     **Owner:** unassigned · **Priority:** high  
     **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-31-updates](t-20261017-release-0-4-31-updates.md), [t-20261224-r30-prometheus-native-tls](t-20261224-r30-prometheus-native-tls.md)  
+    **Needs:** [t-20261017-release-0-4-31-updates](t-20261017-release-0-4-31-updates.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->

@@ -8,8 +8,8 @@ release: v0.4.30
 version: ""
 parent: core-902
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: "Simplify redundant Prometheus access TLS proxy only with equivalent authentication, query endpoints and topology."
 kanban_title: 0430-014 · Prometheus native TLS boundary
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2290"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2290"]
+merge_heads: ["mcpdev80/baseharbor#2290@4995388979e0db3d075105aa1f19d67a5c226936"]
 ---
 
-- [ ] t-20261224-r30-prometheus-native-tls · Prometheus native TLS boundary #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
+- [x] t-20261224-r30-prometheus-native-tls · Prometheus native TLS boundary #task #release/v0-4-30 #status/closed #view/closed #board/planned #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2290](https://github.com/mcpdev80/baseharbor/pull/2290)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2290)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
 **Depends on:** none  
