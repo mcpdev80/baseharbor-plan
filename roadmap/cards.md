@@ -32,7 +32,7 @@ Read-only release cards, not executable tasks. Edit releases/ and tasks/, then r
 
 - [ ] v0.4.30 · Simplify TLS and strengthen attack protection #roadmap #roadmap-state/current
     **Release:** active  
-    **Accepted tasks:** 9/28 · **Blocked:** 0 · **Waiting:** 9  
+    **Accepted tasks:** 10/28 · **Blocked:** 0 · **Waiting:** 8  
     [Scope](../releases/v0.4.30.md) · [Tasks](../views/releases/v0.4.30.md)
 
 - [ ] v0.4.31 · Final semantic acceptance #roadmap #roadmap-state/next
