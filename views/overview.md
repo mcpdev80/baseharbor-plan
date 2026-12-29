@@ -13,7 +13,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | active | 10 |
 | review | 0 |
 | wait | 3 |
-| blocked | 2 |
+| blocked | 3 |
 | ready | 0 |
 | queued | 23 |
 | waiting | 146 |
@@ -53,6 +53,7 @@ None.
 | --- | --- | --- | --- | --- | --- | --- |
 | [t-20261017-release-0-4-27-prepare](../tasks/t-20261017-release-0-4-27-prepare.md) | v0.4.27 · Pre-release: complete ecosystem readiness and candidate preparation | blocked | normal | — | [t-20261017-release-0-4-27-updates](../tasks/t-20261017-release-0-4-27-updates.md) | — |
 | [t-20261226-r31-runtime-deployment-ownership](../tasks/t-20261226-r31-runtime-deployment-ownership.md) | Prove stable deployment ownership at the runtime boundary | blocked | high | — | [t-20261017-release-0-4-31-updates](../tasks/t-20261017-release-0-4-31-updates.md) (open) | [baseharbor#2257](https://github.com/mcpdev80/baseharbor/pull/2257) |
+| [t-20261229-r30-selected-go-test-evidence](../tasks/t-20261229-r30-selected-go-test-evidence.md) | Selected Go test evidence | blocked | high | mcpdev80 | — | — |
 
 ## Ready to assign
 
@@ -65,7 +66,7 @@ None.
 - [v0.4.28](../releases/v0.4.28.md): CLI semantics and Perses — 0 open, 463 closed ([view](releases/v0.4.28.md))
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 0 open, 73 closed ([view](releases/v0.4.29.md))
-- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 19 open, 8 closed ([view](releases/v0.4.30.md))
+- [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 20 open, 8 closed ([view](releases/v0.4.30.md))
 - [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 8 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))
