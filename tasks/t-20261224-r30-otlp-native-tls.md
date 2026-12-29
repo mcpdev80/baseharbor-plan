@@ -27,7 +27,6 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283)  
-    **Needs:** [t-20261229-r30-trusted-native-backend-telemetry-families](t-20261229-r30-trusted-native-backend-telemetry-families.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
