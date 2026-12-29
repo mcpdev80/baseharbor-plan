@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: Use native TLS for the eligible app-local single Valkey realization without changing consumer behavior or native ACL semantics.
 kanban_title: 0430-008 · App-local Valkey native TLS
 priority: high
-depends_on: [t-20261229-r30-trusted-native-backend-telemetry-families]
+depends_on: [t-20261229-r30-trusted-native-backend-telemetry-families, t-20261229-r30-trusted-valkey-native-test-family]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2291"]
 sources: []
@@ -27,13 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2291](https://github.com/mcpdev80/baseharbor/pull/2291)  
+    **Needs:** [t-20261229-r30-trusted-valkey-native-test-family](t-20261229-r30-trusted-valkey-native-test-family.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
-**Depends on:** [t-20261229-r30-trusted-native-backend-telemetry-families](t-20261229-r30-trusted-native-backend-telemetry-families.md)  
+**Depends on:** [t-20261229-r30-trusted-native-backend-telemetry-families](t-20261229-r30-trusted-native-backend-telemetry-families.md), [t-20261229-r30-trusted-valkey-native-test-family](t-20261229-r30-trusted-valkey-native-test-family.md)  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md), [t-20261224-r30-rabbitmq-native-tls](t-20261224-r30-rabbitmq-native-tls.md), [t-20261224-r30-valkey-shared-native-tls](t-20261224-r30-valkey-shared-native-tls.md)  
 **Owner:** mcpdev80  
 **Priority:** high  

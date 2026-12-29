@@ -36,7 +36,7 @@ merge_heads: ["mcpdev80/baseharbor#2297@d7c1152359739f8c6369da68a5267b1b7d52570f
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-818](../epics/core-818-host-platforms.md)  
 **Depends on:** none  
-**Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md), [t-20261224-r30-otlp-native-tls](t-20261224-r30-otlp-native-tls.md), [t-20261224-r30-valkey-app-native-tls](t-20261224-r30-valkey-app-native-tls.md)  
+**Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md), [t-20261224-r30-otlp-native-tls](t-20261224-r30-otlp-native-tls.md), [t-20261224-r30-valkey-app-native-tls](t-20261224-r30-valkey-app-native-tls.md), [t-20261229-r30-trusted-valkey-native-test-family](t-20261229-r30-trusted-valkey-native-test-family.md)  
 **Owner:** mcpdev80  
 **Priority:** critical  
 **PRs:** [baseharbor#2297](https://github.com/mcpdev80/baseharbor/pull/2297)  
