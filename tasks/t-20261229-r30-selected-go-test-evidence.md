@@ -8,30 +8,30 @@ release: v0.4.30
 version: ""
 parent: core-888
 owner: "mcpdev80"
-kanban_status: blocked
-kanban_lane: blocked
+kanban_status: closed
+kanban_lane: closed
 kanban_title: "0430-028 · Selected Go test evidence"
 priority: high
 depends_on: []
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2299"]
 sources: []
-blocker: "Owner-controlled PR #2299 is registered. Await its exact hosted required CI and fresh independent review before ordinary protected merge. Do not admit a duplicate worker."
+blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: ["https://github.com/mcpdev80/baseharbor/pull/2299", "https://github.com/mcpdev80/baseharbor/pull/2285", "https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471"]
+resolution: "accepted"
+merge_heads: ["mcpdev80/baseharbor#2299@0349c32ae04885f779659a301667765b1f44a0ba"]
+evidence: ["https://github.com/mcpdev80/baseharbor/actions/runs/52476059802/job/162340377924", "https://github.com/mcpdev80/baseharbor/commit/48d690e2721237ec3e39a6bef3e425d50bb51380", "https://github.com/mcpdev80/baseharbor/pull/2299", "https://github.com/mcpdev80/baseharbor/pull/2285", "https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471"]
 ---
 
-- [ ] t-20261229-r30-selected-go-test-evidence · Selected Go test evidence #task #release/v0-4-30 #status/blocked #view/blocked #area/testing #kind/bug
+- [x] t-20261229-r30-selected-go-test-evidence · Selected Go test evidence #task #release/v0-4-30 #status/closed #view/closed #board/planned #area/testing #kind/bug
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2299](https://github.com/mcpdev80/baseharbor/pull/2299)  
-    **Blocker:** Owner-controlled PR \#2299 is registered. Await its exact hosted required CI and fresh independent review before ordinary protected merge. Do not admit a duplicate worker.  
-    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2299), [proof 2](https://github.com/mcpdev80/baseharbor/pull/2285), [proof 3](https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/actions/runs/52476059802/job/162340377924), [proof 2](https://github.com/mcpdev80/baseharbor/commit/48d690e2721237ec3e39a6bef3e425d50bb51380), [proof 3](https://github.com/mcpdev80/baseharbor/pull/2299), [proof 4](https://github.com/mcpdev80/baseharbor/pull/2285), [proof 5](https://github.com/mcpdev80/baseharbor/actions/runs/52447202067/job/162244364471)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** blocked  
+**State:** accepted  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-888](../epics/core-888-development-and-ci.md)  
 **Depends on:** none  
@@ -60,3 +60,10 @@ Make actual individual test execution from the existing selected non-CLI Go pack
 ## Evidence and dependencies
 
 - Actual PR #2285 affected Go job 162244364471 in run 52447202067: existing quiet package command at protected base and candidate identically emits aggregate internal/devgateway success rather than the required 21 gateway, one retirement and two writer-release test IDs. Existing CLI shard already has individual token-free evidence. General correction contributes independently to release Prepare; 0430-018 and 0430-016 keep their original acceptance/PRs. The card does not qualify product runtime, release or a merge of either original PR.
+
+
+### Accepted 2026-12-29
+
+- Independent exact technical review approved PR #2299 head 0349c32ae04885f779659a301667765b1f44a0ba on protected develop 163130f1a5af07c1c37dd7a109957e58024bd2e3. Existing package selection, matrix, CLI shards, owner checks and Go return semantics unchanged. Independent 348 focused/planner tests passed; actual isolated Go 1.27.5 exercised package-qualified same-name RUN/PASS/SKIP/no-tests and FAIL with respective rc0/rc1, no raw test payload; forged stderr and contradictory build-fail/PASS regressions passed. Local immutable integration replay resolved ordinary public-contracts plus existing validation gates (no fallback); this is not runtime qualification.
+- Hosted [CI run 52476059802](https://github.com/mcpdev80/baseharbor/actions/runs/52476059802) completed successfully, including exact [PR Selected Checks](https://github.com/mcpdev80/baseharbor/actions/runs/52476059802/job/162340377924), required app 15368 and strict current branch rule. Actual [Focused Python](https://github.com/mcpdev80/baseharbor/actions/runs/52476059802/job/162339129172) executed 16 and 11 tests, both OK; actual existing CI executor, planner, receipt-execution, trusted/native plan and public contracts jobs passed. No required check skipped.
+- Owner-authorized ordinary exact-head protected merge completed 2026-12-29 08:02:14 UTC; canonical develop 48d690e2721237ec3e39a6bef3e425d50bb51380, exact reviewed parent and unchanged tree verified. No admin bypass, force push, extra CI job or product PR change. This accepts the CI evidence correction only. Existing 0430-018/016 original product acceptance and release readiness remain independently mandatory.
