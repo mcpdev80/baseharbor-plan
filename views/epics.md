@@ -109,6 +109,7 @@ Status: open · release: [v0.4.29](../releases/v0.4.29.md)
 | [t-20261225-r29-trusted-consent-lifecycle](../tasks/t-20261225-r29-trusted-consent-lifecycle.md) | Trusted consent lifecycle | accepted | critical | mcpdev80 | — | [baseharbor#2252](https://github.com/mcpdev80/baseharbor/pull/2252) |
 | [t-20261226-r29-repository-probe-image-refs](../tasks/t-20261226-r29-repository-probe-image-refs.md) | Repository probe image refs | accepted | critical | mcpdev80 | [t-20261224-r29-native-candidate-image-receipt](../tasks/t-20261224-r29-native-candidate-image-receipt.md), [t-20261224-r29-podman-backend-workload-start](../tasks/t-20261224-r29-podman-backend-workload-start.md) | [baseharbor#2255](https://github.com/mcpdev80/baseharbor/pull/2255) |
 | [t-20261226-r29-trusted-compose-resource-family](../tasks/t-20261226-r29-trusted-compose-resource-family.md) | Trusted Compose resource inventory family | accepted | critical | mcpdev80 | — | [baseharbor#2256](https://github.com/mcpdev80/baseharbor/pull/2256) |
+| [t-20261229-r30-trusted-native-backend-telemetry-families](../tasks/t-20261229-r30-trusted-native-backend-telemetry-families.md) | Trusted native backend and OTLP families | active | critical | mcpdev80 | — | — |
 
 ## [core-888](../epics/core-888-development-and-ci.md) · Streamline development and CI
 
@@ -137,12 +138,12 @@ Status: open · release: [v0.4.30](../releases/v0.4.30.md)
 | [t-20261224-r30-management-openbao-single-tls](../tasks/t-20261224-r30-management-openbao-single-tls.md) | Management OpenBao single TLS | waiting | high | — | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) (open) | — |
 | [t-20261224-r30-management-postgres-single-tls](../tasks/t-20261224-r30-management-postgres-single-tls.md) | Management PostgreSQL single TLS | active | high | mcpdev80 | — | [baseharbor#2282](https://github.com/mcpdev80/baseharbor/pull/2282) |
 | [t-20261224-r30-native-tls-rule](../tasks/t-20261224-r30-native-tls-rule.md) | Native TLS decision rule | accepted | high | mcpdev80 | — | [baseharbor#2281](https://github.com/mcpdev80/baseharbor/pull/2281) |
-| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283) |
+| [t-20261224-r30-otlp-native-tls](../tasks/t-20261224-r30-otlp-native-tls.md) | OTLP native TLS boundary | active | high | mcpdev80 | [t-20261229-r30-trusted-native-backend-telemetry-families](../tasks/t-20261229-r30-trusted-native-backend-telemetry-families.md) (open) | [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283) |
 | [t-20261224-r30-prometheus-native-tls](../tasks/t-20261224-r30-prometheus-native-tls.md) | Prometheus native TLS boundary | active | high | mcpdev80 | — | [baseharbor#2290](https://github.com/mcpdev80/baseharbor/pull/2290) |
 | [t-20261224-r30-rabbitmq-native-tls](../tasks/t-20261224-r30-rabbitmq-native-tls.md) | RabbitMQ native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
 | [t-20261224-r30-target-gateway-boundary](../tasks/t-20261224-r30-target-gateway-boundary.md) | Target gateway ownership boundary | active | high | mcpdev80 | — | [baseharbor#2285](https://github.com/mcpdev80/baseharbor/pull/2285) |
 | [t-20261224-r30-tempo-access-protection](../tasks/t-20261224-r30-tempo-access-protection.md) | Tempo protected access | accepted | high | mcpdev80 | — | [baseharbor#2292](https://github.com/mcpdev80/baseharbor/pull/2292) |
-| [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | active | high | mcpdev80 | — | [baseharbor#2291](https://github.com/mcpdev80/baseharbor/pull/2291) |
+| [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) | App-local Valkey native TLS | active | high | mcpdev80 | [t-20261229-r30-trusted-native-backend-telemetry-families](../tasks/t-20261229-r30-trusted-native-backend-telemetry-families.md) (open) | [baseharbor#2291](https://github.com/mcpdev80/baseharbor/pull/2291) |
 | [t-20261224-r30-valkey-shared-native-tls](../tasks/t-20261224-r30-valkey-shared-native-tls.md) | Shared Valkey native TLS | waiting | high | — | [t-20261224-r30-valkey-app-native-tls](../tasks/t-20261224-r30-valkey-app-native-tls.md) (open) | — |
 
 ## [core-903](../epics/core-903-attack-protection-ddos-boundaries.md) · Establish attack protection and DDoS boundaries

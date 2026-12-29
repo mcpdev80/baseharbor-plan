@@ -13,7 +13,7 @@ kanban_lane: active
 kanban_summary: Use native TLS for eligible OTLP ingress without dropping producer authentication or supported protocol/route behavior.
 kanban_title: 0430-015 · OTLP native TLS boundary
 priority: high
-depends_on: []
+depends_on: [t-20261229-r30-trusted-native-backend-telemetry-families]
 repos: [mcpdev80/baseharbor]
 prs: ["mcpdev80/baseharbor#2283"]
 sources: []
@@ -27,13 +27,14 @@ evidence: []
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2283](https://github.com/mcpdev80/baseharbor/pull/2283)  
+    **Needs:** [t-20261229-r30-trusted-native-backend-telemetry-families](t-20261229-r30-trusted-native-backend-telemetry-families.md)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
 **State:** active  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
-**Depends on:** none  
+**Depends on:** [t-20261229-r30-trusted-native-backend-telemetry-families](t-20261229-r30-trusted-native-backend-telemetry-families.md)  
 **Required by:** [t-20261017-release-0-4-30-prepare](t-20261017-release-0-4-30-prepare.md)  
 **Owner:** mcpdev80  
 **Priority:** high  
