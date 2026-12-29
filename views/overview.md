@@ -16,7 +16,7 @@ States: **active**, **wait**, **review** and **blocked** come from the card's st
 | blocked | 2 |
 | ready | 0 |
 | queued | 23 |
-| waiting | 145 |
+| waiting | 146 |
 | backlog | 9 |
 | closed | 842 |
 
@@ -65,7 +65,7 @@ None.
 - [v0.4.28.1](../releases/v0.4.28.1.md): First-run and CLI regression hotfix — 0 open, 60 closed ([view](releases/v0.4.28.1.md))
 - [v0.4.29](../releases/v0.4.29.md): Linux, WSL2 and macOS — 0 open, 73 closed ([view](releases/v0.4.29.md))
 - [v0.4.30](../releases/v0.4.30.md): Simplify TLS and strengthen attack protection — 17 open, 11 closed ([view](releases/v0.4.30.md))
-- [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 8 open, 0 closed ([view](releases/v0.4.31.md))
+- [v0.4.31](../releases/v0.4.31.md): Final semantic acceptance — 9 open, 0 closed ([view](releases/v0.4.31.md))
 - [v0.4.x](../releases/v0.4.x.md): Product readiness before the contract freeze (unscheduled v0.4.x work) — 0 open, 20 closed ([view](releases/v0.4.x.md))
 - [v0.5.x](../releases/v0.5.x.md): Contract freeze and compatibility — 34 open, 0 closed ([view](releases/v0.5.x.md))
 - [v0.7.x](../releases/v0.7.x.md): Kubernetes runtime — 63 open, 0 closed ([view](releases/v0.7.x.md))
