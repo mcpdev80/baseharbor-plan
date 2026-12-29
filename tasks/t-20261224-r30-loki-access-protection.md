@@ -8,8 +8,8 @@ release: v0.4.30
 version: ""
 parent: core-902
 owner: "mcpdev80"
-kanban_status: active
-kanban_lane: active
+kanban_status: closed
+kanban_lane: closed
 kanban_summary: Retain or simplify Loki proxy only with proven equivalent access controls; close any accidental direct/admin bypass.
 kanban_title: 0430-016 · Loki protected access
 priority: high
@@ -19,18 +19,20 @@ prs: ["mcpdev80/baseharbor#2294"]
 sources: []
 blocker: ""
 wait_reason: ""
-resolution: ""
-evidence: []
+resolution: "accepted"
+evidence: ["https://github.com/mcpdev80/baseharbor/pull/2294"]
+merge_heads: ["mcpdev80/baseharbor#2294@e9ef2918d4a88d92e89100d109fcc61b48b10641"]
 ---
 
-- [ ] t-20261224-r30-loki-access-protection · Loki protected access #task #release/v0-4-30 #status/active #view/active #area/security #kind/task
+- [x] t-20261224-r30-loki-access-protection · Loki protected access #task #release/v0-4-30 #status/closed #view/closed #board/planned #area/security #kind/task
     <!-- generated:card -->
     **Owner:** mcpdev80 · **Priority:** high  
     **PR:** [baseharbor#2294](https://github.com/mcpdev80/baseharbor/pull/2294)  
+    **Evidence:** [proof 1](https://github.com/mcpdev80/baseharbor/pull/2294)  
     <!-- /generated:card -->
 
 <!-- generated:links -->
-**State:** active  
+**State:** accepted  
 **Release:** [v0.4.30](../releases/v0.4.30.md)  
 **Parent:** [core-902](../epics/core-902-native-tls-justified-proxies.md)  
 **Depends on:** none  
