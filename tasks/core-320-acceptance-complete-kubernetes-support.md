@@ -1,44 +1,6 @@
----
-id: core-320
-card_number: "0807-001"
-card_short_title: "verify complete Kubernetes"
-areas: [acceptance]
-type: acceptance
-release: v0.8.x
-version: v0.8.7
-parent: v0.8.x
-owner: ""
-kanban_lane: planned
-kanban_summary: Close the Kubernetes roadmap phase and establish Kubernetes as a fully first-class BaseHarbor production runtime before…
-kanban_status: planned
-kanban_title: "0807-001 · verify complete Kubernetes"
-depends_on: [core-313, core-314, core-315, core-316, core-317, core-318, core-319, t-20261017-release-0-8-7-updates]
-repos: [mcpdev80/baseharbor]
-prs: []
-sources: ["mcpdev80/baseharbor#320"]
-source_updated: "2026-10-15T16:52:17Z"
-labels: [kind/acceptance, area/runtime, area/kubernetes, area/compatibility]
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0807-001 — verify complete Kubernetes
 
-- [ ] core-320 · Acceptance: verify complete Kubernetes support #task #release/v0-8-x #status/planned #view/waiting #board/planned #area/acceptance #kind/acceptance
-    <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-313](core-313-kubernetes-complete-app-lifecycle.md), [core-314](core-314-kubernetes-capabilities-provider-placement.md), [core-315](core-315-kubernetes-backup-disaster-recovery.md), [core-316](core-316-kubernetes-observability-diagnostics-evidence.md), [core-317](core-317-kubernetes-updates-migration-recovery.md), [core-318](core-318-kubernetes-cli-agent-developer-parity.md), [core-319](core-319-kubernetes-production-hardening-conformance.md), [t-20261017-release-0-8-7-updates](t-20261017-release-0-8-7-updates.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.8.x](../releases/v0.8.x.md) (v0.8.7)  
-**Depends on:** [core-313](core-313-kubernetes-complete-app-lifecycle.md), [core-314](core-314-kubernetes-capabilities-provider-placement.md), [core-315](core-315-kubernetes-backup-disaster-recovery.md), [core-316](core-316-kubernetes-observability-diagnostics-evidence.md), [core-317](core-317-kubernetes-updates-migration-recovery.md), [core-318](core-318-kubernetes-cli-agent-developer-parity.md), [core-319](core-319-kubernetes-production-hardening-conformance.md), [t-20261017-release-0-8-7-updates](t-20261017-release-0-8-7-updates.md)  
-**Owner:** unassigned  
-**Priority:** not set  
-**PRs:** none  
-**Source:** [baseharbor#320](https://github.com/mcpdev80/baseharbor/issues/320)
-<!-- /generated:links -->
+**Status:** planned / waiting · **Priority:** normal · **Release:** v0.8.x · **Iteration:** Unassigned
 
 ## Goal
 
@@ -46,7 +8,11 @@ Close the Kubernetes roadmap phase and establish Kubernetes as a fully first-cla
 
 This is an acceptance/release-closeout issue, not a new feature bucket.
 
-## Scope
+## Requirements and scope
+
+**Original title:** Acceptance: verify complete Kubernetes support
+
+### Scope
 
 Carried over from the source with minimal editing (headings demoted, checkboxes turned into plain bullets).
 
@@ -180,46 +146,112 @@ The delegated path must prove:
 
 Argo CD is reference evidence, not a BaseHarbor contract dependency. A conforming Flux/other provider must remain architecturally possible.
 
-## Acceptance
+## Dependencies
 
-- platform-owned namespace survives destroy;
-- unrelated shared-namespace resources remain untouched;
-- shared/external providers retain correct ownership;
-- secrets are not leaked;
-- target mismatch fails closed;
-- required guarantees are not falsely claimed;
-- restore/update success is semantically verified.
-- Kubernetes Complete has permanent portability/conformance gates preventing Kubernetes details from leaking into portable intent.
-- Supported Kubernetes API/version/resource ranges are documented and exercised by acceptance.
-- The shipped lifecycle core is demonstrably reusable by a future Operator without duplicated lifecycle semantics.
-- Direct and delegated delivery both preserve the exactly-one-reconciliation-owner rule and BaseHarbor semantic verification.
-- Full applicable BaseHarbor feature inventory has no unexplained Kubernetes gaps.
-- Representative end-to-end lifecycle passes with namespace-only access.
-- Capability/provider-placement parity is demonstrated.
-- Backup/restore is verified end to end.
-- Observability/diagnostics/evidence parity is demonstrated.
-- Update/migration/recovery behavior is verified.
-- Generic agent completes the supported lifecycle without raw Kubernetes fallback.
-- Platform/foreign ownership and shared-namespace safety are proven.
-- Same portable application intent remains valid across Compose and Kubernetes.
-- Supported Kubernetes/API matrix passes.
-- Canonical docs and human-friendly release notes are complete.
-- Exact final implementation head is validated economically.
-- Kubernetes can truthfully be documented as a first-class production runtime.
-- normal lifecycle remains `baha`/JSON/MCP-first;
-- Argo CD UI remains fully usable;
-- BaseHarbor does not directly fight the external reconciler;
-- semantic verification can fail even when GitOps reports synchronized;
-- provider-specific GitOps fields remain outside portable application intent.
+### Original published links
 
-## Required checks
+- **State:** waiting
+- **Release:** [v0.8.x](../releases/v0.8.x.md) (v0.8.7)
+- **Depends on:** [core-313](core-313-kubernetes-complete-app-lifecycle.md), [core-314](core-314-kubernetes-capabilities-provider-placement.md), [core-315](core-315-kubernetes-backup-disaster-recovery.md), [core-316](core-316-kubernetes-observability-diagnostics-evidence.md), [core-317](core-317-kubernetes-updates-migration-recovery.md), [core-318](core-318-kubernetes-cli-agent-developer-parity.md), [core-319](core-319-kubernetes-production-hardening-conformance.md), [t-20261017-release-0-8-7-updates](t-20261017-release-0-8-7-updates.md)
+- **Owner:** unassigned
+- **Priority:** not set
+- **PRs:** none
+- **Source:** [baseharbor#320](https://github.com/mcpdev80/baseharbor/issues/320)
 
-- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`. The [standard pre-release gate](../releases/v0.5.x.md#standard-pre-release-gate) applies to this patch release.
-
-## Dependencies and file ownership
+### Dependencies and file ownership
 
 - Depends on core-313, core-314, core-315, core-316, core-317, core-318, core-319.
 
-## Handoff
+## Acceptance criteria
+
+### Acceptance
+
+- [ ] AC-001 — platform-owned namespace survives destroy;
+- [ ] AC-002 — unrelated shared-namespace resources remain untouched;
+- [ ] AC-003 — shared/external providers retain correct ownership;
+- [ ] AC-004 — secrets are not leaked;
+- [ ] AC-005 — target mismatch fails closed;
+- [ ] AC-006 — required guarantees are not falsely claimed;
+- [ ] AC-007 — restore/update success is semantically verified.
+- [ ] AC-008 — Kubernetes Complete has permanent portability/conformance gates preventing Kubernetes details from leaking into portable intent.
+- [ ] AC-009 — Supported Kubernetes API/version/resource ranges are documented and exercised by acceptance.
+- [ ] AC-010 — The shipped lifecycle core is demonstrably reusable by a future Operator without duplicated lifecycle semantics.
+- [ ] AC-011 — Direct and delegated delivery both preserve the exactly-one-reconciliation-owner rule and BaseHarbor semantic verification.
+- [ ] AC-012 — Full applicable BaseHarbor feature inventory has no unexplained Kubernetes gaps.
+- [ ] AC-013 — Representative end-to-end lifecycle passes with namespace-only access.
+- [ ] AC-014 — Capability/provider-placement parity is demonstrated.
+- [ ] AC-015 — Backup/restore is verified end to end.
+- [ ] AC-016 — Observability/diagnostics/evidence parity is demonstrated.
+- [ ] AC-017 — Update/migration/recovery behavior is verified.
+- [ ] AC-018 — Generic agent completes the supported lifecycle without raw Kubernetes fallback.
+- [ ] AC-019 — Platform/foreign ownership and shared-namespace safety are proven.
+- [ ] AC-020 — Same portable application intent remains valid across Compose and Kubernetes.
+- [ ] AC-021 — Supported Kubernetes/API matrix passes.
+- [ ] AC-022 — Canonical docs and human-friendly release notes are complete.
+- [ ] AC-023 — Exact final implementation head is validated economically.
+- [ ] AC-024 — Kubernetes can truthfully be documented as a first-class production runtime.
+- [ ] AC-025 — normal lifecycle remains `baha`/JSON/MCP-first;
+- [ ] AC-026 — Argo CD UI remains fully usable;
+- [ ] AC-027 — BaseHarbor does not directly fight the external reconciler;
+- [ ] AC-028 — semantic verification can fail even when GitOps reports synchronized;
+- [ ] AC-029 — provider-specific GitOps fields remain outside portable application intent.
+
+## Tests and verification
+
+### Required checks
+
+- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`. The [standard pre-release gate](../releases/v0.5.x.md#standard-pre-release-gate) applies to this patch release.
+
+## Implementation and evidence
+
+### Handoff
 
 - Not started (future release).
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "core-320"
+card_number: "0807-001"
+project: "baseharbor"
+card_short_title: "verify complete Kubernetes"
+type: "gate"
+areas: ["acceptance"]
+iteration: null
+card_kind: "gate"
+release: "v0.8.x"
+version: "v0.8.7"
+parent: "v0.8.x"
+owner: null
+kanban_status: "planned"
+kanban_lane: "waiting"
+priority: "normal"
+depends_on: ["core-313","core-314","core-315","core-316","core-317","core-318","core-319","t-20261017-release-0-8-7-updates"]
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"}]
+prs: []
+sources: [{"id":"SRC-001","kind":"forge","ref":"mcpdev80/baseharbor#320","uri":"https://github.com/mcpdev80/baseharbor/issues/320"}]
+early: false
+blocker: null
+wait_reason: "Unaccepted prerequisites in the published BaseHarbor plan: core-313, core-314, core-315, core-316, core-317, core-318, core-319, t-20261017-release-0-8-7-updates"
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-006":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-007":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-008":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-009":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-010":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-011":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-012":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-013":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-014":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-015":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-016":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-017":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-018":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-019":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-020":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-021":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-022":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-023":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-024":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-025":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-026":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-027":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-028":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-029":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"core-320","card_number":"0807-001","card_short_title":"verify complete Kubernetes","areas":["acceptance"],"type":"acceptance","release":"v0.8.x","version":"v0.8.7","parent":"v0.8.x","owner":"","kanban_lane":"planned","kanban_summary":"Close the Kubernetes roadmap phase and establish Kubernetes as a fully first-class BaseHarbor production runtime before…","kanban_status":"planned","kanban_title":"0807-001 · verify complete Kubernetes","depends_on":["core-313","core-314","core-315","core-316","core-317","core-318","core-319","t-20261017-release-0-8-7-updates"],"repos":["mcpdev80/baseharbor"],"prs":[],"sources":["mcpdev80/baseharbor#320"],"source_updated":"2026-10-15T16:52:17Z","labels":["kind/acceptance","area/runtime","area/kubernetes","area/compatibility"],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"5a93b23b766787607e0909a53a68d452376825d452972fa579ab4624dbd10224"}
+-->

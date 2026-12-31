@@ -18,6 +18,8 @@ import re
 import subprocess
 import sys
 
+import studio_cards
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 STATUSES = ["backlog", "planned", "active", "wait", "blocked", "review"]
@@ -239,7 +241,15 @@ class Vault:
         ):
             for path in sorted((self.root / folder).glob("*.md")):
                 try:
-                    meta, body = parse_frontmatter(path.read_text(encoding="utf-8"))
+                    text = path.read_text(encoding="utf-8")
+                    if folder == "tasks" and studio_cards.is_studio(text):
+                        item = self.load_studio_task(path, text)
+                        if item["id"] in store:
+                            self.err(path, f"duplicate id {item['id']}")
+                        else:
+                            store[item["id"]] = item
+                        continue
+                    meta, body = parse_frontmatter(text)
                 except ValueError as exc:
                     self.err(path, str(exc))
                     continue
@@ -477,6 +487,20 @@ class Vault:
         self.docs[path] = {"path": path, "kind": "task", "sources": item["sources"], "aliases": item["aliases"]}
         return item
 
+    def load_studio_task(self, path, text):
+        values, body = studio_cards.parse(text)
+        meta, full_title = studio_cards.legacy_projection(values, body)
+        status = meta["kanban_status"]
+        projected = (f"- [{'x' if status == CLOSED else ' '}] {values['id']} · {full_title} "
+                     f"#task #{release_tag(meta['release'])} #status/{status}\n")
+        # Reuse the unchanged BaseHarbor per-card policy checks. Acceptance
+        # checkboxes in the real v1 prose are deliberately NOT compatibility cards.
+        item = self.load_task(path, meta, projected)
+        if item is None:
+            raise ValueError("Studio card is incompatible with BaseHarbor planning policy")
+        item.update(format="studio-v1", studio=values, body=body)
+        return item
+
     # ------------------------------------------------------------ cross checks
 
     def validate(self):
@@ -490,7 +514,7 @@ class Vault:
             number = as_str(t["meta"].get("card_number"))
             short = as_str(t["meta"].get("card_short_title"))
             if number:
-                if not CARD_NUMBER.fullmatch(number):
+                if not CARD_NUMBER.fullmatch(number) and not (t.get("format") == "studio-v1" and number == t["id"]):
                     self.err(t["path"], f"invalid card_number {number!r}")
                 elif number in seen_numbers:
                     self.err(t["path"], f"duplicate card_number {number} (also {self.rel(seen_numbers[number])})")
@@ -571,7 +595,14 @@ class Vault:
                 return
             for path in changed:
                 try:
-                    meta, body = parse_frontmatter(self.git("show", f"{self.acceptance_base}:{path}"))
+                    previous = self.git("show", f"{self.acceptance_base}:{path}")
+                    if studio_cards.is_studio(previous):
+                        vals, prose = studio_cards.parse(previous)
+                        meta, title = studio_cards.legacy_projection(vals, prose)
+                        checked = "x" if meta["kanban_status"] == CLOSED else " "
+                        body = f"- [{checked}] {vals['id']} · {title} #task #status/{meta['kanban_status']}"
+                    else:
+                        meta, body = parse_frontmatter(previous)
                 except (ValueError, subprocess.CalledProcessError):
                     continue
                 published[as_str(meta.get("id"))] = (meta, body)
@@ -707,6 +738,8 @@ class Vault:
 
     def check_generated_blocks(self):
         for t in self.tasks.values():
+            if t.get("format") == "studio-v1":
+                continue  # Studio maintains its own heading, footer and acceptance projections.
             want = links_block(self, t)
             have = extract_block(t["body"])
             if card_line(self, t) != t["body"].split("\n")[t["card_line"]]:
@@ -1317,6 +1350,8 @@ def render(vault):
     changed = []
     unblocked = set()
     for task in vault.tasks.values():
+        if task.get("format") == "studio-v1":
+            continue  # Never rewrite a Human-First note with legacy rules.
         if (task["meta"].get("progress_source") == "symphony"
                 or task["release"] != "v0.4.28" or task["status"] != "blocked"
                 or not task["blocked_by"] or not all(ref in vault.tasks and ref != task["id"]
@@ -1335,7 +1370,7 @@ def render(vault):
     # ordinary planned -> ready flow. A wait card with no task dependency is
     # likewise unparked; narrative holds belong in a separate blocker task.
     for task in vault.tasks.values():
-        if task["status"] != "wait":
+        if task.get("format") == "studio-v1" or task["status"] != "wait":
             continue
         # Wait represents a dependency, not an active assignment. Clear stale
         # ownership on every render, including a native Kanban drag into Wait.
@@ -1358,6 +1393,8 @@ def render(vault):
         prefix, suffix = number.split("-")
         next_by_prefix[prefix] = max(next_by_prefix.get(prefix, 0), int(suffix))
     for task in sorted(vault.tasks.values(), key=lambda t: t["id"]):
+        if task.get("format") == "studio-v1":
+            continue
         meta = task["meta"]
         prefix = card_release_prefix(meta)
         if prefix and not as_str(meta.get("card_number")):
@@ -1378,6 +1415,8 @@ def render(vault):
             release["path"].write_text(updated, encoding="utf-8", newline="\n")
             changed.append(release["path"])
     for t in vault.tasks.values():
+        if t.get("format") == "studio-v1":
+            continue
         text = t["path"].read_text(encoding="utf-8")
         head, body = text[:text.find("\n---\n", 4) + 5], text[text.find("\n---\n", 4) + 5:]
         # Persist newly allocated immutable identifiers, never rename task IDs/files.

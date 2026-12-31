@@ -1,45 +1,6 @@
----
-id: core-102
-card_number: "0700-001"
-card_short_title: "establish a namespace-scoped"
-areas: [kubernetes]
-type: feature
-release: v0.7.x
-version: v0.7.0
-parent: v0.7.x
-owner: ""
-kanban_lane: planned
-kanban_summary: Implement Kubernetes as a real BaseHarbor Runtime Provider while keeping the normal application lifecycle fully usable with…
-kanban_status: planned
-kanban_title: "0700-001 · establish a namespace-scoped"
-depends_on: [t-20261017-release-0-7-0-updates]
-repos: [mcpdev80/baseharbor]
-prs: []
-sources: ["mcpdev80/baseharbor#102"]
-source_updated: "2026-10-15T16:54:50Z"
-labels: [kind/feature, area/runtime, area/kubernetes, area/compatibility]
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0700-001 — establish a namespace-scoped
 
-- [ ] core-102 · Kubernetes: establish a namespace-scoped runtime foundation #task #release/v0-7-x #status/planned #view/waiting #board/planned #area/kubernetes #kind/feature
-    <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-7-0-updates](t-20261017-release-0-7-0-updates.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.0)  
-**Depends on:** [t-20261017-release-0-7-0-updates](t-20261017-release-0-7-0-updates.md)  
-**Required by:** [core-304](core-304-kubernetes-security-identity-networking.md), [core-305](core-305-kubernetes-http-access-gateway-api.md), [core-306](core-306-kubernetes-namespaced-persistent-storage.md), [core-307](core-307-kubernetes-stateful-workloads.md), [core-308](core-308-kubernetes-availability-guarantees.md), [core-309](core-309-tests-kubernetes-restricted-permissions.md), [core-310](core-310-acceptance-compose-to-kubernetes-portability.md)  
-**Owner:** unassigned  
-**Priority:** not set  
-**PRs:** none  
-**Source:** [baseharbor#102](https://github.com/mcpdev80/baseharbor/issues/102)
-<!-- /generated:links -->
+**Status:** planned / waiting · **Priority:** normal · **Release:** v0.7.x · **Iteration:** Unassigned
 
 ## Goal
 
@@ -53,7 +14,11 @@ Implement Kubernetes as a real BaseHarbor Runtime Provider while keeping the nor
 >
 > **As little as possible, as much as necessary.**
 
-## Scope
+## Requirements and scope
+
+**Original title:** Kubernetes: establish a namespace-scoped runtime foundation
+
+### Scope
 
 Carried over from the source with minimal editing (headings demoted, checkboxes turned into plain bullets).
 
@@ -340,32 +305,99 @@ The standard rules for existing platform-named target scopes apply (see [v0.5.x]
 
 Architecture rule accepted for future provider work: application contracts describe portable **capabilities, not infrastructure products**. Concrete products are selected by environment/platform-owned providers. Every default BaseHarbor component must have a provider boundary plus a documented replacement path, and unsupported guarantees must fail explicitly rather than silently degrade. Implementation guidance is being documented in ADR `docs/decisions/0005-capabilities-not-products.md` and `docs/capability-provider-model.md`. This does not expand v0.2.0 scope; Compose remains the current implementation focus.
 
-## Acceptance
+## Dependencies
 
-- An arbitrary pre-existing target scope such as `r2-4b-dt-test` can be selected without changing portable application intent.
-- Destroy never deletes a platform/external target scope itself; it removes only BaseHarbor-owned resources within it.
-- A representative stateless application runs with pre-provisioned namespace + namespace-only credentials.
-- Cluster-admin is not required for normal lifecycle.
-- Cluster-wide read is not required unless a selected feature genuinely needs it.
-- Authorization preflight is derived from the actual plan.
-- Missing optional cluster permissions affect only dependent features.
-- Standard Kubernetes credential mechanisms are supported.
-- Kubernetes API is used directly; no `kubectl` shell dependency.
-- Namespace remains deployment/operator state.
-- Deployment/Service/ServiceAccount lifecycle is idempotent.
-- BaseHarbor verification follows Kubernetes readiness.
-- Ownership/conflict/drift are typed and fail closed where required.
-- CLI/JSON/MCP expose the same runtime-neutral semantics.
-- Validation follows `docs/DEVELOPMENT_GUIDELINES.md`.
+### Original published links
 
-## Required checks
+- **State:** waiting
+- **Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.0)
+- **Depends on:** [t-20261017-release-0-7-0-updates](t-20261017-release-0-7-0-updates.md)
+- **Required by:** [core-304](core-304-kubernetes-security-identity-networking.md), [core-305](core-305-kubernetes-http-access-gateway-api.md), [core-306](core-306-kubernetes-namespaced-persistent-storage.md), [core-307](core-307-kubernetes-stateful-workloads.md), [core-308](core-308-kubernetes-availability-guarantees.md), [core-309](core-309-tests-kubernetes-restricted-permissions.md), [core-310](core-310-acceptance-compose-to-kubernetes-portability.md)
+- **Owner:** unassigned
+- **Priority:** not set
+- **PRs:** none
+- **Source:** [baseharbor#102](https://github.com/mcpdev80/baseharbor/issues/102)
 
-- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`. 
-
-## Dependencies and file ownership
+### Dependencies and file ownership
 
 - Depends on the v0.5 freeze and compatibility acceptance; no open task dependency. Depends on the v0.5 contract freeze/compatibility acceptance; v0.6.x is not an unconditional prerequisite.
 
-## Handoff
+## Acceptance criteria
+
+### Acceptance
+
+- [ ] AC-001 — An arbitrary pre-existing target scope such as `r2-4b-dt-test` can be selected without changing portable application intent.
+- [ ] AC-002 — Destroy never deletes a platform/external target scope itself; it removes only BaseHarbor-owned resources within it.
+- [ ] AC-003 — A representative stateless application runs with pre-provisioned namespace + namespace-only credentials.
+- [ ] AC-004 — Cluster-admin is not required for normal lifecycle.
+- [ ] AC-005 — Cluster-wide read is not required unless a selected feature genuinely needs it.
+- [ ] AC-006 — Authorization preflight is derived from the actual plan.
+- [ ] AC-007 — Missing optional cluster permissions affect only dependent features.
+- [ ] AC-008 — Standard Kubernetes credential mechanisms are supported.
+- [ ] AC-009 — Kubernetes API is used directly; no `kubectl` shell dependency.
+- [ ] AC-010 — Namespace remains deployment/operator state.
+- [ ] AC-011 — Deployment/Service/ServiceAccount lifecycle is idempotent.
+- [ ] AC-012 — BaseHarbor verification follows Kubernetes readiness.
+- [ ] AC-013 — Ownership/conflict/drift are typed and fail closed where required.
+- [ ] AC-014 — CLI/JSON/MCP expose the same runtime-neutral semantics.
+- [ ] AC-015 — Validation follows `docs/DEVELOPMENT_GUIDELINES.md`.
+
+## Tests and verification
+
+### Required checks
+
+- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`.
+
+## Implementation and evidence
+
+### Handoff
 
 - Not started (future release).
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "core-102"
+card_number: "0700-001"
+project: "baseharbor"
+card_short_title: "establish a namespace-scoped"
+type: "feature"
+areas: ["kubernetes"]
+iteration: null
+card_kind: "product"
+release: "v0.7.x"
+version: "v0.7.0"
+parent: "v0.7.x"
+owner: null
+kanban_status: "planned"
+kanban_lane: "waiting"
+priority: "normal"
+depends_on: ["t-20261017-release-0-7-0-updates"]
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"}]
+prs: []
+sources: [{"id":"SRC-001","kind":"forge","ref":"mcpdev80/baseharbor#102","uri":"https://github.com/mcpdev80/baseharbor/issues/102"}]
+early: false
+blocker: null
+wait_reason: "Unaccepted prerequisites in the published BaseHarbor plan: t-20261017-release-0-7-0-updates"
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-006":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-007":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-008":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-009":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-010":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-011":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-012":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-013":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-014":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-015":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"core-102","card_number":"0700-001","card_short_title":"establish a namespace-scoped","areas":["kubernetes"],"type":"feature","release":"v0.7.x","version":"v0.7.0","parent":"v0.7.x","owner":"","kanban_lane":"planned","kanban_summary":"Implement Kubernetes as a real BaseHarbor Runtime Provider while keeping the normal application lifecycle fully usable with…","kanban_status":"planned","kanban_title":"0700-001 · establish a namespace-scoped","depends_on":["t-20261017-release-0-7-0-updates"],"repos":["mcpdev80/baseharbor"],"prs":[],"sources":["mcpdev80/baseharbor#102"],"source_updated":"2026-10-15T16:54:50Z","labels":["kind/feature","area/runtime","area/kubernetes","area/compatibility"],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"01630021c05cb9b9cab867198e04fff28b5127e2ff62dd1be91857e9101f4495"}
+-->

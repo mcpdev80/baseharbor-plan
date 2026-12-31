@@ -1,66 +1,98 @@
----
-id: t-20261017-release-0-8-3-updates
-card_number: "0803-006"
-card_short_title: "integrate Renovate updates"
-type: maintenance
-areas: [release]
-release: v0.8.x
-version: v0.8.3
-release_stage: updates
-parent: v0.8.x
-owner: ""
-kanban_lane: planned
-kanban_summary: Complete dependency intake before feature development.
-kanban_status: planned
-kanban_title: "0803-006 · integrate Renovate updates"
-priority: high
-depends_on: [t-20261017-release-0-8-3-cleanup]
-repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
-prs: []
-sources: []
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0803-006 — integrate Renovate updates
 
-- [ ] t-20261017-release-0-8-3-updates · v0.8.3 · Release start: integrate Renovate updates before feature work #task #release/v0-8-x #status/planned #view/waiting #board/planned #area/release #kind/maintenance
-    <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-8-3-cleanup](t-20261017-release-0-8-3-cleanup.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.8.x](../releases/v0.8.x.md) (v0.8.3)  
-**Depends on:** [t-20261017-release-0-8-3-cleanup](t-20261017-release-0-8-3-cleanup.md)  
-**Required by:** [core-316](core-316-kubernetes-observability-diagnostics-evidence.md), [t-20261017-release-0-8-3-prepare](t-20261017-release-0-8-3-prepare.md)  
-**Owner:** unassigned  
-**Priority:** high  
-**PRs:** none  
-**Source:** 
-<!-- /generated:links -->
+**Status:** planned / waiting · **Priority:** high · **Release:** v0.8.x · **Iteration:** Unassigned
 
 ## Goal
 
 Complete dependency intake before feature development.
 
-## Scope and acceptance
+## Requirements and scope
 
-- Immediately inventory all open Renovate PRs, dependency-dashboard entries, grouped updates and lockfile/container/action/toolchain pins in all four product repositories; include this plan repository when applicable.
-- Process and integrate all applicable pending updates first through product PR review and sufficient targeted checks. Resolve stale bases, conflicts, grouped/superseded PRs and actual failures; then freeze the post-update baseline.
-- Never merge unverified or incompatible updates blindly. An update that cannot safely land is an explicit blocker until fixed or the Maintainer explicitly decides its documented exclusion; remaining unresolved updates do not silently count as done.
-- Record PRs, merged SHAs, exact checks and any explicit exclusion. Keep subsequent Renovate arrivals in the normal intake; candidate-time changes go back through affected qualification.
+**Original title:** v0.8.3 · Release start: integrate Renovate updates before feature work
 
-## Required checks
+## Dependencies
 
-Existing trusted dependency/lockfile/build/security/compatibility checks by impact; native tests only for uniquely uncovered risks. No automatic full matrix.
+### Original published links
 
-## Dependencies and file ownership
+- **State:** waiting
+- **Release:** [v0.8.x](../releases/v0.8.x.md) (v0.8.3)
+- **Depends on:** [t-20261017-release-0-8-3-cleanup](t-20261017-release-0-8-3-cleanup.md)
+- **Required by:** [core-316](core-316-kubernetes-observability-diagnostics-evidence.md), [t-20261017-release-0-8-3-prepare](t-20261017-release-0-8-3-prepare.md)
+- **Owner:** unassigned
+- **Priority:** high
+- **PRs:** none
+- **Source:**
+
+### Dependencies and file ownership
 
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#updates). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
-## Handoff
+## Acceptance criteria
+
+### Scope and acceptance
+
+- [ ] AC-001 — Immediately inventory all open Renovate PRs, dependency-dashboard entries, grouped updates and lockfile/container/action/toolchain pins in all four product repositories; include this plan repository when applicable.
+- [ ] AC-002 — Process and integrate all applicable pending updates first through product PR review and sufficient targeted checks. Resolve stale bases, conflicts, grouped/superseded PRs and actual failures; then freeze the post-update baseline.
+- [ ] AC-003 — Never merge unverified or incompatible updates blindly. An update that cannot safely land is an explicit blocker until fixed or the Maintainer explicitly decides its documented exclusion; remaining unresolved updates do not silently count as done.
+- [ ] AC-004 — Record PRs, merged SHAs, exact checks and any explicit exclusion. Keep subsequent Renovate arrivals in the normal intake; candidate-time changes go back through affected qualification.
+
+## Tests and verification
+
+### Required checks
+
+Existing trusted dependency/lockfile/build/security/compatibility checks by impact; native tests only for uniquely uncovered risks. No automatic full matrix.
+
+## Implementation and evidence
+
+### Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "t-20261017-release-0-8-3-updates"
+card_number: "0803-006"
+project: "baseharbor"
+card_short_title: "integrate Renovate updates"
+type: "release"
+areas: ["release"]
+iteration: null
+card_kind: "gate"
+release: "v0.8.x"
+version: "v0.8.3"
+parent: "v0.8.x"
+owner: null
+kanban_status: "planned"
+kanban_lane: "waiting"
+priority: "high"
+depends_on: ["t-20261017-release-0-8-3-cleanup"]
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-demo","display_name":"mcpdev80/baseharbor-demo"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-console","display_name":"mcpdev80/baseharbor-console"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-node-connector","display_name":"mcpdev80/baseharbor-node-connector"}]
+prs: []
+sources: []
+early: false
+blocker: null
+wait_reason: "Unaccepted prerequisites in the published BaseHarbor plan: t-20261017-release-0-8-3-cleanup"
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"t-20261017-release-0-8-3-updates","card_number":"0803-006","card_short_title":"integrate Renovate updates","type":"maintenance","areas":["release"],"release":"v0.8.x","version":"v0.8.3","release_stage":"updates","parent":"v0.8.x","owner":"","kanban_lane":"planned","kanban_summary":"Complete dependency intake before feature development.","kanban_status":"planned","kanban_title":"0803-006 · integrate Renovate updates","priority":"high","depends_on":["t-20261017-release-0-8-3-cleanup"],"repos":["mcpdev80/baseharbor","mcpdev80/baseharbor-demo","mcpdev80/baseharbor-console","mcpdev80/baseharbor-node-connector"],"prs":[],"sources":[],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"a1142b389bdaa9825a151905a20c2784a15da28e9215bdac2d422b0f60d3d5a3"}
+-->

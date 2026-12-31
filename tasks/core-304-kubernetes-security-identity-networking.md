@@ -1,51 +1,16 @@
----
-id: core-304
-card_number: "0701-001"
-card_short_title: "implement security, identity"
-areas: [kubernetes]
-type: feature
-release: v0.7.x
-version: v0.7.1
-parent: v0.7.x
-owner: ""
-kanban_lane: planned
-kanban_summary: "Realize BaseHarbor security, workload identity and network-isolation semantics on Kubernetes while preserving namespace-only…"
-kanban_status: planned
-kanban_title: "0701-001 · implement security, identity"
-depends_on: [core-102, t-20261017-release-0-7-1-updates]
-repos: [mcpdev80/baseharbor]
-prs: []
-sources: ["mcpdev80/baseharbor#304"]
-source_updated: "2026-10-15T16:53:45Z"
-labels: [kind/feature, area/security, area/identity, area/kubernetes, area/networking]
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0701-001 — implement security, identity
 
-- [ ] core-304 · Kubernetes: implement security, identity and networking #task #release/v0-7-x #status/planned #view/waiting #board/planned #area/kubernetes #kind/feature
-    <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-102](core-102-kubernetes-namespace-scoped-runtime-foundation.md), [t-20261017-release-0-7-1-updates](t-20261017-release-0-7-1-updates.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.1)  
-**Depends on:** [core-102](core-102-kubernetes-namespace-scoped-runtime-foundation.md), [t-20261017-release-0-7-1-updates](t-20261017-release-0-7-1-updates.md)  
-**Required by:** [core-305](core-305-kubernetes-http-access-gateway-api.md), [core-306](core-306-kubernetes-namespaced-persistent-storage.md), [core-308](core-308-kubernetes-availability-guarantees.md), [core-309](core-309-tests-kubernetes-restricted-permissions.md), [core-310](core-310-acceptance-compose-to-kubernetes-portability.md)  
-**Owner:** unassigned  
-**Priority:** not set  
-**PRs:** none  
-**Source:** [baseharbor#304](https://github.com/mcpdev80/baseharbor/issues/304)
-<!-- /generated:links -->
+**Status:** planned / waiting · **Priority:** normal · **Release:** v0.7.x · **Iteration:** Unassigned
 
 ## Goal
 
 Realize BaseHarbor security, workload identity and network-isolation semantics on Kubernetes while preserving namespace-only operation.
 
-## Scope
+## Requirements and scope
+
+**Original title:** Kubernetes: implement security, identity and networking
+
+### Scope
 
 Carried over from the source with minimal editing (headings demoted, checkboxes turned into plain bullets).
 
@@ -166,27 +131,94 @@ BaseHarbor creates application Roles/RoleBindings only when a demonstrated workl
 
 Failure to create optional workload RBAC must affect only that workload capability.
 
-## Acceptance
+## Dependencies
 
-- Namespace-only Role/RoleBinding is sufficient for normal app lifecycle.
-- BaseHarbor operator identity and workload ServiceAccount are distinct.
-- Workloads without Kubernetes API needs receive no unnecessary token.
-- No normal-path dependency on `bind`, `escalate`, or `impersonate`.
-- Secret handling avoids unnecessary broad namespace-secret access.
-- Namespace isolation limits are documented honestly.
-- Default-deny + explicit binding connectivity works where supported.
-- Unsupported isolation fails clearly without broadening privileges.
-- CLI/JSON/MCP report the same security state.
-- Validation follows `docs/DEVELOPMENT_GUIDELINES.md`.
+### Original published links
 
-## Required checks
+- **State:** waiting
+- **Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.1)
+- **Depends on:** [core-102](core-102-kubernetes-namespace-scoped-runtime-foundation.md), [t-20261017-release-0-7-1-updates](t-20261017-release-0-7-1-updates.md)
+- **Required by:** [core-305](core-305-kubernetes-http-access-gateway-api.md), [core-306](core-306-kubernetes-namespaced-persistent-storage.md), [core-308](core-308-kubernetes-availability-guarantees.md), [core-309](core-309-tests-kubernetes-restricted-permissions.md), [core-310](core-310-acceptance-compose-to-kubernetes-portability.md)
+- **Owner:** unassigned
+- **Priority:** not set
+- **PRs:** none
+- **Source:** [baseharbor#304](https://github.com/mcpdev80/baseharbor/issues/304)
 
-- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`. The [standard pre-release gate](../releases/v0.5.x.md#standard-pre-release-gate) applies to this patch release.
-
-## Dependencies and file ownership
+### Dependencies and file ownership
 
 - Depends on core-102.
 
-## Handoff
+## Acceptance criteria
+
+### Acceptance
+
+- [ ] AC-001 — Namespace-only Role/RoleBinding is sufficient for normal app lifecycle.
+- [ ] AC-002 — BaseHarbor operator identity and workload ServiceAccount are distinct.
+- [ ] AC-003 — Workloads without Kubernetes API needs receive no unnecessary token.
+- [ ] AC-004 — No normal-path dependency on `bind`, `escalate`, or `impersonate`.
+- [ ] AC-005 — Secret handling avoids unnecessary broad namespace-secret access.
+- [ ] AC-006 — Namespace isolation limits are documented honestly.
+- [ ] AC-007 — Default-deny + explicit binding connectivity works where supported.
+- [ ] AC-008 — Unsupported isolation fails clearly without broadening privileges.
+- [ ] AC-009 — CLI/JSON/MCP report the same security state.
+- [ ] AC-010 — Validation follows `docs/DEVELOPMENT_GUIDELINES.md`.
+
+## Tests and verification
+
+### Required checks
+
+- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`. The [standard pre-release gate](../releases/v0.5.x.md#standard-pre-release-gate) applies to this patch release.
+
+## Implementation and evidence
+
+### Handoff
 
 - Not started (future release).
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "core-304"
+card_number: "0701-001"
+project: "baseharbor"
+card_short_title: "implement security, identity"
+type: "feature"
+areas: ["kubernetes"]
+iteration: null
+card_kind: "product"
+release: "v0.7.x"
+version: "v0.7.1"
+parent: "v0.7.x"
+owner: null
+kanban_status: "planned"
+kanban_lane: "waiting"
+priority: "normal"
+depends_on: ["core-102","t-20261017-release-0-7-1-updates"]
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"}]
+prs: []
+sources: [{"id":"SRC-001","kind":"forge","ref":"mcpdev80/baseharbor#304","uri":"https://github.com/mcpdev80/baseharbor/issues/304"}]
+early: false
+blocker: null
+wait_reason: "Unaccepted prerequisites in the published BaseHarbor plan: core-102, t-20261017-release-0-7-1-updates"
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-006":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-007":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-008":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-009":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-010":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"core-304","card_number":"0701-001","card_short_title":"implement security, identity","areas":["kubernetes"],"type":"feature","release":"v0.7.x","version":"v0.7.1","parent":"v0.7.x","owner":"","kanban_lane":"planned","kanban_summary":"Realize BaseHarbor security, workload identity and network-isolation semantics on Kubernetes while preserving namespace-only…","kanban_status":"planned","kanban_title":"0701-001 · implement security, identity","depends_on":["core-102","t-20261017-release-0-7-1-updates"],"repos":["mcpdev80/baseharbor"],"prs":[],"sources":["mcpdev80/baseharbor#304"],"source_updated":"2026-10-15T16:53:45Z","labels":["kind/feature","area/security","area/identity","area/kubernetes","area/networking"],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"9f9b06b7a4cde4513b0117f92490fb0da27a2a862f6c0f2bae639cbb28683277"}
+-->

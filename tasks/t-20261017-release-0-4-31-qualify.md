@@ -1,67 +1,99 @@
----
-id: t-20261017-release-0-4-31-qualify
-card_number: "0431-005"
-card_short_title: "complete required candidate"
-type: acceptance
-areas: [release]
-release: v0.4.31
-version: v0.4.31
-release_stage: qualify
-parent: v0.4.31
-owner: ""
-kanban_lane: planned
-kanban_summary: Obtain complete release-boundary validation for the frozen candidate.
-kanban_status: planned
-kanban_title: "0431-005 · complete required candidate"
-priority: normal
-depends_on: [t-20261017-release-0-4-31-prepare]
-repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
-prs: []
-sources: []
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0431-005 — complete required candidate
 
-- [ ] t-20261017-release-0-4-31-qualify · v0.4.31 · Pre-release: complete required candidate checks #task #release/v0-4-31 #status/planned #view/waiting #board/planned #area/release #kind/acceptance
-    <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-4-31-prepare](t-20261017-release-0-4-31-prepare.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.4.31](../releases/v0.4.31.md) (v0.4.31)  
-**Depends on:** [t-20261017-release-0-4-31-prepare](t-20261017-release-0-4-31-prepare.md)  
-**Required by:** [t-20261017-release-0-4-31-publish](t-20261017-release-0-4-31-publish.md)  
-**Owner:** unassigned  
-**Priority:** normal  
-**PRs:** none  
-**Source:** 
-<!-- /generated:links -->
+**Status:** planned / waiting · **Priority:** normal · **Release:** v0.4.31 · **Iteration:** Unassigned
 
 ## Goal
 
 Obtain complete release-boundary validation for the frozen candidate.
 
-## Scope and acceptance
+## Requirements and scope
 
-- Require accepted preparation and explicit Maintainer authorization for the complete pre-release. Record that authorization and exact candidate/ecosystem matrix before dispatch.
-- Use the existing pre-release workflow, canonical release requirements and original test owners. Inspect queued/running equivalent runs first; do not create a duplicate full run or a new proof system.
-- Fix demonstrated failures and rerun only the failed or affected checks during diagnosis. Normal job results determine success; no manifests, evidence reuse or completed-run/job re-verification.
-- Targeted/selected runs cover only their chosen scope. Complete validation executes every required test on the frozen ecosystem sources through normal workflow dependencies. No release-approved.json or other approval payload is required.
-- Deliver exact approval origin, candidate/consumer SHAs, complete coverage, accepted exceptions if any and remaining failures. Do not claim release-ready with required coverage missing. No promotion or tagging under this card.
+**Original title:** v0.4.31 · Pre-release: complete required candidate checks
 
-## Required checks
+## Dependencies
 
-Normal required-job result checks and actual Docker/rootless Podman/consumer test execution. Not-required is justified, never synthetic PASS; no repeat whole matrix merely because one gate failed.
+### Original published links
 
-## Dependencies and file ownership
+- **State:** waiting
+- **Release:** [v0.4.31](../releases/v0.4.31.md) (v0.4.31)
+- **Depends on:** [t-20261017-release-0-4-31-prepare](t-20261017-release-0-4-31-prepare.md)
+- **Required by:** [t-20261017-release-0-4-31-publish](t-20261017-release-0-4-31-publish.md)
+- **Owner:** unassigned
+- **Priority:** normal
+- **PRs:** none
+- **Source:**
+
+### Dependencies and file ownership
 
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#qualify). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
-## Handoff
+## Acceptance criteria
+
+### Scope and acceptance
+
+- [ ] AC-001 — Require accepted preparation and explicit Maintainer authorization for the complete pre-release. Record that authorization and exact candidate/ecosystem matrix before dispatch.
+- [ ] AC-002 — Use the existing pre-release workflow, canonical release requirements and original test owners. Inspect queued/running equivalent runs first; do not create a duplicate full run or a new proof system.
+- [ ] AC-003 — Fix demonstrated failures and rerun only the failed or affected checks during diagnosis. Normal job results determine success; no manifests, evidence reuse or completed-run/job re-verification.
+- [ ] AC-004 — Targeted/selected runs cover only their chosen scope. Complete validation executes every required test on the frozen ecosystem sources through normal workflow dependencies. No release-approved.json or other approval payload is required.
+- [ ] AC-005 — Deliver exact approval origin, candidate/consumer SHAs, complete coverage, accepted exceptions if any and remaining failures. Do not claim release-ready with required coverage missing. No promotion or tagging under this card.
+
+## Tests and verification
+
+### Required checks
+
+Normal required-job result checks and actual Docker/rootless Podman/consumer test execution. Not-required is justified, never synthetic PASS; no repeat whole matrix merely because one gate failed.
+
+## Implementation and evidence
+
+### Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "t-20261017-release-0-4-31-qualify"
+card_number: "0431-005"
+project: "baseharbor"
+card_short_title: "complete required candidate"
+type: "gate"
+areas: ["release"]
+iteration: null
+card_kind: "gate"
+release: "v0.4.31"
+version: "v0.4.31"
+parent: "v0.4.31"
+owner: null
+kanban_status: "planned"
+kanban_lane: "waiting"
+priority: "normal"
+depends_on: ["t-20261017-release-0-4-31-prepare"]
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-demo","display_name":"mcpdev80/baseharbor-demo"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-console","display_name":"mcpdev80/baseharbor-console"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-node-connector","display_name":"mcpdev80/baseharbor-node-connector"}]
+prs: []
+sources: []
+early: false
+blocker: null
+wait_reason: "Unaccepted prerequisites in the published BaseHarbor plan: t-20261017-release-0-4-31-prepare"
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"t-20261017-release-0-4-31-qualify","card_number":"0431-005","card_short_title":"complete required candidate","type":"acceptance","areas":["release"],"release":"v0.4.31","version":"v0.4.31","release_stage":"qualify","parent":"v0.4.31","owner":"","kanban_lane":"planned","kanban_summary":"Obtain complete release-boundary validation for the frozen candidate.","kanban_status":"planned","kanban_title":"0431-005 · complete required candidate","priority":"normal","depends_on":["t-20261017-release-0-4-31-prepare"],"repos":["mcpdev80/baseharbor","mcpdev80/baseharbor-demo","mcpdev80/baseharbor-console","mcpdev80/baseharbor-node-connector"],"prs":[],"sources":[],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"5b30f5714fd1abc4758dd9cde1914d7c6849bb183271a45d7b23d0c42c105989"}
+-->

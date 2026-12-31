@@ -111,6 +111,12 @@ def problems(vault):
 
 def set_dependencies(path, dependencies):
     text = path.read_text(encoding='utf-8')
+    from studio_cards import is_studio, parse
+    if is_studio(text):
+        meta, _ = parse(text)
+        if sorted(set(dependencies)) == sorted(meta['depends_on']):
+            return  # Idempotent synchronization; preserve the exact v1 document.
+        raise ValueError(f'{path}: use the reviewed Studio v1 edit path for changed dependencies')
     value = 'depends_on: [' + ', '.join(sorted(set(dependencies))) + ']'
     new, count = re.subn(r'^depends_on:.*$', value, text, count=1, flags=re.M)
     if count != 1:
