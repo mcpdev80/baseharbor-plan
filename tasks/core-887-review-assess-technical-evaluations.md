@@ -1,46 +1,16 @@
----
-id: core-887
-areas: [quality]
-type: review
-release: backlog
-version: ""
-parent: ""
-owner: ""
-kanban_lane: backlog
-kanban_summary: "Keep the two technical evaluations supplied on 2026-10-14 and our assessment of them on record, so their claims can be checked…"
-kanban_status: backlog
-kanban_title: "Review: assess technical project evaluations"
-depends_on: []
-repos: [mcpdev80/baseharbor]
-prs: []
-sources: ["mcpdev80/baseharbor#887"]
-source_updated: "2026-10-15T16:49:00Z"
-labels: [kind/meta, area/evidence, status/backlog]
-blocker: ""
-resolution: ""
-evidence: []
----
+# core-887 — assess technical project
 
-- [ ] core-887 · Review: assess technical project evaluations #task #release/backlog #status/backlog #view/backlog #area/quality #kind/review
-    <!-- generated:card -->
-    **Owner:** unassigned  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** backlog  
-**Release:** [backlog](../releases/backlog.md)  
-**Depends on:** none  
-**Owner:** unassigned  
-**Priority:** not set  
-**PRs:** none  
-**Source:** [baseharbor#887](https://github.com/mcpdev80/baseharbor/issues/887)
-<!-- /generated:links -->
+**Status:** planned / backlog · **Priority:** normal · **Release:** Unassigned · **Iteration:** Unassigned
 
 ## Goal
 
 Keep the two technical evaluations supplied on 2026-10-14 and our assessment of them on record, so their claims can be checked later. This is review/planning material: no release approval and no automatic extension of any release scope. The original evaluations are not independently reproduced audit results.
 
-## Scope
+## Requirements and scope
+
+**Original title:** Review: assess technical project evaluations
+
+### Scope
 
 ### Assessment of the evaluations
 
@@ -69,27 +39,93 @@ Do not average the scores. Rate architecture quality, evidenced implementation q
 
 Archived unchanged in the [source snapshot](../migration/source-snapshot/baseharbor/887.json) (German). Their numbers, source markers, ratings and recommendations remain statements of the respective evaluation, not confirmed project facts. They are not maintained planning text and are therefore not translated.
 
-## Acceptance
+## Dependencies
 
-Review after stabilization, prioritized:
-- Check claims against exact code/consumer SHAs; separate finding, interpretation and unconfirmed assumption.
-- Assess quality scans/vulnerability checks with a traceable baseline and proportionate CI gating.
-- Measure coverage transparently first; derive sensible thresholds from risk and test quality.
-- Check TLS readiness, trust verification and READY semantics against real consumers and negative tests.
-- Check supply-chain protection (image/action pins, attestations and installer verification) on the then-current state.
-- Measure domain logic in `cmd/baha` against concrete coupling/maintenance problems; small justified extractions instead of a blanket architecture/CLI-framework rebuild.
-- Align platform, compatibility, resource and marketing statements with each other.
-- Organize independent reviews and a few real developer onboardings; observe reproducibility, onboarding and value.
-- Assess market position and, where relevant, score interoperability against concrete target groups/use cases, not star counts alone.
+### Original published links
 
-## Required checks
+- **State:** backlog
+- **Release:** [backlog](../releases/backlog.md)
+- **Depends on:** none
+- **Owner:** unassigned
+- **Priority:** not set
+- **PRs:** none
+- **Source:** [baseharbor#887](https://github.com/mcpdev80/baseharbor/issues/887)
 
-- None until scheduled.
-
-## Dependencies and file ownership
+### Dependencies and file ownership
 
 - Unscheduled (`status/backlog`). Overlaps with core-862 (quality) and core-903 (security); do not duplicate.
 
-## Handoff
+## Acceptance criteria
+
+### Acceptance
+
+Review after stabilization, prioritized:
+- [ ] AC-001 — Check claims against exact code/consumer SHAs; separate finding, interpretation and unconfirmed assumption.
+- [ ] AC-002 — Assess quality scans/vulnerability checks with a traceable baseline and proportionate CI gating.
+- [ ] AC-003 — Measure coverage transparently first; derive sensible thresholds from risk and test quality.
+- [ ] AC-004 — Check TLS readiness, trust verification and READY semantics against real consumers and negative tests.
+- [ ] AC-005 — Check supply-chain protection (image/action pins, attestations and installer verification) on the then-current state.
+- [ ] AC-006 — Measure domain logic in `cmd/baha` against concrete coupling/maintenance problems; small justified extractions instead of a blanket architecture/CLI-framework rebuild.
+- [ ] AC-007 — Align platform, compatibility, resource and marketing statements with each other.
+- [ ] AC-008 — Organize independent reviews and a few real developer onboardings; observe reproducibility, onboarding and value.
+- [ ] AC-009 — Assess market position and, where relevant, score interoperability against concrete target groups/use cases, not star counts alone.
+
+## Tests and verification
+
+### Required checks
+
+- None until scheduled.
+
+## Implementation and evidence
+
+### Handoff
 
 - Not scheduled. Per #155 this is review/backlog material, not automatic release scope.
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "core-887"
+card_number: "core-887"
+project: "baseharbor"
+card_short_title: "assess technical project"
+type: "test"
+areas: ["quality"]
+iteration: null
+card_kind: "evidence"
+release: null
+version: null
+parent: null
+owner: null
+kanban_status: "planned"
+kanban_lane: "backlog"
+priority: "normal"
+depends_on: []
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"}]
+prs: []
+sources: [{"id":"SRC-001","kind":"forge","ref":"mcpdev80/baseharbor#887","uri":"https://github.com/mcpdev80/baseharbor/issues/887"}]
+early: false
+blocker: null
+wait_reason: null
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-006":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-007":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-008":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-009":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"core-887","areas":["quality"],"type":"review","release":"backlog","version":"","parent":"","owner":"","kanban_lane":"backlog","kanban_summary":"Keep the two technical evaluations supplied on 2026-10-14 and our assessment of them on record, so their claims can be checked…","kanban_status":"backlog","kanban_title":"Review: assess technical project evaluations","depends_on":[],"repos":["mcpdev80/baseharbor"],"prs":[],"sources":["mcpdev80/baseharbor#887"],"source_updated":"2026-10-15T16:49:00Z","labels":["kind/meta","area/evidence","status/backlog"],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"2e5eb4b2893ae665649cbd9be2d9bf3e6fca862a5cb51377f859e17e27bc6ad3"}
+-->

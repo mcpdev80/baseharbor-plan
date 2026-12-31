@@ -1,41 +1,6 @@
----
-id: core-181
-areas: [delivery]
-type: feature
-release: backlog
-version: ""
-parent: core-209
-owner: ""
-kanban_lane: backlog
-kanban_summary: Make BaseHarbor fully usable in disconnected/air-gapped and enterprise environments where all container images and future…
-kanban_status: backlog
-kanban_title: "Distribution: air gap and private OCI registries"
-depends_on: []
-repos: [mcpdev80/baseharbor]
-prs: []
-sources: ["mcpdev80/baseharbor#181"]
-source_updated: "2026-10-15T16:54:24Z"
-labels: [kind/feature, area/security, area/artifacts, status/backlog]
-blocker: ""
-resolution: ""
-evidence: []
----
+# core-181 — air gap and private OCI
 
-- [ ] core-181 · Distribution: air gap and private OCI registries #task #release/backlog #status/backlog #view/backlog #area/delivery #kind/feature
-    <!-- generated:card -->
-    **Owner:** unassigned  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** backlog  
-**Release:** [backlog](../releases/backlog.md)  
-**Parent:** [core-209](../epics/core-209-future-capabilities-integrations.md)  
-**Depends on:** none  
-**Owner:** unassigned  
-**Priority:** not set  
-**PRs:** none  
-**Source:** [baseharbor#181](https://github.com/mcpdev80/baseharbor/issues/181)
-<!-- /generated:links -->
+**Status:** planned / backlog · **Priority:** normal · **Release:** Unassigned · **Iteration:** Unassigned
 
 ## Goal
 
@@ -43,7 +8,11 @@ Make BaseHarbor fully usable in disconnected/air-gapped and enterprise environme
 
 This must be a deployment/distribution concern, not application intent.
 
-## Scope
+## Requirements and scope
+
+**Original title:** Distribution: air gap and private OCI registries
+
+### Scope
 
 Carried over from the source with minimal editing (headings demoted, checkboxes turned into plain bullets).
 
@@ -301,27 +270,94 @@ Rules:
 
 This rule is architecture-wide and must be reused by provider integrations instead of introducing capability-specific placement variables or parallel scope models.
 
-## Acceptance
+## Dependencies
 
-- BaseHarbor can bootstrap and run with outbound Internet registry access disabled.
-- All BaseHarbor control-plane/runtime/provider images can be served from a private standards-compliant OCI registry.
-- Nexus and Artifactory require no product-specific BaseHarbor code beyond generic OCI registry support.
-- Registry policy can remap upstream image references without modifying `baseharbor.yaml`.
-- Strict air-gap mode never silently falls back to public registries.
-- Missing artifacts fail during preflight before runtime/application mutation.
-- Private registry credentials and CA material stay outside portable application intent.
-- Digest-pinned offline bundle export/import is reproducible and auditable.
-- Future external provider OCI artifacts use the same mechanism.
-- Architecture is reusable by CLI, future Web UI/API and Kubernetes/OpenShift Operator.
+### Original published links
 
-## Required checks
+- **State:** backlog
+- **Release:** [backlog](../releases/backlog.md)
+- **Parent:** [core-209](../epics/core-209-future-capabilities-integrations.md)
+- **Depends on:** none
+- **Owner:** unassigned
+- **Priority:** not set
+- **PRs:** none
+- **Source:** [baseharbor#181](https://github.com/mcpdev80/baseharbor/issues/181)
 
-- To be defined when scheduled.
-
-## Dependencies and file ownership
+### Dependencies and file ownership
 
 - Unscheduled (`status/backlog`). Referenced source issues: none.
 
-## Handoff
+## Acceptance criteria
+
+### Acceptance
+
+- [ ] AC-001 — BaseHarbor can bootstrap and run with outbound Internet registry access disabled.
+- [ ] AC-002 — All BaseHarbor control-plane/runtime/provider images can be served from a private standards-compliant OCI registry.
+- [ ] AC-003 — Nexus and Artifactory require no product-specific BaseHarbor code beyond generic OCI registry support.
+- [ ] AC-004 — Registry policy can remap upstream image references without modifying `baseharbor.yaml`.
+- [ ] AC-005 — Strict air-gap mode never silently falls back to public registries.
+- [ ] AC-006 — Missing artifacts fail during preflight before runtime/application mutation.
+- [ ] AC-007 — Private registry credentials and CA material stay outside portable application intent.
+- [ ] AC-008 — Digest-pinned offline bundle export/import is reproducible and auditable.
+- [ ] AC-009 — Future external provider OCI artifacts use the same mechanism.
+- [ ] AC-010 — Architecture is reusable by CLI, future Web UI/API and Kubernetes/OpenShift Operator.
+
+## Tests and verification
+
+### Required checks
+
+- To be defined when scheduled.
+
+## Implementation and evidence
+
+### Handoff
 
 - Not scheduled.
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "core-181"
+card_number: "core-181"
+project: "baseharbor"
+card_short_title: "air gap and private OCI"
+type: "feature"
+areas: ["delivery"]
+iteration: null
+card_kind: "product"
+release: null
+version: null
+parent: "core-209"
+owner: null
+kanban_status: "planned"
+kanban_lane: "backlog"
+priority: "normal"
+depends_on: []
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"}]
+prs: []
+sources: [{"id":"SRC-001","kind":"forge","ref":"mcpdev80/baseharbor#181","uri":"https://github.com/mcpdev80/baseharbor/issues/181"}]
+early: false
+blocker: null
+wait_reason: null
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-006":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-007":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-008":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-009":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-010":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"core-181","areas":["delivery"],"type":"feature","release":"backlog","version":"","parent":"core-209","owner":"","kanban_lane":"backlog","kanban_summary":"Make BaseHarbor fully usable in disconnected/air-gapped and enterprise environments where all container images and future…","kanban_status":"backlog","kanban_title":"Distribution: air gap and private OCI registries","depends_on":[],"repos":["mcpdev80/baseharbor"],"prs":[],"sources":["mcpdev80/baseharbor#181"],"source_updated":"2026-10-15T16:54:24Z","labels":["kind/feature","area/security","area/artifacts","status/backlog"],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"30ab61f6d095a603f5446fb4b2f673fd030ca6f5532a8e44927c727028003717"}
+-->

@@ -1,47 +1,16 @@
----
-id: core-886
-areas: [platform]
-type: feature
-release: backlog
-version: ""
-parent: core-818
-owner: ""
-kanban_lane: backlog
-kanban_summary: ""
-kanban_status: backlog
-kanban_title: "macOS: Keychain trust and developer remote access"
-depends_on: []
-repos: [mcpdev80/baseharbor]
-prs: []
-sources: ["mcpdev80/baseharbor#886"]
-source_updated: "2026-10-15T16:49:06Z"
-labels: [kind/feature, area/security, area/compatibility, status/backlog]
-blocker: ""
-resolution: ""
-evidence: []
----
+# core-886 — Keychain trust and developer
 
-- [ ] core-886 · macOS: Keychain trust and developer remote access #task #release/backlog #status/backlog #view/backlog #area/platform #kind/feature
-    <!-- generated:card -->
-    **Owner:** unassigned  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** backlog  
-**Release:** [backlog](../releases/backlog.md)  
-**Parent:** [core-818](../epics/core-818-host-platforms.md)  
-**Depends on:** none  
-**Owner:** unassigned  
-**Priority:** not set  
-**PRs:** none  
-**Source:** [baseharbor#886](https://github.com/mcpdev80/baseharbor/issues/886)
-<!-- /generated:links -->
+**Status:** planned / backlog · **Priority:** normal · **Release:** Unassigned · **Iteration:** Unassigned
 
 ## Goal
 
+None recorded.
 
+## Requirements and scope
 
-## Scope
+**Original title:** macOS: Keychain trust and developer remote access
+
+### Scope
 
 Carried over from the source with minimal editing (headings demoted, checkboxes turned into plain bullets).
 
@@ -71,20 +40,87 @@ In v0.4.29 macOS host trust stays **manual and honest**: `baha trust export` plu
 
 - Enrollment/import, mTLS, rotation, revocation and offboarding using the existing Core/Node authority. Credential material in protected owner storage; Keychain storage only if the existing protected-owner semantics are preserved.
 
-## Acceptance
+## Dependencies
 
-- Keychain trust install/verify/remove with fingerprint ownership; non-interactive behavior typed.
-- Real Dev Remote macOS journey on an exact SHA (self-hosted runner).
-- Support matrix updated only from evidence.
+### Original published links
 
-## Required checks
+- **State:** backlog
+- **Release:** [backlog](../releases/backlog.md)
+- **Parent:** [core-818](../epics/core-818-host-platforms.md)
+- **Depends on:** none
+- **Owner:** unassigned
+- **Priority:** not set
+- **PRs:** none
+- **Source:** [baseharbor#886](https://github.com/mcpdev80/baseharbor/issues/886)
 
-- To be defined when scheduled.
-
-## Dependencies and file ownership
+### Dependencies and file ownership
 
 - Unscheduled (`status/backlog`). Referenced source issues: none.
 
-## Handoff
+## Acceptance criteria
+
+### Acceptance
+
+- [ ] AC-001 — Keychain trust install/verify/remove with fingerprint ownership; non-interactive behavior typed.
+- [ ] AC-002 — Real Dev Remote macOS journey on an exact SHA (self-hosted runner).
+- [ ] AC-003 — Support matrix updated only from evidence.
+
+## Tests and verification
+
+### Required checks
+
+- To be defined when scheduled.
+
+## Implementation and evidence
+
+### Handoff
 
 - Not scheduled.
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "core-886"
+card_number: "core-886"
+project: "baseharbor"
+card_short_title: "Keychain trust and developer"
+type: "feature"
+areas: ["platform"]
+iteration: null
+card_kind: "product"
+release: null
+version: null
+parent: "core-818"
+owner: null
+kanban_status: "planned"
+kanban_lane: "backlog"
+priority: "normal"
+depends_on: []
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"}]
+prs: []
+sources: [{"id":"SRC-001","kind":"forge","ref":"mcpdev80/baseharbor#886","uri":"https://github.com/mcpdev80/baseharbor/issues/886"}]
+early: false
+blocker: null
+wait_reason: null
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"core-886","areas":["platform"],"type":"feature","release":"backlog","version":"","parent":"core-818","owner":"","kanban_lane":"backlog","kanban_summary":"","kanban_status":"backlog","kanban_title":"macOS: Keychain trust and developer remote access","depends_on":[],"repos":["mcpdev80/baseharbor"],"prs":[],"sources":["mcpdev80/baseharbor#886"],"source_updated":"2026-10-15T16:49:06Z","labels":["kind/feature","area/security","area/compatibility","status/backlog"],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"642bc02f1c8599d2db9650ec9349a9617340f2f399b321bd4e7706c06ed04a8d"}
+-->

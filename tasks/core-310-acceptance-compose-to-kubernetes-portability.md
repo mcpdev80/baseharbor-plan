@@ -1,51 +1,16 @@
----
-id: core-310
-card_number: "0707-001"
-card_short_title: "verify Compose-to-Kubernetes"
-areas: [acceptance]
-type: acceptance
-release: v0.7.x
-version: v0.7.7
-parent: v0.7.x
-owner: ""
-kanban_lane: planned
-kanban_summary: "Close v0.7 by proving that the same portable BaseHarbor application contract runs on Compose and Kubernetes, including a…"
-kanban_status: planned
-kanban_title: "0707-001 · verify Compose-to-Kubernetes"
-depends_on: [core-102, core-304, core-305, core-306, core-307, core-308, core-309, t-20261017-release-0-7-7-updates]
-repos: [mcpdev80/baseharbor]
-prs: []
-sources: ["mcpdev80/baseharbor#310"]
-source_updated: "2026-10-15T16:53:08Z"
-labels: [kind/acceptance, area/runtime, area/kubernetes, area/compatibility]
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0707-001 — verify Compose-to-Kubernetes
 
-- [ ] core-310 · Acceptance: verify Compose-to-Kubernetes portability #task #release/v0-7-x #status/planned #view/waiting #board/planned #area/acceptance #kind/acceptance
-    <!-- generated:card -->
-    **Owner:** unassigned  
-    **Waiting for prerequisites**  
-    **Needs:** [core-102](core-102-kubernetes-namespace-scoped-runtime-foundation.md), [core-304](core-304-kubernetes-security-identity-networking.md), [core-305](core-305-kubernetes-http-access-gateway-api.md), [core-306](core-306-kubernetes-namespaced-persistent-storage.md), [core-307](core-307-kubernetes-stateful-workloads.md), [core-308](core-308-kubernetes-availability-guarantees.md), [core-309](core-309-tests-kubernetes-restricted-permissions.md), [t-20261017-release-0-7-7-updates](t-20261017-release-0-7-7-updates.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.7)  
-**Depends on:** [core-102](core-102-kubernetes-namespace-scoped-runtime-foundation.md), [core-304](core-304-kubernetes-security-identity-networking.md), [core-305](core-305-kubernetes-http-access-gateway-api.md), [core-306](core-306-kubernetes-namespaced-persistent-storage.md), [core-307](core-307-kubernetes-stateful-workloads.md), [core-308](core-308-kubernetes-availability-guarantees.md), [core-309](core-309-tests-kubernetes-restricted-permissions.md), [t-20261017-release-0-7-7-updates](t-20261017-release-0-7-7-updates.md)  
-**Required by:** [core-313](core-313-kubernetes-complete-app-lifecycle.md), [core-325](core-325-delivery-delegated-deployment-gitops.md)  
-**Owner:** unassigned  
-**Priority:** not set  
-**PRs:** none  
-**Source:** [baseharbor#310](https://github.com/mcpdev80/baseharbor/issues/310)
-<!-- /generated:links -->
+**Status:** planned / waiting · **Priority:** normal · **Release:** v0.7.x · **Iteration:** Unassigned
 
 ## Goal
 
 Close v0.7 by proving that the same portable BaseHarbor application contract runs on Compose and Kubernetes, including a Kubernetes deployment where BaseHarbor has only namespaced permissions.
 
-## Scope
+## Requirements and scope
+
+**Original title:** Acceptance: verify Compose-to-Kubernetes portability
+
+### Scope
 
 Carried over from the source with minimal editing (headings demoted, checkboxes turned into plain bullets).
 
@@ -179,32 +144,99 @@ The next v0.7 step (#325) proves the independent Delivery Provider boundary with
 
 The standard rules for existing platform-named target scopes apply (see [v0.5.x](../releases/v0.5.x.md#rules), "Existing target scope semantics"): the runtime interprets the scope as the existing namespace, BaseHarbor never renames/recreates/deletes a platform-owned namespace, ownership is tracked below namespace level, and destroy removes only BaseHarbor-owned resources.
 
-## Acceptance
+## Dependencies
 
-- Normal direct Kubernetes lifecycle uses native Go Kubernetes API clients, not kubectl/Helm/shell fallbacks.
-- Compose-to-Kubernetes portability boundaries are enforced continuously by repository/CI tests.
-- The initial supported Kubernetes API/resource window is explicitly documented and intentionally minimal.
-- The shared lifecycle core remains usable by a future Operator control surface without duplicated lifecycle business logic.
-- An arbitrary pre-existing target scope such as `r2-4b-dt-test` can be selected without changing portable application intent.
-- Destroy never deletes a platform/external target scope itself; it removes only BaseHarbor-owned resources within it.
-- Same portable application contract works on Compose and Kubernetes.
-- Kubernetes proof includes namespace-only credentials.
-- Platform-owned resources remain deployment/runtime state.
-- Supported lifecycle completes without cluster-admin.
-- Missing optional cluster visibility does not break unrelated lifecycle operations.
-- CLI/JSON/MCP expose the same semantic truth.
-- Generic agent works without raw `kubectl` fallback.
-- Remaining gaps are explicitly deferred to v0.8 Kubernetes Complete.
-- Exact-head acceptance is captured economically.
+### Original published links
 
-## Required checks
+- **State:** waiting
+- **Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.7)
+- **Depends on:** [core-102](core-102-kubernetes-namespace-scoped-runtime-foundation.md), [core-304](core-304-kubernetes-security-identity-networking.md), [core-305](core-305-kubernetes-http-access-gateway-api.md), [core-306](core-306-kubernetes-namespaced-persistent-storage.md), [core-307](core-307-kubernetes-stateful-workloads.md), [core-308](core-308-kubernetes-availability-guarantees.md), [core-309](core-309-tests-kubernetes-restricted-permissions.md), [t-20261017-release-0-7-7-updates](t-20261017-release-0-7-7-updates.md)
+- **Required by:** [core-313](core-313-kubernetes-complete-app-lifecycle.md), [core-325](core-325-delivery-delegated-deployment-gitops.md)
+- **Owner:** unassigned
+- **Priority:** not set
+- **PRs:** none
+- **Source:** [baseharbor#310](https://github.com/mcpdev80/baseharbor/issues/310)
 
-- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`. The [standard pre-release gate](../releases/v0.5.x.md#standard-pre-release-gate) applies to this patch release.
-
-## Dependencies and file ownership
+### Dependencies and file ownership
 
 - Depends on core-102, core-304, core-305, core-306, core-307, core-308, core-309.
 
-## Handoff
+## Acceptance criteria
+
+### Acceptance
+
+- [ ] AC-001 — Normal direct Kubernetes lifecycle uses native Go Kubernetes API clients, not kubectl/Helm/shell fallbacks.
+- [ ] AC-002 — Compose-to-Kubernetes portability boundaries are enforced continuously by repository/CI tests.
+- [ ] AC-003 — The initial supported Kubernetes API/resource window is explicitly documented and intentionally minimal.
+- [ ] AC-004 — The shared lifecycle core remains usable by a future Operator control surface without duplicated lifecycle business logic.
+- [ ] AC-005 — An arbitrary pre-existing target scope such as `r2-4b-dt-test` can be selected without changing portable application intent.
+- [ ] AC-006 — Destroy never deletes a platform/external target scope itself; it removes only BaseHarbor-owned resources within it.
+- [ ] AC-007 — Same portable application contract works on Compose and Kubernetes.
+- [ ] AC-008 — Kubernetes proof includes namespace-only credentials.
+- [ ] AC-009 — Platform-owned resources remain deployment/runtime state.
+- [ ] AC-010 — Supported lifecycle completes without cluster-admin.
+- [ ] AC-011 — Missing optional cluster visibility does not break unrelated lifecycle operations.
+- [ ] AC-012 — CLI/JSON/MCP expose the same semantic truth.
+- [ ] AC-013 — Generic agent works without raw `kubectl` fallback.
+- [ ] AC-014 — Remaining gaps are explicitly deferred to v0.8 Kubernetes Complete.
+- [ ] AC-015 — Exact-head acceptance is captured economically.
+
+## Tests and verification
+
+### Required checks
+
+- Economical validation per `docs/DEVELOPMENT_GUIDELINES.md`. The [standard pre-release gate](../releases/v0.5.x.md#standard-pre-release-gate) applies to this patch release.
+
+## Implementation and evidence
+
+### Handoff
 
 - Not started (future release).
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "core-310"
+card_number: "0707-001"
+project: "baseharbor"
+card_short_title: "verify Compose-to-Kubernetes"
+type: "gate"
+areas: ["acceptance"]
+iteration: null
+card_kind: "gate"
+release: "v0.7.x"
+version: "v0.7.7"
+parent: "v0.7.x"
+owner: null
+kanban_status: "planned"
+kanban_lane: "waiting"
+priority: "normal"
+depends_on: ["core-102","core-304","core-305","core-306","core-307","core-308","core-309","t-20261017-release-0-7-7-updates"]
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"}]
+prs: []
+sources: [{"id":"SRC-001","kind":"forge","ref":"mcpdev80/baseharbor#310","uri":"https://github.com/mcpdev80/baseharbor/issues/310"}]
+early: false
+blocker: null
+wait_reason: "Unaccepted prerequisites in the published BaseHarbor plan: core-102, core-304, core-305, core-306, core-307, core-308, core-309, t-20261017-release-0-7-7-updates"
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-006":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-007":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-008":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-009":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-010":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-011":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-012":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-013":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-014":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-015":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"core-310","card_number":"0707-001","card_short_title":"verify Compose-to-Kubernetes","areas":["acceptance"],"type":"acceptance","release":"v0.7.x","version":"v0.7.7","parent":"v0.7.x","owner":"","kanban_lane":"planned","kanban_summary":"Close v0.7 by proving that the same portable BaseHarbor application contract runs on Compose and Kubernetes, including a…","kanban_status":"planned","kanban_title":"0707-001 · verify Compose-to-Kubernetes","depends_on":["core-102","core-304","core-305","core-306","core-307","core-308","core-309","t-20261017-release-0-7-7-updates"],"repos":["mcpdev80/baseharbor"],"prs":[],"sources":["mcpdev80/baseharbor#310"],"source_updated":"2026-10-15T16:53:08Z","labels":["kind/acceptance","area/runtime","area/kubernetes","area/compatibility"],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"45c42e8c3cfccd390987dfc38d2e027acc41ce46696eee023a3bc3d34c0a9bcd"}
+-->

@@ -8,6 +8,7 @@ import re
 import subprocess
 import sys
 
+from studio_cards import is_studio
 from plan import CLOSED, SOURCE_REF, Vault, dump_value, open_followups, owner_hold, render
 
 STATUSES = {"Planned": "planned", "In Progress": "active", "Review": "review",
@@ -47,6 +48,8 @@ def check_completion(vault, card):
 
 
 def update_note(text, fields):
+    if is_studio(text):
+        raise ValueError("Studio v1 cards require the validated Studio transition/publish path; legacy writer refused")
     boundary = text.index("\n---\n", 4)
     header, body = text[:boundary], text[boundary:]
     for key, value in fields.items():

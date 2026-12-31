@@ -1,68 +1,100 @@
----
-id: t-20261017-release-0-5-3-publish
-card_number: "0503-004"
-card_short_title: "promote the validated"
-type: acceptance
-areas: [release]
-release: v0.5.x
-version: v0.5.3
-release_stage: publish
-parent: v0.5.x
-owner: ""
-kanban_lane: planned
-kanban_summary: Promote only approved content and provide the complete exact tagging command to the Maintainer.
-kanban_status: planned
-kanban_title: "0503-004 · promote the validated"
-priority: normal
-depends_on: [t-20261017-release-0-5-3-qualify]
-repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
-prs: []
-sources: []
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0503-004 — promote the validated
 
-- [ ] t-20261017-release-0-5-3-publish · v0.5.3 · Release: promote the validated candidate and deliver exact tagging commands #task #release/v0-5-x #status/planned #view/waiting #board/planned #area/release #kind/acceptance
-    <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** normal  
-    **Waiting for prerequisites**  
-    **Needs:** [t-20261017-release-0-5-3-qualify](t-20261017-release-0-5-3-qualify.md)  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** waiting  
-**Release:** [v0.5.x](../releases/v0.5.x.md) (v0.5.3)  
-**Depends on:** [t-20261017-release-0-5-3-qualify](t-20261017-release-0-5-3-qualify.md)  
-**Required by:** [t-20261017-release-0-5-3-verify](t-20261017-release-0-5-3-verify.md)  
-**Owner:** unassigned  
-**Priority:** normal  
-**PRs:** none  
-**Source:** 
-<!-- /generated:links -->
+**Status:** planned / waiting · **Priority:** normal · **Release:** v0.5.x · **Iteration:** Unassigned
 
 ## Goal
 
 Promote only approved content and provide the complete exact tagging command to the Maintainer.
 
-## Scope and acceptance
+## Requirements and scope
 
-- Require successful complete validation and separate Maintainer authorization for promotion/merge/publication. Verify current workflows, rulesets, exact content delta and candidate promotion constraints; no historical bypass.
-- Use one reviewed release/promotion PR and the reviewed immutable candidate handoff. Reconcile main-only hotfixes and ongoing develop safely. Promote the approved tree rather than accidentally including later unqualified develop work.
-- Verify the resulting main SHA/tree against the intended candidate directly using Git. No CI evidence verifier or inferred SHA equivalence.
-- Before declaring this card complete, hand the Maintainer one complete ready-to-paste command block with the ACTUAL version, full approved main SHA and verified repository/remote. Include clean-state/identity checks, fetch, local+remote tag-absence guards, annotated tag on that exact SHA and explicit push of that tag only. No placeholders or moving target in the final handoff.
-- Tag only after explicit authorization (or let the Maintainer run the delivered block). Never move an existing version tag. The normal release workflow executes the required reusable pre-release jobs on the exact tag, then handles images, binaries, checksums, release notes and provenance.
-- Record release PR/main SHA, exact delivered command, tag/ref and publish run if authorized. A prepared tagging command is not proof the tag was pushed; publication verification belongs to the next card.
+**Original title:** v0.5.3 · Release: promote the validated candidate and deliver exact tagging commands
 
-## Required checks
+## Dependencies
 
-Direct Git candidate/published-tree checks, normal required jobs and immutable main/tag checks. No manifest or run-history re-verification.
+### Original published links
 
-## Dependencies and file ownership
+- **State:** waiting
+- **Release:** [v0.5.x](../releases/v0.5.x.md) (v0.5.3)
+- **Depends on:** [t-20261017-release-0-5-3-qualify](t-20261017-release-0-5-3-qualify.md)
+- **Required by:** [t-20261017-release-0-5-3-verify](t-20261017-release-0-5-3-verify.md)
+- **Owner:** unassigned
+- **Priority:** normal
+- **PRs:** none
+- **Source:**
+
+### Dependencies and file ownership
 
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#publish). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
-## Handoff
+## Acceptance criteria
+
+### Scope and acceptance
+
+- [ ] AC-001 — Require successful complete validation and separate Maintainer authorization for promotion/merge/publication. Verify current workflows, rulesets, exact content delta and candidate promotion constraints; no historical bypass.
+- [ ] AC-002 — Use one reviewed release/promotion PR and the reviewed immutable candidate handoff. Reconcile main-only hotfixes and ongoing develop safely. Promote the approved tree rather than accidentally including later unqualified develop work.
+- [ ] AC-003 — Verify the resulting main SHA/tree against the intended candidate directly using Git. No CI evidence verifier or inferred SHA equivalence.
+- [ ] AC-004 — Before declaring this card complete, hand the Maintainer one complete ready-to-paste command block with the ACTUAL version, full approved main SHA and verified repository/remote. Include clean-state/identity checks, fetch, local+remote tag-absence guards, annotated tag on that exact SHA and explicit push of that tag only. No placeholders or moving target in the final handoff.
+- [ ] AC-005 — Tag only after explicit authorization (or let the Maintainer run the delivered block). Never move an existing version tag. The normal release workflow executes the required reusable pre-release jobs on the exact tag, then handles images, binaries, checksums, release notes and provenance.
+- [ ] AC-006 — Record release PR/main SHA, exact delivered command, tag/ref and publish run if authorized. A prepared tagging command is not proof the tag was pushed; publication verification belongs to the next card.
+
+## Tests and verification
+
+### Required checks
+
+Direct Git candidate/published-tree checks, normal required jobs and immutable main/tag checks. No manifest or run-history re-verification.
+
+## Implementation and evidence
+
+### Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "t-20261017-release-0-5-3-publish"
+card_number: "0503-004"
+project: "baseharbor"
+card_short_title: "promote the validated"
+type: "gate"
+areas: ["release"]
+iteration: null
+card_kind: "gate"
+release: "v0.5.x"
+version: "v0.5.3"
+parent: "v0.5.x"
+owner: null
+kanban_status: "planned"
+kanban_lane: "waiting"
+priority: "normal"
+depends_on: ["t-20261017-release-0-5-3-qualify"]
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-demo","display_name":"mcpdev80/baseharbor-demo"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-console","display_name":"mcpdev80/baseharbor-console"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-node-connector","display_name":"mcpdev80/baseharbor-node-connector"}]
+prs: []
+sources: []
+early: false
+blocker: null
+wait_reason: "Unaccepted prerequisites in the published BaseHarbor plan: t-20261017-release-0-5-3-qualify"
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-005":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-006":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"t-20261017-release-0-5-3-publish","card_number":"0503-004","card_short_title":"promote the validated","type":"acceptance","areas":["release"],"release":"v0.5.x","version":"v0.5.3","release_stage":"publish","parent":"v0.5.x","owner":"","kanban_lane":"planned","kanban_summary":"Promote only approved content and provide the complete exact tagging command to the Maintainer.","kanban_status":"planned","kanban_title":"0503-004 · promote the validated","priority":"normal","depends_on":["t-20261017-release-0-5-3-qualify"],"repos":["mcpdev80/baseharbor","mcpdev80/baseharbor-demo","mcpdev80/baseharbor-console","mcpdev80/baseharbor-node-connector"],"prs":[],"sources":[],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"c8451b92e66e595f33fdc1f5fd509165b9271e2238e1a03a14865d814cb7353b"}
+-->

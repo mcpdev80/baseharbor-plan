@@ -1,65 +1,98 @@
----
-id: t-20261017-release-0-7-3-cleanup
-card_number: "0703-002"
-card_short_title: "reconcile old PRs, tasks and"
-type: maintenance
-areas: [release]
-release: v0.7.x
-version: v0.7.3
-release_stage: cleanup
-parent: v0.7.x
-owner: ""
-kanban_lane: queued
-kanban_summary: Reconcile previous-release leftovers before new development.
-kanban_status: planned
-kanban_title: "0703-002 · reconcile old PRs, tasks and"
-priority: high
-depends_on: []
-repos: [mcpdev80/baseharbor, mcpdev80/baseharbor-demo, mcpdev80/baseharbor-console, mcpdev80/baseharbor-node-connector]
-prs: []
-sources: []
-blocker: ""
-resolution: ""
-evidence: []
----
+# 0703-002 — reconcile old PRs, tasks and
 
-- [ ] t-20261017-release-0-7-3-cleanup · v0.7.3 · Release start: reconcile old PRs, tasks and branches #task #release/v0-7-x #status/planned #view/queued #area/release #kind/maintenance
-    <!-- generated:card -->
-    **Owner:** unassigned · **Priority:** high  
-    **Later release** · prerequisites accepted  
-    <!-- /generated:card -->
-
-<!-- generated:links -->
-**State:** queued  
-**Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.3)  
-**Depends on:** none  
-**Required by:** [t-20261017-release-0-7-3-updates](t-20261017-release-0-7-3-updates.md)  
-**Owner:** unassigned  
-**Priority:** high  
-**PRs:** none  
-**Source:** 
-<!-- /generated:links -->
+**Status:** planned / queued · **Priority:** high · **Release:** v0.7.x · **Iteration:** Unassigned
 
 ## Goal
 
 Reconcile previous-release leftovers before new development.
 
-## Scope and acceptance
+## Requirements and scope
 
-- Read current remote PRs, task claims, branches, release evidence and running CI across BaseHarbor, Demo, Console, Connector and this plan repository.
-- Close or supersede obsolete PRs/tasks only with an integration or explicit-obsolescence reference. Preserve genuinely active/future work and owner claims; no blanket deletion of unmerged code.
-- Delete incorporated temporary branches. Preserve maintained tracks, immutable tags, approval/candidate refs and evidence still needed by release verifiers; apply existing artifact-GC retention rules.
-- Publish a concise kept/removed/deferred inventory with reasons on planning main. No product changes, release or task acceptance is implied by cleanup.
+**Original title:** v0.7.3 · Release start: reconcile old PRs, tasks and branches
 
-## Required checks
+## Dependencies
 
-Inspect actual remote state; verify required changes are incorporated before deletion. No runtime journey or full matrix for housekeeping.
+### Original published links
 
-## Dependencies and file ownership
+- **State:** queued
+- **Release:** [v0.7.x](../releases/v0.7.x.md) (v0.7.3)
+- **Depends on:** none
+- **Required by:** [t-20261017-release-0-7-3-updates](t-20261017-release-0-7-3-updates.md)
+- **Owner:** unassigned
+- **Priority:** high
+- **PRs:** none
+- **Source:**
+
+### Dependencies and file ownership
 
 - Procedure and sources: [release workflow](https://github.com/mcpdev80/baseharbor-plan/blob/main/RELEASE_WORKFLOW.md#cleanup). Stage dependencies are synchronized by `scripts/release_cycles.py sync`; do not weaken them manually.
 - Owner updates this task, its release-specific audit/evidence and existing authorized PRs; coordinate product files through their normal owners. Planning goes directly to main.
 
-## Handoff
+## Acceptance criteria
+
+### Scope and acceptance
+
+- [ ] AC-001 — Read current remote PRs, task claims, branches, release evidence and running CI across BaseHarbor, Demo, Console, Connector and this plan repository.
+- [ ] AC-002 — Close or supersede obsolete PRs/tasks only with an integration or explicit-obsolescence reference. Preserve genuinely active/future work and owner claims; no blanket deletion of unmerged code.
+- [ ] AC-003 — Delete incorporated temporary branches. Preserve maintained tracks, immutable tags, approval/candidate refs and evidence still needed by release verifiers; apply existing artifact-GC retention rules.
+- [ ] AC-004 — Publish a concise kept/removed/deferred inventory with reasons on planning main. No product changes, release or task acceptance is implied by cleanup.
+
+## Tests and verification
+
+### Required checks
+
+Inspect actual remote state; verify required changes are incorporated before deletion. No runtime journey or full matrix for housekeeping.
+
+## Implementation and evidence
+
+### Handoff
 
 Not started. Record actual source SHAs, outcomes, authorization where required, evidence and remaining blockers; do not infer acceptance from card creation.
+
+## Human decisions and notes
+
+None recorded.
+
+## AI observations and handoff
+
+None recorded.
+
+## System events
+
+None recorded.
+
+---
+
+<!-- kanban-metadata
+schema_version: "1.0"
+id: "t-20261017-release-0-7-3-cleanup"
+card_number: "0703-002"
+project: "baseharbor"
+card_short_title: "reconcile old PRs, tasks and"
+type: "release"
+areas: ["release"]
+iteration: null
+card_kind: "gate"
+release: "v0.7.x"
+version: "v0.7.3"
+parent: "v0.7.x"
+owner: null
+kanban_status: "planned"
+kanban_lane: "queued"
+priority: "high"
+depends_on: []
+repos: [{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor","display_name":"mcpdev80/baseharbor"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-demo","display_name":"mcpdev80/baseharbor-demo"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-console","display_name":"mcpdev80/baseharbor-console"},{"provider":"git","instance_id":"github.com","repository_id":"mcpdev80/baseharbor-node-connector","display_name":"mcpdev80/baseharbor-node-connector"}]
+prs: []
+sources: []
+early: false
+blocker: null
+wait_reason: "Release v0.7.x is not active in the published BaseHarbor plan."
+resolution: null
+evidence: []
+merge_heads: []
+acceptance_results: {"AC-001":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-002":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-003":{"status":"pending","evidence_ids":[],"mandatory":true},"AC-004":{"status":"pending","evidence_ids":[],"mandatory":true}}
+verification: {"ci_status":"pending","review_status":"pending","test_status":"pending"}
+created_at: null
+updated_at: null
+extensions: {"legacy.baseharbor":{"id":"t-20261017-release-0-7-3-cleanup","card_number":"0703-002","card_short_title":"reconcile old PRs, tasks and","type":"maintenance","areas":["release"],"release":"v0.7.x","version":"v0.7.3","release_stage":"cleanup","parent":"v0.7.x","owner":"","kanban_lane":"queued","kanban_summary":"Reconcile previous-release leftovers before new development.","kanban_status":"planned","kanban_title":"0703-002 · reconcile old PRs, tasks and","priority":"high","depends_on":[],"repos":["mcpdev80/baseharbor","mcpdev80/baseharbor-demo","mcpdev80/baseharbor-console","mcpdev80/baseharbor-node-connector"],"prs":[],"sources":[],"blocker":"","resolution":"","evidence":[]},"legacy.source-sha256":"562f4ab62adec9b0427d3cea494483e00285acfbc667b0d96d705b8623cae629"}
+-->
